@@ -103,7 +103,7 @@ function slide(master, section) {
   return pres.addSlide({ masterName: master, sectionTitle: section });
 }
 
-function start({ title, footer, icons = [] }) {
+function start({ title, footer, icons = [], providerLogoOnContent = true }) {
   pres = new pptxgen(); sec = ''; JOBS = []; FOOT = footer || title;
   pres.layout = 'LAYOUT_WIDE';
   pres.theme = { headFontFace: THEME.headFontFace, bodyFontFace: THEME.bodyFontFace };
@@ -113,7 +113,7 @@ function start({ title, footer, icons = [] }) {
   pres.defineSlideMaster({
     title: 'CONTENT', background: { color: C.background1 },
     objects: [
-      { image: { path: LOGO, x: M, y: 7.0, w: 0.95, h: 0.3 } },
+      ...(providerLogoOnContent ? [{ image: { path: LOGO, x: M, y: 7.0, w: 0.95, h: 0.3 } }] : []),
       { text: { text: FOOT, options: { x: 1.75, y: 7.0, w: 9, h: 0.3, fontSize: 9, color: C.accent2, valign: 'middle', margin: 0 } } },
       { placeholder: { options: { name: 'kicker', type: 'body', x: M, y: 0.42, w: 10, h: 0.28, fontSize: 9.5, bold: true, color: C.accent1, charSpacing: 4, margin: 0 }, text: '' } },
       { placeholder: { options: { name: 'title', type: 'title', x: M, y: 0.72, w: 12.1, h: 0.9, fontFace: 'Bodoni MT', fontSize: 32, color: C.text1, valign: 'top', align: 'left', margin: 0 }, text: '' } },
@@ -131,7 +131,7 @@ function start({ title, footer, icons = [] }) {
   pres.defineSlideMaster({
     title: 'EXERCISE', background: { color: C.background1 },
     objects: [
-      { image: { path: LOGO, x: M, y: 7.0, w: 0.95, h: 0.3 } },
+      ...(providerLogoOnContent ? [{ image: { path: LOGO, x: M, y: 7.0, w: 0.95, h: 0.3 } }] : []),
       { text: { text: FOOT, options: { x: 1.75, y: 7.0, w: 9, h: 0.3, fontSize: 9, color: C.accent2, valign: 'middle', margin: 0 } } },
       { placeholder: { options: { name: 'kicker', type: 'body', x: M, y: 0.42, w: 10, h: 0.28, fontSize: 9.5, bold: true, color: C.accent1, charSpacing: 4, margin: 0 }, text: '' } },
       { placeholder: { options: { name: 'title', type: 'title', x: M, y: 0.72, w: 12.1, h: 0.9, fontFace: 'Bodoni MT', fontSize: 32, color: C.text1, valign: 'top', align: 'left', margin: 0 }, text: '' } },

@@ -5,6 +5,9 @@ const L = require('./lib');
 // a plain white panel in the exercise picture frame, so the drawn plans and lettered photos sit on white
 const WASH = require('path').join(__dirname, 'cache', 'a1-white-panel.jpg');
 const { pic, T, H1, card, bullets, HEX, W, M } = L;
+// photographs from Bromic's commercial deck (Outdoor Heating, Commercial Deck v.1, supplied by the owner, 28 Nov 2026),
+// extracted with pdfimages into decks/training/img/commercial-deck/cd-<page>-<n>.jpg
+const CD = (n) => require('path').join(__dirname, 'img', 'commercial-deck', 'cd-' + n + '.jpg');
 
 
 (async () => {
@@ -12,7 +15,7 @@ const { pic, T, H1, card, bullets, HEX, W, M } = L;
   await require('sharp')({ create: { width: 1076, height: 980, channels: 3, background: '#FFFFFF' } }).jpeg().toFile(WASH);
   const APP_PHOTO = require('path').join(__dirname, 'cache', 'app-photo-cropped.jpg'); // the app photograph without its green foot band
   await require('sharp')(require('path').join(__dirname, '..', '..', 'images', 'library', 'w-bromic-heating-app-blog-image.webp')).extract({ left: 0, top: 0, width: 600, height: 574 }).jpeg({ quality: 90 }).toFile(APP_PHOTO);
-  const { pres } = L.start({ title: 'The Evolution Of Outdoor Heating', footer: 'The Evolution Of Outdoor Heating  ·  AIA/CES course AIA4041002  ·  1 LU HSW' });
+  const { pres } = L.start({ title: 'The Evolution Of Outdoor Heating', footer: 'The Evolution Of Outdoor Heating  ·  AIA/CES course AIA4041002  ·  1 LU HSW', providerLogoOnContent: false });
   await L.prepIcons();
   const S = pres.shapes;
   const rect = (s, x, y, w, h, color, o = {}) => s.addShape(S.RECTANGLE, { x, y, w, h, fill: { color, ...(o.t != null ? { transparency: o.t } : {}) }, line: o.line ? { color: o.line, width: o.lw || 1, dashType: o.dash || 'solid' } : { color, width: 0 }, objectName: o.name || 'shape' });
@@ -133,7 +136,7 @@ const { pic, T, H1, card, bullets, HEX, W, M } = L;
   // ---------- Part 1 Why heat the outdoors ----------
   L.divider({ n: '01', title: 'Why Heat The Outdoors', section: 'Why Heat The Outdoors', img: 'w-tungsten-electric-wall-mount-canada',
     line: 'Comfort is what turns an outdoor area into a room people use.',
-    notes: 'Part one, about ten minutes. Ask for a show of hands: who has designed an outdoor space that sits empty half the year? That empty half is what we are here to fix.' });
+    notes: 'Part one, about ten minutes. Ask for a show of hands: who has designed an outdoor space that sits empty half the year? That empty half is what we are here to fix. The goal is not to make it summer outside: it is to take the chill off the evenings and the shoulder seasons, so the space is used when it would otherwise be empty.' });
 
   {
     const s = L.content('Why Heat The Outdoors', 'What Clients Ask For', 'Clients Want Outdoor Rooms',
@@ -143,6 +146,26 @@ const { pic, T, H1, card, bullets, HEX, W, M } = L;
     stat(s, '16%', 'Heated exterior space rose too, from 12% to 16%.', 6.98, 1.95, 5.75, { size: 66, h: 1.05, lh: 1.0, ls: 13 });
     pic(s, 'l-009-061', M, 4.3, W - 2 * M, 2.25);
     cap(s, 'Source: AIA Home Design Trends Survey, Q2 2026. Net figures: firms seeing interest rise, less those seeing it fall.', M, 6.6, 12.1, { fontSize: 10, h: 0.25 });
+  }
+
+  // the commerce of comfort (from the commercial deck's "Revenue" pages, unbranded): no figures, the operator's arithmetic in words
+  {
+    const s = L.content('Why Heat The Outdoors', 'The Commerce Of Comfort', 'Comfort Fills Seats, Hours And Seasons',
+      'For a commercial client, outdoor heat is a revenue line, not a decoration. Walk the four lines. One: more operating days a year and more hours a day: the terrace opens earlier in spring, stays open later in autumn, and keeps trading after sunset. Two: more seats filled with fewer walls built: a heated terrace adds covers without the cost of enclosed floor area. Three: guests who are comfortable stay longer, spend more and come back; operators measure this as RevPASH, revenue per available seat hour, and a cold seat earns nothing in any hour. Four: fewer cancellations and changes for weather, which matters most for events, functions and weddings booked months ahead. Hotels add a fifth: outdoor amenities support the room rate. The photographs are two hospitality terraces from the commercial deck: a garden restaurant in Las Vegas and a glazed terrace restaurant in London. No figures are quoted here; ask the operator for theirs. Source: Bromic commercial presentation (Outdoor Heating, Commercial Deck v.1), revenue pages, unbranded for the CE hour.');
+    const R = [['More days and hours', 'Open earlier in spring, later in autumn, and after sunset.'],
+      ['More seats, fewer walls', 'Covers added without building enclosed floor area.'],
+      ['Longer stays', 'Comfortable guests stay, spend and return: revenue per available seat hour.'],
+      ['Fewer weather calls', 'Events, functions and weddings go ahead as booked.']];
+    R.forEach(([h, b], i) => {
+      const y = 1.95 + i * 1.18;
+      rule(s, M, y, 5.6, HEX.INK);
+      num(s, i + 1, M, y + 0.1, { size: 24, h: 0.5, w: 0.7 });
+      H1(s, h, { x: M + 0.8, y: y + 0.12, w: 4.8, h: 0.42, fontSize: 20 });
+      T(s, b, { x: M + 0.8, y: y + 0.55, w: 4.8, h: 0.55, fontSize: 14 });
+    });
+    pic(s, CD('006-010'), 6.55, 1.95, W - M - 6.55, 2.3);
+    pic(s, CD('011-019'), 6.55, 4.35, W - M - 6.55, 2.3);
+    cap(s, 'Hospitality terraces in Las Vegas (top) and London.', 6.55, 6.68, 6.1, { fontSize: 10, h: 0.22 });
   }
 
   {
@@ -161,6 +184,24 @@ const { pic, T, H1, card, bullets, HEX, W, M } = L;
     });
   }
 
+  // the design fail (commercial deck): emergency enclosures that outlived the emergency
+  {
+    const s = L.content('Why Heat The Outdoors', 'Design Fail', 'Temporary Fixes Became Permanent Rooms',
+      'Two photographs from New York sidewalks, from the commercial deck\'s "Design Fail" page: dining enclosures built in a hurry, plastic sheeting and timber frames, with no plan for heat, light, power or air. They were meant to last a season and many lasted years. Since then outdoor dining and terraces have become a permanent part of how restaurants, hotels and homes work, and clients now invest in pergolas, louvred roofs, awnings, partitions, furniture and staff for them. The goal of that investment is reliability: a space that works whatever the weather. Heat is the control that makes it reliable, but only when it is planned with the structure, the power, the controls and, for gas, the fresh air. Guests have standards too: comfort, atmosphere and service extend from the dining room to the terrace, the grounds and the entry. Ask: what would you have drawn instead? Source: Bromic commercial presentation (Outdoor Heating, Commercial Deck v.1), "The Commerce of Comfort" and "Design Fail" pages.');
+    pic(s, CD('005-009'), M, 1.95, 3.55, 4.15);
+    pic(s, CD('005-008'), M + 3.7, 1.95, 3.55, 4.15);
+    cap(s, 'Sidewalk dining enclosures, New York: no plan for heat, light, power or air.', M, 6.18, 7.25, { fontSize: 10, h: 0.25 });
+    const rx = 8.25, rw = W - M - rx;
+    rule(s, rx, 1.95, rw, HEX.FLAME, 1.5);
+    H1(s, 'Outdoor rooms are now permanent. Design them as rooms.', { x: rx, y: 2.1, w: rw, h: 1.0, fontSize: 21 });
+    [['The investment', 'Pergolas, louvres, awnings, partitions, furniture and staff.'], ['The goal', 'Reliability: a space that works whatever the weather.'], ['The control', 'Heat, planned with structure, power, controls and air.']].forEach(([h, b], i) => {
+      const y = 3.35 + i * 1.08;
+      rule(s, rx, y, rw, HEX.INK);
+      T(s, h.toUpperCase(), { x: rx, y: y + 0.12, w: rw, h: 0.28, fontSize: 9.5, bold: true, color: HEX.FLAME, charSpacing: 3 });
+      T(s, b, { x: rx, y: y + 0.42, w: rw, h: 0.6, fontSize: 14, color: HEX.INK });
+    });
+  }
+
   L.statement({ section: 'Why Heat The Outdoors', kicker: 'The Planning Gap', line: 'Only *23%* Of Homeowners Rank Heating A Top Priority When They Plan An Outdoor Space',
     img: 'l-001-000',
     notes: 'Source: survey of 2,000+ US homeowners by Atomik Research, commissioned by Bromic Heating, released February 2026. 23% ranked heating a top planning priority, while 67% said heating would have the biggest effect on extending their outdoor use. That gap is the architect\'s opportunity: heat is easy to plan on paper and expensive to add after the ceiling is closed.' });
@@ -168,35 +209,43 @@ const { pic, T, H1, card, bullets, HEX, W, M } = L;
   // ---------- Part 2 Heat and fuel ----------
   L.divider({ n: '02', title: 'Heat And Fuel', section: 'Heat And Fuel', img: 'w-p1021449-hdr-denoiseai-low-light',
     line: 'How heat travels, why infrared wins outdoors, and which fuel suits which site.',
-    notes: 'Part two, about fifteen minutes: heating technologies and fuel sources, with two exercises and a knowledge check.' });
+    notes: 'Part two, about seventeen minutes: how heat travels, the heater types, infrared wavelengths and fuel sources, with two exercises and a knowledge check.' });
 
   {
     const s = L.content('Heat And Fuel', 'The Physics', 'Three Ways Heat Travels',
-      'Convection heats the air, and outdoors the air moves away: the first breeze takes your heat with it, which is why forced-air heat does not work outside. Conduction moves heat through touch, like a warm bench or a heated floor; it is local and only works where people make contact. Radiant, or infrared, heat warms people and surfaces directly, like the sun on a cold day: instant, silent, no air movement needed. That is why infrared is the standard for open-air spaces.');
+      'Three photographs, three ways heat moves. Convection heats the air: the fire bowl warms the air above it, the warm air rises, and outdoors the first breeze carries it away, which is why forced-air heat and fire features feel warm only close up. Conduction moves heat through touch, like hands around a hot cup, a warm bench or a heated floor; it is local and only works where people make contact, so it is rare outdoors. Radiant, or infrared, heat warms people and surfaces directly, like the sun on a cold day: the diners in the third photograph are warmed by the heaters above them, not by the air. It is instant, silent and needs no air movement. That is why infrared is the standard for open-air spaces. Photographs: hands and cup, and the fire bowl, from the Bromic commercial deck; the dining terrace from Bromic\'s photo library.');
     const cols = [
-      ['Convection', 'Heats the air. Air moves in a cycle, so it needs an enclosed room and is slow to warm people.', 'Outdoors: the wind takes it'],
-      ['Conduction', 'Moves heat through direct contact: a warm bench, a heated floor. No air movement.', 'Outdoors: local and rare'],
-      ['Radiant (Infrared)', 'Warms people and objects, not the air. Instant, direct, silent, like the sun on a cold day.', 'Outdoors: the standard'],
+      [CD('030-107-fire'), 'Convection', 'Heats the air, which rises and drifts. It needs an enclosed room and is slow to warm people.', 'Outdoors: the wind takes it'],
+      [CD('024-066'), 'Conduction', 'Moves heat through direct contact: a hot cup, a warm bench, a heated floor.', 'Outdoors: local and rare'],
+      ['w-gno-2', 'Radiant (Infrared)', 'Warms people and objects, not the air. Instant, direct, silent, like the sun on a cold day.', 'Outdoors: the standard'],
     ];
     const cw = (W - 2 * M - 2 * 0.3) / 3;
-    cols.forEach(([h, b, v], i) => {
-      const x = M + i * (cw + 0.3), last = i === 2, ink = last ? HEX.WHITE : HEX.INK, st = last ? 'B9B5B0' : HEX.STEEL;
-      if (last) rect(s, x, 1.85, cw, 4.9, HEX.INK, { name: 'ink-panel' }); else rule(s, x, 1.85, cw, HEX.INK);
-      // a small diagram of each: drawn, not an icon
-      const dx = x + 0.35, dy = 2.15, dw = cw - 0.7, fl = dy + 1.15;
-      ln(s, dx, fl, dw, 0, st, 1.25);
-      if (i === 0) { rect(s, dx + 0.2, fl - 0.18, 0.6, 0.18, ink, { name: 'heater' });
-        [0.35, 0.6].forEach((o, j) => { seg(s, dx + o, fl - 0.25, dx + o, fl - 0.95 + j * 0.2); seg(s, dx + o, fl - 0.95 + j * 0.2, dx + o + 1.6, fl - 0.95 + j * 0.2, HEX.FLAME, 1.25, { arrow: true }); });
-        T(s, 'WIND', { x: dx + 2.1, y: fl - 1.05, w: 1, h: 0.25, fontSize: 9, bold: true, color: st, charSpacing: 3 }); }
-      if (i === 1) { rect(s, dx + 0.6, fl - 0.42, 1.9, 0.08, ink, { name: 'bench' }); rect(s, dx + 0.75, fl - 0.34, 0.06, 0.34, ink, { name: 'leg' }); rect(s, dx + 2.3, fl - 0.34, 0.06, 0.34, ink, { name: 'leg' });
-        rect(s, dx + 0.6, fl - 0.5, 1.9, 0.05, HEX.FLAME, { name: 'warm-surface' }); }
-      if (i === 2) { rect(s, dx + 1.1, dy, 1.3, 0.14, ink, { name: 'heater' }); rect(s, dx + 1.18, dy + 0.14, 1.14, 0.04, HEX.FLAME, { name: 'glow' });
-        [-0.9, -0.45, 0, 0.45, 0.9].forEach((o) => seg(s, dx + 1.75 + o * 0.3, dy + 0.26, dx + 1.75 + o * 1.1, dy + 0.95, HEX.FLAME, 1.25, { arrow: true }));
-        rect(s, dx + 0.7, fl - 0.08, 2.1, 0.08, 'E6E2DE', { name: 'table' }); }
-      H1(s, h, { x: x + (last ? 0.35 : 0), y: 3.55, w: cw - 0.5, h: 0.6, fontSize: 26, color: ink });
-      T(s, b, { x: x + (last ? 0.35 : 0), y: 4.25, w: cw - 0.6, h: 1.5, fontSize: 15, color: last ? 'E6E2DE' : HEX.BODY });
-      rule(s, x + (last ? 0.35 : 0), 5.95, cw - (last ? 0.7 : 0.2), last ? '5A5556' : HEX.LINE, 0.75);
-      T(s, v, { x: x + (last ? 0.35 : 0), y: 6.05, w: cw - 0.6, h: 0.45, fontSize: 15, bold: true, color: HEX.FLAME });
+    cols.forEach(([img, h, b, v], i) => {
+      const x = M + i * (cw + 0.3), last = i === 2;
+      pic(s, img, x, 1.85, cw, 2.35);
+      rule(s, x, 4.35, cw, last ? HEX.FLAME : HEX.INK, last ? 1.5 : 0.75);
+      H1(s, h, { x, y: 4.45, w: cw, h: 0.55, fontSize: 24, color: HEX.INK });
+      T(s, b, { x, y: 5.05, w: cw - 0.1, h: 1.0, fontSize: 14 });
+      T(s, v, { x, y: 6.15, w: cw, h: 0.4, fontSize: 15, bold: true, color: HEX.FLAME });
+    });
+  }
+
+  // the ways people heat the outdoors (commercial deck): patio towers, fire towers, fireplaces and tables, infrared
+  {
+    const s = L.content('Heat And Fuel', 'Heater Types', 'Four Ways People Heat The Outdoors',
+      'The commercial deck sets the options side by side. Patio or mushroom heaters: the freestanding propane towers sold in big-box stores. They are prone to damage and tipping, the tank runs out at the worst time, the tanks need safe storage, and they are often an afterthought rather than part of the design. Most of their heat rises from the top. Fire towers and fireplaces or fire tables: ambience over performance. They give indirect heat, warm only the people closest, raise safety and storage questions, are costly to run and need staff to light and watch them. Infrared heaters, fixed to the structure or on a stand: direct heat aimed at the seats, instant, quiet and controllable. Fire features still have a place: specify them for atmosphere, and the radiant heat for comfort. Photographs from the Bromic commercial deck (patio heaters, fire tower, suspended fireplace) and Bromic\'s photo library (infrared on a pergola beam).');
+    const G = [[CD('029-104'), 'Patio Towers', 'Tanks to change and store, easy to knock over. Heat rises from the top.'],
+      [CD('030-108'), 'Fire Towers', 'Ambience over performance. Indirect heat, costly to run, needs staff.'],
+      [CD('028-102'), 'Fireplaces, Fire Tables', 'Warm only the people closest. Clearances and safety to plan.'],
+      ['w-boardwalk-edits-49', 'Infrared', 'Direct heat aimed at the seats. Instant, quiet, on controls.']];
+    const cw = (W - 2 * M - 3 * 0.25) / 4;
+    G.forEach(([img, h, b], i) => {
+      const x = M + i * (cw + 0.25), last = i === 3;
+      pic(s, img, x, 1.85, cw, 2.75);
+      rule(s, x, 4.75, cw, last ? HEX.FLAME : HEX.INK, last ? 1.5 : 0.75);
+      num(s, i + 1, x, 4.85, { size: 16, h: 0.35, w: 0.5 });
+      H1(s, h, { x, y: 5.2, w: cw, h: 0.45, fontSize: 18 });
+      T(s, b, { x, y: 5.7, w: cw - 0.05, h: 0.95, fontSize: 13 });
     });
   }
 
@@ -215,9 +264,9 @@ const { pic, T, H1, card, bullets, HEX, W, M } = L;
     task: 'Match long, medium and short wave to the three spaces. There is a best fit for each.',
     steps: ['Look at how people use each space: passing through, sitting for hours, or both.', 'Weigh warm-up time, glow and efficiency from the table.', 'Pair up, agree an answer, and be ready to say why.'],
     img: WASH,
-    notes: 'Run it: two minutes in pairs, two minutes debrief. Suggested answers. A, the valet entry: short wave. People arrive and wait for minutes, so instant heat matters most and the glow is part of the welcome. B, the covered porch: medium wave. Quick 30-second warm-up, a soft glow that does not glare across a dining table, and wide, even comfort for long evenings. C, the glazed winter room: long wave. The air is still and enclosed, people stay for hours, and almost no visible light suits an interior-style room. Debrief: the right wavelength follows how long people stay and how much glow the design can take.' });
+    notes: 'Run it: two minutes in pairs, two minutes debrief. Suggested answers. A, the valet entry: short wave. People arrive and wait for minutes, so instant heat matters most and the glow is part of the welcome. B, the covered porch: medium wave. Quick 30-second warm-up, a soft glow that does not glare across a dining table, and wide, even comfort for long evenings. C, the glazed atrium: long wave. The air is still and enclosed, people stay for hours, and almost no visible light suits an interior-style room. Debrief: the right wavelength follows how long people stay and how much glow the design can take.' });
   // three tall photographs side by side, each lettered, captioned underneath
-  [['w-bromic-ambiente-sedona-17', 'Hotel valet entry'], ['w-connecticut-privateresidence-tungstenelectri-2', 'Covered dining porch'], ['w-tungsten-3', 'Glazed winter room']].forEach(([id, t], i) => {
+  [['w-bromic-ambiente-sedona-17', 'Hotel valet entry'], ['w-connecticut-privateresidence-tungstenelectri-2', 'Covered dining porch'], ['w-lilymu-parramattasquare-sydney-platinumelect-2', 'Glazed atrium dining']].forEach(([id, t], i) => {
     const w = (FR.w - 0.3) / 3, x = FR.x + i * (w + 0.15);
     pic(ex1, id, x, FR.y, w, 4.35); tag(ex1, String.fromCharCode(65 + i), x, FR.y);
     rule(ex1, x, FR.y + 4.45, w, HEX.INK); H1(ex1, t, { x, y: FR.y + 4.5, w, h: 0.4, fontSize: 14 });
@@ -229,17 +278,18 @@ const { pic, T, H1, card, bullets, HEX, W, M } = L;
 
   {
     const s = L.content('Heat And Fuel', 'Fuel Sources', 'Three Fuels, Three Kinds Of Site',
-      'Gas heaters give high output, so fewer heaters cover a large space, and natural gas is the cheapest to run once plumbed. But gas needs larger clearances and ventilation, cannot be recessed, and offers simpler controls with no dimming. Propane frees you from a gas line and suits sites with no structure, but tanks must be changed, it is the most expensive to run, and some jurisdictions restrict it. Electric suits enclosed and semi-enclosed spaces: no on-site emissions, recessing, dimming and the widest control options, with few moving parts. The trade-off is panel capacity: each heater needs a dedicated circuit, and large open areas need more heaters.');
+      'Gas heaters give high output, so fewer heaters cover a large space, and natural gas is the cheapest to run once plumbed. But gas needs larger clearances and ventilation, cannot be recessed, and offers simpler controls with no dimming. Propane frees you from a gas line and suits sites with no structure, but tanks must be changed and stored safely, it is the most expensive to run, and some jurisdictions restrict it. Electric suits enclosed and semi-enclosed spaces: no on-site emissions, recessing, dimming and the widest control options, with few moving parts. The trade-off is panel capacity: each heater needs a dedicated circuit, and large open areas need more heaters. Photographs: a natural gas heater under a high ceiling in a Brisbane restaurant, and a propane patio heater, from the Bromic commercial deck; electric heaters recessed in a porch ceiling, from Bromic\'s photo library.');
     const cols = [
-      ['gas', 'Natural Gas', 'Large spaces and high ceilings. Plumbed to the building, high output, lowest running cost.', 'A gas line to every position, larger clearances, ventilation. No recessing or dimming.'],
-      ['heater-freestanding', 'Propane', 'Sites with no structure or gas line. Freestanding and flexible.', 'Tanks to change, the highest running cost, and local restrictions in some cities.'],
-      ['electric', 'Electric', 'Enclosed and semi-enclosed spaces, low ceilings, recessed designs. No on-site emissions, dimmable.', 'Panel capacity and a dedicated circuit per heater. More heaters for large open areas.'],
+      [CD('034-125'), 'Natural Gas', 'Large spaces and high ceilings. Plumbed to the building, high output, lowest running cost.', 'A gas line to every position, larger clearances, ventilation. No recessing or dimming.'],
+      [CD('035-134'), 'Propane', 'Sites with no structure or gas line. Freestanding and flexible.', 'Tanks to change, the highest running cost, and local restrictions in some cities.'],
+      ['w-connecticut-privateresidence-tungstenelectri', 'Electric', 'Enclosed and semi-enclosed spaces, low ceilings, recessed designs. No on-site emissions, dimmable.', 'Panel capacity and a dedicated circuit per heater. More heaters for large open areas.'],
     ];
     // a comparison table: the fuels across, best for and watch for down, each fuel with its drawn mark
     const lw = 1.7, cw = (W - 2 * M - lw) / 3;
-    cols.forEach(([icn, h], i) => { const x = M + lw + i * cw; icon(s, icn, x + 0.12, 1.85, 0.62); });
+    // each fuel pictured where it suits, over its column
+    cols.forEach(([img], i) => { const x = M + lw + i * cw; pic(s, img, x + 0.08, 1.8, cw - 0.16, 1.55); });
     ftable(s, [['', ...cols.map((c) => c[1])], ['Best for', ...cols.map((c) => c[2])], ['Watch for', ...cols.map((c) => c[3])]],
-      { x: M, y: 2.6, w: W - 2 * M, colW: [lw, cw, cw, cw], rowH: [0.6, 1.55, 1.55], size: 15, steelFirst: true, boldFirst: true });
+      { x: M, y: 3.5, w: W - 2 * M, colW: [lw, cw, cw, cw], rowH: [0.5, 1.3, 1.3], size: 14, steelFirst: true, boldFirst: true });
   }
 
   const ex2 = L.exercise({ section: 'Heat And Fuel', n: 2, minutes: 5, title: 'Fuel Match',
@@ -263,22 +313,21 @@ const { pic, T, H1, card, bullets, HEX, W, M } = L;
 
   {
     const s = L.content('Specify And Place', 'Environmental Factors', 'What The Site Takes Away',
-      'We all feel heat differently, and the site changes how much heat reaches people. Colder ambient air shrinks the comfortable area around each heater. Wind strips heat from people and surfaces and lowers efficiency. A roof, a wall or a screen holds warmth in, while an open terrace loses it. That is why the sizing rule divides by a site factor: take the heater maker\'s published coverage, multiply by 0.85 for a partly covered space on cool evenings, and divide the seating area by the result. Rough seating area: 20 square feet a seat.');
-    const rows = [['cold', 'Ambient temperature', 'Colder air shrinks each heater\'s comfortable area.'],
-      ['wind', 'Wind', 'Moving air strips heat from people and surfaces.'],
-      ['covered-patio', 'How open the space is', 'A roof, wall or screen holds warmth; an open edge loses it.']];
-    // three site factors, each with its mark beside a hairline
-    rows.forEach(([icn, h, b], i) => {
-      const y = 1.9 + i * 1.02;
-      icon(s, icn, M, y + 0.12, 0.62);
-      block(s, M + 0.85, y, 6.0, h, b, { ls: 19, lh: 0.42, bh: 0.4, bs: 14 });
+      'We all feel heat differently, and the site changes how much heat reaches people. Colder ambient air shrinks the comfortable area around each heater. Wind strips heat from people and surfaces and lowers efficiency. A roof, a wall or a screen holds warmth in, while an open terrace loses it. That is why the sizing rule divides by a site factor: take the heater maker\'s published coverage, multiply by 0.85 for a partly covered space on cool evenings, and divide the seating area by the result. Rough seating area: 20 square feet a seat. Photographs: a deck in Juneau, Alaska (cold air); an open waterfront terrace on a pier in San Diego (wind off the water, from the Bromic commercial deck); a covered deck with a louvred roof and glass sides (a space that holds its warmth).');
+    // three site factors, each shown by a photograph of a real site, then the sizing rule on ink
+    const rows = [['w-juneau-showhome-1', 'Ambient temperature', 'Colder air shrinks each heater\'s comfortable area.'],
+      [CD('043-180'), 'Wind', 'Moving air strips heat from people and surfaces.'],
+      ['w-mom-design-build-2-web', 'How open the space is', 'A roof, wall or screen holds warmth; an open edge loses it.']];
+    const cw = (W - 2 * M - 2 * 0.3) / 3;
+    rows.forEach(([img, h, b], i) => {
+      const x = M + i * (cw + 0.3);
+      pic(s, img, x, 1.85, cw, 2.2);
+      block(s, x, 4.18, cw, h, b, { ls: 19, lh: 0.42, bh: 0.5, bs: 13 });
     });
-    rect(s, M, 5.05, 6.85, 1.7, HEX.INK, { name: 'ink-panel' });
-    T(s, 'THE SIZING RULE', { x: M + 0.35, y: 5.25, w: 5.8, h: 0.3, fontSize: 10, bold: true, color: HEX.FLAME, charSpacing: 4 });
-    H1(s, 'Heaters = area ÷ (coverage × 0.85)', { x: M + 0.35, y: 5.6, w: 6.3, h: 0.55, fontSize: 24, color: HEX.WHITE });
-    T(s, 'Area: 20 ft² a seat  ·  0.85: partly covered, cool evenings', { x: M + 0.35, y: 6.22, w: 6.2, h: 0.35, fontSize: 13, color: 'D9D6D2' });
-    pic(s, 'w-juneau-showhome-1', 7.85, 1.9, W - M - 7.85, 4.62, 'cover');
-    cap(s, 'A deck in Juneau, Alaska: cold air and sea wind call for more output.', 7.85, 6.56, 5.2, { fontSize: 10, h: 0.22 });
+    rect(s, M, 5.65, W - 2 * M, 1.1, HEX.INK, { name: 'ink-panel' });
+    T(s, 'THE SIZING RULE', { x: M + 0.35, y: 5.78, w: 3.0, h: 0.3, fontSize: 10, bold: true, color: HEX.FLAME, charSpacing: 4 });
+    H1(s, 'Heaters = area ÷ (coverage × 0.85)', { x: M + 0.35, y: 6.08, w: 6.3, h: 0.55, fontSize: 24, color: HEX.WHITE });
+    T(s, 'Area: 20 ft² a seat\n0.85: partly covered, cool evenings', { x: 7.6, y: 5.88, w: 5.0, h: 0.7, fontSize: 13, color: 'D9D6D2', valign: 'middle' });
   }
 
   L.exercise({ section: 'Specify And Place', n: 3, minutes: 3, title: 'Where Would You Sit?',
@@ -289,16 +338,19 @@ const { pic, T, H1, card, bullets, HEX, W, M } = L;
 
   {
     const s = L.content('Specify And Place', 'Comfort Zones', 'Dead, Single And Optimal Zones',
-      'Here is the terrace you just chose from, as a plan. Where two heaters overlap, guests feel warm on every side: the optimal zone. Under one heater they feel warm on one side: the single-heater zone, fine for short stays. Outside every heater\'s reach is the dead zone, and seats there stay empty. Good placement puts the long-stay seats in the optimal zone and keeps tables out of the dead zone. The closer you are to a heater, the warmer you feel.');
+      'Here is the terrace you just chose from, in the photograph and as a plan. Where two heaters overlap, guests feel warm on every side: the optimal zone. Under one heater they feel warm on one side: the single-heater zone, fine for short stays. Outside every heater\'s reach is the dead zone, and seats there stay empty. Good placement puts the long-stay seats in the optimal zone and keeps tables out of the dead zone. The closer you are to a heater, the warmer you feel.');
     const zones = [['Optimal zone', 'Two heaters overlap: warm on every side. Put long-stay seats here.', HEX.FLAME, HEX.WHITE],
       ['Single-heater zone', 'One heater: warm on one side. Fine for short stays.', HEX.WASH, HEX.INK],
       ['Dead zone', 'Outside every heater\'s reach. Seats here stay empty.', HEX.GREY, HEX.INK]];
     // a legend: each zone headed by a bar in its own colour, as the plan draws it
+    // the terrace from the exercise, photographed: the rail tables sit beyond the heaters' reach
+    pic(s, 'w-tungsten-electric-kansas-bar-grill-buenos-ai-3', M, 1.95, 5.4, 1.9);
+    cap(s, 'The terrace from the exercise: the rail tables sit in the dead zone.', M, 3.88, 5.4, { fontSize: 10, h: 0.22 });
     zones.forEach(([h, b, f], i) => {
-      const y = 1.95 + i * 1.55;
-      rect(s, M, y, 5.4, 0.09, f === HEX.GREY ? 'C9C9C6' : f, { name: 'zone-key' });
-      H1(s, h, { x: M, y: y + 0.2, w: 5.4, h: 0.45, fontSize: 21 });
-      T(s, b, { x: M, y: y + 0.7, w: 5.2, h: 0.7, fontSize: 14 });
+      const y = 4.3 + i * 0.8;
+      rect(s, M, y, 5.4, 0.07, f === HEX.GREY ? 'C9C9C6' : f, { name: 'zone-key' });
+      H1(s, h, { x: M, y: y + 0.12, w: 1.9, h: 0.6, fontSize: 17 });
+      T(s, b, { x: M + 1.95, y: y + 0.15, w: 3.45, h: 0.6, fontSize: 12.5 });
     });
     // plan diagram
     const px = 6.55, py = 1.95, pw = 6.15, ph = 4.5;
@@ -320,9 +372,24 @@ const { pic, T, H1, card, bullets, HEX, W, M } = L;
     cap(s, 'Plan, not to scale. Heaters shown as dark bars.', px, 6.5, pw, { fontSize: 11, h: 0.25 });
   }
 
+  // output and height (commercial deck: "Heating Power" and "Heating Comfort Zones"), redrawn as two tables
+  {
+    const s = L.content('Specify And Place', 'Output And Height', 'Match Output And Height To The Activity',
+      'Two rules of thumb from the manufacturer\'s commercial presentation. First, output sets how far the heat reaches. Three electric infrared heaters of 2,300, 3,400 and 4,500 watts, all mounted at 10 feet, deliver useful heat about 5, 6 and 7 feet down from the heater. That example assumes ideal conditions: still air and an ambient temperature of 65°F. Second, the activity sets the height. The warm zone should reach people where they are: seated diners at a table under a heater at about 8 feet sit about 4 feet below it; people on bar stools under a heater at about 10 feet are again about 4 feet below it; standing guests under a heater at about 12 feet are about 6 feet below it. So a tall ceiling calls for a higher-output heater or a drop rod or pendant that brings the heater down, never simply more of the same small heater. The photograph shows heaters hung on long drop poles from a high, sloping ceiling. Source: Bromic commercial presentation (Outdoor Heating, Commercial Deck v.1), "Heating Power" and "Heating Comfort Zones" pages. These are illustrative figures for one heater family; always use the maker\'s published coverage for the heater you specify.');
+    T(s, 'OUTPUT SETS THE REACH  ·  HEATERS AT 10 FT', { x: M, y: 1.95, w: 6.9, h: 0.28, fontSize: 9.5, bold: true, color: HEX.STEEL, charSpacing: 3 });
+    ftable(s, [['Heater output', 'Useful heat reaches'], ['2,300 W', 'About 5 ft below'], ['3,400 W', 'About 6 ft below'], ['4,500 W', 'About 7 ft below']],
+      { x: M, y: 2.3, w: 6.9, colW: [3.0, 3.9], rowH: 0.42, size: 14, boldFirst: true });
+    T(s, 'THE ACTIVITY SETS THE HEIGHT', { x: M, y: 4.25, w: 6.9, h: 0.28, fontSize: 9.5, bold: true, color: HEX.STEEL, charSpacing: 3 });
+    ftable(s, [['People are', 'Heater at about', 'Heat to reach'], ['Seated at tables', '8 ft', '4 ft below'], ['On bar stools', '10 ft', '4 ft below'], ['Standing', '12 ft', '6 ft below']],
+      { x: M, y: 4.6, w: 6.9, colW: [3.0, 1.95, 1.95], rowH: 0.42, size: 14, boldFirst: true });
+    cap(s, 'Ideal conditions, 65°F ambient. Use the maker\'s published coverage for the heater you specify.', M, 6.45, 6.9, { fontSize: 10, h: 0.25 });
+    pic(s, 'w-eclipse-electric-bromic-pinkhill-553-1', 7.9, 1.95, W - M - 7.9, 4.45);
+    cap(s, 'A high, sloping ceiling: heaters dropped on poles to reach the seats.', 7.9, 6.45, W - M - 7.9, { fontSize: 10, h: 0.25 });
+  }
+
   {
     const s = L.content('Specify And Place', 'The Inverse Square Law', 'Twice The Height, A Quarter Of The Heat',
-      'The inverse square law says intensity falls with the square of the distance from the source, for heat as for light. Take a heater whose recommended height is 8 feet. Raise it to 9 feet and about 21% less heat reaches the seat; at 10 feet, 36% less; at 12 feet, 56% less; at 15 feet, 72% less. These are theoretical values from (8 ÷ height) squared and ignore wind and temperature. Note for presenters: the earlier version of this course showed 76% at 15 feet; the arithmetic gives 72%. Moral: mount within the maker\'s recommended height range, and choose higher-output heaters for tall ceilings rather than more of the same.');
+      'The inverse square law says intensity falls with the square of the distance from the source, for heat as for light. Take a heater whose recommended height is 8 feet. Raise it to 9 feet and about 21% less heat reaches the seat; at 10 feet, 36% less; at 12 feet, 56% less; at 15 feet, 72% less. These are theoretical values from (8 ÷ height) squared and ignore wind and temperature. Note for presenters: the earlier version of this course, and the manufacturer\'s commercial presentation ("Heat Loss Explained"), show 76% at 15 feet; the arithmetic gives 72%, so this deck shows 72%. The 21%, 36% and 56% figures agree. Moral: mount within the maker\'s recommended height range, and choose higher-output heaters for tall ceilings rather than more of the same.');
     T(s, 'Heat at the seat falls with the square of the distance from the heater.', { x: M, y: 1.95, w: 4.9, h: 1.0, fontSize: 20, color: HEX.INK, fontFace: 'Bodoni MT' });
     s.addText([{ text: 'Heat at seat', options: { bold: true, color: HEX.INK, breakLine: true } }, { text: '= (recommended height ÷ actual height)²', options: { color: HEX.BODY } }], { x: M, y: 3.05, w: 4.9, h: 0.7, fontSize: 15, fontFace: 'Arial', margin: 0, valign: 'top' });
     stat(s, '28%', 'A heater rated for 8 ft, mounted at 15 ft, delivers about 28% of its heat to the seat.', M, 4.05, 4.9, { size: 64, h: 1.05, lh: 0.8, ls: 14 });
@@ -347,7 +414,7 @@ const { pic, T, H1, card, bullets, HEX, W, M } = L;
     task: 'Name the mounting in each photo. Then say what the design gains from it.',
     steps: ['Choose from: recessed, surface (wall or ceiling), drop or pendant, freestanding.', 'Call out A to D as fast as you can.', 'For one photo, say why the designer chose it.'],
     img: WASH,
-    notes: 'Run it fast, as a call-out. Answers: A, recessed: flush in the ceiling, heat you feel but barely see, using a recess kit for low clearances, ideal for new builds and retrofits. B, surface mounted on the wall: simple, aims heat at a table, works where there is no ceiling. C, drop or pendant on poles from the ceiling: brings the heater down to the right height under a tall or sloping ceiling and can add light. D, freestanding: no structure or wiring needed, moves with the furniture. Debrief: the right mounting gives the highest and best use of the space and keeps the design intact.' });
+    notes: 'Run it fast, as a call-out. Answers: A, recessed: set into the ceiling, heat you feel but barely see, using a recess kit for low clearances, ideal for new builds and retrofits. B, surface mounted on the wall: simple, aims heat at a table, works where there is no ceiling. C, drop or pendant on poles from the ceiling: brings the heater down to the right height under a tall or sloping ceiling and can add light. D, freestanding: no structure or wiring needed, moves with the furniture. Debrief: the right mounting gives the highest and best use of the space and keeps the design intact.' });
   // four photographs, each with only its letter: the room calls out the mounting
   [['w-platinum-electric-black-taol-2020'], ['w-tungsten-electric-studio-city-4'], ['w-eclipse-electric-24twin-pole-residential-sce'], ['w-strx-230222-bromic-dc-3']].forEach(([id], i) => {
     const w = (FR.w - 0.15) / 2, h = (FR.h - 0.15) / 2, x = FR.x + (i % 2) * (w + 0.15), y = FR.y + Math.floor(i / 2) * (h + 0.15);
@@ -386,7 +453,7 @@ const { pic, T, H1, card, bullets, HEX, W, M } = L;
 
   {
     const s = L.content('Specify And Place', 'Clearances', 'Clearances Keep Heat Where You Want It',
-      'Mounting within the maker\'s clearances protects the building and ensures the heater delivers its coverage. The figures shown are typical for electric infrared heaters; always take the numbers from the manual for the heater you specify and check with the local authority having jurisdiction. Gas heaters need more: they cannot be recessed, need larger clearances to combustibles above, and need fresh air. A common rule in gas heater manuals: with a roof and more than two walls, at least 25% of the total wall area must be fully open, plus 30% of the rest. Electric heaters follow NFPA 70 (NEC); gas heaters ANSI Z223.1/NFPA 54. Installation by a licensed electrician or gas fitter.');
+      'Mounting within the maker\'s clearances protects the building and ensures the heater delivers its coverage. The figures shown are typical for electric infrared heaters; always take the numbers from the manual for the heater you specify and check with the local authority having jurisdiction. Then the checklist on the right, from the manufacturer\'s commercial presentation ("Codes, Safety, Compliance" and "Liability"): a heater listed by UL or CSA for the location and use; an IP rating that suits rain, hosing down and coastal air; clearances to combustibles confirmed with the authority having jurisdiction; heaters out of reach and on controls, because too hot is too risky; and fixed heaters in preference to mobile ones, because portable units get moved, knocked over, left in the wrong place and stored badly, and need cleaning and upkeep. Gas has its own rules: next slide. Electric heaters follow NFPA 70 (NEC); gas heaters ANSI Z223.1/NFPA 54. Installation by a licensed electrician or gas fitter.');
     // elevation, drawn like a manual: hatched ceiling, heaters on drop rods, flame dimension lines
     const dx = M, dy = 1.95, dw = 6.6, dh = 4.75;
     hatch(s, dx + 0.3, dy + 0.3, dw - 0.6, 0.2);
@@ -412,12 +479,32 @@ const { pic, T, H1, card, bullets, HEX, W, M } = L;
     const rx = 7.75;
     rule(s, rx, 1.95, W - M - rx, HEX.FLAME, 1.5);
     H1(s, 'Typical electric infrared figures. Take yours from the manual.', { x: rx, y: 2.1, w: W - M - rx, h: 0.9, fontSize: 19 });
-    rect(s, rx, 3.25, W - M - rx, 3.45, HEX.INK, { name: 'ink-panel' });
-    icon(s, 'gas', rx + 0.35, 3.5, 0.6, { dark: true });
-    H1(s, 'Gas Needs More', { x: rx + 1.15, y: 3.55, w: 3.5, h: 0.5, fontSize: 24, color: HEX.WHITE, valign: 'middle' });
-    ['Never recessed', 'Larger clearance to combustibles above', 'Fresh air: with a roof and more than two walls, at least 25% of the wall area fully open, plus 30% of the rest'].forEach((t, i) => {
-      const y = 4.35 + i * 0.6; rule(s, rx + 0.35, y, W - M - rx - 0.7, '5A5556', 0.5);
-      T(s, t, { x: rx + 0.35, y: y + 0.08, w: W - M - rx - 0.7, h: i === 2 ? 0.95 : 0.45, fontSize: 14, color: 'E6E2DE' });
+    rect(s, rx, 3.15, W - M - rx, 3.55, HEX.INK, { name: 'ink-panel' });
+    H1(s, 'Codes, Safety And Liability', { x: rx + 0.35, y: 3.3, w: W - M - rx - 0.7, h: 0.5, fontSize: 21, color: HEX.WHITE, valign: 'middle' });
+    ['Listed (UL or CSA) for the location and use', 'IP rating to suit rain, hosing and coastal air', 'The AHJ confirms clearances to combustibles', 'Out of reach and on controls: too hot is too risky', 'Fixed beats mobile: portables get moved, knocked and stored badly'].forEach((t, i) => {
+      const y = 3.95 + i * 0.52; rule(s, rx + 0.35, y, W - M - rx - 0.7, '5A5556', 0.5);
+      T(s, t, { x: rx + 0.35, y: y + 0.07, w: W - M - rx - 0.7, h: 0.45, fontSize: 12.5, color: 'E6E2DE' });
+    });
+  }
+
+  // gas needs open air; electric radiant can heat enclosed rooms (owner: the openness rule is a gas ventilation rule)
+  {
+    const s = L.content('Specify And Place', 'Open Air Or Enclosed', 'Gas Needs Open Air. Electric Can Heat Rooms.',
+      'A distinction that changes what you can draw. Gas heaters burn fuel on site, so they need fresh air. A common rule in gas heater manuals: in a space with a roof and more than two walls, at least 25% of the total wall area must be fully open, plus 30% of the rest. That rule is a gas ventilation rule; it does not apply to electric heaters. Gas heaters also cannot be recessed and need larger clearances to combustibles above. Electric radiant heaters produce no combustion products, so they can heat spaces that close up: sunrooms and glazed rooms, screened porches, garages, workshops and barns, provided the model you specify is listed for indoor use; confirm the listing model by model in the manual. Codes: electric heaters follow NFPA 70 (NEC); gas heaters follow ANSI Z223.1/NFPA 54. Always confirm with the authority having jurisdiction. Photographs from Bromic\'s photo library: a glazed rooftop room in winter, and a screened porch.');
+    const rx = M, rw = 5.5;
+    rule(s, rx, 1.95, rw, HEX.INK);
+    T(s, 'GAS', { x: rx, y: 2.08, w: rw, h: 0.28, fontSize: 10, bold: true, color: HEX.FLAME, charSpacing: 4 });
+    H1(s, 'Fresh air: with a roof and more than two walls, at least 25% of the wall area fully open, plus 30% of the rest.', { x: rx, y: 2.4, w: rw, h: 1.35, fontSize: 18 });
+    T(s, 'Never recessed. Larger clearance to combustibles above.', { x: rx, y: 3.8, w: rw, h: 0.4, fontSize: 13.5 });
+    rect(s, rx, 4.45, rw, 2.25, HEX.WASH, { name: 'action-box' });
+    T(s, 'ELECTRIC RADIANT', { x: rx + 0.3, y: 4.6, w: rw - 0.6, h: 0.28, fontSize: 10, bold: true, color: HEX.FLAME, charSpacing: 4 });
+    H1(s, 'No combustion, so it can heat rooms that close up: sunrooms, screened porches, garages, workshops and barns.', { x: rx + 0.3, y: 4.92, w: rw - 0.6, h: 1.1, fontSize: 17 });
+    T(s, 'Where the model is listed for indoor use: confirm per model.', { x: rx + 0.3, y: 6.08, w: rw - 0.6, h: 0.45, fontSize: 12.5, bold: true, color: HEX.INK });
+    const px = 6.55, pw = W - M - px;
+    [['w-tungsten-3', 'A glazed rooftop room in winter'], ['w-dsc05715-courtney-saib', 'A screened porch']].forEach(([img, t], i) => {
+      const y = 1.95 + i * 2.42;
+      pic(s, img, px, y, pw, 1.95);
+      T(s, t, { x: px, y: y + 1.98, w: pw, h: 0.3, fontSize: 10.5, color: HEX.STEEL });
     });
   }
 
@@ -505,21 +592,29 @@ const { pic, T, H1, card, bullets, HEX, W, M } = L;
     bleed(s, 'w-e57caf05-21e4-4f53-9114-170c5861aec4', 7.85);
   }
 
+  // specify early, shown by two real heat plans (commercial deck: "Utilizing Manufacturer Design Services" and "How to ensure function
+  // with aesthetics"), unbranded for the CE hour; no people's names
   {
     const s = L.content('Where Heating Is Going', 'Specify Early', 'Plan The Heat With The Building',
-      'Specifying heat early keeps the design intact: heaters sit where the ceiling, beams and lighting plan expect them, recess cavities and blocking are built in, and circuits or gas lines run before finishes go on. A retrofit means opening ceilings, surface conduit and compromises. Early heat also adds value: the space works from day one. Use manufacturer design services: most heater makers will lay out heater selection, placement and coverage from your plans or photos, which takes work off your plate and gives you and your client options.');
-    const r = [['Design integrity', 'Heaters sit where the ceiling and lighting plan expect them.'],
-      ['No costly retrofit', 'Cavities, blocking and circuits go in before the finishes.'],
-      ['Value from day one', 'The outdoor room works in every season.'],
-      ['Use design services', 'Ask the maker for a heat plan from your drawings.']];
-    // a framed photograph on the left this time; four reasons as numbered lines on the right
-    pic(s, 'w-residential-us-pavillion-du-lac-1', M, 1.95, 5.6, 4.75);
-    r.forEach(([h, b], i) => {
-      const y = 1.95 + i * 1.2, x = 6.75, w = W - M - x, last = i === 3;
-      if (last) rect(s, x, y, w, 1.05, HEX.WASH, { name: 'action-box' }); else rule(s, x, y, w, HEX.INK);
-      num(s, i + 1, x + (last ? 0.25 : 0), y + 0.1, { size: 26, h: 0.55, w: 0.8 });
-      H1(s, h, { x: x + 0.95, y: y + 0.12, w: w - 1.1, h: 0.42, fontSize: 20 });
-      T(s, b, { x: x + 0.95, y: y + 0.55, w: w - 1.1, h: 0.45, fontSize: 14 });
+      'Two real heat plans, from the manufacturer\'s commercial presentation. A: a restaurant bar under a round pergola. The heat map lays coverage around the ring beam so every lounge and table, inside and outside the ring, sits in overlapping heat, with the fire bowl in the centre for atmosphere. B: a screened porch in New Jersey with a vaulted timber ceiling and a fireplace. The homeowner\'s first layout put three heaters on the three walls; the heat plan showed that would be too much heat for the floor area, and two heaters covered both the seating and the dining area. Fewer heaters, no overheating, and the screens and the ceiling kept clear. The lesson in both: start with a heat map, choose the right mounting, match the heater finish to the design, balance output with placement, and specify early. Specifying early keeps the design intact: heaters sit where the ceiling, beams and lighting plan expect them, recess cavities and blocking are built in, and circuits or gas lines run before finishes go on. A retrofit means opening ceilings, surface conduit and compromises. Use manufacturer design services: most heater makers will lay out heater selection, placement and coverage from your plans or photos, which takes work off your plate and gives you and your client options. Source: Bromic commercial presentation (Outdoor Heating, Commercial Deck v.1); the porch quote there names the homeowner, which is left out here.');
+    const pw = 3.4, mw = 2.2, gap = 0.12, colW = pw + gap + mw;
+    [['w-bromic-centrico-photos-8', CD('054-224'), 'A', 'A round pergola bar', 'Coverage laid around the ring beam: every seat inside overlapping heat.'],
+      ['w-dsc05737-courtney-saib', CD('053-217'), 'B', 'A screened porch', 'Three heaters were planned. The heat plan showed two were enough.']].forEach(([ph, mp, k, h, b], i) => {
+      const x = M + i * (colW + 0.45);
+      pic(s, ph, x, 1.95, pw, 2.35);
+      pic(s, mp, x + pw + gap, 1.95, mw, 2.35, 'contain');
+      rule(s, x, 4.45, colW, HEX.INK);
+      H1(s, k, { x, y: 4.52, w: 0.5, h: 0.55, fontSize: 26, color: HEX.FLAME });
+      H1(s, h, { x: x + 0.5, y: 4.58, w: colW - 0.5, h: 0.45, fontSize: 18 });
+      T(s, b, { x: x + 0.5, y: 5.05, w: colW - 0.5, h: 0.6, fontSize: 13 });
+    });
+    const steps = ['Start with a heat map', 'Choose the mounting', 'Match the finish', 'Balance output and placement', 'Specify early'];
+    const sw = (W - 2 * M - 4 * 0.2) / 5;
+    steps.forEach((t, i) => {
+      const x = M + i * (sw + 0.2), last = i === 4;
+      rule(s, x, 5.85, sw, last ? HEX.FLAME : HEX.INK, last ? 1.5 : 0.75);
+      num(s, i + 1, x, 5.92, { size: 16, h: 0.35, w: 0.5 });
+      T(s, t, { x: x + 0.5, y: 5.97, w: sw - 0.5, h: 0.6, fontSize: 13, color: HEX.INK, bold: last });
     });
   }
 
@@ -601,8 +696,8 @@ const { pic, T, H1, card, bullets, HEX, W, M } = L;
 
   {
     const s = L.content('About Bromic', 'Design Service', 'Send Us Your Plan, We Send The Heat Map',
-      'Bromic\'s complimentary design service selects the heaters, places them and draws the coverage from your photos, plans or drawings, with Revit and CAD files for your set. For the terrace from the challenge, the same rule gives six Tungsten 6 kW heaters, which cover 160 square feet each, on Affinity Dimmer controls with a wall switch; or seven Platinum 4500 W, which cover 143 square feet each, for a slimmer look. Contact: bromic.com/design-your-space, 1-800-301-1293, Monday to Friday, 9 to 4 Pacific.');
-    H1(s, 'Heater selection, placement and coverage drawings from your photos, plans or drawings. Revit and CAD files for your set.', { x: M, y: 1.95, w: 6.4, h: 1.25, fontSize: 19 });
+      'Bromic\'s complimentary design service selects the heaters, places them and draws the coverage from your photos, plans or drawings, with Revit and CAD files for your set. For the terrace from the challenge, the same rule gives six Tungsten 6 kW heaters, which cover 160 square feet each, on Affinity Dimmer controls with a wall switch; or seven Platinum 4500 W, which cover 143 square feet each, for a slimmer look. Spec support, from the commercial presentation: Revit and CAD files, a three-part specification, a dedicated technical team and a local business development manager, with help on lead times, warranty and procurement, then installation support, commissioning and a local contact after handover. Contact: bromic.com/design-your-space, 1-800-301-1293, Monday to Friday, 9 to 4 Pacific.');
+    H1(s, 'Heat plans from your photos or drawings. Revit and CAD files, a three-part specification, and a technical team with a local contact.', { x: M, y: 1.95, w: 6.4, h: 1.3, fontSize: 18 });
     // the white papers' action box: wash ground, flame caps, the two answers in Didot
     rect(s, M, 3.4, 6.4, 2.35, HEX.WASH, { name: 'action-box' });
     T(s, 'THE CHALLENGE TERRACE, WITH BROMIC', { x: M + 0.35, y: 3.6, w: 5.8, h: 0.3, fontSize: 9.5, bold: true, color: HEX.FLAME, charSpacing: 4 });
