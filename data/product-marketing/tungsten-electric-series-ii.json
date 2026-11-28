@@ -140,7 +140,7 @@
   {
    "id": "recess",
    "name": "Recess ability",
-   "what": "Flush in ceilings and soffits, now including shallow cavities",
+   "what": "Recessed in ceilings and soffits, now including shallow cavities",
    "proposed": false
   },
   {
@@ -226,7 +226,7 @@
    },
    "recess": {
     "w": 3,
-    "claim": "Full 6 kW warmth, flush in a shallow ceiling and dual fan-ventilated."
+    "claim": "Full 6 kW warmth, recessed in a shallow ceiling and dual fan-ventilated."
    },
    "safety": {
     "w": 3,
@@ -376,7 +376,7 @@
    },
    "recess": {
     "w": 2,
-    "claim": "6 kW flush in a 7.5 in cavity, dual fan-ventilated, with no fire-rated box to build: full commercial heat in shallow canopies."
+    "claim": "6 kW recessed in a 7.5 in cavity, dual fan-ventilated, with no fire-rated box to build: full commercial heat in shallow canopies."
    },
    "safety": {
     "w": 3,
@@ -426,7 +426,7 @@
    },
    "recess": {
     "w": 3,
-    "claim": "Specify 6 kW flush in a 7.5 in cavity with a dual fan-ventilated low-clearance kit and no site-built fire-rated enclosure."
+    "claim": "Specify 6 kW recessed in a 7.5 in cavity with a dual fan-ventilated low-clearance kit and no site-built fire-rated enclosure."
    },
    "safety": {
     "w": 2,
@@ -476,7 +476,7 @@
    },
    "recess": {
     "w": 3,
-    "claim": "Flush, low-clearance recessing for the clean ceiling plane a considered outdoor room deserves."
+    "claim": "Low-clearance recessing for the clean ceiling plane a considered outdoor room deserves."
    },
    "safety": {
     "w": 1,
@@ -518,7 +518,7 @@
    "change": "new",
    "s1": "Standard recess kit only, which needs a deep ceiling cavity (Bromic guidance: at least 20 in, with two layers of 5/8 in fireproof insulation). No low-clearance option for Tungsten.",
    "s2": "Low-clearance recess kit: minimum cavity depth 7.5 in (190.5 mm), integrated cooling fans on an always-on supply under 1 A, recess box supplied with the kit, 94 in above the floor; Select kit in 304 stainless, Coastal kit in powder-coated 316 stainless, IPX5. Classic uses the existing recess kit. [[VERIFY: number of fans and any fire-rated lining — Product team]]",
-   "so_what": "Worry-free, vented 6 kW flush heat in shallow ceilings with no box to build: the only 6 kW recessed outdoor heater with a dual fan-ventilated, low-clearance recess kit and no site-built fire-rated box."
+   "so_what": "Worry-free, vented 6 kW recessed heat in shallow ceilings with no box to build: the only 6 kW recessed outdoor heater with a dual fan-ventilated, low-clearance recess kit and no site-built fire-rated box."
   },
   {
    "benefit": "heat",
@@ -610,7 +610,7 @@
     "users": {
      "RES": {
       "w": 3,
-      "claim": "Flush and dual fan-ventilated, so you can enjoy the whole evening without a cool-down."
+      "claim": "Recessed and dual fan-ventilated, so you can enjoy the whole evening without a cool-down."
      },
      "BLD": {
       "w": 3,
@@ -622,7 +622,7 @@
      },
      "COM": {
       "w": 2,
-      "claim": "6 kW, flush, dual fan-ventilated, with no fire-rated box to build and no cool-down advice."
+      "claim": "6 kW, recessed, dual fan-ventilated, with no fire-rated box to build and no cool-down advice."
      },
      "ARC": {
       "w": 3,
@@ -630,7 +630,7 @@
      },
      "DES": {
       "w": 3,
-      "claim": "A clean, flush ceiling, worry-free ventilation."
+      "claim": "A clean ceiling plane, worry-free ventilation."
      }
     }
    },
@@ -918,7 +918,7 @@
      },
      "DES": {
       "w": 1,
-      "claim": "Flush heat without the building work."
+      "claim": "Recessed heat without the building work."
      }
     }
    },
@@ -1284,7 +1284,7 @@
   {
    "id": "p2",
    "title": "Mounts Wherever The Evening Happens",
-   "line": "Flat ceiling, pitched ceiling, wall or extended wall bracket, angled up to 45° and re-angled later, or recessed flush in a low-clearance ceiling: one heater for every setting.",
+   "line": "Flat ceiling, pitched ceiling, wall or extended wall bracket, angled up to 45° and re-angled later, or recessed in a low-clearance ceiling: one heater for every setting.",
    "proof": [
     "Pitched-ceiling adaptor, 3/12 to 12/12",
     "Wall brackets and the cantilevered wall-mount adaptor",
@@ -1303,7 +1303,7 @@
   {
    "id": "p3",
    "title": "Worry-Free, Dual Fan-Ventilated 6 kW Recessing",
-   "line": "Tungsten Series II is the only 6 kW recessed outdoor heater with a dual fan-ventilated, low-clearance recess kit: it sits flush in a 7.5 in ceiling cavity in a recess box supplied with the kit, and the Bromic app switches it off remotely, on a schedule or on a timer.",
+   "line": "Tungsten Series II is the only 6 kW recessed outdoor heater with a dual fan-ventilated, low-clearance recess kit: it sits recessed in a 7.5 in ceiling cavity in a recess box supplied with the kit, and the Bromic app switches it off remotely, on a schedule or on a timer.",
    "proof": [
     "Minimum cavity depth 7.5 in (190.5 mm), Series II recess kit manual",
     "Integrated cooling fans (owner: two)",
@@ -1495,15 +1495,15 @@
    "id": "c1",
    "segment": "Homeowners",
    "name": "Where Did The Heater Go?",
-   "objective": "Awareness and consideration: show flush heat in a shallow patio ceiling",
+   "objective": "Awareness and consideration: show recessed heat in a shallow patio ceiling",
    "format": "Reel, 9:16, 15 s",
    "hook": "Dusk, a couple settles at the table; the camera tilts up to a clean ceiling, and the glow appears.",
    "headline": "Heat You Can Feel, Not See",
-   "primary_text": "Tungsten Series II sits flush in a shallow ceiling, so the warmth stays and the heater all but disappears.",
+   "primary_text": "Tungsten Series II sits recessed in a shallow ceiling, so the warmth stays and the heater all but disappears.",
    "cta": "Learn More",
-   "visual": "Golden-hour alfresco, timber soffit, a recessed Tungsten Select glowing; no visible fixings. Open on people, end on the flush heater. Bromic logo end card.",
+   "visual": "Golden-hour alfresco, timber soffit, a recessed Tungsten Select glowing; no visible fixings. Open on people, end on the recessed heater. Bromic logo end card.",
    "claims": [
-    "Flush in a 7.5 in ceiling cavity",
+    "Recessed in a 7.5 in ceiling cavity",
     "Dual fan-ventilated recess",
     "Up to 6 kW"
    ],
@@ -1845,7 +1845,7 @@
     "6 kW in a 7.5 in cavity",
     "Recess box supplied: nothing to build on site"
    ],
-   "brief": "A CAD-style animated cutaway (30–60 s, no voice-over needed): the ceiling cavity in section, the recess box and heater in place, the cooling fans drawing air in and out, with the airflow shown as animated arrows and temperature colour; end on the heater glowing flush in the finished ceiling. Built from the Product team's CAD files; one cut-down for Instagram Reels.",
+   "brief": "A CAD-style animated cutaway (30–60 s, no voice-over needed): the ceiling cavity in section, the recess box and heater in place, the cooling fans drawing air in and out, with the airflow shown as animated arrows and temperature colour; end on the heater glowing, recessed in the finished ceiling. Built from the Product team's CAD files; one cut-down for Instagram Reels.",
    "owner": "Product team with Marketing"
   },
   {
@@ -1875,7 +1875,7 @@
    "channel": "Email",
    "audience": "Homeowners",
    "claims": [
-    "Flush in shallow ceilings",
+    "Recessed in shallow ceilings",
     "14% slimmer, floating single post",
     "Up to 6 kW, dimmed from your phone"
    ],
@@ -1940,7 +1940,7 @@
     {
      "label": "Recess",
      "headline": "Recessed. Worry-Free.",
-     "body": "Flush in a shallow 7.5 in ceiling and dual fan-ventilated, so the warmth stays and the heater all but disappears.",
+     "body": "Recessed in a shallow 7.5 in ceiling and dual fan-ventilated, so the warmth stays and the heater all but disappears.",
      "image": "w-26-bromic-morningcoffee-0251-opt",
      "benefit": "recess"
     },
@@ -2020,7 +2020,7 @@
    "kpi": "Landing page views, thumb-stop rate",
    "board": "decks/storyboard-homeowners.jpg",
    "frames": [
-    "0–2 s: dusk on a covered patio, she pulls her wrap tighter, the heater flush in the ceiling and off. Super: The Evening Was Just Getting Good.",
+    "0–2 s: dusk on a covered patio, she pulls her wrap tighter, the heater recessed in the ceiling and off. Super: The Evening Was Just Getting Good.",
     "2–5 s: a tap on the phone, the heater starts to glow. Super: Turn The Warmth Up From Your Phone.",
     "5–9 s: the same table, relaxed and warm. Super: Heat You Can Feel, Not See.",
     "9–12 s: end card on the glowing heater. Super: Extend The Moment. CTA: Learn More."
@@ -2042,7 +2042,7 @@
    "frames": [
     "0–3 s: a tape measure in a shallow soffit opening. Super: 7.5 in.",
     "3–7 s: CAD-style cutaway, cool air in, warm air out, heat down. Super: Dual Fan-Ventilated.",
-    "7–11 s: a finished soffit, two heaters in a line, no box. Super: Up To 6 kW. Flush.",
+    "7–11 s: a finished soffit, two heaters in a line, no box. Super: Up To 6 kW. Recessed.",
     "11–15 s: the house at dusk, the terrace glowing. Super: Specify Tungsten Series II. CTA: Request The Spec Pack."
    ],
    "mandatory": [
@@ -2093,7 +2093,7 @@
    "id": "lc-recess-kit",
    "name": "Low-Clearance Recess Kit",
    "fits": "Tungsten Select and Coastal (marine-grade kit on Coastal)",
-   "what": "Recesses the heater flush into shallow ceilings and tight soffits that the standard recess kit could not reach; one kit for Select and Coastal, simple to quote and fit.",
+   "what": "Recesses the heater into shallow ceilings and tight soffits that the standard recess kit could not reach; one kit for Select and Coastal, simple to quote and fit.",
    "source": "d1"
   },
   {
@@ -2122,7 +2122,7 @@
  ],
  "field_summaries": {
   "recess": {
-   "explain": "Flush heat in shallow ceilings: 6 kW in a 7.5 in cavity, dual fan-ventilated, with the recess box supplied.",
+   "explain": "Recessed heat in shallow ceilings: 6 kW in a 7.5 in cavity, dual fan-ventilated, with the recess box supplied.",
    "vs_s1": "Series I recessing needed a deep cavity (Bromic guidance about 20 in) and a site-built box.",
    "change": "new",
    "vs_competitor": "No low-clearance kit and no fans shown; \"a 15 minute cool down period is recommended\" after 4 hours of continuous use.",
@@ -2358,7 +2358,7 @@
    "audience": "Registered architects",
    "send": "Launch week, Tuesday",
    "goal": "Get Series II into specifications",
-   "subject": "Specify 6 kW Of Flush Heat In A 7.5 In Ceiling",
+   "subject": "Specify 6 kW Of Recessed Heat In A 7.5 In Ceiling",
    "preview": "Tungsten Series II: low-clearance recessing, three finishes, one specification family.",
    "intro": "Give your outdoor rooms heat that disappears into the ceiling.",
    "points": [
@@ -2514,7 +2514,7 @@
    "points": [
     {
      "lead": "Recess ability",
-     "rest": "Tungsten Series II: Flush heat in shallow ceilings: 6 kW in a 7.5 in cavity, dual fan-ventilated, with the recess box supplied. Infratech: No low-clearance kit and no fans shown; \"a 15 minute cool down period is recommended\" after 4 hours of continuous use."
+     "rest": "Tungsten Series II: Recessed heat in shallow ceilings: 6 kW in a 7.5 in cavity, dual fan-ventilated, with the recess box supplied. Infratech: No low-clearance kit and no fans shown; \"a 15 minute cool down period is recommended\" after 4 hours of continuous use."
     },
     {
      "lead": "Design aesthetics",
@@ -2579,7 +2579,7 @@
   },
   {
    "audience": "Architects and specifiers",
-   "title": "Specify Flush Heat In Shallow Ceilings",
+   "title": "Specify Recessed Heat In Shallow Ceilings",
    "intro": "One specification family for every outdoor room, with heat that disappears into the ceiling.",
    "points": [
     {
@@ -2620,7 +2620,7 @@
     },
     {
      "lead": "Recessed, worry-free",
-     "rest": "Flush in a shallow ceiling and dual fan-ventilated.",
+     "rest": "Recessed in a shallow ceiling and dual fan-ventilated.",
      "icon": "LuPanelTopDashed"
     },
     {
@@ -2723,7 +2723,7 @@
     },
     {
      "lead": "Clean ceilings",
-     "rest": "Flush, dual fan-ventilated recessing in shallow soffits.",
+     "rest": "Dual fan-ventilated recessing in shallow soffits.",
      "icon": "LuPanelTopDashed"
     }
    ],
