@@ -19,7 +19,7 @@ owner_review: Marketing
 status: draft
 gated: false
 related: [RES-IN-01, RES-PP-01, RES-CO-KB1, ARC-CO-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -56,6 +56,13 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s6
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II Select 2/3/4/6 kW and Coastal 4/6 kW: 65/100/130/160 ft² (owner, 28 Nov 2026); dual fan-ventilated low-clearance recess kit, 7.5 in cavity; never flush for Tungsten"
+    verified: true
 ---
 
 Each fuel shines in its own setting. Built-in electric infrared suits covered patios, pergolas and outdoor kitchens, mounting on the wall or ceiling with no gas line or venting and warming the moment you switch it on. Freestanding gas suits larger, open spaces with nothing to mount to. One Tungsten Smart-Heat® Freestanding Gas heater covers approx. 215 ft² against approx. 65–143 ft² for one Platinum Smart-Heat® Electric,[^s2] yet guests block the radiant heat of a freestanding unit, so each serves no more than four seats, which usually sets the count for a seated space. The right choice rests on your structure, the utilities you have and how you plan to enjoy the space.
@@ -80,10 +87,10 @@ Warm-up and wind: Bromic Planning Guide v1.2[^s1]. Coverage, temperature rise, d
 
 | Factor | Built-in electric (Platinum, Tungsten Electric) | Freestanding gas (Tungsten Smart-Heat Freestanding Gas) |
 |---|---|---|
-| Coverage per heater | Approx. 65–143 ft² (Platinum); approx. 64–144 ft² (Tungsten Electric Coastal and Select)[^s2] | Approx. 215 ft²[^s2] |
+| Coverage per heater | Approx. 65–143 ft² (Platinum); approx. 65, 100, 130 or 160 ft² at 2, 3, 4 or 6 kW (Tungsten Electric Series II)[^s6] | Approx. 215 ft²[^s2] |
 | Output | 2300 W, 3400 W or 4500 W (Platinum)[^s2] | 38,000 BTU[^s2] |
 | Fuel and supply | A dedicated circuit, installed by a licensed electrician to ANSI/NFPA 70[^s1] | Natural gas or propane; gas work to ANSI Z223.1/NFPA 54[^s1] |
-| Mounting | Wall, ceiling or recessed flush[^s2] | Moves on wheels; tilting head aims the heat[^s2] |
+| Mounting | Wall, ceiling or recessed (Platinum flush; Tungsten with the low-clearance kit)[^s2][^s6] | Moves on wheels; tilting head aims the heat[^s2] |
 | Venting and enclosure | No combustion, so no exhaust | Burns fuel: needs open air; enclosing a gas-heated space raises carbon monoxide risk[^s4] |
 | Clearances | Wall mounts at least 72", ceiling at least 96", varying with output (Bromic guidance; manual governs)[^s1] | Clearance to combustibles per the installation manual [[VERIFY: Tungsten Freestanding Gas clearances — Product team]] |
 | Ambience | Discreet; Eclipse adds dimmable rim lighting[^s2] | A visible glow and a freestanding presence |
@@ -93,7 +100,7 @@ Warm-up and wind: Bromic Planning Guide v1.2[^s1]. Coverage, temperature rise, d
 ## Where Electric Comes Into Its Own
 
 - **Your space has a roof, soffit or pergola.** Electric heaters mount to it or recess into it, leaving the floor completely clear.
-- **You want the heat to feel built in.** Recess kits flush-mount Platinum and Tungsten Electric heaters into a ceiling cavity.[^s1]
+- **You want the heat to feel built in.** Recess kits set Platinum flush in a ceiling cavity,[^s1] and Tungsten Select and Coastal recess with a dual fan-ventilated low-clearance kit in a 7.5 in cavity.[^s6]
 - **Your space is partly enclosed.** With no combustion there is no exhaust to manage, which is why WorkSafeBC, a Canadian workplace-safety regulator, points to electric heaters as the way to lower carbon monoxide risk in enclosed patios.[^s4] Electric carries no openness rule, so it can warm a sunroom, garage or workshop too, within the manual's clearances and the electrical code.[^s1] [[VERIFY: indoor listing for each electric model – Product team]] Gas is for outdoor areas only, as its manual defines them: under a roof with no more than two walls, or, with more walls, at least 25% of the total wall area fully open plus 30% of the rest.[^s5]
 - **You would like zones and schedules.** Affinity Smart-Heat® Controls run built-in heaters through the Bromic Smart-Heat app, with zones, schedules and timers, and work with Amazon Alexa and Google Assistant. App and Wi-Fi features need compatible Affinity controls, sold separately.[^s2]
 

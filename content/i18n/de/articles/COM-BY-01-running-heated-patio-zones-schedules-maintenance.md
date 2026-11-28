@@ -18,7 +18,7 @@ owner_review: Vertrieb Gastronomie
 status: draft
 gated: false
 related: [COM-PP-01, COM-CO-01, COM-AW-01, COM-IN-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 lang: de
 translation_of: COM-BY-01
 translation_status: machine-draft
@@ -45,6 +45,20 @@ sources:
     url: https://codes.iccsafe.org/content/IFC2021P2
     supports: "Portable gas heaters kept 5 ft from buildings, combustible overhangs and exits; used per listing and manufacturer's instructions"
     verified: false
+  - id: s4
+    publisher: Bromic Heating
+    title: "Heated Seats, Paid Back: operator training deck D2 (zones, BMS, care), Nov 2026"
+    year: 2026
+    url: decks/training/d2-heated-seats-paid-back.js
+    supports: "Affinity expansion board: Ethernet and 0–10 V for a BMS, built into the 5-channel controller and added to the 1- and 2-channel; in BMS mode the app is disabled. Care by the coast: wipe off salt spray, clean fortnightly, yearly check by a qualified technician (Bromic manuals)"
+    verified: true
+  - id: s5
+    publisher: Bromic Heating
+    title: "How to Use the New Bromic Heating App (blog, updated 23 Jan 2026)"
+    year: 2026
+    url: https://www.bromic.com/blog/how-to-use-the-new-bromic-heating-app/
+    supports: "Bromic app: Affinity controllers only; on/off per heater, 0–100% dimming, a timer per heater, zones, scenes on a 7-day schedule that set on and off times (owner, 28 Nov 2026); Admin/User roles; Bluetooth set-up within 30 ft, then Wi-Fi or Ethernet for remote control; timer durations not stated"
+    verified: true
 ---
 
 Die Pflege gewerblich genutzter Terrassenheizstrahler braucht eine kurze Routine und die Herstelleranleitung: Front und Schutzgitter sauber halten, Halterungen, Kabel und Gasanschlüsse nach Plan prüfen und alles, was über die Reinigung hinausgeht, einem Elektrofachbetrieb oder Gasinstallateur überlassen. Den größeren Gewinn bringt der gute Betrieb – mit Zonen, die zu Ihren Bereichen passen, Zeitplänen, die dem Reservierungsbuch folgen, und einer Routine, die jede Schicht teilt –, damit jeder Tisch dieselbe Wärme genießt und kein Heizstrahler nach Feierabend weiterglüht.
@@ -65,7 +79,7 @@ Legen Sie Ihre Zonen danach an, wie die Fläche bedient wird, und lassen Sie die
 | Lounge oder Wartebereich | Lounge-Möbel, Empfang | Kurze Verweildauer, geringere Leistung |
 | Veranstaltung oder privat | Bereich für geschlossene Gesellschaften | Läuft nach eigenem Zeitplan |
 
-Jede Zone hat ihr eigenes Steuergerät. Für Platinum und Tungsten Electric, Coastal und Select eingeschlossen, ist das ein Affinity Smart-Heat® On/Off- oder Dimmer-Steuergerät mit Wandschalter, für Eclipse das Eclipse-Steuergerät. Die Bromic Smart-Heat App ergänzt Zonen, Zeitpläne und Timer. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat® Controls voraus, die separat erhältlich sind.[^s1] Betriebe mit Gebäudeleittechnik können Control4, Crestron oder Lutron einbinden; die Kompatibilität ist unterschiedlich und kann zusätzliche Hardware erfordern.[^s1]
+Jede Zone hat ihr eigenes Steuergerät. Für Platinum und Tungsten Electric, Coastal und Select eingeschlossen, ist das ein Affinity Smart-Heat® On/Off- oder Dimmer-Steuergerät mit Wandschalter, für Eclipse das Eclipse-Steuergerät. Die Bromic Smart-Heat App ergänzt Zonen, Zeitpläne und Timer. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat® Controls voraus, die separat erhältlich sind.[^s1] Betriebe mit Gebäudeleittechnik binden die Heizung über die Affinity-Erweiterungsplatine mit Ethernet und 0–10 V ein; sie ist im 5-Kanal-Steuergerät eingebaut und wird beim 1- und 2-Kanal-Gerät ergänzt, und im GLT-Modus steuert das Gebäude die Wärme, die App ist dann aus.[^s4] Auch Control4, Crestron oder Lutron lassen sich einbinden; die Kompatibilität ist unterschiedlich und kann zusätzliche Hardware erfordern.[^s1]
 
 ## Wärme im Takt Ihrer Gäste planen
 
@@ -74,7 +88,8 @@ Lassen Sie die Wärme mit den Reservierungen des Abends steigen und sinken.
 - **Vor dem Öffnen:** die mittelwelligen Elektro-Heizstrahler von Bromic sind in etwa 30 Sekunden warm,[^s2] schalten Sie Zonen also ein, wenn die ersten Tische besetzt werden, statt eine Stunde vorher.
 - **Im Service:** Betreiben Sie den Hauptbereich nach dem Reservierungsverlauf und schalten Sie Randzonen ein, sobald dort Gäste sitzen.
 - **An milderen Abenden:** Dimmen Sie oder nutzen Sie die Stufen 33/66/100 % des Eclipse, um die Leistung sanfter zu halten.[^s1]
-- **Nach dem letzten Tisch:** Timer schalten jede Zone eine festgelegte Zeit nach ihrem letzten Gast ab.
+- **Nach dem letzten Tisch:** Ein Timer je Heizstrahler schaltet ihn eine festgelegte Zeit nach dem letzten Gast ab.[^s5]
+- **Über die Woche:** Szenen nach einem Wochenplan legen die Ein- und Ausschaltzeiten je Service fest, sodass der Sonntagsbrunch früh warm ist und der Montag dunkel bleibt.[^s5]
 - **Zum Schluss:** Ein fester Zeitplan schaltet zum Feierabend alles ab, damit am Ende eines langen Abends nichts vom Gedächtnis abhängt.
 
 ## Eine Schichtroutine, der jeder folgen kann
@@ -108,7 +123,8 @@ Dies sind allgemeine Hinweise, und die Montage- und Bedienungsanleitung Ihres Mo
 | Kabel, Wandschalter und Steuergeräte auf Schäden prüfen | Betriebsleitung | Monatlich |
 | Gas: Schläuche, Druckregler und Anschlüsse prüfen | Eingetragener Gasinstallateur | Gemäß Anleitung und zu Saisonbeginn |
 | Elektro: Stromkreise und Anschlüsse prüfen | Elektrofachbetrieb | Gemäß Anleitung und zu Saisonbeginn |
-| Standorte an der Küste: Salz von Edelstahlflächen abspülen | Personal | Gemäß Anleitung |
+| Standorte an der Küste: Salzablagerungen abwischen und Edelstahlflächen reinigen | Personal | Alle zwei Wochen an der Küste[^s4] |
+| Standorte an der Küste: Prüfung durch eine Fachkraft | Fachkraft | Jährlich[^s4] |
 | Nebensaison: mobile Geräte abdecken oder einlagern | Personal | Saisonende |
 
 Lassen Sie einen Heizstrahler vor dem Reinigen immer abkühlen, halten Sie Wasser vom Heizelement fern und lassen Sie versiegelte Geräte geschlossen. Alles über die Oberflächenreinigung hinaus gehört in die Hände eines Fachbetriebs.
@@ -158,10 +174,12 @@ Meist eine je Servicebereich – Bar, Restaurant, Rand, Lounge –, damit die W�
 
 ### Lassen sich die Heizstrahler in unsere Gebäudetechnik einbinden?
 
-Affinity-Steuergeräte arbeiten unter anderem mit Control4, Crestron und Lutron; die Kompatibilität ist unterschiedlich und kann zusätzliche Hardware für die Einbindung erfordern.
+Ja. Die Affinity-Erweiterungsplatine ergänzt Ethernet und 0–10 V für die Gebäudeleittechnik, und im GLT-Modus steuert das Gebäude die Wärme.[^s4] Affinity-Steuergeräte arbeiten außerdem unter anderem mit Control4, Crestron und Lutron; die Kompatibilität ist unterschiedlich und kann zusätzliche Hardware für die Einbindung erfordern.
 
 Bringen Sie dieselbe Leichtigkeit an jeden Standort – holen Sie sich das Betriebshandbuch.
 
 [^s1]: Bromic Heating, Lookbook 2026.
 [^s2]: Bromic Heating, Planning Guide US v1.2, 2021.
 [^s3]: International Code Council, 2021 International Fire Code, §605.5 (US-Vorschrift).
+[^s4]: Bromic Heating, Schulung für Betreiber D2 (Zonen, GLT, Pflege), Nov. 2026.
+[^s5]: Bromic Heating, How to Use the New Bromic Heating App, 2026.

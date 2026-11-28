@@ -18,7 +18,7 @@ owner_review: Spezifikation und Compliance
 status: draft
 gated: false
 related: [ARC-IN-01, BLD-IN-01, ARC-IN-KB1, ARC-BY-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -48,6 +48,20 @@ sources:
     url: https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70
     supports: "Primary code text for Articles 422 and 424"
     verified: false
+  - id: s5
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II: IPX5; Select black, white or graphite; low-clearance recess kit 7.5 in cavity, dual fan-ventilated, recess box supplied; recessed at least 94 in floor to face; warranty Select and Coastal 3 years heater, 7 years elements, Classic 2 years (owner, 27 Nov 2026)"
+    verified: true
+  - id: s6
+    publisher: Bromic Heating
+    title: "Heat The Pergola · Bromic Planning Guide 2027 (draft white paper; Series II and Platinum low-clearance recess kit manuals; owner height guidance, 27 Nov 2026)"
+    year: 2026
+    url: reports/white-papers/pergola-2027/Bromic-Heat-The-Pergola-Planning-Guide-2027.pdf
+    supports: "Platinum low-clearance recess kit: 7.1 in cavity"
+    verified: true
 lang: de
 translation_of: ARC-BY-01
 translation_status: machine-draft
@@ -61,14 +75,14 @@ Vollständige Freigabeunterlagen für Heizstrahler im Freien führen Produktdate
 
 | Unterlage | Was Sie prüfen | Abstimmung mit |
 |---|---|---|
-| Produktdatenblatt je Modell | Leistung, Spannung, Stromaufnahme, Oberfläche und Variante entsprechen der Ausschreibung | Position im Leistungsverzeichnis |
+| Produktdatenblatt je Modell | Leistung, Spannung, Stromaufnahme, Oberfläche, Variante und Schutzart entsprechen der Ausschreibung (Tungsten Series II: IPX5; Schwarz, Weiß oder Graphit)[^s5] | Position im Leistungsverzeichnis |
 | Installationsanleitung (aktuelle Ausgabe) | Montagehöhen, Abstände, Einbauanforderungen | Ausführendes Unternehmen, Bauamt |
 | Plan der beheizten Flächen | Positionen der Heizstrahler im Deckenspiegel und Grundriss; Montagehöhen im Schnitt | Entwurfsabsicht, Lichtplanung |
 | Elektrische Aufstellung | Last je Heizstrahler, Stromkreis, Schutzorgan, Leitung, Trennvorrichtung | Elektroplaner (TGA) |
-| Einbaurahmen oder Montagezubehör | Ausschnitt, Hohlraumtiefe, Unterkonstruktion, Auswechslung, Abschlussrahmen | Tragwerk, Trockenbau |
+| Einbaurahmen oder Montagezubehör | Ausschnitt, Hohlraumtiefe (Tungsten Select und Coastal 190 mm; Platinum 180 mm)[^s5][^s6], Unterkonstruktion, Auswechslung, Abschlussrahmen | Tragwerk, Trockenbau |
 | Steuerungsschema | Typ und Ort des Steuergeräts, Kleinspannungs- oder Netzspannungsleitungen, Netzwerk | Elektrofachbetrieb, Systemintegrator für Gebäudeautomation |
 | Prüfzeichen | In den USA ein Intertek-, UL- oder CSA-Zeichen an jedem Gerät[^s1]; [[VERIFY: welche Kennzeichnung für Deutschland nachzuweisen ist — Partner Deutschland]] | Bauamt |
-| Garantie sowie Betriebs- und Wartungsunterlagen | Bedingungen, Reinigung, Einrichtung der App | Bauherr |
+| Garantie sowie Betriebs- und Wartungsunterlagen | Bedingungen (Tungsten Select und Coastal: 3 Jahre auf das Gerät, 7 Jahre auf die Heizelemente; Classic: 2 Jahre)[^s5], Reinigung, Einrichtung der App | Bauherr |
 
 [[VERIFY: elektrische Daten je Modell (Stromaufnahme bei 230 V), Maße der Einbaurahmen und Abstandstabellen als Anlage zu den Freigabeunterlagen — Produktteam]]
 
@@ -86,15 +100,15 @@ Einige Punkte lösen erfahrungsgemäß Rückfragen aus, wenn sie offen bleiben:
 
 ## Die Unterkonstruktion für einen nahtlos eingelassenen Heizstrahler
 
-Mit Einbaurahmen werden Platinum und Tungsten Electric Heizstrahler bündig in Dach- oder Deckenhohlräume eingesetzt[^s1], und das Ergebnis ist nur so sauber wie die Unterkonstruktion dahinter. Die Öffnung, ihre Auswechslungen und die Hohlraumtiefe gehören in die Pläne der Unterkonstruktion, damit der Monteur sie vorbereitet vorfindet, statt sie auf der Baustelle zu ermitteln. Bei hohen Decken bringen Abhängestangen die Heizstrahler näher an die Menschen darunter; detaillieren Sie die Befestigung am Tragwerk darüber[^s1].
+Mit Einbaurahmen sitzt Platinum bündig in der Decke, und Tungsten Electric wird in Dach- oder Deckenhohlräume eingelassen[^s1]. Das Ergebnis ist nur so sauber wie die Unterkonstruktion dahinter. Die Öffnung, ihre Auswechslungen und die Hohlraumtiefe gehören in die Pläne der Unterkonstruktion, damit der Monteur sie vorbereitet vorfindet, statt sie auf der Baustelle zu ermitteln. Bei hohen Decken bringen Abhängestangen die Heizstrahler näher an die Menschen darunter; detaillieren Sie die Befestigung am Tragwerk darüber[^s1].
 
-Prüfen Sie bei der Freigabe, ob die Ausschnittmaße zum Einbaurahmen passen, ob Hohlraumtiefe und eine eventuell nötige Belüftung oder ein Abstand im Einbauraum der Anleitung entsprechen, ob die Deckenoberfläche sauber an den Rahmen anschließt und ob das Tragwerk das Gewicht des Heizstrahlers trägt. Die Kollektionen Tungsten Select und Coastal sind für den Einbau mit geringer Einbautiefe ausgelegt; bestätigen Sie daher ihre Maße, bevor Sie detaillieren[^s2].
+Prüfen Sie bei der Freigabe, ob die Ausschnittmaße zum Einbaurahmen passen, ob Hohlraumtiefe und eine eventuell nötige Belüftung oder ein Abstand im Einbauraum der Anleitung entsprechen, ob die Deckenoberfläche sauber an den Rahmen anschließt und ob das Tragwerk das Gewicht des Heizstrahlers trägt. Tungsten Select und Coastal werden mit dem doppelt lüftergekühlten Einbausatz für geringe Einbautiefe in einen Hohlraum von 190 mm eingelassen, der Einbaukasten wird mitgeliefert, sodass kein bauseitiger Kasten zu detaillieren ist; der Platinum-Einbausatz für geringe Einbautiefe braucht 180 mm[^s5][^s6]. Bestätigen Sie die Rohbauöffnung je Modell in der Anleitung des Einbausatzes, bevor Sie detaillieren.
 
 ![Schwarzer Deckenheizstrahler, der eine Lounge im Kerzenlicht wärmt](img:l-007-035)
 
 ## Abstände, die jede Installation richtig machen
 
-Bromics Hinweise setzen Mindestmontagehöhen von 1,83 m über dem Boden für die Wandmontage und 2,44 m für die Deckenmontage, je nach Leistung abweichend[^s1]. Abstände zu brennbaren Materialien, zu Wänden und zur Decke stammen aus der Installationsanleitung des jeweiligen Modells und sollten immer dieser Anleitung entnommen werden, nie einer Ausschreibungsvorlage oder einem anderen Produkt. Tragen Sie den Abstandsbereich im Deckenspiegel und in Schnitten durch Pergolen, Markisen, Schirme und Bepflanzung ein.
+Bromics Hinweise setzen Mindestmontagehöhen von 1,83 m über dem Boden für die Wandmontage und 2,44 m für die Deckenmontage, je nach Leistung abweichend[^s1]. Ein eingelassener Tungsten Series II sitzt mindestens 2,40 m über dem Boden, gemessen bis zur Gerätefront[^s5]. Abstände zu brennbaren Materialien, zu Wänden und zur Decke stammen aus der Installationsanleitung des jeweiligen Modells und sollten immer dieser Anleitung entnommen werden, nie einer Ausschreibungsvorlage oder einem anderen Produkt. Tragen Sie den Abstandsbereich im Deckenspiegel und in Schnitten durch Pergolen, Markisen, Schirme und Bepflanzung ein.
 
 ## Die Steuerung abstimmen
 

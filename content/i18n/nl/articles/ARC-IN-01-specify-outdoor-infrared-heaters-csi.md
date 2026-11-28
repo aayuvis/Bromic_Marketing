@@ -18,7 +18,7 @@ owner_review: specificatie en compliance
 status: draft
 gated: false
 related: [ARC-BY-01, ARC-CO-01, ARC-IN-KB1, BLD-IN-01]
-updated: 2026-11-16
+updated: 2026-11-28
 lang: nl
 translation_of: ARC-IN-01
 translation_status: machine-draft
@@ -73,10 +73,17 @@ sources:
     url: https://www.ecmweb.com/code-basics/article-424-fixed-electric-space-heating
     supports: "NEC 424 covers fixed electric space-heating equipment; branch-circuit conductors sized not smaller than 125% of load (424.4(B) in the 2020 NEC; 424.3(B) in earlier editions)"
     verified: true
+  - id: s8
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II tiers: Classic 2/3/4/6 kW, Jan 2027, 2-year warranty; Select 2/3/4/6 kW at 208/240/277 V (2 kW 240 V only), black, white, graphite (4 and 6 kW); Coastal 4/6 kW at 208/240 V; 65/100/130/160 ft² (owner, 28 Nov 2026); IPX5; tilt up to 45° on every model (owner, 28 Nov 2026); pitched-ceiling adaptor 3/12–12/12; low-clearance recess kit 7.5 in cavity; Select and Coastal 3 years heater, 7 years elements (owner, 27 Nov 2026)"
+    verified: true
 ---
 In het Noord-Amerikaanse MasterFormat-systeem worden elektrische infrarood buitenverwarmers voorgeschreven in sectie 23 83 33, Electric Radiant Heaters, onder 23 83 00 Radiant Heating Units[^s1][^s2]. Werkt u met een Nederlands bestek, dan geldt dezelfde opbouw: verwarmer, montage, bediening en elektrotechnische afstemming als aparte, controleerbare eisen. [[VERIFY: overeenkomstige opbouw van een Nederlands bestek (bijv. STABU-hoofdstuk) voor vaste elektrische stralingsverwarmers — Bromic Benelux distributor]] Schrijf het als een driedelige sectie, waarin deel 1 referenties, in te dienen stukken en garantie vastlegt, deel 2 een referentieproduct noemt met vermogen, spanning, afwerking, montagetoebehoren en bediening, en deel 3 installatie, vrije afstanden, elektrotechnische afstemming en inbedrijfstelling van de bediening vastlegt. Als de bediening en het inbouwdetail als prestatie-eisen zijn geschreven, is de kans veel groter dat de verwarmer waaromheen u ontwierp ook de verwarmer is die wordt geplaatst.
 
-![Verwarmer vlak verzonken in een strak wit plafond](img:l-005-022)
+![Tungsten Coastal, met de inbouwset voor geringe inbouwdiepte ingebouwd in een strak wit plafond](img:l-005-022)
 
 ## De juiste MasterFormat-sectie vinden
 
@@ -98,14 +105,15 @@ De sectienummers en titels komen uit MasterFormat-overzichten in de Blue Book en
 - **Referenties.** Voor de elektrische installatie geldt in Nederland NEN 1010 (in de VS NFPA 70, de National Electrical Code), en het product moet een erkend keurmerk dragen (Bromic noemt Intertek, UL of CSA)[^s5]. [[VERIFY: volgens welke norm(en) elk elektrisch Bromic-model is gekeurd — productteam]] [[VERIFY: CE-markering en Europese conformiteit per model — Bromic Benelux distributor]]
 - **In te dienen stukken.** Productgegevens, aansluitschema's, details van inbouwset en montage, vrije afstanden uit de installatiehandleiding, het schema van de bediening en een indeling met het verwarmd oppervlak.
 - **Kwaliteitsborging.** Een installateur die bekwaam is in de producten van de fabrikant, en een gekwalificeerde elektrotechnisch installateur voor de aansluitingen.
-- **Garantie.** Vermeld de standaardgarantie van de fabrikant. [[VERIFY: garantietermijn per product — productteam]]
+- **Garantie.** Vermeld de standaardgarantie van de fabrikant: Tungsten Select en Coastal 3 jaar op het toestel en 7 jaar op de elementen; Tungsten Classic 2 jaar (Amerikaanse gegevens)[^s8]. [[VERIFY: garantietermijn voor Platinum en Eclipse, en de garantie in de Benelux — productteam]]
 
 ## Deel 2, Producten
 
 Noem een referentieproduct en de eigenschappen waaraan een alternatief moet voldoen. Algemene tekst zoals "infrarood buitenverwarmer, 3 kW" is precies het soort tekst dat bij de aanbesteding vaak wordt wegbezuinigd.
 
 - Fabrikant en model, vermogen en voedingsspanning (in Nederland 230 V, 50 Hz; de Amerikaanse utiliteitsuitvoeringen die Bromic noemt zijn 208 V, 240 V en 277 V)[^s5]. [[VERIFY: spanning per model en stroom bij elke spanning — productteam]]
-- Afwerking en uitvoering, bijvoorbeeld Platinum zwart of wit, Classic of Marine[^s4].
+- Afwerking en uitvoering, bijvoorbeeld Platinum zwart of wit, Classic of Marine[^s4], of Tungsten Select in zwart, wit of grafiet (grafiet bij 4 en 6 kW)[^s8].
+- Voor Tungsten Series II: IPX5; de montage op één paal waar gewenst; de kanteling (elk model tot 45°, beugel met standen op 15°, 30° en 45°); en bij een schuin plafond de adapter voor dakhellingen van 14° tot 45°[^s8].
 - Montage – inbouwset, plafond, wand of pendelstang – als toebehoren met een eigen bestekspost[^s5].
 - Bediening, geschreven als verplicht onderdeel: een Affinity Smart-Heat® On/Off-, Dimmer- of Eclipse-regelaar, een handbediende wandschakelaar en de Bromic Smart-Heat app voor zones, tijdschema's en timers. Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht[^s4].
 - Integratie, waar nodig. De verwarmers zijn compatibel met Control4, Crestron en Lutron, al verschilt de compatibiliteit per systeem en kan extra integratiehardware of configuratie nodig zijn[^s4]. Leg in het bestek vast wie verantwoordelijk is voor de integratie.
@@ -115,12 +123,13 @@ Noem een referentieproduct en de eigenschappen waaraan een alternatief moet vold
 | Product | Vermogen | Verwarmd oppervlak (ca.) | Montage | Status |
 |---|---|---|---|---|
 | Platinum Smart-Heat Electric | 2300 W, 3400 W, 4500 W | 6–13 m² | Verzonken, plafond, wand | Leverbaar |
-| Tungsten Smart-Heat Electric, Select | [[VERIFY: vermogens — productteam]] | 6–13 m² | Verzonken met weinig inbouwdiepte, plafond, wand, enkele paal | Leverbaar (gelanceerd in oktober 2026) |
-| Tungsten Smart-Heat Electric, Coastal (rvs 316) | [[VERIFY: vermogens — productteam]] | 6–13 m² | Zeewaterbestendig, verzonken met weinig inbouwdiepte, plafond, wand, enkele paal | Leverbaar (gelanceerd in oktober 2026) |
+| Tungsten Smart-Heat Electric, Select | 2, 3, 4, 6 kW (Amerikaanse spanningen 208, 240 of 277 V; 2 kW alleen 240 V) | ca. 6 / 9 / 12 / 15 m² | Ingebouwd met weinig inbouwdiepte (inbouwset met dubbele ventilatoren, holte 190 mm), plafond, wand, enkele paal | Leverbaar (gelanceerd in oktober 2026) |
+| Tungsten Smart-Heat Electric, Coastal (rvs 316) | 4, 6 kW (Amerikaanse spanningen 208 of 240 V) | ca. 12 / 15 m² | Zeewaterbestendig, ingebouwd met weinig inbouwdiepte, plafond, wand, enkele paal | Leverbaar (gelanceerd in oktober 2026) |
+| Tungsten Smart-Heat Electric, Classic | 2, 3, 4, 6 kW | ca. 6 / 9 / 12 / 15 m² | Plafond, wand, standaard Tungsten-inbouwset | Vanaf januari 2027 |
 | Eclipse Smart-Heat Electric | 33 / 66 / 100% vermogen | 11 m² | Enkele stang van 200, 610 of 1220 mm, dubbele of gebogen stang | Leverbaar |
 | Eclipse Smart-Heat Freestanding Electric | 33 / 66 / 100% vermogen | 11 m² | Vrijstaand, op wieltjes, verzwaarde voet | Leverbaar |
 
-Bron: Lookbook 2026[^s4]. Het verwarmd oppervlak varieert met model, montagehoogte, omgeving en installatieomstandigheden; gebruik deze waarden dus voor de planning en laat ze daarna bevestigen met een indeling van Bromic.
+Bron: Lookbook 2026[^s4]; Tungsten Series II: lanceringsmateriaal en besluiten van de fabrikant, nov. 2026[^s8]. Het verwarmd oppervlak varieert met model, montagehoogte, omgeving en installatieomstandigheden; gebruik deze waarden dus voor de planning en laat ze daarna bevestigen met een indeling van Bromic.
 
 ![Overdekte buitenkeuken, verwarmd door verwarmers vlak in het plafond](img:l-010-067)
 

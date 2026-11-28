@@ -18,7 +18,7 @@ owner_review: Marketing
 status: draft
 gated: false
 related: [ARC-CO-01, ARC-IN-01, BLD-IN-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: American Institute of Architects
@@ -32,7 +32,7 @@ sources:
     title: "2026 Q3 Home Design Trends Survey (report PDF)"
     year: 2026
     url: https://hdts.aia.org/2026/reports/2026-q3/2026-Q3-Home-Design-Trends-Survey.pdf
-    supports: "Outdoor living areas ranked first among special-function rooms (20%), ahead of multi-function space (16%) and home office (15%); popularity measured as share reporting increasing minus share reporting decreasing"
+    supports: "Outdoor living areas ranked first among special-function rooms (20%), ahead of multi-function space (16%) and home office (15%); popularity measured as share reporting increasing minus share reporting decreasing (AIA Q3 2026 report: outdoor living rooms 51% net in Q2 2026, up from 40% a year earlier; heated exterior space 16%, up from 12%)"
     verified: true
   - id: s3
     publisher: Qualified Remodeler (reporting the AIA Home Design Trends Survey)
@@ -83,6 +83,20 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s10
+    publisher: Houzz
+    title: "2026 U.S. Houzz Outdoor Trends Study (1,191 U.S. Houzz users, 25 Apr–6 May 2026)"
+    year: 2026
+    url: https://www.houzz.com/magazine/10-outdoor-remodeling-trends-to-know-for-2026-stsetivw-vs~185305660
+    supports: "35% of homeowners upgrading structures added shade structures, up 15 points on 2024; 74% of outdoor kitchens fully (44%) or partly (30%) covered (as cited in the Bromic pergola white paper 2027)"
+    verified: false
+  - id: s11
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II Select and Coastal launched Oct 2026; Classic Jan 2027; 65/100/130/160 ft² at 2/3/4/6 kW (Coastal 4 and 6 kW); dual fan-ventilated low-clearance recess kit, 7.5 in cavity, recess box supplied; black, white, graphite; design-style defaults (owner, 28 Nov 2026)"
+    verified: true
 lang: de
 translation_of: ARC-AW-01
 translation_status: machine-draft
@@ -102,10 +116,16 @@ Zusammen gelesen beschreiben die (US-)Umfragen eine stabile Nachfrage auf hohem 
 | Veränderung der Nachfrage nach Außenwohnbereichen, 2026 gegenüber 2025 (AIA, USA) | +10 % | AIA[^s1] |
 | Architekten, die steigende Beliebtheit von Außenwohnbereichen melden (AIA, USA, 2025, netto) | 55 % | AIA über Qualified Remodeler[^s3] |
 | Architekten, die steigende Beliebtheit fließender Übergänge zwischen innen und außen melden (AIA, USA, 2025, netto) | 40 % | AIA über Qualified Remodeler[^s3] |
+| Büros mit steigender Nachfrage nach Outdoor-Wohnräumen (AIA, USA, Daten Q2 2026, netto) | 51 %, ein Jahr zuvor 40 % | AIA[^s2] |
+| Büros mit steigender Nachfrage nach beheizten Außenräumen (AIA, USA, Daten Q2 2026, netto) | 16 %, zuvor 12 % | AIA[^s2] |
+| Bauherren mit neuen Strukturen, die eine Beschattung ergänzten (Houzz, USA, 2026) | 35 %, 15 Punkte mehr als 2024 | Houzz[^s10] |
+| Außenküchen, ganz oder teilweise überdacht (Houzz, USA, 2026) | 74 % | Houzz[^s10] |
 | Neue Einfamilienhäuser in den USA, die mit Terrasse begonnen wurden (2025) | 60,5 % (59,6 % im Jahr 2019) | NAHB[^s4] |
 | Durchschnittliche Terrasse eines US-Neubaus | ca. 30 m² | NAHB / Home Innovation[^s5] |
 
-[[VERIFY: Die AIA meldet Nettoanteile („steigend minus fallend“); anhand der AIA-PDFs bestätigen, ob die 10 % Prozentpunkte oder relativ sind und aus welcher Quartalsfrage die 55 %/40 % stammen — Marketing]]
+[[VERIFY: Die AIA meldet Nettoanteile („steigend minus fallend“); anhand der AIA-PDFs bestätigen, ob die 10 % Prozentpunkte oder relativ sind und aus welcher Quartalsfrage die 55 %/40 % stammen und wie sich der Wert von 51 % für Outdoor-Wohnräume zum Rang mit 20 % verhält — Marketing]]
+
+In der Tabelle stehen zwei verschiedene 40-%-Werte. Der Wert von 2025 betrifft fließende Übergänge zwischen innen und außen; die 40 %, die auf 51 % stiegen, beziehen sich ein Jahr früher auf Outdoor-Wohnräume. Beheizte Außenräume sind die kleinere Zeile, aber die steigende: von 12 % auf 16 %[^s2].
 
 Zwei Hinweise sollten Sie im Blick behalten, bevor Sie diese Zahlen zitieren. Die AIA-Werte sind Nettoanteile von Architekten; sie beschreiben also, was Büros beobachten, und nicht den Anteil gebauter Häuser. Und die NAHB beziffert den Anteil der US-Neubauten mit Terrasse auf 60,5 %, gegenüber 59,6 % im Jahr 2019[^s4]; die Aussage, jeder Neubau habe eine Terrasse, wäre daher übertrieben. Ein faireres Bild: Die meisten US-Neubauten bekommen eine, sie ist im Schnitt großzügige ca. 30 m² groß – so groß wie ein Zimmer –, und Architekten nennen sie weiterhin als den Raum, den sich ihre Bauherren am meisten wünschen.
 
@@ -134,9 +154,11 @@ Ein Raum, der Menschen das ganze Jahr über willkommen heißt, entsteht aus vier
 
 ## Wärme in die Untersicht entwerfen
 
-Die feinsten Installationen behandeln den Heizstrahler als Deckenelement, ganz wie eine Einbauleuchte. Über einer überdachten Terrasse hält ein eingelassener Elektro-Heizstrahler die Deckenebene ruhig und lässt die Architektur sprechen. Platinum Smart-Heat® Electric (2300 W, 3400 W oder 4500 W) beheizt je nach Modell und Installation ca. 6–13 m² und lässt sich einlassen, an der Decke oder an der Wand montieren[^s8]. Die neuen Kollektionen Tungsten Smart-Heat® Electric Select und Coastal, im Oktober 2026 eingeführt, ergänzen den Einbau bei geringer Einbautiefe und eine Heizfläche von ca. 6–13 m²[^s8].
+Die feinsten Installationen behandeln den Heizstrahler als Deckenelement, ganz wie eine Einbauleuchte. Über einer überdachten Terrasse hält ein eingelassener Elektro-Heizstrahler die Deckenebene ruhig und lässt die Architektur sprechen. Platinum Smart-Heat® Electric (2300 W, 3400 W oder 4500 W) beheizt je nach Modell und Installation ca. 6–13 m² und lässt sich einlassen, an der Decke oder an der Wand montieren[^s8]. Tungsten Smart-Heat® Electric Series II, Select und Coastal seit Oktober 2026 erhältlich, beheizt ca. 6, 9, 12 oder 15 m² bei 2, 3, 4 oder 6 kW (Coastal 4 und 6 kW) und wird mit dem doppelt lüftergekühlten Einbausatz für geringe Einbautiefe in einen Hohlraum von 190 mm eingelassen, Einbaukasten inklusive[^s11].
 
-Jeder Heizstrahler, den Sie spezifizieren, kommt mit seiner Steuerung: einem Affinity Smart-Heat® On/Off- oder Dimmer-Steuergerät, einem Wandschalter und der Bromic Smart-Heat App für Zonen und Zeitpläne. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind. Eine Einbindung in Control4, Crestron oder Lutron ist möglich, die Kompatibilität hängt jedoch vom System ab und kann zusätzliche Integrationshardware erfordern[^s8].
+Lassen Sie den Stil des Raums die Serie wählen. Modern, zeitgenössisch oder minimalistisch: Platinum, bündig in der Decke, und Eclipse, Wärme und Licht in einer Leuchte über dem Tisch. Übergangsstil oder Landhaus: Tungsten Select, schlank an einem einzelnen Mast in Schwarz, Weiß oder Graphit. Holz oder traditionell: Tungsten am Balken oder eingelassen, damit die Decke im Mittelpunkt bleibt. Am Wasser: Tungsten Coastal oder Platinum Electric Marine[^s11].
+
+Jeder Heizstrahler, den Sie spezifizieren, kommt mit seiner Steuerung: einem Affinity Smart-Heat® On/Off- oder Dimmer-Steuergerät (dem Eclipse-Steuergerät für Eclipse), einem Wandschalter und der Bromic Smart-Heat App für Zonen, Timer und Szenen nach Wochenplan. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind. Eine Einbindung in Control4, Crestron oder Lutron ist möglich, die Kompatibilität hängt jedoch vom System ab und kann zusätzliche Integrationshardware erfordern[^s8].
 
 ![Dachterrasse in der Stadt mit einem in eine warme Holzuntersicht eingelassenen Heizstrahler](img:t-006-016)
 

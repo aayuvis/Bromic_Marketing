@@ -18,7 +18,7 @@ owner_review: verkoop horeca
 status: draft
 gated: false
 related: [COM-CO-01, COM-AW-01, COM-PP-01, COM-IN-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: National Restaurant Association
@@ -54,6 +54,13 @@ sources:
     url: https://www.restaurant-furniture.com/resources/guides/restaurant-seating-capacity-guide
     supports: "Space per seat: full-service dining 12–15 ft², fine dining 18–20 ft²; 20 ft² a seat used so tables are not crammed"
     verified: false
+  - id: s6
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Tungsten Series II 6 kW covers approx. 160 ft² (owner, 28 Nov 2026); Select and Coastal on Affinity On/Off or Dimmer controllers with a wall switch"
+    verified: true
 lang: nl
 translation_of: COM-IN-01
 translation_status: machine-draft
@@ -94,7 +101,7 @@ Dit voorbeeld is illustratief en in Amerikaanse dollars: het is gebaseerd op Ame
 
 **Aannames:** 40 verwarmde zitplaatsen; 1,5 tafelwisselingen per avond; gemiddelde besteding $45; 60 extra avonden per jaar; 50% van de zitplaatsen bezet; 30% dekkingsbijdrage; zeven Platinum Smart-Heat® Electric 4500 W-verwarmers met Affinity Smart-Heat® On/Off- of Dimmer-bediening en een wandschakelaar, 5 uur per avond aan op die avonden; elektriciteit tegen 14,07 dollarcent per kWh, het Amerikaanse gemiddelde voor bedrijven over januari–mei 2026[^s2]; geïnstalleerde kosten $35.000 (7 × $5.000, een plaatshouder voor een volledige offerte inclusief bediening, bekabeling en vergunningen, geen prijs van Bromic). [[VERIFY: geïnstalleerde kosten per verwarmer — verkoop horeca]]
 
-Zeven verwarmers is de dimensionering voor 40 zitplaatsen: 40 × ca. 1,9 m² per zitplaats = ca. 74 m²[^s5], ÷ (13,3 m² verwarmd oppervlak[^s3] × 0,85 voor een deels overdekt terras op koele avonden) = 6,6, naar boven afgerond 7. Zie [hoeveel verwarmers een terras met 40 zitplaatsen nodig heeft](item:COM-IN-KB1).
+Zeven verwarmers is de dimensionering voor 40 zitplaatsen: 40 × ca. 1,9 m² per zitplaats = ca. 74 m²[^s5], ÷ (13,3 m² verwarmd oppervlak[^s3] × 0,85 voor een deels overdekt terras op koele avonden) = 6,6, naar boven afgerond 7. Tungsten Select van 6 kW doet het met zes: ca. 74 m² ÷ (ca. 14,9 m²[^s6] × 0,85) = 5,9, naar boven afgerond 6, bij 6 × 6 kW × 5 uur × 60 avonden = 10.800 kWh verbruik per jaar. Zie [hoeveel verwarmers een terras met 40 zitplaatsen nodig heeft](item:COM-IN-KB1).
 
 - Extra omzet: 40 × 1,5 × $45 × 60 × 0,5 = **$81.000 per jaar**
 - Extra marge: $81.000 × 30% = **$24.300**
@@ -123,7 +130,7 @@ Deel deze tabel met wie er tekent. Een berekening die zich ook aan de lage kant 
 ## Details die makkelijk over het hoofd worden gezien
 
 - **De volledige geïnstalleerde kosten.** De verwarmers zijn één regel van meerdere. Bediening, groepen of gasleiding, montage, vergunningen en eventuele opslag voor propaan horen er ook in, en Bromic raadt aan alles-in te offreren.[^s4]
-- **De bediening.** Elke verwarmer werkt met zijn bediening als compleet systeem: een Affinity Smart-Heat On/Off- of Dimmer-regelaar en een wandschakelaar voor Platinum, en de Eclipse-regelaar voor Eclipse. Wifi- en app-functies – zones, schema's, timers – vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht.[^s3]
+- **De bediening.** Elke verwarmer werkt met zijn bediening als compleet systeem: een Affinity Smart-Heat On/Off- of Dimmer-regelaar en een wandschakelaar voor Platinum en Tungsten Electric, Select en Coastal inbegrepen,[^s6] en de Eclipse-regelaar voor Eclipse. Wifi- en app-functies – zones, schema's, timers – vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht.[^s3]
 - **De uren dat u echt verwarmt.** Zones per sectie en schema's op het reserveringsboek houden de gebruikskosten gekoppeld aan het aantal gasten.
 - **Het hanteren van brandstof.** Propaan brengt werk met flessen en opslag mee, uitgewerkt in [de kostenvergelijking over vijf jaar](item:COM-CO-01).
 - **Vergunningen en levertijd.** Verwarmers verdienen pas als ze voor het seizoen zijn goedgekeurd, dus plan met [de vergunningenchecklist](item:COM-PP-01).
@@ -171,3 +178,4 @@ Zet uw eigen avonden in de cijfers – vraag uw rendementsanalyse aan.
 [^s3]: Bromic Heating, Lookbook 2026.
 [^s4]: Bromic Heating, Planning Guide US v1.2, 2021.
 [^s5]: Restaurant Furniture, seating capacity guide (NAFEM space-planning chart).
+[^s6]: Bromic Heating, lanceringsmateriaal Tungsten Series II en besluit van de fabrikant, 28 nov. 2026.

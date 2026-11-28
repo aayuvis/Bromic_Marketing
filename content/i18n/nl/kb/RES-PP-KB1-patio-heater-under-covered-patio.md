@@ -21,7 +21,8 @@ owner_review: marketing
 status: draft
 gated: false
 related: [RES-PP-01, RES-CO-01, RES-CO-KB2]
-updated: 2026-11-16
+updated: 2026-11-28
+last_reviewed: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -51,6 +52,13 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s5
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II framework (launch deck, July 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Low-clearance recess kit on Select and Coastal: 7.5 in minimum cavity, integrated cooling fans (dual fan-ventilated), recess box supplied"
+    verified: true
 ---
 
 Dat kan, en een overdekt terras is een van de mooiste plekken om warmte toe te voegen – zolang de verwarmer de afstanden houdt die de installatiehandleiding voorschrijft.[^s1] Ingebouwde elektrische verwarmers, aan het plafond of erin weggewerkt, zijn de gebruikelijke keuze. Een gedeeltelijke overkapping helpt zelfs, want die houdt een 'warmtewolk' boven de zitplekken vast die er wat convectiewarmte bij geeft.[^s1]
@@ -62,7 +70,7 @@ Dat kan, en een overdekt terras is een van de mooiste plekken om warmte toe te v
 | Verbranding | Geen | Verbrandt aardgas of propaan |
 | Onder een overkapping | Plafond-, wand- of inbouwmontage[^s2] | Heeft open lucht nodig; een gasverwarmde ruimte afsluiten geeft kans op koolmonoxide[^s3] |
 | Hoogte | Plafond ≥ 2,4 m, wand ≥ 1,8 m boven de vloer (richtlijn van Bromic)[^s1] | Vrije hoogte volgens de handleiding [[VERIFY: vrije hoogte boven Tungsten Freestanding Gas — productteam]] |
-| Zo los je de vrije hoogte op | Inbouwsets; ophangstangen bij hoge plafonds; inbouw met lage vrije hoogte bij Tungsten Select en Coastal[^s1][^s2] | Hitteschermen verkleinen de benodigde ruimte boven ingebouwde gasverwarmers[^s1] |
+| Zo los je de vrije hoogte op | Inbouwsets; ophangstangen bij hoge plafonds; de low-clearance-inbouwset met twee ventilatoren voor Tungsten Select en Coastal, in een holte van 190 mm[^s1][^s2][^s5] | Hitteschermen verkleinen de benodigde ruimte boven ingebouwde gasverwarmers[^s1] |
 
 ## Je overdekte terras klaarmaken
 

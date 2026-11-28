@@ -22,7 +22,7 @@ owner_review: verkoop vakhandel
 status: draft
 gated: false
 related: [BLD-CO-01, BLD-IN-01, BLD-PP-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: National Association of Home Builders (Eye on Housing)
@@ -94,6 +94,13 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s11
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Builder ladder: Good Tungsten Classic, Better Tungsten Select, Best Platinum Electric, Eclipse the centrepiece; Classic and Select give the same heat (owner, 27–28 Nov 2026); Select 2/3/4/6 kW, 65/100/130/160 ft², single post, black, white or graphite; low-clearance recess kit 7.5 in cavity; the three moments (at design, after framing, after finish) from the builder training deck D1"
+    verified: true
 ---
 
 De buitenvoorzieningen die kopers het meest waarderen beginnen bij het terras, en wat een terras echt tot leven brengt is warmte. In het Amerikaanse kopersonderzoek van NAHB uit 2024 noemde 86% van de kopers een terras essentieel of wenselijk, gelijk met de wasruimte bovenaan de lijst[^s1]. Ingebouwde stralingswarmte, voorbekabeld tijdens de ruwbouw en afgemaakt met de bijbehorende bediening, maakt van dat terras een kamer waar het gezin op een koele avond samenkomt, in plaats van een vloer voor de zomer.
@@ -137,17 +144,25 @@ De succesvolste pakketten vragen de koper om één beslissing en voegen één re
 
 | Onderdeel van het pakket | Wat het op de bouwplaats betekent | Opmerkingen |
 |---|---|---|
-| Verwarmers | Platinum Smart-Heat Electric, 2300 W, 3400 W of 4500 W, inbouw, plafond- of muurmontage | Verwarmt ca. 6,0–13,3 m² per verwarmer, afhankelijk van model en maat[^s9] |
+| Verwarmers | Tungsten Smart-Heat Electric Classic of Select, 2, 3, 4 of 6 kW, op de balk, muur, plafond of één paal; of Platinum Smart-Heat Electric, 2300 W, 3400 W of 4500 W, inbouw, plafond- of muurmontage | Tungsten ca. 6, 9, 12 of 15 m² naar vermogen[^s11]; Platinum ca. 6,0–13,3 m² per verwarmer, afhankelijk van model en maat[^s9] |
 | Bediening | Affinity Smart-Heat On/Off- of Dimmer-regelaar, plus een handmatige wandschakelaar | Bediening hoort bij het pakket en is geen extraatje |
 | App en smart home | Bromic Smart-Heat-app voor zones, schema's en timers; werkt met Alexa, Google Assistant, Control4, Crestron en Lutron | Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht; integratie kan extra hardware vragen[^s9] |
 | Elektra | Eigen groep per verwarmer of zone, aangelegd voordat gipsplaat of overstek dichtgaat | Zie de [checklist voor voorbekabeling](item:BLD-IN-01) |
-| Montage | Inbouwsets voor vlakke overstekken; muurmontage ten minste 1,83 m boven de vloer, plafondmontage ten minste 2,44 m (afhankelijk van het vermogen) | Controleer dit met de producthandleiding en uw gemeente |
+| Montage | Inbouwsets: Platinum komt vlak, Tungsten Select wordt ingebouwd met de inbouwset voor geringe inbouwdiepte met dubbele ventilatoren, in een holte van 190 mm[^s11]; muurmontage ten minste 1,83 m boven de vloer, plafondmontage ten minste 2,44 m (afhankelijk van het vermogen) | Controleer dit met de producthandleiding en uw gemeente |
 
-Niveaus maken het pakket makkelijker te verkopen. Een On/Off-pakket met één zone, een dimbaar pakket met twee zones en een ingebouwd pakket met app-bediening geven uw verkoopteam heldere antwoorden voor elke koper, en de [Good–Better–Best-gids](item:BLD-CO-01) zet ze op een rij.
+Niveaus maken het pakket makkelijker te verkopen. Good is Tungsten Classic, Better is Tungsten Select – dezelfde warmte voor twee prijzen, dus de koper kiest de look – en Best is Platinum Electric, met een Eclipse-hanger boven de eettafel als middelpunt[^s11]. Een On/Off-pakket met één zone, een dimbaar pakket met twee zones en een ingebouwd pakket met app-bediening geven uw verkoopteam heldere antwoorden voor elke koper, en de [Good–Better–Best-gids](item:BLD-CO-01) zet ze op een rij.
 
 ## Warmte op elke woningplattegrond
 
 De gebruikelijke obstakels zijn allemaal eenvoudig op te lossen in de ontwerpfase.
+
+Wanneer over warmte wordt beslist, bepaalt wat het kost[^s11]:
+
+| Besloten | Wat het vraagt |
+|---|---|
+| In het ontwerp of voor de ruwbouw | Een lijn op de elektrotekening, regelwerk en dozen bij de ruwbouw; de verwarmer hangt boven de tafel, desgewenst ingebouwd |
+| Na de ruwbouw, voor het dichtmaken | Meerwerk en een extra bezoek van de installateur |
+| Na de afwerking | Geopende plafonds of wanden, herstelwerk, opbouwleidingen en vaak helemaal geen inbouwmogelijkheid |
 
 - **Laat beslissen.** Zodra het overstek dicht is, betekent warmte toevoegen dat afgewerkt werk open moet, dus tijdens de ruwbouw kost het het minst.
 - **Niemand is eigenaar van de bediening.** Een verwarmer zonder geplande plek voor de schakelaar wordt al snel een terugkomafspraak. Zet de Affinity Smart-Heat®-regelaar samen met de verwarmer op de elektrotekening.
@@ -191,3 +206,4 @@ Klaar om warmte op uw meerwerklijst te zetten? Vraag de gids voor het aannemersp
 [^s7]: Houzz, 2024 U.S. Houzz Outdoor Trends Study.
 [^s8]: Bromic, Outdoor Living Trends 2026, Amerikaans huiseigenarenonderzoek door Atomik Research.
 [^s9]: Bromic, Lookbook 2026.
+[^s11]: Bromic, lanceringsmateriaal Tungsten Series II, training voor bouwbedrijven en besluiten van de fabrikant, nov. 2026.

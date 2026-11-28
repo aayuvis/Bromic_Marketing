@@ -19,7 +19,7 @@ owner_review: Hospitality sales
 status: draft
 gated: false
 related: [COM-PP-01, COM-CO-01, COM-AW-01, COM-IN-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -42,6 +42,20 @@ sources:
     url: https://codes.iccsafe.org/content/IFC2021P2
     supports: "Portable gas heaters kept 5 ft from buildings, combustible overhangs and exits; used per listing and manufacturer's instructions"
     verified: false
+  - id: s4
+    publisher: Bromic Heating
+    title: "Heated Seats, Paid Back: operator training deck D2 (zones, BMS, care), Nov 2026"
+    year: 2026
+    url: decks/training/d2-heated-seats-paid-back.js
+    supports: "Affinity expansion board: Ethernet and 0–10 V for a BMS, built into the 5-channel controller and added to the 1- and 2-channel; in BMS mode the app is disabled. Care by the coast: wipe off salt spray, clean fortnightly, yearly check by a qualified technician (Bromic manuals)"
+    verified: true
+  - id: s5
+    publisher: Bromic Heating
+    title: "How to Use the New Bromic Heating App (blog, updated 23 Jan 2026)"
+    year: 2026
+    url: https://www.bromic.com/blog/how-to-use-the-new-bromic-heating-app/
+    supports: "Bromic app: Affinity controllers only; on/off per heater, 0–100% dimming, a timer per heater, zones, scenes on a 7-day schedule that set on and off times (owner, 28 Nov 2026); Admin/User roles; Bluetooth set-up within 30 ft, then Wi-Fi or Ethernet for remote control; timer durations not stated"
+    verified: true
 ---
 
 Caring for commercial patio heaters takes a short routine and the manufacturer's manual: keep the face and grille clean, check mounts, cords and gas connections on a schedule, and call a licensed electrician or gas fitter for anything beyond cleaning. The greater reward comes from running them well, with zones that match your sections, schedules that follow the book and one routine every shift shares, so each table enjoys the same warmth and no heater is left glowing after close.
@@ -62,7 +76,7 @@ Draw your zones around how the floor is served, and let the wiring follow.
 | Lounge or waiting | Soft seating, host stand | Short dwell, lower output |
 | Event or private | Buyout area | Runs on its own schedule |
 
-Each zone has its own controller. For Platinum and Tungsten Electric, Coastal and Select included, that means an Affinity Smart-Heat® On/Off or Dimmer controller with a wall switch, and for Eclipse, the Eclipse controller. The Bromic Smart-Heat app adds zones, schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat® Controls, sold separately.[^s1] Sites with a building-management system can integrate with Control4, Crestron or Lutron; compatibility varies and may need extra hardware.[^s1]
+Each zone has its own controller. For Platinum and Tungsten Electric, Coastal and Select included, that means an Affinity Smart-Heat® On/Off or Dimmer controller with a wall switch, and for Eclipse, the Eclipse controller. The Bromic Smart-Heat app adds zones, schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat® Controls, sold separately.[^s1] Sites with a building-management system connect through the Affinity expansion board, which adds Ethernet and 0–10 V; it is built into the 5-channel controller and added to the 1- and 2-channel ones, and in BMS mode the building runs the heat and the app is off.[^s4] Control4, Crestron and Lutron can also integrate; compatibility varies and may need extra hardware.[^s1]
 
 ## Scheduling Warmth To Follow Your Covers
 
@@ -71,7 +85,8 @@ Let the heat rise and fall with the evening's bookings.
 - **Before opening:** Bromic's medium wave electric heaters warm in about 30 seconds,[^s2] so bring zones on as the first tables are seated rather than an hour ahead.
 - **Through service:** run main dining on the reservation curve, and bring edge zones on once guests are seated there.
 - **On milder nights:** use dimming or Eclipse's 33/66/100% steps to soften the output.[^s1]
-- **After the last table:** timers switch each zone off a set time after its last cover.
+- **After the last table:** a timer on each heater switches it off a set time after its last cover.[^s5]
+- **Across the week:** scenes on a seven-day schedule set the on and off times for each service, so Sunday brunch warms early and Monday stays dark.[^s5]
 - **At close:** a firm schedule turns everything off at closing, so nothing depends on memory at the end of a long night.
 
 ## A Shift Routine Everyone Can Follow
@@ -105,7 +120,8 @@ This is general guidance, and your model's installation and operating manual alw
 | Check cords, wall switches and controllers for damage | Manager | Monthly |
 | Gas: check hoses, regulator and connections | Licensed gas fitter | Per manual, and at season start |
 | Electrical: check circuits and connections | Licensed electrician | Per manual, and at season start |
-| Coastal sites: rinse salt from stainless surfaces | Staff | Per manual |
+| Coastal sites: wipe off salt spray and clean stainless surfaces | Staff | Fortnightly by the coast[^s4] |
+| Coastal sites: check by a qualified technician | Technician | Yearly[^s4] |
 | Off-season: cover or store portable units | Staff | End of season |
 
 Always let a heater cool before cleaning it, keep water away from the element, and leave sealed units closed. Anything beyond surface cleaning belongs with a licensed trade.
@@ -155,10 +171,12 @@ Usually one per service area – bar, dining, edge, lounge – so the warmth fol
 
 ### Can heaters integrate with our building system?
 
-Affinity controls work with Control4, Crestron and Lutron, among others; compatibility varies and may need extra integration hardware.
+Yes. The Affinity expansion board adds Ethernet and 0–10 V for a BMS, and in BMS mode the building runs the heat.[^s4] Affinity controls also work with Control4, Crestron and Lutron, among others; compatibility varies and may need extra integration hardware.
 
 Bring the same ease to every site – get the operations playbook.
 
 [^s1]: Bromic Heating, Lookbook 2026.
 [^s2]: Bromic Heating, Planning Guide US v1.2, 2021.
 [^s3]: International Code Council, 2021 International Fire Code, §605.5.
+[^s4]: Bromic Heating, operator training D2 (zones, BMS, care), Nov 2026.
+[^s5]: Bromic Heating, How to Use the New Bromic Heating App, 2026.

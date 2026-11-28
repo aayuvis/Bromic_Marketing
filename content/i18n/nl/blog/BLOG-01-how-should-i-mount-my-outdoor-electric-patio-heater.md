@@ -17,11 +17,11 @@ hero: w-bromic-tungsten-electric-patio-heater
 images: [w-bromic-sep18th-3-1]
 owner_review: marketing
 technical_reviewer: productteam
-last_reviewed: 2026-10-29
+last_reviewed: 2026-11-28
 status: draft
 gated: false
 related: [BLD-BY-01, BLD-IN-KB1, BLD-BY-KB1, ARC-BY-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -91,7 +91,7 @@ translation_of: BLOG-01
 translation_status: machine-draft
 native_reviewer: "[[VERIFY: native reviewer — Bromic Benelux distributor]]"
 ---
-Een elektrische verwarmer van Bromic kan aan een beugel of stang aan het plafond hangen, met een inbouwset vlak in het plafond zitten, of vanaf een wandbeugel naar je zitplekken kantelen. Platinum en Tungsten Electric hangen aan de wand minstens 1,83 m boven de vloer en aan het plafond minstens 2,44 m[^s3][^s4]. Elke verwarmer krijgt een eigen groep met Affinity Smart-Heat-bediening en een wandschakelaar, aangelegd door een erkend installateur.
+Een elektrische verwarmer van Bromic kan aan een beugel of stang aan het plafond hangen, met een inbouwset in het plafond worden ingebouwd (Platinum vlak; Tungsten met zijn inbouwset voor geringe inbouwdiepte), of vanaf een wandbeugel naar je zitplekken kantelen. Platinum en Tungsten Electric hangen aan de wand minstens 1,83 m boven de vloer en aan het plafond minstens 2,44 m[^s3][^s4]. Elke verwarmer krijgt een eigen groep met Affinity Smart-Heat-bediening en een wandschakelaar, aangelegd door een erkend installateur.
 
 *Volg de installatiehandleiding van het exacte model. Elektrisch werk moet worden uitgevoerd door een erkend elektrotechnisch installateur volgens NEN 1010; vraag bij je gemeente na welke eisen gelden.*
 
@@ -104,7 +104,7 @@ Je begint het best bij wat er boven je hoofd zit. Een dicht plafond of een balk 
 | Methode | Geschikt voor | Verwarmers | Belangrijkste maat |
 |---|---|---|---|
 | Plafond (beugel of stang) | Overdekte terrassen, pergola's, hoge plafonds | Platinum, Tungsten, Cobalt, Eclipse Electric | Verwarmer minstens 2,44 m boven de vloer[^s3][^s5] |
-| Inbouw (vlak) | Nieuwbouw en renovatie met een holle ruimte in het plafond | Platinum, Platinum Marine, Tungsten | Inbouwdiepte van 180 mm tot 536 mm, afhankelijk van de set[^s1] |
+| Inbouw (Platinum vlak; Tungsten met inbouwset voor geringe inbouwdiepte) | Nieuwbouw en renovatie met een holle ruimte in het plafond | Platinum, Platinum Marine, Tungsten | Inbouwdiepte van 180 mm tot 536 mm, afhankelijk van de set[^s1] |
 | Wandbeugel | Open terrassen, schuine of hoog oplopende plafonds | Platinum, Platinum Marine, Tungsten, Cobalt | Minstens 1,83 m boven de vloer; kanteling 15–45 graden, afhankelijk van het model[^s1][^s3] |
 
 ## Hoogtes, gewichten en stroom, model voor model
@@ -129,7 +129,7 @@ Plafondmontage is een verfijnde keuze voor overdekte ruimtes en kan met het hele
 
 ## Een naadloos plafond met een inbouwverwarmer
 
-Inbouw laat een strak, vlak plafond achter, waarin de verwarmer naadloos opgaat in de architectuur, en kan met Platinum, Platinum Marine en Tungsten Electric[^s1]. De diepte van de holle ruimte in je plafond bepaalt de set:
+Inbouw laat een strak plafond achter, waarin de verwarmer naadloos opgaat in de architectuur, en kan met Platinum, Platinum Marine en Tungsten Electric[^s1]; Platinum zit vlak, Tungsten Select en Coastal worden ingebouwd met een inbouwset voor geringe inbouwdiepte met dubbele ventilatoren, in een holte van 190 mm. De diepte van de holle ruimte in je plafond bepaalt de set:
 
 - Inbouwset Tungsten Electric: minstens 536 mm [[VERIFY: 536 mm (21,1 inch) hier tegenover 508 mm (20 inch) in de blog over inbouw — productteam]][^s1]
 - Standaard inbouwset Platinum: minstens 254 mm, afhankelijk van het model[^s1]

@@ -19,7 +19,7 @@ owner_review: Product team
 status: draft
 gated: false
 related: [ARC-IN-01, ARC-CO-KB1, ARC-AW-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -63,6 +63,20 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s7
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II: Classic (Jan 2027) and Select 2, 3, 4 and 6 kW, Coastal 4 and 6 kW; 65/100/130/160 ft² at 2/3/4/6 kW (owner, 28 Nov 2026); Select and Coastal recess with the dual fan-ventilated low-clearance kit; single post"
+    verified: true
+  - id: s8
+    publisher: Bromic Heating
+    title: "Heat The Pergola · Bromic Planning Guide 2027 (draft white paper; Series II and Platinum low-clearance recess kit manuals; owner height guidance, 27 Nov 2026)"
+    year: 2026
+    url: reports/white-papers/pergola-2027/Bromic-Heat-The-Pergola-Planning-Guide-2027.pdf
+    supports: "Recommended mounting heights: Tungsten 2 and 3 kW 8–9 ft, 4 kW 8–10 ft, 6 kW 8–12 ft; Platinum 2300 and 3400 W 8–9 ft, 4500 W 8–10 ft; Eclipse head 8–9 ft (owner, 27 Nov 2026)"
+    verified: true
 ---
 
 Picture the far end of the table an hour after sunset. Medium wave infrared, the band Bromic chose for Platinum, Eclipse and Tungsten Smart-Heat® Electric, is engineered for that seat: its warmth covers more of the space, lifts the temperature further and travels further from the heater, with a soft light that leaves the view and the faces around the table as they are [[VERIFY: medium wave test data for heat coverage — Product team]] [[VERIFY: medium wave test data for temperature rise — Product team]] [[VERIFY: medium wave test data for distance heat travels — Product team]] [[VERIFY: medium wave test data for no intrusive visual glow — Product team]]. It reaches full warmth in about 30 seconds[^s1]. Short wave is instant[^s1], but its intense glow and glare can dominate a space [[VERIFY: short wave visible glow and glare — Product team]]. Long wave takes around five minutes to warm and loses much of its effect to a breeze[^s1]. Specify medium wave for the spaces people gather in, and place it where they sit rather than spreading it evenly across the floor area.
@@ -117,18 +131,19 @@ Intensity falls with distance. For a source that is small relative to the distan
 
 This works in two directions. Raise a heater and its pattern widens while the intensity at head height drops, so a high ceiling may need more heaters, or a suspension pole to bring them closer to the people below. Lower it and you reach Bromic's minimums, with wall mounts at least 72 in above floor and ceiling mounts at least 96 in, varying with output[^s2]. Lookbook coverage figures assume a typical installation, and Bromic notes that coverage varies with mounting height, environment and installation conditions[^s3].
 
-[[VERIFY: recommended mounting-height range per model and coverage at each height — Product team]]
+Recommended heights: Tungsten 2 and 3 kW 8–9 ft, 4 kW 8–10 ft and 6 kW 8–12 ft; Platinum 2300 and 3400 W 8–9 ft and 4500 W 8–10 ft; the Eclipse head 8–9 ft[^s8]. [[VERIFY: coverage at each mounting height per model — Product team]]
 
 ## Matching Bromic Heaters To The Setting
 
 | Heater | Coverage (approx.) | Mounting | Controls to specify |
 |---|---|---|---|
 | Platinum Smart-Heat Electric, 2300/3400/4500W | 65–143 ft² | Recessed, ceiling, wall | Affinity On/Off or Dimmer, wall switch, Smart-Heat app |
-| Tungsten Smart-Heat Electric, Select and Coastal | 64–144 ft² | Recessed (low-clearance), ceiling, wall, single post | Affinity On/Off or Dimmer, wall switch, Smart-Heat app |
+| Tungsten Smart-Heat Electric Series II, Select (Classic from January 2027), 2/3/4/6 kW | 65 / 100 / 130 / 160 ft² | Select: recessed (dual fan-ventilated low-clearance kit), ceiling, wall, single post; Classic: ceiling, wall, standard recess kit | Affinity On/Off or Dimmer, wall switch, Smart-Heat app |
+| Tungsten Smart-Heat Electric Series II, Coastal, 4/6 kW | 130 / 160 ft² | Recessed (marine-grade low-clearance kit), ceiling, wall, single post | Affinity On/Off or Dimmer, wall switch, Smart-Heat app |
 | Eclipse Smart-Heat Electric | 121 ft² | Single, double or curved pole | Eclipse controller, wall switch, Smart-Heat app |
 | Tungsten Smart-Heat Freestanding Gas | 215 ft² | Freestanding | [[VERIFY: control options for Tungsten Freestanding Gas — Product team]] |
 
-Source: Lookbook 2026[^s3]. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately.
+Source: Lookbook 2026[^s3]; Tungsten Series II coverage and ranges: launch material and owner decision, 28 Nov 2026[^s7]. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately.
 
 Every Bromic heater is specified with its Affinity Smart-Heat® Controls from the start, and commercial energy codes increasingly ask for them too. Washington's commercial energy code, for example, requires heat outside a building to be radiant and to switch off automatically by occupancy sensor or timer[^s5]. Check the code in force on your project.
 

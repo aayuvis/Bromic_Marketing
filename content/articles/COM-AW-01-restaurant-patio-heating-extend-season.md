@@ -19,7 +19,7 @@ owner_review: Hospitality sales
 status: draft
 gated: false
 related: [COM-IN-01, COM-CO-01, COM-PP-01, COM-IN-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: National Restaurant Association
@@ -56,6 +56,20 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s6
+    publisher: TouchBistro with The Harris Poll
+    title: "Patio season guide for restaurants (operator survey, Oct 2025)"
+    year: 2025
+    url: https://www.touchbistro.com/blog/patio-season-guide-for-restaurants/
+    supports: "81% of full-service restaurants in the U.S. and Canada offer patio or outdoor dining; patios bring in up to 49% of sales in peak season (survey of 1,200+ operators, 2–25 Oct 2025; vendor-commissioned; as cited in the Bromic pergola white paper 2027)"
+    verified: false
+  - id: s7
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II Select 2/3/4/6 kW and Coastal 4/6 kW: 65/100/130/160 ft² at 2/3/4/6 kW (owner, 28 Nov 2026); IPX5; dual fan-ventilated low-clearance recess kit"
+    verified: true
 ---
 
 Restaurants keep outdoor dining open in winter by warming the guest directly. Radiant (infrared) heaters land their warmth on people and tables, so they keep working in a light breeze; add a partial cover and some wind screening, and a patio that once closed in October can welcome diners on most cool evenings.[^s3] The decision is a revenue one, because every heated seat is a table you can fill on a night it would otherwise sit empty.
@@ -63,6 +77,8 @@ Restaurants keep outdoor dining open in winter by warming the guest directly. Ra
 ## Why Patio Tables Fall Quiet For Half The Year
 
 Guests feel the chill long before the kitchen closes. For many restaurants the patio is a large share of capacity and of income. In a 2021 National Restaurant Association survey, 65% of operators offered outdoor dining, and 35% of those said it made up more than 40% of average daily sales – 41% among full-service restaurants.[^s1] Demand has held, too: the Association's 2023 industry report found 69% of adults like the option to eat outside.[^s2] [[VERIFY: confirm the 69% figure in the NRA 2023 State of the Restaurant Industry report itself, or cut it — Marketing]]
+
+More recent figures point the same way. In a 2025 survey of more than 1,200 operators, commissioned by a point-of-sale vendor, 81% of full-service restaurants in the U.S. and Canada offered patio dining, and patios brought in up to 49% of sales in peak season.[^s6]
 
 As the evening cools, those seats stop earning, and the loss is a quiet one. Nobody complains; the host simply steers guests indoors, or the patio closes for the season.
 
@@ -102,7 +118,7 @@ Choose by structure, the fuel on site and how often the layout changes. Each opt
 | Pergola or awning, heat plus light | Eclipse Smart-Heat Electric (pole mount) | about 121 ft² | Eclipse controller, wall switch, app |
 | Open layout that changes nightly | Eclipse Smart-Heat Freestanding Electric | about 121 ft², and no more than 4 seats a heater | Eclipse controller [[VERIFY: controller pairing for the freestanding Eclipse — Product team]] |
 | Large open area, gas on site | Tungsten Smart-Heat Freestanding Gas (38,000 BTU, natural gas or propane) | about 215 ft², and no more than 4 seats a heater | [[VERIFY: Affinity control options for Tungsten freestanding gas — Product team]] |
-| Architectural recessed install | Tungsten Smart-Heat Electric, Coastal or Select | 64–144 ft² | Affinity Smart-Heat On/Off or Dimmer controller, wall switch, app |
+| Architectural recessed install | Tungsten Smart-Heat Electric Series II, Select (2–6 kW) or Coastal (4 and 6 kW, by the water) | approx. 65, 100, 130 or 160 ft² at 2, 3, 4 or 6 kW[^s7] | Affinity Smart-Heat On/Off or Dimmer controller, wall switch, app |
 
 Coverage varies with model, size and mounting height, and cold, exposed sites need more units for the same area. A freestanding heater serves no more than four seats, whatever its coverage, because seated guests block its radiant heat, so 40 seats need at least ten. Wi-Fi and app features – zones, schedules and timers in the Bromic Smart-Heat app – require compatible Affinity Smart-Heat® Controls, sold separately.[^s4]
 
@@ -159,3 +175,5 @@ Discover what your empty seats are worth – get your ROI assessment.
 [^s2]: National Restaurant Association, 2023 State of the Restaurant Industry, as reported by Restaurant Development + Design.
 [^s3]: Bromic Heating, Planning Guide US v1.2, 2021.
 [^s4]: Bromic Heating, Lookbook 2026.
+[^s6]: TouchBistro with The Harris Poll, operator survey, Oct 2025 (vendor-commissioned).
+[^s7]: Bromic Heating, Tungsten Series II launch material and owner decision, 28 Nov 2026.

@@ -18,7 +18,7 @@ owner_review: specificatie en compliance
 status: draft
 gated: false
 related: [ARC-IN-01, COM-PP-01, ARC-BY-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: New York City (Administrative Code, via American Legal Publishing)
@@ -104,6 +104,20 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Product coverage and controls; gas follows ANSI Z223.1/NFPA 54, electric NFPA 70"
     verified: true
+  - id: s13
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II Select and Coastal: 65/100/130/160 ft² at 2/3/4/6 kW, Coastal 4 and 6 kW (owner, 28 Nov 2026); IPX5; dual fan-ventilated low-clearance recess kit, 7.5 in cavity"
+    verified: true
+  - id: s14
+    publisher: Bromic Heating
+    title: "How to Use the New Bromic Heating App (blog, updated 23 Jan 2026)"
+    year: 2026
+    url: https://www.bromic.com/blog/how-to-use-the-new-bromic-heating-app/
+    supports: "Bromic app: Affinity controllers only; on/off per heater, 0–100% dimming, a timer per heater, zones, scenes on a 7-day schedule that set on and off times (owner, 28 Nov 2026); Admin/User roles; Bluetooth set-up within 30 ft, then Wi-Fi or Ethernet for remote control; timer durations not stated"
+    verified: true
 lang: nl
 translation_of: ARC-PP-01
 translation_status: machine-draft
@@ -157,10 +171,12 @@ Elektrische stralingswarmte haalt die afhankelijkheid weg. Ze werkt op de groepe
 ## Elektrische verwarmers van Bromic voor elke situatie
 
 - **Overdekte terrassen en overstekken.** Platinum Smart-Heat® Electric, 2300 W, 3400 W of 4500 W, ca. 6–13 m², voor inbouw, plafond- of wandmontage[^s12].
-- **Architectonische inbouw en maritieme omgevingen.** Tungsten Smart-Heat® Electric Select en Coastal, ca. 6–13 m², met inbouw bij weinig inbouwdiepte[^s12].
+- **Architectonische inbouw en maritieme omgevingen.** Tungsten Smart-Heat® Electric Series II, Select en Coastal, ca. 6, 9, 12 of 15 m² bij 2, 3, 4 of 6 kW (Coastal 4 en 6 kW), IPX5, ingebouwd met de inbouwset voor geringe inbouwdiepte met dubbele ventilatoren, in een holte van 190 mm[^s13].
 - **Open terrassen en pergola's.** Eclipse Smart-Heat® Electric, ca. 11 m², op een paal gemonteerd met dimbare randverlichting, en Eclipse Freestanding waar niets kan worden bevestigd[^s12].
 
 Elk komt met zijn Affinity Smart-Heat®-bediening: een On/Off-, Dimmer- of Eclipse-regelaar, een wandschakelaar en de Bromic Smart-Heat app voor schema's en timers. Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht[^s12].
+
+Waar een code een timer vraagt, zoals C403.11.1 in Washington, geeft de app elke verwarmer een eigen timer, draait hij scènes op een weekschema met aan- en uittijden en schakelt hij elke verwarmer overal vandaan uit[^s14]. Zet de timer op het bedieningsschema en stem hem af met het bevoegd gezag. Noem nooit een standaardduur van de timer. [[VERIFY: timergedrag en standaardinstelling van de regelaar — productteam]]
 
 ## De belangrijkste punten
 
@@ -185,7 +201,7 @@ Het Ninth Circuit oordeelde in 2023 dat de EPCA voorgaat, en weigerde in 2024 ee
 De uitzondering in LL154 van New York City geldt voor losse toestellen die af en toe worden gebruikt[^s1], maar brandveiligheidsregels gelden apart voor propaanflessen. Controleer de lokale brandveiligheidsregels voordat u ze voorschrijft.
 
 ### Regelen energiecodes buitenverwarming eigenlijk wel?
-Sommige wel. De energiecode van Washington voor utiliteitsbouw eist dat buitenverwarming stralingswarmte is en wordt geregeld via een aanwezigheidssensor of tijdschakelaar[^s10].
+Sommige wel. De energiecode van Washington voor utiliteitsbouw eist dat buitenverwarming stralingswarmte is en wordt geregeld via een aanwezigheidssensor of tijdschakelaar[^s10]. Affinity-regelaars geven in de Bromic app een timer per verwarmer en scènes op een weekschema[^s14].
 
 ### Wie moet bevestigen dat mijn project aan de regels voldoet?
 In Nederland: uw gemeente als bevoegd gezag, uw adviseur bouwregelgeving en een erkend elektrotechnisch installateur (NEN 1010) of gasinstallateur (NEN 1078).

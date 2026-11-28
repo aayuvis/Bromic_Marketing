@@ -17,11 +17,11 @@ hero: w-img-6955
 images: [w-bromic-tungsten-electric-black-recessed]
 owner_review: Trade sales
 technical_reviewer: Product team
-last_reviewed: 2026-11-19
+last_reviewed: 2026-11-28
 status: draft
 gated: false
 related: [BLD-IN-01, BLD-IN-KB2, ARC-IN-KB1, BLD-PP-01]
-updated: 2026-11-19
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -65,6 +65,20 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s7
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II framework (launch deck, July 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Select and Coastal IPX5; Coastal: high-temperature corrosion-resistant coating over 316 marine-grade stainless, 4 and 6 kW, 208 and 240 V, marine-grade low-clearance recess kit, 7.5 in cavity, not for marine craft"
+    verified: true
+  - id: s8
+    publisher: Bromic Heating
+    title: "Heat The Pergola: Planning Guide 2027, Built For Salt Air"
+    year: 2026
+    url: reports/white-papers/pergola-2027/Bromic-Heat-The-Pergola-Planning-Guide-2027.pdf
+    supports: "Platinum Marine: AISI 316 stainless, IPX5 (IP55 on 4500 W); salt and chlorine test every metal by the sea or a pool; manuals ask for salt spray wiped off, a fortnightly clean by the coast and a yearly technician check"
+    verified: true
 ---
 
 Plan the heater in the same rough-in as the kitchen's appliances and lighting. In an outdoor kitchen or pool cabana the usual answer is electric infrared in the ceiling, aimed at the seating and the cook's station, on its own circuit with its controller located before the ceiling closes.[^s1][^s2] Ceiling mounts sit at least 96 in above the floor.[^s1] Electric heaters burn nothing, so they carry no openness rule and suit a cabana with walls or doors that close, within the manual's clearances and the electrical code. [[VERIFY: indoor listing for each electric model – Product team]] A gas heater needs the open walls its manual sets: under a roof, no more than two walls, or at least 25% of the total wall area fully open plus 30% of the rest.[^s6]
@@ -76,16 +90,20 @@ Plan the heater in the same rough-in as the kitchen's appliances and lighting. I
 | Bar seating and island | Ceiling-mounted or recessed over the guest side | Warmth on the guests, not the grill |
 | Lounge or fireplace wall | Ceiling over the seating, or wall-mounted at least 72 in up[^s1] | Pairs with the fireplace on the coldest nights |
 | Pool cabana | One heater over each cabana's seating | The Calile Hotel in Brisbane gives each of its seven poolside cabanas its own overhead Platinum heater, controlled from inside[^s4] |
-| Pool deck, open | Pole-mounted or freestanding | Keep heaters back from splash zones [[VERIFY: guidance on distance from pool edge and IP rating for splash zones — Product team]] |
+| Pool deck, open | Pole-mounted or freestanding | Keep heaters back from splash zones; Tungsten Select and Coastal are rated IPX5[^s7] [[VERIFY: guidance on distance from pool edge for splash zones — Product team]] |
 
 Tungsten Smart-Heat® Electric 4000 W and 6000 W carry two separately controllable elements, so one heater can run at half output while the kitchen is busy and full output once everyone sits down.[^s2]
+
+## Built For Chlorine And Salt Air
+
+By a pool, chlorine tests every metal on the structure, as salt air does by the sea.[^s8] Choose Tungsten Smart-Heat® Electric Coastal, with a corrosion-resistant coating over 316 marine-grade stainless steel, IPX5 and a marine-grade recess kit, or Platinum Smart-Heat® Electric Marine in 316 stainless.[^s7][^s8] Wipe off spray and clean the heaters often, with a yearly check by a qualified technician.[^s8]
 
 ## Rough-In Checklist
 
 - **Circuits.** One dedicated 208 V or 240 V circuit per heater group, sized by a licensed electrician to the heater's amps (NFPA 70).[^s1][^s2]
 - **Controller location.** A dry, reachable spot for the Affinity Smart-Heat® On/Off or Dimmer controller, within Bluetooth range of where people stand; each channel carries up to 6 kW at 208–277 V.[^s3]
 - **Wall switch.** A manual wall switch box by the kitchen entry if the homeowner wants one.
-- **Ceiling framing.** Blocking at each heater position, or space for a recess kit where the heater sits flush.[^s1] See [recessing into a soffit](item:ARC-IN-KB1).
+- **Ceiling framing.** Blocking at each heater position, or a recess opening: a 7.5 in cavity for Tungsten Select or Coastal in the dual fan-ventilated low-clearance kit.[^s1][^s7] See [recessing into a soffit](item:ARC-IN-KB1).
 - **Clearances.** Hold the manual's distances to combustible ceilings and to the hood. [[VERIFY: clearance between a heater and an outdoor kitchen vent hood — Product team]]
 - **App.** Schedules, zones and voice need compatible Affinity Smart-Heat Controls, sold separately.[^s5]
 

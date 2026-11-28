@@ -18,7 +18,7 @@ owner_review: Marketing
 status: draft
 gated: false
 related: [RES-IN-01, RES-PP-01, RES-CO-KB1, ARC-CO-01]
-updated: 2026-11-16
+updated: 2026-11-28
 lang: de
 translation_of: RES-CO-01
 translation_status: machine-draft
@@ -59,6 +59,13 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s6
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II Select 2/3/4/6 kW and Coastal 4/6 kW: 65/100/130/160 ft² (owner, 28 Nov 2026); dual fan-ventilated low-clearance recess kit, 7.5 in cavity; never flush for Tungsten"
+    verified: true
 ---
 
 Jede Energieart kommt in ihrer eigenen Umgebung zur Geltung. Fest montierte elektrische Infrarot-Heizstrahler passen zu überdachten Terrassen, Pergolen und Außenküchen: Sie werden an Wand oder Decke montiert, brauchen weder Gasleitung noch Abgasführung und wärmen, sobald Sie sie einschalten. Freistehendes Gas passt zu größeren, offenen Flächen, an denen sich nichts montieren lässt. Ein Tungsten Smart-Heat® Freestanding Gas beheizt ca. 20 m², ein Platinum Smart-Heat® Electric ca. 6–13 m²,[^s2] doch Gäste schirmen die Strahlungswärme eines freistehenden Geräts ab, sodass jedes höchstens vier Sitzplätze versorgt – und bei einem Sitzbereich bestimmt das meist die Anzahl. Die richtige Wahl hängt von Ihrer Konstruktion, den vorhandenen Anschlüssen und davon ab, wie Sie den Bereich genießen möchten.
@@ -83,10 +90,10 @@ Aufheizzeit und Wind: Bromic Planning Guide v1.2[^s1]. Heizfläche, Temperaturan
 
 | Kriterium | Fest montiert, elektrisch (Platinum, Tungsten Electric) | Freistehend, Gas (Tungsten Smart-Heat Freestanding Gas) |
 |---|---|---|
-| Heizfläche je Gerät | Ca. 6–13 m² (Platinum); ca. 6–13 m² (Tungsten Electric Coastal und Select)[^s2] | Ca. 20 m²[^s2] |
+| Heizfläche je Gerät | Ca. 6–13 m² (Platinum); ca. 6, 9, 12 oder 15 m² bei 2, 3, 4 oder 6 kW (Tungsten Electric Series II)[^s6] | Ca. 20 m²[^s2] |
 | Leistung | 2300 W, 3400 W oder 4500 W (Platinum)[^s2] | ca. 11,1 kW[^s2] |
 | Energie und Anschluss | Eigener Stromkreis, installiert von einem Elektrofachbetrieb nach DIN VDE 0100[^s1] | Erdgas oder Flüssiggas (Propan); Gasarbeiten nach DVGW-TRGI bzw. TRF[^s1] |
-| Montage | Wand, Decke oder bündig eingelassen[^s2] | Fahrbar auf Rädern; der neigbare Kopf richtet die Wärme aus[^s2] |
+| Montage | Wand, Decke oder eingelassen (Platinum bündig; Tungsten mit dem Einbausatz für geringe Einbautiefe)[^s2][^s6] | Fahrbar auf Rädern; der neigbare Kopf richtet die Wärme aus[^s2] |
 | Abgas und Umschließung | Keine Verbrennung, also kein Abgas | Verbrennt Brennstoff: braucht freie Luft; wer einen gasbeheizten Bereich umschließt, erhöht das Kohlenmonoxid-Risiko[^s4] |
 | Abstände | Wandmontage mindestens ca. 1,83 m, Decke mindestens ca. 2,44 m, je nach Leistung (Bromic-Richtwert; maßgeblich ist die Anleitung)[^s1] | Abstand zu brennbaren Materialien laut Installationsanleitung [[VERIFY: Abstände Tungsten Freestanding Gas — Produktteam]] |
 | Wirkung | Dezent; Eclipse ergänzt eine dimmbare Randbeleuchtung[^s2] | Ein sichtbares Glühen und eine freistehende Präsenz |
@@ -98,7 +105,7 @@ In Deutschland gelten für Elektroarbeiten DIN VDE 0100 und für Gasarbeiten DVG
 ## Wo Elektro seine Stärken ausspielt
 
 - **Ihr Bereich hat ein Dach, eine Deckenuntersicht oder eine Pergola.** Elektrische Heizstrahler werden daran montiert oder darin eingelassen, und der Boden bleibt vollständig frei.
-- **Die Wärme soll wie eingebaut wirken.** Mit Einbaurahmen werden Platinum- und Tungsten-Electric-Heizstrahler bündig in einen Deckenhohlraum eingesetzt.[^s1]
+- **Die Wärme soll wie eingebaut wirken.** Mit Einbaurahmen sitzt Platinum bündig in einem Deckenhohlraum,[^s1] und Tungsten Select und Coastal werden mit einem doppelt lüftergekühlten Einbausatz für geringe Einbautiefe in einen Hohlraum von 190 mm eingelassen.[^s6]
 - **Ihr Bereich ist teilweise umschlossen.** Ohne Verbrennung gibt es kein Abgas, und deshalb verweist WorkSafeBC, eine kanadische Arbeitsschutzbehörde, auf elektrische Heizstrahler, um das Kohlenmonoxid-Risiko auf umschlossenen Terrassen zu senken.[^s4] Für Strom gilt keine Offenheitsregel, deshalb kann er auch einen Wintergarten, eine Garage oder eine Werkstatt wärmen, mit den Abständen aus der Anleitung und nach VDE 0100.[^s1] [[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]] Gas ist nur für Außenbereiche gedacht, wie seine Anleitung sie definiert: unter einem Dach mit höchstens zwei Wänden oder, bei mehr Wänden, mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests.[^s5]
 - **Sie möchten Zonen und Zeitpläne.** Affinity Smart-Heat® Controls steuern fest montierte Heizstrahler über die Bromic Smart-Heat App, mit Zonen, Zeitplänen und Timern, und arbeiten mit Amazon Alexa und Google Assistant zusammen. App- und WLAN-Funktionen setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind.[^s2]
 

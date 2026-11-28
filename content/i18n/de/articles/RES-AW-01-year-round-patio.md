@@ -18,7 +18,7 @@ owner_review: Marketing
 status: draft
 gated: false
 related: [RES-CO-01, RES-PP-01, RES-CO-KB1, BLD-AW-01]
-updated: 2026-11-16
+updated: 2026-11-28
 lang: de
 translation_of: RES-AW-01
 translation_status: machine-draft
@@ -66,6 +66,13 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s7
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II: Select 2/3/4/6 kW and Coastal 4/6 kW, 65/100/130/160 ft² (owner, 28 Nov 2026); Classic (Jan 2027) and Select give the same heat at two price points; Select black, white or graphite; dual fan-ventilated low-clearance recess kit, 7.5 in cavity"
+    verified: true
 ---
 
 Damit Sie Ihre Terrasse auch genießen können, wenn die Luft kühler wird, schützen Sie sie vor dem Wind, bringen etwas über die Sitzplätze und wärmen die Menschen direkt. Diesen letzten Teil übernehmen Strahlungsheizstrahler (Infrarot): Sie wärmen Haut und Möbel so, wie es die Sonne tut, und wirken deshalb auch in einem offenen Bereich, in dem warme Luft einfach davonziehen würde.[^s4] Planen Sie alle drei zusammen, und ein Abend draußen dauert Stunden länger, vom Herbst bis weit ins Frühjahr.
@@ -109,7 +116,7 @@ Aufheizzeit und Wind: Bromic Planning Guide v1.2[^s4]. Heizfläche, Temperaturan
 
 Beginnen Sie damit, wie Ihr Außenbereich gebaut ist.
 
-- **Eine überdachte Terrasse, eine Pergola oder eine Außenküche.** Eingebaute elektrische Heizstrahler an Wand oder Decke, oder bündig in die Decke eingelassen. Platinum Smart-Heat® Electric gibt es mit 2300 W, 3400 W und 4500 W; er beheizt ca. 6–13 m² je Gerät. Die Kollektionen Tungsten Smart-Heat® Electric Coastal und Select beheizen ca. 6–13 m².[^s5]
+- **Eine überdachte Terrasse, eine Pergola oder eine Außenküche.** Eingebaute elektrische Heizstrahler an Wand oder Decke, oder in die Decke eingelassen. Platinum Smart-Heat® Electric gibt es mit 2300 W, 3400 W und 4500 W; er beheizt ca. 6–13 m² je Gerät und sitzt bündig in der Decke.[^s5] Tungsten Smart-Heat® Electric Series II beheizt ca. 6, 9, 12 oder 15 m² bei 2, 3, 4 oder 6 kW, an einem schlanken einzelnen Mast, und wird mit einem doppelt lüftergekühlten Einbausatz für geringe Einbautiefe eingelassen. Select gibt es in Schwarz, Weiß oder Graphit passend zu Fensterrahmen oder Pergola, Coastal ist für salzhaltige Luft gebaut, und Classic gibt ab Januar 2027 dieselbe Wärme wie Select zu einem niedrigeren Preis.[^s7]
 - **Eine offene Essterrasse.** Die Pendelleuchte Eclipse Smart-Heat® Electric vereint Wärme und dimmbares Ringlicht, beheizt ca. 11 m² und hat Leistungsstufen von 33/66/100 %.[^s5]
 - **Ein Deck oder Rasen, den Sie gern umstellen.** Eclipse Smart-Heat® Freestanding Electric (ca. 11 m², Rollen, beschwerter Fuß) oder Tungsten Smart-Heat® Freestanding Gas (ca. 20 m², ca. 11,1 kW, Erdgas oder Flüssiggas, neigbarer Kopf, Kippschutz).[^s5]
 
@@ -122,7 +129,7 @@ Jedes eingebaute System ist mit seiner Steuerung komplett: einem Affinity Smart-
 Der beste Zeitpunkt ist, bevor irgendetwas gebaut wird. Wärme, die von der ersten Zeichnung an mitgeplant ist, kostet weniger und fügt sich schöner in den fertigen Außenbereich ein:
 
 - **Strom- und Gasleitungen** lassen sich am einfachsten verlegen, solange Wände und Decken offen sind. Später kann das bedeuten, Stein zu schlitzen oder eine fertige Deckenuntersicht auszubessern.
-- **Eingelassene Heizstrahler** brauchen einen in der Decke eingeplanten Hohlraum, in dem Einbaurahmen elektrische Geräte bündig aufnehmen.[^s4]
+- **Eingelassene Heizstrahler** brauchen einen in der Decke eingeplanten Hohlraum, in dem Einbaurahmen elektrische Geräte aufnehmen: Platinum sitzt bündig, Tungsten Select und Coastal brauchen einen Hohlraum von 190 mm.[^s4][^s7]
 - **Montagehöhen** bestimmen, wo Heizstrahler hinkönnen. Hinweise von Bromic: Wandmontage mindestens 1,83 m über dem Boden, Deckenmontage mindestens 2,44 m, je nach Leistung – maßgeblich ist die Installationsanleitung.[^s4]
 
 Lesen Sie [wo Terrassenheizstrahler hingehören](item:RES-PP-01) für die Platzierung und [Elektro oder Gas](item:RES-CO-01) für die Wahl des Energieträgers.

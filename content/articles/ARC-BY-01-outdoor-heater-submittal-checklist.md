@@ -19,7 +19,7 @@ owner_review: Specification and compliance
 status: draft
 gated: false
 related: [ARC-IN-01, BLD-IN-01, ARC-IN-KB1, ARC-BY-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -49,6 +49,20 @@ sources:
     url: https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70
     supports: "Primary code text for Articles 422 and 424"
     verified: false
+  - id: s5
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II: IPX5; Select black, white or graphite; low-clearance recess kit 7.5 in cavity, dual fan-ventilated, recess box supplied; recessed at least 94 in floor to face; warranty Select and Coastal 3 years heater, 7 years elements, Classic 2 years (owner, 27 Nov 2026)"
+    verified: true
+  - id: s6
+    publisher: Bromic Heating
+    title: "Heat The Pergola · Bromic Planning Guide 2027 (draft white paper; Series II and Platinum low-clearance recess kit manuals; owner height guidance, 27 Nov 2026)"
+    year: 2026
+    url: reports/white-papers/pergola-2027/Bromic-Heat-The-Pergola-Planning-Guide-2027.pdf
+    supports: "Platinum low-clearance recess kit: 7.1 in cavity"
+    verified: true
 ---
 
 A complete outdoor heater submittal brings together the product data and installation manual, a coverage layout, the electrical load for each heater with its circuit and breaker schedule, recess or mounting details with framing dimensions, clearance data, a controls schematic showing who wires what, and the certification marks. When you review it, three questions carry most of the weight: whether each heater has a sized, dedicated circuit, whether the structure has its opening and blocking drawn, and whether every control has a wire, a location and an owner.
@@ -59,14 +73,14 @@ A complete outdoor heater submittal brings together the product data and install
 
 | Submittal item | What to check | Coordinates with |
 |---|---|---|
-| Product data sheet per model | Wattage, voltage, amperage, finish, variant match the spec | Spec Section 23 83 33 |
+| Product data sheet per model | Wattage, voltage, amperage, finish, variant and IP rating match the spec (Tungsten Series II: IPX5; black, white or graphite)[^s5] | Spec Section 23 83 33 |
 | Installation manual (current edition) | Mounting heights, clearances, recess requirements | Contractor, AHJ |
 | Coverage layout | Heater positions on RCP and plan; mounting heights in section | Design intent, lighting layout |
 | Electrical schedule | Load per heater, circuit, breaker, conductor, disconnect | Electrical engineer, Division 26 |
-| Recess kit or mounting accessory | Cut-out, cavity depth, framing, blocking, finish trim | Structure, ceiling sub |
+| Recess kit or mounting accessory | Cut-out, cavity depth (Tungsten Select and Coastal 7.5 in; Platinum 7.1 in)[^s5][^s6], framing, blocking, finish trim | Structure, ceiling sub |
 | Controls schematic | Controller type and location, low-voltage or line-voltage runs, network | Electrician, AV / automation integrator |
 | Certification | Intertek, UL or CSA mark on each unit[^s1] | AHJ |
-| Warranty and O&M | Terms, cleaning, app set-up | Owner |
+| Warranty and O&M | Terms (Tungsten Select and Coastal: 3 years heater, 7 years elements; Classic: 2 years)[^s5], cleaning, app set-up | Owner |
 
 [[VERIFY: per-model electrical data (amps at 208/240/277V), recess kit dimensions and clearance tables to attach to submittals — Product team]]
 
@@ -84,15 +98,15 @@ A few points tend to generate RFIs when they are left open:
 
 ## Framing For A Seamless Recessed Heater
 
-Recess kits flush-mount Platinum and Tungsten Electric heaters into roof or ceiling cavities[^s1], and the result is only as clean as the framing behind it. The opening, its trimmers and the cavity depth belong on the framing drawings, so the installer finds them waiting rather than working them out on site. Where ceilings are high, suspension poles bring heaters down to the people below; detail the structural attachment above[^s1].
+Recess kits set Platinum flush in the ceiling and recess Tungsten Electric into roof or ceiling cavities[^s1], and the result is only as clean as the framing behind it. The opening, its trimmers and the cavity depth belong on the framing drawings, so the installer finds them waiting rather than working them out on site. Where ceilings are high, suspension poles bring heaters down to the people below; detail the structural attachment above[^s1].
 
-At submittal, check that the cut-out dimensions match the kit, that cavity depth and any required ventilation or clearance inside the recess match the manual, that the ceiling finish returns cleanly to the kit's trim, and that the structure carries the heater weight. The Tungsten Select and Coastal collections are designed for low-clearance recessing, so confirm their dimensions before detailing[^s2].
+At submittal, check that the cut-out dimensions match the kit, that cavity depth and any required ventilation or clearance inside the recess match the manual, that the ceiling finish returns cleanly to the kit's trim, and that the structure carries the heater weight. Tungsten Select and Coastal recess with the dual fan-ventilated low-clearance recess kit in a 7.5 in cavity, with the recess box supplied, so no site-built box is detailed; Platinum's low-clearance kit needs 7.1 in[^s5][^s6]. Confirm the rough opening for each model in the kit manual before detailing.
 
 ![Ceiling-mounted black heater warming a candlelit lounge](img:l-007-035)
 
 ## Clearances That Keep Every Installation Right
 
-Bromic's guidance sets minimum mounting heights of 72 in above floor for wall mounts and 96 in for ceiling mounts, varying with output[^s1]. Clearances to combustible materials, to walls and to the ceiling come from each model's installation manual, and should always be taken from that manual rather than from a spec template or another product. Mark the clearance envelope on the RCP and on sections through pergolas, awnings, umbrellas and planting.
+Bromic's guidance sets minimum mounting heights of 72 in above floor for wall mounts and 96 in for ceiling mounts, varying with output[^s1]. A recessed Tungsten Series II sits at least 94 in from floor to heater face[^s5]. Clearances to combustible materials, to walls and to the ceiling come from each model's installation manual, and should always be taken from that manual rather than from a spec template or another product. Mark the clearance envelope on the RCP and on sections through pergolas, awnings, umbrellas and planting.
 
 ## Coordinating The Controls
 

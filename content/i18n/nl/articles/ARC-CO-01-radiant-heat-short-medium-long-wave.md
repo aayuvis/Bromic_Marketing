@@ -22,7 +22,7 @@ owner_review: productteam
 status: draft
 gated: false
 related: [ARC-IN-01, ARC-CO-KB1, ARC-AW-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -66,6 +66,20 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s7
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II: Classic (Jan 2027) and Select 2, 3, 4 and 6 kW, Coastal 4 and 6 kW; 65/100/130/160 ft² at 2/3/4/6 kW (owner, 28 Nov 2026); Select and Coastal recess with the dual fan-ventilated low-clearance kit; single post"
+    verified: true
+  - id: s8
+    publisher: Bromic Heating
+    title: "Heat The Pergola · Bromic Planning Guide 2027 (draft white paper; Series II and Platinum low-clearance recess kit manuals; owner height guidance, 27 Nov 2026)"
+    year: 2026
+    url: reports/white-papers/pergola-2027/Bromic-Heat-The-Pergola-Planning-Guide-2027.pdf
+    supports: "Recommended mounting heights: Tungsten 2 and 3 kW 8–9 ft, 4 kW 8–10 ft, 6 kW 8–12 ft; Platinum 2300 and 3400 W 8–9 ft, 4500 W 8–10 ft; Eclipse head 8–9 ft (owner, 27 Nov 2026)"
+    verified: true
 ---
 Denk aan het verre eind van de tafel, een uur na zonsondergang. Middengolf infrarood, de golflengte die Bromic koos voor Platinum, Eclipse en Tungsten Smart-Heat® Electric, is ontworpen voor precies die plek: de warmte bestrijkt meer van de ruimte, laat de temperatuur verder stijgen en reikt verder van de verwarmer, met een zacht licht dat het uitzicht en de gezichten rond de tafel laat zoals ze zijn [[VERIFY: testgegevens middengolf voor verwarmd oppervlak — productteam]] [[VERIFY: testgegevens middengolf voor temperatuurstijging — productteam]] [[VERIFY: testgegevens middengolf voor reikwijdte van de warmte — productteam]] [[VERIFY: testgegevens middengolf voor geen storende gloed — productteam]]. Middengolf is in ongeveer 30 seconden op volle warmte[^s1]. Korte golf is direct warm[^s1], maar de felle gloed en verblinding kunnen een ruimte overheersen [[VERIFY: zichtbare gloed en verblinding van kortegolf — productteam]]. Lange golf heeft zo'n vijf minuten nodig om op te warmen en verliest veel van zijn effect aan een briesje[^s1]. Schrijf middengolf voor in de ruimtes waar mensen samenkomen, en plaats die waar ze zitten in plaats van haar gelijkmatig over het vloeroppervlak te verdelen.
 
@@ -119,18 +133,19 @@ De intensiteit neemt af met de afstand. Bij een bron die klein is ten opzichte v
 
 Dat werkt twee kanten op. Hang een verwarmer hoger en zijn bereik wordt breder terwijl de intensiteit op hoofdhoogte daalt, zodat een hoog plafond meer verwarmers kan vragen, of een ophangstang die ze dichter bij de mensen eronder brengt. Hang hem lager en u bereikt de minimale hoogtes van Bromic: wandmontage minstens 1,8 m boven de vloer en plafondmontage minstens 2,4 m, afhankelijk van het vermogen[^s2]. De waarden voor het verwarmde oppervlak in het Lookbook gaan uit van een gangbare installatie, en Bromic merkt op dat het verwarmde oppervlak afhangt van montagehoogte, omgeving en installatieomstandigheden[^s3].
 
-[[VERIFY: aanbevolen bereik van montagehoogtes per model en het verwarmde oppervlak bij elke hoogte — productteam]]
+Aanbevolen hoogtes: Tungsten 2 en 3 kW 2,4–2,7 m, 4 kW 2,4–3,0 m en 6 kW 2,4–3,7 m; Platinum 2300 en 3400 W 2,4–2,7 m en 4500 W 2,4–3,0 m; de kop van Eclipse 2,4–2,7 m[^s8]. [[VERIFY: verwarmd oppervlak bij elke montagehoogte per model — productteam]]
 
 ## Bromic-verwarmers afgestemd op de situatie
 
 | Verwarmer | Verwarmd oppervlak (ca.) | Montage | Voor te schrijven bediening |
 |---|---|---|---|
 | Platinum Smart-Heat Electric, 2300/3400/4500W | 6–13 m² | Inbouw, plafond, wand | Affinity On/Off of Dimmer, wandschakelaar, Smart-Heat app |
-| Tungsten Smart-Heat Electric, Select en Coastal | 6–13 m² | Inbouw (weinig inbouwdiepte), plafond, wand, enkele paal | Affinity On/Off of Dimmer, wandschakelaar, Smart-Heat app |
+| Tungsten Smart-Heat Electric Series II, Select (Classic vanaf januari 2027), 2/3/4/6 kW | ca. 6 / 9 / 12 / 15 m² | Select: inbouw (inbouwset voor geringe inbouwdiepte met dubbele ventilatoren), plafond, wand, enkele paal; Classic: plafond, wand, standaard inbouwset | Affinity On/Off of Dimmer, wandschakelaar, Smart-Heat app |
+| Tungsten Smart-Heat Electric Series II, Coastal, 4/6 kW | ca. 12 / 15 m² | Inbouw (zeewaterbestendige inbouwset voor geringe inbouwdiepte), plafond, wand, enkele paal | Affinity On/Off of Dimmer, wandschakelaar, Smart-Heat app |
 | Eclipse Smart-Heat Electric | 11 m² | Enkele, dubbele of gebogen paal | Eclipse-regelaar, wandschakelaar, Smart-Heat app |
 | Tungsten Smart-Heat Freestanding Gas | 20 m² | Vrijstaand | [[VERIFY: bedieningsopties voor Tungsten Freestanding Gas — productteam]] |
 
-Bron: Lookbook 2026[^s3]. Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht.
+Bron: Lookbook 2026[^s3]; verwarmd oppervlak en modellen van Tungsten Series II: lanceringsmateriaal en besluit van de fabrikant van 28 nov. 2026[^s7]. Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht.
 
 Elke Bromic-verwarmer wordt vanaf het begin voorgeschreven met zijn Affinity Smart-Heat®-bediening, en energievoorschriften voor utiliteitsbouw vragen daar ook steeds vaker om. De energiecode voor utiliteitsbouw van de Amerikaanse staat Washington bijvoorbeeld eist dat verwarming buiten een gebouw stralingswarmte is en automatisch uitschakelt via een aanwezigheidssensor of timer[^s5]. Controleer welke regels voor uw project gelden. [[VERIFY: of Nederlandse regelgeving (Bbl, NEN 1010) eisen stelt aan de bediening van buitenverwarming — Bromic Benelux distributor]]
 

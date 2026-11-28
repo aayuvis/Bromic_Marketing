@@ -19,7 +19,7 @@ owner_review: Hospitality sales
 status: draft
 gated: false
 related: [COM-CO-01, COM-AW-01, COM-PP-01, COM-IN-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: National Restaurant Association
@@ -55,6 +55,13 @@ sources:
     url: https://www.restaurant-furniture.com/resources/guides/restaurant-seating-capacity-guide
     supports: "Space per seat: full-service dining 12–15 ft², fine dining 18–20 ft²; 20 ft² a seat used so tables are not crammed"
     verified: false
+  - id: s6
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Tungsten Series II 6 kW covers approx. 160 ft² (owner, 28 Nov 2026); Select and Coastal on Affinity On/Off or Dimmer controllers with a wall switch"
+    verified: true
 ---
 
 Patio heater ROI is the margin earned from seats you could not fill before, less the cost of warming them, set against the installed cost. Calculate added revenue as heated seats × turns per night × average check × extra nights × share of seats filled; apply your contribution margin, subtract running cost, and divide the installed cost by the monthly result. That gives you payback in months, the figure an owner, investor or landlord will want to see before they sign.
@@ -91,7 +98,7 @@ This example is illustrative, with every input chosen to show the method, and it
 
 **Assumptions:** 40 heated seats; 1.5 turns a night; $45 average check; 60 extra nights a year; 50% of seats filled; 30% contribution margin; seven Platinum Smart-Heat® Electric 4500W heaters with Affinity Smart-Heat® On/Off or Dimmer controls and a wall switch, running 5 hours a night on those nights; electricity at 14.07¢/kWh, the US commercial average for January–May 2026[^s2]; installed cost $35,000 (7 × $5,000, a placeholder for a full quote including controls, wiring and permits, not a Bromic price). [[VERIFY: installed cost per heater — Hospitality sales]]
 
-Seven heaters is the sizing for 40 seats: 40 × 20 ft² a seat = 800 ft²[^s5], ÷ (143 ft² coverage[^s3] × 0.85 for a partly covered patio on cool evenings) = 6.6, rounded up to 7. See [how many heaters a 40-seat patio needs](item:COM-IN-KB1).
+Seven heaters is the sizing for 40 seats: 40 × 20 ft² a seat = 800 ft²[^s5], ÷ (143 ft² coverage[^s3] × 0.85 for a partly covered patio on cool evenings) = 6.6, rounded up to 7. Tungsten Select 6 kW gets there with six: 800 ÷ (160 ft²[^s6] × 0.85) = 5.9, rounded up to 6, at 6 × 6 kW × 5 h × 60 nights = 10,800 kWh, or about $1,520 a year to run. See [how many heaters a 40-seat patio needs](item:COM-IN-KB1).
 
 - Added revenue: 40 × 1.5 × $45 × 60 × 0.5 = **$81,000 a year**
 - Added margin: $81,000 × 30% = **$24,300**
@@ -120,7 +127,7 @@ Share this table with whoever signs. A case that still pays back at the low end 
 ## Details That Are Easy To Overlook
 
 - **The full installed cost.** Heaters are one line among several. Controls, circuits or gas line, mounting, permits and any storage for propane belong in it as well, and Bromic recommends quoting all-in.[^s4]
-- **Controls.** Each heater works as a complete system with its controls: an Affinity Smart-Heat On/Off or Dimmer controller and a wall switch for Platinum, and the Eclipse controller for Eclipse. Wi-Fi and app features – zones, schedules, timers – require compatible Affinity Smart-Heat Controls, sold separately.[^s3]
+- **Controls.** Each heater works as a complete system with its controls: an Affinity Smart-Heat On/Off or Dimmer controller and a wall switch for Platinum and Tungsten Electric, Select and Coastal included,[^s6] and the Eclipse controller for Eclipse. Wi-Fi and app features – zones, schedules, timers – require compatible Affinity Smart-Heat Controls, sold separately.[^s3]
 - **The hours you actually heat.** Zoning by section and scheduling to the book keep running cost tied to covers.
 - **Fuel handling.** Propane adds cylinder labour and storage, set out in [the five-year cost comparison](item:COM-CO-01).
 - **Permits and lead time.** Heaters earn only once they are signed off for the season, so plan with [the permit checklist](item:COM-PP-01).
@@ -168,3 +175,4 @@ Put your own evenings into the numbers – get your ROI assessment.
 [^s3]: Bromic Heating, Lookbook 2026.
 [^s4]: Bromic Heating, Planning Guide US v1.2, 2021.
 [^s5]: Restaurant Furniture, seating capacity guide (NAFEM space-planning chart).
+[^s6]: Bromic Heating, Tungsten Series II launch material and owner decision, 28 Nov 2026.

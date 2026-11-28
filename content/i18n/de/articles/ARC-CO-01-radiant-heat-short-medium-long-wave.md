@@ -18,7 +18,7 @@ owner_review: Produktteam
 status: draft
 gated: false
 related: [ARC-IN-01, ARC-CO-KB1, ARC-AW-01]
-updated: 2026-11-16
+updated: 2026-11-28
 lang: de
 translation_of: ARC-CO-01
 translation_status: machine-draft
@@ -66,6 +66,20 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s7
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II: Classic (Jan 2027) and Select 2, 3, 4 and 6 kW, Coastal 4 and 6 kW; 65/100/130/160 ft² at 2/3/4/6 kW (owner, 28 Nov 2026); Select and Coastal recess with the dual fan-ventilated low-clearance kit; single post"
+    verified: true
+  - id: s8
+    publisher: Bromic Heating
+    title: "Heat The Pergola · Bromic Planning Guide 2027 (draft white paper; Series II and Platinum low-clearance recess kit manuals; owner height guidance, 27 Nov 2026)"
+    year: 2026
+    url: reports/white-papers/pergola-2027/Bromic-Heat-The-Pergola-Planning-Guide-2027.pdf
+    supports: "Recommended mounting heights: Tungsten 2 and 3 kW 8–9 ft, 4 kW 8–10 ft, 6 kW 8–12 ft; Platinum 2300 and 3400 W 8–9 ft, 4500 W 8–10 ft; Eclipse head 8–9 ft (owner, 27 Nov 2026)"
+    verified: true
 ---
 Denken Sie an das ferne Ende des Tisches, eine Stunde nach Sonnenuntergang. Mittelwelliges Infrarot, der Wellenbereich, den Bromic für Platinum, Eclipse und Tungsten Smart-Heat® Electric gewählt hat, ist für genau diesen Platz entwickelt: Seine Wärme deckt mehr Fläche ab, hebt die Temperatur stärker an und reicht weiter vom Heizstrahler, mit einem sanften Licht, das den Blick und die Gesichter am Tisch so lässt, wie sie sind [[VERIFY: Testdaten Mittelwelle zur Heizfläche — Produktteam]] [[VERIFY: Testdaten Mittelwelle zum Temperaturanstieg — Produktteam]] [[VERIFY: Testdaten Mittelwelle zur Reichweite der Wärme — Produktteam]] [[VERIFY: Testdaten Mittelwelle zu fehlendem störendem Glühen — Produktteam]]. Es erreicht seine volle Wärme in etwa 30 Sekunden[^s1]. Kurzwelle wärmt sofort[^s1], doch ihr starkes Glühen und ihre Blendung können einen Raum beherrschen [[VERIFY: sichtbares Glühen und Blendung der Kurzwelle — Produktteam]]. Langwelle braucht etwa fünf Minuten zum Aufheizen und verliert bei einer Brise einen großen Teil ihrer Wirkung[^s1]. Spezifizieren Sie Mittelwelle für die Bereiche, in denen Menschen zusammenkommen, und platzieren Sie sie dort, wo sie sitzen, statt sie gleichmäßig über die Grundfläche zu verteilen.
 
@@ -119,18 +133,19 @@ Die Intensität nimmt mit der Entfernung ab. Bei einer Quelle, die im Verhältni
 
 Das wirkt in zwei Richtungen. Hängt ein Heizstrahler höher, wird sein Wärmefeld breiter, während die Intensität auf Kopfhöhe sinkt; eine hohe Decke braucht daher unter Umständen mehr Heizstrahler oder eine Abhängestange, die sie näher an die Menschen darunter bringt. Hängt er tiefer, erreichen Sie die Mindestwerte von Bromic: Wandmontage mindestens 1,8 m und Deckenmontage mindestens 2,4 m über dem Boden, je nach Leistung abweichend[^s2]. Die Heizflächen im Lookbook gehen von einer typischen Montage aus, und Bromic weist darauf hin, dass die Heizfläche von Montagehöhe, Umgebung und Einbaubedingungen abhängt[^s3].
 
-[[VERIFY: empfohlener Bereich der Montagehöhe je Modell und Heizfläche bei jeder Höhe — Produktteam]]
+Empfohlene Höhen: Tungsten 2 und 3 kW 2,4–2,7 m, 4 kW 2,4–3,0 m und 6 kW 2,4–3,7 m; Platinum 2300 und 3400 W 2,4–2,7 m und 4500 W 2,4–3,0 m; der Eclipse-Kopf 2,4–2,7 m[^s8]. [[VERIFY: Heizfläche bei jeder Montagehöhe je Modell — Produktteam]]
 
 ## Bromic Heizstrahler passend zum Ort
 
 | Heizstrahler | Heizfläche (ca.) | Montage | Zu spezifizierende Steuerung |
 |---|---|---|---|
 | Platinum Smart-Heat Electric, 2300/3400/4500W | 6–13 m² | Eingebaut, Decke, Wand | Affinity On/Off oder Dimmer, Wandschalter, Smart-Heat App |
-| Tungsten Smart-Heat Electric, Select und Coastal | 6–13 m² | Eingebaut (geringe Einbautiefe), Decke, Wand, einzelner Mast | Affinity On/Off oder Dimmer, Wandschalter, Smart-Heat App |
+| Tungsten Smart-Heat Electric Series II, Select (Classic ab Januar 2027), 2/3/4/6 kW | ca. 6 / 9 / 12 / 15 m² | Select: eingelassen (doppelt lüftergekühlter Einbausatz für geringe Einbautiefe), Decke, Wand, einzelner Mast; Classic: Decke, Wand, Standard-Einbausatz | Affinity On/Off oder Dimmer, Wandschalter, Smart-Heat App |
+| Tungsten Smart-Heat Electric Series II, Coastal, 4/6 kW | ca. 12 / 15 m² | Eingelassen (meerwasserfester Einbausatz für geringe Einbautiefe), Decke, Wand, einzelner Mast | Affinity On/Off oder Dimmer, Wandschalter, Smart-Heat App |
 | Eclipse Smart-Heat Electric | 11 m² | Einfacher, doppelter oder gebogener Mast | Eclipse-Steuergerät, Wandschalter, Smart-Heat App |
 | Tungsten Smart-Heat Freestanding Gas | 20 m² | Freistehend | [[VERIFY: Steuerungsmöglichkeiten für Tungsten Freestanding Gas — Produktteam]] |
 
-Quelle: Lookbook 2026[^s3]. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind.
+Quelle: Lookbook 2026[^s3]; Heizflächen und Modelle von Tungsten Series II: Einführungsunterlagen und Entscheidung des Herstellers vom 28. Nov. 2026[^s7]. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind.
 
 Jeder Bromic Heizstrahler wird von Anfang an mit seiner Affinity Smart-Heat® Steuerung spezifiziert, und Energievorschriften für gewerbliche Gebäude verlangen sie zunehmend ebenfalls. Im US-Bundesstaat Washington etwa schreibt der Energiecode für Gewerbebauten vor, dass Wärme außerhalb eines Gebäudes als Strahlungswärme erzeugt und automatisch über Präsenzmelder oder Zeitschaltung abgeschaltet wird[^s5]. Prüfen Sie, welche Vorschriften für Ihr Projekt gelten. [[VERIFY: ob deutsche Vorschriften (z. B. GEG oder Landesrecht) Anforderungen an Heizstrahler im Freien stellen — Partner Deutschland]]
 

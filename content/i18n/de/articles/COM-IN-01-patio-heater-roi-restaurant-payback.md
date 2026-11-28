@@ -18,7 +18,7 @@ owner_review: Vertrieb Gastronomie
 status: draft
 gated: false
 related: [COM-CO-01, COM-AW-01, COM-PP-01, COM-IN-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 lang: de
 translation_of: COM-IN-01
 translation_status: machine-draft
@@ -58,6 +58,13 @@ sources:
     url: https://www.restaurant-furniture.com/resources/guides/restaurant-seating-capacity-guide
     supports: "Space per seat: full-service dining 12–15 ft², fine dining 18–20 ft²; 20 ft² a seat used so tables are not crammed"
     verified: false
+  - id: s6
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Tungsten Series II 6 kW covers approx. 160 ft² (owner, 28 Nov 2026); Select and Coastal on Affinity On/Off or Dimmer controllers with a wall switch"
+    verified: true
 ---
 
 Die Rendite von Terrassenheizstrahlern ist der Deckungsbeitrag aus Plätzen, die Sie bisher nicht füllen konnten, abzüglich der Kosten, sie zu wärmen, gemessen an den Installationskosten. Berechnen Sie den Mehrumsatz als beheizte Plätze × Belegungen pro Abend × durchschnittlicher Bon × zusätzliche Abende × Anteil der besetzten Plätze; wenden Sie Ihren Deckungsbeitrag an, ziehen Sie die Betriebskosten ab und teilen Sie die Installationskosten durch das monatliche Ergebnis. So erhalten Sie die Amortisation in Monaten – die Zahl, die ein Inhaber, Investor oder Vermieter sehen möchte, bevor er unterschreibt.
@@ -94,7 +101,7 @@ Dieses Beispiel dient der Veranschaulichung, mit US-Werten in US-Dollar; jede Gr
 
 **Annahmen (US-Beispiel):** 40 beheizte Plätze; 1,5 Belegungen pro Abend; 45 US-$ durchschnittlicher Bon; 60 zusätzliche Abende im Jahr; 50 % der Plätze besetzt; 30 % Deckungsbeitrag; sieben Platinum Smart-Heat® Electric 4500 W mit Affinity Smart-Heat® On/Off- oder Dimmer-Steuerung und einem Wandschalter, an diesen Abenden je 5 Stunden in Betrieb; Strom zu 14,07 US-Cent/kWh, dem US-Durchschnitt für Gewerbekunden von Januar bis Mai 2026[^s2]; Installationskosten 35.000 US-$ (7 × 5.000 US-$, ein Platzhalter für ein vollständiges Angebot einschließlich Steuerung, Verkabelung und Genehmigungen, kein Bromic-Preis). [[VERIFY: Installationskosten je Heizstrahler — Vertrieb Gastronomie]]
 
-Sieben Heizstrahler ergeben sich aus der Auslegung für 40 Plätze: 40 × ca. 1,9 m² je Platz = ca. 74 m²[^s5], ÷ (13,3 m² Heizfläche[^s3] × 0,85 für eine teilweise überdachte Terrasse an kühlen Abenden) = 6,6, aufgerundet 7. Siehe [wie viele Heizstrahler eine Terrasse mit 40 Plätzen braucht](item:COM-IN-KB1).
+Sieben Heizstrahler ergeben sich aus der Auslegung für 40 Plätze: 40 × ca. 1,9 m² je Platz = ca. 74 m²[^s5], ÷ (13,3 m² Heizfläche[^s3] × 0,85 für eine teilweise überdachte Terrasse an kühlen Abenden) = 6,6, aufgerundet 7. Tungsten Select mit 6 kW schafft es mit sechs: ca. 74 m² ÷ (ca. 14,9 m²[^s6] × 0,85) = 5,9, aufgerundet 6, bei 6 × 6 kW × 5 h × 60 Abende = 10.800 kWh Verbrauch im Jahr. Siehe [wie viele Heizstrahler eine Terrasse mit 40 Plätzen braucht](item:COM-IN-KB1).
 
 - Mehrumsatz: 40 × 1,5 × 45 US-$ × 60 × 0,5 = **81.000 US-$ im Jahr**
 - Mehrdeckungsbeitrag: 81.000 US-$ × 30 % = **24.300 US-$**
@@ -123,7 +130,7 @@ Teilen Sie diese Tabelle mit dem, der unterschreibt. Ein Vorhaben, das sich auch
 ## Details, die leicht übersehen werden
 
 - **Die vollständigen Installationskosten.** Die Heizstrahler sind eine Position unter mehreren. Steuerung, Stromkreise oder Gasleitung, Montage, Genehmigungen und gegebenenfalls die Lagerung von Flüssiggas gehören ebenfalls dazu, und Bromic empfiehlt ein Komplettangebot.[^s4]
-- **Die Steuerung.** Jeder Heizstrahler arbeitet mit seiner Steuerung als vollständiges System: ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und ein Wandschalter bei Platinum, das Eclipse-Steuergerät bei Eclipse. WLAN- und App-Funktionen – Zonen, Zeitpläne, Timer – setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind.[^s3]
+- **Die Steuerung.** Jeder Heizstrahler arbeitet mit seiner Steuerung als vollständiges System: ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und ein Wandschalter bei Platinum und Tungsten Electric, Select und Coastal eingeschlossen,[^s6] das Eclipse-Steuergerät bei Eclipse. WLAN- und App-Funktionen – Zonen, Zeitpläne, Timer – setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind.[^s3]
 - **Die Stunden, die Sie tatsächlich heizen.** Zonen nach Bereichen und Zeitpläne nach dem Reservierungsbuch binden die Betriebskosten an die Gästezahl.
 - **Der Umgang mit Brennstoff.** Flüssiggas bringt Arbeit mit Flaschen und Lagerung mit sich, dargestellt im [Kostenvergleich über fünf Jahre](item:COM-CO-01).
 - **Genehmigungen und Lieferzeit.** Heizstrahler verdienen erst, wenn sie für die Saison abgenommen sind, planen Sie also mit [der Checkliste zu Genehmigungen](item:COM-PP-01).
@@ -171,3 +178,4 @@ Bringen Sie Ihre eigenen Abende in die Zahlen – fordern Sie Ihre Renditebewert
 [^s3]: Bromic Heating, Lookbook 2026.
 [^s4]: Bromic Heating, Planning Guide US v1.2, 2021.
 [^s5]: Restaurant Furniture, Leitfaden zur Bestuhlungskapazität (NAFEM-Flächenplanung).
+[^s6]: Bromic Heating, Einführungsunterlagen Tungsten Series II und Entscheidung des Herstellers, 28. Nov. 2026.

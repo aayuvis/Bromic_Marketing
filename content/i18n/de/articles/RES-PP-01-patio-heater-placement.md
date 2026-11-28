@@ -18,7 +18,7 @@ owner_review: Marketing
 status: draft
 gated: false
 related: [RES-CO-01, RES-BY-01, RES-PP-KB1, ARC-PP-01]
-updated: 2026-11-16
+updated: 2026-11-28
 lang: de
 translation_of: RES-PP-01
 translation_status: machine-draft
@@ -52,6 +52,20 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s5
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II: 65/100/130/160 ft² at 2/3/4/6 kW, Coastal 4 and 6 kW (owner, 28 Nov 2026); recessed Series II at least 94 in floor to face; dual fan-ventilated low-clearance recess kit, 7.5 in cavity, recess box supplied"
+    verified: true
+  - id: s6
+    publisher: Bromic Heating
+    title: "Heat The Pergola · Bromic Planning Guide 2027 (draft white paper; Series II and Platinum low-clearance recess kit manuals; owner height guidance, 27 Nov 2026)"
+    year: 2026
+    url: reports/white-papers/pergola-2027/Bromic-Heat-The-Pergola-Planning-Guide-2027.pdf
+    supports: "Recommended heights: Tungsten 2 and 3 kW 8–9 ft, 4 kW 8–10 ft, 6 kW 8–12 ft; Platinum 2300 and 3400 W 8–9 ft, 4500 W 8–10 ft; Eclipse head 8–9 ft (owner, 27 Nov 2026)"
+    verified: true
 ---
 
 Bromic empfiehlt, einen elektrischen Heizstrahler im Außenbereich an der Wand mindestens ca. 1,83 m über dem Boden zu montieren und an der Decke mindestens ca. 2,44 m.[^s1] Das sind Mindestwerte. Die richtige Höhe für Ihren Heizstrahler hängt von seiner Leistung ab, und die Installationsanleitung Ihres Modells nennt den genauen Wert sowie den Abstand, den er zur Decke und zu allem braucht, was brennen kann.[^s1] Innerhalb dieser Grenzen platzieren Sie jeden Heizstrahler so, dass seine Wärme auf die Menschen am Tisch fällt und nicht auf den Boden vor ihnen.
@@ -62,9 +76,12 @@ Bromic empfiehlt, einen elektrischen Heizstrahler im Außenbereich an der Wand m
 |---|---|---|
 | Wand, elektrisch | ca. 1,83 m[^s1] | Leistung des Geräts; die Installationsanleitung des Modells |
 | Decke, elektrisch | ca. 2,44 m[^s1] | Leistung des Geräts; der Abstand zur Decke hängt von der Leistung ab[^s1] |
-| Eingelassen, elektrisch (Platinum, Tungsten Electric) | Laut Installationsanleitung [[VERIFY: Montagehöhen beim Einbau je Modell — Produktteam]] | Einbaurahmen und Deckenhohlraum |
-| Eclipse-Pendelleuchte | Laut Installationsanleitung [[VERIFY: Montagehöhe des Eclipse und Wahl der Stange — Produktteam]] | Stange: einzeln 200 mm, 610 mm oder 1220 mm, doppelt oder gebogen[^s2] |
+| Eingelassen, Tungsten Series II | Mindestens 2,40 m vom Boden bis zur Gerätefront[^s5] | Einbausatz für geringe Einbautiefe, Hohlraum 190 mm[^s5] |
+| Eingelassen, Platinum | Laut Installationsanleitung [[VERIFY: Montagehöhen beim Einbau je Modell — Produktteam]] | Einbaurahmen und Deckenhohlraum |
+| Eclipse-Pendelleuchte | Kopf auf 2,4–2,7 m empfohlen[^s6] [[VERIFY: Montagehöhe des Eclipse und Wahl der Stange — Produktteam]] | Stange: einzeln 200 mm, 610 mm oder 1220 mm, doppelt oder gebogen[^s2] |
 | Tungsten Freestanding Gas | Freistehend; keine Montagehöhe | Abstand zu brennbaren Materialien und nach oben, laut Anleitung [[VERIFY — Produktteam]] |
+
+Innerhalb der Mindestwerte empfiehlt Bromic Tungsten 2 und 3 kW auf 2,4–2,7 m, 4 kW auf 2,4–3,0 m und 6 kW auf 2,4–3,7 m sowie Platinum 2300 und 3400 W auf 2,4–2,7 m und 4500 W auf 2,4–3,0 m.[^s6]
 
 Ein höher montierter Heizstrahler ist nicht immer ein wärmerer. Die Heizfläche hängt von der Montagehöhe ebenso ab wie vom Modell, von der Umgebung und von der Installation.[^s2] Hängt er zu hoch, erreicht weniger Wärme Ihren Sitzbereich; hängt er zu tief, unterschreitet er seinen Mindestwert. Unter einer hohen Decke bringen Abhängestangen Platinum- und Tungsten-Electric-Heizstrahler auf eine wirksame Höhe.[^s1]
 
@@ -89,7 +106,7 @@ Verteilen Sie Ihre Heizstrahler so, dass sich ihre Heizflächen über dem Sitzbe
 | Heizstrahler | Heizfläche je Gerät (ca.)[^s2] |
 |---|---|
 | Platinum Smart-Heat Electric (2300/3400/4500 W) | 6–13 m² |
-| Tungsten Smart-Heat Electric, Coastal und Select | 6–13 m² |
+| Tungsten Smart-Heat Electric Series II, 2 / 3 / 4 / 6 kW | ca. 6 / 9 / 12 / 15 m²[^s5] |
 | Eclipse Smart-Heat Electric / Freestanding Electric | 11 m² |
 | Tungsten Smart-Heat Freestanding Gas | 20 m² |
 
@@ -104,10 +121,10 @@ Der Abstand zu brennbaren Materialien ist der Mindestabstand zwischen einem Heiz
 Es gibt mehrere elegante Wege, innerhalb dieser Vorgaben zu gestalten:
 
 - **Bei Gasheizstrahlern** verringern zweilagige Hitzeschilde aus Edelstahl den nötigen Abstand über dem Gerät, und Deckenstangen tragen zwei Geräte Rücken an Rücken unter flachen oder geneigten Decken.[^s1]
-- **Bei elektrischen Heizstrahlern** setzen Einbaurahmen Platinum und Tungsten Electric bündig in einen Dachhohlraum, ausgeführt nach den Einbauabständen der Anleitung.[^s1] Die Tungsten-Kollektionen Select und Coastal ergänzen den Einbau mit geringem Abstand.[^s2]
+- **Bei elektrischen Heizstrahlern** setzen Einbaurahmen Platinum bündig in einen Dachhohlraum, ausgeführt nach den Einbauabständen der Anleitung.[^s1] Tungsten Select und Coastal werden mit einem doppelt lüftergekühlten Einbausatz für geringe Einbautiefe in einen Hohlraum von 190 mm eingelassen, Einbaukasten inklusive.[^s5]
 - **Rund um Textilien** halten Sie Stoffe, Schirme und Kissen aus dem Wärmeweg. Als allgemeinen Hinweis zur Heizungssicherheit im Haushalt empfiehlt die US-Brandschutzorganisation NFPA, alles Brennbare mindestens ca. 0,9 m von Heizgeräten fernzuhalten.[^s3] [[VERIFY: Wortlaut des NFPA-Hinweises; gerätespezifische Abstände stammen aus der Anleitung — Marketing]]
 
-![Tungsten Coastal, bündig in eine weiße Decke eingelassen](img:l-005-022)
+![Tungsten Coastal, mit dem Einbausatz für geringe Einbautiefe in eine weiße Decke eingelassen](img:l-005-022)
 
 ## Wie eine Überdachung hilft
 

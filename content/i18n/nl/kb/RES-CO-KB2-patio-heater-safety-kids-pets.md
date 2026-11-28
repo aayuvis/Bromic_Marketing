@@ -17,7 +17,8 @@ owner_review: marketing
 status: draft
 gated: false
 related: [RES-CO-01, RES-PP-01, RES-PP-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
+last_reviewed: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -47,6 +48,13 @@ sources:
     url: https://www.worksafebc.com/en/resources/health-safety/risk-advisory/carbon-monoxide-exposure-from-heaters-in-outdoor-dining-spaces
     supports: "Gas or propane heaters in enclosed spaces risk carbon monoxide exposure; electric heaters are the safest choice where a space is enclosed"
     verified: true
+  - id: s5
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II framework (launch deck, July 2026) and Bromic app details"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Tungsten Select and Coastal rated IPX5 (Series I IPX4); switch heaters off from anywhere and set schedules and timers in the Bromic app, with compatible Affinity controls (no default timer length stated)"
+    verified: true
 lang: nl
 translation_of: RES-CO-KB2
 translation_status: machine-draft
@@ -70,7 +78,8 @@ Dat kunnen ze zijn, als de verwarmer van het juiste type is, volgens de voorschr
 - **Hete oppervlakken.** Verwarmingselementen worden zeer heet – zelfs een middengolfelement, zoals in de elektrische verwarmers van Bromic, wordt volgens de gids van Bromic ongeveer 900 °C.[^s1] Laat niemand de voorkant van een verwarmer aanraken, niet als hij aan staat en ook niet net nadat hij is uitgezet. [[VERIFY: afkoeltijd en oppervlaktetemperatuur van de behuizing per model — productteam]]
 - **Een kindvrije zone.** De Amerikaanse brandweerorganisatie NFPA adviseert een kindvrije zone van ongeveer 1 meter rond kachels en open vuur, en om alles wat kan branden – kussens, speelgoed, dekens – minstens zo ver weg te houden.[^s3]
 - **Huisdieren.** Houd manden en bakjes uit de stralingsrichting, zodat dieren altijd zelf uit de warmte kunnen stappen als ze dat willen. [[VERIFY: eventuele aanwijzingen over huisdieren in de handleiding van Bromic — productteam]]
-- **Uitzetten.** Met schema's en timers in de Bromic Smart-Heat app stopt de warmte als de avond voorbij is; daarvoor zijn compatibele Affinity Smart-Heat Controls nodig, die apart worden verkocht. Elk systeem heeft een bediening – een Affinity On/Off-, Dimmer- of Eclipse-regelaar, of een wandschakelaar.[^s2]
+- **Uitzetten.** Met schema's en timers in de Bromic Smart-Heat app stopt de warmte als de avond voorbij is, en u zet de verwarmers waar u ook bent uit met uw telefoon; voor beide zijn compatibele Affinity Smart-Heat Controls nodig, die apart worden verkocht.[^s2][^s5] Elk systeem heeft een bediening – een Affinity On/Off-, Dimmer- of Eclipse-regelaar, of een wandschakelaar.[^s2]
+- **Regen en spatwater.** Tungsten Smart-Heat® Electric Select en Coastal hebben beschermingsgraad IPX5, een stap hoger dan IPX4 bij Series I, dus een natte avond is ingecalculeerd; zet ze uit voordat iemand het terras schoonmaakt of afspuit.[^s5]
 
 Controleer de installatie-eisen bij je gemeente en laat het werk doen door een vakbekwaam elektrotechnisch installateur of gasinstallateur.
 

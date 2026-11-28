@@ -22,7 +22,7 @@ owner_review: verkoop vakhandel
 status: draft
 gated: false
 related: [BLD-AW-01, BLD-IN-01, BLD-PP-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -50,11 +50,18 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Recess kits permit flush mounting in roof cavities for Platinum and Tungsten Electric; suspension poles for high ceilings; home automation (Lutron, Crestron, Control4)"
+    supports: "Recess kits for mounting in roof cavities for Platinum and Tungsten Electric; suspension poles for high ceilings; home automation (Lutron, Crestron, Control4)"
+    verified: true
+  - id: s5
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Builder ladder (owner, 27–28 Nov 2026): Good Tungsten Classic (black, 2-year warranty, from Jan 2027), Better Tungsten Select (single post, black/white/graphite, IPX5, 3 years heater and 7 years elements), Best Platinum Electric, Eclipse the centrepiece; Classic and Select give the same heat: 65/100/130/160 ft² at 2/3/4/6 kW; low-clearance recess kit 7.5 in cavity; design-style defaults"
     verified: true
 ---
 
-De eenvoudigste manier om buitenwarmte aan te bieden is in drie niveaus die één voorbekabeling delen. Good is één verwarmde zone met een eenvoudige On/Off-bediening, Better is twee of meer zones met dimbediening, en Best is ingebouwde verwarmers met bediening via de app en het smart home. Elk niveau bevat de bijbehorende Affinity Smart-Heat®-bediening, zodat kopers een niveau van comfort en afwerking kiezen, terwijl uw bouwteam dezelfde voorbekabeling aanlegt, welk niveau er ook verkocht wordt.
+De eenvoudigste manier om buitenwarmte aan te bieden is in drie niveaus die één voorbekabeling delen. Good is Tungsten Classic in één verwarmde zone met een eenvoudige On/Off-bediening. Better is Tungsten Select, dezelfde warmte in een slanker ontwerp op één paal en in drie kleuren, over twee of meer dimbare zones. Best is Platinum Electric, vlak ingebouwd, met bediening via de app en het smart home. Eclipse is in elk niveau het middelpunt: warmte en licht in één hanger boven de eettafel[^s5]. Elk niveau bevat de bijbehorende Affinity Smart-Heat®-bediening, zodat kopers een niveau van comfort en afwerking kiezen, terwijl uw bouwteam dezelfde voorbekabeling aanlegt, welk niveau er ook verkocht wordt.
 
 ![Lounge onder een houten pergola in de schemering, verwarmd door verwarmers erboven](img:l-006-028)
 
@@ -66,19 +73,21 @@ Een vast pakket beschermt ook de bouw. De installateur weet wat hij moet voorber
 
 ## Wat elk niveau bevat
 
-De producten hieronder zijn actuele Bromic-modellen. Het verwarmde oppervlak is een benadering en hangt af van model, montagehoogte en omstandigheden[^s1]. Prijzen worden hier niet gepubliceerd.
+De producten hieronder vormen de Bromic-niveaus voor bouwbedrijven; Tungsten Classic volgt in januari 2027, wanneer Tungsten Series I is uitverkocht[^s5]. Het verwarmde oppervlak is een benadering en hangt af van model, montagehoogte en omstandigheden[^s1]. Prijzen worden hier niet gepubliceerd.
 
 | | Good | Better | Best |
 |---|---|---|---|
 | Belofte aan de koper | Warm waar je zit | Warm waar je zit, op het niveau dat je wilt | Warmte die je voelt, niet ziet |
 | Typische ruimte | Overdekt terras, één zit- of eethoek | Terras met eet- en loungedeel, of buitenkeuken | Buitenkamer, pergola of overstek waar de koper naar kijkt |
-| Verwarmers | Platinum Smart-Heat Electric, opbouw aan plafond of muur | Platinum Smart-Heat Electric in twee of meer zones, of Eclipse-hangers boven een tafel | Platinum Smart-Heat Electric vlak ingebouwd met inbouwsets |
-| Gegevens verwarmer | 2300, 3400 of 4500 W; elk ca. 6,0–13,3 m²[^s1] | Als Good; Eclipse ca. 11,2 m², 33/66/100% vermogen, dimbaar randlicht[^s1] | Als Good; zwart of wit; Classic of Marine[^s1] |
-| Bediening (inbegrepen) | Affinity Smart-Heat On/Off-regelaar + handmatige wandschakelaar | Affinity Smart-Heat Dimmer-regelaar per zone (Eclipse-regelaar voor Eclipse) + wandschakelaar | Affinity Smart-Heat-regelaars per zone + wandschakelaar + Bromic Smart-Heat-app; integratie met Alexa, Google Assistant, Control4, Crestron of Lutron |
+| Verwarmers | Tungsten Classic, montage aan muur, plafond of balk | Tungsten Select in twee of meer zones, op één paal, aan muur of plafond, of ingebouwd met de inbouwset voor geringe inbouwdiepte | Platinum Smart-Heat Electric vlak ingebouwd met inbouwsets |
+| Gegevens verwarmer | 2, 3, 4 of 6 kW; elk ca. 6, 9, 12 of 15 m²; zwart; 2 jaar garantie[^s5] | Dezelfde warmte als Classic; IPX5; zwart, wit of grafiet; 3 jaar op het toestel, 7 jaar op de elementen[^s5] | 2300, 3400 of 4500 W; elk ca. 6,0–13,3 m²; zwart of wit; Classic of Marine[^s1] |
+| Bediening (inbegrepen) | Affinity Smart-Heat On/Off-regelaar + handmatige wandschakelaar | Affinity Smart-Heat Dimmer-regelaar per zone + wandschakelaar | Affinity Smart-Heat-regelaars per zone + wandschakelaar + Bromic Smart-Heat-app; integratie met Alexa, Google Assistant, Control4, Crestron of Lutron |
 | Elektra | Eén eigen groep per verwarmer | Eén eigen groep per verwarmer, gegroepeerd per zone | Als Better, plus timmerwerk voor inbouwsets en een laagspanningsroute naar de plek van de AV-/domotica-installatie |
 | Prijs | [[VERIFY: prijs per niveau — verkoop vakhandel]] | [[VERIFY: prijs per niveau — verkoop vakhandel]] | [[VERIFY: prijs per niveau — verkoop vakhandel]] |
 
 App, schema's en spraakbediening in Best vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht, en integratie met het smart home verschilt per systeem en kan extra hardware of configuratie vragen[^s1]. Zet dit op de meerwerklijst, zodat elke koper weet dat app-bediening bij het Best-niveau hoort.
+
+Voeg in elk niveau Eclipse toe boven de eettafel: ca. 11,2 m², 33/66/100% vermogen en dimbaar randlicht, op een eigen Eclipse-regelaar met wandschakelaar[^s1]. Classic en Select geven dezelfde warmte; bepaal dus eerst het aantal voor het terras en laat de koper daarna de look kiezen[^s5].
 
 ## Bediening hoort in elk niveau
 
@@ -94,7 +103,7 @@ Ontwerp de voorbekabeling voor Best en u kunt elk niveau verkopen. In de praktij
 - Leg een eigen groep aan naar elke positie, door de installateur bepaald aan de hand van het typeplaatje en volgens NEN 1010.
 - Plaats een doos op de plek van de regelaar, meestal binnen bij de terrasdeur.
 - Laat een route vrij naar de plek van de AV- of domotica-installatie voor het geval Best verkocht wordt.
-- Timmer voor inbouwsets, waarmee Platinum- en Tungsten Electric-verwarmers vlak in de plafondruimte worden gemonteerd[^s4], overal waar het overstek dat toelaat [[VERIFY: timmermaten voor inbouwsets per model — productteam]].
+- Timmer voor inbouwsets overal waar het overstek dat toelaat: Platinum komt vlak in de plafondruimte[^s4]; Tungsten Select wordt ingebouwd met de inbouwset voor geringe inbouwdiepte met dubbele ventilatoren, in een holte van 190 mm, met meegeleverde inbouwkast[^s5] [[VERIFY: timmermaten voor inbouwsets per model — productteam]].
 
 Wordt Good verkocht, dan worden de ongebruikte posities afgedopt en gelabeld, en kan de bewoner later een niveau omhoog zonder afgewerkt werk open te maken. De [checklist voor voorbekabeling](item:BLD-IN-01) geeft de details.
 
@@ -102,7 +111,7 @@ Wordt Good verkocht, dan worden de ongebruikte posities afgedopt en gelabeld, en
 
 ## De niveaus presenteren in de showroom
 
-Begin met het moment en introduceer dan het niveau. "In oktober buiten eten" verkoopt Good, "eten en bij de vuurkorf zitten, elk met een eigen warmte" verkoopt Better, en "een plafond waar je niets van ziet behalve warmte" verkoopt Best.
+Begin met het moment en introduceer dan het niveau. "In oktober buiten eten" verkoopt Good, "eten en bij de vuurkorf zitten, elk met een eigen warmte" verkoopt Better, en "een plafond waar je niets van ziet behalve warmte" verkoopt Best. Laat de stijl van de woning de serie bepalen: bij een moderne of minimalistische woning toont u eerst Platinum en Eclipse; bij een overgangs- of landelijke stijl Tungsten Select in de kleur van de kozijnen; aan het water Tungsten Coastal of Platinum Electric Marine[^s5].
 
 Houd drie dingen helder op de meerwerklijst:
 
@@ -129,7 +138,7 @@ Bied het pakket aan bij het tekenen van het contract, vóór de elektrische ruwb
 ## FAQ
 
 ### Hoeveel niveaus moet een aannemer aanbieden voor buitenverwarming?
-Drie is genoeg. Good, Better en Best staan voor één zone, meerdere dimbare zones en ingebouwde slimme bediening, en meer niveaus vertragen meestal het gesprek in de showroom.
+Drie is genoeg. Good, Better en Best staan voor Tungsten Classic in één zone, Tungsten Select in meerdere dimbare zones en ingebouwde Platinum met slimme bediening, met Eclipse boven de tafel in elk niveau, en meer niveaus vertragen meestal het gesprek in de showroom.
 
 ### Kan een koper later van Good naar Best?
 Ja, als de voorbekabeling voor Best is ontworpen. Met groepen en dozen op elke positie wordt een latere upgrade een eenvoudige kwestie van afmonteren in plaats van een verbouwing.
@@ -152,3 +161,4 @@ Klaar om warmte op uw meerwerklijst te zetten? Vraag de Good-Better-Best-gids aa
 [^s2]: Bromic, Outdoor Living Trends 2026, Amerikaans huiseigenarenonderzoek door Atomik Research.
 [^s3]: NAHB, What Home Buyers Really Want, editie 2024 (samenvatting op Eye on Housing).
 [^s4]: Bromic, Outdoor Heating Planning Guide US v1.2, 2021.
+[^s5]: Bromic, lanceringsmateriaal Tungsten Series II, training voor bouwbedrijven en besluiten van de fabrikant, nov. 2026.

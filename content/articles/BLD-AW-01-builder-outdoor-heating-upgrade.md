@@ -19,7 +19,7 @@ owner_review: Trade sales
 status: draft
 gated: false
 related: [BLD-CO-01, BLD-IN-01, BLD-PP-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: National Association of Home Builders (Eye on Housing)
@@ -91,6 +91,13 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s11
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Builder ladder: Good Tungsten Classic, Better Tungsten Select, Best Platinum Electric, Eclipse the centrepiece; Classic and Select give the same heat (owner, 27–28 Nov 2026); Select 2/3/4/6 kW, 65/100/130/160 ft², single post, black, white or graphite; low-clearance recess kit 7.5 in cavity; the three moments (at design, after framing, after finish) from the builder training deck D1"
+    verified: true
 ---
 
 The outdoor upgrades buyers value most begin with the patio, and the one that brings a patio to life is warmth. In NAHB's 2024 buyer survey, a patio was rated essential or desirable by 86% of buyers, level with the laundry room at the top of the list[^s1]. Built-in radiant heat, pre-wired at rough-in and finished with its controls, turns that patio from a summer slab into a room the family gathers in on a cool evening.
@@ -134,17 +141,23 @@ The most successful packages ask the buyer for one decision and add one line to 
 
 | Package element | What it means on site | Notes |
 |---|---|---|
-| Heaters | Platinum Smart-Heat Electric, 2300 W, 3400 W or 4500 W, recessed, ceiling or wall mount | Heats approx. 65–143 ft² per heater, depending on model and size[^s9] |
+| Heaters | Tungsten Smart-Heat Electric Classic or Select, 2, 3, 4 or 6 kW, on the beam, wall, ceiling or single post; or Platinum Smart-Heat Electric, 2300 W, 3400 W or 4500 W, recessed, ceiling or wall mount | Tungsten approx. 65, 100, 130 or 160 ft² by output[^s11]; Platinum approx. 65–143 ft² per heater, depending on model and size[^s9] |
 | Controls | Affinity Smart-Heat On/Off or Dimmer controller, plus a manual wall switch | Controls are part of the package, not an add-on |
 | App and smart home | Bromic Smart-Heat app for zones, schedules and timers; works with Alexa, Google Assistant, Control4, Crestron and Lutron | Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately; integration may need extra hardware[^s9] |
 | Electrical | Dedicated circuit per heater or zone, roughed in before drywall or soffit | See the [rough-in checklist](item:BLD-IN-01) |
-| Mounting | Recess kits for flush soffits; wall mounts at least 72" above the floor, ceiling mounts at least 96" (varies with output) | Confirm with the product manual and the local building authority |
+| Mounting | Recess kits: Platinum sits flush, Tungsten Select recesses with the dual fan-ventilated low-clearance kit in a 7.5 in cavity[^s11]; wall mounts at least 72" above the floor, ceiling mounts at least 96" (varies with output) | Confirm with the product manual and the local building authority |
 
-Tiers make the package easier to sell. A one-zone On/Off package, a two-zone dimmable package and a recessed, app-controlled package give your sales team clear answers for every buyer, and the [Good, better, best guide](item:BLD-CO-01) sets them out.
+Tiers make the package easier to sell. Good is Tungsten Classic, Better is Tungsten Select – the same heat at two price points, so the buyer chooses the look – and Best is Platinum Electric, with an Eclipse pendant over the dining table as the centrepiece[^s11]. A one-zone On/Off package, a two-zone dimmable package and a recessed, app-controlled package give your sales team clear answers for every buyer, and the [Good, better, best guide](item:BLD-CO-01) sets them out.
 
 ## Getting Heat Onto Every Plan
 
-The usual obstacles are all easily solved at the plan stage.
+The usual obstacles are all easily solved at the plan stage. When heat is decided sets what it costs[^s11]:
+
+| Decided | What it takes |
+|---|---|
+| At design or pre-framing | A line on the electrical plan, blocking and boxes at rough-in; the heater sits over the table, recessed if you like |
+| After framing, before close-in | A change order and an extra trip for the electrician |
+| After finish | Opened ceilings or walls, patching, surface conduit, and often no recess option at all |
 
 - **Deciding late.** Once the soffit is closed, adding heat means opening finished work, so rough-in is where it costs least.
 - **Leaving the controls without an owner.** A heater with no planned switch location tends to become a callback. Place the Affinity Smart-Heat® controller on the electrical plan alongside the heater.
@@ -188,3 +201,4 @@ Ready to add warmth to your option sheet? Get the builder program guide.
 [^s7]: Houzz, 2024 U.S. Houzz Outdoor Trends Study.
 [^s8]: Bromic, Outdoor Living Trends 2026, US Homeowner Survey by Atomik Research.
 [^s9]: Bromic, Lookbook 2026.
+[^s11]: Bromic, Tungsten Series II launch material, builder training and owner decisions, Nov 2026.

@@ -17,11 +17,11 @@ hero: w-bromic-tungsten-electric-patio-heater
 images: [w-bromic-sep18th-3-1]
 owner_review: Marketing
 technical_reviewer: Produktteam
-last_reviewed: 2026-10-29
+last_reviewed: 2026-11-28
 status: draft
 gated: false
 related: [BLD-BY-01, BLD-IN-KB1, BLD-BY-KB1, ARC-BY-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 lang: de
 translation_of: BLOG-01
 translation_status: machine-draft
@@ -92,7 +92,7 @@ sources:
     verified: true
 ---
 
-Ein elektrischer Bromic-Heizstrahler kann mit Halterung oder Stange von der Decke hängen, mit einem Einbaurahmen bündig in der Decke sitzen oder von einer Wandhalterung aus zu Ihren Sitzplätzen geneigt werden. Platinum und Tungsten Electric sitzen an der Wand mindestens 1,83 m und an der Decke mindestens 2,44 m über dem Boden[^s3][^s4]. Jeder Heizstrahler läuft auf einem eigenen Stromkreis mit Affinity Smart-Heat-Steuerung und Wandschalter, installiert von einem eingetragenen Elektrofachbetrieb.
+Ein elektrischer Bromic-Heizstrahler kann mit Halterung oder Stange von der Decke hängen, mit einem Einbaurahmen in die Decke eingelassen werden (Platinum bündig; Tungsten mit seinem Einbausatz für geringe Einbautiefe) oder von einer Wandhalterung aus zu Ihren Sitzplätzen geneigt werden. Platinum und Tungsten Electric sitzen an der Wand mindestens 1,83 m und an der Decke mindestens 2,44 m über dem Boden[^s3][^s4]. Jeder Heizstrahler läuft auf einem eigenen Stromkreis mit Affinity Smart-Heat-Steuerung und Wandschalter, installiert von einem eingetragenen Elektrofachbetrieb.
 
 *Halten Sie sich an die Installationsanleitung des jeweiligen Modells. Elektroarbeiten muss ein eingetragener Elektrofachbetrieb nach DIN VDE 0100 ausführen; klären Sie die Anforderungen mit Ihrem Bauamt ab. [[VERIFY: current VDE and DVGW rules for outdoor heaters — Partner Deutschland]]*
 
@@ -105,7 +105,7 @@ Am besten beginnen Sie mit dem Blick nach oben. Eine geschlossene Decke oder ein
 | Montageart | Geeignet für | Heizstrahler | Wichtiger Wert |
 |---|---|---|---|
 | Decke (Halterung oder Stange) | Überdachte Terrassen, Pergolen, hohe Decken | Platinum, Tungsten, Cobalt, Eclipse Electric | Heizstrahler mindestens 2,44 m über dem Boden (auch bei Cobalt)[^s3][^s5] |
-| Eingelassen (bündig) | Neubauten und Nachrüstungen mit Deckenhohlraum | Platinum, Platinum Marine, Tungsten | Hohlraum je nach Einbaurahmen ca. 180 mm bis 536 mm[^s1] |
+| Eingelassen (Platinum bündig; Tungsten mit Einbausatz für geringe Einbautiefe) | Neubauten und Nachrüstungen mit Deckenhohlraum | Platinum, Platinum Marine, Tungsten | Hohlraum je nach Einbaurahmen ca. 180 mm bis 536 mm[^s1] |
 | Wandhalterung | Offene Terrassen, gewölbte oder schräge Decken | Platinum, Platinum Marine, Tungsten, Cobalt | Mindestens 1,83 m über dem Boden (auch bei Cobalt); Neigung je nach Modell 15–45 Grad[^s1][^s3] |
 
 ## Höhen, Gewichte und Stromaufnahme, Modell für Modell
@@ -130,7 +130,7 @@ Die Deckenmontage ist eine elegante Wahl für überdachte Bereiche und für die 
 
 ## Eine nahtlose Decke mit einem Einbau-Heizstrahler
 
-Der Einbau hinterlässt eine klare, bündige Decke, in die sich der Heizstrahler nahtlos in die Architektur einfügt, und ist für Platinum, Platinum Marine und Tungsten Electric möglich[^s1]. Die Tiefe Ihres Deckenhohlraums bestimmt den Einbaurahmen:
+Der Einbau hinterlässt eine klare Decke, in die sich der Heizstrahler nahtlos in die Architektur einfügt, und ist für Platinum, Platinum Marine und Tungsten Electric möglich[^s1]; Platinum sitzt bündig, Tungsten Select und Coastal werden mit einem doppelt lüftergekühlten Einbausatz für geringe Einbautiefe in einen Hohlraum von 190 mm eingelassen. Die Tiefe Ihres Deckenhohlraums bestimmt den Einbaurahmen:
 
 - Einbaurahmen Tungsten Electric: mindestens ca. 536 mm [[VERIFY: 21.1 in (ca. 536 mm) hier gegenüber 20 in (ca. 508 mm) im Beitrag zum Einbau — Produktteam]][^s1]
 - Standard-Einbaurahmen Platinum: mindestens ca. 254 mm, je nach Modell[^s1]

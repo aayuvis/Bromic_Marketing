@@ -18,7 +18,7 @@ owner_review: Fachhandelsvertrieb
 status: draft
 gated: false
 related: [BLD-CO-01, BLD-IN-01, BLD-PP-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: National Association of Home Builders (Eye on Housing)
@@ -90,6 +90,13 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s11
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Builder ladder: Good Tungsten Classic, Better Tungsten Select, Best Platinum Electric, Eclipse the centrepiece; Classic and Select give the same heat (owner, 27–28 Nov 2026); Select 2/3/4/6 kW, 65/100/130/160 ft², single post, black, white or graphite; low-clearance recess kit 7.5 in cavity; the three moments (at design, after framing, after finish) from the builder training deck D1"
+    verified: true
 lang: de
 translation_of: BLD-AW-01
 translation_status: machine-draft
@@ -137,17 +144,25 @@ Die erfolgreichsten Pakete verlangen vom Käufer eine einzige Entscheidung und f
 
 | Paketbestandteil | Was es auf der Baustelle bedeutet | Hinweise |
 |---|---|---|
-| Heizstrahler | Platinum Smart-Heat Electric, 2300 W, 3400 W oder 4500 W, eingelassen, an Decke oder Wand montiert | Beheizt je Heizstrahler ca. 6–13 m², je nach Modell und Größe[^s9] |
+| Heizstrahler | Tungsten Smart-Heat Electric Classic oder Select, 2, 3, 4 oder 6 kW, am Balken, an Wand oder Decke oder am einzelnen Mast; oder Platinum Smart-Heat Electric, 2300 W, 3400 W oder 4500 W, eingelassen, an Decke oder Wand montiert | Tungsten ca. 6, 9, 12 oder 15 m² je nach Leistung[^s11]; Platinum je Heizstrahler ca. 6–13 m², je nach Modell und Größe[^s9] |
 | Steuerung | Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät plus manueller Wandschalter | Die Steuerung ist Teil des Pakets, kein Zubehör |
 | App und Smart Home | Bromic Smart-Heat App für Zonen, Zeitpläne und Timer; funktioniert mit Alexa, Google Assistant, Control4, Crestron und Lutron | WLAN- und App-Funktionen erfordern kompatible Affinity Smart-Heat Steuerungen, die separat erhältlich sind; die Integration kann zusätzliche Hardware erfordern[^s9] |
 | Elektro | Eigener Stromkreis je Heizstrahler oder Zone, in der Rohinstallation vor dem Trockenbau oder dem Schließen der Untersicht vorbereitet | Siehe die [Checkliste zur Rohinstallation](item:BLD-IN-01) |
-| Montage | Einbaurahmen für bündige Untersichten; Wandmontage mindestens 1,83 m über dem Boden, Deckenmontage mindestens 2,44 m (je nach Leistung) | Mit der Produktanleitung und dem örtlichen Bauamt abstimmen |
+| Montage | Einbausätze: Platinum sitzt bündig, Tungsten Select wird mit dem doppelt lüftergekühlten Einbausatz für geringe Einbautiefe in einen Hohlraum von 190 mm eingelassen[^s11]; Wandmontage mindestens 1,83 m über dem Boden, Deckenmontage mindestens 2,44 m (je nach Leistung) | Mit der Produktanleitung und dem örtlichen Bauamt abstimmen |
 
-Stufen machen das Paket leichter verkäuflich. Ein Paket mit einer Zone und On/Off, ein Paket mit zwei dimmbaren Zonen und ein eingelassenes, per App gesteuertes Paket geben Ihrem Vertrieb klare Antworten für jeden Käufer, und der [Leitfaden Gut, Besser, Premium](item:BLD-CO-01) stellt sie vor.
+Stufen machen das Paket leichter verkäuflich. Gut ist Tungsten Classic, Besser ist Tungsten Select – dieselbe Wärme zu zwei Preisen, der Käufer wählt den Look –, und Premium ist Platinum Electric, mit einer Eclipse-Pendelleuchte über dem Esstisch als Mittelpunkt[^s11]. Ein Paket mit einer Zone und On/Off, ein Paket mit zwei dimmbaren Zonen und ein eingelassenes, per App gesteuertes Paket geben Ihrem Vertrieb klare Antworten für jeden Käufer, und der [Leitfaden Gut, Besser, Premium](item:BLD-CO-01) stellt sie vor.
 
 ## Wärme auf jeden Plan bringen
 
 Die üblichen Hürden lassen sich alle mühelos in der Planungsphase lösen.
+
+Wann über Wärme entschieden wird, bestimmt, was sie kostet[^s11]:
+
+| Entschieden | Was es braucht |
+|---|---|
+| Im Entwurf oder vor dem Rohbau | Eine Linie im Elektroplan, Hölzer und Dosen bei der Rohinstallation; der Heizstrahler sitzt über dem Tisch, auf Wunsch eingelassen |
+| Nach dem Rohbau, vor dem Schließen | Ein Nachtrag und ein zusätzlicher Termin für den Elektriker |
+| Nach der Fertigstellung | Geöffnete Decken oder Wände, Ausbesserungen, Aufputzleitungen und oft gar keine Einbaumöglichkeit |
 
 - **Die Entscheidung fällt spät.** Ist die Untersicht erst geschlossen, heißt Wärme nachrüsten, fertige Bauteile zu öffnen – in der Rohinstallation kostet sie am wenigsten.
 - **Für die Steuerung ist niemand zuständig.** Ein Heizstrahler ohne geplanten Schalterort wird leicht zur Reklamation. Setzen Sie das Affinity Smart-Heat® Steuergerät zusammen mit dem Heizstrahler in den Elektroplan.
@@ -191,3 +206,4 @@ Bereit, Wärme auf Ihr Optionsblatt zu setzen? Fordern Sie den Leitfaden zum Bau
 [^s7]: Houzz, 2024 U.S. Houzz Outdoor Trends Study.
 [^s8]: Bromic, Outdoor Living Trends 2026, US-Hausbesitzerumfrage von Atomik Research.
 [^s9]: Bromic, Lookbook 2026.
+[^s11]: Bromic, Einführungsunterlagen Tungsten Series II, Schulung für Bauträger und Entscheidungen des Herstellers, Nov. 2026.

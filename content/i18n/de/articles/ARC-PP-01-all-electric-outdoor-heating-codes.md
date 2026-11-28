@@ -18,7 +18,7 @@ owner_review: Spezifikation und Compliance
 status: draft
 gated: false
 related: [ARC-IN-01, COM-PP-01, ARC-BY-01]
-updated: 2026-11-16
+updated: 2026-11-28
 lang: de
 translation_of: ARC-PP-01
 translation_status: machine-draft
@@ -108,6 +108,20 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Product coverage and controls; gas follows ANSI Z223.1/NFPA 54, electric NFPA 70"
     verified: true
+  - id: s13
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II Select and Coastal: 65/100/130/160 ft² at 2/3/4/6 kW, Coastal 4 and 6 kW (owner, 28 Nov 2026); IPX5; dual fan-ventilated low-clearance recess kit, 7.5 in cavity"
+    verified: true
+  - id: s14
+    publisher: Bromic Heating
+    title: "How to Use the New Bromic Heating App (blog, updated 23 Jan 2026)"
+    year: 2026
+    url: https://www.bromic.com/blog/how-to-use-the-new-bromic-heating-app/
+    supports: "Bromic app: Affinity controllers only; on/off per heater, 0–100% dimming, a timer per heater, zones, scenes on a 7-day schedule that set on and off times (owner, 28 Nov 2026); Admin/User roles; Bluetooth set-up within 30 ft, then Wi-Fi or Ethernet for remote control; timer durations not stated"
+    verified: true
 ---
 *Dieser Artikel ist eine allgemeine Information für Planungsteams, Stand 29. Oktober 2026. Er ist keine Rechtsberatung. Er beschreibt die Rechtslage in den USA; für Projekte in Deutschland gelten deutsche Vorschriften, die er nicht behandelt. Elektrifizierungsregeln ändern sich schnell und sind Gegenstand laufender Gerichtsverfahren. Klären Sie jedes Projekt mit der zuständigen Behörde, Ihrem Fachplaner für Vorschriften und einem zugelassenen Elektro- bzw. Gasinstallateur ab; in Deutschland sind das Bauamt, ein eingetragener Elektrofachbetrieb (DIN VDE 0100) und ein Gasinstallateur (DVGW-TRGI, TRF).* [[VERIFY: ob und wie deutsche Regeln (z. B. Gebäudeenergiegesetz, Landesrecht) Gas-Heizstrahler im Außenbereich betreffen — Partner Deutschland]]
 
@@ -157,10 +171,12 @@ Elektrische Strahlungswärme beseitigt diese Abhängigkeit. Sie läuft über die
 ## Bromic Elektro-Heizstrahler für jeden Ort
 
 - **Überdachte Terrassen und Untersichten.** Platinum Smart-Heat® Electric, 2300 W, 3400 W oder 4500 W, ca. 6–13 m², eingelassen, an Decke oder Wand[^s12].
-- **Architektonischer Einbau und Küstenlagen.** Tungsten Smart-Heat® Electric Select und Coastal, ca. 6–13 m², mit Einbau bei geringer Einbautiefe[^s12].
+- **Architektonischer Einbau und Küstenlagen.** Tungsten Smart-Heat® Electric Series II, Select und Coastal, ca. 6, 9, 12 oder 15 m² bei 2, 3, 4 oder 6 kW (Coastal 4 und 6 kW), IPX5, mit dem doppelt lüftergekühlten Einbausatz für geringe Einbautiefe in einen Hohlraum von 190 mm eingelassen[^s13].
 - **Offene Terrassen und Pergolen.** Eclipse Smart-Heat® Electric, ca. 11 m², an der Stange montiert, mit dimmbarem Ringlicht, und Eclipse Freestanding, wo sich nichts befestigen lässt[^s12].
 
 Jeder kommt mit seiner Affinity Smart-Heat® Steuerung: einem On/Off-, Dimmer- oder Eclipse-Steuergerät, einem Wandschalter und der Bromic Smart-Heat App für Zeitpläne und Timer. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind[^s12].
+
+Wo eine Vorschrift einen Timer verlangt, wie C403.11.1 in Washington, gibt die App jedem Heizstrahler einen eigenen Timer, führt Szenen nach einem Wochenplan mit Ein- und Ausschaltzeiten aus und schaltet jeden Heizstrahler von überall aus[^s14]. Zeigen Sie den Timer im Steuerungsschema und stimmen Sie ihn mit der zuständigen Behörde ab. Nennen Sie nie eine voreingestellte Timerdauer. [[VERIFY: Timerverhalten und Voreinstellung des Steuergeräts — Produktteam]]
 
 ## Das Wichtigste in Kürze
 
@@ -185,7 +201,7 @@ Der Ninth Circuit entschied 2023, dass der EPCA es verdrängt, und lehnte 2024 e
 Die Ausnahme in NYC LL154 gilt für nicht angeschlossene, zeitweise genutzte Geräte[^s1], aber Brandschutzvorschriften regeln Propanflaschen gesondert. Prüfen Sie die örtlichen Brandschutzvorschriften, bevor Sie sie einplanen.
 
 ### Regeln Energievorschriften Heizstrahler im Freien überhaupt?
-Manche schon. Die gewerbliche Energievorschrift des Bundesstaats Washington verlangt, dass Wärme im Freien Strahlungswärme ist und über Präsenzmelder oder Timer gesteuert wird[^s10].
+Manche schon. Die gewerbliche Energievorschrift des Bundesstaats Washington verlangt, dass Wärme im Freien Strahlungswärme ist und über Präsenzmelder oder Timer gesteuert wird[^s10]. Affinity-Steuergeräte bieten in der Bromic App einen Timer je Heizstrahler und Szenen nach Wochenplan[^s14].
 
 ### Wer sollte die Konformität meines Projekts bestätigen?
 Die zuständige Behörde, Ihr Fachplaner für Vorschriften und ein zugelassener Elektro- bzw. Gasinstallateur; in Deutschland das Bauamt, ein eingetragener Elektrofachbetrieb und ein Gasinstallateur.

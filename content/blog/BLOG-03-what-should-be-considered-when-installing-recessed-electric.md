@@ -10,7 +10,7 @@ audience: [ARC, BLD]
 stage: [IN]
 cell: ARC-IN
 asset: A24
-summary: "Everything to design in before a Platinum or Tungsten Electric heater disappears flush into the ceiling, from lining thickness, cavity depth per kit, weight, water and insulation to the circuit, the Affinity controls and the drawings."
+summary: "Everything to design in before a Platinum or Tungsten Electric heater disappears into the ceiling, from lining thickness, cavity depth per kit, weight, water and insulation to the circuit, the Affinity controls and the drawings."
 primary_keyword: recessed outdoor heater
 secondary_keywords: [flush mount patio heater, recessed patio heater cavity depth, recess kit outdoor heater, built-in electric patio heater]
 ai_prompt: "What do I need to know before recessing an electric outdoor heater into a ceiling?"
@@ -20,11 +20,11 @@ hero: w-residential-belgium-brussels-medows-resid-3
 images: [w-dorrington-homes-platinum-electric-2]
 owner_review: Marketing
 technical_reviewer: Product team
-last_reviewed: 2026-10-29
+last_reviewed: 2026-11-28
 status: draft
 gated: false
 related: [ARC-IN-KB1, ARC-IN-01, ARC-BY-KB1, BLD-IN-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating

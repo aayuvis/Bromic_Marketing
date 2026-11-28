@@ -22,7 +22,7 @@ owner_review: verkoop vakhandel
 status: draft
 gated: false
 related: [BLD-IN-KB1, BLD-IN-KB2, BLD-BY-01, BLD-CO-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -36,7 +36,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Electric heaters follow ANSI/NFPA 70; wall mounts at least 72 in. above floor, ceiling mounts at least 96 in. (varies with output); recess kits for flush mounting; commercial voltages 208/240/277 V; check with local building authority"
+    supports: "Electric heaters follow ANSI/NFPA 70; wall mounts at least 72 in. above floor, ceiling mounts at least 96 in. (varies with output); recess kits; commercial voltages 208/240/277 V; check with local building authority"
     verified: true
   - id: s3
     publisher: EC&M
@@ -80,6 +80,20 @@ sources:
     url: https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70
     supports: "Primary code text: Articles 100, 210, 240, 422, 424"
     verified: false
+  - id: s9
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II: Select 2/3/4/6 kW at 208/240/277 V (2 kW 240 V only); Coastal 4/6 kW at 208/240 V; low-clearance recess kit 7.5 in cavity, dual fan-ventilated, recess box supplied; recessed at least 94 in floor to face; single post with the cable inside, no visible junction box"
+    verified: true
+  - id: s10
+    publisher: Bromic Heating
+    title: "Heat The Pergola · Bromic Planning Guide 2027 (draft white paper; Series II and Platinum low-clearance recess kit manuals; owner height guidance, 27 Nov 2026)"
+    year: 2026
+    url: reports/white-papers/pergola-2027/Bromic-Heat-The-Pergola-Planning-Guide-2027.pdf
+    supports: "Platinum low-clearance recess kit 7.1 in cavity; Affinity On/Off and Dimmer in 1, 2 or 5 channels, each up to 6 kW at 208–277 V: one 6 kW Tungsten a channel"
+    verified: true
 ---
 
 Leg naar elke positie van een verwarmer een eigen groep aan, bepaald aan de hand van het typeplaatje van de verwarmer en gedimensioneerd op continubelasting, met een doos en massief regelwerk op elke positie en een doos op de plek van de regelaar. Dat alles gebeurt voordat de gipsplaat, het overstek of de plafondplaten erop gaan, zodat over groep, doos, regelwerk en bedieningspunt één keer wordt beslist en het afgewerkte plafond later nooit open hoeft.
@@ -96,7 +110,7 @@ Bekabel elk overdekt terras voor waar warmte te verkopen valt, ook als de koper 
 
 ## De spanning en de groep die elke verwarmer nodig heeft
 
-Platinum Smart-Heat® Electric is er in 2300, 3400 en 4500 W[^s1]. Voor de Amerikaanse markt noemt Bromic voedingsopties van 208, 240 en 277 V voor zakelijke projecten[^s2]; het Nederlandse net levert 230 V, 50 Hz. Controleer de spanning van het exacte bestelde model voordat u kabel trekt [[VERIFY: voedingsspanning per Platinum- en Tungsten Electric-model voor de Nederlandse markt, woning en zakelijk — productteam]].
+Platinum Smart-Heat® Electric is er in 2300, 3400 en 4500 W[^s1]. Voor de Amerikaanse markt noemt Bromic voedingsopties van 208, 240 en 277 V voor zakelijke projecten[^s2]; het Nederlandse net levert 230 V, 50 Hz. Tungsten Select is er in 2, 3, 4 en 6 kW (Amerikaanse aansluitingen 208, 240 of 277 V, 2 kW alleen 240 V), Tungsten Coastal in 4 en 6 kW (208 of 240 V)[^s9]. Controleer de spanning van het exacte bestelde model voordat u kabel trekt [[VERIFY: voedingsspanning per Platinum- en Tungsten Electric-model voor de Nederlandse markt, woning en zakelijk — productteam]].
 
 Stroom is watt gedeeld door volt, **I = W ÷ V**. Behandel een buitenverwarmer als continue belasting; de Amerikaanse NEC definieert die als een belasting waarbij de maximale stroom naar verwachting drie uur of langer loopt[^s4]. Eindgroepen voor continue belastingen en voor vaste ruimteverwarming worden daar op ten minste 125% van de belasting gedimensioneerd[^s3][^s4]. In Nederland bepaalt de installateur geleider en beveiliging volgens NEN 1010. [[VERIFY: of NEN 1010 een vergelijkbare toeslag voor langdurige belasting vraagt — Bromic Benelux distributor]]
 
@@ -105,6 +119,10 @@ Stroom is watt gedeeld door volt, **I = W ÷ V**. Behandel een buitenverwarmer a
 | 2300 W | 230 V | 10,0 A |
 | 3400 W | 230 V | 14,8 A |
 | 4500 W | 230 V | 19,6 A |
+| Tungsten 2 kW | 230 V | 8,7 A |
+| Tungsten 3 kW | 230 V | 13,0 A |
+| Tungsten 4 kW | 230 V | 17,4 A |
+| Tungsten 6 kW | 230 V | 26,1 A |
 
 Beveiliging en geleiderdoorsnede kiest de installateur volgens NEN 1010, de installatiehandleiding en het maximum op het typeplaatje; Amerikaanse automaatwaarden en draaddiktes nemen we hier bewust niet over. Dezelfde berekening laat één punt zien dat aandacht verdient:
 
@@ -128,11 +146,11 @@ Houd er rekening mee en vraag het vroeg na. In Nederland heet de vergelijkbare b
 | Regelwerk | Massief regelwerk tussen balken of stijlen om beugel en verwarmer te dragen [[VERIFY: gewicht per model — productteam]] |
 | Hoogte | Muurmontage ten minste 1,83 m boven de vloer; plafondmontage ten minste 2,44 m, afhankelijk van het vermogen[^s2] |
 | Afstanden | Markeer afstanden tot muren, balken en brandbare materialen volgens de handleiding [[VERIFY: afstandentabel per model — productteam]] |
-| Inbouwset | Timmer de opening en de diepte van de plafondruimte voor de inbouwset voordat de platen erop gaan [[VERIFY: ruwe opening en diepte voor de inbouwset per model — productteam]] |
+| Inbouwset | Timmer de opening en de diepte van de plafondruimte voor de inbouwset voordat de platen erop gaan: 190 mm voor Tungsten Select en Coastal, 180 mm voor Platinum[^s9][^s10]; een ingebouwde Tungsten Series II zit minstens 2,40 m boven de vloer, gemeten tot de voorzijde[^s9] [[VERIFY: ruwe opening en diepte voor de inbouwset per model — productteam]] |
 
-![Verwarmer vlak ingebouwd in een wit plafond (Tungsten Coastal)](img:l-005-022)
+![Tungsten Coastal, met de inbouwset voor geringe inbouwdiepte ingebouwd in een wit plafond](img:l-005-022)
 
-Met inbouwsets zitten Platinum- en Tungsten Electric-verwarmers vlak in de plafondruimte[^s2], voor een strakke, naadloze afwerking. Omdat de set het timmerwerk bepaalt, moet hij al tijdens het timmerwerk worden gekozen, ruim voor de afwerking.
+Met inbouwsets zit Platinum vlak in de plafondruimte[^s2], en worden Tungsten Select en Coastal ingebouwd met de inbouwset voor geringe inbouwdiepte met dubbele ventilatoren, met meegeleverde inbouwkast[^s9] – voor een strakke, naadloze afwerking. Op een balk of één paal loopt de kabel van Series II door de paal, zonder zichtbare aansluitdoos[^s9]. Omdat de set het timmerwerk bepaalt, moet hij al tijdens het timmerwerk worden gekozen, ruim voor de afwerking.
 
 ## De bediening waar het gezin haar gebruikt
 
@@ -140,6 +158,7 @@ Zet de regelaar waar het gezin staat als het warmte wil, meestal binnen bij de t
 
 Tijdens de ruwbouw:
 
+- Affinity On/Off- en Dimmer-regelaars zijn er met 1, 2 of 5 kanalen, elk tot 6 kW (Amerikaanse gegevens 208–277 V); een Tungsten van 6 kW neemt dus één kanaal[^s10].
 - Plaats een diepe doos op de plek van de regelaar, op maat van de Affinity-regelaar [[VERIFY: doosmaat voor de Affinity-regelaar en of die in de groep op netspanning wordt opgenomen — productteam]].
 - Leid elke groep van een verwarmer via die plek, of zoals het aansluitschema in de handleiding aangeeft.
 - Laat een route vrij, bijvoorbeeld een lege buis met trekdraad, naar de plek van de AV- of domotica-installatie als slimme bediening te verkopen valt.
@@ -156,7 +175,7 @@ Fotografeer elke positie voordat ze wordt afgedekt, met de doos, het regelwerk, 
 - Eén eigen groep per verwarmer; beveiliging en kabel volgens NEN 1010 en binnen het maximum op het typeplaatje.
 - Aanpak voor aardlekbeveiliging afgestemd met de installateur en, waar nodig, de gemeente.
 - Doos en regelwerk op elke positie; hoogtes van minstens 1,83 m (muur) en 2,44 m (plafond).
-- Openingen voor inbouwsets getimmerd waar vlakke verwarmers te verkopen vallen.
+- Openingen voor inbouwsets getimmerd waar ingebouwde verwarmers te verkopen vallen: 190 mm (Tungsten Select en Coastal), 180 mm (Platinum); een ingebouwde Series II minstens 2,40 m boven de vloer tot de voorzijde.
 - Doos voor de regelaar bij de deur; route naar de plek van de domotica.
 - Ongebruikte posities afgedopt en gelabeld.
 - Foto's van elke positie, met maten, in het projectdossier.
@@ -188,3 +207,5 @@ Download de gids voor voorbekabeling voordat het volgende project wordt getimmer
 [^s6]: Minnesota DLI, overzicht van wijzigingen in de NEC 2026.
 [^s7]: UL Solutions, publicatie en invoering van de NEC 2026.
 [^s8]: NFPA, NFPA 70 National Electrical Code.
+[^s9]: Bromic, lanceringsmateriaal Tungsten Series II en besluiten van de fabrikant, nov. 2026.
+[^s10]: Bromic, Heat The Pergola, Planning Guide 2027 (concept).

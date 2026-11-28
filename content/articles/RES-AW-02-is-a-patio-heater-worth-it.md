@@ -17,11 +17,11 @@ hero: w-tungsten-electric-white-recessed
 images: [w-dsc07397-1, l-016-134]
 owner_review: Marketing
 technical_reviewer: Product team
-last_reviewed: 2026-11-19
+last_reviewed: 2026-11-28
 status: draft
 gated: false
 related: [RES-AW-01, RES-IN-01, RES-CO-01, RES-CO-KB4]
-updated: 2026-11-19
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: National Association of Home Builders (Eye on Housing)
@@ -79,6 +79,13 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s9
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II: 2, 3, 4 and 6 kW, 65/100/130/160 ft² (owner, 28 Nov 2026); warranty Select and Coastal 3 years heater, 7 years elements; Classic 2 years (owner, 27 Nov 2026)"
+    verified: true
 ---
 
 A patio heater is worth it when you already love your outdoor space and lose it to cool evenings. A built-in electric heater costs about $0.42–$0.82 an hour to run at US average rates, warms the seating within seconds and gives back the spring and fall evenings that usually end indoors.[^s4][^s5] If the patio is rarely used even in summer, a heater will not change that.
@@ -109,13 +116,13 @@ The larger decision is the setup, and the right one depends on how you live outs
 
 | | Built-in electric | Freestanding electric | Freestanding gas |
 |---|---|---|---|
-| Example | Tungsten Smart-Heat® Electric, 2000–6000 W[^s7] | Eclipse Smart-Heat® Freestanding[^s6] | Tungsten Smart-Heat® Freestanding Gas, 38,000 BTU[^s6] |
-| Coverage | 65–160 ft² a heater[^s7] | 121 ft²[^s6] | About 215 ft²[^s6] |
+| Example | Tungsten Smart-Heat® Electric Series II, 2, 3, 4 or 6 kW[^s9] | Eclipse Smart-Heat® Freestanding[^s6] | Tungsten Smart-Heat® Freestanding Gas, 38,000 BTU[^s6] |
+| Coverage | 65, 100, 130 or 160 ft² a heater[^s7][^s9] | 121 ft²[^s6] | About 215 ft²[^s6] |
 | Best for | Covered patios, porches, pergolas | Open terraces, moving with the furniture | Open-air spaces with no roof |
 | Controls | Affinity Smart-Heat® On/Off or Dimmer controller, or manual wall switch | Eclipse Dimmer Controller and remote | [[VERIFY: freestanding gas controls — Product team]] |
 | Setup | A circuit and a licensed electrician | An outdoor outlet | A propane cylinder or a gas line |
 
-Built-in heaters are the quietest in the design: nothing on the floor, warmth from above, and on the Tungsten collection a seven-year warranty on the elements.[^s7]
+Built-in heaters are the quietest in the design: nothing on the floor, warmth from above, and on Tungsten Select and Coastal a 3-year warranty on the heater and 7 years on the elements (2 years on Tungsten Classic).[^s9]
 
 ## Questions That Tell You
 
@@ -143,7 +150,7 @@ Yes, within their coverage. Infrared heaters warm the people and furniture in th
 Not usually. A 3400 W electric heater costs about $0.62 an hour at the July 2026 US average electricity price.[^s4]
 
 ### Is a patio heater worth it for a small patio?
-Often more so. One built-in heater of 65–160 ft² can warm a small dining or lounge area.[^s7]
+Often more so. One built-in heater covering 65–160 ft² can warm a small dining or lounge area.[^s7][^s9]
 
 ### Is a fire pit or a patio heater better?
 They do different jobs. A fire pit is a gathering point; an overhead heater warms every seat evenly, and many outdoor spaces use both.

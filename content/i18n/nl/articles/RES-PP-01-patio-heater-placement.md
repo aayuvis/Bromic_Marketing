@@ -18,7 +18,7 @@ owner_review: marketing
 status: draft
 gated: false
 related: [RES-CO-01, RES-BY-01, RES-PP-KB1, ARC-PP-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -48,6 +48,20 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s5
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II: 65/100/130/160 ft² at 2/3/4/6 kW, Coastal 4 and 6 kW (owner, 28 Nov 2026); recessed Series II at least 94 in floor to face; dual fan-ventilated low-clearance recess kit, 7.5 in cavity, recess box supplied"
+    verified: true
+  - id: s6
+    publisher: Bromic Heating
+    title: "Heat The Pergola · Bromic Planning Guide 2027 (draft white paper; Series II and Platinum low-clearance recess kit manuals; owner height guidance, 27 Nov 2026)"
+    year: 2026
+    url: reports/white-papers/pergola-2027/Bromic-Heat-The-Pergola-Planning-Guide-2027.pdf
+    supports: "Recommended heights: Tungsten 2 and 3 kW 8–9 ft, 4 kW 8–10 ft, 6 kW 8–12 ft; Platinum 2300 and 3400 W 8–9 ft, 4500 W 8–10 ft; Eclipse head 8–9 ft (owner, 27 Nov 2026)"
+    verified: true
 lang: nl
 translation_of: RES-PP-01
 translation_status: machine-draft
@@ -62,9 +76,12 @@ De richtlijn van Bromic is om een elektrische buitenverwarmer aan de wand minste
 |---|---|---|
 | Wand, elektrisch | 1,8 m[^s1] | Vermogen van de verwarmer; de installatiehandleiding van het model |
 | Plafond, elektrisch | 2,4 m[^s1] | Vermogen van de verwarmer; de vrije ruimte tot het plafond hangt af van het vermogen[^s1] |
-| Ingebouwd, elektrisch (Platinum, Tungsten Electric) | Volgens de installatiehandleiding [[VERIFY: montagehoogtes per model bij inbouw — productteam]] | Inbouwkit en plafondholte |
-| Eclipse aan een pendel | Volgens de installatiehandleiding [[VERIFY: montagehoogte van de Eclipse en keuze van de pendel — productteam]] | Pendel: enkel van ca. 200, 610 of 1220 mm, dubbel of gebogen[^s2] |
+| Ingebouwd, Tungsten Series II | Minstens 2,40 m van de vloer tot de voorzijde[^s5] | Inbouwset voor geringe inbouwdiepte, holte van 190 mm[^s5] |
+| Ingebouwd, Platinum | Volgens de installatiehandleiding [[VERIFY: montagehoogtes per model bij inbouw — productteam]] | Inbouwkit en plafondholte |
+| Eclipse aan een pendel | Kop op 2,4–2,7 m aanbevolen[^s6] [[VERIFY: montagehoogte van de Eclipse en keuze van de pendel — productteam]] | Pendel: enkel van ca. 200, 610 of 1220 mm, dubbel of gebogen[^s2] |
 | Tungsten Freestanding Gas | Vrijstaand; geen montagehoogte | Afstand tot brandbare materialen en vrije ruimte erboven, volgens de handleiding [[VERIFY — productteam]] |
+
+Binnen de minima beveelt Bromic Tungsten 2 en 3 kW aan op 2,4–2,7 m, 4 kW op 2,4–3,0 m en 6 kW op 2,4–3,7 m, en Platinum 2300 en 3400 W op 2,4–2,7 m en 4500 W op 2,4–3,0 m.[^s6]
 
 Een hoger gemonteerde verwarmer is niet altijd een warmere. Het verwarmd oppervlak hangt af van de montagehoogte, en ook van het model, de omgeving en de installatie.[^s2] Hang hem te hoog en er komt minder warmte bij je zitplekken; hang hem te laag en hij komt onder zijn minimum. Bij een hoog plafond brengen pendels Platinum- en Tungsten Electric-verwarmers naar een effectieve hoogte.[^s1]
 
@@ -89,7 +106,7 @@ Verdeel je verwarmers zo dat hun verwarmde oppervlakken boven de zitplekken op e
 | Verwarmer | Verwarmd oppervlak per verwarmer, ongeveer[^s2] |
 |---|---|
 | Platinum Smart-Heat Electric (2300/3400/4500 W) | 6–13 m² |
-| Tungsten Smart-Heat Electric, Coastal en Select | 6–13 m² |
+| Tungsten Smart-Heat Electric Series II, 2 / 3 / 4 / 6 kW | ca. 6 / 9 / 12 / 15 m²[^s5] |
 | Eclipse Smart-Heat Electric / Freestanding Electric | 11 m² |
 | Tungsten Smart-Heat Freestanding Gas | 20 m² |
 
@@ -104,10 +121,10 @@ Afstand tot brandbare materialen is de minimale afstand tussen een verwarmer en 
 Er zijn verschillende elegante manieren om daarbinnen te ontwerpen:
 
 - **Bij gasverwarmers** verkleinen dubbelwandige roestvaststalen warmtedeflectors de benodigde vrije ruimte boven de verwarmer, en met plafondpendels monteer je twee toestellen rug aan rug onder vlakke of schuine plafonds.[^s1]
-- **Bij elektrische verwarmers** bouwen inbouwkits Platinum en Tungsten Electric vlak in een dakholte in, volgens de inbouwafstanden in de handleiding.[^s1] De Tungsten-collecties Select en Coastal voegen inbouw met weinig vrije ruimte toe.[^s2]
+- **Bij elektrische verwarmers** bouwen inbouwkits Platinum vlak in een dakholte in, volgens de inbouwafstanden in de handleiding.[^s1] Tungsten Select en Coastal worden ingebouwd met een inbouwset voor geringe inbouwdiepte met dubbele ventilatoren, in een holte van 190 mm, met meegeleverde inbouwkast.[^s5]
 - **Rond textiel en kussens** houd je stoffen, parasols en kussens uit de stralingsrichting. Als algemene richtlijn voor verwarming in huis adviseert de Amerikaanse NFPA om alles wat kan branden minstens ongeveer 0,9 m van verwarmingstoestellen te houden.[^s3] [[VERIFY: formulering van de NFPA-tip; afstanden voor een specifieke verwarmer komen uit de handleiding — marketing]]
 
-![Tungsten Coastal, vlak ingebouwd in een wit plafond](img:l-005-022)
+![Tungsten Coastal, met de inbouwset voor geringe inbouwdiepte ingebouwd in een wit plafond](img:l-005-022)
 
 ## Hoe een overdekt terras helpt
 

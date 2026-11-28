@@ -17,7 +17,8 @@ owner_review: Marketing
 status: draft
 gated: false
 related: [RES-CO-01, RES-PP-01, RES-PP-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
+last_reviewed: 2026-11-28
 lang: de
 translation_of: RES-CO-KB2
 translation_status: machine-draft
@@ -51,6 +52,13 @@ sources:
     url: https://www.worksafebc.com/en/resources/health-safety/risk-advisory/carbon-monoxide-exposure-from-heaters-in-outdoor-dining-spaces
     supports: "Gas or propane heaters in enclosed spaces risk carbon monoxide exposure; electric heaters are the safest choice where a space is enclosed"
     verified: true
+  - id: s5
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II framework (launch deck, July 2026) and Bromic app details"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Tungsten Select and Coastal rated IPX5 (Series I IPX4); switch heaters off from anywhere and set schedules and timers in the Bromic app, with compatible Affinity controls (no default timer length stated)"
+    verified: true
 ---
 
 Das können sie sein, wenn der Heizstrahler die richtige Bauart hat, vorschriftsgemäß installiert ist und außer Reichweite bleibt. Ein fest montierter elektrischer Heizstrahler an der Wand in mindestens ca. 1,83 m Höhe oder an der Decke in mindestens ca. 2,44 m Höhe hängt weit über dem Spielbereich und verbrennt keinen Brennstoff.[^s1] Freistehende Heizstrahler verlangen etwas mehr Sorgfalt: Halten Sie Kinder und Haustiere aus einer Zone von ca. 0,9 m um das Gerät fern und beaufsichtigen Sie, solange es läuft.[^s3] [[VERIFY: Wortlaut des NFPA-Tipps auf nfpa.org geprüft — Marketing]]
@@ -70,7 +78,8 @@ Das können sie sein, wenn der Heizstrahler die richtige Bauart hat, vorschrifts
 - **Heiße Oberflächen.** Heizelemente arbeiten mit sehr hohen Temperaturen – selbst ein Mittelwellenelement, wie in den elektrischen Bromic Heizstrahlern, arbeitet laut Bromic-Leitfaden mit rund 900 °C.[^s1] Niemand sollte die Front eines Heizstrahlers berühren, weder im Betrieb noch kurz nach dem Ausschalten. [[VERIFY: Abkühlzeit und Oberflächentemperaturen des Gehäuses je Modell — Produktteam]]
 - **Eine kinderfreie Zone.** Die US-Brandschutzorganisation NFPA empfiehlt eine kinderfreie Zone von ca. 0,9 m um Heizgeräte und offene Feuer und rät, Brennbares – Kissen, Spielzeug, Decken – mindestens ca. 0,9 m entfernt zu halten.[^s3]
 - **Haustiere.** Halten Sie Körbe und Näpfe aus dem Wärmeweg, damit Tiere der Wärme jederzeit ausweichen können, wenn sie möchten. [[VERIFY: Hinweise zu Haustieren in den Bromic-Anleitungen — Produktteam]]
-- **Ausschalten.** Zeitpläne und Timer in der Bromic Smart-Heat App beenden die Wärme, wenn der Abend endet; sie erfordern kompatible Affinity Smart-Heat Controls, die separat erhältlich sind. Jede Anlage hat eine Steuerung – ein Affinity On/Off-, Dimmer- oder Eclipse-Steuergerät oder einen Wandschalter.[^s2]
+- **Ausschalten.** Zeitpläne und Timer in der Bromic Smart-Heat App beenden die Wärme, wenn der Abend endet, und Sie können die Heizstrahler von überall per Smartphone ausschalten; beides erfordert kompatible Affinity Smart-Heat Controls, die separat erhältlich sind.[^s2][^s5] Jede Anlage hat eine Steuerung – ein Affinity On/Off-, Dimmer- oder Eclipse-Steuergerät oder einen Wandschalter.[^s2]
+- **Regen und Spritzwasser.** Tungsten Smart-Heat® Electric Select und Coastal haben die Schutzart IPX5, eine Stufe über IPX4 bei der Series I; ein nasser Abend ist also eingeplant. Schalten Sie aus, bevor jemand die Terrasse reinigt oder abspritzt.[^s5]
 
 Klären Sie die Anforderungen an die Installation mit Ihrem Bauamt und einem Elektrofachbetrieb oder Gasinstallateur.
 

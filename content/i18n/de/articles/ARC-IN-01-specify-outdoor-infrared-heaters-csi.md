@@ -18,7 +18,7 @@ owner_review: Spezifikation und Compliance
 status: draft
 gated: false
 related: [ARC-BY-01, ARC-CO-01, ARC-IN-KB1, BLD-IN-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: The Blue Book Building & Construction Network (MasterFormat listing)
@@ -69,6 +69,13 @@ sources:
     url: https://www.ecmweb.com/code-basics/article-424-fixed-electric-space-heating
     supports: "NEC 424 covers fixed electric space-heating equipment; branch-circuit conductors sized not smaller than 125% of load (424.4(B) in the 2020 NEC; 424.3(B) in earlier editions)"
     verified: true
+  - id: s8
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II tiers: Classic 2/3/4/6 kW, Jan 2027, 2-year warranty; Select 2/3/4/6 kW at 208/240/277 V (2 kW 240 V only), black, white, graphite (4 and 6 kW); Coastal 4/6 kW at 208/240 V; 65/100/130/160 ft² (owner, 28 Nov 2026); IPX5; tilt up to 45° on every model (owner, 28 Nov 2026); pitched-ceiling adaptor 3/12–12/12; low-clearance recess kit 7.5 in cavity; Select and Coastal 3 years heater, 7 years elements (owner, 27 Nov 2026)"
+    verified: true
 lang: de
 translation_of: ARC-IN-01
 translation_status: machine-draft
@@ -78,7 +85,7 @@ native_reviewer: "[[VERIFY: native reviewer — Partner Deutschland]]"
 
 Elektrische Infrarot-Heizstrahler für den Außenbereich werden in MasterFormat in Abschnitt 23 83 33, Electric Radiant Heaters, unter 23 83 00 Radiant Heating Units spezifiziert[^s1][^s2]. Schreiben Sie ihn als dreiteiligen Abschnitt: Teil 1 legt Bezugsdokumente, einzureichende Unterlagen und Garantie fest, Teil 2 nennt ein Leitprodukt mit Leistung, Spannung, Oberfläche, Montagezubehör und Steuerung, und Teil 3 regelt Installation, Abstände, Abstimmung mit der Elektroplanung und Inbetriebnahme der Steuerung. Wenn Steuerung und Einbaudetail als Leistungsanforderungen formuliert sind, ist die Wahrscheinlichkeit weit größer, dass der Heizstrahler, um den herum Sie entworfen haben, auch eingebaut wird.
 
-![Heizstrahler, bündig in eine klare weiße Decke eingelassen](img:l-005-022)
+![Tungsten Coastal, mit dem Einbausatz für geringe Einbautiefe in eine klare weiße Decke eingelassen](img:l-005-022)
 
 ## Den richtigen MasterFormat-Abschnitt finden
 
@@ -100,14 +107,15 @@ Abschnittsnummern und Titel stammen aus MasterFormat-Verzeichnissen im Blue Book
 - **Bezugsdokumente.** In den USA regelt NFPA 70 (National Electrical Code) die Elektroinstallation, und das Produkt muss ein anerkanntes Prüfzeichen tragen (Intertek, UL oder CSA)[^s5]. In Deutschland gilt für die Elektroinstallation DIN VDE 0100. [[VERIFY: nach welchen Normen jedes elektrische Bromic-Modell zertifiziert ist, auch für den deutschen Markt — Produktteam]]
 - **Einzureichende Unterlagen.** Produktdaten, Schaltpläne, Einbausatz und Montagedetails, Abstandsangaben aus der Installationsanleitung, das Steuerungsschema und ein Plan der Heizflächen.
 - **Qualitätssicherung.** Ein für die Produkte des Herstellers qualifizierter Installateur und ein Elektrofachbetrieb für die Anschlüsse.
-- **Garantie.** Nennen Sie die Standardgarantie des Herstellers. [[VERIFY: Garantiedauer je Produkt — Produktteam]]
+- **Garantie.** Nennen Sie die Standardgarantie des Herstellers: Tungsten Select und Coastal 3 Jahre auf das Gerät und 7 Jahre auf die Heizelemente; Tungsten Classic 2 Jahre (US-Angaben)[^s8]. [[VERIFY: Garantiedauer für Platinum und Eclipse sowie Garantie in Deutschland — Produktteam]]
 
 ## Teil 2, Produkte
 
 Nennen Sie ein Leitprodukt und die Eigenschaften, die ein Ersatzprodukt erfüllen muss. Allgemeiner Text wie „Infrarot-Heizstrahler für außen, 3 kW“ ist genau die Art, die bei der Vergabe gern weggespart wird.
 
 - Hersteller und Modell, Leistung und Versorgungsspannung (Bromic nennt für gewerbliche Anschlüsse in den USA 208 V, 240 V und 277 V; in Deutschland ist das Netz 230 V, 50 Hz)[^s5]. [[VERIFY: Spannung je Modell und Stromaufnahme bei jeder Spannung — Produktteam]]
-- Oberfläche und Ausführung, zum Beispiel Platinum Schwarz oder Weiß, Classic oder Marine[^s4].
+- Oberfläche und Ausführung, zum Beispiel Platinum Schwarz oder Weiß, Classic oder Marine[^s4], oder Tungsten Select in Schwarz, Weiß oder Graphit (Graphit bei 4 und 6 kW)[^s8].
+- Für Tungsten Series II: IPX5; die Montage an einem einzelnen Mast, wo gewünscht; die Neigung (jedes Modell bis 45°, Halterung mit Raststufen bei 15°, 30° und 45°); und an einer geneigten Decke der Adapter für Dachneigungen von 14° bis 45°[^s8].
 - Montage – Einbausatz, Decke, Wand oder Abhängestange – als Zubehör mit eigener Position[^s5].
 - Steuerung, als Pflichtbestandteil formuliert: Affinity Smart-Heat® On/Off-, Dimmer- oder Eclipse-Steuergerät, ein manueller Wandschalter und die Bromic Smart-Heat App für Zonen, Zeitpläne und Timer. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind[^s4].
 - Systemintegration, wo nötig. Die Heizstrahler sind mit Control4, Crestron und Lutron kompatibel, die Kompatibilität hängt jedoch vom System ab und kann zusätzliche Integrationshardware oder Konfiguration erfordern[^s4]. Benennen Sie in der Spezifikation, wer für die Integration verantwortlich ist.
@@ -117,12 +125,13 @@ Nennen Sie ein Leitprodukt und die Eigenschaften, die ein Ersatzprodukt erfülle
 | Produkt | Leistung | Heizfläche (ca.) | Montage | Status |
 |---|---|---|---|---|
 | Platinum Smart-Heat Electric | 2300 W, 3400 W, 4500 W | 6–13 m² | Eingelassen, Decke, Wand | Aktuell |
-| Tungsten Smart-Heat Electric, Select | [[VERIFY: Leistungen — Produktteam]] | 6–13 m² | Eingelassen bei geringer Einbautiefe, Decke, Wand, Einzelpfosten | Erhältlich (seit Oktober 2026) |
-| Tungsten Smart-Heat Electric, Coastal (Edelstahl 316) | [[VERIFY: Leistungen — Produktteam]] | 6–13 m² | Seewasserbeständig, eingelassen bei geringer Einbautiefe, Decke, Wand, Einzelpfosten | Erhältlich (seit Oktober 2026) |
+| Tungsten Smart-Heat Electric, Select | 2, 3, 4, 6 kW (US-Spannungen 208, 240 oder 277 V; 2 kW nur 240 V) | ca. 6 / 9 / 12 / 15 m² | Eingelassen bei geringer Einbautiefe (doppelt lüftergekühlter Einbausatz, Hohlraum 190 mm), Decke, Wand, Einzelpfosten | Erhältlich (seit Oktober 2026) |
+| Tungsten Smart-Heat Electric, Coastal (Edelstahl 316) | 4, 6 kW (US-Spannungen 208 oder 240 V) | ca. 12 / 15 m² | Seewasserbeständig, eingelassen bei geringer Einbautiefe, Decke, Wand, Einzelpfosten | Erhältlich (seit Oktober 2026) |
+| Tungsten Smart-Heat Electric, Classic | 2, 3, 4, 6 kW | ca. 6 / 9 / 12 / 15 m² | Decke, Wand, Standard-Einbausatz für Tungsten | Ab Januar 2027 |
 | Eclipse Smart-Heat Electric | 33 / 66 / 100 % Leistung | 11 m² | Einzelstange ca. 200, 610 oder 1220 mm, Doppel- oder gebogene Stange | Aktuell |
 | Eclipse Smart-Heat Freestanding Electric | 33 / 66 / 100 % Leistung | 11 m² | Freistehend, auf Rollen, beschwerter Fuß | Aktuell |
 
-Quelle: Lookbook 2026[^s4]. Die Heizfläche hängt von Modell, Montagehöhe, Umgebung und Installationsbedingungen ab; nutzen Sie die Werte daher für die Planung und bestätigen Sie sie anschließend mit einem Bromic-Plan.
+Quelle: Lookbook 2026[^s4]; Tungsten Series II: Einführungsunterlagen und Entscheidungen des Herstellers, Nov. 2026[^s8]. Die Heizfläche hängt von Modell, Montagehöhe, Umgebung und Installationsbedingungen ab; nutzen Sie die Werte daher für die Planung und bestätigen Sie sie anschließend mit einem Bromic-Plan.
 
 ![Überdachte Außenküche, gewärmt von bündig eingelassenen Deckenheizstrahlern](img:l-010-067)
 

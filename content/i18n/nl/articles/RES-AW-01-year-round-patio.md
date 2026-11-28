@@ -18,7 +18,7 @@ owner_review: marketing
 status: draft
 gated: false
 related: [RES-CO-01, RES-PP-01, RES-CO-KB1, BLD-AW-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: National Association of Home Builders (Eye on Housing)
@@ -62,6 +62,13 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s7
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II: Select 2/3/4/6 kW and Coastal 4/6 kW, 65/100/130/160 ft² (owner, 28 Nov 2026); Classic (Jan 2027) and Select give the same heat at two price points; Select black, white or graphite; dual fan-ventilated low-clearance recess kit, 7.5 in cavity"
+    verified: true
 lang: nl
 translation_of: RES-AW-01
 translation_status: machine-draft
@@ -109,7 +116,7 @@ Opwarmtijd en wind: Bromic Planning Guide v1.2[^s4]. Verwarmd oppervlak, tempera
 
 Begin bij hoe je ruimte is gebouwd.
 
-- **Een overdekt terras, een pergola of een buitenkeuken.** Ingebouwde elektrische verwarmers aan de wand of het plafond, of vlak in het plafond ingebouwd. Platinum Smart-Heat® Electric bestaat in 2300 W, 3400 W en 4500 W en verwarmt ca. 6–13 m² per verwarmer; de collecties Tungsten Smart-Heat® Electric Coastal en Select verwarmen ca. 6–13 m².[^s5]
+- **Een overdekt terras, een pergola of een buitenkeuken.** Ingebouwde elektrische verwarmers aan de wand of het plafond, of in het plafond ingebouwd. Platinum Smart-Heat® Electric bestaat in 2300 W, 3400 W en 4500 W, verwarmt ca. 6–13 m² per verwarmer en zit vlak in het plafond.[^s5] Tungsten Smart-Heat® Electric Series II verwarmt ca. 6, 9, 12 of 15 m² bij 2, 3, 4 of 6 kW, op één slanke paal, en wordt ingebouwd met een inbouwset voor geringe inbouwdiepte met dubbele ventilatoren. Select is er in zwart, wit of grafiet, passend bij de kozijnen of de pergola, Coastal is gebouwd voor zilte lucht, en Classic geeft vanaf januari 2027 dezelfde warmte als Select voor een lagere prijs.[^s7]
 - **Een open eetterras.** De Eclipse Smart-Heat® Electric pendel brengt warmte en dimbare randverlichting samen, verwarmt ca. 11 m² en heeft vermogensstappen van 33/66/100%.[^s5]
 - **Een vlonder of gazon dat je graag anders inricht.** Eclipse Smart-Heat® Freestanding Electric (ca. 11 m², wielen, verzwaarde voet) of Tungsten Smart-Heat® Freestanding Gas (ca. 20 m², ongeveer 11,1 kW, aardgas of propaan, kantelbare kop, ontwerp tegen omvallen).[^s5]
 
@@ -122,7 +129,7 @@ Elk ingebouwd systeem is compleet met zijn bediening: een Affinity Smart-Heat® 
 Het beste moment is voordat er iets wordt gebouwd. Warmte die vanaf de eerste tekening is ingepland, kost minder en past mooier in de afgewerkte ruimte:
 
 - **Bekabeling en gasleidingen** zijn het eenvoudigst aan te leggen zolang wanden en plafonds nog open zijn. Achteraf toevoegen kan betekenen dat je steen moet frezen of een afgewerkt plafond moet herstellen.
-- **Inbouwverwarmers** hebben een holle ruimte nodig die in het plafond is ingepland, waarin inbouwsets elektrische toestellen vlak monteren.[^s4]
+- **Inbouwverwarmers** hebben een holle ruimte nodig die in het plafond is ingepland, waarin inbouwsets elektrische toestellen opnemen: Platinum zit vlak, Tungsten Select en Coastal vragen een holte van 190 mm.[^s4][^s7]
 - **Montagehoogtes** bepalen waar verwarmers kunnen hangen. Richtlijn van Bromic: aan de wand minstens 1,83 m boven de vloer, aan het plafond minstens 2,44 m, afhankelijk van het vermogen – de installatiehandleiding is leidend.[^s4]
 
 Lees [waar je terrasverwarmers plaatst](item:RES-PP-01) voor advies over plaatsing, en [elektrisch of gas](item:RES-CO-01) om je energiebron te kiezen. Laat de aansluiting verzorgen door een erkend installateur, volgens NEN 1010 (elektrisch) of NEN 1078 (gas).

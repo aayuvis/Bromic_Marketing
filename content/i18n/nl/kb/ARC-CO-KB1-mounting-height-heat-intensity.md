@@ -6,7 +6,7 @@ audience: [ARC]
 stage: [CO]
 cell: ARC-CO
 asset: A24
-summary: "Hoger gemonteerd bereikt stralingswarmte een groter oppervlak met een zachtere intensiteit. De kwadratenwet en de minimale hoogtes van Bromic laten zien welk evenwicht u intekent."
+summary: "Samengevoegd met „Warmtezones” (ARC-CO-KB3), dat nu de aanbevolen hoogte per model, de intensiteitsregel en de minimumhoogtes bevat. Blijft als korte verwijzing tot de links en de URL daarheen doorverwijzen."
 primary_keyword: "[[VERIFY: local keyword research — 454 Creative]]"
 secondary_keywords: []
 ai_prompt: "Hoe verandert de montagehoogte de warmte-intensiteit van een infraroodverwarmer?"
@@ -17,8 +17,10 @@ images: []
 owner_review: productteam
 status: draft
 gated: false
-related: [ARC-CO-01, ARC-IN-01]
-updated: 2026-11-16
+related: [ARC-CO-KB3]
+updated: 2026-11-28
+merged_into: ARC-CO-KB3
+last_reviewed: 2026-11-28
 lang: nl
 translation_of: ARC-CO-KB1
 translation_status: machine-draft
@@ -47,21 +49,6 @@ sources:
     verified: false
 ---
 
-Monteert u een stralingsverwarmer hoger, dan spreidt zijn warmte zich over een groter oppervlak en voelt elke gast haar iets zachter. Voor een bron die klein is ten opzichte van de afstand neemt de intensiteit af met het kwadraat van de afstand; twee keer zo ver weg levert dus ongeveer een kwart van de warmte[^s3]. Lineaire verwarmers nemen dichtbij minder sterk af. Lees de regel daarom als richting voor de planning en neem ontwerpwaarden uit de gegevens van elk model.
+Hoger gemonteerd spreidt een stralingsverwarmer zijn warmte over een groter oppervlak, en voelt elke gast haar iets zachter: bij een kleine bron komt op dubbele afstand ongeveer een kwart van de warmte aan[^s3]. De aanbevolen hoogte van elke Bromic-verwarmer, de minimumhoogtes en de intensiteitsregel staan nu in één antwoord: [warmtezones en montagehoogte per gebruik](item:ARC-CO-KB3).
 
-| Afstand tot de gast (relatief) | 1,0× | 1,25× | 1,5× | 2,0× |
-|---|---|---|---|---|
-| Relatieve intensiteit, ideale puntbron | 100% | 64% | 44% | 25% |
-
-## De juiste hoogte vinden op de tekening
-
-- Ga uit van de minimumhoogtes van Bromic: wandmontage minimaal 1,83 m boven de vloer en plafondmontage minimaal 2,44 m, afhankelijk van het vermogen[^s1]. Controleer elk model in de installatiehandleiding.
-- Waar een plafond boven de nuttige hoogte uitkomt, voegt u verwarmers toe of laat u ze zakken aan pendelstangen, zodat de warmte dicht bij de tafel blijft in plaats van op één groter toestel te vertrouwen.
-- Meet tot de mensen die er zullen zitten: hoofdhoogte zittend voor eet- en loungezones, staand voor bars.
-- Gepubliceerde waarden voor het verwarmd oppervlak gaan uit van een gangbare montage, en Bromic vermeldt dat het verwarmd oppervlak varieert met montagehoogte, omgeving en installatie[^s2].
-
-[[VERIFY: aanbevolen maximale montagehoogte en tabel met verwarmd oppervlak per hoogte per model — productteam]]
-
-Dimmen verfijnt wat de hoogte alleen niet kan, zodat u de warmte op de avond afstemt: een Affinity Smart-Heat Dimmer (of de Eclipse-regelaar voor de standen 33/66/100% van Eclipse), een wandschakelaar en de Smart-Heat app. Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht[^s2].
-
-*Montagehoogtes en vrije afstanden volgen uit de installatiehandleiding en de geldende voorschriften (NEN 1010). Stem af met uw gemeente en een gekwalificeerde elektrotechnisch installateur.* [[VERIFY: current Dutch codes for outdoor heater installations — Bromic Benelux distributor]]
+<!-- Merged into ARC-CO-KB3 (KB evaluation, 28 Nov 2026). On publishing, 301 this URL to ARC-CO-KB3 and repoint links to it. -->

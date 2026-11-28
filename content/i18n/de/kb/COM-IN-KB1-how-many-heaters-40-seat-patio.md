@@ -17,7 +17,8 @@ owner_review: Vertrieb Gastronomie
 status: draft
 gated: false
 related: [COM-IN-01, COM-AW-01]
-updated: 2026-11-16
+updated: 2026-11-28
+last_reviewed: 2026-11-28
 lang: de
 translation_of: COM-IN-KB1
 translation_status: machine-draft
@@ -43,6 +44,13 @@ sources:
     url: https://www.restaurant-furniture.com/resources/guides/restaurant-seating-capacity-guide
     supports: "Space per seat: full-service dining 12–15 ft², fine dining 18–20 ft²; 20 ft² a seat used so tables are not crammed"
     verified: false
+  - id: s4
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II framework (launch deck, July 2026; owner decision on coverage, 28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Tungsten Classic and Select 2/3/4/6 kW cover 65/100/130/160 ft² (Classic and Select the same); Coastal 4 and 6 kW; Affinity On/Off or Dimmer controllers"
+    verified: true
 ---
 
 Deckenheizstrahler werden nach der Fläche gezählt, und jeder freistehende Heizstrahler wärmt höchstens vier Plätze. Bei ca. 1,9 m² je Platz brauchen 40 Plätze rund 74 m².[^s3] Teilen Sie das durch die Heizfläche jedes Deckengeräts, angepasst an Überdachung und Klima, und runden Sie auf: Auf einer teilweise überdachten Terrasse an kühlen Abenden sind das sieben Platinum 4500 W (mit Affinity On/Off- oder Dimmer-Steuerung und einem Wandschalter) oder acht Eclipse (mit dem Eclipse-Steuergerät). Freistehende Heizstrahler brauchen mindestens zehn.
@@ -69,9 +77,10 @@ Die Faktoren sind Planungsannahmen und keine veröffentlichten Kennwerte. [[VERI
 |---|---|---|---|---|
 | Platinum Smart-Heat Electric 4500 W | 13,3 m² | 74,3 ÷ (13,3 × 0,85) = 6,6 | 7 | Affinity On/Off- oder Dimmer-Steuergerät, Wandschalter |
 | Eclipse Smart-Heat Electric | ca. 11,2 m² | 74,3 ÷ (11,2 × 0,85) = 74,3 ÷ 9,52 = 7,8 | 8 | Eclipse-Steuergerät, Wandschalter |
+| Tungsten Smart-Heat Electric 6 kW | ca. 14,9 m²[^s4] | 74,3 ÷ (14,9 × 0,85) = 74,3 ÷ 12,67 = 5,9 | 6 | Affinity On/Off- oder Dimmer-Steuergerät (je ein Kanal), Wandschalter |
 | Tungsten Smart-Heat Freestanding Gas | ca. 20 m² | 74,3 ÷ (20 × 0,85) = 4,4, aber 40 Plätze ÷ 4 = 10 | 10 | [[VERIFY: Steuerungsoptionen — Produktteam]] |
 
-Eine offene Terrasse oder kältere Abende senken den Faktor und erhöhen die Zahl der Deckengeräte; ein festes Dach erhöht ihn und senkt die Zahl. Die Zahl der freistehenden Geräte bleibt bei 40 Plätzen in jedem Fall bei zehn. Kleinere Platinum-Modelle beheizen weniger (3400 W ca. 10 m², 2300 W ca. 6 m²) und brauchen mehr Geräte.[^s1] [[VERIFY: Heizfläche je Platinum-Leistung und Montagehöhe — Produktteam]] WLAN- und App-Funktionen – Zonen, Zeitpläne, Timer – erfordern kompatible Affinity Smart-Heat Controls, die separat erhältlich sind.[^s1]
+Eine offene Terrasse oder kältere Abende senken den Faktor und erhöhen die Zahl der Deckengeräte; ein festes Dach erhöht ihn und senkt die Zahl. Die Zahl der freistehenden Geräte bleibt bei 40 Plätzen in jedem Fall bei zehn. Tungsten Classic und Select beheizen dieselbe Fläche, die sechs Geräte gelten also für beide; die Optik wählen Sie danach.[^s4] Kleinere Platinum-Modelle beheizen weniger (3400 W ca. 10 m², 2300 W ca. 6 m²) und brauchen mehr Geräte.[^s1] [[VERIFY: Heizfläche je Platinum-Leistung und Montagehöhe — Produktteam]] WLAN- und App-Funktionen – Zonen, Zeitpläne, Timer – erfordern kompatible Affinity Smart-Heat Controls, die separat erhältlich sind.[^s1]
 
 ## Bevor Sie bestellen
 
@@ -86,3 +95,4 @@ Lassen Sie eine Anordnung für Ihre Terrasse planen – vereinbaren Sie ein Plan
 [^s1]: Bromic Heating, Lookbook 2026.
 [^s2]: Bromic Heating, Planning Guide US v1.2, 2021.
 [^s3]: Restaurant Furniture, Leitfaden zur Bestuhlungskapazität (NAFEM-Flächenplanung).
+[^s4]: Bromic Heating, Tungsten Smart-Heat Electric Series II, Produktunterlagen 2026.

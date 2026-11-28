@@ -18,7 +18,7 @@ owner_review: Fachhandelsvertrieb
 status: draft
 gated: false
 related: [BLD-IN-01, BLD-BY-01, BLD-IN-KB2]
-updated: 2026-11-16
+updated: 2026-11-28
 lang: de
 translation_of: BLD-PP-01
 translation_status: machine-draft
@@ -52,6 +52,20 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s5
+    publisher: Bromic Heating
+    title: "Heat The Pergola · Bromic Planning Guide 2027 (draft white paper; Series II and Platinum low-clearance recess kit manuals; owner height guidance, 27 Nov 2026)"
+    year: 2026
+    url: reports/white-papers/pergola-2027/Bromic-Heat-The-Pergola-Planning-Guide-2027.pdf
+    supports: "Recommended heights: Tungsten 2 and 3 kW 8–9 ft, 4 kW 8–10 ft, 6 kW 8–12 ft; Platinum 2300 and 3400 W 8–9 ft, 4500 W 8–10 ft; Eclipse head 8–9 ft (owner, 27 Nov 2026). On a pergola: fix to the main structure, never to a rotating louvre; keep clear of louvre motors, the louvre blades and fabric; pre-wire every heater position when the pergola goes up"
+    verified: true
+  - id: s6
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Tungsten Series II coverage 65/100/130/160 ft² at 2/3/4/6 kW (owner, 28 Nov 2026)"
+    verified: true
 ---
 
 Wenn ein Hausbesitzer sagt, sein Terrassenheizstrahler werde nicht warm genug, ist die Ursache meist lange vor dem ersten Abend im Freien festgelegt worden: ein Heizstrahler, der zu hoch oder zu weit vom Sitzbereich entfernt hängt, der bei diesem Wind mehr Fläche beheizen soll, als er kann, oder der an der falschen Spannung läuft. Ein Heizstrahler, der ständig auslöst, hängt meist an einem zu knapp bemessenen oder geteilten Stromkreis. Jede dieser Ursachen wird in Planung und Rohinstallation entschieden, und genau dort können Sie sie ausschließen.
@@ -74,11 +88,11 @@ Wenn ein Hausbesitzer sagt, sein Terrassenheizstrahler werde nicht warm genug, i
 
 Strahlungswärme wird mit der Entfernung sanfter, und so prägt die Höhe eines Heizstrahlers, wie sich der ganze Raum anfühlt. Montieren Sie ihn höher, als seine Auslegung zulässt, spüren die Menschen darunter nur wenig; montieren Sie ihn zu tief, wird es am Kopf unangenehm warm, und die Installation unterschreitet möglicherweise den vorgeschriebenen Mindestwert.
 
-Bromic empfiehlt mindestens 1,83 m über dem Boden bei Wandmontage und mindestens 2,44 m bei Deckenmontage, wobei die richtige Höhe von der Leistung abhängt[^s2]. Auch die ungefähre Heizfläche ändert sich mit der Montagehöhe[^s1]. Entnehmen Sie die Höhe für jedes Modell der Installationsanleitung [[VERIFY: recommended mounting height range per model and wattage — Produktteam]] und bringen Sie das Gerät unter hohen Decken mit Abhängestangen auf eine wirksame Höhe[^s2].
+Bromic empfiehlt mindestens 1,83 m über dem Boden bei Wandmontage und mindestens 2,44 m bei Deckenmontage, wobei die richtige Höhe von der Leistung abhängt[^s2]. Auch die ungefähre Heizfläche ändert sich mit der Montagehöhe[^s1]. Bromic empfiehlt Tungsten 2 und 3 kW auf 2,4–2,7 m, 4 kW auf 2,4–3,0 m und 6 kW auf 2,4–3,7 m; Platinum 2300 und 3400 W auf 2,4–2,7 m und 4500 W auf 2,4–3,0 m; den Eclipse-Kopf auf 2,4–2,7 m[^s5]. Bestätigen Sie die Höhe für jedes Modell in der Installationsanleitung [[VERIFY: recommended mounting height range per model and wattage — Produktteam]] und bringen Sie das Gerät unter hohen Decken mit Abhängestangen auf eine wirksame Höhe[^s2].
 
 ## 2. Auslegen für den kältesten Abend, den Wind eingeschlossen
 
-Eine exponierte Terrasse braucht mehr Heizstrahler als eine geschützte. Platinum Smart-Heat® Electric beheizt ca. 6–13 m² je Gerät und Eclipse Smart-Heat® ca. 11 m², und beide Werte sind Näherungen, die von Umgebung und Installation abhängen[^s1]. Mehrere Dinge erhöhen die Zahl:
+Eine exponierte Terrasse braucht mehr Heizstrahler als eine geschützte. Tungsten Smart-Heat® Electric Series II beheizt ca. 6, 9, 12 oder 15 m² bei 2, 3, 4 oder 6 kW[^s6], Platinum Smart-Heat® Electric ca. 6–13 m² je Gerät und Eclipse Smart-Heat® ca. 11 m², und alle diese Werte sind Näherungen, die von Umgebung und Installation abhängen[^s1]. Mehrere Dinge erhöhen die Zahl:
 
 - **Wie offen der Raum ist.** Ein Teildach hält eine „Wärmewolke“, die hilft, während ein ganz offenes Deck nichts davon hat[^s2]. Gas-Heizstrahler gehören nur dorthin, wo ihre Anleitung es erlaubt: unter einem Dach mit höchstens zwei Wänden oder, bei mehr Wänden, mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests[^s4]. Elektro-Heizstrahler verbrennen nichts und kennen keine Offenheitsregel, deshalb heizen sie auch eine verglaste Veranda, einen Wintergarten oder eine Garage, mit den Abständen aus der Anleitung und nach VDE 0100. [[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]]
 - **Wind und Wasser.** Strahlungswärme wirkt bei leichtem Wind gut, doch ein windiger Standort am Wasser braucht mehr Wärme, die auf die Menschen gerichtet ist[^s2].
@@ -107,6 +121,14 @@ Die [Checkliste zur Rohinstallation](item:BLD-IN-01) und [Heizstrahler je Stromk
 Wärme im Freien lässt sich nicht über einen Thermostat regeln[^s2], deshalb wird sie im Lauf des Abends von Hand eingestellt. Fehlt das Steuergerät im Plan, landet der Heizstrahler leicht an einer nackten Sicherung oder an einem Schalter an ungünstiger Stelle.
 
 Jeder Heizstrahler wird mit seiner Steuerung kombiniert: einem Affinity Smart-Heat® On/Off- oder Dimmer-Steuergerät (dem Eclipse Steuergerät für Eclipse) und einem manuellen Wandschalter[^s1]. Setzen Sie das Steuergerät an die Terrassentür, wo es ganz natürlich zur Hand ist. Erwartet der Hausbesitzer App-Steuerung, Zeitpläne oder Sprachsteuerung, braucht er kompatible Affinity Smart-Heat® Steuerungen, die separat erhältlich sind, und eine Smart-Home-Integration kann zusätzliche Hardware oder Konfiguration erfordern[^s1]. Versprechen Sie nur, was im Paket enthalten ist, dann entspricht der erste Abend dem Gespräch bei der Übergabe.
+
+## Drei weitere an der Pergola
+
+Eine Pergola bringt eigene Reklamationen mit, und jede wird beim Aufbau der Konstruktion entschieden[^s5]:
+
+- **Ein Heizstrahler an einer drehbaren Lamelle.** Befestigen Sie ihn an der tragenden Konstruktion – Randträger, Querträger oder Nebenträger – und halten Sie Abstand zu Lamellenmotoren und zum Schwenkbereich der Lamellen.
+- **Stoff im Wärmeweg.** Heizstrahler gehören unter Markisen, Screens und Stoffdächer und mit Abstand dazu; montieren Sie stattdessen an Pfosten oder Wand.
+- **Keine Vorverkabelung beim Aufbau.** Verkabeln Sie jede Heizstrahler-Position, wenn die Pergola aufgestellt wird, mit dem Kabel im hohlen Pfosten und Träger.
 
 ## Die Lieferung im Takt mit dem Bau
 
@@ -144,3 +166,5 @@ Planen Sie Ihre nächste Bestellung nach dem Termin der Rohinstallation. Fragen 
 [^s1]: Bromic, Lookbook 2026.
 [^s2]: Bromic, Outdoor Heating Planning Guide US v1.2, 2021.
 [^s3]: EC&M, Anforderungen des US-amerikanischen NEC an Geräte (Artikel 422; Definition der Dauerlast in Artikel 100).
+[^s5]: Bromic, Heat The Pergola, Planning Guide 2027 (Entwurf).
+[^s6]: Bromic, Einführungsunterlagen Tungsten Series II und Entscheidung des Herstellers, 28. Nov. 2026.

@@ -18,7 +18,7 @@ owner_review: verkoop vakhandel
 status: draft
 gated: false
 related: [BLD-IN-01, BLD-BY-01, BLD-IN-KB2]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -48,6 +48,20 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s5
+    publisher: Bromic Heating
+    title: "Heat The Pergola · Bromic Planning Guide 2027 (draft white paper; Series II and Platinum low-clearance recess kit manuals; owner height guidance, 27 Nov 2026)"
+    year: 2026
+    url: reports/white-papers/pergola-2027/Bromic-Heat-The-Pergola-Planning-Guide-2027.pdf
+    supports: "Recommended heights: Tungsten 2 and 3 kW 8–9 ft, 4 kW 8–10 ft, 6 kW 8–12 ft; Platinum 2300 and 3400 W 8–9 ft, 4500 W 8–10 ft; Eclipse head 8–9 ft (owner, 27 Nov 2026). On a pergola: fix to the main structure, never to a rotating louvre; keep clear of louvre motors, the louvre blades and fabric; pre-wire every heater position when the pergola goes up"
+    verified: true
+  - id: s6
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Tungsten Series II coverage 65/100/130/160 ft² at 2/3/4/6 kW (owner, 28 Nov 2026)"
+    verified: true
 lang: nl
 translation_of: BLD-PP-01
 translation_status: machine-draft
@@ -74,11 +88,11 @@ Als een bewoner zegt dat de terrasverwarmer niet warm genoeg wordt, ligt de oorz
 
 Stralingswarmte wordt zachter met de afstand, dus de hoogte van een verwarmer bepaalt hoe de hele ruimte aanvoelt. Hangt hij hoger dan hij is ontworpen, dan voelen de mensen eronder weinig; hangt hij te laag, dan worden hoofden onaangenaam warm en zit de installatie mogelijk onder de voorgeschreven minimumhoogte.
 
-De richtlijn van Bromic is minstens 1,83 m boven de vloer voor wandmontage en minstens 2,44 m voor plafondmontage, waarbij de juiste hoogte afhangt van het vermogen[^s2]. Ook het verwarmde oppervlak verandert met de montagehoogte[^s1]. Neem de hoogte voor elk model over uit de installatiehandleiding [[VERIFY: aanbevolen montagehoogte per model en vermogen — productteam]], en gebruik bij hoge plafonds pendels om de verwarmer naar een effectieve hoogte te brengen[^s2].
+De richtlijn van Bromic is minstens 1,83 m boven de vloer voor wandmontage en minstens 2,44 m voor plafondmontage, waarbij de juiste hoogte afhangt van het vermogen[^s2]. Ook het verwarmde oppervlak verandert met de montagehoogte[^s1]. Bromic beveelt Tungsten 2 en 3 kW aan op 2,4–2,7 m, 4 kW op 2,4–3,0 m en 6 kW op 2,4–3,7 m; Platinum 2300 en 3400 W op 2,4–2,7 m en 4500 W op 2,4–3,0 m; en de kop van Eclipse op 2,4–2,7 m[^s5]. Bevestig de hoogte voor elk model in de installatiehandleiding [[VERIFY: aanbevolen montagehoogte per model en vermogen — productteam]], en gebruik bij hoge plafonds pendels om de verwarmer naar een effectieve hoogte te brengen[^s2].
 
 ## 2. Dimensioneren voor de koudste avond, de wind inbegrepen
 
-Een blootgesteld terras heeft meer verwarmers nodig dan een beschut terras. Platinum Smart-Heat® Electric verwarmt ongeveer 6–13 m² per verwarmer en Eclipse Smart-Heat® ongeveer 11 m², en beide zijn benaderingen die afhangen van de omgeving en de installatie[^s1]. Verschillende dingen drijven het aantal op:
+Een blootgesteld terras heeft meer verwarmers nodig dan een beschut terras. Tungsten Smart-Heat® Electric Series II verwarmt ongeveer 6, 9, 12 of 15 m² bij 2, 3, 4 of 6 kW[^s6], Platinum Smart-Heat® Electric ongeveer 6–13 m² per verwarmer en Eclipse Smart-Heat® ongeveer 11 m², en het zijn allemaal benaderingen die afhangen van de omgeving en de installatie[^s1]. Verschillende dingen drijven het aantal op:
 
 - **Hoe open de ruimte is.** Een gedeeltelijk dak houdt een 'warmtewolk' vast die helpt, terwijl een volledig open vlonder daar niets aan heeft[^s2]. Gasverwarmers horen alleen waar hun handleiding dat toestaat: onder een dak met hoogstens twee wanden of, bij meer wanden, met minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest[^s4]. Elektrische verwarmers verbranden niets en kennen geen openheidsregel, dus ze verwarmen ook een afgeschermde veranda, serre of garage, binnen de afstanden uit de handleiding en volgens NEN 1010. [[VERIFY: binnentoepassing van elk elektrisch model – productteam]]
 - **Wind en water.** Stralingswarmte werkt goed bij een lichte wind, maar op een winderige plek aan het water moet er meer warmte op de mensen worden gericht[^s2].
@@ -107,6 +121,14 @@ De [checklist voor de voorbekabeling](item:BLD-IN-01) en [verwarmers per groep](
 Buitenwarmte kan niet met een thermostaat worden geregeld[^s2], dus mensen stellen haar in de loop van de avond met de hand bij. Staat de regelaar niet op de tekening, dan belandt de verwarmer al snel op een kale groep of achter een schakelaar op een onhandige plek.
 
 Elke verwarmer wordt gecombineerd met zijn bediening: een Affinity Smart-Heat® On/Off- of Dimmer-regelaar (de Eclipse-regelaar voor Eclipse) en een handmatige wandschakelaar[^s1]. Plaats de regelaar bij de terrasdeur, waar hij vanzelf binnen handbereik is. Verwacht de bewoner bediening via de app, schema's of spraak, dan is compatibele Affinity Smart-Heat®-bediening nodig, die apart wordt verkocht, en koppeling met domotica kan extra hardware of configuratie vragen[^s1]. Beloof alleen wat in het pakket zit, dan klopt de eerste avond met het gesprek dat u bij de overdracht hebt gevoerd.
+
+## Nog drie bij een pergola
+
+Een pergola brengt eigen terugkomafspraken mee, en elk ervan wordt beslist als de constructie wordt opgebouwd[^s5]:
+
+- **Een verwarmer op een draaiende lamel.** Bevestig hem aan de hoofdconstructie – de randbalk, een tussenbalk of een hulpbalk – en blijf uit de buurt van de lamelmotoren en het draaibereik van de lamellen.
+- **Doek in het warmtepad.** Houd verwarmers onder en op afstand van zonneschermen, screens en doekdaken; monteer ze in plaats daarvan op de palen of de muur.
+- **Geen voorbekabeling bij de bouw.** Bekabel elke positie als de pergola wordt geplaatst, met de kabel door de holle paal en balk.
 
 ## De levering in de pas met de bouw
 
@@ -144,3 +166,5 @@ Plan uw volgende bestelling rond de datum van de voorbekabeling. Vraag aannemers
 [^s1]: Bromic, Lookbook 2026.
 [^s2]: Bromic, Outdoor Heating Planning Guide US v1.2, 2021.
 [^s3]: EC&M, NEC appliance requirements (Article 422; Article 100 definition of continuous load).
+[^s5]: Bromic, Heat The Pergola, Planning Guide 2027 (concept).
+[^s6]: Bromic, lanceringsmateriaal Tungsten Series II en besluit van de fabrikant, 28 nov. 2026.

@@ -22,7 +22,7 @@ owner_review: verkoop horeca
 status: draft
 gated: false
 related: [COM-PP-01, COM-CO-01, COM-AW-01, COM-IN-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -45,6 +45,20 @@ sources:
     url: https://codes.iccsafe.org/content/IFC2021P2
     supports: "Portable gas heaters kept 5 ft from buildings, combustible overhangs and exits; used per listing and manufacturer's instructions"
     verified: false
+  - id: s4
+    publisher: Bromic Heating
+    title: "Heated Seats, Paid Back: operator training deck D2 (zones, BMS, care), Nov 2026"
+    year: 2026
+    url: decks/training/d2-heated-seats-paid-back.js
+    supports: "Affinity expansion board: Ethernet and 0–10 V for a BMS, built into the 5-channel controller and added to the 1- and 2-channel; in BMS mode the app is disabled. Care by the coast: wipe off salt spray, clean fortnightly, yearly check by a qualified technician (Bromic manuals)"
+    verified: true
+  - id: s5
+    publisher: Bromic Heating
+    title: "How to Use the New Bromic Heating App (blog, updated 23 Jan 2026)"
+    year: 2026
+    url: https://www.bromic.com/blog/how-to-use-the-new-bromic-heating-app/
+    supports: "Bromic app: Affinity controllers only; on/off per heater, 0–100% dimming, a timer per heater, zones, scenes on a 7-day schedule that set on and off times (owner, 28 Nov 2026); Admin/User roles; Bluetooth set-up within 30 ft, then Wi-Fi or Ethernet for remote control; timer durations not stated"
+    verified: true
 ---
 
 De zorg voor commerciële terrasverwarmers vraagt een korte routine en de handleiding van de fabrikant: houd het front en het rooster schoon, controleer volgens een schema de bevestigingen, snoeren en gasaansluitingen, en laat alles wat verder gaat dan schoonmaken over aan een erkende installateur of gasinstallateur. De grootste winst zit in het goed laten draaien ervan – met zones die bij uw secties passen, schema's die het reserveringsboek volgen en één routine die elke ploeg deelt –, zodat elke tafel dezelfde warmte geniet en geen verwarmer na sluitingstijd blijft gloeien.
@@ -65,7 +79,7 @@ Teken uw zones rond de manier waarop de vloer wordt bediend, en laat de bekabeli
 | Lounge of wachtruimte | Loungemeubels, ontvangst | Kort verblijf, lager vermogen |
 | Evenement of besloten | Ruimte voor besloten gezelschappen | Draait op een eigen schema |
 
-Elke zone heeft een eigen regelaar. Voor Platinum en Tungsten Electric, Coastal en Select inbegrepen, is dat een Affinity Smart-Heat® On/Off- of Dimmer-regelaar met een wandschakelaar, en voor Eclipse de Eclipse-regelaar. De Bromic Smart-Heat app voegt zones, schema's en timers toe. Wifi- en app-functies vragen om compatibele Affinity Smart-Heat® Controls, apart verkrijgbaar.[^s1] Vestigingen met een gebouwbeheersysteem kunnen koppelen met Control4, Crestron of Lutron; de compatibiliteit verschilt en er kan extra hardware nodig zijn.[^s1]
+Elke zone heeft een eigen regelaar. Voor Platinum en Tungsten Electric, Coastal en Select inbegrepen, is dat een Affinity Smart-Heat® On/Off- of Dimmer-regelaar met een wandschakelaar, en voor Eclipse de Eclipse-regelaar. De Bromic Smart-Heat app voegt zones, schema's en timers toe. Wifi- en app-functies vragen om compatibele Affinity Smart-Heat® Controls, apart verkrijgbaar.[^s1] Vestigingen met een gebouwbeheersysteem koppelen via de Affinity-uitbreidingskaart, die Ethernet en 0–10 V toevoegt; hij zit ingebouwd in de 5-kanaalsregelaar en wordt bij de 1- en 2-kanaalsregelaar toegevoegd, en in GBS-modus regelt het gebouw de warmte en staat de app uit.[^s4] Ook Control4, Crestron of Lutron kunnen koppelen; de compatibiliteit verschilt en er kan extra hardware nodig zijn.[^s1]
 
 ## Warmte inplannen op het ritme van uw gasten
 
@@ -74,7 +88,8 @@ Laat de warmte meestijgen en -dalen met de reserveringen van de avond.
 - **Voor de opening:** de elektrische middengolfverwarmers van Bromic zijn in ongeveer 30 seconden warm,[^s2] dus schakel zones in wanneer de eerste tafels gaan zitten, in plaats van een uur van tevoren.
 - **Tijdens de service:** laat het hoofdrestaurant de reserveringscurve volgen, en schakel randzones in zodra daar gasten zitten.
 - **Op mildere avonden:** dim of gebruik de standen 33/66/100% van Eclipse om het vermogen zachter te maken.[^s1]
-- **Na de laatste tafel:** timers schakelen elke zone een vaste tijd na de laatste gast uit.
+- **Na de laatste tafel:** een timer per verwarmer schakelt hem een vaste tijd na de laatste gast uit.[^s5]
+- **Over de week:** scènes op een weekschema zetten de aan- en uittijden per service, zodat de zondagsbrunch vroeg warm is en maandag donker blijft.[^s5]
 - **Bij sluiting:** een vast schema zet bij sluitingstijd alles uit, zodat aan het eind van een lange avond niets van het geheugen afhangt.
 
 ## Een dienstroutine die iedereen kan volgen
@@ -108,7 +123,8 @@ Dit is een algemene richtlijn, en de installatie- en gebruikshandleiding van uw 
 | Snoeren, wandschakelaars en regelaars op schade controleren | Leidinggevende | Maandelijks |
 | Gas: slangen, drukregelaar en aansluitingen controleren | Erkende gasinstallateur | Volgens handleiding, en aan het begin van het seizoen |
 | Elektra: groepen en aansluitingen controleren | Erkende installateur | Volgens handleiding, en aan het begin van het seizoen |
-| Locaties aan de kust: zout van roestvrijstalen oppervlakken spoelen | Personeel | Volgens handleiding |
+| Locaties aan de kust: zoutaanslag afvegen en roestvrijstalen oppervlakken reinigen | Personeel | Om de twee weken aan de kust[^s4] |
+| Locaties aan de kust: controle door een vakkundige technicus | Technicus | Jaarlijks[^s4] |
 | Buiten het seizoen: mobiele toestellen afdekken of opslaan | Personeel | Einde seizoen |
 
 Laat een verwarmer altijd afkoelen voordat u hem schoonmaakt, houd water uit de buurt van het element en laat verzegelde toestellen dicht. Alles wat verder gaat dan oppervlakkig schoonmaken hoort bij een erkend vakbedrijf.
@@ -158,10 +174,12 @@ Meestal één per servicegebied – bar, restaurant, rand, lounge –, zodat de 
 
 ### Kunnen verwarmers worden gekoppeld aan ons gebouwsysteem?
 
-Affinity-bediening werkt onder meer met Control4, Crestron en Lutron; de compatibiliteit verschilt en er kan extra koppelingshardware nodig zijn.
+Ja. De Affinity-uitbreidingskaart voegt Ethernet en 0–10 V toe voor een gebouwbeheersysteem, en in GBS-modus regelt het gebouw de warmte.[^s4] Affinity-bediening werkt daarnaast onder meer met Control4, Crestron en Lutron; de compatibiliteit verschilt en er kan extra koppelingshardware nodig zijn.
 
 Breng hetzelfde gemak naar elke vestiging – vraag het operationele draaiboek aan.
 
 [^s1]: Bromic Heating, Lookbook 2026.
 [^s2]: Bromic Heating, Planning Guide US v1.2, 2021.
 [^s3]: International Code Council, 2021 International Fire Code, §605.5.
+[^s4]: Bromic Heating, training voor horecaondernemers D2 (zones, GBS, onderhoud), nov. 2026.
+[^s5]: Bromic Heating, How to Use the New Bromic Heating App, 2026.

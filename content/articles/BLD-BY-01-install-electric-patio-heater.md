@@ -19,7 +19,7 @@ owner_review: Trade sales
 status: draft
 gated: false
 related: [BLD-IN-01, BLD-PP-01, BLD-BY-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -42,6 +42,20 @@ sources:
     url: https://www.eaton.com/us/en-us/markets/residential/nec-2023-updates/gfci-210-8f-outdoor-outlets.html
     supports: "2023 NEC 210.8(F) GFCI for dwelling outdoor outlets, 150 V or less to ground, 50 A or less"
     verified: true
+  - id: s4
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II: every model tilts up to 45°, bracket stops at 15°, 30° and 45° (owner, 28 Nov 2026; the manual still says 30° for 4 and 6 kW); single post with the cable inside, no visible junction box; wall bracket 14 in or 18 in reach; pitched-ceiling adaptor 3/12–12/12; low-clearance recess kit 7.5 in cavity, dual fan-ventilated, recess box supplied"
+    verified: true
+  - id: s5
+    publisher: Bromic Heating
+    title: "Certified Installer training deck, module C1 (clearances) and C2 (Series II single post)"
+    year: 2026
+    url: decks/training/c-certified-installer.js
+    supports: "Tungsten electric clearances: at least 20 in between heaters, 12 in from the heater top to the ceiling, 3 ft from the face to anything that burns (Bromic FAQ and Tungsten Series I manual, via Heat The Pergola)"
+    verified: true
 ---
 
 Installing an electric patio heater comes down to six steps. Confirm the rough-in matches the heater on site, fix the bracket to blocking at the height and clearances in the installation manual, make the electrical connection with the power isolated, fit the heater and any recess kit, pair and test the Affinity Smart-Heat® Controls, then commission and hand over. The manual for the exact model governs every step, and the sequence and checks below are the ones that help you get it right the first time.
@@ -61,7 +75,7 @@ Check the rough-in against the heater that has arrived in the box, since it may 
 | Certification mark | Intertek, UL or CSA on the unit[^s2] | Do not install |
 | Box and blocking position | Bracket position in the manual | Move the bracket, not the rule |
 | Mounting height | Manual; at least 72 in. wall, 96 in. ceiling[^s2] | Use a suspension pole on high ceilings[^s2] |
-| Clearances | Manual's clearance table [[VERIFY: per model — Product team]] | Relocate before fixing |
+| Clearances | Manual's clearance table; for Tungsten, at least 20 in. between heaters, 12 in. from the heater top to the ceiling and 3 ft from the face to anything that burns[^s5] [[VERIFY: per model — Product team]] | Relocate before fixing |
 | Recess opening | Recess kit dimensions [[VERIFY: per model — Product team]] | Re-frame before the heater arrives |
 
 ## Mounting The Heater
@@ -70,9 +84,10 @@ The order is the same for wall, ceiling and recessed mounts, with only the brack
 
 1. **Isolate the circuit** at the panel and lock or tag it.
 2. **Fix the bracket** to the blocking with the fixings the manual specifies, level and at the manual's height.
-3. **Set the angle** on wall mounts so the warmth falls across the seating, as the manual allows.
-4. **For recessed heaters**, fit the recess kit to the framed opening first, then set the heater into the kit. Recess kits flush-mount Platinum and Tungsten Electric heaters into the ceiling cavity[^s2] for a seamless finish.
-5. **For pole-mounted Eclipse**, choose from a single 8, 24 or 48 in. pole, a double pole or a curved pole[^s1], and fix the pole to structure rated for it.
+3. **Set the angle** so the warmth falls across the seating. Every Tungsten Series II model tilts up to 45°, with bracket stops at 15°, 30° and 45°[^s4]. The Series II manual still shows 30° for 4 and 6 kW and is being corrected, so check the edition in the box. [[VERIFY: corrected Series II manual tilt for 4 and 6 kW — Product team]]
+4. **For recessed heaters**, fit the recess kit to the framed opening first, then set the heater into the kit. Recess kits set Platinum flush in the ceiling cavity[^s2]; Tungsten Select and Coastal recess with the dual fan-ventilated low-clearance kit in a 7.5 in. cavity, recess box supplied[^s4].
+5. **For a Tungsten Series II single post**, run the cable inside the post, so no junction box is on show, and fix the post to the main structure. Use the wall bracket (14 or 18 in. reach) to hold the heater off a wall, and the pitched-ceiling adaptor on slopes from 3/12 to 12/12[^s4].
+6. **For pole-mounted Eclipse**, choose from a single 8, 24 or 48 in. pole, a double pole or a curved pole[^s1], and fix the pole to structure rated for it.
 
 [[DIAGRAM: side section of wall, ceiling and recessed mounts showing bracket, blocking, minimum heights and clearance zones]]
 
@@ -141,3 +156,5 @@ For model-by-model steps, explore the install guide series.
 [^s1]: Bromic, Lookbook 2026.
 [^s2]: Bromic, Outdoor Heating Planning Guide US v1.2, 2021.
 [^s3]: Eaton, 2023 NEC 210.8(F) outdoor outlets.
+[^s4]: Bromic, Tungsten Series II launch material and owner decisions, Nov 2026.
+[^s5]: Bromic, Certified Installer training, modules C1 and C2.

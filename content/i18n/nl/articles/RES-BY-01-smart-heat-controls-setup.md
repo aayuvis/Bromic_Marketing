@@ -22,7 +22,7 @@ owner_review: marketing
 status: draft
 gated: false
 related: [RES-PP-01, RES-IN-01, COM-BY-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -38,6 +38,20 @@ sources:
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
     supports: "Electric control types include on/off, dimmed, wireless, wall switch and timer; outdoor heat cannot be thermostatically controlled"
     verified: true
+  - id: s3
+    publisher: Bromic Heating
+    title: "How to Use the New Bromic Heating App (blog, updated 23 Jan 2026)"
+    year: 2026
+    url: https://www.bromic.com/blog/how-to-use-the-new-bromic-heating-app/
+    supports: "Bromic app: Affinity controllers only; on/off per heater, 0–100% dimming, a timer per heater, zones, scenes on a 7-day schedule that set on and off times (owner, 28 Nov 2026); Admin/User roles; Bluetooth set-up within 30 ft, then Wi-Fi or Ethernet for remote control; timer durations not stated"
+    verified: true
+  - id: s4
+    publisher: Bromic Heating
+    title: "Affinity Smart-Heat Controls training deck B3, Nov 2026"
+    year: 2026
+    url: decks/training/b3-affinity-controls.js
+    supports: "Dimmer sets output in 1% steps; heat and light set separately on Eclipse; app over 2.4 GHz Wi-Fi with Bluetooth; timers and remote off; Affinity On/Off and Dimmer in 1, 2 or 5 channels, 6 kW a channel; never quote a default timer length"
+    verified: true
 ---
 
 Ja. Bromic-verwarmers werken met Amazon Alexa en Google Assistant via compatibele Affinity Smart-Heat® Controls, die ze verbinden met de Bromic Smart-Heat app.[^s1] Is alles ingesteld, dan zet je de warmte aan met één woord, groepeer je verwarmers in zones en plan je ze rond je avonden. Wifi-, app- en spraakfuncties vragen om compatibele Affinity-regelaars, die apart worden verkocht; zonder die regelaars werken je verwarmers met een handmatige wandschakelaar.[^s1]
@@ -49,8 +63,8 @@ Je systeem bouwt zich op in lagen, vanaf de wand.
 | Laag | Wat het is | Wat het je geeft |
 |---|---|---|
 | Verwarmer | Platinum, Tungsten Electric (Coastal en Select) of Eclipse | De warmte |
-| Regelaar | Affinity Smart-Heat On/Off-, Dimmer- of Eclipse-regelaar; of een handmatige wandschakelaar[^s1] | Aan/uit; de Dimmer voegt vermogensstanden toe; de Eclipse-regelaar bedient warmte en licht van de Eclipse |
-| Bromic Smart-Heat app | Telefoonapp, met compatibele Affinity-regelaars[^s1] | Warmte bijstellen, timers en schema's instellen, zones beheren, waar je ook bent[^s1] |
+| Regelaar | Affinity Smart-Heat On/Off-, Dimmer- of Eclipse-regelaar (On/Off en Dimmer met 1, 2 of 5 kanalen, elk tot 6 kW[^s4]); of een handmatige wandschakelaar[^s1] | Aan/uit; de Dimmer voegt vermogensstanden toe; de Eclipse-regelaar bedient warmte en licht van de Eclipse |
+| Bromic Smart-Heat app | Telefoonapp, met compatibele Affinity-regelaars[^s1] | Warmte bijstellen, een timer per verwarmer instellen, scènes op een weekschema laten lopen, zones beheren, overal vandaan uitschakelen; rollen Admin en User voor het huishouden[^s1][^s3] |
 | Spraak en smart home | Amazon Alexa, Google Assistant, Control4, Crestron, Lutron[^s1] | Handsfree bediening en bediening voor het hele huis; de compatibiliteit verschilt en kan extra integratiehardware of configuratie vragen[^s1] |
 
 Een handmatige wandschakelaar is op zichzelf een complete, werkende bediening, al maakt hij geen verbinding met de app of met spraakassistenten. [[VERIFY: welke Affinity-regelaars wifi hebben, en welke verwarmers elke regelaar ondersteunt — productteam]]
@@ -73,6 +87,8 @@ Zones hangen af van de bekabeling en de regelaars die worden geïnstalleerd, dus
 
 Schema's zetten verwarmers op vaste tijden aan en uit, en timers zetten ze uit na een ingestelde tijd.[^s1] Samen houden ze de warmte in de pas met je dagelijkse ritme:
 
+- **Gebruik scènes voor de week.** Een scène zet aan- en uittijden op een weekschema – het terras opwarmen voor de zondagsbrunch, uit als de avond eindigt.[^s3]
+- **Schakel overal vandaan uit.** Staat de warmte nog aan, zet hem dan uit met je telefoon.[^s4]
 - **Plan je vaste avonden in.** Verwarm de eetzone op doordeweekse avonden van 18.30 tot 21.30 uur, en in het weekend al vanaf het eind van de middag.
 - **Voeg een timer toe voor de extra's.** Een timer van 60 minuten voor een laatste drankje zet de warmte uit zodra iedereen naar binnen is.
 - **Beweeg mee met de seizoenen.** Verschuif je schema's als de zonsondergang in de loop van het jaar verschuift.
@@ -81,7 +97,7 @@ Bromic ontwerpt schema's als een manier om de warmte af te stemmen op je ritme e
 
 ## De warmte dimmen naar de avond
 
-Verwarmers die via een Dimmer- of Eclipse-regelaar werken, kun je dimmen. Eclipse-verwarmers schakelen tussen 33%, 66% en 100% vermogen, en ook hun randverlichting is dimbaar.[^s1] Een On/Off-regelaar of wandschakelaar geeft volle warmte of geen. [[VERIFY: vermogensstanden van de Dimmer-regelaar voor Platinum en Tungsten Electric — productteam]]
+Verwarmers die via een Dimmer- of Eclipse-regelaar werken, kun je dimmen. Eclipse-verwarmers schakelen tussen 33%, 66% en 100% vermogen, en ook hun randverlichting is dimbaar.[^s1] Met een Dimmer dim je Platinum en Tungsten Electric met de schuifregelaar in de app van 0 tot 100%, in stappen van 1%, en bij Eclipse stel je warmte en licht apart in.[^s3][^s4] Een On/Off-regelaar of wandschakelaar geeft volle warmte of geen.
 
 Buiten telt dimmen, omdat er geen kamertemperatuur is die een thermostaat kan vasthouden.[^s2] Je stemt de stand af op de avond zelf: zacht op een milde avond en vol als de wind aantrekt.
 
@@ -89,7 +105,7 @@ Buiten telt dimmen, omdat er geen kamertemperatuur is die een thermostaat kan va
 
 Het Lookbook bevestigt dat Alexa en Google Assistant met Bromic-verwarmers werken via compatibele Affinity Smart-Heat Controls.[^s1] De volgorde in grote lijnen:
 
-1. Installeer compatibele Affinity-regelaars en verbind ze met wifi. [[VERIFY: verbindingsmethode en netwerkeisen — productteam]]
+1. Installeer compatibele Affinity-regelaars. Stel ze in de app in via Bluetooth, binnen ongeveer 9 m van de regelaar (het serienummer staat op de regelkast), en verbind ze daarna met 2,4 GHz-wifi of Ethernet voor bediening op afstand en een stabielere verbinding.[^s3][^s4]
 2. Stel verwarmers en zones in in de Bromic Smart-Heat app.
 3. Koppel de app aan Alexa of Google Assistant vanuit de app van de assistent. [[VERIFY: naam van de skill/action en stappen voor het koppelen — productteam]]
 4. Geef zones duidelijke namen, zoals "verwarmers eettafel" of "verwarmers lounge", zodat spraakopdrachten vanzelf gaan.
@@ -134,12 +150,12 @@ Het Lookbook noemt Google Assistant als compatibel, via dezelfde Affinity-regela
 Ja. De Bromic Smart-Heat app stelt timers en schema's in, met compatibele Affinity-regelaars.[^s1]
 
 ### Kan ik de verwarmers bedienen als ik niet thuis ben?
-Met de app stel je de warmte bij en beheer je zones, waar je ook bent.[^s1] [[VERIFY: voorwaarden voor bediening op afstand — productteam]]
+Ja. Zodra de regelaar via wifi of Ethernet verbonden is, stelt de app de warmte bij, beheert hij zones en schakelt hij verwarmers overal vandaan uit.[^s1][^s3]
 
 ### Werkt een wandschakelaar nog als de wifi uitvalt?
 [[VERIFY: gedrag van de handmatige bediening van Affinity-regelaars zonder netwerk — productteam]]
 
 ### Kan ik app-bediening toevoegen aan verwarmers die ik al heb?
-[[VERIFY: mogelijkheid om bestaande Bromic-verwarmers uit te breiden — productteam]]
+De app werkt alleen met Affinity-regelaars, niet met de oudere afstandsbedieningen van Bromic; app-bediening komt dus met een compatibele Affinity-regelaar.[^s3] [[VERIFY: mogelijkheid om bestaande Bromic-verwarmers uit te breiden — productteam]]
 
 Stap voor stap koppelen, zones instellen en spraak instellen: het staat allemaal in de installatiegids voor de Smart-Heat-bediening.

@@ -18,7 +18,7 @@ owner_review: Vertrieb Gastronomie
 status: draft
 gated: false
 related: [COM-IN-01, COM-CO-01, COM-PP-01, COM-IN-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: National Restaurant Association
@@ -55,6 +55,20 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s6
+    publisher: TouchBistro with The Harris Poll
+    title: "Patio season guide for restaurants (operator survey, Oct 2025)"
+    year: 2025
+    url: https://www.touchbistro.com/blog/patio-season-guide-for-restaurants/
+    supports: "81% of full-service restaurants in the U.S. and Canada offer patio or outdoor dining; patios bring in up to 49% of sales in peak season (survey of 1,200+ operators, 2–25 Oct 2025; vendor-commissioned; as cited in the Bromic pergola white paper 2027)"
+    verified: false
+  - id: s7
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II Select 2/3/4/6 kW and Coastal 4/6 kW: 65/100/130/160 ft² at 2/3/4/6 kW (owner, 28 Nov 2026); IPX5; dual fan-ventilated low-clearance recess kit"
+    verified: true
 lang: de
 translation_of: COM-AW-01
 translation_status: machine-draft
@@ -66,6 +80,8 @@ Restaurants halten ihre Außengastronomie im Winter offen, indem sie den Gast di
 ## Warum Terrassentische ein halbes Jahr still bleiben
 
 Gäste spüren die Kühle lange bevor die Küche schließt. Für viele Restaurants macht die Terrasse einen großen Teil der Kapazität und des Umsatzes aus. In einer Umfrage der National Restaurant Association (USA) von 2021 boten 65 % der Betreiber Außengastronomie an, und 35 % davon sagten, sie mache mehr als 40 % des durchschnittlichen Tagesumsatzes aus – bei Restaurants mit Tischbedienung 41 %.[^s1] Auch die Nachfrage ist geblieben: Der Branchenbericht des Verbands von 2023 ergab, dass 69 % der Erwachsenen in den USA die Möglichkeit schätzen, draußen zu essen.[^s2] [[VERIFY: die 69 % im NRA-Bericht State of the Restaurant Industry 2023 selbst bestätigen oder streichen — Marketing]]
+
+Neuere Zahlen zeigen in dieselbe Richtung. In einer Umfrage von 2025 unter mehr als 1.200 Betreibern, beauftragt von einem Kassensystem-Anbieter, boten 81 % der Restaurants mit Tischbedienung in den USA und Kanada Außenplätze an, und die Terrasse brachte in der Hochsaison bis zu 49 % des Umsatzes.[^s6]
 
 Wenn der Abend kühler wird, verdienen diese Plätze nichts mehr, und der Verlust geschieht leise. Niemand beschwert sich; der Service bittet die Gäste einfach nach drinnen, oder die Terrasse schließt für die Saison.
 
@@ -105,7 +121,7 @@ Wählen Sie nach Konstruktion, der Energie vor Ort und danach, wie oft sich die 
 | Pergola oder Markise, Wärme plus Licht | Eclipse Smart-Heat Electric (Stangenmontage) | ca. 11 m² | Eclipse-Steuergerät, Wandschalter, App |
 | Offene Bestuhlung, die sich jeden Abend ändert | Eclipse Smart-Heat Freestanding Electric | ca. 11 m², und nicht mehr als 4 Plätze je Heizstrahler | Eclipse-Steuergerät [[VERIFY: Zuordnung des Steuergeräts für den freistehenden Eclipse — Produktteam]] |
 | Große offene Fläche, Gas vor Ort | Tungsten Smart-Heat Freestanding Gas (ca. 11,1 kW, Erdgas oder Flüssiggas) | ca. 20 m², und nicht mehr als 4 Plätze je Heizstrahler | [[VERIFY: Affinity-Steuerungsoptionen für Tungsten Freestanding Gas — Produktteam]] |
-| Architektonischer Einbau | Tungsten Smart-Heat Electric, Coastal oder Select | 6–13 m² | Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät, Wandschalter, App |
+| Architektonischer Einbau | Tungsten Smart-Heat Electric Series II, Select (2–6 kW) oder Coastal (4 und 6 kW, am Wasser) | ca. 6, 9, 12 oder 15 m² bei 2, 3, 4 oder 6 kW[^s7] | Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät, Wandschalter, App |
 
 Die Heizfläche hängt von Modell, Größe und Montagehöhe ab, und kalte, exponierte Standorte brauchen für dieselbe Fläche mehr Geräte. Ein freistehender Heizstrahler versorgt unabhängig von seiner Heizfläche nicht mehr als vier Plätze, weil sitzende Gäste seine Strahlungswärme abschirmen; 40 Plätze brauchen also mindestens zehn. WLAN- und App-Funktionen – Zonen, Zeitpläne und Timer in der Bromic Smart-Heat App – setzen kompatible Affinity Smart-Heat® Controls voraus, die separat erhältlich sind.[^s4]
 
@@ -162,3 +178,5 @@ Entdecken Sie, was Ihre leeren Plätze wert sind – fordern Sie Ihre Wirtschaft
 [^s2]: National Restaurant Association (USA), State of the Restaurant Industry 2023, berichtet von Restaurant Development + Design.
 [^s3]: Bromic Heating, Planning Guide US v1.2, 2021.
 [^s4]: Bromic Heating, Lookbook 2026.
+[^s6]: TouchBistro mit The Harris Poll, Betreiberumfrage, Okt. 2025 (vom Anbieter beauftragt).
+[^s7]: Bromic Heating, Einführungsunterlagen Tungsten Series II und Entscheidung des Herstellers, 28. Nov. 2026.

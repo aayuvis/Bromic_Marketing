@@ -16,11 +16,11 @@ cta: {label: "Size your space", asset: A03}
 hero: w-connecticut-privateresidence-tungstenelectri-2
 owner_review: Digital marketing
 technical_reviewer: Product team
-last_reviewed: 2026-11-19
+last_reviewed: 2026-11-28
 status: draft
 gated: false
 related: [RES-CO-01, RES-PP-01, COM-IN-KB1, RES-CO-KB3]
-updated: 2026-11-19
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -50,21 +50,31 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Affinity Smart-Heat Controls; Wi-Fi and app features need compatible controls, sold separately; complimentary design service"
     verified: true
+  - id: s5
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II framework (launch deck, July 2026; owner decision on coverage, 28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Tungsten Classic and Select 2/3/4/6 kW cover 65/100/130/160 ft², the same for both; Classic black; Select black, white and graphite (graphite on 4 and 6 kW)"
+    verified: true
 ---
 
 Size a patio heater from the seating you want warm. Measure the seating area, then divide it by the heater's published coverage, adjusted for how covered and how cold your patio is, and round up.[^s3] A 12 × 16 ft seating area under a pergola on cool evenings needs two Tungsten Smart-Heat® Electric 4000 W heaters, or three Platinum Smart-Heat® Electric 3400 W.
 
 ## Why A Watts-Per-Square-Foot Rule Misleads
 
-Radiant heat warms the people in its path, not the air, so the useful number is the area a heater covers at its mounting height. Bromic's own coverage figures work out to roughly 31–38 W for each square foot of seating, but the published coverage is the figure to use, because height, aim and cover change it.[^s1][^s2]
+Radiant heat warms the people in its path, not the air, so the useful number is the area a heater covers at its mounting height. Bromic's own coverage figures work out to roughly 30–38 W for each square foot of seating, but the published coverage is the figure to use, because height, aim and cover change it.[^s2][^s5]
 
 | Heater | Output | Coverage (approx.) | Works out to |
 |---|---|---|---|
-| Tungsten Electric | 2000 W | 65 ft²[^s1] | 31 W/ft² |
-| Tungsten Electric | 4000 W | 130 ft²[^s1] | 31 W/ft² |
-| Tungsten Electric | 6000 W | 160 ft²[^s1] | 38 W/ft² |
+| Tungsten Electric | 2000 W | 65 ft²[^s5] | 31 W/ft² |
+| Tungsten Electric | 3000 W | 100 ft²[^s5] | 30 W/ft² |
+| Tungsten Electric | 4000 W | 130 ft²[^s5] | 31 W/ft² |
+| Tungsten Electric | 6000 W | 160 ft²[^s5] | 38 W/ft² |
 | Platinum Electric | 3400 W | 108 ft²[^s2] | 31 W/ft² |
 | Platinum Electric | 4500 W | 143 ft²[^s2] | 31 W/ft² |
+
+Tungsten Smart-Heat® Electric Classic and Select give the same heat coverage at each output, so size first and choose the look second: Classic in black, Select in black, white or graphite (graphite on 4 and 6 kW).[^s5]
 
 ## The One Sum
 

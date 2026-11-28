@@ -7,7 +7,7 @@ audience: [ARC, BLD]
 stage: [IN]
 cell: ARC-IN
 asset: A24
-summary: "Alles wat u inplant voordat een Platinum of Tungsten Electric-verwarmer vlak in het plafond verdwijnt: van de dikte van de beplating, de diepte van de holte per kit, gewicht, water en isolatie tot de groep, de Affinity-bediening en de tekeningen."
+summary: "Alles wat u inplant voordat een Platinum of Tungsten Electric-verwarmer in het plafond verdwijnt: van de dikte van de beplating, de diepte van de holte per kit, gewicht, water en isolatie tot de groep, de Affinity-bediening en de tekeningen."
 primary_keyword: "[[VERIFY: local keyword research — 454 Creative]]"
 secondary_keywords: []
 ai_prompt: "Wat moet ik weten voordat ik een elektrische buitenverwarmer in een plafond inbouw?"
@@ -17,11 +17,11 @@ hero: w-residential-belgium-brussels-medows-resid-3
 images: [w-dorrington-homes-platinum-electric-2]
 owner_review: marketing
 technical_reviewer: productteam
-last_reviewed: 2026-10-29
+last_reviewed: 2026-11-28
 status: draft
 gated: false
 related: [ARC-IN-KB1, ARC-IN-01, ARC-BY-KB1, BLD-IN-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating

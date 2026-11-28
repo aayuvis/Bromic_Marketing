@@ -19,7 +19,7 @@ owner_review: Specification and compliance
 status: draft
 gated: false
 related: [ARC-BY-01, ARC-CO-01, ARC-IN-KB1, BLD-IN-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: The Blue Book Building & Construction Network (MasterFormat listing)
@@ -70,11 +70,18 @@ sources:
     url: https://www.ecmweb.com/code-basics/article-424-fixed-electric-space-heating
     supports: "NEC 424 covers fixed electric space-heating equipment; branch-circuit conductors sized not smaller than 125% of load (424.4(B) in the 2020 NEC; 424.3(B) in earlier editions)"
     verified: true
+  - id: s8
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II tiers: Classic 2/3/4/6 kW, Jan 2027, 2-year warranty; Select 2/3/4/6 kW at 208/240/277 V (2 kW 240 V only), black, white, graphite (4 and 6 kW); Coastal 4/6 kW at 208/240 V; 65/100/130/160 ft² (owner, 28 Nov 2026); IPX5; tilt up to 45° on every model (owner, 28 Nov 2026); pitched-ceiling adaptor 3/12–12/12; low-clearance recess kit 7.5 in cavity; Select and Coastal 3 years heater, 7 years elements (owner, 27 Nov 2026)"
+    verified: true
 ---
 
 Outdoor electric infrared heaters are specified in MasterFormat Section 23 83 33, Electric Radiant Heaters, under 23 83 00 Radiant Heating Units[^s1][^s2]. Write it as a 3-part section, with Part 1 setting references, submittals and warranty, Part 2 naming a basis-of-design product with its wattage, voltage, finish, mounting accessory and controls, and Part 3 fixing installation, clearances, electrical coordination and controls commissioning. When the controls and the recess detail are written as performance requirements, the heater you designed around is far more likely to be the one that is installed.
 
-![Heater recessed flush into a clean white ceiling](img:l-005-022)
+![Tungsten Coastal recessed into a clean white ceiling with the low-clearance recess kit](img:l-005-022)
 
 ## Finding The Right MasterFormat Section
 
@@ -96,14 +103,15 @@ The section numbers and titles come from MasterFormat listings in the Blue Book 
 - **References.** NFPA 70 (National Electrical Code) governs the electrical installation, and the product must carry a recognised certification mark (Intertek, UL or CSA)[^s5]. [[VERIFY: listing standard(s) each Bromic electric model is certified to — Product team]]
 - **Submittals.** Product data, wiring diagrams, recess kit and mounting details, clearance data from the installation manual, the controls schematic and a coverage layout.
 - **Quality assurance.** An installer qualified for the manufacturer's products, and a licensed electrician for connections.
-- **Warranty.** State the manufacturer's standard warranty. [[VERIFY: warranty term per product — Product team]]
+- **Warranty.** State the manufacturer's standard warranty: Tungsten Select and Coastal 3 years on the heater and 7 years on the elements; Tungsten Classic 2 years[^s8]. [[VERIFY: warranty term for Platinum and Eclipse — Product team]]
 
 ## Part 2, Products
 
 Name a basis-of-design product and the attributes a substitute must match. Generic text such as "outdoor infrared heater, 3 kW" is the kind that tends to be value-engineered away.
 
 - Manufacturer and model, wattage and supply voltage (Bromic lists commercial supply options of 208V, 240V and 277V)[^s5]. [[VERIFY: voltage per model and amperage at each voltage — Product team]]
-- Finish and variant, for example Platinum Black or White, Classic or Marine[^s4].
+- Finish and variant, for example Platinum Black or White, Classic or Marine[^s4], or Tungsten Select in Black, White or Graphite (graphite on 4 and 6 kW)[^s8].
+- For Tungsten Series II: IPX5; the single-post mount where wanted; the tilt (every model up to 45°, with bracket stops at 15°, 30° and 45°); and, on a sloped ceiling, the pitched-ceiling adaptor for 3/12 to 12/12[^s8].
 - Mounting – recess kit, ceiling, wall or suspension pole – as an accessory with its own line[^s5].
 - Controls, written as a required component: Affinity Smart-Heat® On/Off, Dimmer or Eclipse controller, a manual wall switch, and the Bromic Smart-Heat app for zones, schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s4].
 - Integration, where needed. The heaters are compatible with Control4, Crestron and Lutron, though compatibility varies by system and may need additional integration hardware or configuration[^s4]. Name the integrator's responsibility in the spec.
@@ -113,12 +121,13 @@ Name a basis-of-design product and the attributes a substitute must match. Gener
 | Product | Output | Coverage (approx.) | Mounting | Status |
 |---|---|---|---|---|
 | Platinum Smart-Heat Electric | 2300W, 3400W, 4500W | 65–143 ft² | Recessed, ceiling, wall | Current |
-| Tungsten Smart-Heat Electric, Select | [[VERIFY: wattages — Product team]] | 64–144 ft² | Low-clearance recessed, ceiling, wall, single post | Current (launched October 2026) |
-| Tungsten Smart-Heat Electric, Coastal (316 stainless) | [[VERIFY: wattages — Product team]] | 64–144 ft² | Marine-grade low-clearance recessed, ceiling, wall, single post | Current (launched October 2026) |
+| Tungsten Smart-Heat Electric, Select | 2, 3, 4, 6 kW; 208, 240 or 277 V (2 kW 240 V only) | 65 / 100 / 130 / 160 ft² | Low-clearance recessed (dual fan-ventilated kit, 7.5 in cavity), ceiling, wall, single post | Current (launched October 2026) |
+| Tungsten Smart-Heat Electric, Coastal (316 stainless) | 4, 6 kW; 208 or 240 V | 130 / 160 ft² | Marine-grade low-clearance recessed, ceiling, wall, single post | Current (launched October 2026) |
+| Tungsten Smart-Heat Electric, Classic | 2, 3, 4, 6 kW | 65 / 100 / 130 / 160 ft² | Ceiling, wall, standard Tungsten recess kit | From January 2027 |
 | Eclipse Smart-Heat Electric | 33 / 66 / 100% output | 121 ft² | Single pole 8, 24 or 48 in, double or curved pole | Current |
 | Eclipse Smart-Heat Freestanding Electric | 33 / 66 / 100% output | 121 ft² | Freestanding, wheeled, weighted base | Current |
 
-Source: Lookbook 2026[^s4]. Coverage varies by model, mounting height, environment and installation conditions, so use these figures for planning and then confirm them with a Bromic layout.
+Source: Lookbook 2026[^s4]; Tungsten Series II: launch material and owner decisions, Nov 2026[^s8]. Coverage varies by model, mounting height, environment and installation conditions, so use these figures for planning and then confirm them with a Bromic layout.
 
 ![Covered outdoor kitchen warmed by flush ceiling heaters](img:l-010-067)
 

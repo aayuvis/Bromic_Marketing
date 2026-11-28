@@ -16,11 +16,11 @@ cta: {label: "Size your space", asset: A03}
 hero: w-print-15
 owner_review: Digital marketing
 technical_reviewer: Product team
-last_reviewed: 2026-11-19
+last_reviewed: 2026-11-28
 status: draft
 gated: false
 related: [RES-CO-01, BLD-IN-KB1, BLD-IN-KB2, RES-CO-KB4]
-updated: 2026-11-19
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: ThermoMate
@@ -57,6 +57,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately"
     verified: true
+  - id: s6
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II framework (launch deck, July 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Tungsten Select 2, 3, 4 and 6 kW at 208, 240 and 277 V (2 kW is 240 V only); Coastal 4 and 6 kW at 208 and 240 V"
+    verified: true
 ---
 
 A standard US outlet supplies 120 V, and a heater on an ordinary 15 A household circuit tops out at about 1,500 W, which is why nearly every plug-in patio heater sits at that figure.[^s1] Built-in infrared heaters run on a 208 V or 240 V circuit and deliver 2,000–6,000 W, enough to warm a whole table rather than one chair.[^s1][^s2] For a seating area you will use often, plan the circuit.
@@ -68,6 +75,7 @@ A standard US outlet supplies 120 V, and a heater on an ordinary 15 A household 
 | Typical output | About 1,500 W[^s1] | Tungsten 2,000–6,000 W; Platinum 2,300–4,500 W[^s2][^s3] |
 | Warmth for | One or two seats | 65–160 ft² of seating per heater[^s2][^s3] |
 | Supply | Any outdoor outlet | A dedicated circuit from the panel, run by a licensed electrician |
+| Voltage options | 120 V | Tungsten Select 208, 240 or 277 V (the 2 kW is 240 V only); Tungsten Coastal 208 or 240 V; Platinum 208 or 240 V[^s3][^s6] |
 | Mounting | Tabletop, stand or bracket | Wall, ceiling, pole or recessed |
 | Controls | On-unit switch | Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, or a manual wall switch |
 
@@ -75,7 +83,7 @@ A 240 V plug will not fit a 120 V outlet, and adapters are never the answer.[^s1
 
 ## Does Running On 240 V Cost More?
 
-The bill follows watts and hours, not voltage. A 3,400 W heater uses 3.4 kWh in an hour whether it is fed at 208 V or 240 V; it simply draws more amps at the lower voltage. The Platinum 4500 W, for example, draws 18.8 A at 240 V and 21.6 A at 208 V, which is why your electrician sizes the breaker to your supply.[^s3] See [breaker size for a 4500 W heater](item:BLD-IN-KB1) and [how many heaters a circuit can carry](item:BLD-IN-KB2).
+Choose the model built for the supply you have: on a 208 V supply, a 208 V model, and Tungsten Select also comes in 277 V for commercial buildings.[^s6] The bill follows watts and hours, not voltage. A 3,400 W heater uses 3.4 kWh in an hour whether it is fed at 208 V or 240 V; it simply draws more amps at the lower voltage. The Platinum 4500 W, for example, draws 18.8 A at 240 V and 21.6 A at 208 V, which is why your electrician sizes the breaker to your supply.[^s3] See [breaker size for a 4500 W heater](item:BLD-IN-KB1) and [how many heaters a circuit can carry](item:BLD-IN-KB2).
 
 ## Where Each One Fits
 

@@ -19,7 +19,7 @@ owner_review: Marketing
 status: draft
 gated: false
 related: [RES-CO-01, RES-BY-01, RES-PP-KB1, ARC-PP-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -49,6 +49,20 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s5
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II: 65/100/130/160 ft² at 2/3/4/6 kW, Coastal 4 and 6 kW (owner, 28 Nov 2026); recessed Series II at least 94 in floor to face; dual fan-ventilated low-clearance recess kit, 7.5 in cavity, recess box supplied"
+    verified: true
+  - id: s6
+    publisher: Bromic Heating
+    title: "Heat The Pergola · Bromic Planning Guide 2027 (draft white paper; Series II and Platinum low-clearance recess kit manuals; owner height guidance, 27 Nov 2026)"
+    year: 2026
+    url: reports/white-papers/pergola-2027/Bromic-Heat-The-Pergola-Planning-Guide-2027.pdf
+    supports: "Recommended heights: Tungsten 2 and 3 kW 8–9 ft, 4 kW 8–10 ft, 6 kW 8–12 ft; Platinum 2300 and 3400 W 8–9 ft, 4500 W 8–10 ft; Eclipse head 8–9 ft (owner, 27 Nov 2026)"
+    verified: true
 ---
 
 Bromic's guidance is to mount an outdoor electric heater at least 72" (6 ft) above the floor on a wall, and at least 96" (8 ft) on a ceiling.[^s1] These are minimums. The right height for your heater depends on its output, and the installation manual for your model sets the exact figure, along with the clearance it needs from the ceiling and from anything that can burn.[^s1] Within those limits, place each heater so its warmth falls on the people seated around the table, rather than on the floor in front of them.
@@ -59,9 +73,12 @@ Bromic's guidance is to mount an outdoor electric heater at least 72" (6 ft) abo
 |---|---|---|
 | Wall, electric | 72" / 6 ft[^s1] | Heater output; the model's installation manual |
 | Ceiling, electric | 96" / 8 ft[^s1] | Heater output; clearance from the ceiling varies with output[^s1] |
-| Recessed, electric (Platinum, Tungsten Electric) | Per installation manual [[VERIFY: recessed mounting heights by model — Product team]] | Recess kit and ceiling cavity |
-| Eclipse pendant | Per installation manual [[VERIFY: Eclipse mounting height and pole selection — Product team]] | Pole: single 8", 24" or 48", double or curved[^s2] |
+| Recessed, Tungsten Series II | At least 94" floor to heater face[^s5] | Low-clearance recess kit, 7.5" cavity[^s5] |
+| Recessed, Platinum | Per installation manual [[VERIFY: recessed mounting heights by model — Product team]] | Recess kit and ceiling cavity |
+| Eclipse pendant | Head at 8–9 ft recommended[^s6] [[VERIFY: Eclipse mounting height and pole selection — Product team]] | Pole: single 8", 24" or 48", double or curved[^s2] |
 | Tungsten Freestanding Gas | Freestanding; no mounting height | Clearance to combustibles and overhead, per manual [[VERIFY — Product team]] |
+
+Within the minimums, Bromic recommends Tungsten 2 and 3 kW at 8–9 ft, 4 kW at 8–10 ft and 6 kW at 8–12 ft, and Platinum 2300 and 3400 W at 8–9 ft and 4500 W at 8–10 ft.[^s6]
 
 A higher heater is not always a warmer one. Coverage depends on mounting height as well as on the model, the environment and the installation.[^s2] Mount it too high and less of the warmth reaches your seating; mount it too low and it falls below its minimum. Under a tall ceiling, suspension poles bring Platinum and Tungsten Electric heaters down to an effective height.[^s1]
 
@@ -86,7 +103,7 @@ Space your heaters so their coverage areas meet and slightly overlap over the se
 | Heater | Approx. coverage per heater[^s2] |
 |---|---|
 | Platinum Smart-Heat Electric (2300/3400/4500 W) | 65–143 ft² |
-| Tungsten Smart-Heat Electric, Coastal and Select | 64–144 ft² |
+| Tungsten Smart-Heat Electric Series II, 2 / 3 / 4 / 6 kW | 65 / 100 / 130 / 160 ft²[^s5] |
 | Eclipse Smart-Heat Electric / Freestanding Electric | 121 ft² |
 | Tungsten Smart-Heat Freestanding Gas | 215 ft² |
 
@@ -101,10 +118,10 @@ Clearance to combustibles is the minimum distance between a heater and anything 
 There are several elegant ways to design within it:
 
 - **With gas heaters**, dual-layer stainless heat deflectors reduce the clearance needed above the heater, and ceiling poles mount two units back to back under flat or pitched ceilings.[^s1]
-- **With electric heaters**, recess kits flush-mount Platinum and Tungsten Electric into a roof cavity, built to the recess clearances in the manual.[^s1] The Tungsten Select and Coastal collections add low-clearance recessing.[^s2]
+- **With electric heaters**, recess kits set Platinum flush in a roof cavity, built to the recess clearances in the manual.[^s1] Tungsten Select and Coastal recess with a dual fan-ventilated low-clearance kit in a 7.5" cavity, recess box supplied.[^s5]
 - **Around soft furnishings**, keep fabric, umbrellas and cushions out of the heat path. As general home-heating guidance, NFPA advises keeping anything that can burn at least three feet from heating equipment.[^s3] [[VERIFY: NFPA tip wording; heater-specific distances come from the manual — Marketing]]
 
-![Tungsten Coastal recessed flush into a white ceiling](img:l-005-022)
+![Tungsten Coastal recessed into a white ceiling with the low-clearance recess kit](img:l-005-022)
 
 ## How A Covered Patio Helps
 

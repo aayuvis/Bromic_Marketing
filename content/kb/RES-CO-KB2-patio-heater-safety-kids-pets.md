@@ -18,7 +18,8 @@ owner_review: Marketing
 status: draft
 gated: false
 related: [RES-CO-01, RES-PP-01, RES-PP-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
+last_reviewed: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -48,6 +49,13 @@ sources:
     url: https://www.worksafebc.com/en/resources/health-safety/risk-advisory/carbon-monoxide-exposure-from-heaters-in-outdoor-dining-spaces
     supports: "Gas or propane heaters in enclosed spaces risk carbon monoxide exposure; electric heaters are the safest choice where a space is enclosed"
     verified: true
+  - id: s5
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II framework (launch deck, July 2026) and Bromic app details"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Tungsten Select and Coastal rated IPX5 (Series I IPX4); switch heaters off from anywhere and set schedules and timers in the Bromic app, with compatible Affinity controls (no default timer length stated)"
+    verified: true
 ---
 
 They can be, when the heater is the right type, installed to code and kept out of reach. A built-in electric heater mounted on a wall at least 72" up, or a ceiling at least 96" up, sits well above the play zone and burns no fuel.[^s1] Freestanding heaters ask for a little more care: keep children and pets out of a three-foot zone around them and supervise while they run.[^s3] [[VERIFY: NFPA tip wording read on nfpa.org — Marketing]]
@@ -67,7 +75,8 @@ They can be, when the heater is the right type, installed to code and kept out o
 - **Hot surfaces.** Heating elements run at very high temperatures – even a medium wave element, the kind in Bromic's electric heaters, runs at around 1,652°F in Bromic's guide.[^s1] Never let anyone touch a heater face, whether it is running or has just been switched off. [[VERIFY: cool-down time and housing surface temperatures by model — Product team]]
 - **A kid-free zone.** NFPA advises a three-foot kid-free zone around space heaters and open fires, and keeping things that can burn – cushions, toys, blankets – at least three feet away.[^s3]
 - **Pets.** Keep beds and bowls out of the heat path so animals can always move away from the warmth when they choose. [[VERIFY: any Bromic manual guidance on pets — Product team]]
-- **Switching off.** Schedules and timers in the Bromic Smart-Heat app end the heat when the evening does; they need compatible Affinity Smart-Heat Controls, sold separately. Every system has a control – an Affinity On/Off, Dimmer or Eclipse controller, or a wall switch.[^s2]
+- **Switching off.** Schedules and timers in the Bromic Smart-Heat app end the heat when the evening does, and you can switch the heaters off from your phone wherever you are; both need compatible Affinity Smart-Heat Controls, sold separately.[^s2][^s5] Every system has a control – an Affinity On/Off, Dimmer or Eclipse controller, or a wall switch.[^s2]
+- **Rain and spray.** Tungsten Smart-Heat® Electric Select and Coastal are rated IPX5, a step up from IPX4 on Series I, so a wet evening is planned for; switch off before anyone cleans or hoses down the patio.[^s5]
 
 Confirm installation requirements with your local building authority and a licensed electrician or gas fitter.
 

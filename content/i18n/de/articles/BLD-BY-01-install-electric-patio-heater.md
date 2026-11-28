@@ -18,7 +18,7 @@ owner_review: Fachhandelsvertrieb
 status: draft
 gated: false
 related: [BLD-IN-01, BLD-PP-01, BLD-BY-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 lang: de
 translation_of: BLD-BY-01
 translation_status: machine-draft
@@ -45,6 +45,20 @@ sources:
     url: https://www.eaton.com/us/en-us/markets/residential/nec-2023-updates/gfci-210-8f-outdoor-outlets.html
     supports: "2023 NEC 210.8(F) GFCI for dwelling outdoor outlets, 150 V or less to ground, 50 A or less"
     verified: true
+  - id: s4
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II: every model tilts up to 45°, bracket stops at 15°, 30° and 45° (owner, 28 Nov 2026; the manual still says 30° for 4 and 6 kW); single post with the cable inside, no visible junction box; wall bracket 14 in or 18 in reach; pitched-ceiling adaptor 3/12–12/12; low-clearance recess kit 7.5 in cavity, dual fan-ventilated, recess box supplied"
+    verified: true
+  - id: s5
+    publisher: Bromic Heating
+    title: "Certified Installer training deck, module C1 (clearances) and C2 (Series II single post)"
+    year: 2026
+    url: decks/training/c-certified-installer.js
+    supports: "Tungsten electric clearances: at least 20 in between heaters, 12 in from the heater top to the ceiling, 3 ft from the face to anything that burns (Bromic FAQ and Tungsten Series I manual, via Heat The Pergola)"
+    verified: true
 ---
 
 Die Installation eines elektrischen Terrassenheizstrahlers umfasst sechs Schritte. Prüfen Sie, ob die Vorverkabelung zum Heizstrahler vor Ort passt, befestigen Sie die Halterung an der Hinterfütterung in der Höhe und mit den Abständen laut Installationsanleitung, stellen Sie den elektrischen Anschluss im spannungsfreien Zustand her, setzen Sie den Heizstrahler und gegebenenfalls den Einbaurahmen ein, koppeln und testen Sie die Affinity Smart-Heat® Steuerung und nehmen Sie die Anlage anschließend in Betrieb und übergeben sie. Maßgeblich ist bei jedem Schritt die Anleitung des jeweiligen Modells; der Ablauf und die Prüfungen unten helfen Ihnen, es beim ersten Mal richtig zu machen.
@@ -64,7 +78,7 @@ Prüfen Sie die Vorverkabelung gegen den Heizstrahler, der tatsächlich im Karto
 | Prüfzeichen | Am Gerät; der US-Planungsleitfaden nennt Intertek, UL oder CSA[^s2] [[VERIFY: welche Prüf- und Konformitätszeichen in Deutschland erforderlich sind (z. B. CE) — Produktteam]] | Nicht installieren |
 | Lage von Dose und Hinterfütterung | Position der Halterung laut Anleitung | Die Halterung versetzen, nicht die Regel |
 | Montagehöhe | Anleitung; mindestens 1,83 m an der Wand, 2,44 m an der Decke[^s2] | Bei hohen Decken eine Abhängestange verwenden[^s2] |
-| Abstände | Abstandstabelle der Anleitung [[VERIFY: per model — Produktteam]] | Vor der Befestigung umplanen |
+| Abstände | Abstandstabelle der Anleitung; für Tungsten mindestens 50 cm zwischen Heizstrahlern, 30 cm von der Oberkante bis zur Decke und 0,9 m von der Front bis zu allem, was brennen kann[^s5] [[VERIFY: per model — Produktteam]] | Vor der Befestigung umplanen |
 | Einbauöffnung | Maße des Einbaurahmens [[VERIFY: per model — Produktteam]] | Öffnung neu rahmen, bevor der Heizstrahler kommt |
 
 ## Den Heizstrahler montieren
@@ -73,9 +87,10 @@ Die Reihenfolge ist bei Wand-, Decken- und Einbaumontage dieselbe; nur die Halte
 
 1. **Stromkreis freischalten** am Verteiler und gegen Wiedereinschalten sichern und kennzeichnen.
 2. **Halterung befestigen** an der Hinterfütterung, mit den Befestigungsmitteln laut Anleitung, waagerecht und in der Höhe laut Anleitung.
-3. **Neigung einstellen** bei Wandmontage, sodass die Wärme auf die Sitzplätze fällt, soweit die Anleitung es zulässt.
-4. **Bei eingelassenen Heizstrahlern** zuerst den Einbaurahmen in die gerahmte Öffnung setzen, dann den Heizstrahler in den Rahmen. Einbaurahmen setzen Platinum und Tungsten Electric bündig in den Deckenhohlraum[^s2] und sorgen für ein nahtloses Finish.
-5. **Bei Eclipse an der Stange** wählen Sie zwischen einer einzelnen Stange mit ca. 200, 610 oder 1220 mm, einer Doppelstange oder einer gebogenen Stange[^s1] und befestigen die Stange an einer Konstruktion, die dafür ausgelegt ist.
+3. **Neigung einstellen**, sodass die Wärme auf die Sitzplätze fällt. Jedes Modell von Tungsten Series II lässt sich bis 45° neigen, mit Raststufen der Halterung bei 15°, 30° und 45°[^s4]. Die Anleitung zu Series II nennt für 4 und 6 kW noch 30° und wird korrigiert; prüfen Sie daher die Ausgabe im Karton. [[VERIFY: korrigierte Neigung für 4 und 6 kW in der Anleitung zu Series II — Produktteam]]
+4. **Bei eingelassenen Heizstrahlern** zuerst den Einbaurahmen in die gerahmte Öffnung setzen, dann den Heizstrahler in den Rahmen. Einbaurahmen setzen Platinum bündig in den Deckenhohlraum[^s2]; Tungsten Select und Coastal werden mit dem doppelt lüftergekühlten Einbausatz für geringe Einbautiefe in einen Hohlraum von 190 mm eingelassen, der Einbaukasten wird mitgeliefert[^s4].
+5. **Bei Tungsten Series II am einzelnen Mast** führen Sie das Kabel im Mast, sodass keine Anschlussdose sichtbar ist, und befestigen den Mast an der tragenden Konstruktion. Mit der Wandhalterung (355 oder 450 mm Ausladung) hält der Heizstrahler Abstand zur Wand; an geneigten Decken von 14° bis 45° nutzen Sie den Adapter für geneigte Decken[^s4].
+6. **Bei Eclipse an der Stange** wählen Sie zwischen einer einzelnen Stange mit ca. 200, 610 oder 1220 mm, einer Doppelstange oder einer gebogenen Stange[^s1] und befestigen die Stange an einer Konstruktion, die dafür ausgelegt ist.
 
 [[DIAGRAM: Seitenschnitt von Wand-, Decken- und Einbaumontage mit Halterung, Hinterfütterung, Mindesthöhen und Abstandszonen]]
 
@@ -144,3 +159,5 @@ Schritt-für-Schritt-Anleitungen für jedes Modell finden Sie in den Installatio
 [^s1]: Bromic, Lookbook 2026.
 [^s2]: Bromic, Outdoor Heating Planning Guide US v1.2, 2021.
 [^s3]: Eaton, NEC 2023, 210.8(F), Außensteckdosen – US-Vorschrift.
+[^s4]: Bromic, Einführungsunterlagen Tungsten Series II und Entscheidungen des Herstellers, Nov. 2026.
+[^s5]: Bromic, Schulung für zertifizierte Installateure, Module C1 und C2.

@@ -19,7 +19,7 @@ owner_review: Trade sales
 status: draft
 gated: false
 related: [BLD-AW-01, BLD-IN-01, BLD-PP-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -47,11 +47,18 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Recess kits permit flush mounting in roof cavities for Platinum and Tungsten Electric; suspension poles for high ceilings; home automation (Lutron, Crestron, Control4)"
+    supports: "Recess kits for mounting in roof cavities for Platinum and Tungsten Electric; suspension poles for high ceilings; home automation (Lutron, Crestron, Control4)"
+    verified: true
+  - id: s5
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Builder ladder (owner, 27–28 Nov 2026): Good Tungsten Classic (black, 2-year warranty, from Jan 2027), Better Tungsten Select (single post, black/white/graphite, IPX5, 3 years heater and 7 years elements), Best Platinum Electric, Eclipse the centrepiece; Classic and Select give the same heat: 65/100/130/160 ft² at 2/3/4/6 kW; low-clearance recess kit 7.5 in cavity; design-style defaults"
     verified: true
 ---
 
-The simplest way to offer outdoor warmth is in three tiers that share one pre-wire. Good is one heated zone on a simple On/Off control, Better is two or more zones with dimmer control, and Best is recessed heaters with app and smart-home control. Every tier includes its Affinity Smart-Heat® Controls, so buyers choose a level of comfort and finish while your site team runs the same rough-in whichever tier sells.
+The simplest way to offer outdoor warmth is in three tiers that share one pre-wire. Good is Tungsten Classic in one heated zone on a simple On/Off control. Better is Tungsten Select, the same heat in a slimmer single-post design and three colours, across two or more dimmable zones. Best is Platinum Electric, recessed flush, with app and smart-home control. Eclipse is the centrepiece in any tier: heat and light in one pendant over the dining table[^s5]. Every tier includes its Affinity Smart-Heat® Controls, so buyers choose a level of comfort and finish while your site team runs the same rough-in whichever tier sells.
 
 ![Timber pergola lounge at dusk, warmed by heaters overhead](img:l-006-028)
 
@@ -63,19 +70,21 @@ A fixed package protects the build as well. The electrician knows what to rough 
 
 ## What Each Tier Includes
 
-The products below are current Bromic models. Coverage is approximate and depends on model, mounting height and conditions[^s1]. Prices are not published here.
+The products below are the Bromic builder ladder; Tungsten Classic follows in January 2027, as Tungsten Series I sells through[^s5]. Coverage is approximate and depends on model, mounting height and conditions[^s1]. Prices are not published here.
 
 | | Good | Better | Best |
 |---|---|---|---|
 | Buyer promise | Warm where you sit | Warm where you sit, at the level you want | Heat you can feel, not see |
 | Typical space | Covered patio, one seating or dining area | Patio with dining and lounge, or outdoor kitchen | Outdoor room, pergola or soffit the buyer will look at |
-| Heaters | Platinum Smart-Heat Electric, surface ceiling or wall mount | Platinum Smart-Heat Electric in two or more zones, or Eclipse pendants over a table | Platinum Smart-Heat Electric recessed flush with recess kits |
-| Heater facts | 2300, 3400 or 4500 W; approx. 65–143 ft² each[^s1] | As Good; Eclipse approx. 121 ft², 33/66/100% output, dimmable rim lighting[^s1] | As Good; Black or White; Classic or Marine[^s1] |
-| Controls (included) | Affinity Smart-Heat On/Off controller + manual wall switch | Affinity Smart-Heat Dimmer controller per zone (Eclipse controller for Eclipse) + wall switch | Affinity Smart-Heat controllers per zone + wall switch + Bromic Smart-Heat app; Alexa, Google Assistant, Control4, Crestron or Lutron integration |
+| Heaters | Tungsten Classic, wall, ceiling or beam mount | Tungsten Select in two or more zones, on a single post, wall or ceiling, or recessed with the low-clearance kit | Platinum Smart-Heat Electric recessed flush with recess kits |
+| Heater facts | 2, 3, 4 or 6 kW; approx. 65, 100, 130 or 160 ft² each; black; 2-year warranty[^s5] | The same heat as Classic; IPX5; black, white or graphite; 3 years heater, 7 years elements[^s5] | 2300, 3400 or 4500 W; approx. 65–143 ft² each; Black or White; Classic or Marine[^s1] |
+| Controls (included) | Affinity Smart-Heat On/Off controller + manual wall switch | Affinity Smart-Heat Dimmer controller per zone + wall switch | Affinity Smart-Heat controllers per zone + wall switch + Bromic Smart-Heat app; Alexa, Google Assistant, Control4, Crestron or Lutron integration |
 | Electrical | One dedicated circuit per heater | One dedicated circuit per heater, grouped by zone | As Better, plus recess-kit framing and low-voltage pathway to the AV/automation location |
 | Price | [[VERIFY: tier pricing — Trade sales]] | [[VERIFY: tier pricing — Trade sales]] | [[VERIFY: tier pricing — Trade sales]] |
 
 App, schedules and voice control in Best need compatible Affinity Smart-Heat Controls, sold separately, and smart-home integration varies by system and may need extra hardware or configuration[^s1]. Say so on the option sheet, so every buyer knows app control belongs to the Best tier.
+
+Add Eclipse over the dining table in any tier: approx. 121 ft², 33/66/100% output and dimmable rim lighting, on its own Eclipse controller with a wall switch[^s1]. Classic and Select give the same heat, so size the patio first and let the buyer choose the look second[^s5].
 
 ## Controls Belong In Every Tier
 
@@ -91,7 +100,7 @@ Design the pre-wire for Best and you can sell any tier. In practice:
 - Rough in a dedicated circuit to each position, sized by the electrician from the nameplate.
 - Place a box at the controller location, typically inside by the patio door.
 - Leave a pathway to the AV or automation location in case Best sells.
-- Frame for recess kits, which flush-mount Platinum and Tungsten Electric heaters in the ceiling cavity[^s4], wherever the soffit allows it [[VERIFY: recess kit framing dimensions per model — Product team]].
+- Frame for recess kits wherever the soffit allows it: Platinum sits flush in the ceiling cavity[^s4]; Tungsten Select recesses with the dual fan-ventilated low-clearance kit in a 7.5 in cavity, recess box supplied[^s5] [[VERIFY: recess kit framing dimensions per model — Product team]].
 
 If Good sells, the unused positions are capped and labelled, and the homeowner can step up later without opening finished work. The [rough-in checklist](item:BLD-IN-01) has the detail.
 
@@ -99,7 +108,7 @@ If Good sells, the unused positions are capped and labelled, and the homeowner c
 
 ## Presenting The Tiers At The Design Centre
 
-Lead with the moment, then introduce the tier. "Dinner outside in October" sells Good, "dinner and the fire pit, each at its own warmth" sells Better, and "a ceiling with nothing visible but warmth" sells Best.
+Lead with the moment, then introduce the tier. "Dinner outside in October" sells Good, "dinner and the fire pit, each at its own warmth" sells Better, and "a ceiling with nothing visible but warmth" sells Best. Let the home's style steer the series: for a modern or minimal home, show Platinum and Eclipse first; for transitional or farmhouse, Tungsten Select in the window-frame colour; by the water, Tungsten Coastal or Platinum Electric Marine[^s5].
 
 Keep three things clear on the sheet:
 
@@ -126,7 +135,7 @@ Offer the package at contract, before electrical rough-in, which is the last poi
 ## FAQ
 
 ### How many tiers should a builder offer for outdoor heating?
-Three is enough. Good, Better and Best map to one zone, multiple dimmable zones and recessed smart control, and more tiers tend to slow the design-centre conversation.
+Three is enough. Good, Better and Best map to Tungsten Classic in one zone, Tungsten Select in several dimmable zones and Platinum recessed with smart control, with Eclipse over the table in any of them, and more tiers tend to slow the design-centre conversation.
 
 ### Can a buyer upgrade from Good to Best later?
 Yes, if the rough-in was designed for Best. With circuits and boxes at every position, a later upgrade becomes a simple fit-off rather than a renovation.
@@ -149,3 +158,4 @@ Ready to put warmth on your option sheet? Get the Good-Better-Best guide.
 [^s2]: Bromic, Outdoor Living Trends 2026, US Homeowner Survey by Atomik Research.
 [^s3]: NAHB, What Home Buyers Really Want, 2024 edition (Eye on Housing summary).
 [^s4]: Bromic, Outdoor Heating Planning Guide US v1.2, 2021.
+[^s5]: Bromic, Tungsten Series II launch material, builder training and owner decisions, Nov 2026.

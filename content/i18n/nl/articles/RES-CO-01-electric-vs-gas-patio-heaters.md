@@ -18,7 +18,7 @@ owner_review: marketing
 status: draft
 gated: false
 related: [RES-IN-01, RES-PP-01, RES-CO-KB1, ARC-CO-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -55,6 +55,13 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s6
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II Select 2/3/4/6 kW and Coastal 4/6 kW: 65/100/130/160 ft² (owner, 28 Nov 2026); dual fan-ventilated low-clearance recess kit, 7.5 in cavity; never flush for Tungsten"
+    verified: true
 lang: nl
 translation_of: RES-CO-01
 translation_status: machine-draft
@@ -83,10 +90,10 @@ Opwarmtijd en wind: Bromic Planning Guide v1.2[^s1]. Verwarmd oppervlak, tempera
 
 | Factor | Ingebouwd elektrisch (Platinum, Tungsten Electric) | Vrijstaand gas (Tungsten Smart-Heat Freestanding Gas) |
 |---|---|---|
-| Verwarmd oppervlak per verwarmer | Ca. 6–13 m² (Platinum); ca. 6–13 m² (Tungsten Electric Coastal en Select)[^s2] | Ca. 20 m²[^s2] |
+| Verwarmd oppervlak per verwarmer | Ca. 6–13 m² (Platinum); ca. 6, 9, 12 of 15 m² bij 2, 3, 4 of 6 kW (Tungsten Electric Series II)[^s6] | Ca. 20 m²[^s2] |
 | Vermogen | 2300 W, 3400 W of 4500 W (Platinum)[^s2] | Ongeveer 11,1 kW[^s2] |
 | Energiebron en aansluiting | Een aparte groep, aangelegd door een vakbekwaam elektrotechnisch installateur volgens NEN 1010[^s1] | Aardgas of propaan; gaswerk volgens NEN 1078[^s1] |
-| Montage | Wand, plafond of vlak ingebouwd[^s2] | Verrijdbaar op wielen; de kantelbare kop richt de warmte[^s2] |
+| Montage | Wand, plafond of ingebouwd (Platinum vlak; Tungsten met de inbouwset voor geringe inbouwdiepte)[^s2][^s6] | Verrijdbaar op wielen; de kantelbare kop richt de warmte[^s2] |
 | Afvoer en omsluiting | Geen verbranding, dus geen uitlaatgassen | Verbrandt brandstof: heeft open lucht nodig; een met gas verwarmde ruimte omsluiten verhoogt het risico op koolmonoxide[^s4] |
 | Vrije afstanden | Aan de wand minstens 1,8 m, aan het plafond minstens 2,4 m, afhankelijk van het vermogen (richtlijn van Bromic; de handleiding is leidend)[^s1] | Afstand tot brandbare materialen volgens de installatiehandleiding [[VERIFY: vrije afstanden van de Tungsten Freestanding Gas — productteam]] |
 | Uitstraling | Onopvallend; Eclipse voegt dimbare randverlichting toe[^s2] | Een zichtbare gloed en een vrijstaande aanwezigheid |
@@ -96,7 +103,7 @@ Opwarmtijd en wind: Bromic Planning Guide v1.2[^s1]. Verwarmd oppervlak, tempera
 ## Waar elektrisch tot zijn recht komt
 
 - **Je ruimte heeft een dak, overstek of pergola.** Elektrische verwarmers worden eraan gemonteerd of erin gebouwd, en de vloer blijft helemaal vrij.
-- **Je wilt dat de warmte ingebouwd aanvoelt.** Met inbouwkits worden Platinum- en Tungsten Electric-verwarmers vlak in een plafondholte gebouwd.[^s1]
+- **Je wilt dat de warmte ingebouwd aanvoelt.** Met inbouwkits zit Platinum vlak in een plafondholte,[^s1] en worden Tungsten Select en Coastal ingebouwd met een inbouwset voor geringe inbouwdiepte met dubbele ventilatoren, in een holte van 190 mm.[^s6]
 - **Je ruimte is gedeeltelijk omsloten.** Zonder verbranding zijn er geen uitlaatgassen, en daarom wijst WorkSafeBC, een Canadese toezichthouder voor veiligheid op het werk, elektrische verwarmers aan als manier om het koolmonoxiderisico op omsloten terrassen te verlagen.[^s4] Voor elektrisch geldt geen openheidsregel, dus het kan ook een serre, garage of werkplaats verwarmen, binnen de afstanden uit de handleiding en volgens NEN 1010.[^s1] [[VERIFY: binnentoepassing van elk elektrisch model – productteam]] Gas is alleen bedoeld voor buitenruimtes zoals de handleiding die definieert: onder een dak met hoogstens twee wanden of, bij meer wanden, met minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest.[^s5]
 - **Je wilt graag zones en schema's.** Affinity Smart-Heat® Controls sturen ingebouwde verwarmers via de Bromic Smart-Heat app, met zones, schema's en timers, en werken met Amazon Alexa en Google Assistant. Voor app- en wifi-functies is compatibele Affinity-bediening nodig, die apart wordt verkocht.[^s2]
 

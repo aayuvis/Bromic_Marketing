@@ -19,7 +19,7 @@ owner_review: Specification and compliance
 status: draft
 gated: false
 related: [ARC-IN-01, COM-PP-01, ARC-BY-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: New York City (Administrative Code, via American Legal Publishing)
@@ -105,6 +105,20 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Product coverage and controls; gas follows ANSI Z223.1/NFPA 54, electric NFPA 70"
     verified: true
+  - id: s13
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II Select and Coastal: 65/100/130/160 ft² at 2/3/4/6 kW, Coastal 4 and 6 kW (owner, 28 Nov 2026); IPX5; dual fan-ventilated low-clearance recess kit, 7.5 in cavity"
+    verified: true
+  - id: s14
+    publisher: Bromic Heating
+    title: "How to Use the New Bromic Heating App (blog, updated 23 Jan 2026)"
+    year: 2026
+    url: https://www.bromic.com/blog/how-to-use-the-new-bromic-heating-app/
+    supports: "Bromic app: Affinity controllers only; on/off per heater, 0–100% dimming, a timer per heater, zones, scenes on a 7-day schedule that set on and off times (owner, 28 Nov 2026); Admin/User roles; Bluetooth set-up within 30 ft, then Wi-Fi or Ethernet for remote control; timer durations not stated"
+    verified: true
 ---
 
 *This article is general information for design teams, current to 29 October 2026. It is not legal advice. Electrification rules are changing quickly and are in active litigation. Confirm every project with the authority having jurisdiction, your code consultant, and a licensed electrician or gas fitter.*
@@ -155,10 +169,12 @@ Electric radiant heat removes that dependency. It runs on the circuits an all-el
 ## Bromic Electric Heaters For Every Setting
 
 - **Covered terraces and soffits.** Platinum Smart-Heat® Electric, 2300W, 3400W or 4500W, approx. 65–143 ft², recessed, ceiling or wall mount[^s12].
-- **Architectural recessing and marine settings.** Tungsten Smart-Heat® Electric Select and Coastal, approx. 64–144 ft², with low-clearance recessing[^s12].
+- **Architectural recessing and marine settings.** Tungsten Smart-Heat® Electric Series II, Select and Coastal, approx. 65, 100, 130 or 160 ft² at 2, 3, 4 or 6 kW (Coastal 4 and 6 kW), IPX5, recessed with the dual fan-ventilated low-clearance kit in a 7.5 in cavity[^s13].
 - **Open terraces and pergolas.** Eclipse Smart-Heat® Electric, approx. 121 ft², pole mounted with dimmable rim lighting, and Eclipse Freestanding where nothing can be fixed[^s12].
 
 Each is paired with its Affinity Smart-Heat® Controls: an On/Off, Dimmer or Eclipse controller, a wall switch and the Bromic Smart-Heat app for schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s12].
+
+Where a code asks for a timer, as Washington's C403.11.1 does, the app gives each heater its own timer, runs scenes on a seven-day schedule that set on and off times, and switches any heater off from anywhere[^s14]. Show the timer on the controls schematic and confirm it with the authority having jurisdiction. Never quote a default timer length. [[VERIFY: controller timer behaviour and default — Product team]]
 
 ## Key Takeaways
 
@@ -183,7 +199,7 @@ The Ninth Circuit held in 2023 that EPCA preempts it, and declined rehearing in 
 NYC's LL154 exception covers unconnected, intermittent devices[^s1], but fire codes separately control propane cylinders. Check the local fire code before specifying them.
 
 ### Do energy codes regulate outdoor heaters at all?
-Some do. Washington's commercial energy code requires exterior heat to be radiant and controlled by an occupancy sensor or timer[^s10].
+Some do. Washington's commercial energy code requires exterior heat to be radiant and controlled by an occupancy sensor or timer[^s10]. Affinity controls give a timer on each heater and weekly scenes in the Bromic app[^s14].
 
 ### Who should confirm compliance on my project?
 The authority having jurisdiction, your code consultant, and a licensed electrician or gas fitter.

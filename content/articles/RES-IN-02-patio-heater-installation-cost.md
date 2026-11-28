@@ -17,11 +17,11 @@ hero: w-connecticut-privateresidence-tungstenelectri-2
 images: [w-mom-design-build-2-web]
 owner_review: Marketing
 technical_reviewer: Product team
-last_reviewed: 2026-11-19
+last_reviewed: 2026-11-28
 status: draft
 gated: false
 related: [RES-IN-01, RES-CO-KB3, BLD-IN-01, RES-CO-KB4]
-updated: 2026-11-19
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -79,6 +79,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately; complimentary design service"
     verified: true
+  - id: s9
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II tier prices (framework, to verify): Classic $643–$921 (from January 2027), Select $923–$1,170, Coastal $1,195–$1,321; Select 2/3/4/6 kW at 208/240/277 V (2 kW 240 V only); Coastal 4/6 kW at 208/240 V; Series I sells through until January 2027"
+    verified: true
 ---
 
 A built-in patio heater costs the heater, its controls, the electrical or gas work and any permit. Bromic electric heaters list from $798 to $2,936 each, and their Affinity Smart-Heat® controllers from $370.[^s1][^s2][^s5] The installation is quoted by a licensed electrician or gas fitter, because the run from the panel or meter decides most of it. Price every line before the patio is finished, when the work costs least.[^s7]
@@ -89,7 +96,10 @@ Prices are bromic.com list prices read on 29 October 2026 and confirmed with the
 
 | Heater | Fuel | Output | List price (USD) | Controls |
 |---|---|---|---|---|
-| Tungsten Smart-Heat® Electric | Electric, 208–240 V | 2000–6000 W | $798–$1,246[^s1] | Affinity On/Off or Dimmer controller, or manual wall switch |
+| Tungsten Smart-Heat® Electric Series II, Select | Electric, 208, 240 or 277 V (2 kW 240 V only) | 2–6 kW | $923–$1,170[^s9] [[VERIFY: launch list prices by model and region — Sales operations]] | Affinity On/Off or Dimmer controller, or manual wall switch |
+| Tungsten Smart-Heat® Electric Series II, Coastal | Electric, 208 or 240 V | 4 and 6 kW | $1,195–$1,321[^s9] | Affinity On/Off or Dimmer controller, or manual wall switch |
+| Tungsten Smart-Heat® Electric Series II, Classic (from January 2027) | Electric, Series I voltages | 2–6 kW | $643–$921[^s9] | Affinity On/Off or Dimmer controller, or manual wall switch |
+| Tungsten Smart-Heat® Electric Series I (selling through) | Electric, 208–240 V | 2000–6000 W | $798–$1,246[^s1] | Affinity On/Off or Dimmer controller, or manual wall switch |
 | Platinum Smart-Heat® Electric | Electric, 208–240 V | 2300–4500 W | $1,527–$2,936[^s2] | Sold separately: Affinity On/Off or Dimmer, or manual wall switch[^s2] |
 | Eclipse Smart-Heat® Electric | Electric | 2900 W | $2,849[^s3] | Affinity Eclipse controller or Eclipse Dimmer Controller, sold separately |
 | Eclipse Smart-Heat® Freestanding | Electric | 2900 W | $5,149[^s3] | Eclipse Dimmer Controller and remote included[^s3] |
@@ -122,7 +132,7 @@ National labor estimates exist for plug-in heaters on an existing circuit: Homew
 
 | Line | Amount |
 |---|---|
-| 2 × Tungsten Electric 4000 W | [[VERIFY: 4000 W list price — Sales operations]] (range $798–$1,246 each)[^s1] |
+| 2 × Tungsten Select 4 kW | [[VERIFY: 4000 W list price — Sales operations]] (Select range $923–$1,170 each)[^s9] |
 | 2-channel Affinity controller | [[VERIFY: 2-channel On/Off and Dimmer list price — Sales operations]] |
 | Circuit, mounting, connection | Licensed electrician's quote |
 | Permit | Local building authority |

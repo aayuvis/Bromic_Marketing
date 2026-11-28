@@ -5,9 +5,11 @@
    "id": "tungsten-coastal",
    "name": "Tungsten Smart-Heat Electric — Coastal collection",
    "fuel": "electric",
-   "status": "current", "launched": "October 2026", "launch_source": "Owner, 22 Nov 2026: Series II launched",
+   "status": "current",
+   "launched": "October 2026",
+   "launch_source": "Owner, 22 Nov 2026: Series II launched",
    "facts": {
-    "material": "316 marine-grade stainless steel",
+    "material": "High-temperature corrosion-resistant coating over 316 marine-grade stainless steel",
     "finishes": [
      "Black",
      "White"
@@ -19,51 +21,174 @@
      "wall",
      "single-post"
     ],
-    "coverage_ft2": [
-     64,
-     144
-    ],
-    "coverage_note": "approx., depending on model and size",
+    "coverage_ft2": {
+     "4000": 130,
+     "6000": 160
+    },
+    "coverage_note": "Owner decision, 28 Nov 2026",
     "warranty": "3 years heater, 7 years elements",
-    "warranty_source": "Owner, 22 Nov 2026: Series II (Select, Coastal, Classic) carries a 3-year heater warranty and a 7-year element warranty"
+    "warranty_source": "Owner, 27 Nov 2026 (framework warranty_note): Select and Coastal 3 years heater, 7 years elements; Classic 2 years",
+    "wattages_w": [
+     4000,
+     6000
+    ],
+    "voltage": "208 and 240 V",
+    "fascia": "One stylised front: Diamond Pattern",
+    "elements": "4 and 6 kW have dual elements",
+    "not_for": "Marine craft",
+    "recess_kit": {
+     "name": "Marine-grade low-clearance recess kit (powder-coated 316 stainless)",
+     "cavity_min_in": 7.5,
+     "ventilation": "dual fan-ventilated (two integrated cooling fans)",
+     "recess_box": "supplied; no site-built fire-rated box",
+     "wording": "Recessed with the dual fan-ventilated low-clearance recess kit in a 7.5 in cavity. Never 'flush' for Tungsten (owner, 28 Nov 2026); 'flush' is for Platinum only",
+     "approved_claim": "The only 6 kW recessed outdoor heater with a dual fan-ventilated, low-clearance recess kit",
+     "approved_claim_source": "Owner, 28 Nov 2026 (framework claim_checks); needs_approval: Specification and compliance",
+     "verify": "[[VERIFY: low-clearance kit listing and that 7.5 in is the cavity depth — Product team]]"
+    },
+    "single_post": "Sleek single-post mount, cable inside the post; no visible junction box",
+    "ip_rating": "IPX5",
+    "tilt": "Up to 45° on every model, 2 to 6 kW; new bracket with set positions at 15°, 30° and 45°",
+    "tilt_source": "Owner, 28 Nov 2026 (framework tilt_verify). The Series II manual still says 30° for 4 and 6 kW and is to be corrected by the Product team",
+    "accessories": [
+     "Pitched-ceiling adaptor (C4): 3/12 to 12/12 (14.0° to 45.0°), six holes",
+     "Wall-mounting bracket: 14 in or 18 in reach"
+    ],
+    "mount_heights": {
+     "4000": "8–10 ft",
+     "6000": "8–12 ft",
+     "recessed_min_floor_to_face_in": 94
+    },
+    "mount_heights_source": "Owner guidance on recommended mounting heights, 27 Nov 2026 (pergola-2027 source `owner`); recessed Series II at least 94 in floor to face (launch deck, D1)",
+    "coverage_source": "Owner, 28 Nov 2026: Series II coverage 65 / 100 / 130 / 160 ft² for 2 / 3 / 4 / 6 kW, replacing the Lookbook's 64–144 ft²; Classic and Select give the same heat coverage",
+    "tier": "Best (Tungsten)"
    },
-   "source": "Lookbook 2026 pp.7, 15",
+   "source": "Lookbook 2026 pp.7, 15; data/product-marketing/tungsten-electric-series-ii.json (tiers, upgrades, accessories); owner decisions 27–28 Nov 2026",
    "verified": false
   },
   {
    "id": "tungsten-select",
    "name": "Tungsten Smart-Heat Electric — Select collection",
    "fuel": "electric",
-   "status": "current", "launched": "October 2026", "launch_source": "Owner, 22 Nov 2026: Series II launched",
+   "status": "current",
+   "launched": "October 2026",
+   "launch_source": "Owner, 22 Nov 2026: Series II launched",
    "facts": {
     "finishes": [
      "Black",
      "White",
      "Graphite"
     ],
-    "fascia": "expanded fascia options",
+    "fascia": "Three stylised fronts: Diamond Pattern standard; traditional oval and triangle sold separately",
     "mounting": [
      "recessed (low-clearance)",
      "ceiling",
      "wall",
      "single-post"
     ],
-    "coverage_ft2": [
-     64,
-     144
-    ],
-    "coverage_note": "approx., depending on model and size; Tungsten gas models also available",
+    "coverage_ft2": {
+     "2000": 65,
+     "3000": 100,
+     "4000": 130,
+     "6000": 160
+    },
+    "coverage_note": "Owner decision, 28 Nov 2026; same coverage as Classic",
     "warranty": "3 years heater, 7 years elements",
-    "warranty_source": "Owner, 22 Nov 2026: Series II (Select, Coastal, Classic) carries a 3-year heater warranty and a 7-year element warranty"
+    "warranty_source": "Owner, 27 Nov 2026 (framework warranty_note): Select and Coastal 3 years heater, 7 years elements; Classic 2 years",
+    "wattages_w": [
+     2000,
+     3000,
+     4000,
+     6000
+    ],
+    "voltage": "208, 240 and 277 V (2 kW is 240 V only)",
+    "finishes_note": "Graphite on 4 and 6 kW",
+    "elements": "4 and 6 kW have dual elements",
+    "recess_kit": {
+     "name": "Low-clearance recess kit",
+     "cavity_min_in": 7.5,
+     "ventilation": "dual fan-ventilated (two integrated cooling fans)",
+     "recess_box": "supplied; no site-built fire-rated box",
+     "wording": "Recessed with the dual fan-ventilated low-clearance recess kit in a 7.5 in cavity. Never 'flush' for Tungsten (owner, 28 Nov 2026); 'flush' is for Platinum only",
+     "approved_claim": "The only 6 kW recessed outdoor heater with a dual fan-ventilated, low-clearance recess kit",
+     "approved_claim_source": "Owner, 28 Nov 2026 (framework claim_checks); needs_approval: Specification and compliance",
+     "verify": "[[VERIFY: low-clearance kit listing and that 7.5 in is the cavity depth — Product team]]"
+    },
+    "single_post": "Sleek single-post mount, cable inside the post; no visible junction box",
+    "ip_rating": "IPX5",
+    "tilt": "Up to 45° on every model, 2 to 6 kW; new bracket with set positions at 15°, 30° and 45°",
+    "tilt_source": "Owner, 28 Nov 2026 (framework tilt_verify). The Series II manual still says 30° for 4 and 6 kW and is to be corrected by the Product team",
+    "accessories": [
+     "Pitched-ceiling adaptor (C4): 3/12 to 12/12 (14.0° to 45.0°), six holes",
+     "Wall-mounting bracket: 14 in or 18 in reach"
+    ],
+    "mount_heights": {
+     "2000": "8–9 ft",
+     "3000": "8–9 ft",
+     "4000": "8–10 ft",
+     "6000": "8–12 ft",
+     "recessed_min_floor_to_face_in": 94
+    },
+    "mount_heights_source": "Owner guidance on recommended mounting heights, 27 Nov 2026 (pergola-2027 source `owner`); recessed Series II at least 94 in floor to face (launch deck, D1)",
+    "coverage_source": "Owner, 28 Nov 2026: Series II coverage 65 / 100 / 130 / 160 ft² for 2 / 3 / 4 / 6 kW, replacing the Lookbook's 64–144 ft²; Classic and Select give the same heat coverage",
+    "tier": "Better"
    },
-   "source": "Lookbook 2026 pp.11, 15",
+   "source": "Lookbook 2026 pp.11, 15; data/product-marketing/tungsten-electric-series-ii.json (tiers, upgrades, accessories); owner decisions 27–28 Nov 2026",
+   "verified": false
+  },
+  {
+   "id": "tungsten-classic",
+   "name": "Tungsten Smart-Heat Electric — Classic collection",
+   "fuel": "electric",
+   "status": "announced",
+   "launched": "January 2027 (planned)",
+   "launch_source": "Framework launch: Classic (Good) launches once Series I has sold through, January 2027",
+   "facts": {
+    "tier": "Good",
+    "wattages_w": [
+     2000,
+     3000,
+     4000,
+     6000
+    ],
+    "wattages_note": "2 and 3 kW added to the existing 4 and 6 kW; same voltage options",
+    "finishes": [
+     "Black"
+    ],
+    "body": "Black body, stainless steel end covers and metal face guard",
+    "fascia": "Wireframe, stylised",
+    "mounting": "Same mounting as Series I; existing Tungsten recess kit (not the low-clearance kit)",
+    "coverage_ft2": {
+     "2000": 65,
+     "3000": 100,
+     "4000": 130,
+     "6000": 160
+    },
+    "coverage_source": "Owner, 28 Nov 2026: Series II coverage 65 / 100 / 130 / 160 ft² for 2 / 3 / 4 / 6 kW, replacing the Lookbook's 64–144 ft²; Classic and Select give the same heat coverage",
+    "coverage_note": "Same heat coverage as Select (owner, 28 Nov 2026)",
+    "mount_heights": {
+     "2000": "8–9 ft",
+     "3000": "8–9 ft",
+     "4000": "8–10 ft",
+     "6000": "8–12 ft",
+     "recessed_min_floor_to_face_in": 94
+    },
+    "mount_heights_source": "Owner guidance on recommended mounting heights, 27 Nov 2026 (pergola-2027 source `owner`); recessed Series II at least 94 in floor to face (launch deck, D1)",
+    "tilt": "Up to 45° on every model, 2 to 6 kW; new bracket with set positions at 15°, 30° and 45°",
+    "tilt_source": "Owner, 28 Nov 2026 (framework tilt_verify). The Series II manual still says 30° for 4 and 6 kW and is to be corrected by the Product team",
+    "warranty": "2 years",
+    "warranty_source": "Owner, 27 Nov 2026 (framework warranty_note)",
+    "price_usd": "$643–$921 [[VERIFY: launch list prices by model and region — Sales operations]]",
+    "verify": "[[VERIFY: IP rating and single-post option on Classic — Product team]]"
+   },
+   "source": "data/product-marketing/tungsten-electric-series-ii.json (tiers: classic; launch); owner decisions 27–28 Nov 2026",
    "verified": false
   },
   {
    "id": "tungsten-electric",
-   "name": "Tungsten Smart-Heat Electric (current range)",
+   "name": "Tungsten Smart-Heat Electric Series I (selling through)",
    "fuel": "electric",
-   "status": "current",
+   "status": "selling through; discontinued when Classic launches (January 2027)",
    "facts": {
     "wattages_w": [
      2000,
@@ -103,7 +228,7 @@
      "controls": "Affinity On/Off or Dimmer, manual wall switch"
     },
     "conflicts": [
-     "The current range (2–6 kW, 65–160 ft²) is distinct from the Coastal and Select collections (64–144 ft², Lookbook 2026), launched in October 2026"
+     "Series I (2–6 kW, 65–160 ft², IPX4, 2-year heater warranty) sells through until Classic launches in January 2027. Series II Select and Coastal launched October 2026 (owner, 28 Nov 2026: 65 / 100 / 130 / 160 ft² for 2 / 3 / 4 / 6 kW)"
     ]
    }
   },
@@ -771,9 +896,9 @@
  "conflicts": [
   {
    "topic": "Tungsten Electric coverage",
-   "old": "65–108 ft² (PG 2021)",
-   "current": "64–144 ft² (Lookbook)",
-   "rule": "Use Lookbook; flag to Product team"
+   "old": "65–108 ft² (PG 2021); 64–144 ft² (Lookbook 2026)",
+   "current": "65 / 100 / 130 / 160 ft² for 2 / 3 / 4 / 6 kW (Series II Classic and Select; Coastal 4 and 6 kW)",
+   "rule": "Owner decision, 28 Nov 2026: use 65 / 100 / 130 / 160 ft²; never 64–144 for Series II. The Series II manual (64–144) is to be corrected by the Product team"
   },
   {
    "topic": "Platinum Electric coverage",
@@ -834,6 +959,24 @@
    "old": "up to 144 ft² (features)",
    "current": "130 / 160 ft² (spec table)",
    "rule": "Use the spec table"
+  },
+  {
+   "topic": "Tungsten Series II tilt",
+   "old": "30° on 4 and 6 kW (Series II manual)",
+   "current": "Up to 45° on every model",
+   "rule": "Owner, 28 Nov 2026: use 45°; Product team to correct the manual"
+  },
+  {
+   "topic": "Tungsten Classic warranty",
+   "old": "3 years heater, 7 years elements (owner, 22 Nov 2026)",
+   "current": "2 years",
+   "rule": "Owner, 27 Nov 2026: Classic 2 years; Select and Coastal 3 years heater, 7 years elements"
+  },
+  {
+   "topic": "Tungsten recess wording",
+   "old": "'recessed flush'",
+   "current": "'recessed with the dual fan-ventilated low-clearance recess kit in a 7.5 in cavity'",
+   "rule": "Owner, 28 Nov 2026: never 'flush' for Tungsten; 'flush' stays for Platinum"
   }
  ]
 }

@@ -396,7 +396,7 @@
    },
    "warranty": {
     "w": 2,
-    "claim": "Three years of manufacturer cover on every heater, with support from a single partner."
+    "claim": "Three years of manufacturer cover on Select and Coastal, with support from a single partner."
    },
    "multi_area": {
     "w": 3,
@@ -496,7 +496,7 @@
    },
    "warranty": {
     "w": 1,
-    "claim": "Three years of cover behind every heater you specify."
+    "claim": "Three years of cover behind every Select and Coastal heater you specify."
    },
    "multi_area": {
     "w": 2,
@@ -573,7 +573,7 @@
    "benefit": "warranty",
    "change": "better",
    "s1": "2 years on the heater, 7 years on the elements; replacement heater or part, owner pays labour and shipping.",
-   "s2": "3 years on the heater and 7 years on the elements, all tiers including Coastal (owner, 22 Nov 2026), up from 2 years on the Series I heater; partners receive an additional year on qualifying products.",
+   "s2": "3 years on the heater and 7 years on the elements on Select and Coastal; Classic 2 years (owner, 27 Nov 2026); Series I heater 2 years; partners receive an additional year on qualifying products.",
    "so_what": "A year more cover than Series I, matching Infratech's 3 years, with a partner year on top."
   },
   {
@@ -878,7 +878,7 @@
      },
      "COM": {
       "w": 2,
-      "claim": "Three years on every heater and seven on its elements, with support from one partner."
+      "claim": "Three years on the heater and seven on its elements on Select and Coastal, with support from one partner."
      },
      "ARC": {
       "w": 1,
@@ -886,7 +886,7 @@
      },
      "DES": {
       "w": 1,
-      "claim": "Three years on the heater and seven on the elements, behind every heater you specify."
+      "claim": "Three years on the heater and seven on the elements, behind every Select and Coastal heater you specify."
      }
     }
    },

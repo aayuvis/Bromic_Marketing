@@ -19,7 +19,7 @@ owner_review: Marketing
 status: draft
 gated: false
 related: [RES-CO-01, RES-PP-01, RES-CO-KB1, BLD-AW-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: National Association of Home Builders (Eye on Housing)
@@ -63,6 +63,13 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s7
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II: Select 2/3/4/6 kW and Coastal 4/6 kW, 65/100/130/160 ft² (owner, 28 Nov 2026); Classic (Jan 2027) and Select give the same heat at two price points; Select black, white or graphite; dual fan-ventilated low-clearance recess kit, 7.5 in cavity"
+    verified: true
 ---
 
 To enjoy your patio when the air turns cool, shelter it from the wind, add something overhead, and warm the people directly. Radiant (infrared) heaters take care of that last part, warming skin and furniture the way the sun does, so they keep working in an open space where warm air would simply drift away.[^s4] Plan all three together and an evening outside lasts hours longer, from autumn well into spring.
@@ -106,7 +113,7 @@ Warm-up and wind: Bromic Planning Guide v1.2[^s4]. Coverage, temperature rise, d
 
 Begin with how your space is built.
 
-- **A covered patio, pergola or outdoor kitchen.** Built-in electric heaters mounted on the wall or ceiling, or recessed flush into it. Platinum Smart-Heat® Electric comes in 2300 W, 3400 W and 4500 W and covers approx. 65–143 ft² per heater; the Tungsten Smart-Heat® Electric Coastal and Select collections cover approx. 64–144 ft².[^s5]
+- **A covered patio, pergola or outdoor kitchen.** Built-in electric heaters mounted on the wall or ceiling, or recessed into it. Platinum Smart-Heat® Electric comes in 2300 W, 3400 W and 4500 W, covers approx. 65–143 ft² per heater and sits flush in the ceiling.[^s5] Tungsten Smart-Heat® Electric Series II covers approx. 65, 100, 130 or 160 ft² at 2, 3, 4 or 6 kW, on a slim single post, and recesses with a dual fan-ventilated low-clearance kit. Select comes in black, white or graphite to match the window frames or pergola, Coastal is built for salt air, and Classic, from January 2027, gives the same heat as Select at a lower price.[^s7]
 - **An open dining terrace.** The Eclipse Smart-Heat® Electric pendant brings heat and dimmable rim lighting together, covering approx. 121 ft², with 33/66/100% output steps.[^s5]
 - **A deck or lawn you like to rearrange.** Eclipse Smart-Heat® Freestanding Electric (approx. 121 ft², wheels, weighted base) or Tungsten Smart-Heat® Freestanding Gas (approx. 215 ft², 38,000 BTU, natural gas or propane, tilting head, anti-tilt design).[^s5]
 
@@ -119,7 +126,7 @@ Every built-in system is complete with its controls: an Affinity Smart-Heat® On
 The best moment is before anything is built. Heating planned in from the first drawing costs less and sits more beautifully in the finished space:
 
 - **Wiring and gas** are simplest to run while walls and ceilings are open. Adding them afterwards can mean channelling stone or patching a finished soffit.
-- **Recessed heaters** need a cavity planned into the ceiling, where recess kits flush-mount electric units.[^s4]
+- **Recessed heaters** need a cavity planned into the ceiling, where recess kits take electric units: Platinum sits flush, and Tungsten Select and Coastal need a 7.5 in cavity.[^s4][^s7]
 - **Mounting heights** decide where heaters can go. Bromic guidance: wall mounts at least 72" above the floor, ceiling mounts at least 96", varying with output – the installation manual governs.[^s4]
 
 See [where to place patio heaters](item:RES-PP-01) for placement guidance, and [electric vs gas](item:RES-CO-01) to choose your fuel.

@@ -22,7 +22,7 @@ owner_review: specificatie en compliance
 status: draft
 gated: false
 related: [ARC-IN-01, BLD-IN-01, ARC-IN-KB1, ARC-BY-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -52,6 +52,20 @@ sources:
     url: https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70
     supports: "Primary code text for Articles 422 and 424"
     verified: false
+  - id: s5
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II: IPX5; Select black, white or graphite; low-clearance recess kit 7.5 in cavity, dual fan-ventilated, recess box supplied; recessed at least 94 in floor to face; warranty Select and Coastal 3 years heater, 7 years elements, Classic 2 years (owner, 27 Nov 2026)"
+    verified: true
+  - id: s6
+    publisher: Bromic Heating
+    title: "Heat The Pergola · Bromic Planning Guide 2027 (draft white paper; Series II and Platinum low-clearance recess kit manuals; owner height guidance, 27 Nov 2026)"
+    year: 2026
+    url: reports/white-papers/pergola-2027/Bromic-Heat-The-Pergola-Planning-Guide-2027.pdf
+    supports: "Platinum low-clearance recess kit: 7.1 in cavity"
+    verified: true
 ---
 Een volledig pakket indieningsstukken voor buitenverwarmers brengt productgegevens en de installatiehandleiding samen, een indeling van het verwarmde oppervlak, de elektrische belasting per verwarmer met een overzicht van groepen en beveiliging, inbouw- of montagedetails met timmermaten, afstandsgegevens, een bedieningsschema dat laat zien wie wat bekabelt, en de keurmerken. Bij het beoordelen wegen drie vragen het zwaarst: of elke verwarmer een eigen, goed gedimensioneerde groep heeft, of de opening en het regelwerk in de constructietekeningen staan, en of elk bedieningsonderdeel een kabel, een plek en een verantwoordelijke heeft.
 
@@ -61,14 +75,14 @@ Een volledig pakket indieningsstukken voor buitenverwarmers brengt productgegeve
 
 | Onderdeel | Wat u controleert | Afstemmen met |
 |---|---|---|
-| Productblad per model | Vermogen, spanning, stroom, afwerking en uitvoering komen overeen met het bestek | Bestekhoofdstuk verwarming (in de VS MasterFormat 23 83 33) |
+| Productblad per model | Vermogen, spanning, stroom, afwerking, uitvoering en beschermingsgraad komen overeen met het bestek (Tungsten Series II: IPX5; zwart, wit of grafiet)[^s5] | Bestekhoofdstuk verwarming (in de VS MasterFormat 23 83 33) |
 | Installatiehandleiding (actuele editie) | Montagehoogtes, afstanden, eisen voor inbouw | Aannemer, bevoegd gezag |
 | Indeling verwarmd oppervlak | Posities van de verwarmers op plafondplan en plattegrond; montagehoogtes in doorsnede | Ontwerpintentie, verlichtingsplan |
 | Elektrisch overzicht | Belasting per verwarmer, groep, beveiliging, geleider, werkschakelaar | Elektrotechnisch adviseur |
-| Inbouwset of montageaccessoire | Uitsparing, diepte van de plafondruimte, timmerwerk, regelwerk, afwerkrand | Constructie, plafondmonteur |
+| Inbouwset of montageaccessoire | Uitsparing, diepte van de plafondruimte (Tungsten Select en Coastal 190 mm; Platinum 180 mm)[^s5][^s6], timmerwerk, regelwerk, afwerkrand | Constructie, plafondmonteur |
 | Bedieningsschema | Type en plek van de regelaar, leidingen op laag- of netspanning, netwerk | Installateur, AV-/domotica-integrator |
 | Keurmerken | Intertek-, UL- of CSA-markering op elk toestel (Amerikaanse uitvoering)[^s1] | Bevoegd gezag |
-| Garantie en beheer en onderhoud | Voorwaarden, reiniging, instellen van de app | Opdrachtgever |
+| Garantie en beheer en onderhoud | Voorwaarden (Tungsten Select en Coastal: 3 jaar op het toestel, 7 jaar op de elementen; Classic: 2 jaar)[^s5], reiniging, instellen van de app | Opdrachtgever |
 
 [[VERIFY: elektrische gegevens per model (stroom bij 230 V voor de Europese uitvoering), maten van de inbouwsets en afstandentabellen om bij de indieningsstukken te voegen — productteam]] [[VERIFY: CE-markering en Europese keuringen per model — productteam]]
 
@@ -86,15 +100,15 @@ Een paar punten leveren vaak vragen van de aannemer op als ze open blijven:
 
 ## Timmerwerk voor een naadloos ingebouwde verwarmer
 
-Met inbouwsets worden Platinum- en Tungsten Electric-verwarmers vlak in dak- of plafondruimten gemonteerd[^s1], en het resultaat is maar zo strak als het timmerwerk erachter. De opening, de raveelbalken en de diepte van de plafondruimte horen op de constructietekeningen, zodat de monteur ze klaar aantreft in plaats van ze op de bouwplaats uit te zoeken. Onder hoge plafonds brengen ophangpalen de verwarmers dichter bij de mensen eronder; detailleer de bevestiging aan de constructie erboven[^s1].
+Met inbouwsets komt Platinum vlak in het plafond en wordt Tungsten Electric in dak- of plafondruimten ingebouwd[^s1], en het resultaat is maar zo strak als het timmerwerk erachter. De opening, de raveelbalken en de diepte van de plafondruimte horen op de constructietekeningen, zodat de monteur ze klaar aantreft in plaats van ze op de bouwplaats uit te zoeken. Onder hoge plafonds brengen ophangpalen de verwarmers dichter bij de mensen eronder; detailleer de bevestiging aan de constructie erboven[^s1].
 
-Controleer bij de indieningsstukken of de maten van de uitsparing overeenkomen met de set, of de diepte van de plafondruimte en eventuele ventilatie of afstanden in de inbouwruimte overeenkomen met de handleiding, of de plafondafwerking netjes aansluit op de afwerkrand van de set, en of de constructie het gewicht van de verwarmer draagt. De collecties Tungsten Select en Coastal zijn ontworpen voor inbouw met weinig inbouwdiepte; bevestig daarom hun maten voordat u detailleert[^s2].
+Controleer bij de indieningsstukken of de maten van de uitsparing overeenkomen met de set, of de diepte van de plafondruimte en eventuele ventilatie of afstanden in de inbouwruimte overeenkomen met de handleiding, of de plafondafwerking netjes aansluit op de afwerkrand van de set, en of de constructie het gewicht van de verwarmer draagt. Tungsten Select en Coastal worden ingebouwd met de inbouwset voor geringe inbouwdiepte met dubbele ventilatoren, in een holte van 190 mm, met meegeleverde inbouwkast, zodat er geen kast ter plaatse wordt gedetailleerd; de Platinum-inbouwset voor geringe inbouwdiepte vraagt 180 mm[^s5][^s6]. Bevestig de ruwbouwopening per model in de handleiding van de set voordat u detailleert.
 
 ![Zwarte plafondverwarmer die een lounge bij kaarslicht verwarmt](img:l-007-035)
 
 ## Afstanden die elke installatie goed maken
 
-De richtlijn van Bromic noemt minimale montagehoogtes van 1,83 m boven de vloer voor muurmontage en 2,44 m voor plafondmontage, afhankelijk van het vermogen[^s1]. Afstanden tot brandbare materialen, muren en het plafond komen uit de installatiehandleiding van elk model, en horen altijd uit die handleiding te komen, nooit uit een bestekssjabloon of van een ander product. Teken de afstandszone op het plafondplan en in doorsneden door pergola's, zonneschermen, parasols en beplanting.
+De richtlijn van Bromic noemt minimale montagehoogtes van 1,83 m boven de vloer voor muurmontage en 2,44 m voor plafondmontage, afhankelijk van het vermogen[^s1]. Een ingebouwde Tungsten Series II zit minstens 2,40 m boven de vloer, gemeten tot de voorzijde van het toestel[^s5]. Afstanden tot brandbare materialen, muren en het plafond komen uit de installatiehandleiding van elk model, en horen altijd uit die handleiding te komen, nooit uit een bestekssjabloon of van een ander product. Teken de afstandszone op het plafondplan en in doorsneden door pergola's, zonneschermen, parasols en beplanting.
 
 ## De bediening afstemmen
 

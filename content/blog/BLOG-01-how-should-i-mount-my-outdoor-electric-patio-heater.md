@@ -20,11 +20,11 @@ hero: w-bromic-tungsten-electric-patio-heater
 images: [w-bromic-sep18th-3-1]
 owner_review: Marketing
 technical_reviewer: Product team
-last_reviewed: 2026-10-29
+last_reviewed: 2026-11-28
 status: draft
 gated: false
 related: [BLD-BY-01, BLD-IN-KB1, BLD-BY-KB1, ARC-BY-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -91,7 +91,7 @@ sources:
     verified: true
 ---
 
-A Bromic electric heater can hang from the ceiling on a bracket or pole, sit flush in the ceiling with a recess kit, or angle toward your seating from a wall bracket. Platinum and Tungsten Electric sit at least 72 in above the floor on a wall and 96 in on a ceiling[^s3][^s4]. Every heater runs on a dedicated circuit with Affinity Smart-Heat controls and a wall switch, installed by a licensed electrician.
+A Bromic electric heater can hang from the ceiling on a bracket or pole, be recessed into the ceiling with a recess kit (Platinum sits flush; Tungsten recesses with its low-clearance kit), or angle toward your seating from a wall bracket. Platinum and Tungsten Electric sit at least 72 in above the floor on a wall and 96 in on a ceiling[^s3][^s4]. Every heater runs on a dedicated circuit with Affinity Smart-Heat controls and a wall switch, installed by a licensed electrician.
 
 *Follow the installation manual for the exact model. Electrical work must be done by a licensed electrician to the code adopted locally; confirm requirements with the local building authority.*
 
@@ -104,7 +104,7 @@ The best place to begin is overhead. A solid ceiling or beam at the right height
 | Method | Suits | Heaters | Key figure |
 |---|---|---|---|
 | Ceiling (bracket or pole) | Covered patios, pergolas, high ceilings | Platinum, Tungsten, Cobalt, Eclipse Electric | Heater at least 96 in above the floor (Cobalt 8 ft)[^s3][^s5] |
-| Recessed (flush) | New builds and retrofits with a ceiling cavity | Platinum, Platinum Marine, Tungsten | Cavity from 7.1 in to 21.1 in by kit[^s1] |
+| Recessed (Platinum flush; Tungsten low-clearance kit) | New builds and retrofits with a ceiling cavity | Platinum, Platinum Marine, Tungsten | Cavity from 7.1 in to 21.1 in by kit[^s1] |
 | Wall bracket | Open patios, vaulted or angled ceilings | Platinum, Platinum Marine, Tungsten, Cobalt | At least 72 in above the floor (Cobalt 6 ft); tilt 15–45 degrees by model[^s1][^s3] |
 
 ## Heights, Weights And Current, Model By Model
@@ -129,7 +129,7 @@ Ceiling mounting is a refined choice for covered spaces and is available across 
 
 ## A Seamless Ceiling With A Recessed Heater
 
-Recessing leaves a clean, flush ceiling, with the heater integrated seamlessly into the architecture, and is available for Platinum, Platinum Marine and Tungsten Electric[^s1]. The depth of your ceiling cavity decides the kit:
+Recessing leaves a clean ceiling, with the heater integrated seamlessly into the architecture, and is available for Platinum, Platinum Marine and Tungsten Electric[^s1]; Platinum sits flush, and Tungsten Select and Coastal recess with a dual fan-ventilated low-clearance kit in a 7.5 in cavity. The depth of your ceiling cavity decides the kit:
 
 - Tungsten Electric recess kit: at least 21.1 in [[VERIFY: 21.1 in here vs 20 in in the recessing post — Product team]][^s1]
 - Platinum standard recess kit: at least 10 in, varying by model[^s1]

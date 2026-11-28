@@ -19,7 +19,7 @@ owner_review: Marketing
 status: draft
 gated: false
 related: [RES-PP-01, RES-IN-01, COM-BY-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -35,6 +35,20 @@ sources:
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
     supports: "Electric control types include on/off, dimmed, wireless, wall switch and timer; outdoor heat cannot be thermostatically controlled"
     verified: true
+  - id: s3
+    publisher: Bromic Heating
+    title: "How to Use the New Bromic Heating App (blog, updated 23 Jan 2026)"
+    year: 2026
+    url: https://www.bromic.com/blog/how-to-use-the-new-bromic-heating-app/
+    supports: "Bromic app: Affinity controllers only; on/off per heater, 0–100% dimming, a timer per heater, zones, scenes on a 7-day schedule that set on and off times (owner, 28 Nov 2026); Admin/User roles; Bluetooth set-up within 30 ft, then Wi-Fi or Ethernet for remote control; timer durations not stated"
+    verified: true
+  - id: s4
+    publisher: Bromic Heating
+    title: "Affinity Smart-Heat Controls training deck B3, Nov 2026"
+    year: 2026
+    url: decks/training/b3-affinity-controls.js
+    supports: "Dimmer sets output in 1% steps; heat and light set separately on Eclipse; app over 2.4 GHz Wi-Fi with Bluetooth; timers and remote off; Affinity On/Off and Dimmer in 1, 2 or 5 channels, 6 kW a channel; never quote a default timer length"
+    verified: true
 ---
 
 Yes. Bromic heaters work with Amazon Alexa and Google Assistant through compatible Affinity Smart-Heat® Controls, which connect them to the Bromic Smart-Heat app.[^s1] Once everything is set up, you can bring the warmth on with a word, group heaters into zones and schedule them around your evenings. Wi-Fi, app and voice features need compatible Affinity controls, sold separately, and without them your heaters run from a manual wall switch.[^s1]
@@ -46,8 +60,8 @@ Your system builds up in layers, from the wall upwards.
 | Layer | What it is | What it gives you |
 |---|---|---|
 | Heater | Platinum, Tungsten Electric (Coastal and Select) or Eclipse | The heat |
-| Controller | Affinity Smart-Heat On/Off, Dimmer or Eclipse controller; or a manual wall switch[^s1] | On/off; Dimmer adds output levels; Eclipse controller runs Eclipse heat and light |
-| Bromic Smart-Heat app | Phone app, with compatible Affinity controls[^s1] | Adjust heat, set timers and schedules, manage zones from anywhere[^s1] |
+| Controller | Affinity Smart-Heat On/Off, Dimmer or Eclipse controller (On/Off and Dimmer in 1, 2 or 5 channels, each up to 6 kW[^s4]); or a manual wall switch[^s1] | On/off; Dimmer adds output levels; Eclipse controller runs Eclipse heat and light |
+| Bromic Smart-Heat app | Phone app, with compatible Affinity controls[^s1] | Adjust heat, set a timer on each heater, run scenes on a seven-day schedule, manage zones, switch off from anywhere; Admin and User roles for the household[^s1][^s3] |
 | Voice and smart home | Amazon Alexa, Google Assistant, Control4, Crestron, Lutron[^s1] | Hands-free and whole-home control; compatibility varies and may need extra integration hardware or configuration[^s1] |
 
 A manual wall switch is a complete, working control on its own, though it does not connect to the app or to voice assistants. [[VERIFY: which Affinity controllers are Wi-Fi enabled, and which heaters each controller supports — Product team]]
@@ -72,13 +86,15 @@ Schedules switch heaters on and off at set times, and timers switch them off aft
 
 - **Schedule your usual evenings.** Warm the dining zone from 6:30 to 9:30 on weeknights, and from late afternoon at weekends.
 - **Add a timer for the extras.** A 60-minute timer for a nightcap switches the heat off once everyone has gone inside.
+- **Use scenes for the week.** A scene sets on and off times on a seven-day schedule – warm the patio before Sunday brunch, off when the evening ends.[^s3]
+- **Switch off from anywhere.** If you leave the heat on, turn it off from your phone.[^s4]
 - **Adjust with the seasons.** Move your schedules as sunset shifts through the year.
 
 Bromic designs schedules as a way to match heat to your routine and save energy.[^s1] Fewer heated hours is the single biggest lever on [running cost](item:RES-IN-01).
 
 ## Dimming The Warmth To Suit The Night
 
-Heaters run by a Dimmer or Eclipse controller can be dimmed. Eclipse heaters step between 33%, 66% and 100% output, and their rim lighting dims as well.[^s1] An On/Off controller or wall switch gives full heat or none. [[VERIFY: Dimmer controller output levels for Platinum and Tungsten Electric — Product team]]
+Heaters run by a Dimmer or Eclipse controller can be dimmed. Eclipse heaters step between 33%, 66% and 100% output, and their rim lighting dims as well.[^s1] On a Dimmer, Platinum and Tungsten Electric dim from 0 to 100% on the app's slider, in 1% steps, and on Eclipse you set the heat and the light separately.[^s3][^s4] An On/Off controller or wall switch gives full heat or none.
 
 Dimming matters outdoors because there is no room temperature for a thermostat to hold.[^s2] You set the level to the evening itself, gentle on a mild night and full when the wind picks up.
 
@@ -86,7 +102,7 @@ Dimming matters outdoors because there is no room temperature for a thermostat t
 
 The Lookbook confirms that Alexa and Google Assistant work with Bromic heaters through compatible Affinity Smart-Heat Controls.[^s1] The general order is:
 
-1. Install compatible Affinity controls and connect them to Wi-Fi. [[VERIFY: connection method and network requirements — Product team]]
+1. Install compatible Affinity controls. Set them up in the app over Bluetooth, within about 30 ft of the controller (its serial number is on the control box), then connect to 2.4 GHz Wi-Fi, or Ethernet, for remote and more stable control.[^s3][^s4]
 2. Set up heaters and zones in the Bromic Smart-Heat app.
 3. Link the app to Alexa or Google Assistant from the assistant's app. [[VERIFY: skill/action name and linking steps — Product team]]
 4. Give zones clear names, such as "dining heaters" or "lounge heaters", so voice commands come naturally.
@@ -131,12 +147,12 @@ The Lookbook lists Google Assistant as compatible, through the same Affinity con
 Yes. The Bromic Smart-Heat app sets timers and schedules, with compatible Affinity controls.[^s1]
 
 ### Can I control heaters when I'm not home?
-The app lets you adjust heat and manage zones from anywhere.[^s1] [[VERIFY: remote access requirements — Product team]]
+Yes. Once the controller is on Wi-Fi or Ethernet, the app adjusts heat, manages zones and switches heaters off from anywhere.[^s1][^s3]
 
 ### Will a wall switch still work if the Wi-Fi goes down?
 [[VERIFY: manual override behaviour of Affinity controllers without network — Product team]]
 
 ### Can I add app control to heaters I already have?
-[[VERIFY: retrofit path for existing Bromic heaters — Product team]]
+The app works with Affinity controllers only, not Bromic's older remote controllers, so app control comes with a compatible Affinity controller.[^s3] [[VERIFY: retrofit path for existing Bromic heaters — Product team]]
 
 Step-by-step pairing, zones and voice setup are waiting in the Smart-Heat controls setup guide.

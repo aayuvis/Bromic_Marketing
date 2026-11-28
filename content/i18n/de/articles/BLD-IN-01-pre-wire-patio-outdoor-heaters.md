@@ -18,7 +18,7 @@ owner_review: Fachhandelsvertrieb
 status: draft
 gated: false
 related: [BLD-IN-KB1, BLD-IN-KB2, BLD-BY-01, BLD-CO-01]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -32,7 +32,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Electric heaters follow ANSI/NFPA 70; wall mounts at least 72 in. above floor, ceiling mounts at least 96 in. (varies with output); recess kits for flush mounting; commercial voltages 208/240/277 V; check with local building authority"
+    supports: "Electric heaters follow ANSI/NFPA 70; wall mounts at least 72 in. above floor, ceiling mounts at least 96 in. (varies with output); recess kits; commercial voltages 208/240/277 V; check with local building authority"
     verified: true
   - id: s3
     publisher: EC&M
@@ -76,6 +76,20 @@ sources:
     url: https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70
     supports: "Primary code text: Articles 100, 210, 240, 422, 424"
     verified: false
+  - id: s9
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II: Select 2/3/4/6 kW at 208/240/277 V (2 kW 240 V only); Coastal 4/6 kW at 208/240 V; low-clearance recess kit 7.5 in cavity, dual fan-ventilated, recess box supplied; recessed at least 94 in floor to face; single post with the cable inside, no visible junction box"
+    verified: true
+  - id: s10
+    publisher: Bromic Heating
+    title: "Heat The Pergola · Bromic Planning Guide 2027 (draft white paper; Series II and Platinum low-clearance recess kit manuals; owner height guidance, 27 Nov 2026)"
+    year: 2026
+    url: reports/white-papers/pergola-2027/Bromic-Heat-The-Pergola-Planning-Guide-2027.pdf
+    supports: "Platinum low-clearance recess kit 7.1 in cavity; Affinity On/Off and Dimmer in 1, 2 or 5 channels, each up to 6 kW at 208–277 V: one 6 kW Tungsten a channel"
+    verified: true
 lang: de
 translation_of: BLD-IN-01
 translation_status: machine-draft
@@ -96,7 +110,7 @@ Verkabeln Sie jede überdachte Terrasse vor, auf der Wärme verkauft werden kön
 
 ## Die Spannung und der Stromkreis, die jeder Heizstrahler braucht
 
-Platinum Smart-Heat® Electric gibt es mit 2300, 3400 und 4500 W[^s1]. In Deutschland beträgt die Netzspannung 230 V, 50 Hz; Bromic nennt für gewerbliche US-Standorte Anschlüsse mit 208, 240 und 277 V[^s2]. Prüfen Sie die Spannung des genau bestellten Modells, bevor Sie Leitungen ziehen [[VERIFY: Versorgungsspannung je Platinum und Tungsten Electric Modell für Deutschland, Wohn- und Gewerbebau — Produktteam]].
+Platinum Smart-Heat® Electric gibt es mit 2300, 3400 und 4500 W[^s1]. In Deutschland beträgt die Netzspannung 230 V, 50 Hz; Bromic nennt für gewerbliche US-Standorte Anschlüsse mit 208, 240 und 277 V[^s2]. Tungsten Select gibt es mit 2, 3, 4 und 6 kW (US-Anschlüsse 208, 240 oder 277 V, 2 kW nur 240 V), Tungsten Coastal mit 4 und 6 kW (208 oder 240 V)[^s9]. Prüfen Sie die Spannung des genau bestellten Modells, bevor Sie Leitungen ziehen [[VERIFY: Versorgungsspannung je Platinum und Tungsten Electric Modell für Deutschland, Wohn- und Gewerbebau — Produktteam]].
 
 Der Strom ist Leistung geteilt durch Spannung, **I = W ÷ V**. Behandeln Sie einen Heizstrahler im Freien als Dauerlast. Der US-amerikanische NEC definiert eine Dauerlast als Last, bei der der maximale Strom drei Stunden oder länger erwartet wird[^s4], und Stromkreise für Dauerlasten und fest installierte Raumheizungen werden dort mit mindestens 125 % der Last bemessen[^s3][^s4]. In Deutschland legt der Elektrofachbetrieb Leitungsschutzschalter, Leitungsquerschnitt und Verlegeart nach DIN VDE 0100 fest.
 
@@ -105,6 +119,10 @@ Der Strom ist Leistung geteilt durch Spannung, **I = W ÷ V**. Behandeln Sie ein
 | 2300 W | 230 V | 10,0 A |
 | 3400 W | 230 V | 14,8 A |
 | 4500 W | 230 V | 19,6 A |
+| Tungsten 2 kW | 230 V | 8,7 A |
+| Tungsten 3 kW | 230 V | 13,0 A |
+| Tungsten 4 kW | 230 V | 17,4 A |
+| Tungsten 6 kW | 230 V | 26,1 A |
 
 Absicherung und Querschnitt übernehmen Sie nicht aus US-Tabellen; sie richten sich nach DIN VDE 0100, der Leitungslänge, der Verlegeart und dem Spannungsfall. Dieselbe Rechnung zeigt zwei Punkte, auf die es sich zu achten lohnt:
 
@@ -127,11 +145,11 @@ Planen Sie ihn ein und klären Sie das früh. In Deutschland legt die DIN VDE 01
 | Unterkonstruktion | Tragfähige Auswechslung zwischen Balken oder Ständern, die Halterung und Gewicht des Heizstrahlers trägt [[VERIFY: Gewichte der Heizstrahler je Modell — Produktteam]] |
 | Höhe | Wandmontage mindestens 1,83 m über dem Boden; Deckenmontage mindestens 2,44 m, je nach Leistung abweichend[^s2] |
 | Abstände | Abstände zu Wänden, Balken und brennbaren Materialien laut Anleitung markieren [[VERIFY: Abstandstabelle je Modell — Produktteam]] |
-| Einbaurahmen | Öffnung und Hohlraumtiefe für den Einbaurahmen vor dem Beplanken herstellen [[VERIFY: Rohbauöffnung und Hohlraumtiefe des Einbaurahmens je Modell — Produktteam]] |
+| Einbaurahmen | Öffnung und Hohlraumtiefe für den Einbaurahmen vor dem Beplanken herstellen: 190 mm für Tungsten Select und Coastal, 180 mm für Platinum[^s9][^s10]; ein eingelassener Tungsten Series II sitzt mindestens 2,40 m über dem Boden, gemessen bis zur Front[^s9] [[VERIFY: Rohbauöffnung und Hohlraumtiefe des Einbaurahmens je Modell — Produktteam]] |
 
-![Heizstrahler bündig in eine weiße Decke eingelassen (Tungsten Coastal)](img:l-005-022)
+![Tungsten Coastal, mit dem Einbausatz für geringe Einbautiefe in eine weiße Decke eingelassen](img:l-005-022)
 
-Mit Einbaurahmen sitzen Platinum und Tungsten Electric Heizstrahler bündig im Deckenhohlraum[^s2], für ein klares, nahtloses Finish. Weil der Rahmen die Unterkonstruktion bestimmt, muss er schon im Rohbau gewählt werden, lange vor dem Ausbau.
+Mit Einbaurahmen sitzt Platinum bündig im Deckenhohlraum[^s2], und Tungsten Select und Coastal werden mit dem doppelt lüftergekühlten Einbausatz für geringe Einbautiefe eingelassen, Einbaukasten inklusive[^s9] – für ein klares, nahtloses Finish. Am Balken oder einzelnen Mast läuft das Kabel von Series II im Mast, ohne sichtbare Anschlussdose[^s9]. Weil der Rahmen die Unterkonstruktion bestimmt, muss er schon im Rohbau gewählt werden, lange vor dem Ausbau.
 
 ## Die Steuerung dorthin, wo die Familie sie nutzt
 
@@ -139,6 +157,7 @@ Setzen Sie das Steuergerät dorthin, wo die Familie steht, wenn sie Wärme möch
 
 In der Rohinstallation:
 
+- Affinity On/Off- und Dimmer-Steuergeräte gibt es mit 1, 2 oder 5 Kanälen, je bis 6 kW (US-Angabe 208–277 V); ein Tungsten mit 6 kW belegt also einen Kanal[^s10].
 - Setzen Sie am Ort des Steuergeräts eine tiefe Dose, passend für das Affinity Steuergerät [[VERIFY: Dosengröße für das Affinity Steuergerät und ob es in den Netzspannungsstromkreis eingeschleift wird — Produktteam]].
 - Führen Sie jeden Heizstrahler-Stromkreis über diesen Ort oder so, wie es der Schaltplan der Anleitung zeigt.
 - Lassen Sie einen Weg frei, etwa ein leeres Leerrohr mit Zugdraht, zum Standort von Medien- oder Haustechnik, falls eine Smart-Home-Steuerung verkauft wird.
@@ -155,7 +174,7 @@ Fotografieren Sie jede Position, bevor sie verschlossen wird, mit Dose, Unterkon
 - Ein eigener Stromkreis je Heizstrahler; Schutzorgan und Leitung nach DIN VDE 0100 bemessen und innerhalb des Typenschild-Maximums.
 - Fehlerstromschutz mit dem Elektrofachbetrieb abgestimmt.
 - Dose und Unterkonstruktion an jeder Position; Höhen mindestens 1,83 m (Wand) und 2,44 m (Decke).
-- Öffnungen für Einbaurahmen dort hergestellt, wo bündige Heizstrahler verkauft werden könnten.
+- Öffnungen für Einbaurahmen dort hergestellt, wo eingelassene Heizstrahler verkauft werden könnten: 190 mm (Tungsten Select und Coastal), 180 mm (Platinum); ein eingelassener Series II mindestens 2,40 m über dem Boden bis zur Front.
 - Dose für das Steuergerät neben der Tür; Leerrohr zum Standort der Haustechnik.
 - Ungenutzte Positionen verschlossen und beschriftet.
 - Fotos jeder Position mit Maßen in der Bauakte.
@@ -187,3 +206,5 @@ Bevor die nächste Bodenplatte gegossen wird, laden Sie den Leitfaden zur Vorver
 [^s6]: Minnesota DLI, Zusammenfassung der Änderungen im NEC 2026.
 [^s7]: UL Solutions, Veröffentlichung und Einführung des NEC 2026.
 [^s8]: NFPA, NFPA 70 National Electrical Code.
+[^s9]: Bromic, Einführungsunterlagen Tungsten Series II und Entscheidungen des Herstellers, Nov. 2026.
+[^s10]: Bromic, Heat The Pergola, Planning Guide 2027 (Entwurf).

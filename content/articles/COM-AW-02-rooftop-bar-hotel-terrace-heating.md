@@ -17,11 +17,11 @@ hero: w-eclipse-portable-hive-and-honey-2
 images: [w-tungsten-electric-melrose-place-los-angeles-, w-intercontinental-la-downtown-spire-73]
 owner_review: Hospitality sales
 technical_reviewer: Product team
-last_reviewed: 2026-11-19
+last_reviewed: 2026-11-28
 status: draft
 gated: false
 related: [COM-AW-01, COM-IN-01, COM-PP-01, COM-IN-KB1]
-updated: 2026-11-19
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -70,7 +70,7 @@ sources:
     title: "Eclipse Smart-Heat Freestanding and Affinity controller product pages (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/eclipse-smart-heat-freestanding/
-    supports: "Eclipse Freestanding 2900 W, 121 ft², Eclipse Dimmer Controller and remote included; Affinity On/Off and Dimmer controllers 1, 2 and 5 channels, 6 kW per channel at 208–277 V; expansion board for BMS"
+    supports: "Eclipse Freestanding 2900 W, 121 ft², Eclipse Dimmer Controller and remote included; Affinity On/Off and Dimmer controllers 1, 2 and 5 channels, 6 kW per channel at 208–277 V; expansion board for BMS (Ethernet and 0–10 V, built into the 5-channel; BMS mode disables the app)"
     verified: false
   - id: s8
     publisher: Bromic Heating
@@ -85,6 +85,13 @@ sources:
     year: 2026
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately; app zones, schedules and timers"
+    verified: true
+  - id: s10
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II: Select 2/3/4/6 kW at 208/240/277 V (2 kW 240 V only); Coastal 4/6 kW at 208/240 V, high-temperature corrosion-resistant coating over 316 marine-grade stainless steel, not for marine craft; IPX5; 65/100/130/160 ft² (owner, 28 Nov 2026)"
     verified: true
 ---
 
@@ -118,9 +125,10 @@ Use the seating, at 20 ft² a seat, and the factors for an open roof on cool eve
 |---|---|---|
 | 7 × Tungsten Electric 6000 W | 7 | One heater a channel at 6 kW: a 5-channel and a 2-channel Affinity Dimmer or On/Off controller[^s7] |
 | 10 × Eclipse Freestanding | 10 | Eclipse Dimmer Controller and remote with each heater[^s7] |
+| 7 × Tungsten Coastal 6 kW (waterfront roof) | 7 | As above; 208 or 240 V only[^s10] |
 | Mixed: Tungsten over the bar, Eclipse in the lounge | By zone | As above, one zone per controller channel |
 
-Tungsten 6000 W carries two separately controllable elements and runs on 277 V as well as 208–240 V, which suits a commercial building's supply.[^s6] For zones and schedules from a phone, choose compatible Affinity Smart-Heat® Controls, sold separately; the expansion board links them to a building management system.[^s7][^s9]
+Tungsten 6000 W carries two separately controllable elements.[^s6] Tungsten Select runs on 208, 240 or 277 V, which suits a commercial building's supply; Tungsten Coastal runs on 208 or 240 V, so on a 277 V building choose Select. On a waterfront roof, Coastal's 316 marine-grade stainless steel under a corrosion-resistant coating takes the salt air, and every Series II heater is IPX5 for an exposed deck.[^s10] For zones and schedules from a phone, choose compatible Affinity Smart-Heat® Controls, sold separately; the expansion board links them to a building management system.[^s7][^s9]
 
 ## Four Projects Worth Knowing
 
@@ -159,7 +167,7 @@ Measure the seating at 20 ft² a seat and divide by each heater's coverage, adju
 Freestanding electric heaters such as Eclipse Smart-Heat® Freestanding, which come with an Eclipse Dimmer Controller and remote.[^s7]
 
 ### Can the heaters connect to the hotel's building management system?
-Yes. Affinity Smart-Heat controllers link to a BMS through the expansion board.[^s7]
+Yes. Affinity Smart-Heat controllers link to a BMS through the expansion board, which adds Ethernet and 0–10 V and is built into the 5-channel controller; in BMS mode the app is off.[^s7] [[VERIFY: BMS details on the Affinity product pages — Product team]]
 
 ### Does Bromic help with the layout?
 Yes. The complimentary design service turns your plans into a heat layout with product specifications, as it did for Hive and Honey.[^s1]

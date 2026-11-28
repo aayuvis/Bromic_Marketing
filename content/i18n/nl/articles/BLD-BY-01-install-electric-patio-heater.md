@@ -18,7 +18,7 @@ owner_review: verkoop vakhandel
 status: draft
 gated: false
 related: [BLD-IN-01, BLD-PP-01, BLD-BY-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -40,6 +40,20 @@ sources:
     year: 2023
     url: https://www.eaton.com/us/en-us/markets/residential/nec-2023-updates/gfci-210-8f-outdoor-outlets.html
     supports: "2023 NEC 210.8(F) GFCI for dwelling outdoor outlets, 150 V or less to ground, 50 A or less"
+    verified: true
+  - id: s4
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II: every model tilts up to 45°, bracket stops at 15°, 30° and 45° (owner, 28 Nov 2026; the manual still says 30° for 4 and 6 kW); single post with the cable inside, no visible junction box; wall bracket 14 in or 18 in reach; pitched-ceiling adaptor 3/12–12/12; low-clearance recess kit 7.5 in cavity, dual fan-ventilated, recess box supplied"
+    verified: true
+  - id: s5
+    publisher: Bromic Heating
+    title: "Certified Installer training deck, module C1 (clearances) and C2 (Series II single post)"
+    year: 2026
+    url: decks/training/c-certified-installer.js
+    supports: "Tungsten electric clearances: at least 20 in between heaters, 12 in from the heater top to the ceiling, 3 ft from the face to anything that burns (Bromic FAQ and Tungsten Series I manual, via Heat The Pergola)"
     verified: true
 lang: nl
 translation_of: BLD-BY-01
@@ -64,7 +78,7 @@ Controleer de voorbekabeling aan de hand van de verwarmer die in de doos is gele
 | Keurmerk | Het keurmerk op het toestel; in de Amerikaanse gids Intertek, UL of CSA[^s2] [[VERIFY: welke keurmerken de Europese modellen dragen — productteam]] | Niet installeren |
 | Plaats van doos en achterhout | Plaats van de beugel in de handleiding | Verplaats de beugel, niet de regel |
 | Montagehoogte | Handleiding; minstens 1,83 m aan de wand, 2,44 m aan het plafond[^s2] | Gebruik bij hoge plafonds een ophangstang[^s2] |
-| Vrije afstanden | Tabel met vrije afstanden in de handleiding [[VERIFY: per model — productteam]] | Verplaats voordat u bevestigt |
+| Vrije afstanden | Tabel met vrije afstanden in de handleiding; voor Tungsten minstens 50 cm tussen verwarmers, 30 cm van de bovenkant tot het plafond en 0,9 m van de voorzijde tot alles wat kan branden[^s5] [[VERIFY: per model — productteam]] | Verplaats voordat u bevestigt |
 | Inbouwopening | Afmetingen van de inbouwset [[VERIFY: per model — productteam]] | Pas de sparing aan voordat de verwarmer komt |
 
 ## De verwarmer monteren
@@ -73,9 +87,10 @@ De volgorde is gelijk voor wand-, plafond- en inbouwmontage; alleen de beugels v
 
 1. **Schakel de groep vrij** in de groepenkast en beveilig of label hem.
 2. **Bevestig de beugel** op het achterhout met de bevestigingsmiddelen uit de handleiding, waterpas en op de hoogte uit de handleiding.
-3. **Stel de hoek in** bij wandmontage zodat de warmte over de zitplekken valt, binnen wat de handleiding toestaat.
-4. **Bij inbouwverwarmers** plaatst u eerst de inbouwset in de sparing en daarna de verwarmer in de set. Met inbouwsets worden Platinum en Tungsten Electric verwarmers vlak in de holle ruimte van het plafond gemonteerd[^s2], voor een naadloze afwerking.
-5. **Bij Eclipse op een paal** kiest u uit een enkele paal van 20, 61 of 122 cm, een dubbele paal of een gebogen paal[^s1], en bevestigt u de paal aan een constructie die ervoor geschikt is.
+3. **Stel de hoek in** zodat de warmte over de zitplekken valt. Elk model van Tungsten Series II kantelt tot 45°, met standen van de beugel op 15°, 30° en 45°[^s4]. De handleiding van Series II noemt voor 4 en 6 kW nog 30° en wordt gecorrigeerd; controleer dus de editie in de doos. [[VERIFY: gecorrigeerde kanteling voor 4 en 6 kW in de handleiding van Series II — productteam]]
+4. **Bij inbouwverwarmers** plaatst u eerst de inbouwset in de sparing en daarna de verwarmer in de set. Met inbouwsets komt Platinum vlak in de holle ruimte van het plafond[^s2]; Tungsten Select en Coastal worden ingebouwd met de inbouwset voor geringe inbouwdiepte met dubbele ventilatoren, in een holte van 190 mm, met meegeleverde inbouwkast[^s4].
+5. **Bij Tungsten Series II op één paal** loopt de kabel door de paal, zodat er geen aansluitdoos zichtbaar is, en bevestigt u de paal aan de hoofdconstructie. Met de muurbeugel (355 of 450 mm uitsprong) houdt de verwarmer afstand van de muur; op schuine plafonds van 14° tot 45° gebruikt u de adapter voor schuine plafonds[^s4].
+6. **Bij Eclipse op een paal** kiest u uit een enkele paal van 20, 61 of 122 cm, een dubbele paal of een gebogen paal[^s1], en bevestigt u de paal aan een constructie die ervoor geschikt is.
 
 [[DIAGRAM: zijdoorsnede van wand-, plafond- en inbouwmontage met beugel, achterhout, minimale hoogtes en zones met vrije afstand]]
 
@@ -144,3 +159,5 @@ Download de reeks installatiegidsen voor de stappen per model.
 [^s1]: Bromic, Lookbook 2026.
 [^s2]: Bromic, Outdoor Heating Planning Guide US v1.2, 2021.
 [^s3]: Eaton, NEC 2023 210.8(F), buitencontactdozen.
+[^s4]: Bromic, lanceringsmateriaal Tungsten Series II en besluiten van de fabrikant, nov. 2026.
+[^s5]: Bromic, training voor gecertificeerde installateurs, modules C1 en C2.

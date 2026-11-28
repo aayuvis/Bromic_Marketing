@@ -18,7 +18,8 @@ owner_review: Marketing
 status: draft
 gated: false
 related: [RES-PP-01, RES-CO-01, RES-CO-KB2]
-updated: 2026-11-16
+updated: 2026-11-28
+last_reviewed: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -48,6 +49,13 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s5
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II framework (launch deck, July 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Low-clearance recess kit on Select and Coastal: 7.5 in minimum cavity, integrated cooling fans (dual fan-ventilated), recess box supplied"
+    verified: true
 ---
 
 You can, and a covered patio is one of the loveliest places to add warmth, provided the heater keeps the clearances its installation manual sets.[^s1] Built-in electric heaters, mounted on the ceiling or recessed into it, are the usual choice. A partial cover even helps, holding a "heat cloud" over the seating that adds a convective boost.[^s1]
@@ -59,7 +67,7 @@ You can, and a covered patio is one of the loveliest places to add warmth, provi
 | Combustion | None | Burns natural gas or propane |
 | Under a cover | Ceiling, wall or recessed mount[^s2] | Needs open air; enclosing a gas-heated space risks carbon monoxide[^s3] |
 | Height | Ceiling ≥96", wall ≥72" above floor (Bromic guidance)[^s1] | Overhead clearance per manual [[VERIFY: Tungsten Freestanding Gas overhead clearance — Product team]] |
-| Ways to manage clearance | Recess kits; suspension poles for tall ceilings; low-clearance recessing on Tungsten Select and Coastal[^s1][^s2] | Heat deflectors reduce clearance above built-in gas heaters[^s1] |
+| Ways to manage clearance | Recess kits; suspension poles for tall ceilings; the dual fan-ventilated low-clearance recess kit on Tungsten Select and Coastal, in a 7.5 in cavity[^s1][^s2][^s5] | Heat deflectors reduce clearance above built-in gas heaters[^s1] |
 
 ## Getting your covered patio ready
 

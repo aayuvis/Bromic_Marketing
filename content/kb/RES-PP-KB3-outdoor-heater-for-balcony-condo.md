@@ -16,11 +16,11 @@ cta: {label: "Book a design consult", asset: A07}
 hero: w-residential-australia-melbourne-1
 owner_review: Marketing
 technical_reviewer: Product team
-last_reviewed: 2026-11-19
+last_reviewed: 2026-11-28
 status: draft
 gated: false
 related: [RES-CO-KB3, RES-PP-KB1, RES-CO-KB2, RES-PP-01]
-updated: 2026-11-19
+updated: 2026-11-28
 sources:
   - id: s1
     publisher: City of Boulder, Colorado
@@ -57,6 +57,13 @@ sources:
     url: https://www.bromic.com/case-study/albany-zero-emissions-multifamily-building/
     supports: "All-electric multifamily building; gas fire pits and heaters were not an option; Eclipse freestanding heaters on a dedicated outlet built into the deck"
     verified: true
+  - id: s6
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II framework (launch deck, July 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II 183 mm wide against 214 mm on Series I, about 14% narrower; about a third lighter (13–15 lb against 19.8–22 lb); single-post mount, no visible junction box; Coastal: corrosion-resistant coating over 316 marine-grade stainless, 4 and 6 kW, 208 and 240 V, IPX5"
+    verified: true
 ---
 
 On most balconies and condo terraces the right outdoor heater is electric. It has no flame and no propane cylinder, and it mounts on the wall or the soffit above you, leaving the floor free. The fire code many US cities adopt keeps open-flame cooking devices off wooden balconies of apartment buildings, allowing only the smallest 2.5 lb propane bottles, and an HOA can be stricter, so start with your building's written policy.[^s1]
@@ -74,7 +81,7 @@ That rule is written for grills, and cities adopt their own editions, so ask you
 
 ## A Heater That Fits A Small Space
 
-A balcony table for four needs about 80 ft² of warmth at 20 ft² a seat, and one heater often covers it. Tungsten Smart-Heat® Electric 2000 W covers about 65 ft² and Platinum Smart-Heat® Electric 3400 W about 108 ft².[^s2][^s3] Wall mounts sit at least 72 in above the floor and ceiling mounts at least 96 in.[^s2][^s3] On a city terrace like the one pictured, heaters set into the soffit keep the view clear.
+A balcony table for four needs about 80 ft² of warmth at 20 ft² a seat, and one heater often covers it. Tungsten Smart-Heat® Electric 2000 W covers about 65 ft² and Platinum Smart-Heat® Electric 3400 W about 108 ft².[^s2][^s3] Wall mounts sit at least 72 in above the floor and ceiling mounts at least 96 in.[^s2][^s3] On a city terrace like the one pictured, heaters set into the soffit keep the view clear. Tungsten Series II is slimmer too: about 14% narrower and a third lighter than Series I, and Tungsten Select floats on a single post with no visible junction box, so it sits neatly on a small wall.[^s6] In a seaside tower, choose Tungsten Coastal, with a corrosion-resistant coating over 316 marine-grade stainless steel, in 4 or 6 kW.[^s6]
 
 Pair the heater with Affinity Smart-Heat® Controls: an On/Off or Dimmer controller, or a manual wall switch. App schedules and voice control need compatible Affinity controls, sold separately.[^s4]
 

@@ -7,7 +7,7 @@ audience: [ARC, BLD]
 stage: [IN]
 cell: ARC-IN
 asset: A24
-summary: "Alles, was Sie einplanen sollten, bevor ein Platinum- oder Tungsten-Electric-Heizstrahler bündig in der Decke verschwindet: von der Stärke der Bekleidung, der Hohlraumtiefe je Einbaurahmen, Gewicht, Wasser und Dämmung bis zu Stromkreis, Affinity-Steuerung und Plänen."
+summary: "Alles, was Sie einplanen sollten, bevor ein Platinum- oder Tungsten-Electric-Heizstrahler in der Decke verschwindet: von der Stärke der Bekleidung, der Hohlraumtiefe je Einbaurahmen, Gewicht, Wasser und Dämmung bis zu Stromkreis, Affinity-Steuerung und Plänen."
 primary_keyword: "[[VERIFY: local keyword research — 454 Creative]]"
 secondary_keywords: []
 ai_prompt: "Was muss ich wissen, bevor ich einen elektrischen Heizstrahler in eine Decke einbaue?"
@@ -17,11 +17,11 @@ hero: w-residential-belgium-brussels-medows-resid-3
 images: [w-dorrington-homes-platinum-electric-2]
 owner_review: Marketing
 technical_reviewer: Produktteam
-last_reviewed: 2026-10-29
+last_reviewed: 2026-11-28
 status: draft
 gated: false
 related: [ARC-IN-KB1, ARC-IN-01, ARC-BY-KB1, BLD-IN-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 lang: de
 translation_of: BLOG-03
 translation_status: machine-draft

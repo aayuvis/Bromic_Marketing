@@ -17,7 +17,8 @@ owner_review: Marketing
 status: draft
 gated: false
 related: [RES-PP-01, RES-CO-01, RES-CO-KB2]
-updated: 2026-11-16
+updated: 2026-11-28
+last_reviewed: 2026-11-28
 lang: de
 translation_of: RES-PP-KB1
 translation_status: machine-draft
@@ -51,6 +52,13 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s5
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II framework (launch deck, July 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Low-clearance recess kit on Select and Coastal: 7.5 in minimum cavity, integrated cooling fans (dual fan-ventilated), recess box supplied"
+    verified: true
 ---
 
 Das dürfen Sie, und eine überdachte Terrasse ist einer der schönsten Orte für zusätzliche Wärme – sofern der Heizstrahler die Abstände aus seiner Montageanleitung einhält.[^s1] Üblich sind fest eingebaute Elektro-Heizstrahler, an der Decke montiert oder in sie eingelassen. Eine Teilüberdachung hilft sogar, denn sie hält eine „Wärmewolke“ über dem Sitzbereich, die zusätzlich konvektive Wärme liefert.[^s1]
@@ -62,7 +70,7 @@ Das dürfen Sie, und eine überdachte Terrasse ist einer der schönsten Orte fü
 | Verbrennung | Keine | Verbrennt Erdgas oder Flüssiggas (Propan) |
 | Unter einer Überdachung | Decken-, Wand- oder Einbaumontage[^s2] | Braucht freie Luft; wer eine gasbeheizte Fläche umschließt, riskiert Kohlenmonoxid[^s3] |
 | Höhe | Decke ≥ 2,4 m, Wand ≥ 1,8 m über dem Boden (Bromic-Empfehlung)[^s1] | Abstand nach oben gemäß Anleitung [[VERIFY: Abstand nach oben beim Tungsten Freestanding Gas — Produktteam]] |
-| Möglichkeiten, Abstände einzuhalten | Einbausätze; Abhängestangen für hohe Decken; Einbau bei geringem Deckenabstand bei Tungsten Select und Coastal[^s1][^s2] | Wärmeabweiser verringern den nötigen Abstand über fest eingebauten Gas-Heizstrahlern[^s1] |
+| Möglichkeiten, Abstände einzuhalten | Einbausätze; Abhängestangen für hohe Decken; der Low-Clearance-Einbausatz mit zwei Lüftern für Tungsten Select und Coastal, in einem Hohlraum von 190 mm[^s1][^s2][^s5] | Wärmeabweiser verringern den nötigen Abstand über fest eingebauten Gas-Heizstrahlern[^s1] |
 
 ## So bereiten Sie Ihre überdachte Terrasse vor
 

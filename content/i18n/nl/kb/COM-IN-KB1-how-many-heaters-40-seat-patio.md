@@ -17,7 +17,8 @@ owner_review: verkoop horeca
 status: draft
 gated: false
 related: [COM-IN-01, COM-AW-01]
-updated: 2026-11-16
+updated: 2026-11-28
+last_reviewed: 2026-11-28
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -39,6 +40,13 @@ sources:
     url: https://www.restaurant-furniture.com/resources/guides/restaurant-seating-capacity-guide
     supports: "Space per seat: full-service dining 12–15 ft², fine dining 18–20 ft²; 20 ft² a seat used so tables are not crammed"
     verified: false
+  - id: s4
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II framework (launch deck, July 2026; owner decision on coverage, 28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Tungsten Classic and Select 2/3/4/6 kW cover 65/100/130/160 ft² (Classic and Select the same); Coastal 4 and 6 kW; Affinity On/Off or Dimmer controllers"
+    verified: true
 lang: nl
 translation_of: COM-IN-KB1
 translation_status: machine-draft
@@ -69,9 +77,10 @@ De factoren zijn planningsaannames en geen gepubliceerde waarden. [[VERIFY: fact
 |---|---|---|---|---|
 | Platinum Smart-Heat Electric 4500 W | ca. 13,3 m² | 74 ÷ (13,3 × 0,85) = 6,5 | 7 | Affinity On/Off- of Dimmer-regelaar, wandschakelaar |
 | Eclipse Smart-Heat Electric | ca. 11,2 m² | 74 ÷ (11,2 × 0,85) = 74 ÷ 9,52 = 7,8 | 8 | Eclipse-regelaar, wandschakelaar |
+| Tungsten Smart-Heat Electric 6 kW | ca. 14,9 m²[^s4] | 74 ÷ (14,9 × 0,85) = 74 ÷ 12,67 = 5,8 | 6 | Affinity On/Off- of Dimmer-regelaar (één kanaal per stuk), wandschakelaar |
 | Tungsten Smart-Heat Freestanding Gas | ca. 20 m² | 74 ÷ (20 × 0,85) = 4,4, maar 40 zitplaatsen ÷ 4 = 10 | 10 | [[VERIFY: bedieningsopties — productteam]] |
 
-Een open terras of koudere avonden verlagen de factor en verhogen het aantal hangende verwarmers; een dicht dak verhoogt de factor en verlaagt het aantal. Het aantal vrijstaande verwarmers blijft bij 40 zitplaatsen hoe dan ook tien. Kleinere Platinum-modellen verwarmen een kleiner oppervlak (3400 W ca. 10 m², 2300 W ca. 6 m²) en u hebt er dus meer nodig.[^s1] [[VERIFY: verwarmd oppervlak per Platinum-vermogen en montagehoogte — productteam]] Voor wifi- en app-functies – zones, schema's, timers – zijn compatibele Affinity Smart-Heat Controls nodig, die apart worden verkocht.[^s1]
+Een open terras of koudere avonden verlagen de factor en verhogen het aantal hangende verwarmers; een dicht dak verhoogt de factor en verlaagt het aantal. Het aantal vrijstaande verwarmers blijft bij 40 zitplaatsen hoe dan ook tien. Tungsten Classic en Select verwarmen hetzelfde oppervlak, dus de zes gelden voor beide; de uitstraling kiest u daarna.[^s4] Kleinere Platinum-modellen verwarmen een kleiner oppervlak (3400 W ca. 10 m², 2300 W ca. 6 m²) en u hebt er dus meer nodig.[^s1] [[VERIFY: verwarmd oppervlak per Platinum-vermogen en montagehoogte — productteam]] Voor wifi- en app-functies – zones, schema's, timers – zijn compatibele Affinity Smart-Heat Controls nodig, die apart worden verkocht.[^s1]
 
 ## Voordat u bestelt
 
@@ -86,3 +95,4 @@ Laat een indeling voor uw terras maken – plan een ontwerpgesprek.
 [^s1]: Bromic Heating, Lookbook 2026.
 [^s2]: Bromic Heating, Planning Guide US v1.2, 2021.
 [^s3]: Restaurant Furniture, seating capacity guide (NAFEM space-planning chart).
+[^s4]: Bromic Heating, productdocumentatie Tungsten Smart-Heat Electric Series II, 2026.

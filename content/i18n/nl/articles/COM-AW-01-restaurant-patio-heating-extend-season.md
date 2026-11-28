@@ -18,7 +18,7 @@ owner_review: verkoop horeca
 status: draft
 gated: false
 related: [COM-IN-01, COM-CO-01, COM-PP-01, COM-IN-KB1]
-updated: 2026-11-16
+updated: 2026-11-28
 lang: nl
 translation_of: COM-AW-01
 translation_status: machine-draft
@@ -59,6 +59,20 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s6
+    publisher: TouchBistro with The Harris Poll
+    title: "Patio season guide for restaurants (operator survey, Oct 2025)"
+    year: 2025
+    url: https://www.touchbistro.com/blog/patio-season-guide-for-restaurants/
+    supports: "81% of full-service restaurants in the U.S. and Canada offer patio or outdoor dining; patios bring in up to 49% of sales in peak season (survey of 1,200+ operators, 2–25 Oct 2025; vendor-commissioned; as cited in the Bromic pergola white paper 2027)"
+    verified: false
+  - id: s7
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II Select 2/3/4/6 kW and Coastal 4/6 kW: 65/100/130/160 ft² at 2/3/4/6 kW (owner, 28 Nov 2026); IPX5; dual fan-ventilated low-clearance recess kit"
+    verified: true
 ---
 
 Restaurants houden hun terras in de winter open door de gast direct te verwarmen. Stralingsverwarmers (infrarood) brengen hun warmte op mensen en tafels en blijven dus werken bij een licht briesje; voeg een gedeeltelijke overkapping en wat windafscherming toe, en een terras dat vroeger in oktober sloot, kan op de meeste koele avonden gasten ontvangen.[^s3] Het is een omzetbeslissing, want elke verwarmde stoel is een tafel die u kunt vullen op een avond dat hij anders leeg zou blijven.
@@ -66,6 +80,8 @@ Restaurants houden hun terras in de winter open door de gast direct te verwarmen
 ## Waarom terrastafels een half jaar stil blijven
 
 Gasten voelen de kou al lang voordat de keuken sluit. Voor veel restaurants is het terras een groot deel van de capaciteit en van de inkomsten. In een enquête van de Amerikaanse National Restaurant Association uit 2021 had 65% van de restaurants een terras, en 35% daarvan zei dat het terras goed was voor meer dan 40% van de gemiddelde dagomzet – 41% bij restaurants met volledige bediening.[^s1] Ook de vraag is gebleven: volgens het brancherapport van de Association over 2023 vindt 69% van de Amerikaanse volwassenen het fijn om buiten te kunnen eten.[^s2] [[VERIFY: het cijfer van 69% bevestigen in het NRA-rapport State of the Restaurant Industry 2023 zelf, of schrappen — marketing]]
+
+Recentere cijfers wijzen dezelfde kant op. In een enquête uit 2025 onder meer dan 1.200 restauranthouders, in opdracht van een leverancier van kassasystemen, bood 81% van de restaurants met volledige bediening in de VS en Canada een terras aan, en bracht het terras in het hoogseizoen tot 49% van de omzet op.[^s6]
 
 Als de avond afkoelt, verdienen die stoelen niets meer, en dat verlies gaat stilletjes. Niemand klaagt; de gastheer leidt gasten gewoon naar binnen, of het terras gaat dicht voor het seizoen.
 
@@ -105,7 +121,7 @@ Kies op basis van de constructie, de energie ter plaatse en hoe vaak de opstelli
 | Pergola of luifel, warmte plus licht | Eclipse Smart-Heat Electric (aan een stang) | ca. 11 m² | Eclipse-regelaar, wandschakelaar, app |
 | Open opstelling die elke avond verandert | Eclipse Smart-Heat Freestanding Electric | ca. 11 m², en niet meer dan 4 stoelen per verwarmer | Eclipse-regelaar [[VERIFY: koppeling van de regelaar voor de vrijstaande Eclipse — productteam]] |
 | Groot open terrein, gas ter plaatse | Tungsten Smart-Heat Freestanding Gas (11,1 kW, aardgas of propaan) | ca. 20 m², en niet meer dan 4 stoelen per verwarmer | [[VERIFY: Affinity-bedieningsopties voor Tungsten Freestanding Gas — productteam]] |
-| Architectonische inbouw | Tungsten Smart-Heat Electric, Coastal of Select | 6–13 m² | Affinity Smart-Heat On/Off- of Dimmer-regelaar, wandschakelaar, app |
+| Architectonische inbouw | Tungsten Smart-Heat Electric Series II, Select (2–6 kW) of Coastal (4 en 6 kW, aan het water) | ca. 6, 9, 12 of 15 m² bij 2, 3, 4 of 6 kW[^s7] | Affinity Smart-Heat On/Off- of Dimmer-regelaar, wandschakelaar, app |
 
 [[VERIFY: welke van deze modellen en uitvoeringen (gas, propaan) in Nederland leverbaar zijn — Bromic Benelux distributor]]
 
@@ -164,3 +180,5 @@ Ontdek wat uw lege stoelen waard zijn – vraag uw ROI-berekening aan.
 [^s2]: National Restaurant Association, 2023 State of the Restaurant Industry, as reported by Restaurant Development + Design.
 [^s3]: Bromic Heating, Planning Guide US v1.2, 2021.
 [^s4]: Bromic Heating, Lookbook 2026.
+[^s6]: TouchBistro met The Harris Poll, enquête onder restauranthouders, okt. 2025 (in opdracht van de leverancier).
+[^s7]: Bromic Heating, lanceringsmateriaal Tungsten Series II en besluit van de fabrikant, 28 nov. 2026.
