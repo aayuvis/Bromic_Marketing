@@ -25,7 +25,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, Steps 01, 06 and 07"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Wall mounts at least 72 in. above floor, ceiling mounts at least 96 in., ceiling clearance varies with output; ANSI/NFPA 70 and ANSI Z223.1/NFPA 54; recess kits, suspension poles, heat deflectors, ceiling poles; 30% open rule; directional heat"
+    supports: "Wall mounts at least 72 in. above floor, ceiling mounts at least 96 in., ceiling clearance varies with output; ANSI/NFPA 70 and ANSI Z223.1/NFPA 54; recess kits, suspension poles, heat deflectors, ceiling poles; directional heat"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -40,6 +40,13 @@ sources:
     year: 2025
     url: https://www.nfpa.org/education-and-research/home-fire-safety/heating
     supports: "Keep anything that can burn at least 3 feet from heating equipment (general home heating guidance)"
+    verified: false
+  - id: s4
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
 lang: nl
 translation_of: RES-PP-01
@@ -104,7 +111,7 @@ Er zijn verschillende elegante manieren om daarbinnen te ontwerpen:
 
 ## Hoe een overdekt terras helpt
 
-Een gedeeltelijke overkapping werkt in je voordeel: ze houdt een "warmtewolk" boven de zitplekken vast die er een zacht convectief extraatje bij geeft.[^s1] De ruimte moet nog wel als buitenruimte gelden, met minstens 30% van de omtrek permanent open, en de verwarmer moet de afstand tot het plafond aanhouden die zijn handleiding voorschrijft.[^s1] Ons antwoord op [mag een terrasverwarmer onder een overkapping](item:RES-PP-KB1) legt meer uit.
+Een gedeeltelijke overkapping werkt in je voordeel: ze houdt een "warmtewolk" boven de zitplekken vast die er een zacht convectief extraatje bij geeft.[^s1] Elke verwarmer moet de afstand tot het plafond aanhouden die zijn handleiding voorschrijft.[^s1] Een gasverwarmer heeft daarnaast de open wanden uit zijn handleiding nodig: onder een dak hoogstens twee wanden, of minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest.[^s4] Een elektrische verwarmer verbrandt niets en kent dus geen openheidsregel. Ons antwoord op [mag een terrasverwarmer onder een overkapping](item:RES-PP-KB1) legt meer uit.
 
 ## Voordat het eerste gat wordt geboord
 

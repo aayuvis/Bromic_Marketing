@@ -25,7 +25,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Radiant vs conventional heat; wavelength efficiency and warm-up; three factors for choosing fuel; ANSI Z223.1/NFPA 54 and ANSI/NFPA 70; 30% open rule"
+    supports: "Radiant vs conventional heat; wavelength efficiency and warm-up; three factors for choosing fuel; ANSI Z223.1/NFPA 54 and ANSI/NFPA 70"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -48,6 +48,13 @@ sources:
     url: https://www.worksafebc.com/en/resources/health-safety/risk-advisory/carbon-monoxide-exposure-from-heaters-in-outdoor-dining-spaces
     supports: "Gas or propane heaters in enclosed spaces risk carbon monoxide exposure; most manufacturers say they should never be used in an enclosed area; electric heaters are the safest choice for enclosed outdoor spaces"
     verified: true
+  - id: s5
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 lang: nl
 translation_of: RES-CO-01
 translation_status: machine-draft
@@ -90,7 +97,7 @@ Opwarmtijd en wind: Bromic Planning Guide v1.2[^s1]. Verwarmd oppervlak, tempera
 
 - **Je ruimte heeft een dak, overstek of pergola.** Elektrische verwarmers worden eraan gemonteerd of erin gebouwd, en de vloer blijft helemaal vrij.
 - **Je wilt dat de warmte ingebouwd aanvoelt.** Met inbouwkits worden Platinum- en Tungsten Electric-verwarmers vlak in een plafondholte gebouwd.[^s1]
-- **Je ruimte is gedeeltelijk omsloten.** Zonder verbranding zijn er geen uitlaatgassen, en daarom wijst WorkSafeBC, een Canadese toezichthouder voor veiligheid op het werk, elektrische verwarmers aan als manier om het koolmonoxiderisico op omsloten terrassen te verlagen.[^s4] De ruimte moet nog steeds voldoen aan de definitie van buitenruimte, met minstens 30% van de omtrek permanent open.[^s1]
+- **Je ruimte is gedeeltelijk omsloten.** Zonder verbranding zijn er geen uitlaatgassen, en daarom wijst WorkSafeBC, een Canadese toezichthouder voor veiligheid op het werk, elektrische verwarmers aan als manier om het koolmonoxiderisico op omsloten terrassen te verlagen.[^s4] Voor elektrisch geldt geen openheidsregel, dus het kan ook een serre, garage of werkplaats verwarmen, binnen de afstanden uit de handleiding en volgens NEN 1010.[^s1] [[VERIFY: binnentoepassing van elk elektrisch model – productteam]] Gas is alleen bedoeld voor buitenruimtes zoals de handleiding die definieert: onder een dak met hoogstens twee wanden of, bij meer wanden, met minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest.[^s5]
 - **Je wilt graag zones en schema's.** Affinity Smart-Heat® Controls sturen ingebouwde verwarmers via de Bromic Smart-Heat app, met zones, schema's en timers, en werken met Amazon Alexa en Google Assistant. Voor app- en wifi-functies is compatibele Affinity-bediening nodig, die apart wordt verkocht.[^s2]
 
 ![Een witte verwarmer, naadloos tussen de lamellen van een pergola geplaatst](img:l-010-076)

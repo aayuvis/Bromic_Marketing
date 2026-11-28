@@ -26,7 +26,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Radiant vs conventional heat; wavelength efficiency and warm-up; three factors for choosing fuel; ANSI Z223.1/NFPA 54 and ANSI/NFPA 70; 30% open rule"
+    supports: "Radiant vs conventional heat; wavelength efficiency and warm-up; three factors for choosing fuel; ANSI Z223.1/NFPA 54 and ANSI/NFPA 70"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -49,6 +49,13 @@ sources:
     url: https://www.worksafebc.com/en/resources/health-safety/risk-advisory/carbon-monoxide-exposure-from-heaters-in-outdoor-dining-spaces
     supports: "Gas or propane heaters in enclosed spaces risk carbon monoxide exposure; most manufacturers say they should never be used in an enclosed area; electric heaters are the safest choice for enclosed outdoor spaces"
     verified: true
+  - id: s5
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 Each fuel shines in its own setting. Built-in electric infrared suits covered patios, pergolas and outdoor kitchens, mounting on the wall or ceiling with no gas line or venting and warming the moment you switch it on. Freestanding gas suits larger, open spaces with nothing to mount to. One Tungsten Smart-Heat® Freestanding Gas heater covers approx. 215 ft² against approx. 65–143 ft² for one Platinum Smart-Heat® Electric,[^s2] yet guests block the radiant heat of a freestanding unit, so each serves no more than four seats, which usually sets the count for a seated space. The right choice rests on your structure, the utilities you have and how you plan to enjoy the space.
@@ -87,7 +94,7 @@ Warm-up and wind: Bromic Planning Guide v1.2[^s1]. Coverage, temperature rise, d
 
 - **Your space has a roof, soffit or pergola.** Electric heaters mount to it or recess into it, leaving the floor completely clear.
 - **You want the heat to feel built in.** Recess kits flush-mount Platinum and Tungsten Electric heaters into a ceiling cavity.[^s1]
-- **Your space is partly enclosed.** With no combustion there is no exhaust to manage, which is why WorkSafeBC, a Canadian workplace-safety regulator, points to electric heaters as the way to lower carbon monoxide risk in enclosed patios.[^s4] The space still has to meet the outdoor definition, with at least 30% of the perimeter permanently open.[^s1]
+- **Your space is partly enclosed.** With no combustion there is no exhaust to manage, which is why WorkSafeBC, a Canadian workplace-safety regulator, points to electric heaters as the way to lower carbon monoxide risk in enclosed patios.[^s4] Electric carries no openness rule, so it can warm a sunroom, garage or workshop too, within the manual's clearances and the electrical code.[^s1] [[VERIFY: indoor listing for each electric model – Product team]] Gas is for outdoor areas only, as its manual defines them: under a roof with no more than two walls, or, with more walls, at least 25% of the total wall area fully open plus 30% of the rest.[^s5]
 - **You would like zones and schedules.** Affinity Smart-Heat® Controls run built-in heaters through the Bromic Smart-Heat app, with zones, schedules and timers, and work with Amazon Alexa and Google Assistant. App and Wi-Fi features need compatible Affinity controls, sold separately.[^s2]
 
 ![A white heater set seamlessly between pergola louvres](img:l-010-076)

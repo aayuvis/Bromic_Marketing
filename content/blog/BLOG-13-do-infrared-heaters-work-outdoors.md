@@ -30,7 +30,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, pp.3–4 (Understanding the challenges; Step 01; Step 02)"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Forced air is ineffective outdoors; hot air rises and dissipates; radiant heat warms objects not air and works in mild wind; outdoor heat cannot be thermostatically controlled; outdoor = at least 30% of perimeter permanently open; partial cover creates a heat cloud; wind direction and proximity to water are planning factors"
+    supports: "Forced air is ineffective outdoors; hot air rises and dissipates; radiant heat warms objects not air and works in mild wind; outdoor heat cannot be thermostatically controlled; partial cover creates a heat cloud; wind direction and proximity to water are planning factors"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -59,6 +59,13 @@ sources:
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
     supports: "Tungsten Electric 65–160 ft², Affinity On/Off or Dimmer and manual wall switch; Eclipse Freestanding 121 ft², Eclipse Dimmer Controller and remote included"
+    verified: false
+  - id: s6
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
 ---
 
@@ -90,7 +97,7 @@ For an exposed deck or rooftop, choose medium wave heat that carries to the tabl
 
 ## How A Roof Overhead Adds To The Warmth
 
-A roof, soffit or closed pergola holds a layer of warm air, which we call the heat cloud, adding a gentle convective boost to the radiant heat below[^s1]. Keep at least 30% of the perimeter permanently open and the space still counts as outdoor[^s1]. Open louvres hold very little warmth, so plan them as open sky.
+A roof, soffit or closed pergola holds a layer of warm air, which we call the heat cloud, adding a gentle convective boost to the radiant heat below[^s1]. With gas, keep the walls as open as its manual sets[^s6]; electric heaters burn nothing and carry no openness rule. Open louvres hold very little warmth, so plan them as open sky.
 
 ## Efficient Warmth, Aimed Where You Sit
 

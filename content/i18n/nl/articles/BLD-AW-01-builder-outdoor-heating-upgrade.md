@@ -87,6 +87,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Platinum Smart-Heat Electric 2300/3400/4500 W, approx. 65–143 ft²; Affinity Smart-Heat Controls; Wi-Fi/app features need compatible Affinity controls, sold separately"
     verified: true
+  - id: s10
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 De buitenvoorzieningen die kopers het meest waarderen beginnen bij het terras, en wat een terras echt tot leven brengt is warmte. In het Amerikaanse kopersonderzoek van NAHB uit 2024 noemde 86% van de kopers een terras essentieel of wenselijk, gelijk met de wasruimte bovenaan de lijst[^s1]. Ingebouwde stralingswarmte, voorbekabeld tijdens de ruwbouw en afgemaakt met de bijbehorende bediening, maakt van dat terras een kamer waar het gezin op een koele avond samenkomt, in plaats van een vloer voor de zomer.
@@ -116,7 +123,7 @@ Voor uw meerwerkverhaal is dat goed nieuws. De terrasvloer, de overkapping en va
 
 De meeste buitenruimte wordt stil zodra de avond afkoelt. In het Amerikaanse huiseigenarenonderzoek van Bromic met Atomik Research uit 2026 zei 94% van de huiseigenaren dat hun buitenruimte meer gebruikt zou kunnen worden en 67% dat verwarming het buitengebruik verlengt, terwijl slechts 23% verwarming prioriteit gaf in de planningsfase[^s8]. Daar ligt uw kans als aannemer: uw kopers willen die avonden buiten, en velen is in de showroom simpelweg nooit naar warmte gevraagd.
 
-Stralingswarmte past uitstekend bij deze taak. Ze verwarmt mensen en oppervlakken in plaats van de lucht, en blijft daardoor werken bij een lichte bries, waar hete lucht dat niet kan. Een overdekt terras waarvan ten minste 30% van de omtrek permanent open is, houdt bovendien wat warmte onder het dak vast, en dat geeft net iets meer comfort.
+Stralingswarmte past uitstekend bij deze taak. Ze verwarmt mensen en oppervlakken in plaats van de lucht, en blijft daardoor werken bij een lichte bries, waar hete lucht dat niet kan. Een overdekt terras houdt bovendien wat warmte onder het dak vast, en dat geeft net iets meer comfort. Elektrische verwarmers passen zelfs in een afgeschermde veranda of serre, want ze verbranden niets en kennen geen openheidsregel; gasverwarmers hebben de open wanden nodig die hun handleiding voorschrijft.[^s10] [[VERIFY: binnentoepassing van elk elektrisch model – productteam]]
 
 ## Hoe buitenmeerwerk zijn waarde behoudt
 

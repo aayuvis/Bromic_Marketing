@@ -41,7 +41,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "30% open rule, heat cloud, radiant principle, 208/240/277 V commercial supply, codes, certification"
+    supports: "heat cloud, radiant principle, 208/240/277 V commercial supply, codes, certification"
     verified: true
   - id: s4
     publisher: Bromic Heating
@@ -245,6 +245,13 @@ sources:
     url: https://www.bromic.com/warranty/
     supports: "Tungsten Smart-Heat Electric Series II: Select and Coastal 3-year warranty on the heater, 7 years on the elements; Classic 2 years"
     verified: true
+  - id: s33
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 # Plan Your Outdoor Heat: Commercial Edition
@@ -310,14 +317,14 @@ Draw the floor the way your team runs service, so each section is warmed when it
 
 ## Question 02. How Open Is It?
 
-Radiant heat is made for the outdoors. A terrace counts as outdoor when at least 30% of its perimeter is permanently open[^s3], and a canopy or awning works in your favor.
+Radiant heat is made for the outdoors. A canopy or awning works in your favor[^s3]. Gas heaters need the open walls their manual sets: under a roof, no more than two walls, or at least 25% of the total wall area fully open plus 30% of the rest[^s33]. Electric heaters burn nothing and carry no openness rule, so they also heat a glazed or enclosed terrace, within the manual's clearances and the electrical code. [[VERIFY: indoor listing for each electric model – Product team]]
 
-| Your terrace | Outdoor? | What it means |
+| Your terrace | Gas or electric? | What it means |
 |---|---|---|
-| Open to the sky | Yes | No cover to hold warmth, so plan a little more heat |
-| Covered, two sides open | Yes | The canopy holds warmth over the tables |
-| Three walls, 30% or more of the edge open | Yes | Still outdoor, with the strongest heat cloud |
-| Fully enclosed | No | Not an outdoor space: talk to a designer, and to the fire marshal |
+| Open to the sky | Both | No cover to hold warmth, so plan a little more heat |
+| Covered, two sides open | Both | The canopy holds warmth over the tables |
+| Three walls | Electric; gas only with at least 25% of the total wall area fully open plus 30% of the rest[^s33] | The strongest heat cloud |
+| Fully enclosed | Electric only | Talk to a designer, and to the fire marshal |
 
 ### A Cover Works In Your Favor
 
@@ -507,7 +514,7 @@ Seats, cover, mount, heater and controls for eight venues, each like a real Brom
 | Street dining enclosure | 16 | Covered, sidewalk side open | On the ceiling, a row along the table line | 3 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 5-channel, a wall switch and the app |
 
 **Covered terrace.** Two rows of tables, two heaters along each long edge: every table sits inside a warm zone, and each half of the terrace can open on its own.
-**Street dining.** One heater wide, so the heaters run in a row over the tables. Keep at least 30% of the perimeter open[^s3], and check the enclosure with the fire marshal.
+**Street dining.** One heater wide, so the heaters run in a row over the tables. With gas, keep the walls as open as its manual sets[^s33]; electric has no openness rule. Check the enclosure with the fire marshal either way.
 
 ![Tungsten Electric on the beams of a restaurant terrace](img:w-kion-sui-madrid-spain-tungsten-electric-5)
 

@@ -72,6 +72,13 @@ sources:
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
     supports: "2000–6000 W, 65–160 ft²; warranty 2 years heater, 7 years elements; Affinity On/Off or Dimmer, manual wall switch"
     verified: false
+  - id: s8
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 A patio heater is worth it when you already love your outdoor space and lose it to cool evenings. A built-in electric heater costs about $0.42–$0.82 an hour to run at US average rates, warms the seating within seconds and gives back the spring and fall evenings that usually end indoors.[^s4][^s5] If the patio is rarely used even in summer, a heater will not change that.
@@ -90,7 +97,7 @@ Radiant warmth closes it. An infrared heater warms the people and the furniture 
 | Covered patio, porch or pergola | Yes, and it works hardest here | A cover holds a "heat cloud" over the seating[^s5] |
 | Open deck in a windy spot | Yes, with the right heater and placement | Radiant heat copes with light wind; place it out of the gusts[^s5] |
 | Rarely used, even in summer | Probably not yet | Warmth extends a habit; it seldom creates one |
-| Fully enclosed sunroom | Not an outdoor heater | A space needs at least 30% of its perimeter open to count as outdoor[^s5] |
+| Fully enclosed sunroom | Yes, with electric | Electric radiant heat burns nothing, so it can warm an enclosed room within the manual's clearances and the electrical code; gas is out, since its manual allows it only in open outdoor areas[^s8] [[VERIFY: indoor listing for each electric model – Product team]] |
 
 ![Tungsten Electric heaters wall-mounted under the eaves above a deck lounge](img:w-dsc07397-1)
 

@@ -84,6 +84,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Platinum Smart-Heat Electric 2300/3400/4500 W, approx. 65–143 ft²; Affinity Smart-Heat Controls; Wi-Fi/app features need compatible Affinity controls, sold separately"
     verified: true
+  - id: s10
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 The outdoor upgrades buyers value most begin with the patio, and the one that brings a patio to life is warmth. In NAHB's 2024 buyer survey, a patio was rated essential or desirable by 86% of buyers, level with the laundry room at the top of the list[^s1]. Built-in radiant heat, pre-wired at rough-in and finished with its controls, turns that patio from a summer slab into a room the family gathers in on a cool evening.
@@ -113,7 +120,7 @@ For your upgrade case, that is good news. The slab, the cover and often the perg
 
 Most outdoor space sits quiet once the evening turns cool. In Bromic's 2026 homeowner survey with Atomik Research, 94% of homeowners said their outdoor space could be used more and 67% said heating extends outdoor use, yet only 23% prioritised heating at the planning stage[^s8]. That gap is your opening as a builder: your buyers want those evenings outside, and many simply have not been asked about heat at the design centre.
 
-Radiant heat suits the job beautifully. It warms people and surfaces rather than the air, so it keeps working in a light breeze where forced air cannot. A covered patio with at least 30% of its perimeter permanently open also holds a little warmth beneath the roof, which adds a little more comfort.
+Radiant heat suits the job beautifully. It warms people and surfaces rather than the air, so it keeps working in a light breeze where forced air cannot. A covered patio also holds a little warmth beneath the roof, which adds a little more comfort. Electric heaters suit even a screened porch or sunroom, since they burn nothing and carry no openness rule; gas heaters need the open walls their manual sets.[^s10] [[VERIFY: indoor listing for each electric model – Product team]]
 
 ## How Outdoor Upgrades Hold Their Value
 

@@ -120,7 +120,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Radiant heat warms people not air; 30% open perimeter; heat cloud under partial cover; short wave about 90% radiant and instant, long wave about 40% and most wind-sensitive; heat cannot be thermostatically controlled outdoors"
+    supports: "Radiant heat warms people not air; heat cloud under partial cover; short wave about 90% radiant and instant, long wave about 40% and most wind-sensitive; heat cannot be thermostatically controlled outdoors"
     verified: true
   - id: s15
     publisher: Bromic Heating
@@ -129,6 +129,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Platinum Smart-Heat Electric 2300/3400/4500W, 65–143 ft²; Eclipse about 121 ft², 33/66/100% output; Tungsten Freestanding Gas 38,000 BTU, about 215 ft²; Affinity Smart-Heat Controls, app zones, schedules and timers"
     verified: true
+  - id: s16
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 Der Tisch draußen ist zu einem der begehrtesten Plätze im Haus geworden. Gäste fragen nach ihm, verweilen an ihm und kommen für
@@ -153,7 +160,7 @@ Zehn Entwicklungen verändern die Terrasse in diesem Jahr, und jede eröffnet di
 - **07 Die Elektrifizierung erreicht die Terrasse.** Neubauten in New York: kein Brennstoff ab ca. 85 g CO2 je kWh.[^s10]
 - **08 Gäste kommen für den Anlass.** 84 % sehen ein Essen außer Haus als Gelegenheit zur Geselligkeit.[^s2]
 - **09 Hotels lassen Außenflächen verdienen.** GOPPAR in den USA noch bei etwa 90 % von 2019.[^s12]
-- **10 Wärme verschwindet in der Architektur.** 30 % offener Umfang definieren einen Außenbereich.[^s14]
+- **10 Wärme verschwindet in der Architektur.** Gas braucht die offenen Wände aus seiner Anleitung; Elektro verbrennt nichts und kennt keine Offenheitsregel.[^s16]
 
 ## 01 · Die Terrasse ist zur Umsatzquelle geworden
 
@@ -335,7 +342,7 @@ Die Orte, an die sich Gäste nach einem Aufenthalt erinnern, liegen oft außerha
 
 Die meistbewunderten Terrassen halten ihre Wärme verborgen, sodass ein Gast nur den Abend bemerkt.
 
-> Bromic definiert einen Bereich als Außenbereich, wenn mindestens **30 %** seines Umfangs dauerhaft offen sind; die elektrischen Bromic Heizstrahler sind **mittelwellig** und in etwa 30 Sekunden warm, während langwellige am stärksten windanfällig sind.[^s14] Die Wärme der Mittelwelle reicht weiter über die Terrasse, ohne störendes Glühen. [[VERIFY: Testdaten Mittelwelle zur Reichweite der Wärme — Produktteam]] [[VERIFY: Testdaten Mittelwelle zu fehlendem störendem Glühen — Produktteam]]
+> Die elektrischen Bromic Heizstrahler sind **mittelwellig** und in etwa 30 Sekunden warm, während langwellige am stärksten windanfällig sind.[^s14] Die Wärme der Mittelwelle reicht weiter über die Terrasse, ohne störendes Glühen. [[VERIFY: Testdaten Mittelwelle zur Reichweite der Wärme — Produktteam]] [[VERIFY: Testdaten Mittelwelle zu fehlendem störendem Glühen — Produktteam]]
 > *Quelle: Bromic Heating, Planungsleitfaden US v1.2, 2021.*
 
 **Was es für Ihren Betrieb bedeutet**

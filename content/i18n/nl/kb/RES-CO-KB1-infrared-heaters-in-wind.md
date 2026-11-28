@@ -37,6 +37,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Coverage varies by model, mounting height, environment and installation; Tungsten Freestanding Gas described as wind resistant; controls"
     verified: true
+  - id: s3
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 Ja – bij lichte tot matige wind. Infraroodverwarmers verwarmen mensen en oppervlakken direct, net zoals zonneschijn dat doet, in plaats van de lucht om hen heen. Wind verplaatst lucht, maar stralingswarmte gaat er recht doorheen. Daarom houdt een goede stralingsverwarmer je comfortabel op een winderige avond, waar de warmte van een convectieverwarmer gewoon zou wegdrijven.[^s1] Harde, aanhoudende wind onttrekt nog steeds warmte aan je huid, en daarom maakt het verschil hoe je de ruimte plant.
@@ -58,7 +65,7 @@ Middengolf is beperkt gevoelig voor wind, langegolf verwaait het makkelijkst.[^s
 ## Een terras plannen dat warm blijft in de wind
 
 - Begin met het in kaart brengen van de wind. De nabijheid van water en de overheersende windrichting staan op de planningschecklist van Bromic.[^s1]
-- Een scherm, muur of beplanting aan de windzijde laat je verwarmers veel meer voor je doen. Houd ten minste 30% van de omtrek open, zodat de ruimte een buitenruimte blijft.[^s1]
+- Een scherm, muur of beplanting aan de windzijde laat je verwarmers veel meer voor je doen.[^s1] Bij gas blijven de wanden zo open als de handleiding voorschrijft;[^s3] elektrische verwarmers verbranden niets en kennen geen openheidsregel.
 - Reken op een onbeschutte plek op wat meer warmte. Het verwarmde oppervlak verschilt met omgeving en installatie; locaties aan de kust en onbeschutte plekken hebben vaak meer verwarmers of meer vermogen nodig dan een beschutte binnenplaats.[^s2]
 - Laat de bediening meebewegen met de avond. Met een Dimmer- of Eclipse-regelaar zet je het vermogen hoger als de wind aantrekt. Elke installatie heeft bediening nodig – een Affinity On/Off-, Dimmer- of Eclipse-regelaar, of een wandschakelaar; app-functies vereisen compatibele Affinity-bediening, die apart wordt verkocht.[^s2]
 

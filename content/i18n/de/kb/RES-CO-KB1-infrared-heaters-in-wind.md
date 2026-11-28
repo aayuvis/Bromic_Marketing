@@ -33,6 +33,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Coverage varies by model, mounting height, environment and installation; Tungsten Freestanding Gas described as wind resistant; controls"
     verified: true
+  - id: s3
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 lang: de
 translation_of: RES-CO-KB1
 translation_status: machine-draft
@@ -58,7 +65,7 @@ Mittelwelle ist nur begrenzt windempfindlich, Langwelle wird am leichtesten verw
 ## Eine Terrasse, die auch bei Wind warm bleibt
 
 - Beginnen Sie damit, den Wind zu kartieren. Die Nähe zum Wasser und die vorherrschende Windrichtung gehören zu Bromics Planungscheckliste.[^s1]
-- Ein Paravent, eine Wand oder eine Bepflanzung auf der Windseite lässt Ihre Heizstrahler deutlich mehr für Sie leisten. Lassen Sie mindestens 30 % des Umfangs offen, damit der Bereich ein Außenbereich bleibt.[^s1]
+- Ein Paravent, eine Wand oder eine Bepflanzung auf der Windseite lässt Ihre Heizstrahler deutlich mehr für Sie leisten.[^s1] Bei Gas bleiben die Wände so offen, wie die Anleitung es vorgibt;[^s3] Elektro-Heizstrahler verbrennen nichts und kennen keine Offenheitsregel.
 - Planen Sie an exponierten Stellen etwas mehr Wärme ein. Die beheizte Fläche hängt von Umgebung und Installation ab; an der Küste und an exponierten Standorten braucht es oft mehr Heizstrahler oder mehr Leistung als in einem geschützten Innenhof.[^s2]
 - Lassen Sie die Steuerung auf den Abend reagieren. Mit einem Dimmer oder dem Eclipse Steuergerät erhöhen Sie die Leistung, wenn der Wind auffrischt. Jede Installation braucht ihre Steuerung – Affinity On/Off, Dimmer oder Eclipse Steuergerät oder einen Wandschalter; App-Funktionen erfordern kompatible Affinity-Steuerungen, die separat erhältlich sind.[^s2]
 

@@ -11,7 +11,7 @@ summary: "Yes, with the right heater and clearances. What makes a covered space 
 primary_keyword: patio heater under covered patio
 secondary_keywords: [ceiling mounted patio heater, covered patio heater]
 ai_prompt: "Can I put a patio heater under a covered patio?"
-meta_description: "A patio heater under a covered patio works beautifully with ceiling-mounted electric heat. Keep 30% of the perimeter open and follow the manual."
+meta_description: "A patio heater under a covered patio works beautifully with ceiling-mounted electric heat. Follow the manual; gas also needs open walls."
 cta: {label: "Book a design consult", asset: A07}
 hero: l-010-071
 owner_review: Marketing
@@ -25,7 +25,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, Steps 01, 06 and 07"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Outdoor = at least 30% of perimeter open; heat cloud under a partial cover; 72 in./96 in. minimums; ceiling clearance varies with output; recess kits, suspension poles, heat deflectors, ceiling poles; codes"
+    supports: "heat cloud under a partial cover; 72 in./96 in. minimums; ceiling clearance varies with output; recess kits, suspension poles, heat deflectors, ceiling poles; codes"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -41,9 +41,16 @@ sources:
     url: https://www.worksafebc.com/en/resources/health-safety/risk-advisory/carbon-monoxide-exposure-from-heaters-in-outdoor-dining-spaces
     supports: "Most manufacturers say gas or propane heaters should never be used in an enclosed area; enclosure reduces ventilation; electric is the safest choice for enclosed spaces"
     verified: true
+  - id: s4
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
-You can, and a covered patio is one of the loveliest places to add warmth, provided the space still counts as outdoor – at least 30% of its perimeter permanently open – and the heater keeps the clearances its installation manual sets.[^s1] Built-in electric heaters, mounted on the ceiling or recessed into it, are the usual choice. A partial cover even helps, holding a "heat cloud" over the seating that adds a convective boost.[^s1]
+You can, and a covered patio is one of the loveliest places to add warmth, provided the heater keeps the clearances its installation manual sets.[^s1] Built-in electric heaters, mounted on the ceiling or recessed into it, are the usual choice. A partial cover even helps, holding a "heat cloud" over the seating that adds a convective boost.[^s1]
 
 ## Electric or gas under a roof?
 
@@ -56,7 +63,7 @@ You can, and a covered patio is one of the loveliest places to add warmth, provi
 
 ## Getting your covered patio ready
 
-- **Openness.** Keep at least 30% of the perimeter open. Close it in further with glass walls or drop-down screens and it may no longer count as outdoor.[^s1] Most manufacturers say gas heaters should never run in an enclosed area.[^s3]
+- **Openness.** Gas needs the open walls its manual sets: under a roof, no more than two walls, or at least 25% of the total wall area fully open plus 30% of the rest, and drop-down screens count against it when they are down.[^s4] Most manufacturers say gas heaters should never run in an enclosed area.[^s3] Electric burns nothing, so it carries no openness rule: close the patio in with glass walls or screens and electric heat still suits it, within the manual's clearances and the electrical code. [[VERIFY: indoor listing for each electric model – Product team]]
 - **Ceiling height and material.** Start with the minimum mounting heights, then the clearance from the ceiling, which varies with output.[^s1] A timber ceiling needs its clearance to combustibles. [[VERIFY: clearance table by model — Product team]]
 - **Controls.** Every heater needs one: an Affinity On/Off, Dimmer or Eclipse controller, or a wall switch. App zones and schedules need compatible Affinity Smart-Heat Controls, sold separately.[^s2]
 - **Code.** Electric work follows ANSI/NFPA 70 and gas work ANSI Z223.1/NFPA 54.[^s1] Confirm with your local building authority and a licensed electrician or gas fitter.

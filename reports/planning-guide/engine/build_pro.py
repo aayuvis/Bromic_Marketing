@@ -13,7 +13,7 @@ FOLIO = 'Outdoor Heating Planning Guide · Professional Edition'
 
 SEQ = [
     ('01', 'Where Do People Sit?', 'Heated zones over seating and bar rails, ft² per zone, drawn on the RCP.', 'users'),
-    ('02', 'How Open Is It?', 'Configuration and permanent open perimeter, in %.', 'house'),
+    ('02', 'How Open Is It?', 'Configuration, walls and openings: it decides gas or electric.', 'house'),
     ('03', 'What Can The Heat Hang From?', 'Mount per surface, finished heights AFF, recess details.', 'ruler'),
     ('04', 'How Cold Are The Evenings?', 'Cover and climate factors stated; mounting height by use.', 'thermometer-sun'),
     ('05', 'Which Heater, How Many, Which Controls?', 'Model and count per zone, controller and channels, wall switch, app or BMS.', 'flame'),
@@ -66,7 +66,8 @@ TILES = [
 
 SOURCES = [
     'Bromic Heating / Atomik Research, Outdoor Living Trends 2026 (US homeowner survey): fewer than one in four prioritize heating at planning.',
-    'Bromic Heating, Lookbook 2026; The Official Outdoor Heating Planning Guide, US v1.2 (2021): the 30% open rule, the heat cloud, warm-up times, certification.',
+    'Bromic Heating, Lookbook 2026; The Official Outdoor Heating Planning Guide, US v1.2 (2021): the heat cloud, warm-up times, certification.',
+    'Bromic Heating, Platinum Smart-Heat Gas installation manual (US and Canada), Appendix A, and Tungsten Smart-Heat Gas installation manual (US-Canada): gas heaters are not approved for indoor use; outdoor areas only, under a roof with no more than two walls, or with at least 25% of the total wall area fully open plus 30% of the rest.',
     'Bromic product pages, bromic.com, read 29 October 2026: coverage, ratings, mounting heights, published amps, certifications (Tungsten, Platinum, Platinum Marine, Eclipse, Eclipse Freestanding, Cobalt, Platinum Gas, Tungsten Gas, Tungsten Freestanding Gas).',
     'Bromic product pages: Affinity Smart-Heat On/Off, Dimmer and Eclipse controllers (6 kW a channel at 208–277 V; up to 10 gas heaters; one Eclipse a channel), manual wall switch, expansion board (Ethernet and 0–10 V; BMS mode disables the app).',
     'Bromic Tungsten Smart-Heat Electric Select and Coastal (Series II) installation manual: single post, pitched-ceiling and wall adaptors, tilt limits, clearances (cdn.shopify.com, Bromic-Tungsten-Electric-Select-Coastal-Manual.pdf).',
@@ -114,9 +115,9 @@ def build(ed='pro', inline=False, letter=False):
   {bul([('About 20 ft² A Seat', 'Measure the seating and bar rails, not the circulation.'), ('Fewer, Higher-Output', 'Fewer heaters placed where they work read as a calmer ceiling.'), ('Match The Finish', 'Black, white, stainless – and graphite in the Select collection.')])}{folio()}</section>''')
     # 4 Q2 outdoors
     pages.append(f'''<section class="pg g full">
-  {head('Question 02', 'Confirm The Space Is Outdoors', 'For heating design a space is outdoor when at least 30% of its horizontal perimeter is permanently open. A cover holds a gentle heat cloud; sizing always rests on radiant coverage.', '02')}
+  {head('Question 02', 'Confirm How Open The Space Is', 'Gas needs the open walls its manual sets: under a roof, no more than two walls, or at least 25% of the total wall area fully open plus 30% of the rest. Electric burns nothing and carries no openness rule, so it also suits sunrooms, garages, workshops and barns. A cover holds a gentle heat cloud; sizing rests on radiant coverage.', '02')}
   {svg('open3', '740 620', 'chart wide', 2) if letter else svg('open3', '1460 330', 'chart wide')}
-  <div class="trip">{ph('w-crown-towers-perth-bromic-tungsten-electric', 'Covered, open along one side – size for the exposure')}{ph('w-connecticut-privateresidence-tungstenelectri-3', 'Covered porch, open front – a strong heat cloud')}{ph('w-e-tungsten-1', 'Glazing that closes below 30% open: treat as enclosed and check with the AHJ')}</div>{folio()}</section>''')
+  <div class="trip">{ph('w-crown-towers-perth-bromic-tungsten-electric', 'Covered, open along one side – size for the exposure')}{ph('w-connecticut-privateresidence-tungstenelectri-3', 'Covered porch, open front – a strong heat cloud')}{ph('w-e-tungsten-1', 'Glazing that closes the space: electric only, and check with the AHJ')}</div>{folio()}</section>''')
     # 5 Q3 Series II mounts
     pages.append(f'''<section class="pg g full">
   {head('Question 03', 'Mount By Surface', 'What is overhead or behind the seats decides the mount. Real installs keep heaters near an edge – a wall, a beam, the open side – with the face toward the seats.', '03')}

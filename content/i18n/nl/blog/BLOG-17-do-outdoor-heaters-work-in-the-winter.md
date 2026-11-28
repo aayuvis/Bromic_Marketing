@@ -32,7 +32,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, pp.3–4 (Understanding the challenges; Step 01)"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Hot air rises and dissipates outdoors, forced air ineffective; outdoor heat cannot be thermostatically controlled; radiant heat warms objects not air, like the sun, and works in mild wind; outdoor = 30% or more of perimeter permanently open; partial cover traps a heat cloud; seasonal changes, proximity to water and wind direction are planning factors"
+    supports: "Hot air rises and dissipates outdoors, forced air ineffective; outdoor heat cannot be thermostatically controlled; radiant heat warms objects not air, like the sun, and works in mild wind; partial cover traps a heat cloud; seasonal changes, proximity to water and wind direction are planning factors"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -69,6 +69,13 @@ sources:
     url: https://www.bromic.com/product/platinum-smart-heat-electric-marine/
     supports: "Tungsten Electric 65–160 ft², Affinity On/Off or Dimmer and wall switch; Platinum Electric Marine 316 marine-grade stainless steel, IPX5; Affinity On/Off controller operating range -4°F to 86°F"
     verified: false
+  - id: s7
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 Ja – stralingsverwarmers voor buiten blijven de hele winter werken, omdat ze nooit proberen de koude lucht te verwarmen. Ze sturen infraroodwarmte rechtstreeks naar mensen, meubels en vloeren, net zoals de lage winterzon op een frisse dag nog steeds je gezicht verwarmt[^s1]. Koude lucht en wind halen die warmte sneller van je huid, dus een winterterras vraagt om de juiste verwarmer, gericht op de zitplekken, met beschutting tegen de wind en waar het kan een dak erboven.
@@ -96,7 +103,7 @@ Middengolf doet het het best. De elektrische verwarmers van Bromic gebruiken mid
 
 ## Vijf manieren om de hele winter van je terras te genieten
 
-**1. Zorg voor een dak erboven.** Een overstek, dak of gesloten pergola houdt een laag warme lucht vast, de warmtewolk, die de stralingswarmte eronder aanvult. Houd minstens 30% van de omtrek blijvend open, zodat het een buitenruimte blijft[^s1].
+**1. Zorg voor een dak erboven.** Een overstek, dak of gesloten pergola houdt een laag warme lucht vast, de warmtewolk, die de stralingswarmte eronder aanvult[^s1]. Bij gas blijven de wanden zo open als de handleiding voorschrijft[^s7]; elektrische verwarmers verbranden niets en kennen geen openheidsregel.
 
 **2. Beschut tegen de wind.** Glazen schermen, uitrolbare zijschermen, muren en beplanting aan de windkant helpen allemaal, en de windrichting is een van de eerste dingen waar het planningshandboek van Bromic naar vraagt[^s1]. Meer over wind lees je in [werken infraroodverwarmers buiten](https://www.bromic.com/blog/do-infrared-heaters-work-outdoors/).
 

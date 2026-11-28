@@ -45,7 +45,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, Steps 01 and 06"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "An outdoor area is at least 30% permanently open; US electric heaters follow ANSI/NFPA 70, gas ANSI Z223.1/NFPA 54; wall mounts at least 72 in, ceiling at least 96 in; check with local building authorities"
+    supports: "US electric heaters follow ANSI/NFPA 70, gas ANSI Z223.1/NFPA 54; wall mounts at least 72 in, ceiling at least 96 in; check with local building authorities"
     verified: true
   - id: s4
     publisher: Bromic Heating
@@ -75,6 +75,13 @@ sources:
     url: https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70
     supports: "Primary code sources for electrical installation and propane cylinder storage"
     verified: false
+  - id: s8
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 Ein Terrassenheizstrahler mit Erdgas oder Flüssiggas sollte niemals in einer Garage betrieben werden. Jede Flamme erzeugt Kohlenmonoxid, und eine Garage hält es fest; deshalb rät die US-Gesundheitsbehörde CDC grundsätzlich davon ab, Geräte mit Propan oder Erdgas in einer Garage zu betreiben.[^s1] Ein offenes Tor ändert daran nichts. Elektrische Infrarotwärme verbrennt nichts und kann deshalb eine Möglichkeit sein, aber nur, wenn die Anleitung den Raum zulässt und der Heizstrahler hoch montiert und von einem Elektrofachbetrieb angeschlossen wird.[^s2]
@@ -85,7 +92,7 @@ Ein Terrassenheizstrahler mit Erdgas oder Flüssiggas sollte niemals in einer Ga
 
 Heizstrahler mit Erdgas oder Flüssiggas verbrennen Brennstoff und setzen Kohlenmonoxid frei, ein Gas, das man weder sehen noch riechen kann, und im geschlossenen Raum einer Garage reichert es sich schnell an. Die Empfehlung der CDC ist eindeutig: keine Geräte, die Propan, Erdgas oder Benzin verbrennen, in einem Haus, Keller oder einer Garage oder in der Nähe eines Fensters betreiben.[^s1]
 
-**Und mit offenem Garagentor?** Nicht mit einem Gas-Heizstrahler. Ein offenes Tor war nie als Lüftung gedacht, und ein Windstoß kann Abgase zurück in die Garage und weiter ins Haus tragen. Bromic empfiehlt Gas-Heizstrahler in keinem geschlossenen oder teilweise geschlossenen Raum.[^s2] Zur Einordnung: Unser Planungsleitfaden betrachtet eine Fläche nur dann als „im Freien“, wenn mindestens 30 % ihres Umfangs dauerhaft offen sind, und eine Garage mit einem Tor bleibt weit darunter.[^s3]
+**Und mit offenem Garagentor?** Nicht mit einem Gas-Heizstrahler. Ein offenes Tor war nie als Lüftung gedacht, und ein Windstoß kann Abgase zurück in die Garage und weiter ins Haus tragen. Bromic empfiehlt Gas-Heizstrahler in keinem geschlossenen oder teilweise geschlossenen Raum.[^s2] Zur Einordnung: Unsere Gasanleitungen erlauben Gas nur im Freien, unter einem Dach mit höchstens zwei Wänden oder mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests, und eine Garage mit einem Tor bleibt weit darunter.[^s8]
 
 ## Elektro und Gas in der Garage im Vergleich
 

@@ -46,7 +46,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Outdoor = at least 30% of perimeter open; partial cover creates a heat cloud; radiant heat warms people not air; wavelength warm-up times"
+    supports: "partial cover creates a heat cloud; radiant heat warms people not air; wavelength warm-up times"
     verified: true
   - id: s5
     publisher: Bromic Heating
@@ -55,6 +55,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Product coverage, controls, app features"
     verified: true
+  - id: s6
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 lang: nl
 translation_of: RES-AW-01
 translation_status: machine-draft
@@ -75,7 +82,7 @@ Elke laag speelt zijn eigen rol, en de tabel zet ze op een rij naar wat elke laa
 
 | Laag | Wat het doet | Werkt het bij wind? | Opmerkingen |
 |---|---|---|---|
-| Windscherm (scherm, muur, beplanting) | Voorkomt dat bewegende lucht warmte van je huid haalt | Ja – daar is het voor | Houd de ruimte een buitenruimte: minstens 30% van de omtrek blijvend open[^s4] |
+| Windscherm (scherm, muur, beplanting) | Voorkomt dat bewegende lucht warmte van je huid haalt | Ja – daar is het voor | Bij gas de open wanden uit de handleiding aanhouden[^s6]; elektrisch kent geen openheidsregel |
 | Overkapping (pergola, dak, lamellen) | Houdt een "warmtewolk" boven de zitplek vast en geeft een extra zetje via convectie[^s4] | Gedeeltelijk | Biedt ook een montagevlak voor ingebouwde verwarmers |
 | Stralingsverwarmer, middengolf (Bromic Electric) | Verwarmt mensen en voorwerpen direct | Ja, bij weinig tot matige wind[^s4] | Middengolf verwarmt in ongeveer 30 seconden[^s4] |
 | Vuurschaal of buitenhaard | Sfeer en een plaatselijk warm punt | Slecht | Verwarmt wie ernaar kijkt; de rook gaat mee met de wind |
@@ -140,7 +147,7 @@ Stralingsverwarmers wel, bij weinig tot matige wind, omdat ze mensen en oppervla
 Voor wie ernaar kijkt, een tijdje. Een vuurschaal brengt sfeer, en stralingsverwarmers gericht op de zitplekken houden iedereen de hele avond warm.
 
 ### Heeft een overdekt terras minder verwarmers nodig?
-Het helpt vaak, omdat een gedeeltelijke overkapping een warmtewolk boven de ruimte vasthoudt. De ruimte moet wel voor minstens 30% open blijven om als buitenruimte te gelden.[^s4]
+Het helpt vaak, omdat een gedeeltelijke overkapping een warmtewolk boven de ruimte vasthoudt.[^s4] Bij gas moeten de wanden zo open blijven als de handleiding voorschrijft;[^s6] elektrische verwarmers verbranden niets en kunnen zelfs een gesloten serre verwarmen, binnen de afstanden uit de handleiding en volgens NEN 1010. [[VERIFY: binnentoepassing van elk elektrisch model – productteam]]
 
 ### Wat plan ik eerst, het terras of de warmte?
 Plan ze samen. Bekabeling, gasleidingen en inbouwruimtes zijn het makkelijkst te plaatsen zolang de constructie nog open is.

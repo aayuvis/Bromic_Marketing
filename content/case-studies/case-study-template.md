@@ -43,7 +43,7 @@ images do not display, and few carry a number a reader can use.
 glare, noise, a ceiling too low for the obvious heater). Two short paragraphs.
 
 **2. The brief.** What the owner, architect or operator asked for, in their words where permitted. The constraints: mounting
-points, ceiling height, open perimeter (30% or more means outdoor), coastal exposure, power available, local code.
+points, ceiling height, how open it is (it decides gas or electric), coastal exposure, power available, local code.
 
 **3. The solution.** Which heaters, where, why. The controls and zones, and what each zone serves. The heat plan, as an image with
 alt text and a caption. Installation notes a builder or electrician would want (circuits, recess kit, clearances). Every heater

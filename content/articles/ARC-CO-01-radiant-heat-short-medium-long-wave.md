@@ -11,7 +11,7 @@ summary: "Why medium wave infrared, the band Bromic chose for its electric heate
 primary_keyword: radiant heater outdoor design
 secondary_keywords: [short wave infrared heater, infrared heater wavelength]
 ai_prompt: "What is the difference between short wave and long wave infrared heaters?"
-meta_description: "Radiant heater outdoor design: short, medium and long wave infrared compared on coverage, reach, glow, warm-up, mounting height and the 30% rule."
+meta_description: "Radiant heater outdoor design: short, medium and long wave infrared compared on coverage, reach, glow, warm-up, mounting height and enclosure."
 cta: {label: "Download the Planning Guide (pro edition)", asset: A02}
 hero: l-010-071
 images: [l-013-111, l-004-012]
@@ -33,7 +33,7 @@ sources:
     title: "Outdoor Heating Planning Guide v1.2, pp.3–4, Step 06"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Radiant heat warms objects not air and resists mild wind; outdoor cannot be thermostatically controlled; outdoor = ≥30% perimeter permanently open; heat cloud; wall ≥72 in, ceiling ≥96 in, varies with output"
+    supports: "Radiant heat warms objects not air and resists mild wind; outdoor cannot be thermostatically controlled; heat cloud; wall ≥72 in, ceiling ≥96 in, varies with output"
     verified: true
   - id: s3
     publisher: Bromic Heating
@@ -56,6 +56,13 @@ sources:
     url: https://lawfilesext.leg.wa.gov/law/WAC/WAC%20%2051%20%20TITLE/WAC%20%2051%20-%2011C%20CHAPTER/WAC%20%2051%20-%2011C-40392.htm
     supports: "Heat provided outside a building must be radiant and controlled by an occupancy sensor or timer switch"
     verified: true
+  - id: s6
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 Picture the far end of the table an hour after sunset. Medium wave infrared, the band Bromic chose for Platinum, Eclipse and Tungsten Smart-Heat® Electric, is engineered for that seat: its warmth covers more of the space, lifts the temperature further and travels further from the heater, with a soft light that leaves the view and the faces around the table as they are [[VERIFY: medium wave test data for heat coverage — Product team]] [[VERIFY: medium wave test data for temperature rise — Product team]] [[VERIFY: medium wave test data for distance heat travels — Product team]] [[VERIFY: medium wave test data for no intrusive visual glow — Product team]]. It reaches full warmth in about 30 seconds[^s1]. Short wave is instant[^s1], but its intense glow and glare can dominate a space [[VERIFY: short wave visible glow and glare — Product team]]. Long wave takes around five minutes to warm and loses much of its effect to a breeze[^s1]. Specify medium wave for the spaces people gather in, and place it where they sit rather than spreading it evenly across the floor area.
@@ -88,7 +95,7 @@ As a working rule, the more exposed the space, the more it pays to choose a heat
 
 ## How The Enclosure Shapes Your Specification
 
-Bromic treats a space as outdoor when at least 30% of its horizontal perimeter is permanently open[^s2]. Below that threshold it starts to behave like a room, and indoor ventilation and appliance rules may apply, so confirm with the authority having jurisdiction.
+How enclosed a space can be depends on the fuel. Gas heaters are for outdoor areas only, as their manual defines them: under a roof with no more than two walls, or, with more walls, at least 25% of the total wall area fully open plus 30% of the rest[^s6]. Electric heaters burn nothing, so no openness rule applies: they suit semi-enclosed and enclosed spaces where directional radiant heat is preferred and forced air cannot reach or does not pay its way, such as sunrooms, garages, outdoor workshops and barns. Each still follows the manual's clearances, mounting heights and water rating and the electrical code, and for a barn, check the electrical code for agricultural buildings. [[VERIFY: indoor listing for each electric model – Product team]] [[VERIFY: suitability of each model in livestock and agricultural buildings, dust and moisture – Product team]] Confirm the enclosure with the authority having jurisdiction.
 
 Within the outdoor range, the cover makes a real difference. A roof or deep overhang traps a layer of warm air, the "heat cloud", which adds a convective boost on top of the radiant output[^s2]. The same heater does more under a soffit than it does on an open deck, so it pays to design for the actual condition – a covered terrace with one open side behaves quite differently from a pergola with open louvres.
 
@@ -97,7 +104,8 @@ Within the outdoor range, the cover makes a real difference. A roof or deep over
 | Fully open, no cover | Radiant only; specify medium wave and tighter spacing |
 | Partial cover (soffit, cantilever, closed pergola) | Heat cloud adds convective gain; mount to the soffit |
 | Open louvres or slatted roof | Little heat cloud; treat as open for sizing |
-| Under 30% of perimeter open | Not "outdoor" for Bromic's purposes; check local code |
+| Gas, more enclosed than its manual allows | Gas is out; specify electric[^s6] |
+| Electric, semi-enclosed or enclosed | No openness rule; follow the manual's clearances and the electrical code, and confirm with the authority having jurisdiction |
 
 ## How Mounting Height Changes The Warmth You Feel
 
@@ -127,7 +135,7 @@ Every Bromic heater is specified with its Affinity Smart-Heat® Controls from th
 ## Key Takeaways
 
 - Medium wave, Bromic's choice for its electric heaters, leads on coverage, temperature rise and the distance its heat travels, with no intrusive glow [[VERIFY: medium wave test data for heat coverage — Product team]] [[VERIFY: medium wave test data for temperature rise — Product team]] [[VERIFY: medium wave test data for distance heat travels — Product team]] [[VERIFY: medium wave test data for no intrusive visual glow — Product team]]. It warms in about 30 seconds; long wave takes ~5 min and is the most wind-sensitive[^s1].
-- A space counts as outdoor when 30% or more of the perimeter is permanently open, and a cover adds a heat cloud[^s2].
+- Gas needs the open walls its manual sets[^s6]; electric carries no openness rule and suits sunrooms, garages, workshops and barns. A cover adds a heat cloud[^s2].
 - Intensity drops with distance, so respect the 72 in wall and 96 in ceiling minimums and confirm them per model[^s2].
 - Size from the Lookbook coverage, then adjust for exposure, height and cover[^s3].
 - Specify Affinity Smart-Heat® Controls with every heater.

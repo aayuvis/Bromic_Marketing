@@ -26,7 +26,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, Steps 01, 06 and 07"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Wall mounts at least 72 in. above floor, ceiling mounts at least 96 in., ceiling clearance varies with output; ANSI/NFPA 70 and ANSI Z223.1/NFPA 54; recess kits, suspension poles, heat deflectors, ceiling poles; 30% open rule; directional heat"
+    supports: "Wall mounts at least 72 in. above floor, ceiling mounts at least 96 in., ceiling clearance varies with output; ANSI/NFPA 70 and ANSI Z223.1/NFPA 54; recess kits, suspension poles, heat deflectors, ceiling poles; directional heat"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -41,6 +41,13 @@ sources:
     year: 2025
     url: https://www.nfpa.org/education-and-research/home-fire-safety/heating
     supports: "Keep anything that can burn at least 3 feet from heating equipment (general home heating guidance)"
+    verified: false
+  - id: s4
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
 ---
 
@@ -101,7 +108,7 @@ There are several elegant ways to design within it:
 
 ## How A Covered Patio Helps
 
-A partial cover works in your favor, holding a "heat cloud" over the seating that adds a gentle convective boost.[^s1] The space still has to count as outdoor, with at least 30% of its perimeter permanently open, and the heater must clear the ceiling by the distance its manual sets.[^s1] Our answer to [can I put a patio heater under a covered patio](item:RES-PP-KB1) explains more.
+A partial cover works in your favor, holding a "heat cloud" over the seating that adds a gentle convective boost.[^s1] Every heater must clear the ceiling by the distance its manual sets.[^s1] A gas heater also needs the open walls its manual sets: under a roof, no more than two walls, or at least 25% of the total wall area fully open plus 30% of the rest.[^s4] Electric burns nothing, so it carries no openness rule. Our answer to [can I put a patio heater under a covered patio](item:RES-PP-KB1) explains more.
 
 ## Before The First Hole Is Drilled
 

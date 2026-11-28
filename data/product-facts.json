@@ -373,6 +373,16 @@
      "manual wall switch"
     ],
     "app": "Bromic Smart-Heat app: zones, schedules, timers",
+    "app_details": {
+     "source": "bromic.com blog, How to Use the New Bromic Heating App (published 16 Sep 2024, updated 23 Jan 2026), read 28 Nov 2026",
+     "url": "https://www.bromic.com/blog/how-to-use-the-new-bromic-heating-app/",
+     "works_with": "Affinity controllers only; not Bromic's legacy remote controllers",
+     "platforms": "iOS (App Store) and Android (Google Play), phone or tablet",
+     "setup": "After a licensed electrician installs the heaters and controller: download the app, turn on Bluetooth, create an account with an email, name the site, pick the controller (serial number on the control box; within 30 ft over Bluetooth), set up each channel, then connect over Wi-Fi or Ethernet for remote and more stable control",
+     "controls": "On/off for each heater; dimmable heaters 0–100% slider; a timer per heater; zones (group heaters: on together, same level, a set time, or switch off at a set time); scenes: routines on a 7-day schedule that set on and off times (owner, 28 Nov 2026), e.g. on to warm the patio before Sunday brunch, off at the end of service",
+     "users": "Admin or User roles; invite by email from Settings > Manage Users (needs a Wi-Fi-connected controller); suits guests and vacation rentals",
+     "not_stated": "Timer durations, limits on zones, scenes or users, offline behaviour; voice assistants are not mentioned on this page (see integrations)"
+    },
     "integrations": [
      "Amazon Alexa",
      "Google Assistant",
@@ -685,8 +695,21 @@
  ],
  "principles": [
   {
-   "id": "outdoor-definition",
-   "fact": "An area counts as outdoor when at least 30% of its perimeter is permanently open. A partial cover traps a 'heat cloud' that adds a convective boost.",
+   "id": "outdoor-definition-gas",
+   "fact": "Gas heaters are not approved for indoor use. They go only in outdoor areas as the gas installation manual defines them: for example, an overhead cover with no more than two walls; with a roof and more than two walls, at least 25% of the total wall area fully open, plus 30% of the rest. Screens, blinds and closed louvres count against the opening when they are down. The rule exists for combustion and ventilation.",
+   "source": "Platinum Gas installation manual, Appendix A (definition of outdoors; 'This appliance is NOT approved for indoor use'); Tungsten Smart-Heat Gas 300/500 installation manual v1.5 USA-Canada, p.18 (ventilation); bromic.com FAQ 'What Are The Clearances To Heat My Covered Patio?' ('Semi-enclosed patios using gas heaters should be at least 25% open'). Replaces the Planning Guide v1.2 (2021) Step 01 '30% of the perimeter' rule (owner, 28 Nov 2026).",
+   "verified": false
+  },
+  {
+   "id": "electric-enclosed-spaces",
+   "fact": "Electric radiant heaters burn nothing, so no openness or ventilation rule applies. They can heat open, semi-enclosed and enclosed spaces wherever directional radiant heat is preferred and forced air cannot reach or is not practical or economical: sunrooms, garages, outdoor workshops, barns. Each installation still follows the heater's manual (clearances, mounting heights, water rating), NFPA 70 or the local electrical code, and a licensed electrician.",
+   "source": "Owner, 28 Nov 2026; bromic.com garage blog ('Is It Safe To Use A Patio Heater In A Garage?'); Pangbourne case study (barn-conversion entertaining space, twelve Platinum 3400 W)",
+   "verified": false,
+   "verify": "[[VERIFY: indoor listing for each electric model – Product team]] [[VERIFY: suitability of each model in livestock and agricultural buildings, dust and moisture – Product team]]"
+  },
+  {
+   "id": "heat-cloud",
+   "fact": "A partial cover traps a 'heat cloud' that adds a convective boost to the radiant heat below.",
    "source": "Planning Guide v1.2 (2021) Step 01",
    "verified": false
   },

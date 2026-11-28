@@ -79,7 +79,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, Steps 01 and 06"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Outdoor = at least 30% of perimeter permanently open; US gas heaters follow ANSI Z223.1/NFPA 54; check with local building authorities"
+    supports: "US gas heaters follow ANSI Z223.1/NFPA 54; check with local building authorities"
     verified: true
   - id: s9
     publisher: National Fire Protection Association
@@ -87,6 +87,13 @@ sources:
     year: 2026
     url: https://www.nfpa.org/codes-and-standards/nfpa-58-standard-development/58
     supports: "Primary code source for propane cylinders and installations"
+    verified: false
+  - id: s10
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
 ---
 A full 20 lb propane cylinder keeps a 38,000 BTU patio heater running for about 11 hours at full output, enough for several long evenings outdoors. The sum behind it is simple: a 20 lb cylinder holds about 4.7 gallons,[^s3] each gallon carries about 91,500 BTU,[^s1] and the heater uses its rated BTU every hour. A cylinder that is only partly full, a larger heater or a higher setting will shorten the run.
@@ -131,7 +138,7 @@ Propane brings warmth to places a gas line or heavy-duty circuit cannot reach. A
 
 ## Giving A Propane Heater The Fresh Air It Needs
 
-Propane burns and makes carbon monoxide, so it belongs in the open air. Our Planning Guide treats an area as outdoor when at least 30% of its perimeter is permanently open.[^s8] The "75% open walls" figure from our earlier buying guide is withdrawn.[^s7] Your heater's manual and local code set the rule. [[VERIFY: ventilation requirement in each propane heater's manual — Product team]]
+Propane burns and makes carbon monoxide, so it belongs in the open air. Our gas manuals allow it only in outdoor areas: under a roof with no more than two walls, or with at least 25% of the total wall area fully open plus 30% of the rest.[^s10] The "75% open walls" figure from our earlier buying guide is withdrawn.[^s7] Your heater's manual and local code set the rule. [[VERIFY: ventilation requirement in each propane heater's manual — Product team]]
 
 Gas installations follow ANSI Z223.1/NFPA 54, and cylinders and storage follow NFPA 58.[^s8][^s9] Confirm your installation with your local building authority and a licensed gas fitter.
 

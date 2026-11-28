@@ -39,7 +39,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Radiant heat warms people not air; 30% open perimeter definition; heat cloud under partial cover; wavelength warm-up times"
+    supports: "Radiant heat warms people not air; heat cloud under partial cover; wavelength warm-up times"
     verified: true
   - id: s4
     publisher: Bromic Heating
@@ -48,6 +48,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Product coverage, Eclipse output steps, Affinity Smart-Heat Controls and app features"
     verified: true
+  - id: s5
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 lang: de
 translation_of: COM-AW-01
 translation_status: machine-draft
@@ -80,7 +87,7 @@ Im Service zählt die Aufheizzeit. Ein Heizstrahler, der warm ist, sobald ein Ti
 
 ## Den Raum für die Wärme gestalten
 
-Die meisten Terrassen lassen sich wunderbar beheizen, wenn die Planung stimmt. Bromic behandelt eine Fläche als Außenbereich, wenn mindestens 30 % ihres Umfangs dauerhaft offen sind. Eine Teilüberdachung – eine Markise, Pergola oder Untersicht – hält eine „Wärmewolke“, die zur Strahlungswärme einen konvektiven Zusatz liefert.[^s3]
+Die meisten Terrassen lassen sich wunderbar beheizen, wenn die Planung stimmt. Gas-Heizstrahler brauchen die offenen Wände aus ihrer Anleitung: unter einem Dach höchstens zwei Wände oder mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests.[^s5] Elektro-Heizstrahler verbrennen nichts und kennen keine Offenheitsregel, deshalb passen sie auch auf eine verglaste oder geschlossene Terrasse, mit den Abständen aus der Anleitung und nach VDE 0100. [[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]] Eine Teilüberdachung – eine Markise, Pergola oder Untersicht – hält eine „Wärmewolke“, die zur Strahlungswärme einen konvektiven Zusatz liefert.[^s3]
 
 - **Überdachte Terrassen und Markisen:** Montieren Sie Elektro-Heizstrahler an Wand oder Untersicht, außerhalb der Wege Ihres Servicepersonals.
 - **Offene Innenhöfe und Gehwegflächen:** Freistehende Heizstrahler wandern mit der Bestuhlung; rechnen Sie einen auf vier Plätze.

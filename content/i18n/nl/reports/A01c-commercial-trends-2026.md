@@ -116,7 +116,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Radiant heat warms people not air; 30% open perimeter; heat cloud under partial cover; short wave about 90% radiant and instant, long wave about 40% and most wind-sensitive; heat cannot be thermostatically controlled outdoors"
+    supports: "Radiant heat warms people not air; heat cloud under partial cover; short wave about 90% radiant and instant, long wave about 40% and most wind-sensitive; heat cannot be thermostatically controlled outdoors"
     verified: true
   - id: s15
     publisher: Bromic Heating
@@ -125,6 +125,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Platinum Smart-Heat Electric 2300/3400/4500W, 65–143 ft²; Eclipse about 121 ft², 33/66/100% output; Tungsten Freestanding Gas 38,000 BTU, about 215 ft²; Affinity Smart-Heat Controls, app zones, schedules and timers"
     verified: true
+  - id: s16
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 lang: nl
 translation_of: A01c
 translation_status: machine-draft
@@ -153,7 +160,7 @@ Tien ontwikkelingen veranderen het terras dit jaar, en elk ervan biedt de kans o
 - **07 Elektrificatie bereikt het terras.** Nieuwbouw in New York: geen brandstof met 25 kg CO2 of meer per miljoen Btu.[^s10]
 - **08 Gasten komen voor de gelegenheid.** 84% van de Amerikaanse gasten ziet uit eten gaan als kans om samen te zijn.[^s2]
 - **09 Hotels laten buitenruimte renderen.** GOPPAR in de VS nog ongeveer 90% van 2019.[^s12]
-- **10 Warmte verdwijnt in de architectuur.** 30% open omtrek definieert een buitenruimte.[^s14]
+- **10 Warmte verdwijnt in de architectuur.** Gas heeft de open wanden uit zijn handleiding nodig; elektrisch verbrandt niets en kent geen openheidsregel.[^s16]
 
 ## 01 · Het terras is een omzetpost geworden
 
@@ -335,7 +342,7 @@ De plekken die gasten zich na een verblijf herinneren, liggen vaak buiten de geb
 
 De meest bewonderde terrassen houden hun warmte uit het zicht, zodat een gast alleen de avond opmerkt.
 
-> Bromic noemt een ruimte een buitenruimte als ten minste **30%** van de omtrek permanent open is; de elektrische verwarmers van Bromic werken met **middengolf** en zijn in ongeveer 30 seconden warm, terwijl langegolfwarmte het gevoeligst is voor wind.[^s14] De warmte van middengolf reikt verder over het terras, zonder storende gloed. [[VERIFY: testgegevens middengolf voor reikwijdte van de warmte — productteam]] [[VERIFY: testgegevens middengolf voor geen storende gloed — productteam]]
+> De elektrische verwarmers van Bromic werken met **middengolf** en zijn in ongeveer 30 seconden warm, terwijl langegolfwarmte het gevoeligst is voor wind.[^s14] De warmte van middengolf reikt verder over het terras, zonder storende gloed. [[VERIFY: testgegevens middengolf voor reikwijdte van de warmte — productteam]] [[VERIFY: testgegevens middengolf voor geen storende gloed — productteam]]
 > *Bron: Bromic Heating, Planning Guide US v1.2, 2021.*
 
 **Wat het betekent voor uw zaak**

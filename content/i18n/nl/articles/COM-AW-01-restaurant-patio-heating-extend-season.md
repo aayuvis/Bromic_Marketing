@@ -43,7 +43,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Radiant heat warms people not air; 30% open perimeter definition; heat cloud under partial cover; wavelength warm-up times"
+    supports: "Radiant heat warms people not air; heat cloud under partial cover; wavelength warm-up times"
     verified: true
   - id: s4
     publisher: Bromic Heating
@@ -52,6 +52,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Product coverage, Eclipse output steps, Affinity Smart-Heat Controls and app features"
     verified: true
+  - id: s5
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 Restaurants houden hun terras in de winter open door de gast direct te verwarmen. Stralingsverwarmers (infrarood) brengen hun warmte op mensen en tafels en blijven dus werken bij een licht briesje; voeg een gedeeltelijke overkapping en wat windafscherming toe, en een terras dat vroeger in oktober sloot, kan op de meeste koele avonden gasten ontvangen.[^s3] Het is een omzetbeslissing, want elke verwarmde stoel is een tafel die u kunt vullen op een avond dat hij anders leeg zou blijven.
@@ -80,7 +87,7 @@ Tijdens de service telt de opwarmtijd. Een verwarmer die warm is zodra een tafel
 
 ## De ruimte vormgeven voor warmte
 
-De meeste terrassen zijn prachtig te verwarmen als het ontwerp klopt. Bromic beschouwt een ruimte als buitenruimte als minstens 30% van de omtrek permanent open is. Een gedeeltelijke overkapping – een luifel, pergola of overstek – houdt een "warmtewolk" vast die bovenop de stralingswarmte een convectieve bijdrage levert.[^s3]
+De meeste terrassen zijn prachtig te verwarmen als het ontwerp klopt. Gasverwarmers hebben de open wanden uit hun handleiding nodig: onder een dak hoogstens twee wanden, of minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest.[^s5] Elektrische verwarmers verbranden niets en kennen geen openheidsregel, dus ze passen ook op een beglaasd of omsloten terras, binnen de afstanden uit de handleiding en volgens NEN 1010. [[VERIFY: binnentoepassing van elk elektrisch model – productteam]] Een gedeeltelijke overkapping – een luifel, pergola of overstek – houdt een "warmtewolk" vast die bovenop de stralingswarmte een convectieve bijdrage levert.[^s3]
 
 - **Overdekte terrassen en luifels:** monteer elektrische verwarmers aan de wand of in de overstek, uit de looproute van uw bediening.
 - **Open binnenplaatsen en stoepterrassen:** vrijstaande verwarmers verhuizen mee met de opstelling; reken op één per vier stoelen.

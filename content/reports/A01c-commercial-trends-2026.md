@@ -117,7 +117,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Radiant heat warms people not air; 30% open perimeter; heat cloud under partial cover; short wave about 90% radiant and instant, long wave about 40% and most wind-sensitive; heat cannot be thermostatically controlled outdoors"
+    supports: "Radiant heat warms people not air; heat cloud under partial cover; short wave about 90% radiant and instant, long wave about 40% and most wind-sensitive; heat cannot be thermostatically controlled outdoors"
     verified: true
   - id: s15
     publisher: Bromic Heating
@@ -126,6 +126,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Platinum Smart-Heat Electric 2300/3400/4500W, 65–143 ft²; Eclipse about 121 ft², 33/66/100% output; Tungsten Freestanding Gas 38,000 BTU, about 215 ft²; Affinity Smart-Heat Controls, app zones, schedules and timers"
     verified: true
+  - id: s16
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 The outside table has become one of the most valued seats in the house. Guests ask for it, linger at it and come back for it,
@@ -148,7 +155,7 @@ Ten shifts are reshaping the terrace this year, and each one opens a chance to f
 - **07 Electrification reaches the terrace.** New NYC buildings: no fuel at or above 25 kg CO2 per million Btu.[^s10]
 - **08 Guests come for the occasion.** 84% say a meal out is a chance to socialize.[^s2]
 - **09 Hotels make outdoor space earn.** GOPPAR still about 90% of 2019.[^s12]
-- **10 Heat disappears into the architecture.** 30% open perimeter defines an outdoor space.[^s14]
+- **10 Heat disappears into the architecture.** Gas needs the open walls its manual sets; electric burns nothing and carries no openness rule.[^s16]
 
 ## 01 · The Patio Has Become A Revenue Line
 
@@ -330,7 +337,7 @@ The places guests remember from a stay are often outside the room they booked, o
 
 The most admired terraces keep their warmth out of sight, so all a guest notices is the evening.
 
-> Bromic defines a space as outdoor when at least **30%** of its perimeter is permanently open; Bromic's electric heaters are **medium wave**, warm in about 30 seconds, while long wave is the most wind-sensitive.[^s14] Medium wave's warmth reaches further across the terrace, with no intrusive glow. [[VERIFY: medium wave test data for distance heat travels — Product team]] [[VERIFY: medium wave test data for no intrusive visual glow — Product team]]
+> Bromic's electric heaters are **medium wave**, warm in about 30 seconds, while long wave is the most wind-sensitive.[^s14] Medium wave's warmth reaches further across the terrace, with no intrusive glow. [[VERIFY: medium wave test data for distance heat travels — Product team]] [[VERIFY: medium wave test data for no intrusive visual glow — Product team]]
 > *Source: Bromic Heating, Planning Guide US v1.2, 2021.*
 
 **What it means for your venue**

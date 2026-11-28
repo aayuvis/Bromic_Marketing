@@ -31,7 +31,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, pp.3–4 (Understanding the challenges; Step 01)"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Hot air rises and dissipates outdoors, forced air ineffective; outdoor heat cannot be thermostatically controlled; radiant heat warms objects not air, like the sun, and works in mild wind; outdoor = 30% or more of perimeter permanently open; partial cover traps a heat cloud; seasonal changes, proximity to water and wind direction are planning factors"
+    supports: "Hot air rises and dissipates outdoors, forced air ineffective; outdoor heat cannot be thermostatically controlled; radiant heat warms objects not air, like the sun, and works in mild wind; partial cover traps a heat cloud; seasonal changes, proximity to water and wind direction are planning factors"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -68,6 +68,13 @@ sources:
     url: https://www.bromic.com/product/platinum-smart-heat-electric-marine/
     supports: "Tungsten Electric 65–160 ft², Affinity On/Off or Dimmer and wall switch; Platinum Electric Marine 316 marine-grade stainless steel, IPX5; Affinity On/Off controller operating range -4°F to 86°F"
     verified: false
+  - id: s7
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 Yes – radiant outdoor heaters keep working through winter, because they never try to warm the cold air. They send infrared heat straight to people, furniture and floors, just as the low winter sun still warms your face on a crisp day[^s1]. Cold air and wind draw that warmth from your skin faster, so a winter patio calls for the right heater, aimed at the seating, with shelter from the wind and a cover overhead wherever you can.
@@ -95,7 +102,7 @@ Medium wave fares best. Bromic's electric heaters use it because its warmth cove
 
 ## Five Ways To Enjoy Your Patio All Winter
 
-**1. Put a roof overhead.** A soffit, roof or closed pergola holds a layer of warm air, the heat cloud, which adds to the radiant heat below. Keep at least 30% of the perimeter permanently open so it remains an outdoor space[^s1].
+**1. Put a roof overhead.** A soffit, roof or closed pergola holds a layer of warm air, the heat cloud, which adds to the radiant heat below[^s1]. With gas, keep the walls as open as its manual sets[^s7]; electric heaters burn nothing and carry no openness rule.
 
 **2. Shelter from the wind.** Glass screens, retractable side blinds, walls and planting on the windward side all help, and wind direction is one of the first things Bromic's planning guide asks about[^s1]. For more on wind, see [do infrared heaters work outdoors](https://www.bromic.com/blog/do-infrared-heaters-work-outdoors/).
 

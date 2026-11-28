@@ -30,7 +30,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, Steps 01, 06 and 07"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Outdoor = at least 30% of perimeter permanently open; a partial cover traps a heat cloud; US electric heaters ANSI/NFPA 70, gas ANSI Z223.1/NFPA 54 (placement, ventilation, clearance to combustibles); wall 72 in, ceiling 96 in; clearance from ceiling varies with output; heat deflectors reduce top clearance; check with local building authorities"
+    supports: "a partial cover traps a heat cloud; US electric heaters ANSI/NFPA 70, gas ANSI Z223.1/NFPA 54 (placement, ventilation, clearance to combustibles); wall 72 in, ceiling 96 in; clearance from ceiling varies with output; heat deflectors reduce top clearance; check with local building authorities"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -81,6 +81,13 @@ sources:
     url: https://www.nfpa.org/education-and-research/home-fire-safety/heating
     supports: "Keep anything that can burn at least 3 feet from heating equipment"
     verified: false
+  - id: s9
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 Yes, with the right heater and clearances, your gazebo can stay warm and welcoming well into the evening. An electric infrared heater mounted on the frame is the simplest choice: it has no flame and no fumes, and it sends warmth straight to where people sit. A gas heater can work under a gazebo with open sides, at Bromic's minimum heights and with the manual's clearance to the roof. Check first that the structure can carry the heater, and have it installed by a licensed professional.[^s1][^s7]
 
@@ -96,7 +103,7 @@ Yes, with the right heater and clearances, your gazebo can stay warm and welcomi
 | Supply | A dedicated circuit, run by an electrician | A gas line or cylinder, run by a gas fitter |
 | Code (US) | ANSI/NFPA 70[^s1] | ANSI Z223.1/NFPA 54[^s1] |
 
-A partial roof brings a welcome bonus, as our Planning Guide notes: the cover holds a "heat cloud" that adds to the warmth beneath it.[^s1] For gas, the same guide treats a space as outdoor only when at least 30% of its perimeter is permanently open.[^s1] You can read more about roofs and covers in [heaters under a covered patio](item:RES-PP-KB1).
+A partial roof brings a welcome bonus, as our Planning Guide notes: the cover holds a "heat cloud" that adds to the warmth beneath it.[^s1] For gas, the manual allows under a roof with no more than two walls, or, with more walls, at least 25% of the total wall area fully open plus 30% of the rest.[^s9] Electric heaters burn nothing, so a gazebo with screens or walls that close suits them too, within the manual's clearances and the electrical code. [[VERIFY: indoor listing for each electric model – Product team]] You can read more about roofs and covers in [heaters under a covered patio](item:RES-PP-KB1).
 
 ## Before You Mount A Heater
 

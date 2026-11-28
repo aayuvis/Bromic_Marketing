@@ -83,6 +83,13 @@ sources:
     url: "internal: Bromic AIA/CES course deck, not public"
     supports: "Bromic guidance: start with a heat map of where people gather; heaters compete with lighting, ducts and fans for ceiling space, so coordinate early with the MEP and lighting teams; match the heater finish to the surrounding materials"
     verified: false
+  - id: s9
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 Spezifizieren Sie die Außenbeheizung schon in der Vorplanung, denn sie prägt Entscheidungen, die sich nach dem Bau nur schwer ändern lassen: einen eigenen Stromkreis oder eine Gasleitung zu jeder Position, Hinterlegungen und Einbauöffnungen in der Untersicht, den Ort der Steuerung und den Weg der Installation zur Abnahme. Früh geplant, verschwindet die Wärme elegant in der Architektur. Bleibt sie bis zum Schluss liegen, kann das heißen, eine fertige Decke zu öffnen, sich mit einem aufgesetzten Kompromiss zu begnügen oder mit einem Heizstrahler zu leben, den niemand eingeplant hat.
 
@@ -118,7 +125,7 @@ Jeder Wärmeplan beginnt bei uns mit einer Karte der Orte, an denen Menschen zus
 
 ## Was in jeder Phase in die Zeichnungen gehört
 
-**Vorplanung.** Legen Sie fest, welche Bereiche beheizt werden, wählen Sie Strom oder Gas und zeigen Sie die Positionen der Heizstrahler im Deckenspiegel. Bromic definiert einen Bereich als „im Freien“, wenn mindestens 30 % seines Umfangs dauerhaft offen sind, und eine Teilüberdachung hält hilfreich etwas Wärme.[^s2]
+**Vorplanung.** Legen Sie fest, welche Bereiche beheizt werden, wählen Sie Strom oder Gas und zeigen Sie die Positionen der Heizstrahler im Deckenspiegel. Eine Teilüberdachung hält hilfreich etwas Wärme.[^s2] Gas braucht die offenen Wände aus seiner Anleitung[^s9]; Elektro verbrennt nichts und kennt keine Offenheitsregel, deshalb passt es auch in einen Wintergarten oder eine geschlossene Veranda. [[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]]
 
 **Entwurfsplanung.** Legen Sie die Montageart fest. Platinum Smart-Heat Electric (2300, 3400 oder 4500 W) wird eingebaut, an der Decke oder an der Wand montiert; für den Einbau gehören Einbausatz und Hohlraum schon in dieser Phase in die Zeichnung, lange vor dem Ausbau.[^s3] Halten Sie unsere Mindestmontagehöhen ein: an der Wand mindestens 1,8 m über dem Boden und an der Decke mindestens 2,4 m, je nach Leistung höher.[^s2]
 

@@ -30,7 +30,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, Steps 01, 04, 06 and 07"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Radiant heat warms people and objects, not air; an outdoor area is at least 30% permanently open; US gas heaters follow ANSI Z223.1/NFPA 54 (placement, ventilation, clearance to combustibles), electric follow ANSI/NFPA 70; wall mounts 72 in, ceiling 96 in; gas and electric appliances must carry a certification mark (Intertek/UL/CSA); check with local building authorities; heat deflectors reduce top clearance"
+    supports: "Radiant heat warms people and objects, not air; US gas heaters follow ANSI Z223.1/NFPA 54 (placement, ventilation, clearance to combustibles), electric follow ANSI/NFPA 70; wall mounts 72 in, ceiling 96 in; gas and electric appliances must carry a certification mark (Intertek/UL/CSA); check with local building authorities; heat deflectors reduce top clearance"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -74,6 +74,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Affinity Smart-Heat Controls: On/Off, Dimmer, Eclipse controller, manual wall switch; app schedules and timers; Wi-Fi and app features need compatible Affinity controls, sold separately; Tungsten Freestanding anti-tilt; Eclipse Freestanding weighted base"
     verified: true
+  - id: s8
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 Yes – infrared outdoor heaters are safe when the type suits your space, the unit is certified, it is installed to code and to its manual, and anything that can burn is kept well clear. Electric infrared burns no fuel, so it produces no carbon monoxide and is at home on covered patios, while gas infrared needs open air. Mount every heater at Bromic's minimum heights, and never leave one running unattended.[^s1][^s3]
@@ -96,7 +103,7 @@ An infrared heater warms people, furniture and floors directly, much as sunlight
 
 ## How Open A Space Needs To Be For Gas
 
-Bromic's Planning Guide treats an area as outdoor when at least 30% of its perimeter is permanently open.[^s1] Two older Bromic posts gave different figures, 25% open wall space and 75% open walls,[^s3] and both are withdrawn here. The rule that governs your patio is the heater's installation manual, together with NFPA 54 as your local authority applies it. [[VERIFY: the ventilation requirement stated in the Platinum Gas, Tungsten Gas and Tungsten Freestanding manuals — Product team]]
+Bromic's gas manuals allow gas heaters only in outdoor areas as they define them: under a roof with no more than two walls, or, with more walls, at least 25% of the total wall area fully open plus 30% of the rest.[^s8] That replaces the figures in our 2021 Planning Guide[^s1] and in two older posts.[^s3] Electric heaters burn nothing and carry no openness rule. The rule that governs your patio is the heater's installation manual, together with NFPA 54 as your local authority applies it. [[VERIFY: the ventilation requirement stated in the Platinum Gas, Tungsten Gas and Tungsten Freestanding manuals — Product team]]
 
 ## Mounting Heights And Clearances For Each Model
 

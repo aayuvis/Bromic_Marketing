@@ -44,7 +44,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "30% open rule, heat cloud, wavelength data, directional heat, code references, accessories, 208/240/277 V options"
+    supports: "heat cloud, wavelength data, directional heat, code references, accessories, 208/240/277 V options"
     verified: true
   - id: s4
     publisher: Bromic Heating
@@ -235,6 +235,13 @@ sources:
     url: https://cdn.shopify.com/s/files/1/0780/6926/8771/files/Bromic-Tungsten-Select-Coastal-LC-Recess-Kit-Instructions.pdf
     supports: "Select 304 or Coastal 316 stainless, powder-coated; minimum cavity 7.5 in; cut-out 61 × 10 in (3/6 kW); 94 in above the floor; 500 mm from the nearest wall and between cut-outs; 200 mm clear at the terminal-box end; between joists, long axis with the joists; slope no more than 1/4 in per 1 in (about 14°), control box at the low end"
     verified: true
+  - id: s31
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 # Plan de buitenwarmte: editie voor professionals
@@ -250,7 +257,7 @@ Komt de warmte laat, dan komt ze vaak als opbouwleiding, een plafond dat niet me
 | | Beslissing | Resultaat voor de tekeningen |
 |---|---|---|
 | 01 | Waar zitten de mensen? | Verwarmde zones boven zitplekken en bars, m² per zone, ingetekend op het plafondplan |
-| 02 | Hoe open is het? | Configuratie en permanent open omtrek, in % |
+| 02 | Hoe open is het? | Configuratie, wanden en openingen: bepaalt gas of elektrisch |
 | 03 | Waaraan kan de warmte hangen? | Montage per vlak, afgewerkte hoogtes boven vloer, inbouwdetails |
 | 04 | Hoe koud zijn de avonden? | Overkappings- en klimaatfactor vermeld; montagehoogte per gebruik |
 | 05 | Welke verwarmer, hoeveel, welke bediening? | Model en aantal per zone, regelaar en kanalen, wandschakelaar, app of GBS |
@@ -277,18 +284,18 @@ Markeer waar mensen zitten, eten, staan en lopen, en leg de warmte over die zone
 
 ![Een inbouwverwarmer naast een downlight in een houten plafond](img:w-bromic-shoot-may-11-2023-54)
 
-## Vraag 02. Bevestig dat de ruimte buiten is
+## Vraag 02. Bevestig hoe open de ruimte is
 
-Voor het warmteontwerp is een ruimte buiten wanneer ten minste 30% van de horizontale omtrek permanent open is. Een overkapping houdt een zachte warmtewolk vast, en de dimensionering rust altijd op het stralingsbereik[^s3].
+Hoe besloten een ruimte mag zijn, hangt af van de energiebron. Gasverwarmers zijn alleen bedoeld voor buitenruimtes zoals hun handleiding die definieert: onder een dak met hoogstens twee wanden of, bij meer wanden, met minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest[^s31]. Elektrische verwarmers verbranden niets, dus voor hen geldt geen openheidsregel: ze passen in half en volledig omsloten ruimtes waar gerichte stralingswarmte de voorkeur heeft en warme lucht er niet bij kan of niet rendabel is, zoals serres, garages, werkplaatsen en stallen, binnen de afstanden, montagehoogtes en beschermingsgraad uit de handleiding en volgens NEN 1010. Controleer bij een stal de elektrotechnische regels voor agrarische gebouwen. [[VERIFY: binnentoepassing van elk elektrisch model – productteam]] [[VERIFY: geschiktheid van elk model in stallen en agrarische gebouwen, stof en vocht – productteam]] Een overkapping houdt een zachte warmtewolk vast, en de dimensionering rust altijd op het stralingsbereik[^s3].
 
-| Configuratie | Voldoet | Ontwerpnotitie |
-|---|---|---|
-| Open naar de hemel: muren rondom, één permanente opening op maaiveld | Ja, als de opening 30% of meer van de omtrek is | Geen warmtewolk; dimensioneer op blootstelling |
-| Overdekt, twee zijden open | Ja | Warmtewolk onder de overkapping |
-| Overdekt, drie muren, 30% of meer open | Ja | Sterke warmtewolk; controleer de vrije afstanden |
-| Volledig omsloten, of glas en schermen die tot onder 30% sluiten | Controleren | Behandel als binnenruimte; bevestig met het bevoegd gezag en Bromic |
+| Configuratie | Gas | Elektrisch | Ontwerpnotitie |
+|---|---|---|---|
+| Open naar de hemel, zonder dak | Ja | Ja | Geen warmtewolk; dimensioneer op blootstelling |
+| Overdekt, hoogstens twee wanden | Ja | Ja | Warmtewolk onder de overkapping |
+| Overdekt, meer dan twee wanden | Alleen met minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest[^s31] | Ja | Sterke warmtewolk; controleer de vrije afstanden |
+| Volledig omsloten: serre, garage, werkplaats, stal | Nee | Ja, volgens de handleiding en NEN 1010 | Bevestig met het bevoegd gezag en Bromic |
 
-Regels volgens de gids van 2021[^s3].
+Gasregel volgens de gashandleiding[^s31]; warmtewolk volgens de gids van 2021[^s3].
 
 ![Overdekt, open aan één zijde: dimensioneer op blootstelling](img:w-crown-towers-perth-bromic-tungsten-electric)
 

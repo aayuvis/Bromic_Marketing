@@ -144,7 +144,7 @@ window.REPORT_CHARTS = (BZ) => {
 
   CH.open3 = (svg) => {
     const cols = +(svg.dataset.cols || 4); let G = svg;
-    const rc = rcOf(svg), P = [['Open To The Sky', 'A courtyard or terrace with no roof'], ['Covered, Two Sides Open', 'A porch or loggia under a roof'], ['Three Walls, 30%+ Open', 'Still outdoor: a third of the edge open'], ['Fully Enclosed', 'Not an outdoor space – talk to a designer']];
+    const rc = rcOf(svg), P = [['Open To The Sky', 'A courtyard or terrace with no roof'], ['Covered, Two Sides Open', 'A porch or loggia under a roof'], ['Three Walls', 'Electric, or gas with the open walls its manual sets'], ['Fully Enclosed', 'Electric radiant only – talk to a designer']];
     P.forEach(([h, d], i) => {
       G = cols >= 4 ? svg : el('g', { transform: `translate(${((i % cols) - i) * 365},${Math.floor(i / cols) * 300})` }, svg);
       const x0 = 20 + i * 365, y0 = 30, w = 300, dd = 200;

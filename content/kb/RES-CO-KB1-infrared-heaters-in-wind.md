@@ -34,6 +34,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Coverage varies by model, mounting height, environment and installation; Tungsten Freestanding Gas described as wind resistant; controls"
     verified: true
+  - id: s3
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 Yes – in light to mild wind. Infrared heaters warm people and surfaces directly, much as sunshine does, instead of heating the air around them. Wind moves air, and radiant warmth travels straight through it, so a good radiant heater keeps you comfortable on a breezy evening when a convection heater's warmth would simply drift away.[^s1] Strong, steady wind still draws heat from your skin, which is why the way you plan the space matters.
@@ -55,7 +62,7 @@ Medium wave has limited sensitivity to wind, while long wave is the most easily 
 ## Planning a patio that stays warm in a breeze
 
 - Start by mapping the wind. Proximity to water and prevailing wind direction are part of Bromic's planning checklist.[^s1]
-- A screen, wall or planting on the windward side lets your heaters work far harder for you. Keep at least 30% of the perimeter open so the space stays outdoor.[^s1]
+- A screen, wall or planting on the windward side lets your heaters work far harder for you.[^s1] With gas, keep the walls as open as its manual sets;[^s3] electric heaters burn nothing and carry no openness rule.
 - Allow a little more heat on exposed ground. Coverage varies with environment and installation, and coastal and exposed sites often need more heaters or more output than a sheltered courtyard.[^s2]
 - Let the controls respond to the evening. A Dimmer or Eclipse controller lets you turn up output when the breeze rises. Every installation needs its control – Affinity On/Off, Dimmer or Eclipse controller, or a wall switch; app features need compatible Affinity controls, sold separately.[^s2]
 

@@ -28,7 +28,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, Steps 01 and 06, p.3"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "A space counts as outdoor when at least 30% of its perimeter is permanently open; a partial cover traps a heat cloud that adds a convective boost; radiant heat warms people and objects, not air; US electric heaters follow ANSI/NFPA 70 (NEC), check with the local building authority"
+    supports: "a partial cover traps a heat cloud that adds a convective boost; radiant heat warms people and objects, not air; US electric heaters follow ANSI/NFPA 70 (NEC), check with the local building authority"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -72,6 +72,13 @@ sources:
     url: https://www.bromic.com/product/eclipse-smart-heat-freestanding/
     supports: "Eclipse Dimmer Controller and remote included"
     verified: false
+  - id: s8
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 lang: nl
 translation_of: BLOG-34
 translation_status: machine-draft
@@ -88,7 +95,7 @@ Een pergola, cabana of lamellendak geeft je huis een extra kamer zonder het huis
 
 Dat idee vormde de versie van deze blog uit 2023, geschreven met de maker van lamellendaken StruXure. Oprichter Scott Selzer stelde dat een ruimte die niemand comfortabel vindt ongebruikt blijft, en Michael Smith van Bromic beschreef de combinatie van een constructie en verwarming als een logische stap voor buitenleven.[^s6] [[VERIFY: huidige functietitel van Michael Smith (pagina's verschillen) en toestemming om beide uitspraken te houden — marketing]]
 
-De overkapping helpt ook de verwarmer. Onder een gedeeltelijk dak verzamelt een deel van de warmte zich in een "warmtewolk" die de stralingswarmte aanvult.[^s1] Houd wel genoeg van de zijkanten open, want de planningsgids van Bromic noemt een ruimte alleen een buitenruimte zolang ten minste 30% van de omtrek blijvend open is.[^s1] Een constructie aan alle kanten dichtmaken met schermen of glas kan veranderen hoe die wordt ingedeeld; vraag het je gemeente voordat je dat doet.
+De overkapping helpt ook de verwarmer. Onder een gedeeltelijk dak verzamelt een deel van de warmte zich in een "warmtewolk" die de stralingswarmte aanvult.[^s1] Houd bij gas genoeg van de zijkanten open: de handleiding staat alleen ruimtes toe onder een dak met hoogstens twee wanden of, bij meer wanden, met minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest.[^s8] Elektrische verwarmers verbranden niets en kennen geen openheidsregel, dus ze passen ook bij een constructie die rondom met schermen of glas is gesloten. [[VERIFY: binnentoepassing van elk elektrisch model – productteam]] Een constructie aan alle kanten dichtmaken kan veranderen hoe die wordt ingedeeld; vraag het je gemeente voordat je dat doet.
 
 ## De juiste verwarmer voor elke constructie
 

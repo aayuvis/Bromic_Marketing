@@ -71,7 +71,8 @@ TILES = [
 SOURCES = [
     'Bromic Heating / Atomik Research, Outdoor Living Trends 2026 (US homeowner survey): 23% prioritize heating at planning.',
     'Bromic Heating, Lookbook 2026: Eclipse and Tungsten Freestanding Gas coverage, Tungsten Coastal, Affinity Smart-Heat Controls, design service.',
-    'Bromic Heating, The Official Outdoor Heating Planning Guide, US v1.2 (2021): the 30% open rule, the heat cloud, the radiant principle, warm-up times, code references.',
+    'Bromic Heating, The Official Outdoor Heating Planning Guide, US v1.2 (2021): the heat cloud, the radiant principle, warm-up times, code references.',
+    'Bromic Heating, Platinum Smart-Heat Gas installation manual (US and Canada), Appendix A, and Tungsten Smart-Heat Gas installation manual (US-Canada): gas heaters are not approved for indoor use; outdoor areas only, under a roof with no more than two walls, or with at least 25% of the total wall area fully open plus 30% of the rest.',
     'Bromic product pages, bromic.com, read 29 October 2026: Tungsten Electric (65/100/130/160 ft²; wall 72 in, ceiling 96 in), Platinum Electric and Marine (65/108/143 ft²), Eclipse Electric (121 ft², 96 in), Eclipse Freestanding (121 ft², Eclipse Dimmer Controller and remote included), Platinum Gas and Tungsten Gas (160 or 215 ft², 110 V supply, 96 in), Tungsten Freestanding Gas (215 ft²).',
     'Bromic product pages, bromic.com, read 29 October 2026: Affinity Smart-Heat On/Off, Dimmer and Eclipse controllers (6 kW a channel at 208–277 V; one Eclipse a channel); manual wall switch.',
     'U.S. Energy Information Administration: residential electricity 18.3¢/kWh and natural gas, July 2026 (running costs per hour at full output).',
@@ -88,7 +89,7 @@ PHOTOS2 = None
 def build(ed='homeowner', inline=False, letter=False):
     global ROW2, PHOTOS2
     PHOTOS2 = '<div class="trip">' + ph('l-016-131', 'Open to the sky') + ph('w-connecticut-privateresidence-tungstenelectri-2', 'Covered porch') + ph('l-006-028', 'Under a pergola') + '</div>'
-    ROW2 = f'<div class="row2"><div>{svg("cloud", "720 250")}<p class="tipl">A roof keeps warmth in: warm air gathers in a gentle “heat cloud”. Block the wind on one side; keep at least 30% open.</p></div>{PHOTOS2}</div>'
+    ROW2 = f'<div class="row2"><div>{svg("cloud", "720 250")}<p class="tipl">A roof keeps warmth in: warm air gathers in a gentle “heat cloud”. Block the wind on one side; with gas, keep the walls as open as its manual sets.</p></div>{PHOTOS2}</div>'
     RD = os.path.join(PG, ed)
     pages, p = [], [0]
     def folio(dark=False):
@@ -124,7 +125,7 @@ def build(ed='homeowner', inline=False, letter=False):
     <p class="rule"><b>Rule of thumb:</b> allow about 20 ft² a seat, chairs and breathing room included.</p></div>{folio()}</section>''')
     # 4 Q2 open
     pages.append(f'''<section class="pg g full">
-  {head('Question 02', 'How Open Is It?', 'Radiant heat is made for the outdoors. A space counts as outdoor when at least 30% of its perimeter is permanently open – and a roof works in your favor.', '02')}
+  {head('Question 02', 'How Open Is It?', 'Radiant heat is made for the outdoors. A roof works in your favor. Gas needs the open walls its manual sets; electric burns nothing and carries no openness rule, so it also warms a sunroom or garage.', '02')}
   {svg('open3', '740 620', 'chart wide', 2) if letter else svg('open3', '1460 330', 'chart wide')}
   {PHOTOS2 if letter else ROW2}{folio()}</section>''')
     if letter: pages.append(f'''<section class="pg g full">

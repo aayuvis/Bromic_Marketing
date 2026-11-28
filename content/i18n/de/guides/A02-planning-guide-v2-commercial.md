@@ -44,7 +44,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "30% open rule, heat cloud, radiant principle, 208/240/277 V commercial supply, codes, certification"
+    supports: "heat cloud, radiant principle, 208/240/277 V commercial supply, codes, certification"
     verified: true
   - id: s4
     publisher: Bromic Heating
@@ -248,6 +248,13 @@ sources:
     url: https://www.bromic.com/warranty/
     supports: "Tungsten Smart-Heat Electric Series II: Select and Coastal 3-year warranty on the heater, 7 years on the elements; Classic 2 years"
     verified: true
+  - id: s33
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 # Planen Sie Ihre Außenwärme: Ausgabe für Gastronomie und Gewerbe
@@ -313,14 +320,14 @@ Zeichnen Sie die Fläche so, wie Ihr Team den Service führt, damit jeder Bereic
 
 ## Frage 02. Wie offen ist der Bereich?
 
-Strahlungswärme ist für draußen gemacht. Eine Terrasse gilt als Außenbereich, wenn mindestens 30 % ihres Umfangs dauerhaft offen sind[^s3], und ein Vordach oder eine Markise arbeitet für Sie.
+Strahlungswärme ist für draußen gemacht. Ein Vordach oder eine Markise arbeitet für Sie[^s3]. Gas-Heizstrahler brauchen die offenen Wände aus ihrer Anleitung: unter einem Dach höchstens zwei Wände oder mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests[^s33]. Elektro-Heizstrahler verbrennen nichts und kennen keine Offenheitsregel, deshalb heizen sie auch eine verglaste oder geschlossene Terrasse, mit den Abständen aus der Anleitung und nach VDE 0100. [[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]]
 
-| Ihre Terrasse | Außenbereich? | Was es bedeutet |
+| Ihre Terrasse | Gas oder Strom? | Was es bedeutet |
 |---|---|---|
-| Offen zum Himmel | Ja | Keine Überdachung hält die Wärme, also planen Sie etwas mehr Wärme |
-| Überdacht, zwei Seiten offen | Ja | Das Vordach hält die Wärme über den Tischen |
-| Drei Wände, 30 % oder mehr des Randes offen | Ja | Weiterhin draußen, mit der stärksten Wärmewolke |
-| Vollständig geschlossen | Nein | Kein Außenbereich: Sprechen Sie mit einem Planer und mit der Brandschutzbehörde |
+| Offen zum Himmel | Beides | Keine Überdachung hält die Wärme, also planen Sie etwas mehr Wärme |
+| Überdacht, zwei Seiten offen | Beides | Das Vordach hält die Wärme über den Tischen |
+| Drei Wände | Strom; Gas nur mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests[^s33] | Die stärkste Wärmewolke |
+| Vollständig geschlossen | Nur Strom | Sprechen Sie mit einem Planer und mit der Brandschutzbehörde |
 
 ### Eine Überdachung arbeitet für Sie
 
@@ -510,7 +517,7 @@ Plätze, Überdachung, Montage, Heizstrahler und Steuerung für acht Betriebe, j
 | Eingehauster Gehwegbereich | 16 | Überdacht, zur Straße offen | An der Decke, eine Reihe entlang der Tische | 3 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 5 Kanäle, ein Wandschalter und die App |
 
 **Überdachte Terrasse.** Zwei Tischreihen, zwei Heizstrahler an jeder Längskante: Jeder Tisch sitzt in einer warmen Zone, und jede Hälfte der Terrasse kann für sich öffnen.
-**Gehwegbereich.** Eine Gerätebreite, also laufen die Heizstrahler in einer Reihe über den Tischen. Halten Sie mindestens 30 % des Umfangs offen[^s3], und lassen Sie die Einhausung von der Brandschutzbehörde prüfen.
+**Gehwegbereich.** Eine Gerätebreite, also laufen die Heizstrahler in einer Reihe über den Tischen. Bei Gas bleiben die Wände so offen, wie die Anleitung es vorgibt[^s33]; für Strom gilt keine Offenheitsregel. Lassen Sie die Einhausung in jedem Fall von der Brandschutzbehörde prüfen.
 
 ![Tungsten Electric an den Balken einer Restaurantterrasse](img:w-kion-sui-madrid-spain-tungsten-electric-5)
 

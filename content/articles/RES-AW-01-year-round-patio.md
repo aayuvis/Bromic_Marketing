@@ -47,7 +47,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Outdoor = at least 30% of perimeter open; partial cover creates a heat cloud; radiant heat warms people not air; wavelength warm-up times"
+    supports: "partial cover creates a heat cloud; radiant heat warms people not air; wavelength warm-up times"
     verified: true
   - id: s5
     publisher: Bromic Heating
@@ -56,6 +56,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Product coverage, controls, app features"
     verified: true
+  - id: s6
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 To enjoy your patio when the air turns cool, shelter it from the wind, add something overhead, and warm the people directly. Radiant (infrared) heaters take care of that last part, warming skin and furniture the way the sun does, so they keep working in an open space where warm air would simply drift away.[^s4] Plan all three together and an evening outside lasts hours longer, from autumn well into spring.
@@ -72,7 +79,7 @@ Each layer plays its own part, and the table sets them out by what each one chan
 
 | Layer | What it does | Works in wind? | Notes |
 |---|---|---|---|
-| Wind break (screen, wall, planting) | Stops moving air stripping heat off skin | Yes – that is its job | Keep the space outdoor: at least 30% of the perimeter permanently open[^s4] |
+| Wind break (screen, wall, planting) | Stops moving air stripping heat off skin | Yes – that is its job | With gas, keep the open walls its manual sets[^s6]; electric has no openness rule |
 | Overhead cover (pergola, roof, louvres) | Holds a "heat cloud" over the seating and adds a convective boost[^s4] | Partly | Also gives a mounting surface for built-in heaters |
 | Radiant heater, medium wave (Bromic Electric) | Warms people and objects directly | Yes, in light to mild wind[^s4] | Medium wave warms in about 30 seconds[^s4] |
 | Fire pit or fireplace | Atmosphere and a local hot spot | Poorly | Warms whoever faces it; smoke follows the breeze |
@@ -137,7 +144,7 @@ Radiant heaters do, in light to mild wind, because they warm people and surfaces
 For the people facing it, for a while. A fire pit brings atmosphere, and radiant heaters aimed at the seating keep everyone warm through the whole evening.
 
 ### Does a covered patio need fewer heaters?
-It often helps, because a partial cover holds a heat cloud over the space. The space must stay at least 30% open to count as outdoor.[^s4]
+It often helps, because a partial cover holds a heat cloud over the space.[^s4] With gas, the walls must stay as open as its manual sets;[^s6] electric heaters burn nothing and can warm even an enclosed sunroom, within the manual's clearances and the electrical code. [[VERIFY: indoor listing for each electric model – Product team]]
 
 ### What should I plan first, the patio or the heat?
 Plan them together. Wiring, gas lines and recesses are easiest to place while the structure is open.

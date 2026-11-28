@@ -14,7 +14,7 @@ summary: "Waarom middengolf infrarood, de golflengte van de elektrische Bromic-v
 primary_keyword: "[[VERIFY: local keyword research — 454 Creative]]"
 secondary_keywords: []
 ai_prompt: "Wat is het verschil tussen kortegolf- en langegolf-infraroodverwarmers?"
-meta_description: "Stralingswarmte buiten ontwerpen: korte, middellange en lange golf infrarood vergeleken op verwarmd oppervlak, reikwijdte, gloed, opwarmtijd, montagehoogte en de 30%-regel."
+meta_description: "Stralingswarmte buiten ontwerpen: korte, middellange en lange golf infrarood vergeleken op verwarmd oppervlak, reikwijdte, gloed, opwarmtijd, montagehoogte en omsluiting."
 cta: {label: "Download de Planning Guide (pro-editie)", asset: A02}
 hero: l-010-071
 images: [l-013-111, l-004-012]
@@ -36,7 +36,7 @@ sources:
     title: "Outdoor Heating Planning Guide v1.2, pp.3–4, Step 06"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Radiant heat warms objects not air and resists mild wind; outdoor cannot be thermostatically controlled; outdoor = ≥30% perimeter permanently open; heat cloud; wall ≥72 in, ceiling ≥96 in, varies with output"
+    supports: "Radiant heat warms objects not air and resists mild wind; outdoor cannot be thermostatically controlled; heat cloud; wall ≥72 in, ceiling ≥96 in, varies with output"
     verified: true
   - id: s3
     publisher: Bromic Heating
@@ -59,6 +59,13 @@ sources:
     url: https://lawfilesext.leg.wa.gov/law/WAC/WAC%20%2051%20%20TITLE/WAC%20%2051%20-%2011C%20CHAPTER/WAC%20%2051%20-%2011C-40392.htm
     supports: "Heat provided outside a building must be radiant and controlled by an occupancy sensor or timer switch"
     verified: true
+  - id: s6
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 Denk aan het verre eind van de tafel, een uur na zonsondergang. Middengolf infrarood, de golflengte die Bromic koos voor Platinum, Eclipse en Tungsten Smart-Heat® Electric, is ontworpen voor precies die plek: de warmte bestrijkt meer van de ruimte, laat de temperatuur verder stijgen en reikt verder van de verwarmer, met een zacht licht dat het uitzicht en de gezichten rond de tafel laat zoals ze zijn [[VERIFY: testgegevens middengolf voor verwarmd oppervlak — productteam]] [[VERIFY: testgegevens middengolf voor temperatuurstijging — productteam]] [[VERIFY: testgegevens middengolf voor reikwijdte van de warmte — productteam]] [[VERIFY: testgegevens middengolf voor geen storende gloed — productteam]]. Middengolf is in ongeveer 30 seconden op volle warmte[^s1]. Korte golf is direct warm[^s1], maar de felle gloed en verblinding kunnen een ruimte overheersen [[VERIFY: zichtbare gloed en verblinding van kortegolf — productteam]]. Lange golf heeft zo'n vijf minuten nodig om op te warmen en verliest veel van zijn effect aan een briesje[^s1]. Schrijf middengolf voor in de ruimtes waar mensen samenkomen, en plaats die waar ze zitten in plaats van haar gelijkmatig over het vloeroppervlak te verdelen.
 
@@ -90,7 +97,7 @@ Als vuistregel geldt: hoe blootgestelder de ruimte, hoe meer het loont om een ve
 
 ## Hoe de omsluiting uw specificatie bepaalt
 
-Bromic beschouwt een ruimte als buitenruimte als minstens 30% van de horizontale omtrek permanent open is[^s2]. Onder die grens gaat ze zich als een kamer gedragen en kunnen regels voor ventilatie en toestellen binnenshuis gelden; stem dat daarom af met het bevoegd gezag.
+Hoe besloten een ruimte mag zijn, hangt af van de energiebron. Gasverwarmers zijn alleen bedoeld voor buitenruimtes zoals hun handleiding die definieert: onder een dak met hoogstens twee wanden of, bij meer wanden, met minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest[^s6]. Elektrische verwarmers verbranden niets, dus voor hen geldt geen openheidsregel: ze passen in half en volledig omsloten ruimtes waar gerichte stralingswarmte de voorkeur heeft en warme lucht er niet bij kan of niet rendabel is, zoals serres, garages, werkplaatsen buiten en stallen. Elk volgt nog steeds de afstanden, montagehoogtes en beschermingsgraad uit de handleiding en NEN 1010, en controleer bij een stal de elektrotechnische regels voor agrarische gebouwen. [[VERIFY: binnentoepassing van elk elektrisch model – productteam]] [[VERIFY: geschiktheid van elk model in stallen en agrarische gebouwen, stof en vocht – productteam]] Stem de omsluiting af met het bevoegd gezag.
 
 Binnen het buitenbereik maakt de overkapping een echt verschil. Een dak of diep overstek houdt een laag warme lucht vast, de "warmtewolk", die bovenop de stralingsopbrengst een convectieve bijdrage levert[^s2]. Dezelfde verwarmer doet onder een overstek meer dan op een open vlonder, dus het loont om te ontwerpen voor de werkelijke situatie – een overdekt terras met één open zijde gedraagt zich heel anders dan een pergola met open lamellen.
 
@@ -99,7 +106,8 @@ Binnen het buitenbereik maakt de overkapping een echt verschil. Een dak of diep 
 | Volledig open, geen overkapping | Alleen straling; schrijf middengolf voor en een kleinere onderlinge afstand |
 | Gedeeltelijke overkapping (overstek, uitkraging, gesloten pergola) | De warmtewolk geeft convectieve winst; monteer aan het overstek |
 | Open lamellen of lattendak | Weinig warmtewolk; reken als open bij het dimensioneren |
-| Minder dan 30% van de omtrek open | Voor Bromic geen buitenruimte; controleer de lokale regelgeving |
+| Gas, meer omsloten dan de handleiding toestaat | Gas valt af; kies elektrisch[^s6] |
+| Elektrisch, half of volledig omsloten | Geen openheidsregel; volg de afstanden uit de handleiding en NEN 1010, en stem af met het bevoegd gezag |
 
 ## Hoe de montagehoogte de voelbare warmte verandert
 
@@ -129,7 +137,7 @@ Elke Bromic-verwarmer wordt vanaf het begin voorgeschreven met zijn Affinity Sma
 ## De belangrijkste punten
 
 - Middengolf, de keuze van Bromic voor zijn elektrische verwarmers, loopt voorop op verwarmd oppervlak, temperatuurstijging en de reikwijdte van de warmte, zonder storende gloed [[VERIFY: testgegevens middengolf voor verwarmd oppervlak — productteam]] [[VERIFY: testgegevens middengolf voor temperatuurstijging — productteam]] [[VERIFY: testgegevens middengolf voor reikwijdte van de warmte — productteam]] [[VERIFY: testgegevens middengolf voor geen storende gloed — productteam]]. Ze is in ongeveer 30 seconden warm; lange golf heeft ~5 min nodig en is het gevoeligst voor wind[^s1].
-- Een ruimte geldt als buitenruimte als 30% of meer van de omtrek permanent open is, en een overkapping voegt een warmtewolk toe[^s2].
+- Gas heeft de open wanden uit zijn handleiding nodig[^s6]; elektrisch kent geen openheidsregel en past in serres, garages, werkplaatsen en stallen. Een overkapping voegt een warmtewolk toe[^s2].
 - De intensiteit daalt met de afstand; houd daarom de minimale hoogtes van 1,8 m op een wand en 2,4 m aan een plafond aan en bevestig ze per model[^s2].
 - Ga uit van het verwarmde oppervlak in het Lookbook en pas dat aan voor blootstelling, hoogte en overkapping[^s3].
 - Schrijf bij elke verwarmer de Affinity Smart-Heat®-bediening voor.

@@ -36,7 +36,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Outdoor = at least 30% of perimeter open; heat cloud under partial cover; radiant works in light wind; outdoor heat cannot be thermostatically controlled; colder climates need more heaters for the same area; wall mounts at least 72 in., ceiling at least 96 in. (varies with output); clearance from ceiling varies with output"
+    supports: "heat cloud under partial cover; radiant works in light wind; outdoor heat cannot be thermostatically controlled; colder climates need more heaters for the same area; wall mounts at least 72 in., ceiling at least 96 in. (varies with output); clearance from ceiling varies with output"
     verified: true
   - id: s3
     publisher: EC&M
@@ -45,6 +45,13 @@ sources:
     url: https://www.ecmweb.com/code-basics/understanding-requirements-appliances
     supports: "Continuous load = maximum current expected for 3 hours or more; branch circuit for continuous-load appliance at not less than 125% of marked rating"
     verified: true
+  - id: s4
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 Wenn ein Hausbesitzer sagt, sein Terrassenheizstrahler werde nicht warm genug, ist die Ursache meist lange vor dem ersten Abend im Freien festgelegt worden: ein Heizstrahler, der zu hoch oder zu weit vom Sitzbereich entfernt hängt, der bei diesem Wind mehr Fläche beheizen soll, als er kann, oder der an der falschen Spannung läuft. Ein Heizstrahler, der ständig auslöst, hängt meist an einem zu knapp bemessenen oder geteilten Stromkreis. Jede dieser Ursachen wird in Planung und Rohinstallation entschieden, und genau dort können Sie sie ausschließen.
@@ -73,7 +80,7 @@ Bromic empfiehlt mindestens 1,83 m über dem Boden bei Wandmontage und mindesten
 
 Eine exponierte Terrasse braucht mehr Heizstrahler als eine geschützte. Platinum Smart-Heat® Electric beheizt ca. 6–13 m² je Gerät und Eclipse Smart-Heat® ca. 11 m², und beide Werte sind Näherungen, die von Umgebung und Installation abhängen[^s1]. Mehrere Dinge erhöhen die Zahl:
 
-- **Wie offen der Raum ist.** Ein Bereich gilt als Außenbereich, wenn mindestens 30 % seines Umfangs offen sind. Ein Teildach hält eine „Wärmewolke“, die hilft, während ein ganz offenes Deck nichts davon hat[^s2].
+- **Wie offen der Raum ist.** Ein Teildach hält eine „Wärmewolke“, die hilft, während ein ganz offenes Deck nichts davon hat[^s2]. Gas-Heizstrahler gehören nur dorthin, wo ihre Anleitung es erlaubt: unter einem Dach mit höchstens zwei Wänden oder, bei mehr Wänden, mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests[^s4]. Elektro-Heizstrahler verbrennen nichts und kennen keine Offenheitsregel, deshalb heizen sie auch eine verglaste Veranda, einen Wintergarten oder eine Garage, mit den Abständen aus der Anleitung und nach VDE 0100. [[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]]
 - **Wind und Wasser.** Strahlungswärme wirkt bei leichtem Wind gut, doch ein windiger Standort am Wasser braucht mehr Wärme, die auf die Menschen gerichtet ist[^s2].
 - **Klima.** Dieselbe Terrasse kann in einer kalten Region mehr Heizstrahler brauchen als in einer milden[^s2].
 

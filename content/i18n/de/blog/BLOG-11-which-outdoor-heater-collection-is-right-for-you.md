@@ -81,7 +81,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Radiant heat warms people and objects, not air, and works in light wind; an area is outdoor when at least 30% of its perimeter is permanently open"
+    supports: "Radiant heat warms people and objects, not air, and works in light wind"
     verified: true
   - id: s9
     publisher: Bromic Heating
@@ -90,6 +90,13 @@ sources:
     url: https://www.bromic.com/controls/
     supports: "Dimmer for Platinum, Tungsten and Cobalt electric, 1% steps; On/Off full power; Eclipse series heat and light; wall switch"
     verified: true
+  - id: s10
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 Der richtige Bromic Heizstrahler beginnt mit drei Fragen zu Ihrem Außenbereich: wie offen er ist (offen, überdacht oder teilweise geschlossen), welche Energie Sie haben (Strom oder Gas) und wie die Wärme ihren Platz finden soll (eingelassen, an der Decke, an der Wand oder freistehend). Elektro ist auf überdachten und teilweise geschlossenen Terrassen zu Hause, Gas auf großen, gut belüfteten Flächen und freistehende Modelle auf offenem Gelände ohne Konstruktion darüber. Jeder installierte Heizstrahler wird mit seiner Steuerung kombiniert – einem Affinity Smart-Heat On/Off-, Dimmer- oder Eclipse-Steuergerät oder einem manuellen Wandschalter.[^s1]
@@ -139,7 +146,7 @@ Bei den elektrischen Kollektionen laufen Platinum, Tungsten und Cobalt über ein
 
 **Tungsten Freestanding Gas** liefert ca. 11,1 kW auf ca. 20 m², mit Flüssiggas oder Erdgas, mit neigbarem Kopf, Rollen und Kippschutz.[^s1] [[VERIFY: ca. 11,1 kW (Lookbook) gegenüber ca. 11,3 kW (Produktseite) — Produktteam]]
 
-Gasheizstrahler brauchen freie Luft um sich herum, und Bromic behandelt einen Bereich als Außenbereich, wenn mindestens 30 % seines Umfangs dauerhaft offen sind.[^s8] [[VERIFY: der zusammengeführte Beitrag nannte 25 %; die aktuelle Belüftungsregel bestätigen — Produktteam]] Gasheizstrahler schalten ein und aus und lassen sich nicht dimmen, daher laufen sie über ein Affinity On/Off-Steuergerät mit bis zu 10 Heizstrahlern je Kanal oder über einen manuellen Wandschalter.[^s7] Fest installierte Gasheizstrahler schließt ein Gasinstallateur nach DVGW-TRGI (Erdgas) oder TRF (Flüssiggas) an; klären Sie Abstände und Belüftung mit Ihrem örtlichen Bauamt. [[VERIFY: aktuelle VDE- und DVGW-Regeln für Heizstrahler im Außenbereich — Partner Deutschland]]
+Gasheizstrahler brauchen freie Luft um sich herum: Ihre Anleitung erlaubt sie nur in Außenbereichen, unter einem Dach mit höchstens zwei Wänden oder, bei mehr Wänden, mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests.[^s10] [[VERIFY: die Belüftungsregel in der aktuellen Anleitung jedes Gasheizstrahlers – Produktteam]] Elektro-Heizstrahler verbrennen nichts und kennen keine solche Regel. Gasheizstrahler schalten ein und aus und lassen sich nicht dimmen, daher laufen sie über ein Affinity On/Off-Steuergerät mit bis zu 10 Heizstrahlern je Kanal oder über einen manuellen Wandschalter.[^s7] Fest installierte Gasheizstrahler schließt ein Gasinstallateur nach DVGW-TRGI (Erdgas) oder TRF (Flüssiggas) an; klären Sie Abstände und Belüftung mit Ihrem örtlichen Bauamt. [[VERIFY: aktuelle VDE- und DVGW-Regeln für Heizstrahler im Außenbereich — Partner Deutschland]]
 
 ## Wie viele Heizstrahler braucht Ihr Bereich?
 

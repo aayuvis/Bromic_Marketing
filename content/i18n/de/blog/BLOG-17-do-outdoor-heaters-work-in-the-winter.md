@@ -32,7 +32,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, pp.3–4 (Understanding the challenges; Step 01)"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Hot air rises and dissipates outdoors, forced air ineffective; outdoor heat cannot be thermostatically controlled; radiant heat warms objects not air, like the sun, and works in mild wind; outdoor = 30% or more of perimeter permanently open; partial cover traps a heat cloud; seasonal changes, proximity to water and wind direction are planning factors"
+    supports: "Hot air rises and dissipates outdoors, forced air ineffective; outdoor heat cannot be thermostatically controlled; radiant heat warms objects not air, like the sun, and works in mild wind; partial cover traps a heat cloud; seasonal changes, proximity to water and wind direction are planning factors"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -69,6 +69,13 @@ sources:
     url: https://www.bromic.com/product/platinum-smart-heat-electric-marine/
     supports: "Tungsten Electric 65–160 ft², Affinity On/Off or Dimmer and wall switch; Platinum Electric Marine 316 marine-grade stainless steel, IPX5; Affinity On/Off controller operating range -4°F to 86°F"
     verified: false
+  - id: s7
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 Ja – Heizstrahler mit Strahlungswärme arbeiten den ganzen Winter hindurch, weil sie gar nicht erst versuchen, die kalte Luft zu erwärmen. Sie senden Infrarotwärme direkt zu Menschen, Möbeln und Böden, so wie die tiefe Wintersonne an einem klaren, kalten Tag noch immer Ihr Gesicht wärmt[^s1]. Kalte Luft und Wind entziehen der Haut diese Wärme schneller, deshalb braucht eine Winterterrasse den richtigen Heizstrahler, auf die Sitzplätze ausgerichtet, mit Schutz vor dem Wind und, wo immer möglich, einem Dach darüber.
@@ -96,7 +103,7 @@ Mittelwellige Heizstrahler schneiden am besten ab. Die elektrischen Heizstrahler
 
 ## Fünf Wege, Ihre Terrasse den ganzen Winter zu genießen
 
-**1. Ein Dach über den Köpfen.** Eine Untersicht, ein Dach oder eine geschlossene Pergola hält eine Schicht warmer Luft, die Wärmewolke, die die Strahlungswärme darunter ergänzt. Lassen Sie mindestens 30 % des Umfangs dauerhaft offen, damit die Fläche ein Außenbereich bleibt[^s1].
+**1. Ein Dach über den Köpfen.** Eine Untersicht, ein Dach oder eine geschlossene Pergola hält eine Schicht warmer Luft, die Wärmewolke, die die Strahlungswärme darunter ergänzt[^s1]. Bei Gas bleiben die Wände so offen, wie die Anleitung es vorgibt[^s7]; Elektro-Heizstrahler verbrennen nichts und kennen keine Offenheitsregel.
 
 **2. Schutz vor dem Wind.** Glaswände, ausfahrbare Seitenmarkisen, Mauern und Bepflanzung auf der Windseite helfen, und die Windrichtung gehört zu den ersten Dingen, nach denen der Planungsleitfaden von Bromic fragt[^s1]. Mehr zum Wind lesen Sie in [Funktionieren Infrarot-Heizstrahler im Freien?](item:RES-CO-KB1).
 

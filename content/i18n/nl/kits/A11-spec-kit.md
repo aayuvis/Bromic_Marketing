@@ -32,7 +32,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide v1.2 (US)"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "30% open perimeter definition; ANSI/NFPA 70; 72 in wall / 96 in ceiling guidance; Intertek/UL/CSA marks; recess kits and suspension poles; 208/240/277 V commercial supply"
+    supports: "ANSI/NFPA 70; 72 in wall / 96 in ceiling guidance; Intertek/UL/CSA marks; recess kits and suspension poles; 208/240/277 V commercial supply"
     verified: true
   - id: s3
     publisher: Sweets (Dodge Construction Network)
@@ -140,7 +140,7 @@ Begin bij de mensen die de ruimte gaan gebruiken. Een eettafel vraagt om gelijkm
 
 Het verwarmd oppervlak per afzonderlijk Platinum-vermogen staat nog niet in deze kit. [[VERIFY: verwarmd oppervlak en montagehoogte per Platinum-vermogen (2300 / 3400 / 4500 W) — productteam]]
 
-Een ruimte geldt als buitenruimte wanneer minstens 30% van de omtrek permanent open is; een gedeeltelijk dak houdt een 'warmtewolk' vast die er een convectief extraatje bij geeft.[^s2] Dimensioneer voor de open situatie, en laat de overkapping extra bijdragen aan het comfort.
+Een gedeeltelijk dak houdt een 'warmtewolk' vast die er een convectief extraatje bij geeft.[^s2] De verwarmers in deze sectie zijn elektrisch en verbranden niets, dus er geldt geen openheidsregel: ze mogen half en volledig omsloten ruimtes bedienen waar gerichte stralingswarmte de voorkeur heeft, binnen de afstanden en montagehoogtes uit de handleiding, de beschermingsgraad en NEN 1010. [[VERIFY: binnentoepassing van elk elektrisch model – productteam]] Dimensioneer voor de open situatie, en laat de overkapping extra bijdragen aan het comfort.
 
 ![Ingebouwde verwarmer in een houten overstek op een dakterras in de stad](img:t-006-016)
 
@@ -359,7 +359,7 @@ Met de verwarmer in uw model laat elke weergave, van plafondplattegrond tot door
 
 ## Uw checklist voor de planning
 
-- [ ] Ruimte bevestigd als buitenruimte (minstens 30% van de omtrek permanent open).[^s2]
+- [ ] Omsluiting bevestigd (open, half of volledig omsloten); bij een omsloten ruimte de binnentoepassing van het model gecontroleerd. [[VERIFY: binnentoepassing van elk elektrisch model – productteam]]
 - [ ] Serie gekozen op gebruik: zittend, staand, lounge; blootstelling aan kustklimaat genoteerd.
 - [ ] Plan van het verwarmd oppervlak (D4) getekend over de meubelopstelling en gecontroleerd door het ontwerpteam van Bromic.
 - [ ] Bediening aangegeven voor elke zone: type regelaar, wandschakelaar, app, eventuele koppeling.

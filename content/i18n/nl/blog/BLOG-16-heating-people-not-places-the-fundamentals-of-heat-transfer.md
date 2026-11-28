@@ -31,7 +31,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, pp.3–4 (Understanding the challenges; Step 01; Step 02)"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Hot air rises and dissipates outdoors, forced air ineffective; outdoor heat cannot be thermostatically controlled; radiant heat warms objects not air and works in mild wind; two transfer methods (convection, infrared); direct heat (short and medium wave) most efficient; indirect heat (medium and long wave) slower and more wind-susceptible; directional vs non-directional; outdoor = 30% or more of perimeter permanently open; heat cloud under partial cover"
+    supports: "Hot air rises and dissipates outdoors, forced air ineffective; outdoor heat cannot be thermostatically controlled; radiant heat warms objects not air and works in mild wind; two transfer methods (convection, infrared); direct heat (short and medium wave) most efficient; indirect heat (medium and long wave) slower and more wind-susceptible; directional vs non-directional; heat cloud under partial cover"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -68,6 +68,13 @@ sources:
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
     supports: "Tungsten Electric 2,000–6,000 W, 65–160 ft²; 4000/6000 W have two separately controllable elements; Affinity On/Off or Dimmer and manual wall switch"
     verified: false
+  - id: s7
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 Buiten moet warmte zich verplaatsen als straling. Convectie werkt door de lucht te verwarmen, en in de open lucht stijgt die lucht op en drijft weg voordat ze iemand bereikt, terwijl het kleinste briesje haar nog verder meevoert[^s1]. Stralingswarmte (infrarood) gaat door de lucht heen en wordt opgenomen door mensen, meubels en vloeren, net zoals zonlicht. Ontwerp daarop: kies de meest stralende bron die de situatie toelaat, richt die op de plek waar mensen zitten en regel het vermogen, want de luchttemperatuur zelf laat zich niet vasthouden.
@@ -87,7 +94,7 @@ Warmte verplaatst zich op drie manieren. Geleiding vraagt om contact en speelt d
 
 Het planningshandboek van Bromic vat het samen in één zin: buitenverwarming laat zich niet met een thermostaat regelen[^s1]. In de open lucht is er geen luchtvolume dat je op een ingestelde waarde kunt houden.
 
-<div class="diagram">Diagram: doorsnede van een overdekt terras. Linkerhelft: een convectieverwarmer waarvan de pijlen met warme lucht opstijgen naar de overstek en met de wind aan de open zijde naar buiten stromen. Rechterhelft: een stralingsverwarmer aan de wand waarvan de rechte pijlen op zittende mensen, de tafel en de vloer vallen; een gearceerde band onder de overstek heet "warmtewolk". Vermeld de regel van 30% open omtrek en de minimumhoogtes van 1,83 m aan de wand en 2,44 m aan het plafond[^s1][^s3].</div>
+<div class="diagram">Diagram: doorsnede van een overdekt terras. Linkerhelft: een convectieverwarmer waarvan de pijlen met warme lucht opstijgen naar de overstek en met de wind aan de open zijde naar buiten stromen. Rechterhelft: een stralingsverwarmer aan de wand waarvan de rechte pijlen op zittende mensen, de tafel en de vloer vallen; een gearceerde band onder de overstek heet "warmtewolk". Vermeld de minimumhoogtes van 1,83 m aan de wand en 2,44 m aan het plafond[^s1][^s3].</div>
 
 ## Korte, middellange en lange golf begrijpen
 
@@ -107,7 +114,7 @@ Het handboek groepeert de banden naar toepassing, en middengolf hoort bij beide 
 
 **Richting.** Een gerichte verwarmer stuurt het grootste deel van zijn vermogen één kant op, naar de plek waar mensen zitten, terwijl een ongerichte het gelijk in alle richtingen verspreidt, ook waar niemand zit[^s1]. Schrijf gerichte toestellen voor en richt ze op de zitplekken.
 
-**Overkapping.** Bromic beschouwt een ruimte als buitenruimte wanneer minstens 30% van de horizontale omtrek blijvend open is. Een overstek of gesloten dak boven de rest houdt een warmtewolk vast die een convectieve extra geeft, terwijl open lamellen heel weinig vasthouden[^s1].
+**Overkapping.** Een overstek of gesloten dak houdt een warmtewolk vast die een convectieve extra geeft, terwijl open lamellen heel weinig vasthouden[^s1]. Hoe besloten de ruimte mag zijn, hangt af van de energiebron: gas heeft de open wanden uit zijn handleiding nodig[^s7], elektrisch verbrandt niets en kent geen openheidsregel, dus het verwarmt ook serres, garages en werkplaatsen waar warme lucht niet komt. [[VERIFY: binnentoepassing van elk elektrisch model – productteam]]
 
 **Hoogte.** Wandmontage niet lager dan 1,83 m en plafondmontage niet lager dan 2,44 m, afhankelijk van het vermogen[^s3]. Hoger monteren spreidt het stralingspatroon en verzacht de intensiteit bij de gast; zie [montagehoogte en warmte-intensiteit](item:ARC-CO-KB1). Het verwarmd oppervlak varieert met model, montagehoogte, omgeving en installatie[^s4].
 
@@ -132,7 +139,7 @@ Ze verwarmen de lucht, en buitenlucht stijgt op en verdwijnt, bij elk briesje no
 Middengolf. Ze bestrijkt meer van de ruimte, laat de temperatuur verder stijgen en draagt haar warmte verder, zonder storende gloed [[VERIFY: testgegevens middengolf voor verwarmd oppervlak — productteam]] [[VERIFY: testgegevens middengolf voor temperatuurstijging — productteam]] [[VERIFY: testgegevens middengolf voor reikwijdte van de warmte — productteam]] [[VERIFY: testgegevens middengolf voor geen storende gloed — productteam]], en is in ongeveer 30 seconden warm; lange golf is het gevoeligst voor wind[^s2].
 
 ### Heeft een overdekt terras minder warmte nodig?
-Vaak wel, omdat de overkapping een warmtewolk vasthoudt die bij de stralingswarmte optelt[^s1]. Houd 30% van de omtrek open.
+Vaak wel, omdat de overkapping een warmtewolk vasthoudt die bij de stralingswarmte optelt[^s1]. Bij gas blijven de wanden zo open als de handleiding voorschrijft.[^s7]
 
 ### Wat is het verschil tussen infrarood en straling?
 In de praktijk geen, want straling is de manier waarop de warmte reist en infrarood is de straling zelf. Zie [infrarood- en stralingsverwarmers](https://www.bromic.com/blog/what-is-the-difference-between-an-infrared-heater-and-a-radiant-heater/) (Engelstalig).

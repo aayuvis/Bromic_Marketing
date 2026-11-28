@@ -44,7 +44,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, Steps 01 and 06"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "An outdoor area is at least 30% permanently open; US electric heaters follow ANSI/NFPA 70, gas ANSI Z223.1/NFPA 54; wall mounts at least 72 in, ceiling at least 96 in; check with local building authorities"
+    supports: "US electric heaters follow ANSI/NFPA 70, gas ANSI Z223.1/NFPA 54; wall mounts at least 72 in, ceiling at least 96 in; check with local building authorities"
     verified: true
   - id: s4
     publisher: Bromic Heating
@@ -74,6 +74,13 @@ sources:
     url: https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70
     supports: "Primary code sources for electrical installation and propane cylinder storage"
     verified: false
+  - id: s8
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 A gas or propane patio heater should never be used in a garage. Every flame makes carbon monoxide, and a garage holds on to it, which is why the CDC advises against using propane or natural gas devices inside a garage at all.[^s1] Opening the door does not change that. Electric infrared heat burns nothing, so it can be an option, but only where its manual allows the space and it is mounted high and wired by a licensed electrician.[^s2]
 
@@ -83,7 +90,7 @@ A gas or propane patio heater should never be used in a garage. Every flame make
 
 Gas and propane heaters burn fuel and release carbon monoxide, a gas you can neither see nor smell, and in the closed volume of a garage it builds up quickly. The CDC's guidance is clear: do not use propane, natural gas or gasoline-burning devices inside a home, basement or garage, or near a window.[^s1]
 
-**Can I use it with the garage door open?** Not with a gas heater. An open door was never designed as ventilation, and a gust of wind can carry fumes back inside and on into the house. Bromic does not recommend gas heaters in any enclosed or semi-enclosed space.[^s2] For context, our Planning Guide treats a space as outdoor only when at least 30% of its perimeter is permanently open, and a garage with one door falls well short of that.[^s3]
+**Can I use it with the garage door open?** Not with a gas heater. An open door was never designed as ventilation, and a gust of wind can carry fumes back inside and on into the house. Bromic does not recommend gas heaters in any enclosed or semi-enclosed space.[^s2] For context, our gas manuals allow gas only in outdoor areas, under a roof with no more than two walls or with at least 25% of the total wall area fully open plus 30% of the rest, and a garage with one door falls well short of that.[^s8]
 
 ## Electric And Gas In The Garage, Side By Side
 

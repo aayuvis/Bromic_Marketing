@@ -31,7 +31,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, Steps 01 and 06, p.3"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "A space counts as outdoor when at least 30% of its perimeter is permanently open; a partial cover traps a heat cloud that adds a convective boost; radiant heat warms people and objects, not air; US electric heaters follow ANSI/NFPA 70 (NEC), check with the local building authority"
+    supports: "a partial cover traps a heat cloud that adds a convective boost; radiant heat warms people and objects, not air; US electric heaters follow ANSI/NFPA 70 (NEC), check with the local building authority"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -75,6 +75,13 @@ sources:
     url: https://www.bromic.com/product/eclipse-smart-heat-freestanding/
     supports: "Eclipse Dimmer Controller and remote included"
     verified: false
+  - id: s8
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 The best way to warm an outdoor structure is with radiant heaters fixed to it, recessed into a louvered roof or soffit, mounted on a pergola beam or set on a wall. Radiant heat warms the people beneath the roof rather than the air, and a partial cover holds some of that warmth in.[^s1] Choose the heater to suit the structure and plan its circuit and controls before the roof goes on, and your space will welcome you on cold evenings as well as warm ones.
@@ -87,7 +94,7 @@ A pergola, cabana or louvered roof adds a room to your home without adding to th
 
 That idea shaped the 2023 version of this post, written with the louvered-roof maker StruXure. Its founder Scott Selzer argued that a space nobody finds comfortable goes unused, and Bromic's Michael Smith described the pairing of a structure and heating as a natural fit for outdoor living.[^s6] [[VERIFY: Michael Smith's current title (pages differ) and permission to keep both comments — Marketing]]
 
-The cover helps the heater as well. Beneath a partial roof, some of the warmth gathers into a "heat cloud" that adds to the radiant heat.[^s1] Keep enough of the sides open, though, because Bromic's planning guide treats a space as outdoor only while at least 30% of its perimeter is permanently open.[^s1] Enclosing a structure on every side with screens or glass can change how it is classed, so ask the local building authority before you do.
+The cover helps the heater as well. Beneath a partial roof, some of the warmth gathers into a "heat cloud" that adds to the radiant heat.[^s1] With gas, keep enough of the sides open: its manual allows under a roof with no more than two walls, or, with more walls, at least 25% of the total wall area fully open plus 30% of the rest.[^s8] Electric heaters burn nothing and carry no openness rule, so they still suit a structure screened or glazed on every side. [[VERIFY: indoor listing for each electric model – Product team]] Enclosing a structure on every side can change how it is classed, so ask the local building authority before you do.
 
 ## The Right Heater For Every Structure
 

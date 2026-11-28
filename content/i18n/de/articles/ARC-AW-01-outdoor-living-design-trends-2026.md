@@ -67,7 +67,7 @@ sources:
     title: "Outdoor Heating Planning Guide v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Outdoor = at least 30% of perimeter permanently open; heat cloud under partial covers; radiant heat works in mild wind"
+    supports: "heat cloud under partial covers; radiant heat works in mild wind"
     verified: true
   - id: s8
     publisher: Bromic Heating
@@ -76,6 +76,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Platinum Smart-Heat Electric 65–143 ft²; recessed, ceiling or wall mount; Affinity controls and integrations"
     verified: true
+  - id: s9
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 lang: de
 translation_of: ARC-AW-01
 translation_status: machine-draft
@@ -120,7 +127,7 @@ Was es kostet, sie spät anzugehen, sieht man im fertigen Raum. Ein nachgerüste
 
 Ein Raum, der Menschen das ganze Jahr über willkommen heißt, entsteht aus vier Entscheidungen, jede früh im Entwurf getroffen.
 
-1. **Wie offen der Raum ist.** Die Bromic-Planungsregel behandelt eine Fläche als Außenbereich, wenn mindestens 30 % ihres Umfangs dauerhaft offen sind, und eine Teilüberdachung hält eine „Wärmewolke“, die einen konvektiven Zusatz liefert[^s7]. Auf welcher Seite dieser Grenze Ihr Entwurf liegt, prägt jede Gerätewahl, die folgt.
+1. **Wie offen der Raum ist.** Eine Teilüberdachung hält eine „Wärmewolke“, die einen konvektiven Zusatz liefert[^s7], und die Offenheit entscheidet auch über die Energieart. Gas-Heizstrahler sind nur für Außenbereiche gedacht, wie ihre Anleitung sie definiert: unter einem Dach mit höchstens zwei Wänden oder, bei mehr Wänden, mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests[^s9]. Elektro-Heizstrahler verbrennen nichts, deshalb gilt für sie keine Offenheitsregel; sie können einen Wintergarten, eine Garage oder eine Werkstatt wärmen, wo gerichtete Strahlungswärme besser passt als Warmluft, mit den Abständen aus der Anleitung und nach VDE 0100. [[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]] Wo Ihr Entwurf hier liegt, prägt jede Gerätewahl, die folgt.
 2. **Die Art der Wärme.** Im Freien steigt warme Luft einfach auf und wird fortgetragen. Strahlungswärme (Infrarot) erwärmt Menschen und Oberflächen direkt und hält leichtem Wind stand[^s7]; deshalb tut sich Warmluft draußen schwer, und Infrarot übernimmt die Arbeit.
 3. **Wo die Heizstrahler sitzen.** Pergolabalken, Untersichten und Auskragungen sind die natürlichen Montageebenen. Wenn früh feststeht, ob Heizstrahler eingelassen, aufgesetzt oder abgehängt werden, können Konstruktion und Deckenaufbau Platz für sie schaffen.
 4. **Strom und Steuerung.** Stromkreise, Schaltung und die Einbindung in Licht und Hausautomation gehören von Anfang an in die Elektropläne, statt später als Nachtrag zu kommen.
@@ -138,7 +145,7 @@ Jeder Heizstrahler, den Sie spezifizieren, kommt mit seiner Steuerung: einem Aff
 - Der Außenwohnbereich bleibt in den AIA-Daten von 2026 der von Architekten meistgefragte Raum mit besonderer Funktion (USA)[^s2].
 - Rund sechs von zehn US-Neubauten bekommen eine Terrasse, im Schnitt ca. 30 m²[^s4][^s5] – so groß wie ein Zimmer und es wert, mit der Haustechnik eines Zimmers geplant zu werden.
 - Die Heizung ist das System, das in der Planung am häufigsten fehlt: 23 % der US-Hausbesitzer setzen darauf Priorität[^s6].
-- Klären Sie im Vorentwurf, wie offen der Raum ist (die 30-%-Regel), die Art der Wärme, die Montageebene und die Steuerung.
+- Klären Sie im Vorentwurf, wie offen der Raum ist (davon hängt Gas oder Strom ab), die Art der Wärme, die Montageebene und die Steuerung.
 - Jeder Heizstrahler in den Plänen kommt mit seiner Affinity Smart-Heat® Steuerung.
 
 ## FAQ

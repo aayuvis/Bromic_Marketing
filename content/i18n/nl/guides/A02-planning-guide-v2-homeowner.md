@@ -44,7 +44,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "30% open rule, heat cloud, radiant principle, wavelength table, code references"
+    supports: "heat cloud, radiant principle, wavelength table, code references"
     verified: true
   - id: s4
     publisher: Bromic Heating
@@ -207,6 +207,13 @@ sources:
     url: https://www.bromic.com/warranty/
     supports: "Tungsten Smart-Heat Electric Series II: Select and Coastal 3-year warranty on the heater, 7 years on the elements; Classic 2 years"
     verified: true
+  - id: s27
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 # Plan je buitenwarmte: editie voor huiseigenaren
@@ -247,14 +254,14 @@ Warmte is voor mensen, niet voor vloeren. Meet waar iedereen echt samenkomt, aan
 
 ## Vraag 02. Hoe open is het?
 
-Stralingswarmte is gemaakt voor buiten. Een ruimte telt als buitenruimte wanneer ten minste 30% van de omtrek permanent open is[^s3], en een dak werkt in je voordeel.
+Stralingswarmte is gemaakt voor buiten. Een dak werkt in je voordeel[^s3]. Gasverwarmers hebben de open wanden uit hun handleiding nodig: onder een dak hoogstens twee wanden, of minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest[^s27]. Elektrische verwarmers verbranden niets en kennen geen openheidsregel, dus ze verwarmen ook een serre of garage, binnen de afstanden uit de handleiding en volgens NEN 1010. [[VERIFY: binnentoepassing van elk elektrisch model – productteam]]
 
-| Jouw ruimte | Buitenruimte? | Wat het betekent voor de warmte |
+| Jouw ruimte | Gas of elektrisch? | Wat het betekent voor de warmte |
 |---|---|---|
-| Open naar de hemel: een binnenplaats of terras zonder dak | Ja | Geen dak dat warmte vasthoudt, dus plan iets meer warmte |
-| Overdekt, twee zijden open: een veranda of loggia onder een dak | Ja | Het dak houdt de warmte boven de zitplekken |
-| Drie muren, 30% of meer van de rand open | Ja | Nog steeds buiten, met de sterkste warmtewolk |
-| Volledig omsloten | Nee | Geen buitenruimte: overleg met een ontwerper |
+| Open naar de hemel: een binnenplaats of terras zonder dak | Beide | Geen dak dat warmte vasthoudt, dus plan iets meer warmte |
+| Overdekt, twee zijden open: een veranda of loggia onder een dak | Beide | Het dak houdt de warmte boven de zitplekken |
+| Drie muren | Elektrisch; gas alleen met minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest[^s27] | De sterkste warmtewolk |
+| Volledig omsloten: een serre of garage | Alleen elektrisch | Gerichte stralingswarmte past; overleg met een ontwerper |
 
 ### Een dak houdt warmte vast
 

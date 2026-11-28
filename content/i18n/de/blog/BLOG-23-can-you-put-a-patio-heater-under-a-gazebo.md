@@ -27,7 +27,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, Steps 01, 06 and 07"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Outdoor = at least 30% of perimeter permanently open; a partial cover traps a heat cloud; US electric heaters ANSI/NFPA 70, gas ANSI Z223.1/NFPA 54 (placement, ventilation, clearance to combustibles); wall 72 in, ceiling 96 in; clearance from ceiling varies with output; heat deflectors reduce top clearance; check with local building authorities"
+    supports: "a partial cover traps a heat cloud; US electric heaters ANSI/NFPA 70, gas ANSI Z223.1/NFPA 54 (placement, ventilation, clearance to combustibles); wall 72 in, ceiling 96 in; clearance from ceiling varies with output; heat deflectors reduce top clearance; check with local building authorities"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -78,6 +78,13 @@ sources:
     url: https://www.nfpa.org/education-and-research/home-fire-safety/heating
     supports: "Keep anything that can burn at least 3 feet from heating equipment"
     verified: false
+  - id: s9
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 lang: de
 translation_of: BLOG-23
 translation_status: machine-draft
@@ -97,7 +104,7 @@ Ja, mit dem richtigen Heizstrahler und den richtigen Abständen bleibt Ihr Pavil
 | Versorgung | Ein eigener Stromkreis, verlegt vom Elektrofachbetrieb | Eine Gasleitung oder Flasche, angeschlossen vom Gasinstallateur |
 | Vorschriften | USA: ANSI/NFPA 70[^s1]; Deutschland: DIN VDE 0100 | USA: ANSI Z223.1/NFPA 54[^s1]; Deutschland: DVGW-TRGI (Erdgas), TRF (Flüssiggas) |
 
-Ein Teildach bringt einen willkommenen Vorteil mit, wie unser Planungsleitfaden beschreibt: Die Abdeckung hält eine „Wärmewolke“, die die Wärme darunter verstärkt.[^s1] Bei Gas behandelt derselbe Leitfaden eine Fläche nur dann als Außenbereich, wenn mindestens 30 % ihres Umfangs dauerhaft offen sind.[^s1] Mehr zu Dächern und Überdachungen lesen Sie unter [Heizstrahler unter einer überdachten Terrasse](item:RES-PP-KB1).
+Ein Teildach bringt einen willkommenen Vorteil mit, wie unser Planungsleitfaden beschreibt: Die Abdeckung hält eine „Wärmewolke“, die die Wärme darunter verstärkt.[^s1] Bei Gas erlaubt die Anleitung nur Bereiche unter einem Dach mit höchstens zwei Wänden oder, bei mehr Wänden, mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests.[^s9] Elektro-Heizstrahler verbrennen nichts, deshalb passen sie auch in einen Pavillon mit Screens oder Wänden, die sich schließen lassen, mit den Abständen aus der Anleitung und nach VDE 0100. [[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]] Mehr zu Dächern und Überdachungen lesen Sie unter [Heizstrahler unter einer überdachten Terrasse](item:RES-PP-KB1).
 
 ## Bevor Sie einen Heizstrahler montieren
 

@@ -29,7 +29,7 @@ LAYOUTS = [
          photo=('w-kion-sui-madrid-spain-tungsten-electric-5', 'Tungsten Electric on the beams of a restaurant terrace')),
     dict(key='C2', title='Street Dining Enclosure', seats=16, cover='Covered, sidewalk side open', mount='On the ceiling, a row along the table line',
          heater='3 × Tungsten Smart-Heat Electric 4000 W', controls='Affinity Smart-Heat Dimmer, 5-channel, a wall switch and the app',
-         note='One heater wide, so the heaters run in a row over the tables. Keep at least 30% of the perimeter open, and check the enclosure with the fire marshal.',
+         note='One heater wide, so the heaters run in a row over the tables. With gas, keep the walls as open as its manual sets; electric has no openness rule. Check the enclosure with the fire marshal either way.',
          photo=('w-dsc000071', 'Linear heaters along the ceiling of a street dining enclosure')),
     dict(key='C3', title='Rooftop Bar', seats=16, cover='Partly covered (pergola)', mount='Pendant from the pergola beams',
          heater='4 × Eclipse Smart-Heat Electric', controls='Affinity Smart-Heat Eclipse controller, 5-channel (one Eclipse a channel), a wall switch behind the bar and the app',
@@ -69,7 +69,8 @@ TILES = [
 SOURCES = [
     'National Restaurant Association, “Winter woes: what’s the plan when it’s too cold to dine outdoors?” (operator survey, fall 2020): 74% of full-service operators offered outdoor seating; 49% were extending the outdoor season.',
     'Bromic Heating, Lookbook 2026: coverage of Eclipse and Tungsten Freestanding Gas, Tungsten Coastal and Select, design service.',
-    'Bromic Heating, The Official Outdoor Heating Planning Guide, US v1.2 (2021): the 30% open rule, the heat cloud, the radiant principle, warm-up times, certification.',
+    'Bromic Heating, The Official Outdoor Heating Planning Guide, US v1.2 (2021): the heat cloud, the radiant principle, warm-up times, certification.',
+    'Bromic Heating, Platinum Smart-Heat Gas installation manual (US and Canada), Appendix A, and Tungsten Smart-Heat Gas installation manual (US-Canada): gas heaters are not approved for indoor use; outdoor areas only, under a roof with no more than two walls, or with at least 25% of the total wall area fully open plus 30% of the rest.',
     'Bromic product pages, bromic.com, 2026: Tungsten Electric, Platinum Electric and Marine, Eclipse Electric and Freestanding, Platinum Gas, Tungsten Gas and Freestanding Gas (coverage, mounting heights, 110 V supply for built-in gas).',
     'Bromic product pages, bromic.com, 2026: Affinity Smart-Heat On/Off, Dimmer and Eclipse controllers (6 kW a channel at 208–277 V; up to 10 gas heaters a channel; one Eclipse a channel), manual wall switch, Expansion Board (Ethernet and 0–10 V to a BMS).',
     'U.S. Energy Information Administration: commercial electricity 14.07¢/kWh (Monthly Energy Review, January–May 2026); commercial natural gas $1.01 a therm (Natural Gas Monthly, January–April 2025); propane $2.46 a gallon (Winter Fuels Outlook 2025–26).',
@@ -131,7 +132,7 @@ def build(inline=False, letter=False):
     TIPS = ('<h3>A Cover Works In Your Favor</h3><p>Under a canopy or awning, warm air gathers into a gentle “heat cloud” that adds to the radiant warmth, so a covered terrace needs fewer heaters than an open one.</p>'
             '<h3>Enclosing? Talk To The Fire Marshal First</h3><p>Walls, glazing or plastic sidewalls can change both the heating design and what the code permits. In one state interpretation, a patio enclosed with clear plastic needs a vented fuel-fired heater or an electric heater.</p>')
     pages.append(f'''<section class="pg g full">
-  {head('Question 02', 'How Open Is It?', 'Radiant heat is made for the outdoors. A terrace counts as outdoor when at least 30% of its perimeter is permanently open – and a canopy or awning works in your favor.', '02')}
+  {head('Question 02', 'How Open Is It?', 'Radiant heat is made for the outdoors. A canopy or awning works in your favor. Gas needs the open walls its manual sets; electric burns nothing and carries no openness rule, so it also heats a glazed or enclosed terrace.', '02')}
   {svg('open3', '740 620', 'chart wide', 2) if letter else svg('open3', '1460 330', 'chart wide')}
   {PHOTOS2 if letter else ROW2}{folio()}</section>''')
     if letter: pages.append(f'''<section class="pg g full">

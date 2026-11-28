@@ -40,7 +40,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Radiant heat warms people not air; 30% open perimeter definition; heat cloud under partial cover; wavelength warm-up times"
+    supports: "Radiant heat warms people not air; heat cloud under partial cover; wavelength warm-up times"
     verified: true
   - id: s4
     publisher: Bromic Heating
@@ -49,6 +49,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Product coverage, Eclipse output steps, Affinity Smart-Heat Controls and app features"
     verified: true
+  - id: s5
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 Restaurants keep outdoor dining open in winter by warming the guest directly. Radiant (infrared) heaters land their warmth on people and tables, so they keep working in a light breeze; add a partial cover and some wind screening, and a patio that once closed in October can welcome diners on most cool evenings.[^s3] The decision is a revenue one, because every heated seat is a table you can fill on a night it would otherwise sit empty.
@@ -77,7 +84,7 @@ During service, warm-up time matters. A heater that is warm the moment a table i
 
 ## Shaping The Space For Warmth
 
-Most patios can be heated beautifully when the design is right. Bromic treats a space as outdoor when at least 30% of its perimeter is permanently open. A partial cover – an awning, pergola or soffit – holds a "heat cloud" that adds a convective boost on top of the radiant warmth.[^s3]
+Most patios can be heated beautifully when the design is right. Gas heaters need the open walls their manual sets: under a roof, no more than two walls, or at least 25% of the total wall area fully open plus 30% of the rest.[^s5] Electric heaters burn nothing and carry no openness rule, so they also suit a glazed or enclosed terrace, within the manual's clearances and the electrical code. [[VERIFY: indoor listing for each electric model – Product team]] A partial cover – an awning, pergola or soffit – holds a "heat cloud" that adds a convective boost on top of the radiant warmth.[^s3]
 
 - **Covered terraces and awnings:** mount electric heaters on the wall or soffit, clear of the path your servers take.
 - **Open courtyards and sidewalks:** freestanding heaters move with the layout; allow one for every four seats.

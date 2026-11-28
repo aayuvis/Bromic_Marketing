@@ -29,7 +29,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Radiant vs conventional heat; wavelength efficiency and warm-up; three factors for choosing fuel; ANSI Z223.1/NFPA 54 and ANSI/NFPA 70; 30% open rule"
+    supports: "Radiant vs conventional heat; wavelength efficiency and warm-up; three factors for choosing fuel; ANSI Z223.1/NFPA 54 and ANSI/NFPA 70"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -52,6 +52,13 @@ sources:
     url: https://www.worksafebc.com/en/resources/health-safety/risk-advisory/carbon-monoxide-exposure-from-heaters-in-outdoor-dining-spaces
     supports: "Gas or propane heaters in enclosed spaces risk carbon monoxide exposure; most manufacturers say they should never be used in an enclosed area; electric heaters are the safest choice for enclosed outdoor spaces"
     verified: true
+  - id: s5
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 Jede Energieart kommt in ihrer eigenen Umgebung zur Geltung. Fest montierte elektrische Infrarot-Heizstrahler passen zu überdachten Terrassen, Pergolen und Außenküchen: Sie werden an Wand oder Decke montiert, brauchen weder Gasleitung noch Abgasführung und wärmen, sobald Sie sie einschalten. Freistehendes Gas passt zu größeren, offenen Flächen, an denen sich nichts montieren lässt. Ein Tungsten Smart-Heat® Freestanding Gas beheizt ca. 20 m², ein Platinum Smart-Heat® Electric ca. 6–13 m²,[^s2] doch Gäste schirmen die Strahlungswärme eines freistehenden Geräts ab, sodass jedes höchstens vier Sitzplätze versorgt – und bei einem Sitzbereich bestimmt das meist die Anzahl. Die richtige Wahl hängt von Ihrer Konstruktion, den vorhandenen Anschlüssen und davon ab, wie Sie den Bereich genießen möchten.
@@ -92,7 +99,7 @@ In Deutschland gelten für Elektroarbeiten DIN VDE 0100 und für Gasarbeiten DVG
 
 - **Ihr Bereich hat ein Dach, eine Deckenuntersicht oder eine Pergola.** Elektrische Heizstrahler werden daran montiert oder darin eingelassen, und der Boden bleibt vollständig frei.
 - **Die Wärme soll wie eingebaut wirken.** Mit Einbaurahmen werden Platinum- und Tungsten-Electric-Heizstrahler bündig in einen Deckenhohlraum eingesetzt.[^s1]
-- **Ihr Bereich ist teilweise umschlossen.** Ohne Verbrennung gibt es kein Abgas, und deshalb verweist WorkSafeBC, eine kanadische Arbeitsschutzbehörde, auf elektrische Heizstrahler, um das Kohlenmonoxid-Risiko auf umschlossenen Terrassen zu senken.[^s4] Der Bereich muss trotzdem als Außenbereich gelten, mit mindestens 30 % des Umfangs dauerhaft offen.[^s1]
+- **Ihr Bereich ist teilweise umschlossen.** Ohne Verbrennung gibt es kein Abgas, und deshalb verweist WorkSafeBC, eine kanadische Arbeitsschutzbehörde, auf elektrische Heizstrahler, um das Kohlenmonoxid-Risiko auf umschlossenen Terrassen zu senken.[^s4] Für Strom gilt keine Offenheitsregel, deshalb kann er auch einen Wintergarten, eine Garage oder eine Werkstatt wärmen, mit den Abständen aus der Anleitung und nach VDE 0100.[^s1] [[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]] Gas ist nur für Außenbereiche gedacht, wie seine Anleitung sie definiert: unter einem Dach mit höchstens zwei Wänden oder, bei mehr Wänden, mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests.[^s5]
 - **Sie möchten Zonen und Zeitpläne.** Affinity Smart-Heat® Controls steuern fest montierte Heizstrahler über die Bromic Smart-Heat App, mit Zonen, Zeitplänen und Timern, und arbeiten mit Amazon Alexa und Google Assistant zusammen. App- und WLAN-Funktionen setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind.[^s2]
 
 ![Ein weißer Heizstrahler, nahtlos zwischen die Lamellen einer Pergola gesetzt](img:l-010-076)

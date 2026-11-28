@@ -68,7 +68,7 @@ sources:
     title: "Outdoor Heating Planning Guide v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Outdoor = at least 30% of perimeter permanently open; heat cloud under partial covers; radiant heat works in mild wind"
+    supports: "heat cloud under partial covers; radiant heat works in mild wind"
     verified: true
   - id: s8
     publisher: Bromic Heating
@@ -77,6 +77,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Platinum Smart-Heat Electric 65–143 ft²; recessed, ceiling or wall mount; Affinity controls and integrations"
     verified: true
+  - id: s9
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 The outdoor room is still the space your clients ask for first. In the American Institute of Architects' 2026 Home Design Trends Survey, outdoor living areas ranked first among special-function rooms, and the AIA reports demand for them rose 10% on 2025[^s1][^s2]. Behind that number sits a quieter change in what people picture. They no longer imagine a patio beside the house; they imagine an outdoor room they can use on a cool evening, with power, structure, lighting and warmth drawn into the design from the very beginning.
@@ -118,7 +125,7 @@ You can see the cost of leaving it late in the finished space. A retrofit heater
 
 A space that welcomes people year-round comes from four decisions, each made early in the design.
 
-1. **How open the space is.** Bromic's planning rule treats a space as outdoor when at least 30% of its perimeter is permanently open, and a partial cover traps a "heat cloud" that adds a convective boost[^s7]. Knowing which side of that line your design sits on shapes every equipment choice that follows.
+1. **How open the space is.** A partial cover traps a "heat cloud" that adds a convective boost[^s7], and openness also decides the fuel. Gas heaters are for outdoor areas only, as their manual defines them: under a roof with no more than two walls, or, with more walls, at least 25% of the total wall area fully open plus 30% of the rest[^s9]. Electric heaters burn nothing, so no openness rule applies, and they can warm a sunroom, garage or workshop where directional radiant heat suits better than forced air, within the manual's clearances and the electrical code. [[VERIFY: indoor listing for each electric model – Product team]] Knowing where your design sits shapes every equipment choice that follows.
 2. **The kind of heat.** Outdoors, warm air simply rises and drifts away. Radiant (infrared) heat warms people and surfaces directly and holds up in light wind[^s7], which is why forced air struggles outside and infrared does the work.
 3. **Where the heaters mount.** Pergola beams, soffits and cantilevers are the natural mounting planes. Deciding early whether heaters will recess, surface-mount or hang lets the structure and ceiling build-up make room for them.
 4. **Power and control.** Circuits, switching and integration with lighting and home automation belong on the electrical drawings from the start, rather than arriving later as a change order.
@@ -136,7 +143,7 @@ Every heater you specify is paired with its controls: an Affinity Smart-Heat® O
 - Outdoor living remains architects' most-requested special-function room in the AIA's 2026 data[^s2].
 - About six in ten new homes get a patio, averaging about 320 ft²[^s4][^s5] – the size of a room, and worth designing with room-level services.
 - Heating is the system most often missed at planning, with 23% of homeowners prioritizing it[^s6].
-- Settle how open the space is (the 30% rule), the kind of heat, the mounting plane and the controls at schematic design.
+- Settle how open the space is (it decides gas or electric), the kind of heat, the mounting plane and the controls at schematic design.
 - Every heater on the drawings comes with its Affinity Smart-Heat® Controls.
 
 ## FAQ

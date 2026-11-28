@@ -81,7 +81,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Radiant heat warms people and objects, not air, and works in light wind; an area is outdoor when at least 30% of its perimeter is permanently open"
+    supports: "Radiant heat warms people and objects, not air, and works in light wind"
     verified: true
   - id: s9
     publisher: Bromic Heating
@@ -90,6 +90,13 @@ sources:
     url: https://www.bromic.com/controls/
     supports: "Dimmer for Platinum, Tungsten and Cobalt electric, 1% steps; On/Off full power; Eclipse series heat and light; wall switch"
     verified: true
+  - id: s10
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 De juiste Bromic-verwarmer begint met drie vragen over je buitenruimte: hoe open die is (open, overdekt of half besloten), welke energiebron je hebt (elektrisch of gas) en hoe je de warmte wilt laten hangen of staan (verzonken, aan het plafond, aan de wand of vrijstaand). Elektrisch is op zijn plek op overdekte en half besloten terrassen, gas in grote, goed geventileerde ruimtes, en vrijstaand op open terrein zonder constructie erboven. Elke geïnstalleerde verwarmer krijgt zijn bediening – een Affinity Smart-Heat On/Off-, Dimmer- of Eclipse-regelaar, of een handbediende wandschakelaar.[^s1]
@@ -141,7 +148,7 @@ Bij de elektrische collecties werken Platinum, Tungsten en Cobalt met een Affini
 
 **Tungsten Freestanding Gas** levert ongeveer 11,1 kW over 20 m², op propaan of aardgas, met een kantelbare kop, wieltjes en een ontwerp dat omvallen tegengaat.[^s1] [[VERIFY: 11,1 kW (Lookbook) of 11,3 kW (productpagina) — productteam]]
 
-Gasverwarmers hebben open lucht om zich heen nodig, en Bromic beschouwt een ruimte als buitenruimte als minstens 30% van de omtrek permanent open is.[^s8] [[VERIFY: de samengevoegde post noemde 25%; bevestig de huidige ventilatieregel — productteam]] Gasverwarmers gaan aan en uit en dimmen niet, dus ze werken met een Affinity On/Off-regelaar, tot 10 verwarmers per kanaal, of met een handbediende wandschakelaar.[^s7] Een gekwalificeerde gasinstallateur sluit vaste gasverwarmers aan volgens NEN 1078; laat vrije afstanden en ventilatie controleren door je gemeente. [[VERIFY: actuele Nederlandse normen voor de installatie van buitenverwarmers — Bromic Benelux distributor]]
+Gasverwarmers hebben open lucht om zich heen nodig: hun handleiding staat ze alleen toe in buitenruimtes, onder een dak met hoogstens twee wanden of, bij meer wanden, met minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest.[^s10] [[VERIFY: de ventilatieregel in de huidige handleiding van elke gasverwarmer – productteam]] Elektrische verwarmers verbranden niets en kennen zo'n regel niet. Gasverwarmers gaan aan en uit en dimmen niet, dus ze werken met een Affinity On/Off-regelaar, tot 10 verwarmers per kanaal, of met een handbediende wandschakelaar.[^s7] Een gekwalificeerde gasinstallateur sluit vaste gasverwarmers aan volgens NEN 1078; laat vrije afstanden en ventilatie controleren door je gemeente. [[VERIFY: actuele Nederlandse normen voor de installatie van buitenverwarmers — Bromic Benelux distributor]]
 
 ## Hoeveel verwarmers heeft je ruimte nodig?
 

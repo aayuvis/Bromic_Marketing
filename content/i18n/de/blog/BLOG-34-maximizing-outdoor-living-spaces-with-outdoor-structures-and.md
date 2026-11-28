@@ -32,7 +32,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, Steps 01 and 06, p.3"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "A space counts as outdoor when at least 30% of its perimeter is permanently open; a partial cover traps a heat cloud that adds a convective boost; radiant heat warms people and objects, not air; US electric heaters follow ANSI/NFPA 70 (NEC), check with the local building authority"
+    supports: "a partial cover traps a heat cloud that adds a convective boost; radiant heat warms people and objects, not air; US electric heaters follow ANSI/NFPA 70 (NEC), check with the local building authority"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -76,6 +76,13 @@ sources:
     url: https://www.bromic.com/product/eclipse-smart-heat-freestanding/
     supports: "Eclipse Dimmer Controller and remote included"
     verified: false
+  - id: s8
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 Am schönsten wärmen Sie eine Außenkonstruktion mit Strahlungsheizern, die an ihr befestigt sind: eingelassen in ein Lamellendach oder eine Untersicht, montiert an einem Pergolabalken oder an einer Wand. Strahlungswärme wärmt die Menschen unter dem Dach statt der Luft, und eine teilweise Überdachung hält einen Teil dieser Wärme zurück.[^s1] Wählen Sie den Heizstrahler passend zur Konstruktion, planen Sie Stromkreis und Steuerung, bevor das Dach geschlossen wird, und Ihr Außenraum empfängt Sie an kalten Abenden ebenso wie an warmen.
@@ -88,7 +95,7 @@ Eine Pergola, eine Cabana oder ein Lamellendach schenkt Ihrem Zuhause einen weit
 
 Dieser Gedanke prägte die Fassung dieses Beitrags von 2023, entstanden mit dem Lamellendach-Hersteller StruXure. Dessen Gründer Scott Selzer argumentierte, dass ein Bereich, in dem sich niemand wohlfühlt, ungenutzt bleibt, und Michael Smith von Bromic beschrieb die Verbindung von Konstruktion und Heizung als naheliegende Ergänzung für das Leben im Freien.[^s6] [[VERIFY: aktuelle Funktionsbezeichnung von Michael Smith (die Seiten weichen ab) und Erlaubnis, beide Aussagen zu behalten — Marketing]]
 
-Auch dem Heizstrahler hilft die Überdachung. Unter einem teilweise geschlossenen Dach sammelt sich ein Teil der Wärme zu einer „Wärmewolke“, die die Strahlungswärme ergänzt.[^s1] Lassen Sie dennoch genug Seiten offen, denn der Planungsleitfaden von Bromic behandelt einen Bereich nur so lange als Außenbereich, wie mindestens 30 % seines Umfangs dauerhaft offen sind.[^s1] Wer eine Konstruktion mit Screens oder Glas rundum schließt, kann ändern, wie sie eingestuft wird; fragen Sie vorher bei Ihrem Bauamt nach.
+Auch dem Heizstrahler hilft die Überdachung. Unter einem teilweise geschlossenen Dach sammelt sich ein Teil der Wärme zu einer „Wärmewolke“, die die Strahlungswärme ergänzt.[^s1] Bei Gas lassen Sie genug Seiten offen: Seine Anleitung erlaubt nur Bereiche unter einem Dach mit höchstens zwei Wänden oder, bei mehr Wänden, mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests.[^s8] Elektro-Heizstrahler verbrennen nichts und kennen keine Offenheitsregel, deshalb passen sie auch zu einer Konstruktion, die rundum mit Screens oder Glas geschlossen ist. [[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]] Wer eine Konstruktion rundum schließt, kann ändern, wie sie eingestuft wird; fragen Sie vorher bei Ihrem Bauamt nach.
 
 ## Der passende Heizstrahler für jede Konstruktion
 

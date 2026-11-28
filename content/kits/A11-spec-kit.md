@@ -33,7 +33,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide v1.2 (US)"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "30% open perimeter definition; ANSI/NFPA 70; 72 in wall / 96 in ceiling guidance; Intertek/UL/CSA marks; recess kits and suspension poles; 208/240/277 V commercial supply"
+    supports: "ANSI/NFPA 70; 72 in wall / 96 in ceiling guidance; Intertek/UL/CSA marks; recess kits and suspension poles; 208/240/277 V commercial supply"
     verified: true
   - id: s3
     publisher: Sweets (Dodge Construction Network)
@@ -135,7 +135,7 @@ Begin with the people who will use the space. A dining table calls for even warm
 
 Platinum coverage by individual wattage is not yet published in this kit. [[VERIFY: coverage and mounting height per Platinum wattage (2300 / 3400 / 4500 W) — Product team]]
 
-A space counts as outdoor when at least 30% of its perimeter is permanently open; a partial roof traps a "heat cloud" that adds a convective boost.[^s2] Size for the open condition, and let the cover add to the comfort.
+A partial roof traps a "heat cloud" that adds a convective boost.[^s2] The heaters in this section are electric and burn nothing, so no openness rule applies: they may serve semi-enclosed and enclosed spaces where directional radiant heat is preferred, within the manual's clearances and mounting heights, its water rating and NFPA 70. [[VERIFY: indoor listing for each electric model – Product team]] Size for the open condition, and let the cover add to the comfort.
 
 ![A heater recessed into a timber soffit on a city roof terrace](img:t-006-016)
 
@@ -354,7 +354,7 @@ With the heater in your model, every view, from the reflected ceiling plan to th
 
 ## Your Planning Checklist
 
-- [ ] Space confirmed as outdoor (at least 30% of the perimeter permanently open).[^s2]
+- [ ] Enclosure confirmed (open, semi-enclosed or enclosed); for an enclosed space, the model's indoor listing checked. [[VERIFY: indoor listing for each electric model – Product team]]
 - [ ] Heater series chosen by use: seated, standing, lounge; coastal exposure noted.
 - [ ] Coverage plan (D4) drawn over the furniture layout and checked by Bromic's design team.
 - [ ] Controls scheduled for every zone: controller type, wall switch, app, any integration.

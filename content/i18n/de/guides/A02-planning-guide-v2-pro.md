@@ -44,7 +44,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "30% open rule, heat cloud, wavelength data, directional heat, code references, accessories, 208/240/277 V options"
+    supports: "heat cloud, wavelength data, directional heat, code references, accessories, 208/240/277 V options"
     verified: true
   - id: s4
     publisher: Bromic Heating
@@ -235,6 +235,13 @@ sources:
     url: https://cdn.shopify.com/s/files/1/0780/6926/8771/files/Bromic-Tungsten-Select-Coastal-LC-Recess-Kit-Instructions.pdf
     supports: "Select 304 or Coastal 316 stainless, powder-coated; minimum cavity 7.5 in; cut-out 61 × 10 in (3/6 kW); 94 in above the floor; 500 mm from the nearest wall and between cut-outs; 200 mm clear at the terminal-box end; between joists, long axis with the joists; slope no more than 1/4 in per 1 in (about 14°), control box at the low end"
     verified: true
+  - id: s31
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 # Die Außenwärme planen: Ausgabe für Planer
@@ -250,7 +257,7 @@ Kommt die Wärme spät, kommt sie oft als Aufputz-Installation, als Decke, die n
 | | Entscheidung | Ergebnis für die Pläne |
 |---|---|---|
 | 01 | Wo sitzen die Menschen? | Beheizte Zonen über Sitzplätzen und Bartheken, m² je Zone, im Deckenspiegel eingezeichnet |
-| 02 | Wie offen ist der Bereich? | Konfiguration und dauerhaft offener Umfang, in % |
+| 02 | Wie offen ist der Bereich? | Konfiguration, Wände und Öffnungen: entscheidet über Gas oder Strom |
 | 03 | Woran kann die Wärme hängen? | Montage je Fläche, Höhen über Fertigfußboden, Einbaudetails |
 | 04 | Wie kühl sind die Abende? | Überdachungs- und Klimafaktor angegeben; Montagehöhe je Nutzung |
 | 05 | Welcher Heizstrahler, wie viele, welche Steuerung? | Modell und Anzahl je Zone, Steuergerät und Kanäle, Wandschalter, App oder GLT |
@@ -277,18 +284,18 @@ Markieren Sie, wo Menschen sitzen, essen, stehen und gehen, und legen Sie die W�
 
 ![Ein eingelassener Heizstrahler neben einem Downlight in einer Holzdecke](img:w-bromic-shoot-may-11-2023-54)
 
-## Frage 02. Bestätigen Sie, dass der Bereich im Freien liegt
+## Frage 02. Bestätigen Sie, wie offen der Bereich ist
 
-Für die Heizungsplanung gilt ein Bereich als Außenbereich, wenn mindestens 30 % seines horizontalen Umfangs dauerhaft offen sind. Eine Überdachung hält eine sanfte Wärmewolke, und die Dimensionierung stützt sich immer auf die Strahlungsheizfläche[^s3].
+Wie geschlossen ein Bereich sein darf, hängt von der Energieart ab. Gas-Heizstrahler sind nur für Außenbereiche gedacht, wie ihre Anleitung sie definiert: unter einem Dach mit höchstens zwei Wänden oder, bei mehr Wänden, mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests[^s31]. Elektro-Heizstrahler verbrennen nichts, deshalb gilt für sie keine Offenheitsregel: Sie eignen sich für teilweise und ganz geschlossene Räume, in denen gerichtete Strahlungswärme gewünscht ist und Warmluft nicht hinkommt oder sich nicht rechnet, etwa Wintergärten, Garagen, Werkstätten und Ställe, mit den Abständen, Montagehöhen und der Schutzart aus der Anleitung und nach VDE 0100. Bei einem Stall prüfen Sie die Elektrovorschriften für landwirtschaftliche Betriebsstätten. [[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]] [[VERIFY: Eignung jedes Modells in Ställen und landwirtschaftlichen Gebäuden, Staub und Feuchtigkeit – Produktteam]] Eine Überdachung hält eine sanfte Wärmewolke, und die Dimensionierung stützt sich immer auf die Strahlungsheizfläche[^s3].
 
-| Konfiguration | Zulässig | Planungshinweis |
-|---|---|---|
-| Offen zum Himmel: Wände ringsum, eine dauerhafte ebenerdige Öffnung | Ja, wenn die Öffnung 30 % oder mehr des Umfangs ausmacht | Keine Wärmewolke; nach der Exposition dimensionieren |
-| Überdacht, zwei Seiten offen | Ja | Wärmewolke unter der Überdachung |
-| Überdacht, drei Wände, 30 % oder mehr offen | Ja | Starke Wärmewolke; Abstände prüfen |
-| Vollständig geschlossen, oder Verglasung und Screens, die unter 30 % schließen | Prüfen | Als Innenraum behandeln; mit der Behörde und Bromic klären |
+| Konfiguration | Gas | Elektro | Planungshinweis |
+|---|---|---|---|
+| Offen zum Himmel, ohne Dach | Ja | Ja | Keine Wärmewolke; nach der Exposition dimensionieren |
+| Überdacht, höchstens zwei Wände | Ja | Ja | Wärmewolke unter der Überdachung |
+| Überdacht, mehr als zwei Wände | Nur mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests[^s31] | Ja | Starke Wärmewolke; Abstände prüfen |
+| Vollständig geschlossen: Wintergarten, Garage, Werkstatt, Stall | Nein | Ja, nach Anleitung und VDE 0100 | Mit der Behörde und Bromic klären |
 
-Regeln nach dem Leitfaden von 2021[^s3].
+Gasregel nach der Gasanleitung[^s31]; Wärmewolke nach dem Leitfaden von 2021[^s3].
 
 ![Überdacht, an einer Seite offen: nach der Exposition dimensionieren](img:w-crown-towers-perth-bromic-tungsten-electric)
 

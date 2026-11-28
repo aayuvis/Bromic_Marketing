@@ -80,7 +80,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, Steps 01 and 06"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Outdoor = at least 30% of perimeter permanently open; US gas heaters follow ANSI Z223.1/NFPA 54; check with local building authorities"
+    supports: "US gas heaters follow ANSI Z223.1/NFPA 54; check with local building authorities"
     verified: true
   - id: s9
     publisher: National Fire Protection Association
@@ -88,6 +88,13 @@ sources:
     year: 2026
     url: https://www.nfpa.org/codes-and-standards/nfpa-58-standard-development/58
     supports: "Primary code source for propane cylinders and installations"
+    verified: false
+  - id: s10
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
 ---
 Eine volle 11-kg-Flüssiggasflasche betreibt einen Terrassenheizstrahler mit ca. 11,1 kW bei voller Leistung rund 14 Stunden, eine 5-kg-Flasche gut 6 Stunden – genug für mehrere lange Abende im Freien. Die Rechnung dahinter ist einfach: Ein Kilogramm Propan enthält rund 14 kWh Energie,[^s1][^s3] und der Heizstrahler verbraucht pro Stunde seine Nennleistung. Eine nur teilweise gefüllte Flasche, ein größeres Gerät oder eine höhere Stufe verkürzen die Laufzeit.
@@ -132,7 +139,7 @@ Flüssiggas bringt Wärme an Orte, die keine Gasleitung und kein leistungsstarke
 
 ## Die frische Luft, die ein Flüssiggas-Heizstrahler braucht
 
-Propan verbrennt und erzeugt dabei Kohlenmonoxid, deshalb gehört es ins Freie. Unser Planungsleitfaden betrachtet einen Bereich als Außenbereich, wenn mindestens 30 % seines Umfangs dauerhaft offen sind.[^s8] Die Angabe „75 % offene Wände“ aus unserem früheren Kaufratgeber ist zurückgezogen.[^s7] Maßgeblich sind die Anleitung Ihres Geräts und die örtlichen Vorschriften. [[VERIFY: Belüftungsanforderung in der Anleitung jedes Flüssiggas-Heizstrahlers — Produktteam]]
+Propan verbrennt und erzeugt dabei Kohlenmonoxid, deshalb gehört es ins Freie. Unsere Gasanleitungen erlauben es nur in Außenbereichen: unter einem Dach mit höchstens zwei Wänden oder mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests.[^s10] Die Angabe „75 % offene Wände“ aus unserem früheren Kaufratgeber ist zurückgezogen.[^s7] Maßgeblich sind die Anleitung Ihres Geräts und die örtlichen Vorschriften. [[VERIFY: Belüftungsanforderung in der Anleitung jedes Flüssiggas-Heizstrahlers — Produktteam]]
 
 In Deutschland richten sich Gasinstallationen nach DVGW-TRGI (Erdgas) und Flüssiggasanlagen nach TRF; in den USA gelten ANSI Z223.1/NFPA 54 sowie NFPA 58 für Flaschen und Lagerung.[^s8][^s9] [[VERIFY: aktuelle VDE- und DVGW-Regeln für Heizstrahler im Außenbereich — Partner Deutschland]] Stimmen Sie Ihre Installation mit Ihrem örtlichen Bauamt und einem Gasinstallateur ab.
 

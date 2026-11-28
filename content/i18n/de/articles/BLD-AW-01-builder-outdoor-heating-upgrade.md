@@ -83,6 +83,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Platinum Smart-Heat Electric 2300/3400/4500 W, approx. 65–143 ft²; Affinity Smart-Heat Controls; Wi-Fi/app features need compatible Affinity controls, sold separately"
     verified: true
+  - id: s10
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 lang: de
 translation_of: BLD-AW-01
 translation_status: machine-draft
@@ -116,7 +123,7 @@ Für Ihren Sonderwunsch ist das eine gute Nachricht. Bodenplatte, Überdachung u
 
 Die meisten Außenbereiche werden still, sobald der Abend kühl wird. In Bromics US-Hausbesitzerumfrage 2026 mit Atomik Research sagten 94 % der Befragten, ihr Außenbereich könnte stärker genutzt werden, und 67 %, dass eine Heizung die Nutzung im Freien verlängert – doch nur 23 % gaben der Heizung in der Planungsphase Priorität[^s8]. Genau hier liegt Ihre Chance als Bauträger: Ihre Käufer wünschen sich diese Abende draußen, und viele wurden in der Bemusterung schlicht nie nach Wärme gefragt.
 
-Strahlungswärme passt wunderbar zu dieser Aufgabe. Sie wärmt Menschen und Oberflächen statt der Luft und wirkt deshalb auch bei leichtem Wind, wo Warmluft versagt. Eine überdachte Terrasse, deren Umfang zu mindestens 30 % dauerhaft offen ist, hält zudem unter dem Dach etwas Wärme, was noch ein wenig mehr Behaglichkeit bringt.
+Strahlungswärme passt wunderbar zu dieser Aufgabe. Sie wärmt Menschen und Oberflächen statt der Luft und wirkt deshalb auch bei leichtem Wind, wo Warmluft versagt. Eine überdachte Terrasse hält zudem unter dem Dach etwas Wärme, was noch ein wenig mehr Behaglichkeit bringt. Elektro-Heizstrahler passen sogar in eine verglaste Veranda oder einen Wintergarten, denn sie verbrennen nichts und kennen keine Offenheitsregel; Gas-Heizstrahler brauchen die offenen Wände, die ihre Anleitung vorgibt.[^s10] [[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]]
 
 ## Wie Aufwertungen im Freien ihren Wert halten
 

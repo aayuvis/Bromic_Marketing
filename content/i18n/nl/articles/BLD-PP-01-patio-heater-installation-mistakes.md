@@ -32,7 +32,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Outdoor = at least 30% of perimeter open; heat cloud under partial cover; radiant works in light wind; outdoor heat cannot be thermostatically controlled; colder climates need more heaters for the same area; wall mounts at least 72 in., ceiling at least 96 in. (varies with output); clearance from ceiling varies with output"
+    supports: "heat cloud under partial cover; radiant works in light wind; outdoor heat cannot be thermostatically controlled; colder climates need more heaters for the same area; wall mounts at least 72 in., ceiling at least 96 in. (varies with output); clearance from ceiling varies with output"
     verified: true
   - id: s3
     publisher: EC&M
@@ -41,6 +41,13 @@ sources:
     url: https://www.ecmweb.com/code-basics/understanding-requirements-appliances
     supports: "Continuous load = maximum current expected for 3 hours or more; branch circuit for continuous-load appliance at not less than 125% of marked rating"
     verified: true
+  - id: s4
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 lang: nl
 translation_of: BLD-PP-01
 translation_status: machine-draft
@@ -73,7 +80,7 @@ De richtlijn van Bromic is minstens 1,83 m boven de vloer voor wandmontage en mi
 
 Een blootgesteld terras heeft meer verwarmers nodig dan een beschut terras. Platinum Smart-Heat® Electric verwarmt ongeveer 6–13 m² per verwarmer en Eclipse Smart-Heat® ongeveer 11 m², en beide zijn benaderingen die afhangen van de omgeving en de installatie[^s1]. Verschillende dingen drijven het aantal op:
 
-- **Hoe open de ruimte is.** Een ruimte geldt als buitenruimte wanneer minstens 30% van de omtrek open is. Een gedeeltelijk dak houdt een 'warmtewolk' vast die helpt, terwijl een volledig open vlonder daar niets aan heeft[^s2].
+- **Hoe open de ruimte is.** Een gedeeltelijk dak houdt een 'warmtewolk' vast die helpt, terwijl een volledig open vlonder daar niets aan heeft[^s2]. Gasverwarmers horen alleen waar hun handleiding dat toestaat: onder een dak met hoogstens twee wanden of, bij meer wanden, met minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest[^s4]. Elektrische verwarmers verbranden niets en kennen geen openheidsregel, dus ze verwarmen ook een afgeschermde veranda, serre of garage, binnen de afstanden uit de handleiding en volgens NEN 1010. [[VERIFY: binnentoepassing van elk elektrisch model – productteam]]
 - **Wind en water.** Stralingswarmte werkt goed bij een lichte wind, maar op een winderige plek aan het water moet er meer warmte op de mensen worden gericht[^s2].
 - **Klimaat.** Hetzelfde terras kan in een koud klimaat meer verwarmers nodig hebben dan in een mild klimaat[^s2].
 

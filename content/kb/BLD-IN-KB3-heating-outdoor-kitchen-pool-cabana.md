@@ -28,7 +28,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, Steps 01, 06 and 07"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Outdoor = at least 30% of the perimeter permanently open; wall mounts at least 72 in, ceiling mounts at least 96 in; NFPA 70 for electric; recess kits and suspension poles; check with the local building authority"
+    supports: "wall mounts at least 72 in, ceiling mounts at least 96 in; NFPA 70 for electric; recess kits and suspension poles; check with the local building authority"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -58,9 +58,16 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately"
     verified: true
+  - id: s6
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
-Plan the heater in the same rough-in as the kitchen's appliances and lighting. In an outdoor kitchen or pool cabana the usual answer is electric infrared in the ceiling, aimed at the seating and the cook's station, on its own circuit with its controller located before the ceiling closes.[^s1][^s2] Ceiling mounts sit at least 96 in above the floor, and the space must keep at least 30% of its perimeter open to count as outdoor.[^s1]
+Plan the heater in the same rough-in as the kitchen's appliances and lighting. In an outdoor kitchen or pool cabana the usual answer is electric infrared in the ceiling, aimed at the seating and the cook's station, on its own circuit with its controller located before the ceiling closes.[^s1][^s2] Ceiling mounts sit at least 96 in above the floor.[^s1] Electric heaters burn nothing, so they carry no openness rule and suit a cabana with walls or doors that close, within the manual's clearances and the electrical code. [[VERIFY: indoor listing for each electric model – Product team]] A gas heater needs the open walls its manual sets: under a roof, no more than two walls, or at least 25% of the total wall area fully open plus 30% of the rest.[^s6]
 
 ## Where The Heat Goes
 

@@ -679,7 +679,7 @@
        ],
        [
         "Can it go in a closed room?",
-        "No. A space counts as outdoor when at least 30% of its perimeter is permanently open."
+        "With electric, yes: it burns nothing, so it can warm a sunroom, garage or workshop, within the manual's clearances and the electrical code. [[VERIFY: indoor listing for each electric model – Product team]] Gas, no: its manual allows it only outdoors, under a roof with no more than two walls, or with at least 25% of the total wall area fully open plus 30% of the rest."
        ]
       ]
      }
@@ -723,7 +723,8 @@
     "data/product-facts.json: principles.radiant",
     "data/product-facts.json: principles.wavelength-by-product",
     "data/product-facts.json: principles.wavelength",
-    "data/product-facts.json: principles.outdoor-definition",
+    "data/product-facts.json: principles.outdoor-definition-gas",
+    "data/product-facts.json: principles.electric-enclosed-spaces",
     "data/product-facts.json: affinity-controls",
     "data/product-marketing/tungsten-electric-series-ii.json: m3 (install_flex, i12)",
     "data/product-marketing/platinum-electric.json: competitive_summary.battlecard, watch",

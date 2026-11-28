@@ -41,7 +41,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "30% open rule, heat cloud, wavelength data, directional heat, code references, accessories, 208/240/277 V options"
+    supports: "heat cloud, wavelength data, directional heat, code references, accessories, 208/240/277 V options"
     verified: true
   - id: s4
     publisher: Bromic Heating
@@ -232,6 +232,13 @@ sources:
     url: https://cdn.shopify.com/s/files/1/0780/6926/8771/files/Bromic-Tungsten-Select-Coastal-LC-Recess-Kit-Instructions.pdf
     supports: "Select 304 or Coastal 316 stainless, powder-coated; minimum cavity 7.5 in; cut-out 61 × 10 in (3/6 kW); 94 in above the floor; 500 mm from the nearest wall and between cut-outs; 200 mm clear at the terminal-box end; between joists, long axis with the joists; slope no more than 1/4 in per 1 in (about 14°), control box at the low end"
     verified: true
+  - id: s31
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 # Plan The Outdoor Heat: Professional Edition
@@ -247,7 +254,7 @@ When heat arrives late, it tends to arrive as surface conduit, a ceiling that no
 | | Decision | Output for the drawings |
 |---|---|---|
 | 01 | Where do people sit? | Heated zones over seating and bar rails, ft² per zone, drawn on the RCP |
-| 02 | How open is it? | Configuration and permanent open perimeter, in % |
+| 02 | How open is it? | Configuration, walls and openings: it decides gas or electric |
 | 03 | What can the heat hang from? | Mount per surface, finished heights AFF, recess details |
 | 04 | How cold are the evenings? | Cover and climate factors stated; mounting height by use |
 | 05 | Which heater, how many, which controls? | Model and count per zone, controller and channels, wall switch, app or BMS |
@@ -274,18 +281,18 @@ Mark where people sit, dine, stand and pass, then lay the heat over those zones 
 
 ![A recessed heater beside a downlight in a timber soffit](img:w-bromic-shoot-may-11-2023-54)
 
-## Question 02. Confirm The Space Is Outdoors
+## Question 02. Confirm How Open The Space Is
 
-For heating design, a space is outdoor when at least 30% of its horizontal perimeter is permanently open. A cover holds a gentle heat cloud, and sizing always rests on radiant coverage[^s3].
+How closed a space may be depends on the fuel. Gas heaters are for outdoor areas only, as their manual defines them: under a roof with no more than two walls, or, with more walls, at least 25% of the total wall area fully open plus 30% of the rest[^s31]. Electric heaters burn nothing, so no openness rule applies: they suit semi-enclosed and enclosed spaces where directional radiant heat is preferred and forced air cannot reach or does not pay its way, such as sunrooms, garages, workshops and barns, within the manual's clearances, mounting heights and water rating and the electrical code. For a barn, check the electrical code for agricultural buildings. [[VERIFY: indoor listing for each electric model – Product team]] [[VERIFY: suitability of each model in livestock and agricultural buildings, dust and moisture – Product team]] A cover holds a gentle heat cloud, and sizing always rests on radiant coverage[^s3].
 
-| Configuration | Qualifies | Design note |
-|---|---|---|
-| Open to the sky: walls round, one permanent ground-level opening | Yes, if the opening is 30% or more of the perimeter | No heat cloud; size for the exposure |
-| Covered, two sides open | Yes | Heat cloud under the cover |
-| Covered, three walls, 30% or more open | Yes | Strong heat cloud; check clearances |
-| Fully enclosed, or glazing and screens that close below 30% | Check | Treat as enclosed; confirm with the AHJ and Bromic |
+| Configuration | Gas | Electric | Design note |
+|---|---|---|---|
+| Open to the sky, no roof | Yes | Yes | No heat cloud; size for the exposure |
+| Covered, no more than two walls | Yes | Yes | Heat cloud under the cover |
+| Covered, more than two walls | Only with at least 25% of the total wall area fully open plus 30% of the rest[^s31] | Yes | Strong heat cloud; check clearances |
+| Fully enclosed: sunroom, garage, workshop, barn | No | Yes, within the manual and the electrical code | Confirm with the AHJ and Bromic |
 
-Rules per the 2021 guide[^s3].
+Gas rule per the gas manual[^s31]; heat cloud per the 2021 guide[^s3].
 
 ![Covered, open along one side: size for the exposure](img:w-crown-towers-perth-bromic-tungsten-electric)
 

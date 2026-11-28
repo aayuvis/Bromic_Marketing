@@ -390,10 +390,11 @@ const html = `<!doctype html><html lang="en-US"><head><meta charset="utf-8">
   <div class="qs">
     <div class="q"><span class="no">1</span><div><h3>Is There A Roof, Wall Or Post?</h3><ul>
       <li><b>No:</b> Eclipse Smart-Heat® Freestanding for heat and light, or the Tungsten Smart-Heat® Freestanding Gas tower on propane or natural gas.</li>
-      <li><b>Yes:</b> mount it, and go to question two. A space counts as outdoor when at least 30% of its perimeter is permanently open.</li></ul></div></div>
+      <li><b>Yes:</b> mount it, and go to question two.</li></ul></div></div>
     <div class="q"><span class="no">2</span><div><h3>Electric Or Gas?</h3><ul>
       <li><b>Electric</b> dims with an Affinity Dimmer and can recess flush.</li>
-      <li><b>Gas</b> is on or off, mounts under cover at least 8 ft up and needs 110 V for ignition: Tungsten Gas in matte black, or Platinum Gas in black or stainless.</li></ul></div></div>
+      <li><b>Gas</b> is on or off, mounts under cover at least 8 ft up and needs 110 V for ignition: Tungsten Gas in matte black, or Platinum Gas in black or stainless.</li>
+      <li><b>Enclosed?</b> A sunroom, garage or workshop takes electric, which burns nothing. Gas needs the open walls its manual sets: under a roof, no more than two walls, or at least 25% of the total wall area fully open plus 30% of the rest.</li></ul></div></div>
     <div class="q"><span class="no">3</span><div><h3>How Should It Look?</h3><ul>
       <li><b>Flush in a shallow ceiling:</b> Tungsten Select or Coastal (7.5 in), or Platinum Electric (7.1 in).</li>
       <li><b>On a pitched ceiling, a pergola, or up to 6 kW and 277 V:</b> Tungsten Series II.</li>

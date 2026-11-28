@@ -31,7 +31,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, Steps 01, 06 and 07"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Outdoor = at least 30% of perimeter permanently open; a partial cover traps a heat cloud; US electric heaters ANSI/NFPA 70, gas ANSI Z223.1/NFPA 54 (placement, ventilation, clearance to combustibles); wall 72 in, ceiling 96 in; clearance from ceiling varies with output; heat deflectors reduce top clearance; check with local building authorities"
+    supports: "a partial cover traps a heat cloud; US electric heaters ANSI/NFPA 70, gas ANSI Z223.1/NFPA 54 (placement, ventilation, clearance to combustibles); wall 72 in, ceiling 96 in; clearance from ceiling varies with output; heat deflectors reduce top clearance; check with local building authorities"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -82,6 +82,13 @@ sources:
     url: https://www.nfpa.org/education-and-research/home-fire-safety/heating
     supports: "Keep anything that can burn at least 3 feet from heating equipment"
     verified: false
+  - id: s9
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 Ja, met de juiste verwarmer en vrije afstanden blijft je paviljoen tot diep in de avond warm en uitnodigend. Een elektrische infraroodverwarmer op het frame is de eenvoudigste keuze: hij werkt zonder vlam en zonder uitlaatgassen, en stuurt de warmte rechtstreeks naar de plek waar je zit. Een gasverwarmer kan werken onder een paviljoen met open zijden, op de minimale hoogte van Bromic en met de vrije afstand tot het dak uit de handleiding. Controleer eerst of de constructie de verwarmer kan dragen, en laat hem installeren door een gekwalificeerde vakman.[^s1][^s7]
 
@@ -97,7 +104,7 @@ Ja, met de juiste verwarmer en vrije afstanden blijft je paviljoen tot diep in d
 | Aansluiting | Een eigen groep, aangelegd door een elektrotechnisch installateur | Een gasleiding of propaanfles, aangesloten door een gasinstallateur |
 | Voorschriften | NEN 1010 in Nederland (VS: ANSI/NFPA 70[^s1]) | NEN 1078 in Nederland (VS: ANSI Z223.1/NFPA 54[^s1]) |
 
-Een gedeeltelijk dak geeft een welkome bonus, zoals onze Planning Guide beschrijft: de overkapping houdt een "warmtewolk" vast die de warmte eronder versterkt.[^s1] Voor gas beschouwt dezelfde gids een ruimte pas als buitenruimte als minstens 30% van de omtrek permanent open is.[^s1] Meer over daken en overkappingen lees je in [verwarmers onder een overdekt terras](item:RES-PP-KB1).
+Een gedeeltelijk dak geeft een welkome bonus, zoals onze Planning Guide beschrijft: de overkapping houdt een "warmtewolk" vast die de warmte eronder versterkt.[^s1] Voor gas staat de handleiding alleen ruimtes toe onder een dak met hoogstens twee wanden of, bij meer wanden, met minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest.[^s9] Elektrische verwarmers verbranden niets, dus ook een paviljoen met schermen of wanden die dicht kunnen past bij hen, binnen de afstanden uit de handleiding en volgens NEN 1010. [[VERIFY: binnentoepassing van elk elektrisch model – productteam]] Meer over daken en overkappingen lees je in [verwarmers onder een overdekt terras](item:RES-PP-KB1).
 
 ## Voordat je een verwarmer monteert
 

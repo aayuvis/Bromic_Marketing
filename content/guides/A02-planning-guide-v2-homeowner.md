@@ -41,7 +41,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "30% open rule, heat cloud, radiant principle, wavelength table, code references"
+    supports: "heat cloud, radiant principle, wavelength table, code references"
     verified: true
   - id: s4
     publisher: Bromic Heating
@@ -204,6 +204,13 @@ sources:
     url: https://www.bromic.com/warranty/
     supports: "Tungsten Smart-Heat Electric Series II: Select and Coastal 3-year warranty on the heater, 7 years on the elements; Classic 2 years"
     verified: true
+  - id: s27
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 # Plan Your Outdoor Heat: Homeowner Edition
@@ -244,14 +251,14 @@ Warmth is for people, not floors. Measure where everyone actually gathers, aroun
 
 ## Question 02. How Open Is It?
 
-Radiant heat is made for the outdoors. A space counts as outdoor when at least 30% of its perimeter is permanently open[^s3], and a roof works in your favor.
+Radiant heat is made for the outdoors. A roof works in your favor[^s3]. Gas heaters need the open walls their manual sets: under a roof, no more than two walls, or at least 25% of the total wall area fully open plus 30% of the rest[^s27]. Electric heaters burn nothing and carry no openness rule, so they also warm a sunroom or garage, within the manual's clearances and the electrical code. [[VERIFY: indoor listing for each electric model – Product team]]
 
-| Your space | Outdoor? | What it means for the heat |
+| Your space | Gas or electric? | What it means for the heat |
 |---|---|---|
-| Open to the sky: a courtyard or terrace with no roof | Yes | No roof to hold warmth, so plan a little more heat |
-| Covered, two sides open: a porch or loggia under a roof | Yes | The roof holds warmth over the seats |
-| Three walls, 30% or more of the edge open | Yes | Still outdoor, with the strongest heat cloud |
-| Fully enclosed | No | Not an outdoor space: talk to a designer |
+| Open to the sky: a courtyard or terrace with no roof | Both | No roof to hold warmth, so plan a little more heat |
+| Covered, two sides open: a porch or loggia under a roof | Both | The roof holds warmth over the seats |
+| Three walls | Electric; gas only with at least 25% of the total wall area fully open plus 30% of the rest[^s27] | The strongest heat cloud |
+| Fully enclosed: a sunroom or garage | Electric only | Directional radiant heat suits it; talk to a designer |
 
 ### A Roof Keeps Warmth In
 

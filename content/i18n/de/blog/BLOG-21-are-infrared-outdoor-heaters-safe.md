@@ -31,7 +31,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, Steps 01, 04, 06 and 07"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Radiant heat warms people and objects, not air; an outdoor area is at least 30% permanently open; US gas heaters follow ANSI Z223.1/NFPA 54 (placement, ventilation, clearance to combustibles), electric follow ANSI/NFPA 70; wall mounts 72 in, ceiling 96 in; gas and electric appliances must carry a certification mark (Intertek/UL/CSA); check with local building authorities; heat deflectors reduce top clearance"
+    supports: "Radiant heat warms people and objects, not air; US gas heaters follow ANSI Z223.1/NFPA 54 (placement, ventilation, clearance to combustibles), electric follow ANSI/NFPA 70; wall mounts 72 in, ceiling 96 in; gas and electric appliances must carry a certification mark (Intertek/UL/CSA); check with local building authorities; heat deflectors reduce top clearance"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -75,6 +75,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Affinity Smart-Heat Controls: On/Off, Dimmer, Eclipse controller, manual wall switch; app schedules and timers; Wi-Fi and app features need compatible Affinity controls, sold separately; Tungsten Freestanding anti-tilt; Eclipse Freestanding weighted base"
     verified: true
+  - id: s8
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 Ja – Infrarot-Heizstrahler für draußen sind sicher, wenn der Typ zu Ihrem Bereich passt, das Gerät geprüft ist, es nach Vorschrift und Anleitung installiert wird und alles Brennbare gut auf Abstand bleibt. Elektrisches Infrarot verbrennt keinen Brennstoff, erzeugt daher kein Kohlenmonoxid und ist auf überdachten Terrassen zu Hause, während Gas-Infrarot freie Luft braucht. Montieren Sie jeden Heizstrahler mindestens in den von Bromic angegebenen Höhen und lassen Sie ihn nie unbeaufsichtigt laufen.[^s1][^s3]
@@ -99,7 +106,7 @@ In den USA gelten dafür der National Electrical Code (ANSI/NFPA 70) sowie für 
 
 ## Wie offen ein Bereich für Gas sein muss
 
-Der Planungsleitfaden von Bromic behandelt einen Bereich als Außenbereich, wenn mindestens 30 % seines Umfangs dauerhaft offen sind.[^s1] Zwei ältere Bromic-Beiträge nannten andere Werte, 25 % offene Wandfläche und 75 % offene Wände,[^s3] und beide werden hier zurückgezogen. Maßgeblich für Ihre Terrasse ist die Installationsanleitung des Heizstrahlers, zusammen mit der DVGW-TRGI bzw. TRF, so wie Ihre zuständige Behörde sie anwendet. [[VERIFY: die Belüftungsanforderung in den Anleitungen von Platinum Gas, Tungsten Gas und Tungsten Freestanding — Produktteam]]
+Die Gasanleitungen von Bromic erlauben Gas-Heizstrahler nur in Außenbereichen, wie sie sie definieren: unter einem Dach mit höchstens zwei Wänden oder, bei mehr Wänden, mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests.[^s8] Das ersetzt die Werte aus unserem Planungsleitfaden von 2021[^s1] und aus zwei älteren Beiträgen.[^s3] Elektro-Heizstrahler verbrennen nichts und kennen keine Offenheitsregel. Maßgeblich für Ihre Terrasse ist die Installationsanleitung des Heizstrahlers, zusammen mit der DVGW-TRGI bzw. TRF, so wie Ihre zuständige Behörde sie anwendet. [[VERIFY: die Belüftungsanforderung in den Anleitungen von Platinum Gas, Tungsten Gas und Tungsten Freestanding — Produktteam]]
 
 ## Montagehöhen und Abstände für jedes Modell
 

@@ -31,7 +31,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, pp.3–4 (Understanding the challenges; Step 01; Step 02)"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Forced air is ineffective outdoors; hot air rises and dissipates; radiant heat warms objects not air and works in mild wind; outdoor heat cannot be thermostatically controlled; outdoor = at least 30% of perimeter permanently open; partial cover creates a heat cloud; wind direction and proximity to water are planning factors"
+    supports: "Forced air is ineffective outdoors; hot air rises and dissipates; radiant heat warms objects not air and works in mild wind; outdoor heat cannot be thermostatically controlled; partial cover creates a heat cloud; wind direction and proximity to water are planning factors"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -60,6 +60,13 @@ sources:
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
     supports: "Tungsten Electric 65–160 ft², Affinity On/Off or Dimmer and manual wall switch; Eclipse Freestanding 121 ft², Eclipse Dimmer Controller and remote included"
+    verified: false
+  - id: s6
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
 ---
 
@@ -91,7 +98,7 @@ Kies voor een open vlonder of dakterras middengolfwarmte die tot aan de tafel re
 
 ## Hoe een dak de warmte versterkt
 
-Een dak, overstek of gesloten pergola houdt een laag warme lucht vast, die wij de warmtewolk noemen, en geeft de stralingswarmte eronder een zachte extra duw door convectie[^s1]. Houd minstens 30% van de omtrek blijvend open, dan geldt de ruimte nog als buitenruimte[^s1]. Open lamellen houden heel weinig warmte vast, dus plan ze als open hemel.
+Een dak, overstek of gesloten pergola houdt een laag warme lucht vast, die wij de warmtewolk noemen, en geeft de stralingswarmte eronder een zachte extra duw door convectie[^s1]. Bij gas blijven de wanden zo open als de handleiding voorschrijft[^s6]; elektrische verwarmers verbranden niets en kennen geen openheidsregel. Open lamellen houden heel weinig warmte vast, dus plan ze als open hemel.
 
 ## Efficiënte warmte, gericht op waar je zit
 

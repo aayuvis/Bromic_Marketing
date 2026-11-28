@@ -82,6 +82,13 @@ sources:
     url: "internal: Bromic AIA/CES course deck, not public"
     supports: "Bromic guidance: start with a heat map of where people gather; heaters compete with lighting, ducts and fans for ceiling space, so coordinate early with the MEP and lighting teams; match the heater finish to the surrounding materials"
     verified: false
+  - id: s9
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 Specify outdoor heating at schematic design, because it shapes decisions that are hard to change once the space is built: a dedicated circuit or gas line to each position, blocking and recess openings in the soffit, the place for the controls, and the path the installation takes through inspection. Planned early, the heat disappears gracefully into the architecture. Left until the end, it can mean opening a finished ceiling, settling for a surface-mounted compromise or living with a heater nobody planned for.
 
@@ -117,7 +124,7 @@ We begin every heat plan with a map of where people will gather, dine and linger
 
 ## What Belongs On The Drawings, Stage By Stage
 
-**Schematic design.** Decide which spaces are heated, choose electric or gas, and show heater positions on the reflected ceiling plan. Bromic defines a space as outdoor when at least 30% of its perimeter is permanently open, and a partial cover helpfully holds in a little warmth.[^s2]
+**Schematic design.** Decide which spaces are heated, choose electric or gas, and show heater positions on the reflected ceiling plan. A partial cover helpfully holds in a little warmth.[^s2] Gas needs the open walls its manual sets[^s9]; electric burns nothing and carries no openness rule, so it also suits a sunroom or an enclosed porch. [[VERIFY: indoor listing for each electric model – Product team]]
 
 **Design development.** Fix the mounting type. Platinum Smart-Heat Electric (2300, 3400 or 4500 W) mounts recessed, on the ceiling or on the wall, and recessing needs its kit and cavity drawn at this stage, well before trim.[^s3] Hold our minimum mounting heights: at least 72 in. above the floor on a wall and at least 96 in. on a ceiling, varying with output.[^s2]
 

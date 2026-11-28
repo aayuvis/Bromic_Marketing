@@ -33,7 +33,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Outdoor = at least 30% of perimeter open; heat cloud under partial cover; radiant works in light wind; outdoor heat cannot be thermostatically controlled; colder climates need more heaters for the same area; wall mounts at least 72 in., ceiling at least 96 in. (varies with output); clearance from ceiling varies with output"
+    supports: "heat cloud under partial cover; radiant works in light wind; outdoor heat cannot be thermostatically controlled; colder climates need more heaters for the same area; wall mounts at least 72 in., ceiling at least 96 in. (varies with output); clearance from ceiling varies with output"
     verified: true
   - id: s3
     publisher: EC&M
@@ -42,6 +42,13 @@ sources:
     url: https://www.ecmweb.com/code-basics/understanding-requirements-appliances
     supports: "Continuous load = maximum current expected for 3 hours or more; branch circuit for continuous-load appliance at not less than 125% of marked rating"
     verified: true
+  - id: s4
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 When a homeowner says their patio heater is not warm enough, the cause is usually set long before the first evening outdoors: a heater mounted too high or too far from the seating, asked to cover more area than it can in that wind, or running on the wrong voltage. A heater that keeps tripping is most often on an undersized or shared circuit. Each of these is decided at plan and rough-in, which is exactly where you can design them out.
@@ -70,7 +77,7 @@ Bromic's guidance is at least 72 in. above the floor for wall mounts and at leas
 
 An exposed patio needs more heaters than a sheltered one. Platinum Smart-Heat® Electric covers approx. 65–143 ft² per heater and Eclipse Smart-Heat® approx. 121 ft², and both figures are approximate, depending on environment and installation[^s1]. Several things push the count up:
 
-- **How open the space is.** An area counts as outdoor when at least 30% of its perimeter is open. A partial roof holds a "heat cloud" that helps, while a fully open deck gets none of that benefit[^s2].
+- **How open the space is.** A partial roof holds a "heat cloud" that helps, while a fully open deck gets none of that benefit[^s2]. Gas heaters go only where their manual allows: under a roof with no more than two walls, or, with more walls, at least 25% of the total wall area fully open plus 30% of the rest[^s4]. Electric heaters burn nothing and carry no openness rule, so they can also heat a screened porch, sunroom or garage, within the manual's clearances and the electrical code. [[VERIFY: indoor listing for each electric model – Product team]]
 - **Wind and water.** Radiant heat works well in light wind, though a breezy, waterside site needs more heat directed onto the people[^s2].
 - **Climate.** The same patio can need more heaters in a cold state than in a mild one[^s2].
 

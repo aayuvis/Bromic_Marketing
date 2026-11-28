@@ -36,7 +36,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide v1.2 (US)"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "30% open perimeter definition; ANSI/NFPA 70; 72 in wall / 96 in ceiling guidance; Intertek/UL/CSA marks; recess kits and suspension poles; 208/240/277 V commercial supply"
+    supports: "ANSI/NFPA 70; 72 in wall / 96 in ceiling guidance; Intertek/UL/CSA marks; recess kits and suspension poles; 208/240/277 V commercial supply"
     verified: true
   - id: s3
     publisher: Sweets (Dodge Construction Network)
@@ -138,7 +138,7 @@ Beginnen Sie mit den Menschen, die den Bereich nutzen werden. Ein Esstisch verla
 
 Die Heizfläche je Platinum-Leistungsstufe ist in diesem Paket noch nicht veröffentlicht. [[VERIFY: Heizfläche und Montagehöhe je Platinum-Leistung (2300 / 3400 / 4500 W) — Produktteam]]
 
-Ein Bereich gilt als Außenbereich, wenn mindestens 30 % seines Umfangs dauerhaft offen sind; ein Teildach hält eine „Wärmewolke“ zurück, die einen zusätzlichen konvektiven Effekt bringt.[^s2] Legen Sie die Anlage für den offenen Zustand aus, und lassen Sie die Überdachung zusätzlich zur Behaglichkeit beitragen.
+Ein Teildach hält eine „Wärmewolke“ zurück, die einen zusätzlichen konvektiven Effekt bringt.[^s2] Die Heizstrahler dieses Abschnitts sind elektrisch und verbrennen nichts, deshalb gilt keine Offenheitsregel: Sie dürfen teilweise und ganz geschlossene Räume versorgen, in denen gerichtete Strahlungswärme gewünscht ist, mit den Abständen und Montagehöhen aus der Anleitung, ihrer Schutzart und nach VDE 0100. [[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]] Legen Sie die Anlage für den offenen Zustand aus, und lassen Sie die Überdachung zusätzlich zur Behaglichkeit beitragen.
 
 ![Eingelassener Heizstrahler in einer Holzuntersicht auf einer Dachterrasse in der Stadt](img:t-006-016)
 
@@ -357,7 +357,7 @@ Mit dem Heizstrahler in Ihrem Modell zeigt jede Ansicht, vom Deckenspiegel bis z
 
 ## Ihre Checkliste für die Planung
 
-- [ ] Bereich als Außenbereich bestätigt (mindestens 30 % des Umfangs dauerhaft offen).[^s2]
+- [ ] Einhausung bestätigt (offen, teilweise oder ganz geschlossen); bei einem geschlossenen Raum die Zulassung des Modells für Innenräume geprüft. [[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]]
 - [ ] Serie nach Nutzung gewählt: Sitzen, Stehen, Lounge; Küstenlage vermerkt.
 - [ ] Heizflächenplan (D4) über dem Möblierungsplan gezeichnet und vom Bromic-Planungsteam geprüft.
 - [ ] Steuerung für jede Zone festgelegt: Art des Steuergeräts, Wandschalter, App, etwaige Integration.

@@ -10,7 +10,7 @@ summary: "Warum mittelwelliges Infrarot, der Wellenbereich der elektrischen Brom
 primary_keyword: "[[VERIFY: local keyword research — 454 Creative]]"
 secondary_keywords: []
 ai_prompt: "Was ist der Unterschied zwischen kurzwelligen und langwelligen Infrarot-Heizstrahlern?"
-meta_description: "Strahlungswärme im Freien planen: Kurz-, Mittel- und Langwelle im Vergleich nach Heizfläche, Reichweite, Glühen, Aufheizzeit, Montagehöhe und der 30-%-Regel."
+meta_description: "Strahlungswärme im Freien planen: Kurz-, Mittel- und Langwelle im Vergleich nach Heizfläche, Reichweite, Glühen, Aufheizzeit, Montagehöhe und Einhausung."
 cta: {label: "Planning Guide (Fachausgabe) herunterladen", asset: A02}
 hero: l-010-071
 images: [l-013-111, l-004-012]
@@ -36,7 +36,7 @@ sources:
     title: "Outdoor Heating Planning Guide v1.2, pp.3–4, Step 06"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Radiant heat warms objects not air and resists mild wind; outdoor cannot be thermostatically controlled; outdoor = ≥30% perimeter permanently open; heat cloud; wall ≥72 in, ceiling ≥96 in, varies with output"
+    supports: "Radiant heat warms objects not air and resists mild wind; outdoor cannot be thermostatically controlled; heat cloud; wall ≥72 in, ceiling ≥96 in, varies with output"
     verified: true
   - id: s3
     publisher: Bromic Heating
@@ -59,6 +59,13 @@ sources:
     url: https://lawfilesext.leg.wa.gov/law/WAC/WAC%20%2051%20%20TITLE/WAC%20%2051%20-%2011C%20CHAPTER/WAC%20%2051%20-%2011C-40392.htm
     supports: "Heat provided outside a building must be radiant and controlled by an occupancy sensor or timer switch"
     verified: true
+  - id: s6
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 Denken Sie an das ferne Ende des Tisches, eine Stunde nach Sonnenuntergang. Mittelwelliges Infrarot, der Wellenbereich, den Bromic für Platinum, Eclipse und Tungsten Smart-Heat® Electric gewählt hat, ist für genau diesen Platz entwickelt: Seine Wärme deckt mehr Fläche ab, hebt die Temperatur stärker an und reicht weiter vom Heizstrahler, mit einem sanften Licht, das den Blick und die Gesichter am Tisch so lässt, wie sie sind [[VERIFY: Testdaten Mittelwelle zur Heizfläche — Produktteam]] [[VERIFY: Testdaten Mittelwelle zum Temperaturanstieg — Produktteam]] [[VERIFY: Testdaten Mittelwelle zur Reichweite der Wärme — Produktteam]] [[VERIFY: Testdaten Mittelwelle zu fehlendem störendem Glühen — Produktteam]]. Es erreicht seine volle Wärme in etwa 30 Sekunden[^s1]. Kurzwelle wärmt sofort[^s1], doch ihr starkes Glühen und ihre Blendung können einen Raum beherrschen [[VERIFY: sichtbares Glühen und Blendung der Kurzwelle — Produktteam]]. Langwelle braucht etwa fünf Minuten zum Aufheizen und verliert bei einer Brise einen großen Teil ihrer Wirkung[^s1]. Spezifizieren Sie Mittelwelle für die Bereiche, in denen Menschen zusammenkommen, und platzieren Sie sie dort, wo sie sitzen, statt sie gleichmäßig über die Grundfläche zu verteilen.
 
@@ -90,7 +97,7 @@ Als Faustregel gilt: Je exponierter der Raum, desto mehr lohnt sich ein Heizstra
 
 ## Wie die Einhausung Ihre Spezifikation prägt
 
-Bromic betrachtet eine Fläche als Außenbereich, wenn mindestens 30 % ihres horizontalen Umfangs dauerhaft offen sind[^s2]. Unterhalb dieser Schwelle verhält sie sich zunehmend wie ein Raum, und es können Regeln für Lüftung und Geräte in Innenräumen gelten; klären Sie das daher mit dem zuständigen Bauamt.
+Wie geschlossen ein Raum sein darf, hängt von der Energieart ab. Gas-Heizstrahler sind nur für Außenbereiche gedacht, wie ihre Anleitung sie definiert: unter einem Dach mit höchstens zwei Wänden oder, bei mehr Wänden, mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests[^s6]. Elektro-Heizstrahler verbrennen nichts, deshalb gilt für sie keine Offenheitsregel: Sie eignen sich für teilweise und ganz geschlossene Räume, in denen gerichtete Strahlungswärme gewünscht ist und Warmluft nicht hinkommt oder sich nicht rechnet, etwa Wintergärten, Garagen, Werkstätten im Freien und Ställe. Jeder folgt weiterhin den Abständen, Montagehöhen und der Schutzart aus der Anleitung und VDE 0100, und bei einem Stall prüfen Sie die Elektrovorschriften für landwirtschaftliche Betriebsstätten. [[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]] [[VERIFY: Eignung jedes Modells in Ställen und landwirtschaftlichen Gebäuden, Staub und Feuchtigkeit – Produktteam]] Klären Sie die Einhausung mit dem zuständigen Bauamt.
 
 Innerhalb des Außenbereichs macht die Überdachung einen echten Unterschied. Ein Dach oder ein tiefer Überstand hält eine Schicht warmer Luft, die „Wärmewolke“, die die Strahlungsleistung um einen konvektiven Anteil ergänzt[^s2]. Derselbe Heizstrahler leistet unter einer Untersicht mehr als auf einem offenen Deck, deshalb lohnt es sich, für die tatsächliche Situation zu planen – eine überdachte Terrasse mit einer offenen Seite verhält sich ganz anders als eine Pergola mit geöffneten Lamellen.
 
@@ -99,7 +106,8 @@ Innerhalb des Außenbereichs macht die Überdachung einen echten Unterschied. Ei
 | Ganz offen, keine Überdachung | Nur Strahlung; Mittelwelle spezifizieren, engere Abstände |
 | Teilüberdachung (Untersicht, Auskragung, geschlossene Pergola) | Die Wärmewolke bringt konvektiven Gewinn; an der Untersicht montieren |
 | Geöffnete Lamellen oder Lattendach | Kaum Wärmewolke; bei der Bemessung wie offen behandeln |
-| Weniger als 30 % des Umfangs offen | Nach Bromic kein Außenbereich; örtliche Vorschriften prüfen |
+| Gas, geschlossener als seine Anleitung erlaubt | Gas scheidet aus; Elektro planen[^s6] |
+| Elektro, teilweise oder ganz geschlossen | Keine Offenheitsregel; Abstände aus der Anleitung und VDE 0100 einhalten, mit dem zuständigen Bauamt abstimmen |
 
 ## Wie die Montagehöhe die spürbare Wärme verändert
 
@@ -129,7 +137,7 @@ Jeder Bromic Heizstrahler wird von Anfang an mit seiner Affinity Smart-Heat® St
 ## Das Wichtigste in Kürze
 
 - Mittelwelle, Bromics Wahl für seine elektrischen Heizstrahler, liegt bei Heizfläche, Temperaturanstieg und Reichweite der Wärme vorn, ohne störendes Glühen [[VERIFY: Testdaten Mittelwelle zur Heizfläche — Produktteam]] [[VERIFY: Testdaten Mittelwelle zum Temperaturanstieg — Produktteam]] [[VERIFY: Testdaten Mittelwelle zur Reichweite der Wärme — Produktteam]] [[VERIFY: Testdaten Mittelwelle zu fehlendem störendem Glühen — Produktteam]]. Sie wärmt in etwa 30 Sekunden; Langwelle braucht ~5 min und ist am windempfindlichsten[^s1].
-- Ein Raum gilt als Außenbereich, wenn 30 % oder mehr des Umfangs dauerhaft offen sind, und eine Überdachung ergänzt eine Wärmewolke[^s2].
+- Gas braucht die offenen Wände aus seiner Anleitung[^s6]; Elektro kennt keine Offenheitsregel und passt in Wintergärten, Garagen, Werkstätten und Ställe. Eine Überdachung ergänzt eine Wärmewolke[^s2].
 - Die Intensität sinkt mit der Entfernung; halten Sie daher die Mindesthöhen von 1,8 m an der Wand und 2,4 m an der Decke ein und bestätigen Sie sie je Modell[^s2].
 - Gehen Sie von der Heizfläche im Lookbook aus und passen Sie sie dann an Exposition, Höhe und Überdachung an[^s3].
 - Spezifizieren Sie zu jedem Heizstrahler die Affinity Smart-Heat® Steuerung.

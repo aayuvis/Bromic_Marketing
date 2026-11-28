@@ -27,7 +27,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, pp.3–4 (Understanding the challenges; Step 01; Step 02)"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Hot air rises and dissipates outdoors, forced air ineffective; outdoor heat cannot be thermostatically controlled; radiant heat warms objects not air and works in mild wind; two transfer methods (convection, infrared); direct heat (short and medium wave) most efficient; indirect heat (medium and long wave) slower and more wind-susceptible; directional vs non-directional; outdoor = 30% or more of perimeter permanently open; heat cloud under partial cover"
+    supports: "Hot air rises and dissipates outdoors, forced air ineffective; outdoor heat cannot be thermostatically controlled; radiant heat warms objects not air and works in mild wind; two transfer methods (convection, infrared); direct heat (short and medium wave) most efficient; indirect heat (medium and long wave) slower and more wind-susceptible; directional vs non-directional; heat cloud under partial cover"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -64,6 +64,13 @@ sources:
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
     supports: "Tungsten Electric 2,000–6,000 W, 65–160 ft²; 4000/6000 W have two separately controllable elements; Affinity On/Off or Dimmer and manual wall switch"
     verified: false
+  - id: s7
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 lang: de
 translation_of: BLOG-16
 translation_status: machine-draft
@@ -87,7 +94,7 @@ Wärme bewegt sich auf drei Wegen. Wärmeleitung braucht Kontakt und spielt dahe
 
 Der Bromic-Planungsleitfaden fasst es in einem einzigen Satz zusammen: Eine Heizung im Freien lässt sich nicht über ein Thermostat regeln[^s1]. Unter offenem Himmel gibt es kein Luftvolumen, das sich auf einem Sollwert halten ließe.
 
-<div class="diagram">Diagramm: Schnitt durch eine überdachte Terrasse. Linke Hälfte: ein Konvektionsheizer, dessen Warmluftpfeile zur Untersicht aufsteigen und mit dem Wind über die offene Seite entweichen. Rechte Hälfte: ein an der Wand montierter Strahlungsheizer, dessen gerade Pfeile auf sitzende Menschen, Tisch und Boden treffen; ein schattiertes Band unter der Untersicht ist mit „Wärmewolke“ beschriftet. Hinweis auf die Regel von 30 % offenem Umfang und die Mindesthöhen von ca. 1,83 m an der Wand und ca. 2,44 m an der Decke[^s1][^s3].</div>
+<div class="diagram">Diagramm: Schnitt durch eine überdachte Terrasse. Linke Hälfte: ein Konvektionsheizer, dessen Warmluftpfeile zur Untersicht aufsteigen und mit dem Wind über die offene Seite entweichen. Rechte Hälfte: ein an der Wand montierter Strahlungsheizer, dessen gerade Pfeile auf sitzende Menschen, Tisch und Boden treffen; ein schattiertes Band unter der Untersicht ist mit „Wärmewolke“ beschriftet. Hinweis auf die Mindesthöhen von ca. 1,83 m an der Wand und ca. 2,44 m an der Decke[^s1][^s3].</div>
 
 ## Kurz-, mittel- und langwellig verstehen
 
@@ -107,7 +114,7 @@ Der Leitfaden ordnet die Bereiche nach Anwendung, und die Mittelwelle gehört zu
 
 **Ausrichtung.** Ein gerichteter Heizstrahler gibt den größten Teil seiner Leistung in eine Richtung ab, zum Aufenthaltsbereich hin, während ein ungerichteter sie gleichmäßig in alle Richtungen verteilt, auch dorthin, wo niemand sitzt[^s1]. Spezifizieren Sie gerichtete Geräte und richten Sie sie auf die Sitzplätze.
 
-**Überdachung.** Bromic behandelt eine Fläche als Außenbereich, wenn mindestens 30 % ihres horizontalen Umfangs dauerhaft offen sind. Eine Untersicht oder ein geschlossenes Dach über dem Rest hält eine Wärmewolke, die einen konvektiven Zusatz liefert, während offene Lamellen kaum Wärme halten[^s1].
+**Überdachung.** Eine Untersicht oder ein geschlossenes Dach hält eine Wärmewolke, die einen konvektiven Zusatz liefert, während offene Lamellen kaum Wärme halten[^s1]. Wie geschlossen der Raum sein darf, hängt von der Energieart ab: Gas braucht die offenen Wände aus seiner Anleitung[^s7], Elektro verbrennt nichts und kennt keine Offenheitsregel, deshalb heizt es auch Wintergärten, Garagen und Werkstätten, die Warmluft nicht erreicht. [[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]]
 
 **Höhe.** Wandmontage nicht tiefer als ca. 1,83 m und Deckenmontage nicht tiefer als ca. 2,44 m, je nach Leistung unterschiedlich[^s3]. Eine höhere Montage vergrößert das Wärmefeld und mildert die Intensität beim Gast; siehe [Montagehöhe und Wärmeintensität](item:ARC-CO-KB1). Die Angaben zur Heizfläche hängen von Modell, Montagehöhe, Umgebung und Installation ab[^s4].
 
@@ -132,7 +139,7 @@ Sie erwärmen die Luft, und Luft steigt im Freien auf und zieht ab, bei jeder Br
 Mittelwellig. Sie deckt mehr Fläche ab, hebt die Temperatur stärker an und trägt ihre Wärme weiter, ohne störendes Glühen [[VERIFY: Testdaten Mittelwelle zur Heizfläche — Produktteam]] [[VERIFY: Testdaten Mittelwelle zum Temperaturanstieg — Produktteam]] [[VERIFY: Testdaten Mittelwelle zur Reichweite der Wärme — Produktteam]] [[VERIFY: Testdaten Mittelwelle zu fehlendem störendem Glühen — Produktteam]], und sie wärmt in etwa 30 Sekunden; langwellig ist am windempfindlichsten[^s2].
 
 ### Braucht eine überdachte Terrasse weniger Wärme?
-Oft ja, weil die Überdachung eine Wärmewolke hält, die die Strahlungsleistung ergänzt[^s1]. Halten Sie 30 % des Umfangs offen.
+Oft ja, weil die Überdachung eine Wärmewolke hält, die die Strahlungsleistung ergänzt[^s1]. Bei Gas bleiben die Wände so offen, wie die Anleitung es vorgibt.[^s7]
 
 ### Was ist der Unterschied zwischen Infrarot und Strahlung?
 In der Praxis keiner, denn Strahlung beschreibt, wie die Wärme reist, und Infrarot ist die Strahlung selbst. Siehe [Infrarot- und Strahlungsheizer im Vergleich](https://www.bromic.de/).

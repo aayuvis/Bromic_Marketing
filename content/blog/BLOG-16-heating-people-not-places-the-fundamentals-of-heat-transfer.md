@@ -30,7 +30,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, pp.3–4 (Understanding the challenges; Step 01; Step 02)"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Hot air rises and dissipates outdoors, forced air ineffective; outdoor heat cannot be thermostatically controlled; radiant heat warms objects not air and works in mild wind; two transfer methods (convection, infrared); direct heat (short and medium wave) most efficient; indirect heat (medium and long wave) slower and more wind-susceptible; directional vs non-directional; outdoor = 30% or more of perimeter permanently open; heat cloud under partial cover"
+    supports: "Hot air rises and dissipates outdoors, forced air ineffective; outdoor heat cannot be thermostatically controlled; radiant heat warms objects not air and works in mild wind; two transfer methods (convection, infrared); direct heat (short and medium wave) most efficient; indirect heat (medium and long wave) slower and more wind-susceptible; directional vs non-directional; heat cloud under partial cover"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -67,6 +67,13 @@ sources:
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
     supports: "Tungsten Electric 2,000–6,000 W, 65–160 ft²; 4000/6000 W have two separately controllable elements; Affinity On/Off or Dimmer and manual wall switch"
     verified: false
+  - id: s7
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 Outdoors, warmth has to travel by radiation. Convection works by warming the air, and in the open that air rises and drifts away before it reaches anyone, with the slightest breeze carrying it further[^s1]. Radiant (infrared) heat crosses the air and is absorbed by people, furniture and floors, much as sunlight is. Design for that: choose the most radiant source the setting allows, aim it at the occupied zone and control its output, since the air temperature itself cannot be held.
@@ -86,7 +93,7 @@ Heat moves in three ways. Conduction needs contact, so it plays no part in warmi
 
 Bromic's Planning Guide captures it in a single line: you cannot thermostatically control outdoor heating[^s1]. In the open there is no volume of air to hold at a set point.
 
-<div class="diagram">Diagram: section through a covered terrace. Left half: a convection heater whose warm-air arrows rise to the soffit and spill out of the open side with the wind. Right half: a wall-mounted radiant heater whose straight arrows land on seated people, the table and the floor; a shaded band under the soffit is labelled "heat cloud". Note the 30% open-perimeter rule and the 72 in wall / 96 in ceiling minimums[^s1][^s3].</div>
+<div class="diagram">Diagram: section through a covered terrace. Left half: a convection heater whose warm-air arrows rise to the soffit and spill out of the open side with the wind. Right half: a wall-mounted radiant heater whose straight arrows land on seated people, the table and the floor; a shaded band under the soffit is labelled "heat cloud". Note the 72 in wall / 96 in ceiling minimums[^s1][^s3].</div>
 
 ## Understanding Short, Medium And Long Wave
 
@@ -106,7 +113,7 @@ The guide groups the bands by application, and medium wave sits in both groups: 
 
 **Direction.** A directional heater sends most of its output one way, toward the occupied zone, whereas a non-directional one spreads it evenly in all directions, including where nobody sits[^s1]. Specify directional units and aim them at the seating.
 
-**Cover.** Bromic treats a space as outdoor when at least 30% of its horizontal perimeter is permanently open. A soffit or closed roof over the rest holds a heat cloud that adds a convective boost, while open louvres hold very little[^s1].
+**Cover.** A soffit or closed roof holds a heat cloud that adds a convective boost, while open louvres hold very little[^s1]. How closed the space can be depends on the fuel: gas needs the open walls its manual sets[^s7], while electric burns nothing and carries no openness rule, so it also heats sunrooms, garages and workshops that forced air cannot reach. [[VERIFY: indoor listing for each electric model – Product team]]
 
 **Height.** Wall mounts sit no lower than 72 in and ceiling mounts no lower than 96 in, varying with output[^s3]. Mounting higher spreads the pattern and softens the intensity at the guest; see [mounting height and heat intensity](item:ARC-CO-KB1). Coverage figures vary with model, mounting height, environment and installation[^s4].
 
@@ -131,7 +138,7 @@ They heat the air, and outdoor air rises and leaves, faster still in any breeze[
 Medium wave. It covers more of the space, lifts the temperature further and carries its warmth further, without an intrusive glow [[VERIFY: medium wave test data for heat coverage — Product team]] [[VERIFY: medium wave test data for temperature rise — Product team]] [[VERIFY: medium wave test data for distance heat travels — Product team]] [[VERIFY: medium wave test data for no intrusive visual glow — Product team]], and it warms in about 30 seconds; long wave is the most sensitive to wind[^s2].
 
 ### Does a covered terrace need less heat?
-Often it does, because the cover holds a heat cloud that adds to the radiant output[^s1]. Keep 30% of the perimeter open.
+Often it does, because the cover holds a heat cloud that adds to the radiant output[^s1]. With gas, keep the walls as open as its manual sets.[^s7]
 
 ### What is the difference between infrared and radiant?
 In practice there is none, since radiant is how the heat travels and infrared is the radiation itself. See [infrared vs radiant heaters](https://www.bromic.com/blog/what-is-the-difference-between-an-infrared-heater-and-a-radiant-heater/).

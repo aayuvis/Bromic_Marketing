@@ -50,7 +50,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Outdoor = at least 30% of perimeter open; partial cover creates a heat cloud; radiant heat warms people not air; wavelength warm-up times"
+    supports: "partial cover creates a heat cloud; radiant heat warms people not air; wavelength warm-up times"
     verified: true
   - id: s5
     publisher: Bromic Heating
@@ -59,6 +59,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Product coverage, controls, app features"
     verified: true
+  - id: s6
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 Damit Sie Ihre Terrasse auch genießen können, wenn die Luft kühler wird, schützen Sie sie vor dem Wind, bringen etwas über die Sitzplätze und wärmen die Menschen direkt. Diesen letzten Teil übernehmen Strahlungsheizstrahler (Infrarot): Sie wärmen Haut und Möbel so, wie es die Sonne tut, und wirken deshalb auch in einem offenen Bereich, in dem warme Luft einfach davonziehen würde.[^s4] Planen Sie alle drei zusammen, und ein Abend draußen dauert Stunden länger, vom Herbst bis weit ins Frühjahr.
@@ -75,7 +82,7 @@ Jede Ebene hat ihre eigene Aufgabe, und die Tabelle ordnet sie nach dem, was sie
 
 | Ebene | Was sie bewirkt | Wirkt bei Wind? | Hinweise |
 |---|---|---|---|
-| Windschutz (Sichtschutz, Wand, Bepflanzung) | Verhindert, dass bewegte Luft der Haut die Wärme entzieht | Ja – dafür ist er da | Der Bereich bleibt ein Außenbereich: mindestens 30 % des Umfangs dauerhaft offen[^s4] |
+| Windschutz (Sichtschutz, Wand, Bepflanzung) | Verhindert, dass bewegte Luft der Haut die Wärme entzieht | Ja – dafür ist er da | Bei Gas die offenen Wände aus der Anleitung einhalten[^s6]; Elektro kennt keine Offenheitsregel |
 | Überdachung (Pergola, Dach, Lamellen) | Hält eine „Wärmewolke“ über den Sitzplätzen und gibt einen zusätzlichen Schub durch Konvektion[^s4] | Teilweise | Bietet zugleich eine Montagefläche für eingebaute Heizstrahler |
 | Strahlungsheizstrahler, mittelwellig (Bromic Electric) | Wärmt Menschen und Gegenstände direkt | Ja, bei leichtem bis mäßigem Wind[^s4] | Mittelwellig wärmt in etwa 30 Sekunden[^s4] |
 | Feuerschale oder Kamin | Atmosphäre und ein örtlicher Wärmepunkt | Schlecht | Wärmt, wer davor sitzt; der Rauch folgt dem Wind |
@@ -140,7 +147,7 @@ Strahlungsheizstrahler schon, bei leichtem bis mäßigem Wind, weil sie Menschen
 Für die Personen davor, eine Weile lang. Eine Feuerschale schafft Atmosphäre, und Strahlungsheizstrahler, die auf die Sitzplätze gerichtet sind, halten alle den ganzen Abend über warm.
 
 ### Braucht eine überdachte Terrasse weniger Heizstrahler?
-Oft hilft sie, weil eine teilweise Überdachung eine Wärmewolke über dem Bereich hält. Der Bereich muss mindestens zu 30 % offen bleiben, um als Außenbereich zu gelten.[^s4]
+Oft hilft sie, weil eine teilweise Überdachung eine Wärmewolke über dem Bereich hält.[^s4] Bei Gas müssen die Wände so offen bleiben, wie die Anleitung es vorgibt;[^s6] Elektro-Heizstrahler verbrennen nichts und können sogar einen geschlossenen Wintergarten wärmen, mit den Abständen aus der Anleitung und nach VDE 0100. [[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]]
 
 ### Was plane ich zuerst, die Terrasse oder die Wärme?
 Planen Sie beides zusammen. Strom- und Gasleitungen und Einbauöffnungen lassen sich am einfachsten platzieren, solange die Konstruktion offen ist.

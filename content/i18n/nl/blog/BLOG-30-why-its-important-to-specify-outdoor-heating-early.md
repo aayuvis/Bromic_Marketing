@@ -83,6 +83,13 @@ sources:
     url: "internal: Bromic AIA/CES course deck, not public"
     supports: "Bromic guidance: start with a heat map of where people gather; heaters compete with lighting, ducts and fans for ceiling space, so coordinate early with the MEP and lighting teams; match the heater finish to the surrounding materials"
     verified: false
+  - id: s9
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 Schrijf buitenverwarming voor in het schetsontwerp, omdat ze beslissingen vormgeeft die moeilijk te veranderen zijn als de ruimte eenmaal staat: een eigen groep of gasleiding naar elke positie, achterhout en inbouwsparingen in het overstek, de plek van de bediening, en de weg die de installatie door de keuring aflegt. Vroeg gepland, verdwijnt de warmte sierlijk in de architectuur. Blijft ze tot het einde liggen, dan kan dat betekenen dat je een afgewerkt plafond openmaakt, genoegen neemt met een opbouwcompromis of leeft met een verwarmer waar niemand op had gerekend.
 
@@ -118,7 +125,7 @@ Elk warmteplan begint bij ons met een kaart van de plekken waar mensen samenkome
 
 ## Wat er per fase op de tekeningen hoort
 
-**Schetsontwerp.** Bepaal welke ruimtes worden verwarmd, kies elektrisch of gas en teken de posities van de verwarmers op de plafondplattegrond. Bromic definieert een ruimte als buiten wanneer minstens 30% van de omtrek blijvend open is, en een gedeeltelijke overkapping houdt handig wat warmte vast.[^s2]
+**Schetsontwerp.** Bepaal welke ruimtes worden verwarmd, kies elektrisch of gas en teken de posities van de verwarmers op de plafondplattegrond. Een gedeeltelijke overkapping houdt handig wat warmte vast.[^s2] Gas heeft de open wanden uit zijn handleiding nodig[^s9]; elektrisch verbrandt niets en kent geen openheidsregel, dus het past ook in een serre of een gesloten veranda. [[VERIFY: binnentoepassing van elk elektrisch model – productteam]]
 
 **Voorlopig en definitief ontwerp.** Leg het montagetype vast. Platinum Smart-Heat Electric (2300, 3400 of 4500 W) wordt ingebouwd of op het plafond of de wand gemonteerd; voor inbouw horen de inbouwset en de holte al in deze fase op de tekening, ruim vóór de afwerking.[^s3] Houd onze minimale montagehoogtes aan: minstens 1,8 m boven de vloer op een wand en minstens 2,4 m aan een plafond, afhankelijk van het vermogen.[^s2]
 

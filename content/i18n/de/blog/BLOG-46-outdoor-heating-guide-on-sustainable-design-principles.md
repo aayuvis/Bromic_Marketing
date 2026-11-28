@@ -39,7 +39,7 @@ sources:
     title: "Outdoor Heating Planning Guide v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Radiant heat warms people and objects, not air, and works in light wind; forced air does not work outdoors; at least 30% of perimeter open = outdoor; partial cover traps a heat cloud; US electric heaters follow NFPA 70 (NEC), check with the local building authority"
+    supports: "Radiant heat warms people and objects, not air, and works in light wind; forced air does not work outdoors; partial cover traps a heat cloud; US electric heaters follow NFPA 70 (NEC), check with the local building authority"
     verified: true
   - id: s3
     publisher: Bromic Heating

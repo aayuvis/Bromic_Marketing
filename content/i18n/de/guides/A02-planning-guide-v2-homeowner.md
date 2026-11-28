@@ -44,7 +44,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "30% open rule, heat cloud, radiant principle, wavelength table, code references"
+    supports: "heat cloud, radiant principle, wavelength table, code references"
     verified: true
   - id: s4
     publisher: Bromic Heating
@@ -207,6 +207,13 @@ sources:
     url: https://www.bromic.com/warranty/
     supports: "Tungsten Smart-Heat Electric Series II: Select and Coastal 3-year warranty on the heater, 7 years on the elements; Classic 2 years"
     verified: true
+  - id: s27
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 # Planen Sie Ihre Außenwärme: Ausgabe für Hausbesitzer
@@ -247,14 +254,14 @@ Wärme ist für Menschen da, nicht für Böden. Messen Sie, wo sich alle wirklic
 
 ## Frage 02. Wie offen ist der Bereich?
 
-Strahlungswärme ist für draußen gemacht. Ein Bereich gilt als Außenbereich, wenn mindestens 30 % seines Umfangs dauerhaft offen sind[^s3], und ein Dach arbeitet für Sie.
+Strahlungswärme ist für draußen gemacht. Ein Dach arbeitet für Sie[^s3]. Gas-Heizstrahler brauchen die offenen Wände aus ihrer Anleitung: unter einem Dach höchstens zwei Wände oder mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests[^s27]. Elektro-Heizstrahler verbrennen nichts und kennen keine Offenheitsregel, deshalb wärmen sie auch einen Wintergarten oder eine Garage, mit den Abständen aus der Anleitung und nach VDE 0100. [[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]]
 
-| Ihr Bereich | Außenbereich? | Was es für die Wärme bedeutet |
+| Ihr Bereich | Gas oder Strom? | Was es für die Wärme bedeutet |
 |---|---|---|
-| Offen zum Himmel: ein Innenhof oder eine Terrasse ohne Dach | Ja | Kein Dach hält die Wärme, also planen Sie etwas mehr Wärme |
-| Überdacht, zwei Seiten offen: eine Veranda oder Loggia unter einem Dach | Ja | Das Dach hält die Wärme über den Sitzplätzen |
-| Drei Wände, 30 % oder mehr des Randes offen | Ja | Weiterhin draußen, mit der stärksten Wärmewolke |
-| Vollständig geschlossen | Nein | Kein Außenbereich: Sprechen Sie mit einem Planer |
+| Offen zum Himmel: ein Innenhof oder eine Terrasse ohne Dach | Beides | Kein Dach hält die Wärme, also planen Sie etwas mehr Wärme |
+| Überdacht, zwei Seiten offen: eine Veranda oder Loggia unter einem Dach | Beides | Das Dach hält die Wärme über den Sitzplätzen |
+| Drei Wände | Strom; Gas nur mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests[^s27] | Die stärkste Wärmewolke |
+| Vollständig geschlossen: ein Wintergarten oder eine Garage | Nur Strom | Gerichtete Strahlungswärme passt; sprechen Sie mit einem Planer |
 
 ### Ein Dach hält die Wärme
 

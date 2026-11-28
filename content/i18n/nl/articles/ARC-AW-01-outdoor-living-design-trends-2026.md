@@ -71,7 +71,7 @@ sources:
     title: "Outdoor Heating Planning Guide v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Outdoor = at least 30% of perimeter permanently open; heat cloud under partial covers; radiant heat works in mild wind"
+    supports: "heat cloud under partial covers; radiant heat works in mild wind"
     verified: true
   - id: s8
     publisher: Bromic Heating
@@ -80,6 +80,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Platinum Smart-Heat Electric 65–143 ft²; recessed, ceiling or wall mount; Affinity controls and integrations"
     verified: true
+  - id: s9
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 De buitenkamer is nog altijd de ruimte waar uw opdrachtgevers als eerste om vragen. In de Home Design Trends Survey 2026 van het American Institute of Architects (AIA) stonden buitenruimtes bovenaan de ruimtes met een speciale functie, en het AIA meldt dat de vraag ernaar met 10% steeg ten opzichte van 2025[^s1][^s2]. Achter dat cijfer zit een stillere verandering in wat mensen voor zich zien. Ze denken niet meer aan een terras naast het huis, maar aan een buitenkamer die ze ook op een koele avond kunnen gebruiken, met stroom, constructie, verlichting en warmte die vanaf het allereerste begin in het ontwerp zijn meegenomen. De cijfers in dit artikel komen uit de Amerikaanse markt.
 
@@ -120,7 +127,7 @@ Wat het kost om haar laat op te pakken, ziet u in de afgewerkte ruimte. Een acht
 
 Een ruimte die mensen het hele jaar verwelkomt, komt voort uit vier beslissingen, elk vroeg in het ontwerp genomen.
 
-1. **Hoe open de ruimte is.** De planningsregel van Bromic beschouwt een ruimte als buitenruimte als minstens 30% van de omtrek permanent open is, en een gedeeltelijke overkapping houdt een "warmtewolk" vast die een convectieve bijdrage levert[^s7]. Aan welke kant van die grens uw ontwerp zit, bepaalt elke apparatuurkeuze die volgt.
+1. **Hoe open de ruimte is.** Een gedeeltelijke overkapping houdt een "warmtewolk" vast die een convectieve bijdrage levert[^s7], en de openheid bepaalt ook de energiebron. Gasverwarmers zijn alleen bedoeld voor buitenruimtes zoals hun handleiding die definieert: onder een dak met hoogstens twee wanden of, bij meer wanden, met minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest[^s9]. Elektrische verwarmers verbranden niets, dus voor hen geldt geen openheidsregel; ze kunnen een serre, garage of werkplaats verwarmen waar gerichte stralingswarmte beter past dan warme lucht, binnen de afstanden uit de handleiding en volgens NEN 1010. [[VERIFY: binnentoepassing van elk elektrisch model – productteam]] Waar uw ontwerp hier zit, bepaalt elke apparatuurkeuze die volgt.
 2. **De soort warmte.** Buiten stijgt warme lucht gewoon op en waait weg. Stralingswarmte (infrarood) verwarmt mensen en oppervlakken direct en houdt stand bij een lichte wind[^s7]; daarom heeft hete lucht het buiten moeilijk en doet infrarood het werk.
 3. **Waar de verwarmers komen.** Pergolabalken, overstekken en uitkragingen zijn de natuurlijke montagevlakken. Als vroeg vaststaat of verwarmers worden ingebouwd, opgebouwd of gehangen, kunnen de constructie en de plafondopbouw er ruimte voor maken.
 4. **Stroom en bediening.** Groepen, schakeling en integratie met verlichting en domotica horen vanaf het begin op de elektrotechnische tekeningen, in plaats van later als meerwerkopdracht.
@@ -140,7 +147,7 @@ De elektrische installatie volgt in Nederland NEN 1010; stem haar af met de geme
 - Buitenleven blijft volgens de AIA-cijfers van 2026 de ruimte met een speciale functie waar Amerikaanse architecten het vaakst om gevraagd worden[^s2].
 - Ongeveer zes op de tien nieuwe Amerikaanse woningen krijgen een terras, gemiddeld ca. 30 m²[^s4][^s5] – zo groot als een kamer, en het waard om met de installaties van een kamer te ontwerpen.
 - Verwarming is de installatie die in de planfase het vaakst wordt gemist: 23% van de huiseigenaren geeft haar prioriteit[^s6].
-- Leg in het schetsontwerp vast hoe open de ruimte is (de 30%-regel), de soort warmte, het montagevlak en de bediening.
+- Leg in het schetsontwerp vast hoe open de ruimte is (dat bepaalt gas of elektrisch), de soort warmte, het montagevlak en de bediening.
 - Elke verwarmer op de tekeningen komt met zijn Affinity Smart-Heat®-bediening.
 
 ## FAQ

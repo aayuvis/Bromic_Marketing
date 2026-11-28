@@ -85,7 +85,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Radiant heat warms people and objects, not air, and works in light wind; an area is outdoor when at least 30% of its perimeter is permanently open"
+    supports: "Radiant heat warms people and objects, not air, and works in light wind"
     verified: true
   - id: s9
     publisher: Bromic Heating
@@ -94,6 +94,13 @@ sources:
     url: https://www.bromic.com/controls/
     supports: "Dimmer for Platinum, Tungsten and Cobalt electric, 1% steps; On/Off full power; Eclipse series heat and light; wall switch"
     verified: true
+  - id: s10
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 The right Bromic heater begins with three questions about your outdoor space: how open it is (open, covered or semi-enclosed), which fuel you have (electric or gas) and how you would like the heat to sit (recessed, ceiling, wall or freestanding). Electric is at home on covered and semi-enclosed patios, gas in large, well-ventilated spaces, and freestanding on open ground with no structure overhead. Every installed heater is paired with its controls – an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, or a manual wall switch.[^s1]
@@ -143,7 +150,7 @@ For the electric collections, Platinum, Tungsten and Cobalt run on an Affinity O
 
 **Tungsten Freestanding Gas** delivers about 38,000 BTU across 215 ft² on propane or natural gas, with a tilting head, wheels and an anti-tilt design.[^s1] [[VERIFY: 38,000 BTU (Lookbook) vs 38,500 BTU (product page) — Product team]]
 
-Gas heaters need open air around them, and Bromic treats a space as outdoor when at least 30% of its perimeter is permanently open.[^s8] [[VERIFY: the merged post said 25%; confirm the current ventilation rule — Product team]] Gas heaters switch on and off and do not dim, so they run from an Affinity On/Off controller, with up to 10 heaters per channel, or a manual wall switch.[^s7] A licensed gas fitter installs fixed gas heaters; confirm clearances and ventilation with your local authority.
+Gas heaters need open air around them: their manual allows them only in outdoor areas, under a roof with no more than two walls, or, with more walls, at least 25% of the total wall area fully open plus 30% of the rest.[^s10] [[VERIFY: the ventilation rule in each gas heater's current manual – Product team]] Electric heaters burn nothing and carry no such rule. Gas heaters switch on and off and do not dim, so they run from an Affinity On/Off controller, with up to 10 heaters per channel, or a manual wall switch.[^s7] A licensed gas fitter installs fixed gas heaters; confirm clearances and ventilation with your local authority.
 
 ## How Many Heaters Will Your Space Need?
 

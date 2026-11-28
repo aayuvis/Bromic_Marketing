@@ -27,7 +27,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, Steps 01, 04, 06 and 07"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Radiant heat warms people and objects, not air; an outdoor area is at least 30% permanently open; US gas heaters follow ANSI Z223.1/NFPA 54 (placement, ventilation, clearance to combustibles), electric follow ANSI/NFPA 70; wall mounts 72 in, ceiling 96 in; gas and electric appliances must carry a certification mark (Intertek/UL/CSA); check with local building authorities; heat deflectors reduce top clearance"
+    supports: "Radiant heat warms people and objects, not air; US gas heaters follow ANSI Z223.1/NFPA 54 (placement, ventilation, clearance to combustibles), electric follow ANSI/NFPA 70; wall mounts 72 in, ceiling 96 in; gas and electric appliances must carry a certification mark (Intertek/UL/CSA); check with local building authorities; heat deflectors reduce top clearance"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -71,6 +71,13 @@ sources:
     url: sources/Bromic_Lookbook_2026.pdf
     supports: "Affinity Smart-Heat Controls: On/Off, Dimmer, Eclipse controller, manual wall switch; app schedules and timers; Wi-Fi and app features need compatible Affinity controls, sold separately; Tungsten Freestanding anti-tilt; Eclipse Freestanding weighted base"
     verified: true
+  - id: s8
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 lang: nl
 translation_of: BLOG-21
 translation_status: machine-draft
@@ -97,7 +104,7 @@ Een infraroodverwarmer verwarmt mensen, meubels en vloeren direct, zoals zonlich
 
 ## Hoe open een ruimte moet zijn voor gas
 
-De planningsgids van Bromic noemt een ruimte een buitenruimte als ten minste 30% van de omtrek permanent open is.[^s1] Twee oudere blogs van Bromic noemden andere cijfers, 25% open wandoppervlak en 75% open wanden,[^s3] en die trekken we hier allebei in. Voor jouw terras geldt de installatiehandleiding van de verwarmer, samen met de gasnorm zoals je gemeente die toepast; in Nederland is dat NEN 1078. [[VERIFY: de ventilatie-eis in de handleidingen van Platinum Gas, Tungsten Gas en Tungsten Freestanding — productteam]] [[VERIFY: ventilatie-eisen voor gasterrasverwarmers in overdekte ruimtes volgens NEN 1078 — Bromic Benelux distributor]]
+De gashandleidingen van Bromic staan gasverwarmers alleen toe in buitenruimtes zoals zij die definiëren: onder een dak met hoogstens twee wanden of, bij meer wanden, met minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest.[^s8] Dat vervangt de cijfers uit onze planningsgids van 2021[^s1] en uit twee oudere blogs.[^s3] Elektrische verwarmers verbranden niets en kennen geen openheidsregel. Voor jouw terras geldt de installatiehandleiding van de verwarmer, samen met de gasnorm zoals je gemeente die toepast; in Nederland is dat NEN 1078. [[VERIFY: de ventilatie-eis in de handleidingen van Platinum Gas, Tungsten Gas en Tungsten Freestanding — productteam]] [[VERIFY: ventilatie-eisen voor gasterrasverwarmers in overdekte ruimtes volgens NEN 1078 — Bromic Benelux distributor]]
 
 ## Montagehoogtes en vrije afstanden per model
 

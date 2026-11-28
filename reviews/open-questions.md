@@ -255,3 +255,15 @@ Data in `data/retail/vs-heatstrip.json` (from the owner's "Measured warmth" camp
 | vs-heatstrip | Tungsten Series II in Australia: models, 230 V supply, listings, recess cavity in mm (US manual 190.5 mm), 45° tilt on 4 and 6 kW (manual 30°), Coastal body material and coating name. | Product team |
 | vs-heatstrip | Heatstrip Enhance flush mount kit type; Heatstrip Classic commercial warranty (1 or 2 years); MAX DC 6000W supply, chassis, enclosure and controls. | Specification and compliance |
 | CSP-01 Boneyard Saloon | Two design renderings of the upper deck supplied by the owner (23 Nov 2026): who made them (likely StruXure Utah), permission to publish and the credit line; whether the deck was built as rendered. | US field sales |
+
+## Outdoor definition split by fuel (owner, 28 Nov 2026)
+
+The blanket "outdoor = at least 30% of the perimeter permanently open" (Planning Guide v1.2, 2021) is retired. Gas now carries the
+gas manuals' rule (`principles.outdoor-definition-gas`); electric carries no openness rule (`principles.electric-enclosed-spaces`).
+
+| item id | question | owner |
+|---|---|---|
+| product-facts electric-enclosed-spaces; ARC-AW-01, BLD-AW-01, RES-AW-01, RES-AW-02, BLD-PP-01, RES-CO-01, ARC-CO-01, COM-AW-01, BLD-IN-KB3, RES-PP-KB1, BLOG-16, BLOG-23, BLOG-30, BLOG-34, A02 (all), A11-spec, retail "Selling on the floor" | Indoor listing for each electric model (Platinum, Tungsten Series I and II, Eclipse): is indoor installation (sunroom, garage, workshop) covered by the listing and the manual? | Product team |
+| product-facts electric-enclosed-spaces; ARC-CO-01, A02-pro | Suitability of each model in livestock and agricultural buildings: dust, moisture, the electrical code for agricultural buildings. | Product team |
+| BLOG-11 | The ventilation rule in each gas heater's current manual (Platinum Gas Appendix A; Tungsten Gas; Tungsten Freestanding Gas), and whether the two manuals' wordings agree. | Product team |
+| A03 sizing tool, CS-capture tool | Both still use "30% of the perimeter open" as an input or a gate; redesign to ask about the fuel and the walls. | Product team + content team |

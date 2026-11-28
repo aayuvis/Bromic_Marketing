@@ -76,7 +76,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, Steps 01 and 06"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Outdoor = at least 30% of perimeter permanently open; US gas heaters follow ANSI Z223.1/NFPA 54; check with local building authorities"
+    supports: "US gas heaters follow ANSI Z223.1/NFPA 54; check with local building authorities"
     verified: true
   - id: s9
     publisher: National Fire Protection Association
@@ -84,6 +84,13 @@ sources:
     year: 2026
     url: https://www.nfpa.org/codes-and-standards/nfpa-58-standard-development/58
     supports: "Primary code source for propane cylinders and installations"
+    verified: false
+  - id: s10
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
 lang: nl
 translation_of: BLOG-24
@@ -132,7 +139,7 @@ Propaan brengt warmte naar plekken die een gasleiding of zware elektrische groep
 
 ## De frisse lucht die een propaanverwarmer nodig heeft
 
-Propaan verbrandt en vormt daarbij koolmonoxide, dus het hoort in de open lucht. Onze planningsgids beschouwt een ruimte als buitenruimte wanneer minstens 30% van de omtrek permanent open is.[^s8] Het cijfer "75% open wanden" uit onze eerdere koopgids is ingetrokken.[^s7] De handleiding van je verwarmer en de geldende voorschriften bepalen de regel. [[VERIFY: ventilatie-eis in de handleiding van elke propaanverwarmer — productteam]]
+Propaan verbrandt en vormt daarbij koolmonoxide, dus het hoort in de open lucht. Onze gashandleidingen staan het alleen toe in buitenruimtes: onder een dak met hoogstens twee wanden, of met minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest.[^s10] Het cijfer "75% open wanden" uit onze eerdere koopgids is ingetrokken.[^s7] De handleiding van je verwarmer en de geldende voorschriften bepalen de regel. [[VERIFY: ventilatie-eis in de handleiding van elke propaanverwarmer — productteam]]
 
 In de VS volgen gasinstallaties ANSI Z223.1/NFPA 54, en flessen en opslag NFPA 58.[^s8][^s9] In Nederland is NEN 1078 de norm voor gasinstallaties. [[VERIFY: Nederlandse regels voor propaanflessen en hun opslag bij woningen en horeca — Bromic Benelux distributor]] Laat je installatie controleren door je gemeente en een vakbekwaam gasinstallateur.
 

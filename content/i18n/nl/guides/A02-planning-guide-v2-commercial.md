@@ -44,7 +44,7 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "30% open rule, heat cloud, radiant principle, 208/240/277 V commercial supply, codes, certification"
+    supports: "heat cloud, radiant principle, 208/240/277 V commercial supply, codes, certification"
     verified: true
   - id: s4
     publisher: Bromic Heating
@@ -248,6 +248,13 @@ sources:
     url: https://www.bromic.com/warranty/
     supports: "Tungsten Smart-Heat Electric Series II: Select and Coastal 3-year warranty on the heater, 7 years on the elements; Classic 2 years"
     verified: true
+  - id: s33
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 # Plan uw buitenwarmte: editie voor horeca en bedrijven
@@ -313,14 +320,14 @@ Teken de vloer zoals uw team de bediening draait, zodat elke sectie wordt verwar
 
 ## Vraag 02. Hoe open is het?
 
-Stralingswarmte is gemaakt voor buiten. Een terras telt als buitenruimte wanneer ten minste 30% van de omtrek permanent open is[^s3], en een luifel of zonnescherm werkt in uw voordeel.
+Stralingswarmte is gemaakt voor buiten. Een luifel of zonnescherm werkt in uw voordeel[^s3]. Gasverwarmers hebben de open wanden uit hun handleiding nodig: onder een dak hoogstens twee wanden, of minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest[^s33]. Elektrische verwarmers verbranden niets en kennen geen openheidsregel, dus ze verwarmen ook een beglaasd of omsloten terras, binnen de afstanden uit de handleiding en volgens NEN 1010. [[VERIFY: binnentoepassing van elk elektrisch model – productteam]]
 
-| Uw terras | Buitenruimte? | Wat het betekent |
+| Uw terras | Gas of elektrisch? | Wat het betekent |
 |---|---|---|
-| Open naar de hemel | Ja | Geen overkapping die warmte vasthoudt, dus plan iets meer warmte |
-| Overdekt, twee zijden open | Ja | De luifel houdt warmte boven de tafels |
-| Drie muren, 30% of meer van de rand open | Ja | Nog steeds buiten, met de sterkste warmtewolk |
-| Volledig omsloten | Nee | Geen buitenruimte: overleg met een ontwerper, en met de brandweer |
+| Open naar de hemel | Beide | Geen overkapping die warmte vasthoudt, dus plan iets meer warmte |
+| Overdekt, twee zijden open | Beide | De luifel houdt warmte boven de tafels |
+| Drie muren | Elektrisch; gas alleen met minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest[^s33] | De sterkste warmtewolk |
+| Volledig omsloten | Alleen elektrisch | Overleg met een ontwerper, en met de brandweer |
 
 ### Een overkapping werkt in uw voordeel
 
@@ -510,7 +517,7 @@ Zitplaatsen, overkapping, montage, verwarmer en bediening voor acht locaties, el
 | Omsloten stoepterras | 16 | Overdekt, stoepzijde open | Op het plafond, een rij langs de tafels | 3 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 5 kanalen, een wandschakelaar en de app |
 
 **Overdekt terras.** Twee rijen tafels, twee verwarmers langs elke lange rand: elke tafel zit in een warme zone, en elke helft van het terras kan apart open.
-**Stoepterras.** Eén verwarmer breed, dus de verwarmers lopen in een rij boven de tafels. Houd ten minste 30% van de omtrek open[^s3], en laat de omsluiting toetsen door de brandweer.
+**Stoepterras.** Eén verwarmer breed, dus de verwarmers lopen in een rij boven de tafels. Bij gas blijven de wanden zo open als de handleiding voorschrijft[^s33]; voor elektrisch geldt geen openheidsregel. Laat de omsluiting in elk geval toetsen door de brandweer.
 
 ![Tungsten Electric aan de balken van een restaurantterras](img:w-kion-sui-madrid-spain-tungsten-electric-5)
 

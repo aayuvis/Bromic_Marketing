@@ -29,7 +29,7 @@ sources:
     title: "Official Outdoor Heating Planning Guide (US) v1.2, Steps 01, 06 and 07"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Wall mounts at least 72 in. above floor, ceiling mounts at least 96 in., ceiling clearance varies with output; ANSI/NFPA 70 and ANSI Z223.1/NFPA 54; recess kits, suspension poles, heat deflectors, ceiling poles; 30% open rule; directional heat"
+    supports: "Wall mounts at least 72 in. above floor, ceiling mounts at least 96 in., ceiling clearance varies with output; ANSI/NFPA 70 and ANSI Z223.1/NFPA 54; recess kits, suspension poles, heat deflectors, ceiling poles; directional heat"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -44,6 +44,13 @@ sources:
     year: 2025
     url: https://www.nfpa.org/education-and-research/home-fire-safety/heating
     supports: "Keep anything that can burn at least 3 feet from heating equipment (general home heating guidance)"
+    verified: false
+  - id: s4
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
 ---
 
@@ -104,7 +111,7 @@ Es gibt mehrere elegante Wege, innerhalb dieser Vorgaben zu gestalten:
 
 ## Wie eine Überdachung hilft
 
-Eine teilweise Überdachung arbeitet für Sie: Sie hält eine „Wärmewolke“ über dem Sitzbereich, die einen sanften zusätzlichen Effekt durch Konvektion bringt.[^s1] Der Bereich muss trotzdem als Außenbereich gelten, mit mindestens 30 % des Umfangs dauerhaft offen, und der Heizstrahler muss den Deckenabstand einhalten, den seine Anleitung vorgibt.[^s1] Unsere Antwort auf [darf ein Heizstrahler unter eine überdachte Terrasse](item:RES-PP-KB1) erklärt mehr.
+Eine teilweise Überdachung arbeitet für Sie: Sie hält eine „Wärmewolke“ über dem Sitzbereich, die einen sanften zusätzlichen Effekt durch Konvektion bringt.[^s1] Jeder Heizstrahler muss den Deckenabstand einhalten, den seine Anleitung vorgibt.[^s1] Ein Gas-Heizstrahler braucht außerdem die offenen Wände aus seiner Anleitung: unter einem Dach höchstens zwei Wände oder mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests.[^s4] Ein Elektro-Heizstrahler verbrennt nichts und kennt daher keine Offenheitsregel. Unsere Antwort auf [darf ein Heizstrahler unter eine überdachte Terrasse](item:RES-PP-KB1) erklärt mehr.
 
 ## Bevor das erste Loch gebohrt wird
 
