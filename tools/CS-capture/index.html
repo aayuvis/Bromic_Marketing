@@ -224,6 +224,17 @@ const SHOTS = [
   { id: 'before', label: 'Before: the space without heating (if one exists)' },
 ];
 
+// Roof and walls (owner, 28 Nov 2026): the openness rule is a gas rule. Gas goes only in outdoor areas as its manual defines them
+// (data/product-facts.json principles.outdoor-definition-gas); electric radiant has no openness rule (principles.electric-enclosed-spaces).
+const WALLS = [
+  ['none', 'No roof over the heated area'],
+  ['two', 'Roof with no more than two walls'],
+  ['open', 'Roof and more walls, at least 25% of the total wall area fully open plus 30% of the rest'],
+  ['closed', 'Roof and more walls, less open than that (sunroom, garage, workshop, barn)'],
+  ['unsure', 'Not sure'],
+];
+const wallsLabel = (id) => (WALLS.find(([k]) => k === id) || [])[1] || '';
+
 const REQUIRED = [
   ['project.name', 'Project name'], ['project.segment', 'Property type'], ['project.market', 'Market'], ['project.city', 'City or region'],
   ['people.owner', 'Owner or operator'], ['people.contact_name', 'Contact name'],
@@ -239,7 +250,7 @@ function blank() {
   return {
     project: { name: '', segment: [], market: '', city: '', completed: '', status: 'completed' },
     people: { owner: '', contact_name: '', contact_role: '', contact_email: '', architect: '', designer: '', builder: '', installer: '', dealer: '', bromic_rep: '' },
-    space: { types: [], area: '', area_unit: 'ft2', open_30: '', mount_height: '', structure: '', exposure: [], power: '', gas: '' },
+    space: { types: [], area: '', area_unit: 'ft2', walls: '', mount_height: '', structure: '', exposure: [], power: '', gas: '' },
     before: { use: '', problem: '', previous: '' },
     solution: { products: [{ product: '', model: '', finish: '', qty: '', mounting: '' }], controls: '', zones: '', bms: '', design_service: '', heat_plan: '' },
     results: [{ metric: '', before: '', after: '', period: '', measured: '', approved: false }],
@@ -314,7 +325,7 @@ function toMarkdown(c, tax) {
   md += line('Heated area', c.space.area && `${c.space.area} ${c.space.area_unit === 'm2' ? 'm²' : 'ft²'}`) + line('Completed', c.project.completed);
   md += line('Photography', [c.photos.photographer, c.photos.licence].filter(Boolean).join(' · '));
   md += `\n## Situation\n\n${c.before.use || '[[VERIFY: how the space was used before — capture]]'}\n\n${c.before.problem || ''}${c.before.previous ? `\n\nPreviously heated with: ${c.before.previous}.` : ''}\n`;
-  md += `\n## The brief\n\n${[c.space.types.length && 'Space: ' + c.space.types.map((s) => name('space', s)).join(', '), c.space.open_30 && 'At least 30% of the perimeter open: ' + c.space.open_30, c.space.mount_height && 'Mount height: ' + c.space.mount_height, c.space.structure && 'Structure: ' + c.space.structure, c.space.exposure.length && 'Exposure: ' + c.space.exposure.map((s) => name('theme', s)).join(', '), c.space.power && 'Power: ' + c.space.power, c.space.gas && 'Gas: ' + c.space.gas].filter(Boolean).map((x) => '- ' + x).join('\n')}\n`;
+  md += `\n## The brief\n\n${[c.space.types.length && 'Space: ' + c.space.types.map((s) => name('space', s)).join(', '), c.space.walls && 'Roof and walls: ' + wallsLabel(c.space.walls) + (c.space.walls === 'closed' ? ' (gas is not approved here; electric radiant, within its manual and the electrical code)' : ''), !c.space.walls && c.space.open_30 && 'At least 30% of the perimeter open (earlier question): ' + c.space.open_30, c.space.mount_height && 'Mount height: ' + c.space.mount_height, c.space.structure && 'Structure: ' + c.space.structure, c.space.exposure.length && 'Exposure: ' + c.space.exposure.map((s) => name('theme', s)).join(', '), c.space.power && 'Power: ' + c.space.power, c.space.gas && 'Gas: ' + c.space.gas].filter(Boolean).map((x) => '- ' + x).join('\n')}\n`;
   md += `\n## The solution\n\n${prods.map((p) => `- ${[p.qty && p.qty + ' ×', name('product', p.product), p.model, p.finish].filter(Boolean).join(' ')}${p.mounting ? ', ' + name('install', p.mounting).toLowerCase() : ''}`).join('\n')}\n- Controls: ${c.solution.controls || '[[VERIFY: controls — never blank]]'}${c.solution.zones ? `, ${c.solution.zones} zones` : ''}. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.\n${c.solution.design_service === 'yes' ? '- Laid out with the Bromic design service.\n' : ''}`;
   md += `\n## The result\n\n${res.length ? res.map((r) => `- ${r.metric}: ${[r.before && 'before ' + r.before, r.after && 'after ' + r.after].filter(Boolean).join(', ')}${r.period ? ` (${r.period})` : ''}${r.measured ? `; measured by ${r.measured}` : ''}${r.approved ? '' : ' **[not yet approved for publication]**'}`).join('\n') : 'No numbers captured. Publish no figure without written approval.'}\n`;
   if (qs.length) md += `\n${qs.map((q) => `> "${q.text}"\n> — ${[q.name, q.role].filter(Boolean).join(', ')}${q.approved ? '' : ' **[quote not yet approved]**'}`).join('\n\n')}\n`;
@@ -325,7 +336,7 @@ function toMarkdown(c, tax) {
   return md;
 }
 
-return { APPROVALS, SHOTS, REQUIRED, blank, missing, approvalsOpen, status, progress, tags, toMarkdown };
+return { APPROVALS, SHOTS, WALLS, wallsLabel, REQUIRED, blank, missing, approvalsOpen, status, progress, tags, toMarkdown };
 })();
 /* @inline:end logic.js */
 
@@ -382,7 +393,7 @@ function form() {
       ${text('people.dealer', 'Dealer or distributor')}${text('people.bromic_rep', 'Bromic rep')}</div>`),
     sec('space', '3. The space', `<div class="grid">${multi('space.types', 'Space (all that apply)', 'space')}
       ${text('space.area', 'Heated area', '', 'number')}${select('space.area_unit', 'Unit', [['ft2', 'ft²'], ['m2', 'm²']])}
-      ${select('space.open_30', 'At least 30% of the perimeter permanently open?', yn, 'Below 30% it is not treated as outdoor')}
+      ${select('space.walls', 'Roof and walls', Logic.WALLS, 'Gas goes only in outdoor areas as its manual defines them. Electric radiant has no openness rule.')}
       ${text('space.mount_height', 'Ceiling or mount height', 'ft or m')}${text('space.structure', 'Structure', 'Wood pergola, steel, concrete soffit, louvred roof…')}
       ${text('space.power', 'Power available', '208 V, 240 V, 277 V, circuits')}${text('space.gas', 'Gas', 'Natural gas, propane, none')}
       ${multi('space.exposure', 'Conditions', 'theme')}</div>`),

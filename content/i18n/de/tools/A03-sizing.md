@@ -31,8 +31,15 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Outdoor = at least 30% of the perimeter permanently open; minimum mount heights 72 in (wall) and 96 in (ceiling); colder climates need more heaters"
+    supports: "Minimum mount heights 72 in (wall) and 96 in (ceiling); colder climates need more heaters"
     verified: true
+  - id: s3
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 lang: de
 translation_of: A03
 translation_status: machine-draft
@@ -53,7 +60,7 @@ Affinity-Steuerungen voraus, die separat erhältlich sind.
 
 ## Was Sie uns sagen
 
-Form · Seitenlängen oder Durchmesser (m) · Heizstrahler-Familie (Bildkarten) · Überdachung: offen, teilweise überdacht, überdacht · Klima: mild, kühl, kalt · Energie: Strom, Gas,
+Form · Seitenlängen oder Durchmesser (m) · Heizstrahler-Familie (Bildkarten) · Überdachung: offen, teilweise überdacht, überdacht · für Gas unter einem Dach die Wände drumherum: höchstens zwei, mehr Wände und gut geöffnet, mehr Wände und größtenteils geschlossen · Klima: mild, kühl, kalt · Energie: Strom, Gas,
 beides · Bauform: Einbau, freistehend, beides · Montagehöhe (m) · Zonen.
 
 ## Was Sie erfahren
@@ -64,8 +71,12 @@ der vollständige Bericht jedes passende Modell, die Steuerung für jedes, die e
 ## Die Überlegungen hinter den Zahlen
 
 Die Heizflächen stammen aus dem Lookbook 2026[^s1]. Die Faktoren für Überdachung, Klima und Höhe sind die Bromic-Empfehlungen von
-2021, in Zahlen übersetzt[^s2], und warten auf die Freigabe durch das Produktteam. Eine Fläche, deren Umfang zu weniger als 30 % offen
-ist, geht an unser Planungsteam, das sie gemeinsam mit Ihnen plant. Tungsten Coastal und Tungsten Select
+2021, in Zahlen übersetzt[^s2], und warten auf die Freigabe durch das Produktteam. Die Offenheitsregel ist eine Gasregel.
+Gasheizstrahler gehören nur in Außenbereiche, wie ihre Anleitung sie definiert: unter einem Dach mit höchstens zwei Wänden oder, bei
+mehr Wänden, mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests[^s3]. Ist eine überdachte
+Fläche geschlossener, bleibt Gas aus dem Plan. Für elektrische Strahlungswärme gilt keine Offenheitsregel, deshalb wird ein
+Wintergarten, eine Garage oder eine Werkstatt wie jede andere Fläche ausgelegt, mit den Vorgaben der Anleitung und nach VDE 0100.
+[[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]] Die Wände ändern die Anzahl nie. Tungsten Coastal und Tungsten Select
 zeigen eine Spanne, nie eine einzelne Anzahl. Jeder Wert, seine Quelle und sein Verantwortlicher stehen in
 `tools/A03-sizing/README.md`.
 

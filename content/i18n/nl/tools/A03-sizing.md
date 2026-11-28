@@ -35,8 +35,15 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Outdoor = at least 30% of the perimeter permanently open; minimum mount heights 72 in (wall) and 96 in (ceiling); colder climates need more heaters"
+    supports: "Minimum mount heights 72 in (wall) and 96 in (ceiling); colder climates need more heaters"
     verified: true
+  - id: s3
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 ## Zie je avonden vorm krijgen
@@ -53,8 +60,8 @@ Affinity-bediening, die apart wordt verkocht.
 
 ## Wat je ons vertelt
 
-Vorm · zijden of diameter (m) · type verwarmer (afbeeldingskaarten) · overkapping: open, deels overdekt, overdekt ·
-klimaat: mild, koel, koud · energiebron: elektrisch, gas, beide · stijl: inbouw, vrijstaand, beide · montagehoogte (m) · zones.
+Vorm · zijden of diameter (m) · type verwarmer (afbeeldingskaarten) · overkapping: open, deels overdekt, overdekt · voor gas onder een dak de wanden eromheen: twee of minder, meer wanden en goed open,
+meer wanden en grotendeels dicht · klimaat: mild, koel, koud · energiebron: elektrisch, gas, beide · stijl: inbouw, vrijstaand, beide · montagehoogte (m) · zones.
 
 ## Wat je ontdekt
 
@@ -64,8 +71,12 @@ elk passend model toe, de bediening bij elk model, de elektrische belasting en d
 ## Het denkwerk achter de getallen
 
 Het verwarmd oppervlak per model komt uit de Lookbook 2026[^s1]. De factoren voor overkapping, klimaat en hoogte zijn de richtlijnen
-van Bromic uit 2021, omgezet in getallen[^s2], en wachten op de goedkeuring van het productteam. Een ruimte waarvan minder dan 30%
-van de omtrek open is, gaat naar ons ontwerpteam, dat hem samen met jou plant. Tungsten Coastal en Tungsten Select
+van Bromic uit 2021, omgezet in getallen[^s2], en wachten op de goedkeuring van het productteam. De openheidsregel is een gasregel.
+Gasverwarmers horen alleen in buitenruimtes zoals hun handleiding die definieert: onder een dak met niet meer dan twee wanden of,
+met meer wanden, ten minste 25% van het totale wandoppervlak volledig open, plus 30% van de rest[^s3]. Is een overdekte ruimte
+meer gesloten, dan blijft gas buiten het plan. Voor elektrische stralingswarmte geldt geen openheidsregel, dus een serre, garage
+of werkplaats wordt berekend als elke andere ruimte, binnen de handleiding van de verwarmer en NEN 1010.
+[[VERIFY: goedkeuring van elk elektrisch model voor binnengebruik – productteam]] De wanden veranderen het aantal nooit. Tungsten Coastal en Tungsten Select
 tonen een bandbreedte, nooit één aantal. Elke waarde, de bron en de eigenaar staan in `tools/A03-sizing/README.md`.
 
 ## Waar je aanvraag naartoe gaat

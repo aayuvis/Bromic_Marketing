@@ -62,3 +62,13 @@ test('5. Markdown uses only what was entered and marks anything unapproved', () 
   const b = toMarkdown(blank(), TAX);
   assert.match(b, /\[\[VERIFY: controls — never blank\]\]/);
 });
+
+test('Roof and walls: the fuel-aware question replaces the 30% perimeter question', () => {
+  const c = full();
+  assert.equal('open_30' in c.space, false);
+  c.space.walls = 'closed';
+  const md = toMarkdown(c, TAX);
+  assert.match(md, /Roof and walls: Roof and more walls, less open than that/);
+  assert.match(md, /gas is not approved here/);
+  assert.doesNotMatch(md, /30% of the perimeter/);
+});

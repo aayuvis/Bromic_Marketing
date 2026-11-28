@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 import { size, heaterCount, effectiveCoverage, controlsBundle, heightFactor, shapeGeometry, placeHeaters } from './logic.js';
 
 const cfg = JSON.parse(readFileSync(new URL('./config.json', import.meta.url), 'utf8'));
-const base = { length_ft: 20, width_ft: 12, enclosure: 'partial', open_30: 'yes', climate: 'mild', mount_height_ft: 9, fuel: 'any', style: 'any', zones: 1 };
+const base = { length_ft: 20, width_ft: 12, enclosure: 'partial', walls: 'two', climate: 'mild', mount_height_ft: 9, fuel: 'any', style: 'any', zones: 1 };
 
 test('1. 20 × 12 ft, partially covered, mild, any heater: counts per model, closest fit leads', () => {
   const r = size(base, cfg);
@@ -46,12 +46,49 @@ test('2. Cold, open, electric built-in at 11 ft: every derate applies and contro
   assert.notEqual(r.recommended.status, 'coming-soon');
 });
 
-test('3. Covered with less than 30% open: not an outdoor space, no heater count', () => {
-  const r = size({ ...base, enclosure: 'covered', open_30: 'no' }, cfg);
-  assert.equal(r.ok, true);
-  assert.equal(r.outdoor, false);
-  assert.equal(r.recommended, null);
-  assert.match(r.message, /30%/);
+test('3. The openness rule is a gas rule: a closed-in roofed space stops gas, never electric, and the count does not move', () => {
+  const closed = { ...base, enclosure: 'covered', walls: 'closed' };
+  const gas = size({ ...closed, fuel: 'gas' }, cfg);
+  assert.equal(gas.ok, true);
+  assert.equal(gas.blocked, true);
+  assert.equal(gas.outdoor, false);
+  assert.equal(gas.recommended, null);
+  assert.match(gas.message, /outdoor areas only/);
+  assert.match(gas.message, /25% of the total wall area/);
+  assert.match(gas.message, /30% of the rest/);
+  assert.doesNotMatch(gas.message, /perimeter/);
+  // a gas family picked by its picture is stopped the same way
+  const gasFam = cfg.families.find((f) => f.fuel === 'gas');
+  assert.equal(size({ ...closed, family: gasFam.id }, cfg).blocked, true);
+  // electric: no gate, a note, and the same count as the open-walled space
+  const el = size({ ...closed, fuel: 'electric' }, cfg);
+  const elOpen = size({ ...base, enclosure: 'covered', walls: 'two', fuel: 'electric' }, cfg);
+  assert.equal(el.blocked, false);
+  assert.ok(el.recommended && el.recommended.fuel === 'electric');
+  assert.equal(el.recommended.count, elOpen.recommended.count, 'walls never change the count');
+  assert.ok(el.notes.some((n) => /no openness rule/.test(n) && /indoor listing/.test(n)));
+  assert.ok(elOpen.notes.length === 1, 'electric under a roof always carries the note');
+  // "Help me choose" (family any) keeps the Fuel chip: the page always sends family 'any'
+  assert.equal(size({ ...closed, family: 'any', fuel: 'gas' }, cfg).blocked, true);
+  assert.ok(size({ ...closed, family: 'any', fuel: 'electric' }, cfg).warnings.every((w) => !/left out/.test(w)), 'no gas warning when electric is chosen');
+  // either fuel: gas is left out with a warning, electric still sized
+  const any = size(closed, cfg);
+  assert.equal(any.blocked, false);
+  assert.ok(any.options.length && any.options.every((o) => o.fuel === 'electric'));
+  assert.ok(any.warnings.some((w) => /Gas heaters are left out/.test(w)));
+  // open enough, or no roof: gas is fine and nothing is said
+  for (const ok of [{ enclosure: 'covered', walls: 'open' }, { enclosure: 'open', walls: 'closed' }]) {
+    const r = size({ ...base, ...ok, fuel: 'gas' }, cfg);
+    assert.equal(r.blocked, false); assert.ok(r.recommended && r.recommended.fuel === 'gas'); assert.deepEqual(r.notes, []);
+  }
+  // an older saved input with open_30 "no" reads as mostly closed
+  assert.equal(size({ ...base, walls: undefined, enclosure: 'covered', open_30: 'no', fuel: 'gas' }, cfg).blocked, true);
+  // the config points at the new principles, and the wall hints carry the config's numbers
+  const facts = JSON.parse(readFileSync(new URL('../../data/product-facts.json', import.meta.url), 'utf8'));
+  const ids = new Set(JSON.stringify(facts).match(/"id":\s*"[^"]+"/g).map((m) => m.split('"')[3]));
+  for (const p of cfg.outdoor_rule.principles) assert.ok(ids.has(p.split('principles.')[1]), p);
+  assert.ok(!('min_open_perimeter_pct' in cfg.outdoor_rule));
+  assert.match(cfg.outdoor_rule.walls.open.hint, new RegExp(`${cfg.outdoor_rule.gas_min_open_wall_pct.value}%.*${cfg.outdoor_rule.gas_rest_open_pct.value}%`));
 });
 
 test('4. Gas + built-in: sized from bromic.com coverage, no Tungsten gas BTU shown, On/Off control', () => {

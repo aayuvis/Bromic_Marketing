@@ -13,8 +13,13 @@ The full report (every model that fits, the controls for each, electrical load, 
 
 ## How it counts
 `count = ceil(area ÷ (nominal coverage × enclosure × climate × mount height × layout))`. Built-in heaters take the mount-height
-factor; freestanding heaters do not. A space with less than 30% of its perimeter permanently open is not treated as outdoor and is
-routed to the design team. Tungsten Coastal and Select show a range, never a single count. Models without confirmed
+factor; freestanding heaters do not. The openness rule is a gas rule (owner, 28 Nov 2026; `data/product-facts.json`
+principles `outdoor-definition-gas` and `electric-enclosed-spaces`): under a roof, a visitor looking at gas is asked how many walls
+are around the space (two or fewer · more walls, at least 25% of the total wall area fully open plus 30% of the rest · more walls,
+mostly closed). Mostly closed stops a gas-only result (choose electric or talk to the design team) and drops gas from an "either"
+result, with a warning. Electric has no openness gate: under a roof it shows one note (enclosed spaces such as sunrooms, garages and
+workshops are fine within the manual and the electrical code; the indoor listing for each model is being confirmed). The walls never
+change the count. Tungsten Coastal and Select show a range, never a single count. Models without confirmed
 coverage show "the Bromic design team sizes this model". Every result carries its controls bundle: Affinity Smart-Heat On/Off,
 Dimmer or Eclipse controller, wall switch and app. Wi-Fi and app features need compatible Affinity controls, sold separately.
 
@@ -43,7 +48,9 @@ uses retired series numbers for the gas heaters, so the tool names them by size 
 | `limits.min_side_ft` | 4 | ft | Tool guard rail, not a product fact | Digital marketing | [[VERIFY: smallest space the tool should size — Digital marketing]] |
 | `limits.max_side_ft` | 200 | ft | Tool guard rail, not a product fact | Digital marketing | [[VERIFY: largest side the tool should accept — Digital marketing]] |
 | `limits.large_space_ft2` | 1500 | ft² | Tool guard rail: above this the result tells the visitor to use the design service | Specification and compliance | [[VERIFY: area above which we route to the design team — Specification and compliance]] |
-| `outdoor_rule.min_open_perimeter_pct` | 30 | % of perimeter permanently open | Planning Guide v1.2 (2021) Step 01; data/product-facts.json principles.outdoor-definition | Product team | [[VERIFY: confirm the 30% open rule for 2026 — Product team]] |
+| `outdoor_rule.gas_max_walls_under_roof` | 2 | walls under a roof with no opening requirement | Platinum Gas installation manual, Appendix A (definition of outdoors); Tungsten Smart-Heat Gas 300/500 installation manual v1.5 USA-Canada, p.18; data/product-facts.json principles.outdoor-definition-gas (owner, 28 Nov 2026: the openness rule is a gas rule) | Product team | [[VERIFY: definition of outdoors for every Bromic gas model, US and Canada — Product team]] |
+| `outdoor_rule.gas_min_open_wall_pct` | 25 | % of the total wall area fully open (roof and more than two walls) | Platinum Gas installation manual, Appendix A (definition of outdoors); Tungsten Smart-Heat Gas 300/500 installation manual v1.5 USA-Canada, p.18; data/product-facts.json principles.outdoor-definition-gas (owner, 28 Nov 2026: the openness rule is a gas rule) | Product team | [[VERIFY: 25% of the total wall area fully open, for every gas model — Product team]] |
+| `outdoor_rule.gas_rest_open_pct` | 30 | % of the rest of the wall area also open | Platinum Gas installation manual, Appendix A (definition of outdoors); Tungsten Smart-Heat Gas 300/500 installation manual v1.5 USA-Canada, p.18; data/product-facts.json principles.outdoor-definition-gas (owner, 28 Nov 2026: the openness rule is a gas rule) | Product team | [[VERIFY: how the further 30% of the rest is measured — Product team]] |
 | `enclosure.open.factor` | 0.85 | × nominal coverage | Assumption: no overhead cover, so no 'heat cloud' and more wind exposure (Planning Guide v1.2 Step 01, qualitative only) | Product team | [[VERIFY: coverage derate for fully open spaces — Product team]] |
 | `enclosure.partial.factor` | 1 | × nominal coverage | Assumption: Lookbook coverage treated as the partially covered reference case | Product team | [[VERIFY: which setting the Lookbook coverage figures assume — Product team]] |
 | `enclosure.covered.factor` | 1.1 | × nominal coverage | Assumption: a cover traps a 'heat cloud' that adds a convective boost (Planning Guide v1.2 Step 01, qualitative only) | Product team | [[VERIFY: coverage uplift for covered spaces — Product team]] |
@@ -91,3 +98,5 @@ uses retired series numbers for the gas heaters, so the tool names them by size 
 | `controls.eclipse.max_heaters_per_controller` | 1 | Eclipse heaters per controller channel | bromic.com product page https://www.bromic.com/product/affinity-smart-heat-eclipse-controllers/ (read 29 Oct 2026): one Eclipse heater per channel | Product team | [[VERIFY: heaters per Eclipse controller; whether Eclipse Freestanding uses the same controller — Product team]] |
 | `controls.gas-freestanding.max_heaters_per_controller` | null | heaters per controller | Not published | Product team | [[VERIFY: control options for Tungsten Freestanding Gas — Product team]] |
 | `controls.gas-builtin.max_heaters_per_controller` | 10 | gas heaters per On/Off channel | bromic.com product page https://www.bromic.com/product/affinity-smart-heat-on-off-controllers/ (read 29 Oct 2026): up to 10 gas heaters (or 6,000 W) per channel; Platinum Gas FAQ: on/off only | Product team | [[VERIFY: On/Off control of Platinum Gas and Tungsten Gas built-in (the On/Off spec table lists only electric) — Product team]] |
+| `seating.ft2_per_seat` | 20 | ft² of heated patio a seat, aisles and breathing room included | NAFEM space-planning chart as published in the Restaurant Furniture seating capacity guide (https://www.restaurant-furniture.com/resources/guides/restaurant-seating-capacity-guide): full-service dining 12–15 ft² a seat, fine dining 18–20. The top of the range is used so tables are not crammed (owner, 30 Oct 2026) | Digital marketing | [[VERIFY: open the NAFEM chart itself and confirm the 18–20 ft² fine-dining figure — Digital marketing]] |
+| `seating.freestanding_max_seats` | 4 | seats a freestanding heater can warm | Owner rule (Leadership, 30 Oct 2026): guests block the radiant heat of a freestanding heater (templates/calculation-model.md) | Leadership | verified |

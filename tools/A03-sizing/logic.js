@@ -8,6 +8,12 @@ export const CLIMATES = ['mild', 'cool', 'cold'];
 export const FUELS = ['electric', 'gas', 'any'];
 export const STYLES = ['built-in', 'freestanding', 'any'];
 export const SHAPES = ['rect', 'l', 'u', 'narrow', 'round'];
+// The walls around a roofed space (owner, 28 Nov 2026: the openness rule is a gas rule). Gas goes only in outdoor areas as its
+// manual defines them: a roof with no more than two walls, or more walls with at least 25% of the total wall area fully open plus
+// 30% of the rest (cfg.outdoor_rule). Electric radiant has no openness rule. The walls never change the count.
+export const WALLS = ['two', 'open', 'closed'];
+// A space with no roof, or a roof with two walls or fewer, or more walls that are open enough, is outdoors for gas.
+export const gasOutdoor = (input) => input.enclosure === 'open' || input.walls !== 'closed';
 
 // The space as rectangles (or a circle) in feet, top-left origin. Used for the area, the plan drawing and heater placement.
 //   rect / narrow: length × width · l: main run + one arm down from its left end · u: back run + two arms down from both ends
@@ -101,7 +107,7 @@ export const layoutCount = (geom, n, mount) => placeHeaters(geom, n, mount).leng
 export function defaults(cfg) {
   return {
     shape: 'rect', length_ft: 20, width_ft: 12, arm_l_ft: 10, arm_w_ft: 8, diameter_ft: 16, family: 'any',
-    enclosure: 'partial', open_30: true, climate: 'cool',
+    enclosure: 'partial', walls: 'two', climate: 'cool',
     mount: 'recessed', mount_height_ft: val(cfg.mounting.default_height_ft), fuel: 'any', style: 'any', zones: 1,
   };
 }
@@ -119,7 +125,8 @@ export function normalise(raw, cfg) {
     width_ft: num('width_ft'),
     arm_l_ft: num('arm_l_ft'), arm_w_ft: num('arm_w_ft'), diameter_ft: num('diameter_ft'),
     enclosure: ENCLOSURES.includes(raw.enclosure) ? raw.enclosure : 'partial',
-    open_30: raw.open_30 === true || raw.open_30 === 'yes',
+    // an older saved input carried open_30 (the 2021 perimeter question); "no" reads as mostly closed
+    walls: WALLS.includes(raw.walls) ? raw.walls : raw.open_30 === false || raw.open_30 === 'no' ? 'closed' : 'two',
     climate: CLIMATES.includes(raw.climate) ? raw.climate : 'cool',
     mount: MOUNTS.includes(raw.mount) ? raw.mount : 'recessed',
     mount_height_ft: num('mount_height_ft'),
@@ -128,7 +135,7 @@ export function normalise(raw, cfg) {
     zones: Math.max(1, Math.min(20, Math.round(num('zones')) || 1)),
   };
   // a chosen heater family sets the fuel and style
-  if (fam) { input.fuel = fam.fuel; input.style = fam.style; }
+  if (fam && fam.id !== 'any') { input.fuel = fam.fuel; input.style = fam.style; }   // "Help me choose" keeps the Fuel and Style chips
   const need = input.shape === 'round' ? ['diameter_ft'] : input.shape === 'l' || input.shape === 'u' ? ['length_ft', 'width_ft', 'arm_l_ft', 'arm_w_ft'] : ['length_ft', 'width_ft'];
   for (const k of need) {
     if (!Number.isFinite(input[k]) || input[k] < min || input[k] > max) errors[k] = `Enter a number from ${min} to ${max} ft.`;
@@ -194,14 +201,20 @@ export function size(rawInput, cfg) {
 
   const geom = shapeGeometry(input);
   const area = geom.area;
-  const warnings = [];
-  const outdoor = !(input.enclosure === 'covered' && !input.open_30);
-  if (!outdoor) {
+  const warnings = [], notes = [];
+  const rule = cfg.outdoor_rule;
+  const outdoor = gasOutdoor(input);   // outdoors as the gas manual defines it; electric needs no such test
+  const gasOnly = input.fuel === 'gas';
+  const words = ['no', 'one', 'two', 'three', 'four'], walls = val(rule.gas_max_walls_under_roof);
+  const gasRule = `under a roof with more than ${words[walls] || walls} walls, gas needs at least ${val(rule.gas_min_open_wall_pct)}% of the total wall area fully open, plus ${val(rule.gas_rest_open_pct)}% of the rest`;
+  if (!outdoor && gasOnly) {
     return {
-      ok: true, input, area, geom, outdoor: false, options: [], recommended: null, warnings: [], placement: [],
-      message: `With less than ${val(cfg.outdoor_rule.min_open_perimeter_pct)}% of the perimeter permanently open, the space is not treated as outdoor. Outdoor heaters may not be suitable: talk to the Bromic design team before choosing.`,
+      ok: true, input, area, geom, outdoor: false, blocked: true, options: [], recommended: null, warnings: [], notes: [], placement: [],
+      message: `Gas heaters are for outdoor areas only: ${gasRule}. This space is more closed than that, so choose electric radiant heat or talk to the Bromic design team.`,
     };
   }
+  if (!outdoor && input.fuel === 'any') warnings.push(`Gas heaters are left out: ${gasRule}. Electric radiant heat has no openness rule.`);
+  if (input.enclosure !== 'open' && (input.fuel === 'electric' || !outdoor)) notes.push(rule.electric_note);
 
   const builtInHeight = input.style !== 'freestanding';
   const factors = {
@@ -226,7 +239,7 @@ export function size(rawInput, cfg) {
   }
 
   const options = [];
-  for (const p of cfg.products.filter((x) => matches(x, input))) {
+  for (const p of cfg.products.filter((x) => matches(x, input) && (outdoor || x.fuel !== 'gas'))) {
     const cov = val(p.coverage_ft2);
     const f = { ...factors, height: p.style === 'built-in' ? hf : 1 };
     const opt = { id: p.id, family: p.family, name: p.name, fuel: p.fuel, style: p.style, status: p.status };
@@ -272,7 +285,7 @@ export function size(rawInput, cfg) {
   const recommended = options.find((o) => o.status === 'current' && o.count != null) || null;
 
   return {
-    ok: true, input, area, geom, outdoor: true, factors: { ...factors, height: hf }, options, recommended, warnings,
+    ok: true, input, area, geom, outdoor, blocked: false, notes, factors: { ...factors, height: hf }, options, recommended, warnings,
     placement: recommended ? placeHeaters(geom, recommended.count, recommended.mount) : [],
     radius_ft: recommended && recommended.coverage_effective ? Math.round(Math.sqrt(recommended.coverage_effective / Math.PI) * 10) / 10 : null,
     message: recommended ? null : 'No current model with confirmed coverage matches this preference yet. The Bromic design team will size it for you.',

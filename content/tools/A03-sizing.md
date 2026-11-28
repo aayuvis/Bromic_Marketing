@@ -32,8 +32,15 @@ sources:
     title: "The Official Outdoor Heating Planning Guide, US v1.2"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Outdoor = at least 30% of the perimeter permanently open; minimum mount heights 72 in (wall) and 96 in (ceiling); colder climates need more heaters"
+    supports: "Minimum mount heights 72 in (wall) and 96 in (ceiling); colder climates need more heaters"
     verified: true
+  - id: s3
+    publisher: Bromic Heating
+    title: "Platinum Smart-Heat Gas installation, instruction and service manual (US and Canada), Appendix A; Tungsten Smart-Heat Gas installation manual (US-Canada), ventilation"
+    year: 2021
+    url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
+    supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
+    verified: false
 ---
 
 ## See Your Evenings Take Shape
@@ -48,7 +55,7 @@ Bromic Smart-Heat app. Wi-Fi and app features need compatible Affinity controls,
 
 ## What You Tell Us
 
-Shape · its sides or diameter (ft) · heater family (picture cards) · enclosure: open, partially covered, covered · climate: mild, cool, cold · fuel: electric, gas,
+Shape · its sides or diameter (ft) · heater family (picture cards) · enclosure: open, partially covered, covered · for gas under a roof, the walls around it: two or fewer, more walls and well open, more walls and mostly closed · climate: mild, cool, cold · fuel: electric, gas,
 either · style: built-in, freestanding, either · mount height (ft) · zones.
 
 ## What You Discover
@@ -59,8 +66,11 @@ that fits, the controls for each, the electrical load and the assumptions behind
 ## The Thinking Behind The Numbers
 
 Coverage comes from the Lookbook 2026[^s1]. The enclosure, climate and height factors are Bromic's 2021 guidance turned into
-numbers[^s2], and they wait for the Product team's sign-off. A space with less than 30% of its perimeter open goes to our design
-team, who plan it with you. Tungsten Coastal and Tungsten Select show a range, never a single count. Every
+numbers[^s2], and they wait for the Product team's sign-off. The openness rule is a gas rule. Gas heaters go only in outdoor
+areas as their manual defines them: under a roof with no more than two walls, or, with more walls, at least 25% of the total wall
+area fully open, plus 30% of the rest[^s3]. A covered space more closed than that leaves gas out of the plan. Electric radiant heat
+has no openness rule, so a sunroom, garage or workshop is sized like any other space, within the heater's manual and the electrical
+code. [[VERIFY: indoor listing for each electric model – Product team]] The walls never change the count. Tungsten Coastal and Tungsten Select show a range, never a single count. Every
 value, its source and owner sits in `tools/A03-sizing/README.md`.
 
 ## Where Your Enquiry Goes

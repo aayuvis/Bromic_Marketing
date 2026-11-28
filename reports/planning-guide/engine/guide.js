@@ -144,7 +144,7 @@ window.REPORT_CHARTS = (BZ) => {
 
   CH.open3 = (svg) => {
     const cols = +(svg.dataset.cols || 4); let G = svg;
-    const rc = rcOf(svg), P = [['Open To The Sky', 'A courtyard or terrace with no roof'], ['Covered, Two Sides Open', 'A porch or loggia under a roof'], ['Three Walls', 'Electric, or gas with the open walls its manual sets'], ['Fully Enclosed', 'Electric radiant only – talk to a designer']];
+    const rc = rcOf(svg), P = [['Open To The Sky', 'A courtyard or terrace with no roof'], ['Covered, Two Sides Open', 'A porch or loggia under a roof'], ['Three Walls', 'Electric, or gas with the open walls its manual sets'], ['Fully Enclosed', 'Electric radiant only; gas is out']];
     P.forEach(([h, d], i) => {
       G = cols >= 4 ? svg : el('g', { transform: `translate(${((i % cols) - i) * 365},${Math.floor(i / cols) * 300})` }, svg);
       const x0 = 20 + i * 365, y0 = 30, w = 300, dd = 200;
@@ -153,9 +153,8 @@ window.REPORT_CHARTS = (BZ) => {
       const sides = [['w', 'w', 'o', 'w'], ['w', 'o', 'o', 'w'], ['w', 'w', 'o', 'w'], ['w', 'w', 'w', 'w']][i];
       L(x0, y0, x0 + w, y0, sides[0]); L(x0 + w, y0, x0 + w, y0 + dd, sides[1]); L(x0, y0 + dd, x0 + w, y0 + dd, sides[2]); L(x0, y0, x0, y0 + dd, sides[3]);
       if (i === 0) { L(x0 + w, y0, x0 + w, y0 + dd, 'w'); add(G, rc.line(x0, y0 + dd, x0 + 110, y0 + dd, O({ strokeWidth: 4 }))); add(G, rc.line(x0 + 190, y0 + dd, x0 + w, y0 + dd, O({ strokeWidth: 4 }))); }
-      if (i === 3) { add(G, rc.line(x0 + 40, y0 + 40, x0 + w - 40, y0 + dd - 40, O({ stroke: FINK, strokeWidth: 3 }))); add(G, rc.line(x0 + w - 40, y0 + 40, x0 + 40, y0 + dd - 40, O({ stroke: FINK, strokeWidth: 3 }))); }
-      else add(G, rc.ellipse(x0 + w / 2, y0 + dd / 2, 170, 110, O({ stroke: FLAME, fill: FLAME, fillStyle: 'hachure', hachureGap: 9, fillWeight: 0.8, strokeWidth: 1 })));
-      T(G, x0, y0 + dd + 40, h, { size: 21, serif: true, fill: i === 3 ? INK2 : INK });
+      add(G, rc.ellipse(x0 + w / 2, y0 + dd / 2, 170, 110, O({ stroke: FLAME, fill: FLAME, fillStyle: 'hachure', hachureGap: 9, fillWeight: 0.8, strokeWidth: 1 })));
+      T(G, x0, y0 + dd + 40, h, { size: 21, serif: true, fill: INK });
       T(G, x0, y0 + dd + 62, d, { size: 13, fill: INK2 });
     });
     G = svg; T(G, 20, 18, 'Plan views · solid line: wall or glass · dashed: permanently open · grey: roof', { size: 12, fill: STEEL });

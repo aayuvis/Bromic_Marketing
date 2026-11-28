@@ -46,14 +46,51 @@ export default {
     }
   },
   "outdoor_rule": {
-    "min_open_perimeter_pct": {
-      "value": 30,
-      "unit": "% of perimeter permanently open",
-      "source": "Planning Guide v1.2 (2021) Step 01; data/product-facts.json principles.outdoor-definition",
+    "_readme": "The openness rule applies to gas only (owner, 28 Nov 2026). Gas heaters go only in outdoor areas as the gas manual defines them; electric radiant has no openness rule (principles.electric-enclosed-spaces). The walls question decides nothing about the count: the enclosure, climate and height factors still size the space.",
+    "principles": [
+      "data/product-facts.json principles.outdoor-definition-gas",
+      "data/product-facts.json principles.electric-enclosed-spaces"
+    ],
+    "gas_max_walls_under_roof": {
+      "value": 2,
+      "unit": "walls under a roof with no opening requirement",
+      "source": "Platinum Gas installation manual, Appendix A (definition of outdoors); Tungsten Smart-Heat Gas 300/500 installation manual v1.5 USA-Canada, p.18; data/product-facts.json principles.outdoor-definition-gas (owner, 28 Nov 2026: the openness rule is a gas rule)",
       "verified": false,
-      "verify": "[[VERIFY: confirm the 30% open rule for 2026 — Product team]]",
+      "verify": "[[VERIFY: definition of outdoors for every Bromic gas model, US and Canada — Product team]]",
       "owner": "Product team"
-    }
+    },
+    "gas_min_open_wall_pct": {
+      "value": 25,
+      "unit": "% of the total wall area fully open (roof and more than two walls)",
+      "source": "Platinum Gas installation manual, Appendix A (definition of outdoors); Tungsten Smart-Heat Gas 300/500 installation manual v1.5 USA-Canada, p.18; data/product-facts.json principles.outdoor-definition-gas (owner, 28 Nov 2026: the openness rule is a gas rule)",
+      "verified": false,
+      "verify": "[[VERIFY: 25% of the total wall area fully open, for every gas model — Product team]]",
+      "owner": "Product team"
+    },
+    "gas_rest_open_pct": {
+      "value": 30,
+      "unit": "% of the rest of the wall area also open",
+      "source": "Platinum Gas installation manual, Appendix A (definition of outdoors); Tungsten Smart-Heat Gas 300/500 installation manual v1.5 USA-Canada, p.18; data/product-facts.json principles.outdoor-definition-gas (owner, 28 Nov 2026: the openness rule is a gas rule)",
+      "verified": false,
+      "verify": "[[VERIFY: how the further 30% of the rest is measured — Product team]]",
+      "owner": "Product team"
+    },
+    "walls": {
+      "two": {
+        "label": "Two walls or fewer",
+        "hint": "The roof has no more than two walls around it."
+      },
+      "open": {
+        "label": "More walls, well open",
+        "hint": "At least 25% of the total wall area fully open, plus 30% of the rest."
+      },
+      "closed": {
+        "label": "More walls, mostly closed",
+        "hint": "Less open than that, such as a sunroom, garage, workshop or barn."
+      }
+    },
+    "gas_note": "Gas heaters are for outdoor areas only. Screens, blinds and closed louvres count as walls when they are down.",
+    "electric_note": "Electric radiant heat has no openness rule: sunrooms, garages and workshops are fine within the heater's manual and the electrical code. The indoor listing for each model is being confirmed by Bromic."
   },
   "enclosure": {
     "open": {
