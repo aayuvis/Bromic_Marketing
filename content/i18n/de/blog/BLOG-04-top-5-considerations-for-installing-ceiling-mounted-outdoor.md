@@ -149,7 +149,7 @@ Halten Sie jeden Heizstrahler mindestens ca. 0,9 m von Vorhängen, Markisen, Son
 
 ## Steuerung und Stromkreise, vorbereitet bevor die Decke geschlossen wird
 
-Jeder Deckenheizstrahler wird mit einem Steuergerät und einem Schalter kombiniert, vorbereitet zusammen mit seinem Stromkreis:
+Jeder Deckenheizstrahler wird mit einem Affinity-Steuergerät kombiniert, vorbereitet zusammen mit seinem Stromkreis:
 
 - **Für elektrische Heizstrahler** legen Sie einen eigenen Stromkreis je Heizstrahler oder Steuergerätekanal, für Dauerlast bemessen nach DIN VDE 0100, mit einem Affinity On/Off- oder Dimmer-Steuergerät (die US-Produktseiten nennen 6 kW je Kanal bei 208–277 V)[^s5]. Eclipse Electric verwendet das Affinity Eclipse-Steuergerät, ein Heizstrahler je Kanal[^s5]. [[VERIFY: Kanalleistung der Steuergeräte für 230 V — Produktteam]]
 - **Für Gasheizstrahler** sehen Sie eine Stromversorgung für jedes Gerät vor (die US-Produktseiten nennen 110 V, 2 A), dazu ein Affinity On/Off-Steuergerät (bis zu 10 Gasgeräte je Kanal) und die Bromic Smart-Heat App[^s3][^s5]. [[VERIFY: Stromversorgung der Gasgeräte in Deutschland (230 V) — Produktteam]]

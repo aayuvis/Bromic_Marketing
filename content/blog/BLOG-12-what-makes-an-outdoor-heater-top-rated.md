@@ -115,7 +115,7 @@ Coastal homes call for marine-grade stainless, and Tungsten Coastal adds a marin
 
 ## Why Controls Belong In Every Rating
 
-A heater you can tailor to the evening is a heater you keep using. Affinity Dimmer controllers set Platinum and Tungsten Electric output in 1% steps, On/Off controllers run gas and electric heaters at full power, the Eclipse controller sets heat and light together covers the essentials.[^s5] Zones, schedules and Alexa or Google Home come through the Bromic app, which needs compatible Affinity controls, sold separately.[^s5][^s6] Explore [the Bromic controls range](https://www.bromic.com/controls/).
+A heater you can tailor to the evening is a heater you keep using. Affinity Dimmer controllers set Platinum and Tungsten Electric output in 1% steps, On/Off controllers run gas and electric heaters at full power, and the Eclipse controller sets heat and light together.[^s5] Zones, schedules and Alexa or Google Home come through the Bromic app, which needs compatible Affinity controls, sold separately.[^s5][^s6] Explore [the Bromic controls range](https://www.bromic.com/controls/).
 
 ## Recognised By Those Who Review
 

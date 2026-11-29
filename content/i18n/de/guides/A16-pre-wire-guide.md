@@ -88,7 +88,7 @@ Ein Heizstrahler, der schon in der Zeichnung geplant wird, sitzt genau über dem
 
 > Passend geplant. Gebaut für Leistung.
 
-**Bieten Sie es in der Bemusterung an.** Ein Vorverkabelungspaket aus Stromkreisen, Dosen, Unterkonstruktion und Schalterdose lässt sich auch dann anbieten, wenn die Heizstrahler später gekauft werden, und gibt Ihren Käufern einen Außenbereich, der für Wärme bereit ist, wann immer sie sich dafür entscheiden. Wie das geht, zeigen das Bauträgerprogramm und sein Leitfaden Gut-Besser-Premium ([A15](asset:A15)).
+**Bieten Sie es in der Bemusterung an.** Ein Vorverkabelungspaket aus Stromkreisen, Dosen und Unterkonstruktion lässt sich auch dann anbieten, wenn die Heizstrahler später gekauft werden, und gibt Ihren Käufern einen Außenbereich, der für Wärme bereit ist, wann immer sie sich dafür entscheiden. Wie das geht, zeigen das Bauträgerprogramm und sein Leitfaden Gut-Besser-Premium ([A15](asset:A15)).
 
 ## Jedes Gewerk in der richtigen Reihenfolge
 
@@ -96,7 +96,7 @@ Wenn jedes Gewerk seinen Moment kennt, wird die Wärme nur einmal installiert, u
 
 - **1. Pläne** (Bauträger, Planer, Bromic Planungsservice): Beheizte Zonen, Typ und Anzahl der Heizstrahler, Montageart, Energieart.
 - **2. Vor dem Rohbau** (Zimmerer bzw. Rohbauer, Bauträger): Einbauöffnungen, Unterkonstruktion, Deckenaufbau.
-- **3. Elektro-Rohinstallation** (Elektrofachbetrieb): Stromkreise, Dosen, Steuerleitungen, Ort des Schalters, Kapazität der Verteilung.
+- **3. Elektro-Rohinstallation** (Elektrofachbetrieb): Stromkreise, Dosen, Steuerleitungen, Ort des Steuergeräts, Kapazität der Verteilung.
 - **4. Gas-Rohinstallation** (Gasinstallateur): Leitungsdimension, Anschlussstelle, Absperreinrichtung.
 - **5. Prüfung vor dem Schließen** (zuständige Stelle bzw. Fachbetrieb): Prüfung, bevor Decken und Wände geschlossen werden.
 - **6. Endmontage** (Elektrofachbetrieb, Gasinstallateur): Heizstrahler, Einbaurahmen, Steuergeräte, Inbetriebnahme.

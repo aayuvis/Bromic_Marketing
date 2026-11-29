@@ -331,7 +331,7 @@
   // Every heater is shown with its controls (hard rule 4); words as the articles have them.
   const ctrlFor = (p) => /Freestanding \(|Freestanding Gas/.test(p) && /Tungsten/.test(p) ? 'Controlled at the heater.'
     : /Eclipse/.test(p) ? 'Affinity Smart-Heat® Eclipse controller and the Bromic Smart-Heat app.'
-    : /Gas/.test(p) ? 'Affinity Smart-Heat® On/Off controller, and the Bromic Smart-Heat app.'
+    : /Gas/.test(p) ? 'Affinity Smart-Heat® On/Off controller and the Bromic Smart-Heat app.'
     : 'Affinity Smart-Heat® On/Off or Dimmer controller and the Bromic Smart-Heat app.';
   let roomSel = 'pergola';
   function roomPanel(id) {

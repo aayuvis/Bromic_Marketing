@@ -131,7 +131,7 @@ De niveaus gelden voor één overdekt terras. Het aantal verwarmers hangt af van
 | Montage | Muur- of plafondbeugel | Inbouwset[^s6] | Inbouwset; Eclipse aan enkele, dubbele of gebogen paal |
 | Bediening (verplicht) | Affinity Smart-Heat On/Off-regelaar | Affinity Smart-Heat Dimmer-regelaar + Bromic Smart-Heat-app (schema's, timers) | Affinity Dimmer-regelaar (Platinum) + Affinity Eclipse-regelaar + app met zones; integratie met Control4, Crestron of Lutron als de woning dat heeft (compatibiliteit verschilt; kan extra integratiehardware vragen)[^s5] |
 | Zones | Eén | Eén of twee | Twee of meer (eten, lounge) |
-| Omvang voorbekabeling | Eigen groep(en), doos bij de verwarmer, doos bij de schakelaar | Eigen groepen, timmerwerk en regelwerk voor de inbouw, plek van de regelaar, wifi-bereik | Als Better, plus constructie voor de hanger, extra groepen voor zones, afstemming met de integrator |
+| Omvang voorbekabeling | Eigen groep(en), doos bij de verwarmer, plek van de regelaar | Eigen groepen, timmerwerk en regelwerk voor de inbouw, plek van de regelaar, wifi-bereik | Als Better, plus constructie voor de hanger, extra groepen voor zones, afstemming met de integrator |
 | Meerwerkprijs voor de koper | [[VERIFY — verkoop vakhandel / verkoopoperaties]] | [[VERIFY — verkoop vakhandel / verkoopoperaties]] | [[VERIFY — verkoop vakhandel / verkoopoperaties]] |
 | Kosten voor de aannemer | [[VERIFY — verkoop vakhandel / verkoopoperaties]] | [[VERIFY — verkoop vakhandel / verkoopoperaties]] | [[VERIFY — verkoop vakhandel / verkoopoperaties]] |
 | Levertijd | [[VERIFY — verkoop vakhandel / verkoopoperaties]] | [[VERIFY — verkoop vakhandel / verkoopoperaties]] | [[VERIFY — verkoop vakhandel / verkoopoperaties]] |
@@ -142,7 +142,7 @@ De niveaus gelden voor één overdekt terras. Het aantal verwarmers hangt af van
 
 ### Good: warmte waar iedereen zit
 
-Een Platinum-verwarmer aan muur of plafond is op de tafel gericht en werkt op één zone met één schakelaar en één regelaar. Het is de eenvoudigste voorbekabeling en de makkelijkste regel om aan de meerwerklijst toe te voegen. Marine-uitvoeringen passen bij kavels aan de kust.[^s5]
+Een Platinum-verwarmer aan muur of plafond is op de tafel gericht en werkt op één zone met één regelaar en de Bromic Smart-Heat app. Het is de eenvoudigste voorbekabeling en de makkelijkste regel om aan de meerwerklijst toe te voegen. Marine-uitvoeringen passen bij kavels aan de kust.[^s5]
 
 ### Better: warmte die je voelt, maar niet ziet
 

@@ -116,7 +116,7 @@ Häuser an der Küste verlangen nach Edelstahl in Marinequalität, und Tungsten 
 
 ## Warum die Steuerung in jede Bewertung gehört
 
-Einen Heizstrahler, den Sie auf den Abend abstimmen können, nutzen Sie auch weiter. Affinity-Dimmer-Steuergeräte stellen die Leistung von Platinum und Tungsten Electric in 1-%-Schritten ein, On/Off-Steuergeräte betreiben Gas- und Elektroheizstrahler mit voller Leistung, das Eclipse-Steuergerät regelt Wärme und Licht gemeinsam deckt das Wesentliche ab.[^s5] Zonen, Zeitpläne sowie Alexa oder Google Home stehen über die Bromic-App zur Verfügung, die kompatible Affinity-Steuergeräte voraussetzt, separat erhältlich.[^s5][^s6] Das Steuerungssortiment finden Sie auf [bromic.de](https://www.bromic.de/).
+Einen Heizstrahler, den Sie auf den Abend abstimmen können, nutzen Sie auch weiter. Affinity-Dimmer-Steuergeräte stellen die Leistung von Platinum und Tungsten Electric in 1-%-Schritten ein, On/Off-Steuergeräte betreiben Gas- und Elektroheizstrahler mit voller Leistung, und das Eclipse-Steuergerät regelt Wärme und Licht gemeinsam.[^s5] Zonen, Zeitpläne sowie Alexa oder Google Home stehen über die Bromic-App zur Verfügung, die kompatible Affinity-Steuergeräte voraussetzt, separat erhältlich.[^s5][^s6] Das Steuerungssortiment finden Sie auf [bromic.de](https://www.bromic.de/).
 
 ## Anerkannt von denen, die bewerten
 

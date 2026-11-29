@@ -133,7 +133,7 @@ Die Stufen sind für eine überdachte Terrasse dargestellt. Die Zahl der Heizstr
 | Montage | Wand- oder Deckenhalterung | Einbaurahmen[^s6] | Einbaurahmen; Eclipse an Einzel-, Doppel- oder gebogener Stange |
 | Steuerung (erforderlich) | Affinity Smart-Heat On/Off-Steuergerät | Affinity Smart-Heat Dimmer-Steuergerät + Bromic Smart-Heat App (Zeitpläne, Timer) | Affinity Dimmer-Steuergerät (Platinum) + Affinity Eclipse Steuergerät + App mit Zonen; Integration in Control4, Crestron oder Lutron, wo das Haus es hat (Kompatibilität unterschiedlich; ggf. zusätzliche Integrationshardware nötig)[^s5] |
 | Zonen | Eine | Eine oder zwei | Zwei oder mehr (Essen, Lounge) |
-| Umfang der Vorverkabelung | Eigene(r) Stromkreis(e), Dose am Heizstrahler, Dose am Schalter | Eigene Stromkreise, Unterkonstruktion und Auswechslung für den Einbau, Ort des Steuergeräts, WLAN-Abdeckung | Wie Besser, dazu Tragkonstruktion für die Pendel, zusätzliche Stromkreise für Zonen, Abstimmung mit dem Systemintegrator |
+| Umfang der Vorverkabelung | Eigene(r) Stromkreis(e), Dose am Heizstrahler, Ort des Steuergeräts | Eigene Stromkreise, Unterkonstruktion und Auswechslung für den Einbau, Ort des Steuergeräts, WLAN-Abdeckung | Wie Besser, dazu Tragkonstruktion für die Pendel, zusätzliche Stromkreise für Zonen, Abstimmung mit dem Systemintegrator |
 | Optionspreis für den Käufer | [[VERIFY — Fachhandelsvertrieb / Vertriebssteuerung]] | [[VERIFY — Fachhandelsvertrieb / Vertriebssteuerung]] | [[VERIFY — Fachhandelsvertrieb / Vertriebssteuerung]] |
 | Kosten für den Bauträger | [[VERIFY — Fachhandelsvertrieb / Vertriebssteuerung]] | [[VERIFY — Fachhandelsvertrieb / Vertriebssteuerung]] | [[VERIFY — Fachhandelsvertrieb / Vertriebssteuerung]] |
 | Lieferzeit | [[VERIFY — Fachhandelsvertrieb / Vertriebssteuerung]] | [[VERIFY — Fachhandelsvertrieb / Vertriebssteuerung]] | [[VERIFY — Fachhandelsvertrieb / Vertriebssteuerung]] |
@@ -144,7 +144,7 @@ Die Stufen sind für eine überdachte Terrasse dargestellt. Die Zahl der Heizstr
 
 ### Gut: Wärme, wo alle sitzen
 
-Ein an Wand oder Decke montierter Platinum Heizstrahler ist auf den Tisch gerichtet und läuft über eine Zone mit einem Schalter und einem Steuergerät. Es ist die einfachste Vorverkabelung und die leichteste Zeile, die Sie dem Optionsblatt hinzufügen können. Marine-Varianten passen zu Grundstücken an der Küste.[^s5]
+Ein an Wand oder Decke montierter Platinum Heizstrahler ist auf den Tisch gerichtet und läuft über eine Zone mit einem Steuergerät und der Bromic Smart-Heat App. Es ist die einfachste Vorverkabelung und die leichteste Zeile, die Sie dem Optionsblatt hinzufügen können. Marine-Varianten passen zu Grundstücken an der Küste.[^s5]
 
 ### Besser: Wärme, die man spürt, aber nicht sieht
 

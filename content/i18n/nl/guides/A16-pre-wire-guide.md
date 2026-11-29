@@ -88,7 +88,7 @@ Een verwarmer die al op de tekening staat, hangt precies boven de tafel, vlak in
 
 > Ontworpen om te passen. Gebouwd om te presteren.
 
-**Bied het aan in de fase van de meerwerkkeuzes.** Een voorbekabelingspakket met groepen, dozen, regelwerk en een schakelaardoos kunt u ook aanbieden als de verwarmers later worden gekocht, zodat uw kopers een buitenruimte krijgen die klaar is voor warmte, wanneer ze daar ook voor kiezen. Hoe dat werkt, leest u in het programma voor woningbouwers en de bijbehorende Good–Better–Best-gids ([A15](asset:A15)).
+**Bied het aan in de fase van de meerwerkkeuzes.** Een voorbekabelingspakket met groepen, dozen en regelwerk kunt u ook aanbieden als de verwarmers later worden gekocht, zodat uw kopers een buitenruimte krijgen die klaar is voor warmte, wanneer ze daar ook voor kiezen. Hoe dat werkt, leest u in het programma voor woningbouwers en de bijbehorende Good–Better–Best-gids ([A15](asset:A15)).
 
 ## Elk vak in de juiste volgorde
 
@@ -96,7 +96,7 @@ Als elk vak zijn moment kent, gaat de warmte er één keer in en blijft de plann
 
 - **1. Ontwerp** (aannemer, ontwerper, ontwerpservice van Bromic): verwarmde zones, type en aantal verwarmers, montagewijze, energiebron.
 - **2. Vóór het timmerwerk** (timmerman, aannemer): inbouwopeningen, regelwerk, opbouw van het plafond.
-- **3. Elektrische voorbekabeling** (erkend elektrotechnisch installateur): groepen, dozen, leidingen voor de bediening, plek van de schakelaar, capaciteit van de meterkast.
+- **3. Elektrische voorbekabeling** (erkend elektrotechnisch installateur): groepen, dozen, leidingen voor de bediening, plek van de regelaar, capaciteit van de meterkast.
 - **4. Gasvoorbereiding** (erkend gasinstallateur): leidingdiameter, aansluitpunt, afsluiter.
 - **5. Controle vóór het dichtmaken** (keurende instantie of bevoegd gezag, waar van toepassing [[VERIFY: welke controle in Nederland van toepassing is — Bromic Benelux distributor]]): controle voordat alles wordt dichtgemaakt.
 - **6. Afmontage** (elektrotechnisch installateur, gasinstallateur): verwarmers, inbouwsets, regelaars, inbedrijfstelling.

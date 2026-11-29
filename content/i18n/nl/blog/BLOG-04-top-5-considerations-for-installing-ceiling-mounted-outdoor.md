@@ -149,7 +149,7 @@ Houd elke verwarmer minstens 0,9 m van gordijnen, zonneschermen, parasols, lampe
 
 ## Bediening en groepen, aangelegd voordat het plafond dichtgaat
 
-Elke plafondverwarmer krijgt een regelaar en een schakelaar, aangelegd samen met zijn groep:
+Elke plafondverwarmer krijgt een Affinity-regelaar, aangelegd samen met zijn groep:
 
 - **Voor elektrische verwarmers** legt u een aparte groep aan per verwarmer of per kanaal van de regelaar, gedimensioneerd voor continue belasting volgens NEN 1010, met een Affinity On/Off- of Dimmer-regelaar (6 kW per kanaal; de Amerikaanse productpagina noemt 208–277 V) en de Bromic Smart-Heat app[^s5]. Eclipse Electric gebruikt de Affinity Eclipse-regelaar, één verwarmer per kanaal[^s5]. [[VERIFY: uitvoering en kanaalbelasting van de Affinity-regelaars bij 230 V — Bromic Benelux distributor]]
 - **Voor gasverwarmers** voorziet u een elektrische voeding per verwarmer (de Amerikaanse uitvoering vraagt 110 V, 2 A), een Affinity On/Off-regelaar (tot 10 gasverwarmers per kanaal) en de Bromic Smart-Heat app[^s3][^s5]. [[VERIFY: voedingsspanning en stroom van de gasverwarmers in de Europese uitvoering — Bromic Benelux distributor]]

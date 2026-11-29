@@ -71,7 +71,7 @@ Een buitenverwarmer verzorgen is eenvoudig als je het doet terwijl hij uit en af
 
 Onze eigen richtlijnen, in volgorde:[^s1]
 
-1. **Uitschakelen en laten afkoelen.** Schakel een elektrische verwarmer af en de Bromic Smart-Heat app of de installatieautomaat, en draai bij een gasverwarmer de gastoevoer dicht.
+1. **Uitschakelen en laten afkoelen.** Schakel een elektrische verwarmer uit met de regelaar en scheid hem van het net bij de installatieautomaat, en draai bij een gasverwarmer de gastoevoer dicht.
 2. **Maak de omgeving vrij.** Haal alles weg wat brandbaar is, en vuil, nesten of afgevallen bladeren rond en boven de verwarmer.
 3. **Ventileer.** Gasverwarmers hebben open lucht nodig om rookgassen af te voeren.
 4. **Controleer gasaansluitingen op lekkage** door er een sopje van water en zeep overheen te kwasten. Bellen betekenen een lek, dus draai het gas dicht en bel meteen een vakman.

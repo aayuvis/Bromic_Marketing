@@ -128,7 +128,7 @@ Een verwarmer die vlak in het plafond of de pergola is ingebouwd. Platinum Smart
 Ja. Eclipse Smart-Heat Electric combineert stralingswarmte met dimbaar licht in één armatuur[^s4].
 
 ### Wanneer kies ik de verwarmer?
-Kies hem samen met het plafond, de verlichting en het elektrotechnisch plan, zodat de inbouwruimte, de groep en de schakelaar in één keer worden aangelegd. Laat een erkend elektrotechnisch installateur de groep en de montage controleren, volgens NEN 1010.
+Kies hem samen met het plafond, de verlichting en het elektrotechnisch plan, zodat de inbouwruimte, de groep en de regelaar in één keer worden aangelegd. Laat een erkend elektrotechnisch installateur de groep en de montage controleren, volgens NEN 1010.
 
 ### Kan Bromic helpen met de indeling?
 Ja. Bromic levert een indeling op maat met tekeningen van het verwarmde oppervlak; vraag ernaar via [bromic.nl](https://www.bromic.nl/). Bekijk alle mogelijkheden op de pagina [buitenverwarmers](https://www.bromic.com/outdoor-heaters/).

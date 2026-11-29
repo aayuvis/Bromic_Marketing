@@ -102,7 +102,7 @@ Homeowners are recreating the rooms they love indoors. In the 2026 U.S. Houzz Ou
 
 ## The Outdoor Kitchen, And The Perfect Moment To Plan Warmth
 
-When the outdoor kitchen goes in, the trades are already on site. In the Houzz study, grills appear in 85% of outdoor kitchens, and 68% of outdoor kitchen projects include infrastructure work such as plumbing, electrical or heating[^s4]. While the electrician is running circuits for refrigeration and lighting, a heater circuit and its switch cost the least to add.
+When the outdoor kitchen goes in, the trades are already on site. In the Houzz study, grills appear in 85% of outdoor kitchens, and 68% of outdoor kitchen projects include infrastructure work such as plumbing, electrical or heating[^s4]. While the electrician is running circuits for refrigeration and lighting, a heater circuit and its controller cost the least to add.
 
 ## Covered Structures That Turn A Patio Into A Room
 

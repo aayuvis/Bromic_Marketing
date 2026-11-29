@@ -85,7 +85,7 @@ A heater planned at the drawing stage sits exactly over the table, flush in a cl
 
 > Designed To Fit. Built To Perform.
 
-**Offer it at the options stage.** A pre-wire package of circuits, boxes, blocking and a switch box can be sold even when the heaters are bought later, so your buyers move into an outdoor space that is ready for warmth whenever they choose. The builder program and its Good–Better–Best guide show how ([A15](asset:A15)).
+**Offer it at the options stage.** A pre-wire package of circuits, boxes and blocking can be sold even when the heaters are bought later, so your buyers move into an outdoor space that is ready for warmth whenever they choose. The builder program and its Good–Better–Best guide show how ([A15](asset:A15)).
 
 ## Every Trade, In The Right Order
 
@@ -93,7 +93,7 @@ When each trade knows its moment, the heat goes in once and the schedule holds.
 
 - **1. Plans** (builder, designer, Bromic design service): heated zones, heater type and count, mount type, fuel.
 - **2. Pre-framing** (framer, builder): recess openings, blocking, ceiling build-up.
-- **3. Electrical rough-in** (licensed electrician): circuits, boxes, control runs, switch location, panel capacity.
+- **3. Electrical rough-in** (licensed electrician): circuits, boxes, control runs, controller location, panel capacity.
 - **4. Gas rough-in** (licensed gas fitter): line size, stub-out, shut-off.
 - **5. Rough inspection** (AHJ): inspect before close-in.
 - **6. Trim-out** (electrician, gas fitter): heaters, recess kits, controllers, commissioning.

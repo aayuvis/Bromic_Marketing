@@ -103,7 +103,7 @@ Hausbesitzer schaffen draußen die Räume nach, die sie drinnen lieben. In der U
 
 ## Die Außenküche, der ideale Moment für die Wärme
 
-Wenn die Außenküche entsteht, sind die Handwerker bereits vor Ort. In der Houzz-Studie haben 85 % der Außenküchen einen Grill, und 68 % der Außenküchenprojekte umfassen Infrastrukturarbeiten wie Sanitär, Elektro oder Heizung[^s4]. Während der Elektriker Stromkreise für Kühlung und Beleuchtung legt, kosten ein Stromkreis für den Heizstrahler und sein Schalter am wenigsten.
+Wenn die Außenküche entsteht, sind die Handwerker bereits vor Ort. In der Houzz-Studie haben 85 % der Außenküchen einen Grill, und 68 % der Außenküchenprojekte umfassen Infrastrukturarbeiten wie Sanitär, Elektro oder Heizung[^s4]. Während der Elektriker Stromkreise für Kühlung und Beleuchtung legt, kosten ein Stromkreis für den Heizstrahler und sein Steuergerät am wenigsten.
 
 ## Überdachungen, die eine Terrasse zum Raum machen
 

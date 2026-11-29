@@ -128,7 +128,7 @@ Tiers are shown for one covered patio. Heater count depends on the patio's size,
 | Mounting | Wall or ceiling bracket | Recess kit[^s6] | Recess kit; Eclipse on single, double or curved pole |
 | Controls (required) | Affinity Smart-Heat On/Off controller | Affinity Smart-Heat Dimmer controller + Bromic Smart-Heat app (schedules, timers) | Affinity Dimmer controller (Platinum) + Affinity Eclipse controller + app with zones; integration with Control4, Crestron or Lutron where the home has it (compatibility varies; may need extra integration hardware)[^s5] |
 | Zones | One | One or two | Two or more (dining, lounge) |
-| Pre-wire scope | Dedicated circuit(s), box at heater, box at switch | Dedicated circuits, recess framing and blocking, controller location, Wi-Fi coverage | As Better, plus pendant structure, extra zone circuits, integrator coordination |
+| Pre-wire scope | Dedicated circuit(s), box at heater, controller location | Dedicated circuits, recess framing and blocking, controller location, Wi-Fi coverage | As Better, plus pendant structure, extra zone circuits, integrator coordination |
 | Option price to buyer | [[VERIFY — Trade sales / Sales operations]] | [[VERIFY — Trade sales / Sales operations]] | [[VERIFY — Trade sales / Sales operations]] |
 | Builder cost | [[VERIFY — Trade sales / Sales operations]] | [[VERIFY — Trade sales / Sales operations]] | [[VERIFY — Trade sales / Sales operations]] |
 | Lead time | [[VERIFY — Trade sales / Sales operations]] | [[VERIFY — Trade sales / Sales operations]] | [[VERIFY — Trade sales / Sales operations]] |
@@ -139,7 +139,7 @@ Tiers are shown for one covered patio. Heater count depends on the patio's size,
 
 ### Good: Warmth Where Everyone Sits
 
-A wall- or ceiling-mounted Platinum heater is aimed at the table and runs on one zone, with one switch and one controller. It is the simplest pre-wire and the easiest line to add to the options sheet, and Marine variants suit coastal lots.[^s5]
+A wall- or ceiling-mounted Platinum heater is aimed at the table and runs on one zone, with one controller and the Bromic Smart-Heat app. It is the simplest pre-wire and the easiest line to add to the options sheet, and Marine variants suit coastal lots.[^s5]
 
 ### Better: Heat You Can Feel, Not See
 

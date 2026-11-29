@@ -381,7 +381,7 @@
       },
       "controls": {
         "w": 2,
-        "claim": "Warmth on and off at a switch with Affinity Smart-Heat® Controls, zoned for the dining table and the lounge."
+        "claim": "Warmth on and off with Affinity Smart-Heat® Controls, zoned for the dining table and the lounge."
       },
       "fuel": {
         "w": 2,
@@ -677,7 +677,7 @@
           },
           "RES": {
             "w": 2,
-            "claim": "Simple on and off at the switch with Affinity Smart-Heat® Controls, by zone."
+            "claim": "Simple on and off with Affinity Smart-Heat® Controls, by zone."
           }
         }
       },

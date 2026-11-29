@@ -140,7 +140,7 @@ Fünf Minuten mit dem Hausbesitzer bei der Übergabe ersparen später den Anruf 
 ## FAQ
 
 ### Wie installiert man einen elektrischen Terrassenheizstrahler?
-Prüfen Sie, ob der Stromkreis zum Typenschild passt, befestigen Sie die Halterung an der Hinterfütterung in Höhe und Abstand laut Anleitung, schließen Sie im spannungsfreien Zustand über Affinity-Steuergerät an, setzen Sie den Heizstrahler ein, testen Sie dann jede Einstellung und übergeben Sie.
+Prüfen Sie, ob der Stromkreis zum Typenschild passt, befestigen Sie die Halterung an der Hinterfütterung in Höhe und Abstand laut Anleitung, schließen Sie im spannungsfreien Zustand über das Affinity-Steuergerät an, setzen Sie den Heizstrahler ein, testen Sie dann jede Einstellung und übergeben Sie.
 
 ### Kann ich einen Terrassenheizstrahler selbst installieren?
 Die Montage ist Handwerk, aber den elektrischen Anschluss sollte ein eingetragener Elektrofachbetrieb nach DIN VDE 0100 herstellen, oft in Abstimmung mit dem Netzbetreiber.

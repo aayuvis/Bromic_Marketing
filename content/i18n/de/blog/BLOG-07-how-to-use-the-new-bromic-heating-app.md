@@ -96,7 +96,7 @@ Mit der Bromic Heizungs-App, in den Stores als Bromic Smart-Heat geführt, steue
 
 Der Startbildschirm versammelt Ihre Heizstrahler („Geräte“), Zonen und Szenen an einem Ort, mit einem Symbol, das zeigt, wie jedes Steuergerät verbunden ist, ob per Bluetooth, WLAN oder Ethernet.[^s1]
 
-- **Ein- und Ausschalten** braucht nur einen Schalter je Heizstrahler.
+- **Ein- und Ausschalten** braucht nur einen Tipp je Heizstrahler.
 - **Die Heizstufe** stellen Sie bei Heizstrahlern an einem Dimmer- oder Eclipse-Steuergerät bequem mit einem Schieberegler von 0 bis 100 Prozent ein.[^s1] Eclipse Heizstrahler dimmen über dasselbe Steuergerät auch ihr Licht.[^s3]
 - **Timer** finden Sie im jeweiligen Heizstrahler, wo Sie ihn auch umbenennen können. Jedes Steuergerät hat außerdem eine voreingestellte automatische Abschaltung nach vier Stunden, einstellbar auf 2, 4, 6, 8 oder 12 Stunden, und Bromic rät, sie eingeschaltet zu lassen.[^s2]
 

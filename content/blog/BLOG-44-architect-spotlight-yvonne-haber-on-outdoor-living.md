@@ -92,7 +92,7 @@ One figure shows an architect where heating stands. Of lounge areas, 48% include
 
 Heating belongs on the drawings alongside the lights. In one of Haber's homes, a Tungsten Smart-Heat Electric heater sits on the terrace[^s1]. The current Tungsten Electric range runs from 2,000 to 6,000 W and covers approx. 65–160 ft² depending on model and installation[^s4].
 
-Specify the controls together with the heater: an Affinity Smart-Heat On/Off or Dimmer controller and the Bromic Smart-Heat app for zones and schedules. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s5]. Settle the circuit and the switch position at design stage, so every cable stays neatly concealed.
+Specify the controls together with the heater: an Affinity Smart-Heat On/Off or Dimmer controller and the Bromic Smart-Heat app for zones and schedules. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s5]. Settle the circuit and the controller position at design stage, so every cable stays neatly concealed.
 
 For layouts and coverage drawings, our [Design Your Space](https://www.bromic.com/design-your-space/) service works from your plans or photos, and you can explore the full range on the [outdoor heaters](https://www.bromic.com/outdoor-heaters/) page.
 

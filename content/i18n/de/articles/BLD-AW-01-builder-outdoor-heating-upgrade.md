@@ -165,7 +165,7 @@ Wann über Wärme entschieden wird, bestimmt, was sie kostet[^s11]:
 | Nach der Fertigstellung | Geöffnete Decken oder Wände, Ausbesserungen, Aufputzleitungen und oft gar keine Einbaumöglichkeit |
 
 - **Die Entscheidung fällt spät.** Ist die Untersicht erst geschlossen, heißt Wärme nachrüsten, fertige Bauteile zu öffnen – in der Rohinstallation kostet sie am wenigsten.
-- **Für die Steuerung ist niemand zuständig.** Ein Heizstrahler ohne geplanten Schalterort wird leicht zur Reklamation. Setzen Sie das Affinity Smart-Heat® Steuergerät zusammen mit dem Heizstrahler in den Elektroplan.
+- **Für die Steuerung ist niemand zuständig.** Ein Heizstrahler ohne geplanten Ort für das Steuergerät wird leicht zur Reklamation. Setzen Sie das Affinity Smart-Heat® Steuergerät zusammen mit dem Heizstrahler in den Elektroplan.
 - **Die Bemessung wird geschätzt.** Zu wenige Heizstrahler oder zu hoch montierte Geräte lassen Käufer spüren, dass die Terrasse nicht warm genug ist. Siehe [fünf Installationsfehler, die zu Reklamationen führen](item:BLD-PP-01).
 
 ## Ihre Planungscheckliste

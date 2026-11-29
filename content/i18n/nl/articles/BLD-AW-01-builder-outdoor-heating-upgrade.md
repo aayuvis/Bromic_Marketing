@@ -165,7 +165,7 @@ Wanneer over warmte wordt beslist, bepaalt wat het kost[^s11]:
 | Na de afwerking | Geopende plafonds of wanden, herstelwerk, opbouwleidingen en vaak helemaal geen inbouwmogelijkheid |
 
 - **Laat beslissen.** Zodra het overstek dicht is, betekent warmte toevoegen dat afgewerkt werk open moet, dus tijdens de ruwbouw kost het het minst.
-- **Niemand is eigenaar van de bediening.** Een verwarmer zonder geplande plek voor de schakelaar wordt al snel een terugkomafspraak. Zet de Affinity Smart-Heat®-regelaar samen met de verwarmer op de elektrotekening.
+- **Niemand is eigenaar van de bediening.** Een verwarmer zonder geplande plek voor de regelaar wordt al snel een terugkomafspraak. Zet de Affinity Smart-Heat®-regelaar samen met de verwarmer op de elektrotekening.
 - **Het aantal wordt geschat.** Te weinig verwarmers, of verwarmers die te hoog hangen, geven kopers het gevoel dat het terras niet warm genoeg is. Zie [vijf installatiefouten die terugkomafspraken veroorzaken](item:BLD-PP-01).
 
 ## Uw checklist voor de planning

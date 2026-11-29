@@ -149,7 +149,7 @@ Affinity controllers are rated IP54 and operate from −4 to 86 °F, so they can
 ## Frequently asked
 
 ### Can I still buy a handheld remote?
-Affinity controls are app-based and have no physical remote.[^s1] You can use the app, a voice assistant instead.
+Affinity controls are app-based and have no physical remote.[^s1] You can use the Bromic Smart-Heat app or a voice assistant instead.
 
 ### Do I need Wi-Fi?
 Setup runs over Bluetooth within 30 ft, while remote control, schedules and voice need 2.4 GHz Wi-Fi or Ethernet.[^s2] Our guide on [how to use the Bromic heating app](https://www.bromic.com/blog/how-to-use-the-new-bromic-heating-app/) walks you through it.

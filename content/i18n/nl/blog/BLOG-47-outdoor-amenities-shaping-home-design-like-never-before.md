@@ -103,7 +103,7 @@ Huiseigenaren creëren buiten de kamers waar ze binnen van houden. In de Amerika
 
 ## De buitenkeuken, het ideale moment om warmte te plannen
 
-Als de buitenkeuken wordt aangelegd, zijn de vakmensen al ter plaatse. In het Houzz-onderzoek staat in 85% van de buitenkeukens een grill, en 68% van de buitenkeukenprojecten omvat infrastructuurwerk zoals leidingwerk, elektra of verwarming[^s4]. Terwijl de installateur groepen trekt voor koeling en verlichting, kost een groep voor een verwarmer met zijn schakelaar het minst.
+Als de buitenkeuken wordt aangelegd, zijn de vakmensen al ter plaatse. In het Houzz-onderzoek staat in 85% van de buitenkeukens een grill, en 68% van de buitenkeukenprojecten omvat infrastructuurwerk zoals leidingwerk, elektra of verwarming[^s4]. Terwijl de installateur groepen trekt voor koeling en verlichting, kost een groep voor een verwarmer met zijn regelaar het minst.
 
 ## Overdekte constructies die van een terras een kamer maken
 

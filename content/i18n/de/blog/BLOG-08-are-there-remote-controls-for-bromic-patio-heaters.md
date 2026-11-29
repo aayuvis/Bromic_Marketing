@@ -150,7 +150,7 @@ Affinity-Steuergeräte haben die Schutzart IP54 und arbeiten von −20 bis 30 °
 ## Häufige Fragen
 
 ### Kann ich noch eine Handfernbedienung kaufen?
-Affinity-Steuerungen sind App-basiert und haben keine physische Fernbedienung.[^s1] Stattdessen nutzen Sie die App, einen Sprachassistenten.
+Affinity-Steuerungen sind App-basiert und haben keine physische Fernbedienung.[^s1] Stattdessen nutzen Sie die Bromic Smart-Heat App oder einen Sprachassistenten.
 
 ### Brauche ich WLAN?
 Die Einrichtung läuft über Bluetooth in bis zu ca. 9 m Entfernung, während Fernsteuerung, Zeitpläne und Sprachsteuerung 2,4-GHz-WLAN oder Ethernet brauchen.[^s2] Unser Beitrag [So nutzen Sie die Bromic Heating App (auf Englisch)](https://www.bromic.com/blog/how-to-use-the-new-bromic-heating-app/) führt Sie hindurch.

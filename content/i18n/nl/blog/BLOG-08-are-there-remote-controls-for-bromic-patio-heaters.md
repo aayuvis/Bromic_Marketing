@@ -150,7 +150,7 @@ Affinity-regelaars hebben een IP54-classificatie en werken van −20 tot 30 °C,
 ## Veelgestelde vragen
 
 ### Kan ik nog een losse afstandsbediening kopen?
-Affinity-bediening werkt via de app en heeft geen fysieke afstandsbediening.[^s1] In plaats daarvan gebruik je de app, een spraakassistent.
+Affinity-bediening werkt via de app en heeft geen fysieke afstandsbediening.[^s1] In plaats daarvan gebruik je de Bromic Smart-Heat app of een spraakassistent.
 
 ### Heb ik wifi nodig?
 Het instellen gaat via Bluetooth binnen ongeveer 9 m, terwijl bediening op afstand, schema's en spraak wifi op 2,4 GHz of Ethernet vragen.[^s2] Onze gids over [de verwarmingsapp van Bromic gebruiken](https://www.bromic.com/blog/how-to-use-the-new-bromic-heating-app/) (Engelstalig) neemt je erdoorheen.

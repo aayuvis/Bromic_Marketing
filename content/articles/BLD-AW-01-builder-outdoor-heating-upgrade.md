@@ -160,7 +160,7 @@ The usual obstacles are all easily solved at the plan stage. When heat is decide
 | After finish | Opened ceilings or walls, patching, surface conduit, and often no recess option at all |
 
 - **Deciding late.** Once the soffit is closed, adding heat means opening finished work, so rough-in is where it costs least.
-- **Leaving the controls without an owner.** A heater with no planned switch location tends to become a callback. Place the Affinity Smart-Heat® controller on the electrical plan alongside the heater.
+- **Leaving the controls without an owner.** A heater with no planned controller location tends to become a callback. Place the Affinity Smart-Heat® controller on the electrical plan alongside the heater.
 - **Guessing the sizing.** Too few heaters, or heaters mounted too high, leave buyers feeling the patio is not warm enough. See [five install mistakes that cause callbacks](item:BLD-PP-01).
 
 ## Your Planning Checklist

@@ -96,7 +96,7 @@ Met de verwarmingsapp van Bromic, in de appwinkels te vinden als Bromic Smart-He
 
 Het startscherm brengt je verwarmers ("appliances"), zones en scènes samen op één plek, met een pictogram dat laat zien hoe elke regelaar verbonden is, via Bluetooth, wifi of ethernet.[^s1]
 
-- **Aan- en uitzetten** gaat met één schakelaar per verwarmer.
+- **Aan- en uitzetten** gaat met één tik per verwarmer.
 - **Het warmteniveau** stel je bij verwarmers met een Dimmer- of Eclipse-regelaar eenvoudig in met een schuifregelaar van 0 tot 100 procent.[^s1] Eclipse-verwarmers dimmen met dezelfde regelaar ook hun verlichting.[^s3]
 - **Timers** vind je in elke verwarmer, waar je hem ook een andere naam kunt geven. Elke regelaar heeft daarnaast een standaard uitschakeltimer van vier uur, in te stellen op 2, 4, 6, 8 of 12 uur, en Bromic raadt aan die aan te laten staan.[^s2]
 
@@ -116,7 +116,7 @@ Via compatibele Affinity-bediening koppel je de app vanuit de app van Alexa of G
 
 ## Als de wifi wegvalt
 
-De regelaar schakelt over op een andere beschikbare verbinding, of op Bluetooth, en gaat terug naar wifi of ethernet zodra die er weer is.[^s2] Valt de stroom van de regelaar weg, dan toont de app zijn verwarmers als offline.[^s2] [[VERIFY: stand van de verwarmers na een stroomstoring en een Affinity-regelaar kan overrulen — productteam]]
+De regelaar schakelt over op een andere beschikbare verbinding, of op Bluetooth, en gaat terug naar wifi of ethernet zodra die er weer is.[^s2] Valt de stroom van de regelaar weg, dan toont de app zijn verwarmers als offline.[^s2] [[VERIFY: stand van de verwarmers na een stroomstoring — productteam]]
 
 ## Veelgestelde vragen
 

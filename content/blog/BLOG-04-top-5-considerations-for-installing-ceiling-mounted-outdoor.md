@@ -148,7 +148,7 @@ Keep every heater at least 36 in from curtains, awnings, umbrellas, lights and f
 
 ## Controls And Circuits, Roughed In Before The Ceiling Closes
 
-Every ceiling heater is paired with a controller and a switch, roughed in alongside its circuit:
+Every ceiling heater is paired with an Affinity controller, roughed in alongside its circuit:
 
 - **For electric heaters**, run a dedicated circuit per heater or controller channel, sized for continuous load, with an [Affinity On/Off](https://www.bromic.com/product/affinity-smart-heat-on-off-controllers/) or [Dimmer](https://www.bromic.com/product/affinity-smart-heat-dimmer-controllers/) controller (6 kW per channel at 208–277 V)[^s5]. Eclipse Electric uses the [Affinity Eclipse controller](https://www.bromic.com/product/affinity-smart-heat-eclipse-controllers/), one heater per channel[^s5].
 - **For gas heaters**, provide a 110 V, 2 A supply for each heater, an Affinity On/Off controller (up to 10 gas heaters per channel) and the Bromic Smart-Heat app[^s3][^s5].

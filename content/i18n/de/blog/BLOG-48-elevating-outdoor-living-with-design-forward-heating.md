@@ -128,7 +128,7 @@ Ein Heizstrahler, der bündig in Decke oder Pergola eingelassen ist. Platinum Sm
 Ja. Eclipse Smart-Heat Electric verbindet Strahlungswärme und dimmbares Licht in einer Leuchte[^s4].
 
 ### Wann sollte ich den Heizstrahler auswählen?
-Wählen Sie ihn zusammen mit Decke, Beleuchtung und Elektroplanung, damit Einbauöffnung, Stromkreis und Schalter in einem Arbeitsgang entstehen. Stromkreis und Montage sollte ein eingetragener Elektrofachbetrieb nach DIN VDE 0100 bestätigen.
+Wählen Sie ihn zusammen mit Decke, Beleuchtung und Elektroplanung, damit Einbauöffnung, Stromkreis und Steuergerät in einem Arbeitsgang entstehen. Stromkreis und Montage sollte ein eingetragener Elektrofachbetrieb nach DIN VDE 0100 bestätigen.
 
 ### Kann Bromic bei der Planung helfen?
 Ja. Der Planungsservice Design Your Space liefert einen auf Sie zugeschnittenen Plan mit eingezeichneten Heizflächen, und alle Möglichkeiten finden Sie auf [bromic.de](https://www.bromic.de/). [[VERIFY: ob Design Your Space für Deutschland angeboten wird — Partner Deutschland]]

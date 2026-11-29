@@ -116,7 +116,7 @@ Woningen aan de kust vragen om roestvast staal van maritieme kwaliteit, en Tungs
 
 ## Waarom de bediening in elke beoordeling hoort
 
-Een verwarmer die je op de avond kunt afstemmen, blijf je ook gebruiken. Affinity Dimmer-regelaars stellen het vermogen van Platinum en Tungsten Electric in stappen van 1% in, On/Off-regelaars laten gas- en elektrische verwarmers op vol vermogen werken, de Eclipse-regelaar stelt warmte en licht samen in dekt de basis.[^s5] Zones, schema's en Alexa of Google Home lopen via de Bromic-app, waarvoor compatibele Affinity-bediening nodig is, die apart wordt verkocht.[^s5][^s6] Bekijk het bedieningsassortiment op [bromic.nl](https://www.bromic.nl/).
+Een verwarmer die je op de avond kunt afstemmen, blijf je ook gebruiken. Affinity Dimmer-regelaars stellen het vermogen van Platinum en Tungsten Electric in stappen van 1% in, On/Off-regelaars laten gas- en elektrische verwarmers op vol vermogen werken, en de Eclipse-regelaar stelt warmte en licht samen in.[^s5] Zones, schema's en Alexa of Google Home lopen via de Bromic-app, waarvoor compatibele Affinity-bediening nodig is, die apart wordt verkocht.[^s5][^s6] Bekijk het bedieningsassortiment op [bromic.nl](https://www.bromic.nl/).
 
 ## Erkend door wie beoordeelt
 

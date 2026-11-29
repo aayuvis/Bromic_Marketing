@@ -77,7 +77,7 @@ translation_of: BLOG-31
 translation_status: machine-draft
 native_reviewer: "[[VERIFY: native reviewer — Partner Deutschland]]"
 ---
-Platinum Smart-Heat Electric ist ein flacher, geschlossener Strahlungsheizer, der Ihren Entwürfen eine feine, gezielte Wärme gibt, in drei Leistungen: 2300 W für ca. 6 m², 3400 W für ca. 10 m² und 4500 W für ca. 13 m².[^s2] Es gibt ihn in Schwarz oder Weiß, in der Classic-Ausführung oder in seewasserbeständigem Edelstahl, und er wird an der Wand, an einer Deckenstange oder mit einem von zwei Einbausätzen bündig eingelassen montiert.[^s1] Jede Installation wird mit einem Affinity-Steuergerät und der Bromic Smart-Heat App kombiniert, die separat erhältlich sind.[^s2]
+Platinum Smart-Heat Electric ist ein flacher, geschlossener Strahlungsheizer, der Ihren Entwürfen eine feine, gezielte Wärme gibt, in drei Leistungen: 2300 W für ca. 6 m², 3400 W für ca. 10 m² und 4500 W für ca. 13 m².[^s2] Es gibt ihn in Schwarz oder Weiß, in der Classic-Ausführung oder in seewasserbeständigem Edelstahl, und er wird an der Wand, an einer Deckenstange oder mit einem von zwei Einbausätzen bündig eingelassen montiert.[^s1] Jede Installation wird mit einem Affinity-Steuergerät, das separat erhältlich ist, und der Bromic Smart-Heat App kombiniert.[^s2]
 
 ![Platinum Electric Heizstrahler, bündig in eine holzverkleidete Decke eingelassen, fast unsichtbar, bis er leuchtet](img:w-bromic-shoot-may-11-2023-54)
 
