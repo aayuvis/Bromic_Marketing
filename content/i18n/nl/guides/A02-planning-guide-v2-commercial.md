@@ -470,7 +470,7 @@ Een Platinum Electric 4500 W verbruikt op vol vermogen 4,5 kWh per uur, keer uw 
 | Platinum Electric 4500 W | 13,3 m² | 4,5 kWh | $ 0,63 |
 | Tungsten Freestanding Gas, propaan | 20,0 m² | ca. 1,6 l propaan | $ 1,02 |
 
-De dollarbedragen gelden voor de VS: zakelijke elektriciteit 14,07 dollarcent/kWh (EIA, januari–mei 2026)[^s18]; aardgas $ 1,01 per therm (EIA, januari–april 2025)[^s19]; propaan $ 2,46 per gallon (EIA, winterprognose 2025–26; de EIA publiceert geen zakelijke reeks)[^s20]. Wij rekenen niet met Nederlandse tarieven; gebruik uw eigen contract. Energie per uur: elektrisch, kW × uw prijs per kWh; aardgas, kW ÷ de energie-inhoud van een m³ gas (in kWh) × uw prijs per m³; propaan, kW ÷ ongeveer 7,1 kWh per liter[^s23] × uw prijs per liter. [[VERIFY: zakelijke tarieven 2026, landelijk en per staat, prijzen van wisselflessen propaan, en afstemming van het A20 TCO-model op deze tarieven — Finance]]
+De dollarbedragen gelden voor de VS: zakelijke elektriciteit 14,07 dollarcent/kWh (EIA, januari–mei 2026)[^s18]; aardgas $ 1,01 per therm (EIA, januari–april 2025)[^s19]; propaan $ 2,46 per gallon (EIA, winterprognose 2025–26; de EIA publiceert geen zakelijke reeks)[^s20]. Wij rekenen niet met Nederlandse tarieven; gebruik uw eigen contract. Energie per uur: elektrisch, kW × uw prijs per kWh; aardgas, kW ÷ de energie-inhoud van een m³ gas (in kWh) × uw prijs per m³; propaan, kW ÷ ongeveer 7,1 kWh per liter[^s23] × uw prijs per liter. [[VERIFY: zakelijke tarieven 2026, landelijk en per staat, prijzen van wisselflessen propaan, en afstemming van de A21 ROI-calculator op deze tarieven — Finance]]
 
 **Vijf jaar voor dezelfde 40 zitplaatsen (VS-voorbeeld)**
 
@@ -480,7 +480,7 @@ De dollarbedragen gelden voor de VS: zakelijke elektriciteit 14,07 dollarcent/kW
 | Elektrisch | 7 × Platinum Electric 4500 W | $ 22.160 | Affinity Smart-Heat Dimmer, één verwarmer per kanaal van 6 kW (een regelaar met 5 en een met 2 kanalen), een wandschakelaar en de app |
 | Propaan | 10 × Tungsten Freestanding Gas | $ 51.082, plus $ 18.417 voor het wisselen van flessen | [[VERIFY: bediening van de Tungsten Freestanding Gas — productteam]] |
 
-Energie voor 1.000 branduren per verwarmer per jaar (bijvoorbeeld 5 uur per avond, 200 avonden), deels overdekt, koele avonden: 7 elektrische verwarmers (74 ÷ 11,3 = 6,6), of 10 vrijstaande gasverwarmers met tot vier zitplaatsen per stuk[^s28]. Propaan betekent ongeveer 884 wissels van een fles van ca. 17,8 liter per jaar; bij 10 minuten per wissel en $ 25 per uur is dat $ 3.683 per jaar. Hardware, installatie en vergunningen komen erbij: **kosten over 5 jaar = hardware + bediening + installatie + vergunningen + 5 × (energie + handling + onderhoud)**, en de [calculator voor vijfjaarskosten](asset:A20) telt ze op voor uw locatie.
+Energie voor 1.000 branduren per verwarmer per jaar (bijvoorbeeld 5 uur per avond, 200 avonden), deels overdekt, koele avonden: 7 elektrische verwarmers (74 ÷ 11,3 = 6,6), of 10 vrijstaande gasverwarmers met tot vier zitplaatsen per stuk[^s28]. Propaan betekent ongeveer 884 wissels van een fles van ca. 17,8 liter per jaar; bij 10 minuten per wissel en $ 25 per uur is dat $ 3.683 per jaar. Hardware, installatie en vergunningen komen erbij: **kosten over 5 jaar = hardware + bediening + installatie + vergunningen + 5 × (energie + handling + onderhoud)**, en de [ROI-calculator](asset:A21) zet ze af tegen wat de verwarmde zitplaatsen op uw locatie opleveren.
 
 ![Elektrische verwarmers boven een bar, gezoneerd per sectie](img:w-bromic-sep18th-14)
 

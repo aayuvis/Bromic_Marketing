@@ -6,13 +6,13 @@ slug: electric-vs-propane-restaurant-patio-quick-answer
 audience: [COM]
 stage: [CO]
 cell: COM-CO
-asset: A20
+asset: A21
 summary: "Which costs less to run on a restaurant patio, electric or propane heaters, with the per-hour sums and the handling cost that propane quietly adds."
 primary_keyword: propane vs electric patio heater
 secondary_keywords: [commercial patio heater cost, restaurant patio heaters]
 ai_prompt: "Electric or propane patio heaters for a restaurant?"
 meta_description: "Electric vs propane patio heaters for restaurants: running cost per hour, cylinder handling and code limits, with formulas to rerun on your own rates."
-cta: {label: "Run the five-year cost model", asset: A20}
+cta: {label: "Get your ROI assessment", asset: A21}
 hero: l-005-024
 owner_review: Hospitality sales
 status: draft
@@ -68,7 +68,7 @@ Swapping 4,153 gallons through 4.7-gallon cylinders adds up to 884 swaps a year,
 
 Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately.[^s3] For natural gas and a five-year view, see [the full comparison](item:COM-CO-01).
 
-Put in your own rates – run the five-year cost model.
+Put in your own rates and seats – get your ROI assessment.
 
 [^s1]: U.S. EIA, Monthly Energy Review, Jan–May 2026.
 [^s2]: U.S. EIA, Winter Fuels Outlook 2025–26.

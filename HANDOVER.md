@@ -63,7 +63,7 @@ Live reference: the interactive matrix artifact (Journey matrix + Asset plan tab
 | A12 | Electrification compliance guide | Guide | New | ARC, COM | Shaughn Ritchie |
 | A15 | Builder program one-pager + Good-Better-Best guide | Sales kit | New | BLD | Arvin Avaness |
 | A16 | Pre-wire / rough-in guide | Guide | New | BLD | Arvin Avaness |
-| A20 | Commercial 5-year TCO model | Tool | New | COM | Blake Petty + Brian Kim |
+| A20 | Commercial 5-year TCO model (retired, owner, 29 Nov 2026) | Tool | Retired | COM | Blake Petty + Brian Kim |
 | A21 | Patio revenue ROI calculator | Tool | New | COM | Blake Petty + Brian Kim |
 | A24 | SEO / AEO anchor article program (20 articles) | Article series | New | All | Megan Spies (editorial) |
 
@@ -215,7 +215,7 @@ Write them as Markdown source. 454 Creative handles layout. Write short, scannab
 - Output: heater count and model options, plus controls.
 - Coverage numbers come from §6, Lookbook values.
 
-**A20 TCO model**
+**A20 TCO model** (retired, owner, 29 Nov 2026: not needed; its links go to A21)
 - Inputs: seats or ft², operating hours per year, fuel prices, purchase price, install cost.
 - Output: 5-year cost for propane, natural gas and electric, including propane handling.
 

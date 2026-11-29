@@ -2,7 +2,7 @@
 Run from the repo root:  python3 reports/planning-guide/engine/build_commercial.py [--letter] [--inline]
 Shares the Homeowner edition's helpers, styles and drawings (build.py, guide.css, guide.js) and adds the venue pages
 (guide-commercial.js, guide-commercial.css). Every figure comes from content/guides/A02-planning-guide-v2-commercial.md (sourced
-there) or the Hub's calculation model (templates/calculation-model.md, tools/A03-sizing, A20, A21); layout heater counts are the
+there) or the Hub's calculation model (templates/calculation-model.md, tools/A03-sizing, A21); layout heater counts are the
 A03 model's, placement follows cad/REAL-INSTALL-STUDY.md (heaters at the edges, faces toward the seats)."""
 import importlib.util, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

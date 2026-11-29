@@ -18,7 +18,7 @@ hidden fields and their thank-you behaviour. One form means one routing rule set
 
 | Form | Used by | Notes |
 |---|---|---|
-| `bromic_core_gate` | A01, A02, A04, A08, A11, A12, A13, A14, A15, A16, A18, A20, A21, A22, and the tool lead gates (A03, A20, A21) | Progressive profiling on (§4) |
+| `bromic_core_gate` | A01, A02, A04, A08, A11, A12, A13, A14, A15, A16, A18, A21, A22, and the tool lead gates (A03, A21) | Progressive profiling on (§4) |
 | `bromic_design_request` | A07 Design Your Space 2.0, "Talk to an expert" | Core fields, plus project description and plan upload; never progressive (sales needs the full set) |
 | `bromic_subscribe` | Blog and stats-page newsletter sign-up | Email and consent only; no score beyond the subscribe event |
 
@@ -64,7 +64,7 @@ Set on every form from the page, never shown to the visitor.
 | `utm_campaign` | single-line text | URL query | `fy27_bld_prewire` | First 200 characters |
 | `utm_term` | single-line text | URL query | `pre wire patio heater` | First 200 characters |
 | `utm_content` | single-line text | URL query | `video_a` | First 200 characters |
-| `tool_inputs` | multi-line text | The tool's current inputs, as JSON | `{"length_ft":20,"width_ft":12,"enclosure":"covered"}` | Tools only (A03, A20, A21); `{}` elsewhere. Never holds name, email or other personal data. |
+| `tool_inputs` | multi-line text | The tool's current inputs, as JSON | `{"length_ft":20,"width_ft":12,"enclosure":"covered"}` | Tools only (A03, A21); `{}` elsewhere. Never holds name, email or other personal data. |
 | `consent_text_version` | single-line text | The version id of the consent wording shown | `2026-10-v1` | See §6 |
 | `form_page_url` | single-line text | HubSpot captures the conversion page by default; add only if the embed hides it | | |
 
@@ -121,7 +121,7 @@ Routing runs on submit, in this order. The first rule that matches wins.
 | 1 | Form is `bromic_design_request`, or the visitor clicked "Talk to an expert" | Create a deal-ready task at once; lifecycle to SQL candidate; notify the territory owner | Territory sales (by ZIP, below) |
 | 2 | `i_am_a` = `architect_designer` | A&D specification queue; nurture with A11, A13, A14 | [[VERIFY: A&D owner per territory — Shaughn Ritchie]] |
 | 3 | `i_am_a` = `builder_installer` | Builder programme queue; nurture with A15, A16, A18 | [[VERIFY: builder contact per region — Arvin Avaness]] |
-| 4 | `i_am_a` = `commercial_operator` | Commercial (HORECA) queue; nurture with A20, A21, A22 | [[VERIFY: commercial owner per territory — Blake Petty]] |
+| 4 | `i_am_a` = `commercial_operator` | Commercial (HORECA) queue; nurture with A21, A22 | [[VERIFY: commercial owner per territory — Blake Petty]] |
 | 5 | `i_am_a` = `dealer` | Dealer and partner queue, not the lead score | [[VERIFY: dealer enquiry owner — Peter Abraham]] |
 | 6 | `i_am_a` = `homeowner` | Homeowner nurture; at SQL, hand to the nearest dealer or installer by ZIP | [[VERIFY: dealer-referral rules and who sends the hand-off — Brian Kim]] |
 
@@ -187,7 +187,7 @@ size.
 | Asset type | After submit |
 |---|---|
 | Gated guide or kit | Inline thank-you with the download link, and the same link by email (transactional) |
-| Tool (A03, A20, A21) | The full report opens on the page; the payload is sent with `tool_inputs`. In the repo the tools `console.log` the payload where the HubSpot embed will go. |
+| Tool (A03, A21) | The full report opens on the page; the payload is sent with `tool_inputs`. In the repo the tools `console.log` the payload where the HubSpot embed will go. |
 | Design request (A07) | Confirmation with what happens next and when. [[VERIFY: response time promised — Shaughn Ritchie]] |
 
 Each thank-you shows one next step: the next-stage asset for the same journey cell (CLAUDE.md rule 5).

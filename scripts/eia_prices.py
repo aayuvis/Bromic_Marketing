@@ -1,28 +1,29 @@
-"""State energy prices for the A20 five-year cost tool, from the US Energy Information Administration (EIA).
+"""State energy prices (the running-cost rates the Hub's cost examples can use), from the US Energy Information Administration (EIA).
 
   python3 scripts/eia_prices.py            # download the three EIA tables into data/_eia/ (gitignored) and write the JSON
   python3 scripts/eia_prices.py --offline  # rebuild from the files already in data/_eia/
 
-Writes tools/A20-tco/state-prices.json: per state, $/kWh (commercial), $/therm (commercial natural gas) and $/gal
+Writes data/state-prices.json: per state, $/kWh (commercial), $/therm (commercial natural gas) and $/gal
 (residential propane), each with where it came from. Needs `pip install xlrd`.
 
   Electricity  EIA Electric Power Monthly, Table 5.6.B: commercial average price, year to date (cents/kWh)
   Natural gas  EIA Natural Gas Prices, commercial price by state, latest full year ($/thousand cubic feet),
-               converted at the tool's therms_per_mcf (config.json)
+               converted at THERMS_PER_MCF below
   Propane      EIA Weekly Heating Oil and Propane Prices, residential propane by state ($/gal, excluding taxes),
                averaged over the latest full heating season (October to March). EIA surveys only some states:
                the rest take their PADD region's average, or the US average where EIA publishes no region (the West
                Coast). Each state says which.
-Propane is a residential bulk price: a venue on exchange cylinders usually pays more. The tool says so.
+Propane is a residential bulk price: a venue on exchange cylinders usually pays more. Say so wherever it is used.
 """
 import datetime, html, json, os, re, subprocess, sys
 import xlrd
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 RAW = os.path.join(ROOT, 'data', '_eia')
-OUT = os.path.join(ROOT, 'tools', 'A20-tco', 'state-prices.json')
-CFG = json.load(open(os.path.join(ROOT, 'tools', 'A20-tco', 'config.json')))
-THERMS_PER_MCF = CFG['conversions']['therms_per_mcf']['value']
+OUT = os.path.join(ROOT, 'data', 'state-prices.json')
+# Approx. US average heat content of delivered natural gas, about 1,036 BTU/ft3 (EIA).
+# [[VERIFY: current EIA heat content of natural gas delivered to consumers — Digital marketing]]
+THERMS_PER_MCF = 10.36
 
 SRC = {
     'elec': ('https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b', 'e56b.html'),

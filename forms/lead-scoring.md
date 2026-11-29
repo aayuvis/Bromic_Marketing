@@ -14,7 +14,7 @@ real conversion data. Nothing here is configured in HubSpot.
 | Signal | Points | How it is detected | Notes |
 |---|---|---|---|
 | Awareness download | +5 | Form conversion with `asset_id` in the awareness tier (§2) | |
-| Consideration asset or calculator | +15 | Conversion with `asset_id` in the consideration tier, or a completed A03 or A20 lead gate | |
+| Consideration asset or calculator | +15 | Conversion with `asset_id` in the consideration tier, or a completed A03 lead gate | |
 | Intent asset (A11, A16, BIM, A21) | +30 | Conversion with `asset_id` = A11, A13 (BIM/CAD), A16 or A21 | |
 | Design request / talk to expert | +50, and route straight to sales | `bromic_design_request` submitted (A07), or "Talk to an expert" | Routes regardless of total score |
 | Timing 0–3 months | +20 | `project_timing` = `0_3_months` | Re-scored if the answer changes |

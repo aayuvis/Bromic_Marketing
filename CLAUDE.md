@@ -264,7 +264,7 @@ conversion), `translation_status: machine-draft` until a native reviewer signs o
 regional panel shows its codes, mains, installer and Bromic site (`data/regions.json`). `node app/test/i18n.mjs` holds each to its
 master (citations, images, links, VERIFY notes, metric only). **When an English item changes, its translations are stale: update
 them in the same commit.** The tools default to US (`tools/_shared/region.js`); `?units=metric` (the Hub's Units control on
-`#/tool/<id>`) converts lengths, and `?region=`/`?lang=` still select A20/A21's regional prices (`data/regional-prices.json`).
+`#/tool/<id>`) converts lengths, and `?region=`/`?lang=` still select A21's regional prices (`data/regional-prices.json`).
 
 ## Publish the Hub
 

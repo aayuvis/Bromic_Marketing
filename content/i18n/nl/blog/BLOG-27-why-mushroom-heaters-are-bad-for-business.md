@@ -16,7 +16,7 @@ primary_keyword: "[[VERIFY: local keyword research — 454 Creative]]"
 secondary_keywords: []
 ai_prompt: "Zijn paddenstoelverwarmers op propaan de moeite waard voor een restaurant?"
 meta_description: "Wat een paddenstoelverwarmer een horecaterras per uur en per seizoen echt kost: de rekenmethode in kW en liters, een VS-prijsvoorbeeld, flessen en regels."
-cta: {label: "Reken het vijfjarige kostenmodel door", asset: A20}
+cta: {label: "Vraag je ROI-berekening aan", asset: A21}
 hero: w-power-of-portable
 images: [l-019-164]
 owner_review: marketing + verkoop horeca
@@ -24,7 +24,7 @@ technical_reviewer: productteam
 last_reviewed: 2026-10-29
 status: draft
 gated: false
-related: [COM-CO-01, COM-IN-01, COM-PP-01, A20]
+related: [COM-CO-01, COM-IN-01, COM-PP-01, A21]
 updated: 2026-11-16
 sources:
   - id: s1
@@ -36,21 +36,21 @@ sources:
     verified: true
   - id: s2
     publisher: US Energy Information Administration
-    title: "Heating Oil and Propane Update (week of 30 Mar 2026; A20 default)"
+    title: "Heating Oil and Propane Update (week of 30 Mar 2026)"
     year: 2026
     url: https://www.eia.gov/petroleum/heatingoilpropane/
     supports: "US average residential propane $2.674/gal; EIA publishes no commercial series"
     verified: false
   - id: s3
     publisher: US Energy Information Administration
-    title: "Natural Gas Prices, US commercial (Jan–May 2026; A20 default)"
+    title: "Natural Gas Prices, US commercial (Jan–May 2026)"
     year: 2026
     url: https://www.eia.gov/dnav/ng/ng_pri_sum_dcu_nus_m.htm
     supports: "Commercial natural gas averaged $9.03 per thousand cubic feet, Jan–May 2026, about $0.87 per therm at 10.36 therms per Mcf"
     verified: false
   - id: s4
     publisher: US Energy Information Administration
-    title: "Monthly Energy Review, Aug 2026 (A20 default)"
+    title: "Monthly Energy Review, Aug 2026"
     year: 2026
     url: https://www.eia.gov/totalenergy/data/monthly/
     supports: "US commercial electricity 13.54 cents/kWh, May 2026"
@@ -116,7 +116,7 @@ Vrijstaande terrasverwarmers op propaan draaien in de VS meestal op een fles van
 **Propaan per uur (liter) = vermogen (kW) ÷ 7,08 kWh per liter**\
 **Kosten per uur = liters per uur × jouw prijs per liter propaan**
 
-(7,08 kWh per liter is de omrekening van de 91.500 BTU per US gallon waarmee het kostenmodel rekent.) Als Amerikaans voorbeeld: tegen $2,674 per gallon (ca. $0,71 per liter), de prijs die het [vijfjarige kostenmodel](asset:A20) gebruikt (het Amerikaanse EIA-gemiddelde voor huishoudens; EIA publiceert geen reeks voor bedrijven),[^s2] kost een verwarmer van 11,7 kW ongeveer **$1,17 per uur** en een van 14,1 kW ongeveer **$1,40**. [[VERIFY: tarieven 2026 — financiën; ruilflessen zijn meestal duidelijk duurder dan dit bulkgemiddelde]] Europese prijzen staan hier niet: vul je eigen prijzen in.
+(7,08 kWh per liter is de omrekening van de 91.500 BTU per US gallon waarmee wij rekenen.) Als Amerikaans voorbeeld: tegen $2,674 per gallon (ca. $0,71 per liter) (het Amerikaanse EIA-gemiddelde voor huishoudens; EIA publiceert geen reeks voor bedrijven),[^s2] kost een verwarmer van 11,7 kW ongeveer **$1,17 per uur** en een van 14,1 kW ongeveer **$1,40**. [[VERIFY: tarieven 2026 — financiën; ruilflessen zijn meestal duidelijk duurder dan dit bulkgemiddelde]] Europese prijzen staan hier niet: vul je eigen prijzen in.
 
 | Verwarmer | Vermogen | Brandstof | Verbruik per uur | Kosten per uur, VS-voorbeeld |
 |---|---|---|---|---|
@@ -135,7 +135,7 @@ Paddenstoelverwarmers worden niet op een vergelijkbare manier opgegeven voor ver
 
 ## Een seizoen warmte, verwarmer voor verwarmer
 
-Deze cijfers zijn ter illustratie, per verwarmer, met de standaardwaarden van het A20-model: 900 branduren per jaar (6 uur per avond, 150 avonden), vol vermogen, de tarieven hierboven, een Amerikaanse fles van 20 lb met ongeveer 17,8 liter (4,7 gallon) bruikbare inhoud, 10 minuten personeelstijd per wissel en $15,71 per uur.[^s5] [[VERIFY: uren, vulling van de fles en minuten per wissel voor je eigen locatie — verkoop horeca]] In Nederland zijn flessen van 10,5 of 11 kg gangbaar; reken met je eigen vulling en loonkosten.
+Deze cijfers zijn ter illustratie, per verwarmer, met deze aannames: 900 branduren per jaar (6 uur per avond, 150 avonden), vol vermogen, de tarieven hierboven, een Amerikaanse fles van 20 lb met ongeveer 17,8 liter (4,7 gallon) bruikbare inhoud, 10 minuten personeelstijd per wissel en $15,71 per uur.[^s5] [[VERIFY: uren, vulling van de fles en minuten per wissel voor je eigen locatie — verkoop horeca]] In Nederland zijn flessen van 10,5 of 11 kg gangbaar; reken met je eigen vulling en loonkosten.
 
 | Per verwarmer, 900 uur | Brandstof per jaar | Flessenwissels | Arbeid wissels, VS-voorbeeld | Totaal, VS-voorbeeld |
 |---|---|---|---|---|
@@ -188,7 +188,7 @@ In het Amerikaanse voorbeeld is dat uur voor uur aardgas, overal waar een leidin
 
 Ja. Onze [gratis ontwerpservice](https://www.bromic.com/design-your-space/) tekent het aantal verwarmers en het verwarmde oppervlak voor je terras.
 
-Neem je eigen brandstofprijzen en uren erbij en reken het vijfjarige kostenmodel door voor je terras.
+Neem je eigen brandstofprijzen, uren en zitplaatsen erbij en vraag je ROI-berekening aan voor je terras.
 
 [^s1]: Fire Pit Surplus, koopgids voor terrasverwarmers op propaan, gelezen op 29 okt. 2026.
 [^s2]: U.S. EIA, Heating Oil and Propane Update, week van 30 mrt. 2026.

@@ -12,7 +12,7 @@ primary_keyword: "[[VERIFY: local keyword research — 454 Creative]]"
 secondary_keywords: []
 ai_prompt: "Lohnen sich Heizpilze für ein Restaurant?"
 meta_description: "Was ein Heizpilz eine Restaurantterrasse pro Stunde und Saison wirklich kostet: die Rechnung mit Ihren Preisen, dazu Flaschenwechsel und Vorschriften."
-cta: {label: "Fünf-Jahres-Kostenmodell rechnen", asset: A20}
+cta: {label: "Renditebewertung anfordern", asset: A21}
 hero: w-power-of-portable
 images: [l-019-164]
 owner_review: Marketing + Vertrieb Gastronomie
@@ -20,7 +20,7 @@ technical_reviewer: Produktteam
 last_reviewed: 2026-10-29
 status: draft
 gated: false
-related: [COM-CO-01, COM-IN-01, COM-PP-01, A20]
+related: [COM-CO-01, COM-IN-01, COM-PP-01, A21]
 updated: 2026-11-16
 lang: de
 translation_of: BLOG-27
@@ -36,21 +36,21 @@ sources:
     verified: true
   - id: s2
     publisher: US Energy Information Administration
-    title: "Heating Oil and Propane Update (week of 30 Mar 2026; A20 default)"
+    title: "Heating Oil and Propane Update (week of 30 Mar 2026)"
     year: 2026
     url: https://www.eia.gov/petroleum/heatingoilpropane/
     supports: "US average residential propane $2.674/gal; EIA publishes no commercial series"
     verified: false
   - id: s3
     publisher: US Energy Information Administration
-    title: "Natural Gas Prices, US commercial (Jan–May 2026; A20 default)"
+    title: "Natural Gas Prices, US commercial (Jan–May 2026)"
     year: 2026
     url: https://www.eia.gov/dnav/ng/ng_pri_sum_dcu_nus_m.htm
     supports: "Commercial natural gas averaged $9.03 per thousand cubic feet, Jan–May 2026, about $0.87 per therm at 10.36 therms per Mcf"
     verified: false
   - id: s4
     publisher: US Energy Information Administration
-    title: "Monthly Energy Review, Aug 2026 (A20 default)"
+    title: "Monthly Energy Review, Aug 2026"
     year: 2026
     url: https://www.eia.gov/totalenergy/data/monthly/
     supports: "US commercial electricity 13.54 cents/kWh, May 2026"
@@ -113,10 +113,10 @@ Ein Heizpilz mit Flüssiggas ist günstig in der Anschaffung und teuer im Unterh
 
 Freistehende Flüssiggas-Heizstrahler laufen in den USA typischerweise mit einer Flasche von rund 9 kg und haben eine Nennleistung von 11,7 bis 14,1 kW.[^s1] Die Kosten pro Stunde ergeben sich aus einer Formel, die Sie mit Ihrer eigenen Rechnung abgleichen können:
 
-**Flüssiggas in Litern pro Stunde = Leistung in kW ÷ 7,09** (7,09 kWh je Liter, der Heizwert, mit dem das Kostenmodell rechnet)
+**Flüssiggas in Litern pro Stunde = Leistung in kW ÷ 7,09** (7,09 kWh je Liter, der Heizwert, mit dem wir rechnen)
 **Kosten pro Stunde = Liter pro Stunde × Ihr Preis je Liter**
 
-Ein Heizpilz mit 11,7 kW verbraucht damit rund 1,65 Liter pro Stunde, einer mit 14,1 kW rund 2,0 Liter. Als US-Beispiel: Zu 2,674 $ je US-Gallone, dem Preis, mit dem das [Fünf-Jahres-Kostenmodell](asset:A20) rechnet (der US-Durchschnitt der EIA für Privathaushalte; für Gewerbekunden veröffentlicht die EIA keine Reihe),[^s2] kostet ein Gerät mit 11,7 kW rund **1,17 $ pro Stunde** und eines mit 14,1 kW rund **1,40 $**. [[VERIFY: Tarife 2026 — Finanzen; Tauschflaschen liegen meist deutlich über diesem Durchschnitt für lose Lieferung]] Diese US-Preise gelten nicht für Deutschland; setzen Sie Ihre eigenen ein.
+Ein Heizpilz mit 11,7 kW verbraucht damit rund 1,65 Liter pro Stunde, einer mit 14,1 kW rund 2,0 Liter. Als US-Beispiel: Zu 2,674 $ je US-Gallone (der US-Durchschnitt der EIA für Privathaushalte; für Gewerbekunden veröffentlicht die EIA keine Reihe),[^s2] kostet ein Gerät mit 11,7 kW rund **1,17 $ pro Stunde** und eines mit 14,1 kW rund **1,40 $**. [[VERIFY: Tarife 2026 — Finanzen; Tauschflaschen liegen meist deutlich über diesem Durchschnitt für lose Lieferung]] Diese US-Preise gelten nicht für Deutschland; setzen Sie Ihre eigenen ein.
 
 | Heizstrahler | Leistung | Energieträger | Verbrauch pro Stunde | Formel | US-Beispiel pro Stunde |
 |---|---|---|---|---|---|
@@ -135,7 +135,7 @@ Für Heizpilze gibt es keine vergleichbar ermittelte Heizfläche, deshalb ergibt
 
 ## Eine Saison Wärme, Heizstrahler für Heizstrahler
 
-Diese Werte dienen der Veranschaulichung, je Heizstrahler, mit den Standardwerten des Modells A20: 900 Heizstunden im Jahr (6 Stunden pro Abend an 150 Abenden), volle Leistung, die Tarife oben, eine Flasche von rund 9 kg mit etwa 17,8 nutzbaren Litern, 10 Minuten Personalzeit je Wechsel und ein US-Stundenlohn von 15,71 $.[^s5] [[VERIFY: Stunden, Füllmenge der Flasche und Minuten je Wechsel für Ihren Standort — Vertrieb Gastronomie]] Die Mengen gelten überall; die Dollarbeträge sind US-Werte.
+Diese Werte dienen der Veranschaulichung, je Heizstrahler, mit diesen Annahmen: 900 Heizstunden im Jahr (6 Stunden pro Abend an 150 Abenden), volle Leistung, die Tarife oben, eine Flasche von rund 9 kg mit etwa 17,8 nutzbaren Litern, 10 Minuten Personalzeit je Wechsel und ein US-Stundenlohn von 15,71 $.[^s5] [[VERIFY: Stunden, Füllmenge der Flasche und Minuten je Wechsel für Ihren Standort — Vertrieb Gastronomie]] Die Mengen gelten überall; die Dollarbeträge sind US-Werte.
 
 | Je Heizstrahler, 900 Stunden | Verbrauch im Jahr | Flaschenwechsel | US-Beispiel: Brennstoff | US-Beispiel: Personal für Wechsel | US-Beispiel: gesamt |
 |---|---|---|---|---|---|
@@ -188,7 +188,7 @@ Das hängt von Ihren Preisen je kWh ab. In den USA ist es Stunde für Stunde Erd
 
 Ja. Unser kostenloser Planungsservice zeichnet Anzahl und Heizflächen der Heizstrahler für Ihre Terrasse; anfragen können Sie ihn über [bromic.de](https://www.bromic.de/).
 
-Bringen Sie Ihre eigenen Energiepreise und Stunden mit und rechnen Sie das Fünf-Jahres-Kostenmodell für Ihre Terrasse.
+Bringen Sie Ihre eigenen Energiepreise, Stunden und Plätze mit und fordern Sie Ihre Renditebewertung für Ihre Terrasse an.
 
 [^s1]: Fire Pit Surplus, Kaufberatung für Flüssiggas-Terrassenheizstrahler (USA), gelesen am 29. Okt. 2026.
 [^s2]: U.S. EIA, Heating Oil and Propane Update, Woche vom 30. März 2026.

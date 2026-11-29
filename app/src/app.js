@@ -294,7 +294,7 @@
   };
   const SUPERSEDED = new Set((HUB.trends && HUB.trends.supersedes) || []);  // the 2026 trend reports, replaced by #/trends
   H.items = H.items.filter((i) => !SUPERSEDED.has(i.id));  // owner, 22 Nov 2026: old white papers removed everywhere; links go to the 2027 reports
-  const FLAGSHIP = ['A02-homeowner', 'A02-pro', 'A03', 'A20', 'A21', 'A11'];
+  const FLAGSHIP = ['A02-homeowner', 'A02-pro', 'A03', 'A21', 'A11'];
   const rankFront = (i) => (i.type === 'tool' ? 0 : isGated(i) ? 1 : i.type === 'article' ? 2 : i.type === 'kb' ? 3 : 4);
   const shortTitle = (t) => t.split(/[:—]/)[0].trim();
 

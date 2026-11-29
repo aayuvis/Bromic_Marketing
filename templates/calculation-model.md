@@ -1,6 +1,6 @@
 # The calculation model (every tool and every article)
 
-One simple model, used the same way by the three tools (A03 sizing, A20 five-year cost, A21 ROI) and by every article, guide
+One simple model, used the same way by the tools (A03 sizing, A21 ROI) and by every article, guide
 and knowledge-base answer that does arithmetic. Owner direction (30 Oct 2026): people doing these sums think simply; keep the
 variables few, the method visible, and the answer believable. If an article's worked example and a tool disagree, the model wins
 and both are fixed.
@@ -45,7 +45,7 @@ Every heater count is followed by its controls (Affinity Smart-Heat On/Off, Dimm
 - Electric: kW × hours × $/kWh
 - Natural gas: BTU/hr ÷ 100,000 × hours × $/therm
 - Propane: BTU/hr ÷ 91,500 × hours × $/gal; cylinder swaps = gallons ÷ 4.7 usable gallons a 20 lb cylinder
-- Hours a year = evenings a year × hours an evening. Prices: EIA state averages (`tools/A20-tco/state-prices.json`) or the
+- Hours a year = evenings a year × hours an evening. Prices: EIA state averages (`data/state-prices.json`) or the
   article's own dated, sourced rates. Prices held flat; no forecast.
 - Never show Tungsten gas BTU (built-in): unpublished until verified.
 

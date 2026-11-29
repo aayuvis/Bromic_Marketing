@@ -34,7 +34,7 @@ content/
   reports/       A01 Trends 2026 corrections + AI-citable stats page
   case-studies/  template, interview guide, consent checklist, candidates
   tools/         content cards for the calculators
-tools/           A03 sizing · A20 TCO · A21 ROI (index.html + config.json + logic.js + test.mjs)
+tools/           A03 sizing · A21 ROI (index.html + config.json + logic.js + test.mjs)
 data/            product-facts.json · journey-matrix.json · assets.json
 images/
   inbox/         ← DROP BROMIC IMAGES HERE, then: python3 scripts/ingest_images.py

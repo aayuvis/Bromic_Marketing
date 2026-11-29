@@ -12,7 +12,7 @@ primary_keyword: commercial patio heater cost
 secondary_keywords: [propane vs electric patio heater, natural gas patio heater restaurant]
 ai_prompt: "Is propane or electric cheaper for restaurant patio heaters?"
 meta_description: "Commercial patio heater cost over five years: propane, natural gas and electric compared for a 40-seat restaurant patio, with every formula shown."
-cta: {label: "Run the five-year cost model", asset: A20}
+cta: {label: "Get your ROI assessment", asset: A21}
 hero: l-019-164
 images: [l-010-067]
 owner_review: Hospitality sales
@@ -160,7 +160,7 @@ Electric infrared heaters keep no fuel on site: no cylinders to store, swap or s
 
 ## Five Years On One Patio
 
-This is an illustration built on assumptions for a worked example, and it is neither a quote nor a benchmark. Run your own figures in the [five-year cost model](asset:A20).
+This is an illustration built on assumptions for a worked example, and it is neither a quote nor a benchmark. Your own rates change every line below, and the [payback calculator](asset:A21) sets the running cost against what your heated seats earn.
 
 **Assumptions:** 40 seats at 20 ft² a seat = 800 ft²,[^s8] partly covered, cool evenings (a combined factor of 0.85); 1,000 operating hours per heater per year (for example, 5 hours a night for 200 nights); the rates above, held flat for five years; propane in cylinders of about 4.7 usable gallons, 10 minutes per swap, $25 per hour loaded labour. Your own bill, zones and dimming will lower every figure below.
 
@@ -224,11 +224,11 @@ At the rates above, about $0.32–$0.63 for a Platinum Electric (2.3–4.5 kW), 
 
 Your own bills: electricity in $/kWh including demand charges where they apply, gas in $/therm, and propane at your delivered cylinder price rather than a bulk average.
 
-### Does the cost model include installation?
+### Does the comparison include installation?
 
-The [five-year cost model](asset:A20) takes purchase, installation, fuel and propane handling, so the comparison is all-in.
+The table lists purchase and installation beside fuel and propane handling, so once your quotes are in, the comparison is all-in. The [payback calculator](asset:A21) then shows how quickly the heated seats repay it.
 
-See how the numbers fall for your own patio – run the five-year cost model.
+See how quickly heating pays back on your own patio – get your ROI assessment.
 
 [^s1]: U.S. EIA, Monthly Energy Review, commercial electricity price, Jan–May 2026.
 [^s2]: U.S. EIA, Natural Gas Monthly, Table 21, Jan–Apr 2025.

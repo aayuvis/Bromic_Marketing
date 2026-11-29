@@ -95,7 +95,7 @@ team to confirm the project, the products and permission before drafting.
 | BLD | A display home that converted buyers (the Marmion model, in the US) | Gives sales a story to tell at the model home | Who chose the upgrade and when |
 | ARC | An architect-specified recessed install with the Low Clearance Recess Kit | The recess posts are the strongest spec content on the blog | The detail, the cavity, the spec section (A11) |
 | COM | A restaurant season extension with before and after covers | Feeds A21 with a real number | Covers, nights, payback, measured and approved |
-| COM | A hotel rooftop or terrace replacing propane | Feeds A20 with real running costs | Cylinder swaps avoided; fuel cost per hour |
+| COM | A hotel rooftop or terrace replacing propane | Feeds COM-CO-01 and A21 with real running costs | Cylinder swaps avoided; fuel cost per hour |
 | COM | A multi-site operator rolling out one standard (the London restaurateur, in the US) | Multi-site is the high-value commercial deal | One spec across sites; controls by zone and site |
 
 Owners: regional leads source; Marketing approves brand and consent; Product team checks products and controls.

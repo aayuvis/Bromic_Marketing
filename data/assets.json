@@ -322,22 +322,6 @@
    "provenance": "proposed"
   },
   {
-   "id": "A20",
-   "name": "Commercial 5-year TCO model",
-   "type": "tool",
-   "priority": "P1",
-   "status": "new",
-   "audiences": [
-    "COM"
-   ],
-   "stages": [
-    "CO"
-   ],
-   "owner": "Hospitality sales + Digital marketing",
-   "gated": true,
-   "provenance": "known"
-  },
-  {
    "id": "A21",
    "name": "Patio revenue ROI calculator",
    "type": "tool",

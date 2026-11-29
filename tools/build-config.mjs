@@ -16,7 +16,7 @@ import { dirname, join, resolve, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
-export const TOOLS = ['A03-sizing', 'A20-tco', 'A21-roi', 'CS-capture'];
+export const TOOLS = ['A03-sizing', 'A21-roi', 'CS-capture'];
 const check = process.argv.includes('--check');
 
 // Every object with a `value` is an assumption and must be fully described.

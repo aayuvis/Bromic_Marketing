@@ -2374,7 +2374,7 @@
    "where": "trade, receipts",
    "issue": "Each item has one CTA, but none is mapped to a Hub asset.",
    "rule": "Hard rule 5: one CTA, mapped to the next-stage asset",
-   "fix": "Suggested mapping: rough-in guide to BLD-IN-01; spec kit to ARC-BY-01 and ARC-IN-01; payback calculation to the A21 ROI tool and COM-IN-01; ten-year cost comparison to the A20 TCO tool; venue specification guide to COM-PP-01. 'Price your own backyard' has no matching tool yet.",
+   "fix": "Suggested mapping: rough-in guide to BLD-IN-01; spec kit to ARC-BY-01 and ARC-IN-01; payback calculation to the A21 ROI tool and COM-IN-01; ten-year cost comparison to COM-CO-01 (the five-year cost tool was retired, owner, 29 Nov 2026); venue specification guide to COM-PP-01. 'Price your own backyard' has no matching tool yet.",
    "status": "open",
    "owner": "Digital marketing"
   },

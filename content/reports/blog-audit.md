@@ -120,12 +120,12 @@ buyer's guide (keep *Which outdoor heater collection is right for you?* as the U
 | [Freestanding heaters don't need to be clunky](https://www.bromic.com/blog/freestanding-heaters-dont-need-to-be-clunky/) | RES-CO | Keep (merge target) and fix | Reel embed missing; settle "Freestanding" vs "Portable" naming site-wide |
 | [Keeping the heat on: cleaning and maintenance](https://www.bromic.com/blog/keeping-the-heat-on-essential-cleaning-and-maintenance-for-outdoor-heaters/) | COM-BY | Keep and fix | Check warranty terms against the current policy; link COM-BY-01 |
 
-### Commercial revenue (COM · CO, IN): feed A20 and A21
+### Commercial revenue (COM · CO, IN): feed A21
 
 | Post | Cell | Call | Why, and what to change |
 |---|---|---|---|
 | [How outdoor heating can increase revenue and profits](https://www.bromic.com/blog/how-outdoor-heating-can-increase-revenue-profits/) | COM-IN | Replace with Hub draft (COM-IN-01) | retired series-number naming; the $22,889 per-heater figure and running costs are unsourced and undated. Its ungated ROI PDF becomes A21's gated report |
-| [Why mushroom heaters are bad for business](https://www.bromic.com/blog/why-mushroom-heaters-are-bad-for-business/) | COM-CO | Rewrite | $16,752 saving and "three times more efficient" unsourced; rebuild on the A20 maths with shown fuel prices |
+| [Why mushroom heaters are bad for business](https://www.bromic.com/blog/why-mushroom-heaters-are-bad-for-business/) | COM-CO | Rewrite | $16,752 saving and "three times more efficient" unsourced; rebuild on the COM-CO-01 running-cost maths with shown fuel prices |
 | [Outdoor dining: is it here to stay?](https://www.bromic.com/blog/outdoor-dining-is-it-here-to-stay-or-go/) | COM-AW | Rewrite | 70%, 69%, 90% unsourced; pandemic framing; IP claims conflict |
 | [Elevating your patio to feel like a 5-star resort](https://www.bromic.com/blog/elevating-your-patio-space-to-give-the-feeling-of-a-5-star-resort/) | RES-AW | Keep and fix | The WSJ feature is a strong third-party proof point; check the "8-foot" Eclipse Freestanding height |
 

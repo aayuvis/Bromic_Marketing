@@ -163,7 +163,7 @@ sources:
     title: "Heating Oil and Propane Update, week of 30 March 2026"
     year: 2026
     url: https://www.eia.gov/petroleum/heatingoilpropane/
-    supports: "US average residential propane $2.674 per gallon, week of 30 Mar 2026 (rate used in the A20 TCO model)"
+    supports: "US average residential propane $2.674 per gallon, week of 30 Mar 2026"
     verified: false
   - id: s21
     publisher: National Fire Protection Association

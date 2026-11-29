@@ -87,7 +87,7 @@ sources:
 | | |
 |---|---|
 | **What the strategy asks** | Upgrade existing high-value pages first (10–15 over time, 5–7 in the first 90 days); a citation-ready template (40–80 word direct answer, clear H2s, comparison/decision table, original diagram, engineering-reviewed explanation, technical reviewer and last-reviewed date); one owner per question; proprietary value such as coverage/sizing and fuel-selection tools; a Heating Knowledge Center in months 3–6, not hundreds of thin FAQ pages[^s1] |
-| **What the Hub covers** | 20 articles and 12 KB answers written answer-first with tables and FAQs; the A03 sizing, A20 cost and A21 ROI tools; Bromic engineering principles (wavelength, radiant share, mounting heights) in `data/product-facts.json` |
+| **What the Hub covers** | 20 articles and 12 KB answers written answer-first with tables and FAQs; the A03 sizing and A21 ROI tools; Bromic engineering principles (wavelength, radiant share, mounting heights) in `data/product-facts.json` |
 | **The gap** | No on-page reviewer or last-reviewed line on any draft, and the content schema has no field for a technical reviewer; 2 of 32 have a diagram placeholder; KB answers were written as standalone pages, which the strategy warns against; no baseline AEO measurement exists |
 | **The action** | Add a technical reviewer and last-reviewed date to every upgraded page [[VERIFY: named engineering reviewer for AEO pages — Product team]]; ship KB answers as answer blocks and FAQs inside their owner pages (11 merges); build the seven authority upgrades below; group them under a Heating Knowledge Center in months 3–6 [[VERIFY: Knowledge Center URL, /blog/ or /faqs/ — Digital marketing]] |
 | **Owner, timing** | Marketing (editorial), Product team (technical review), Digital marketing · authority pages days 30–90; Knowledge Center months 3–6 |
@@ -115,7 +115,7 @@ One row per search family. Paths are on www.bromic.com; the full URL lists are i
 | built-in outdoor heater | /outdoor-heaters/built-in/ | installation | /blog/how-to-prepare-your-patio-for-outdoor-heating/, /patio-to-living-space/, /outdoor-planning-where-to-start/ | BLD-IN-01, A16, BLD-IN-KB2 |
 | freestanding / portable patio heater | /outdoor-heaters/freestanding/ | installation | /product/eclipse-smart-heat-freestanding/, /product/tungsten-smart-heat-freestanding/, /blog/freestanding-heaters-dont-need-to-be-clunky/ +1 | – |
 | outdoor heater for home / residential patio heating | /residential/ | application | /patio-to-living-space/, /blog/do-outdoor-heaters-work-in-the-winter/, /blog/elevating-your-patio-space-to-give-the-feeling-of-a-5-star-resort/ | RES-AW-01, A02-homeowner, RES-PP-KB1, RES-CO-KB2 |
-| restaurant patio heaters / outdoor dining heating | /restaurants/ | application | /restaurant-outdoor-heating-planning-guide/, /blog/how-outdoor-heating-can-increase-revenue-profits/, /blog/why-mushroom-heaters-are-bad-for-business/ +1 | COM-AW-01, COM-IN-01, COM-CO-01, COM-CO-KB1, COM-IN-KB1, COM-PP-01, COM-PP-KB1, A20, A21, A02-commercial |
+| restaurant patio heaters / outdoor dining heating | /restaurants/ | application | /restaurant-outdoor-heating-planning-guide/, /blog/how-outdoor-heating-can-increase-revenue-profits/, /blog/why-mushroom-heaters-are-bad-for-business/ +1 | COM-AW-01, COM-IN-01, COM-CO-01, COM-CO-KB1, COM-IN-KB1, COM-PP-01, COM-PP-KB1, A21, A02-commercial |
 | hotel and resort outdoor heating | /hotels/ | application | /blog/crafting-enduring-experiences-in-outdoor-hospitality/, /case-studies/ | – |
 | marine and superyacht heaters | /super-yacht-cruise-ships/ | application | /product/platinum-smart-heat-electric-marine/, /blog/worlds-first-lloyds-register-approved-outdoor-heating-range-for-marine-applications/, /blog/stylish-resilient-coastal-outdoor-heaters/ | – |
 | outdoor heating for builders | /builders/ | application | /builder-outdoor-heating-101/, /builders-outdoor-heating/, /builders-lp-a/ +1 | BLD-AW-01, BLD-CO-01, A15, BLD-PP-01 |
@@ -132,7 +132,7 @@ One row per search family. Paths are on www.bromic.com; the full URL lists are i
 | outdoor heaters in winter / year-round patio | /blog/do-outdoor-heaters-work-in-the-winter/ | education | /residential/, /patio-to-living-space/ | RES-AW-01 |
 | restaurant outdoor dining in winter | /blog/outdoor-dining-is-it-here-to-stay-or-go/ | education | /restaurants/ | COM-AW-01 |
 | restaurant patio heater ROI | /blog/how-outdoor-heating-can-increase-revenue-profits/ | education | /restaurants/, /restaurant-outdoor-heating-planning-guide/ | COM-IN-01, A21 |
-| commercial patio heater fuel cost | /blog/why-mushroom-heaters-are-bad-for-business/ | education | /restaurants/, /blog/gas-or-electric-patio-heaters-which-one-is-right-for-me/ | COM-CO-01, A20 |
+| commercial patio heater fuel cost | /blog/why-mushroom-heaters-are-bad-for-business/ | education | /restaurants/, /blog/gas-or-electric-patio-heaters-which-one-is-right-for-me/ | COM-CO-01, A21 |
 | patio heater maintenance | /blog/keeping-the-heat-on-essential-cleaning-and-maintenance-for-outdoor-heaters/ | education | /controls/, /warranty/ | COM-BY-01 |
 | outdoor living trends and statistics | /outdoor-living-trends/ | education | /outdoor-design-trends/, /blog/outdoor-amenities-shaping-home-design-like-never-before/ | A01-stats, A01-corrections, ARC-AW-01, RES-AW-01 |
 | outdoor design trends for architects | /blog/outdoor-amenities-shaping-home-design-like-never-before/ | education | /outdoor-design-trends/, /architects-designers/ | ARC-AW-01 |
@@ -186,7 +186,6 @@ One row per search family. Paths are on www.bromic.com; the full URL lists are i
 | A11 | spec-kit | new | – | /architects-designers/ | none |
 | A15 | sales-kit | new | – | /builders/ | none |
 | A03 | tool | new | – | /design-your-space/ | low: /design-your-space/ (the tool estimates, Design Request designs) |
-| A20 | tool | new | – | /restaurants/ | none |
 | A21 | tool | new | – | /restaurants/ | low: /blog/how-outdoor-heating-can-increase-revenue-profits/ (article explains, tool calculates) |
 | A01-corrections | report | new | – | /outdoor-living-trends/ | none |
 | A02-outline | report | new | – | /outdoor-heating-planning-guide/ | none |

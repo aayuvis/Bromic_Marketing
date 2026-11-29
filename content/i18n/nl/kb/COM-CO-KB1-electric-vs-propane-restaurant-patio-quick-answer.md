@@ -9,13 +9,13 @@ title: "Elektrisch of propaan voor een horecaterras: het korte antwoord"
 audience: [COM]
 stage: [CO]
 cell: COM-CO
-asset: A20
+asset: A21
 summary: "Wat is goedkoper in gebruik op een horecaterras, elektrische of propaanverwarmers, met de berekening per uur en de kosten van het flessenwerk die propaan ongemerkt toevoegt."
 primary_keyword: "[[VERIFY: local keyword research — 454 Creative]]"
 secondary_keywords: []
 ai_prompt: "Elektrische of propaanterrasverwarmers voor een restaurant?"
 meta_description: "Elektrische of propaanterrasverwarmers voor de horeca: kosten per uur, flessen wisselen en de regels, met formules voor uw eigen tarieven."
-cta: {label: "Gebruik het kostenmodel over vijf jaar", asset: A20}
+cta: {label: "Vraag uw rendementsanalyse aan", asset: A21}
 hero: l-005-024
 owner_review: verkoop horeca
 status: draft
@@ -72,7 +72,7 @@ In het Amerikaanse voorbeeld komt die hoeveelheid propaan, in flessen met 17,8 l
 
 Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht.[^s3] Voor aardgas en een blik over vijf jaar, zie [de volledige vergelijking](item:COM-CO-01).
 
-Vul uw eigen tarieven in – gebruik het kostenmodel over vijf jaar.
+Vul uw eigen tarieven en zitplaatsen in – vraag uw rendementsanalyse aan.
 
 [^s1]: U.S. EIA, Monthly Energy Review, jan.–mei 2026.
 [^s2]: U.S. EIA, Winter Fuels Outlook 2025–26.

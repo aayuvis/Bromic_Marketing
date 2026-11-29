@@ -15,7 +15,7 @@ primary_keyword: "[[VERIFY: local keyword research — 454 Creative]]"
 secondary_keywords: []
 ai_prompt: "Is propaan of elektrisch goedkoper voor terrasverwarmers van een restaurant?"
 meta_description: "Kosten van commerciële terrasverwarmers over vijf jaar: propaan, aardgas en elektrisch voor een restaurantterras met 40 zitplaatsen, met elke formule."
-cta: {label: "Reken het vijfjarige kostenmodel door", asset: A20}
+cta: {label: "Vraag uw rendementsanalyse aan", asset: A21}
 hero: l-019-164
 images: [l-010-067]
 owner_review: verkoop horeca
@@ -165,7 +165,7 @@ Elektrische infraroodverwarmers houden geen brandstof op locatie: geen flessen o
 
 ## Vijf jaar op één terras
 
-Dit is een illustratie op basis van aannames voor een rekenvoorbeeld, geen offerte en geen benchmark. Reken uw eigen cijfers door in het [vijfjarige kostenmodel](asset:A20).
+Dit is een illustratie op basis van aannames voor een rekenvoorbeeld, geen offerte en geen benchmark. Uw eigen tarieven veranderen elke regel hieronder, en de [ROI-calculator](asset:A21) zet de gebruikskosten af tegen wat uw verwarmde zitplaatsen opleveren.
 
 **Aannames:** 40 zitplaatsen bij ca. 1,9 m² per zitplaats = ca. 74 m²,[^s8] deels overdekt, koele avonden (een gecombineerde factor van 0,85); 1.000 branduren per verwarmer per jaar (bijvoorbeeld 5 uur per avond, 200 avonden); de Amerikaanse tarieven hierboven, vijf jaar gelijk gehouden; propaan in flessen met ongeveer 17,8 liter bruikbare inhoud, 10 minuten per wissel, $25 per uur loonkosten inclusief lasten. Uw eigen rekening, zones en dimmen verlagen elk getal hieronder.
 
@@ -229,11 +229,11 @@ Met de Amerikaanse tarieven hierboven ongeveer $0,32–$0,63 voor een Platinum E
 
 Die op uw eigen rekeningen: elektriciteit in prijs per kWh, inclusief eventuele capaciteitskosten, gas per m³, omgerekend naar kWh, en propaan tegen uw geleverde flesprijs in plaats van een bulkgemiddelde.
 
-### Telt het kostenmodel de installatie mee?
+### Telt de vergelijking de installatie mee?
 
-Het [vijfjarige kostenmodel](asset:A20) rekent met aanschaf, installatie, brandstof en het hanteren van propaan, zodat de vergelijking alles-in is.
+De tabel zet aanschaf en installatie naast brandstof en het hanteren van propaan; zodra uw offertes binnen zijn, is de vergelijking alles-in. De [ROI-calculator](asset:A21) laat dan zien hoe snel de verwarmde zitplaatsen dat terugverdienen.
 
-Zie hoe de cijfers uitvallen voor uw eigen terras – reken het vijfjarige kostenmodel door.
+Zie hoe snel verwarming zich op uw eigen terras terugverdient – vraag uw rendementsanalyse aan.
 
 [^s1]: U.S. EIA, Monthly Energy Review, elektriciteitsprijs voor bedrijven, jan.–mei 2026.
 [^s2]: U.S. EIA, Natural Gas Monthly, Table 21, jan.–apr. 2025.

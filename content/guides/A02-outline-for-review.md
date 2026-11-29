@@ -44,7 +44,7 @@ sources:
     verified: false
   - id: s4
     publisher: U.S. Energy Information Administration
-    title: "Monthly Energy Review, Natural Gas Prices, Heating Oil and Propane Update (rates used in tools/A20-tco/config.json)"
+    title: "Monthly Energy Review, Natural Gas Prices, Heating Oil and Propane Update (rates used in the cost examples)"
     year: 2026
     url: https://www.eia.gov/totalenergy/data/monthly/
     supports: "13.54 cents/kWh commercial (May 2026); $0.87/therm commercial (Jan–May 2026); $2.674/gal residential propane (30 Mar 2026)"
@@ -76,7 +76,7 @@ Revision 2 (29 Oct 2026) answers the owner's instruction: new numbers, new conte
 | Naming | Numbered series | Family name plus size or output only |
 | Coverage | Ranges (electric 65–108 ft², gas 160–215 ft²) | Per model: 65/100/130/160; 65/108/143; 121; 130/160; 160/215 ft² |
 | Tungsten gas output | 39,800 Btu diagram | Built-in: coverage only. Freestanding: 38,000 Btu/h (Lookbook) |
-| Running cost | $0.40 / $2.50 / $0.88 per hour for 200 ft² (2021 prices) | Formula plus per-heater cost at the A20 EIA rates, source and month stated |
+| Running cost | $0.40 / $2.50 / $0.88 per hour for 200 ft² (2021 prices) | Formula plus per-heater cost at the EIA rates, source and month stated |
 | Electrical | 208/240/277 V listed | Amps per model at 208 and 240 V (pro adds 277 V and × 1.25); gas built-ins need 110 V 2 A |
 | Mount heights | 72 in wall, 96 in ceiling | Per model, incl. Cobalt 6/8 ft, Eclipse 96 in, Eclipse Freestanding 79 in |
 | Controls | Step 08, marked optional in 2021 | Required Step 7: controller, channels (6 kW per channel; up to 10 gas heaters per On/Off channel; one Eclipse per channel), wall switch, app, expansion board; Wi-Fi/app sold-separately note |
@@ -87,7 +87,7 @@ Revision 2 (29 Oct 2026) answers the owner's instruction: new numbers, new conte
 
 - Restructured all three editions onto the nine-step sequence; the homeowner's closing one-page checklist and the pro's closing submittal checklist were replaced by per-step checklists (no repetition).
 - Added current Tungsten Electric (2–6 kW), Cobalt, Platinum Electric Marine, Platinum Gas and Tungsten Gas built-in by size; removed blanket "[[VERIFY: coverage per wattage]]" where the site now gives it.
-- Replaced the residential EIA 2024/2025 rates (18.2¢/kWh, $1.40/therm, $2.46/gal) and commercial 12.75¢/kWh with the A20 config rates; worked examples recomputed.
+- Replaced the residential EIA 2024/2025 rates (18.2¢/kWh, $1.40/therm, $2.46/gal) and commercial 12.75¢/kWh with the EIA rates of the cost examples; worked examples recomputed.
 - Pro: amps table extended to Eclipse, Cobalt and Tungsten (calculated, flagged); controller IP, range, connectivity and certification; SKUs; deflector thresholds; A03 sizing factors stated.
 - Commercial: fuel table normalised by coverage; 600 ft² five-year example; controls by channel; mount heights in the code table; rollout folded into Step 9.
 

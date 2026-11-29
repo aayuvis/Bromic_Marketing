@@ -337,7 +337,7 @@
    "pain_point": "Propane is cheap to buy but costly to run and handle",
    "opportunity": "Show the five-year total cost honestly",
    "problem_to_solve": "Fuel choice made on purchase price alone",
-   "mql_asset": "A20",
+   "mql_asset": "A21",
    "anchor_article": "Propane vs natural gas vs electric patio heaters: five-year cost for operators",
    "primary_keyword": "commercial patio heater cost",
    "secondary_keywords": [
@@ -346,7 +346,7 @@
    ],
    "ai_prompt": "Is propane or electric cheaper for restaurant patio heaters?",
    "intent": "Commercial investigation",
-   "kpi": "TCO completions; MQLs"
+   "kpi": "ROI calculator starts from the cost article; MQLs"
   },
   {
    "id": "COM-IN",

@@ -15,7 +15,7 @@ primary_keyword: mushroom patio heater cost
 secondary_keywords: [commercial patio heater fuel cost, propane patio heater running cost, restaurant patio heater]
 ai_prompt: "Are mushroom patio heaters worth it for a restaurant?"
 meta_description: "What a propane mushroom heater really costs a restaurant patio per hour and per season, from EIA fuel prices, with cylinder labour and code limits added."
-cta: {label: "Run the five-year cost model", asset: A20}
+cta: {label: "Get your ROI assessment", asset: A21}
 hero: w-power-of-portable
 images: [l-019-164]
 owner_review: Marketing + Hospitality sales
@@ -23,7 +23,7 @@ technical_reviewer: Product team
 last_reviewed: 2026-10-29
 status: draft
 gated: false
-related: [COM-CO-01, COM-IN-01, COM-PP-01, A20]
+related: [COM-CO-01, COM-IN-01, COM-PP-01, A21]
 updated: 2026-11-16
 sources:
   - id: s1
@@ -35,21 +35,21 @@ sources:
     verified: true
   - id: s2
     publisher: US Energy Information Administration
-    title: "Heating Oil and Propane Update (week of 30 Mar 2026; A20 default)"
+    title: "Heating Oil and Propane Update (week of 30 Mar 2026)"
     year: 2026
     url: https://www.eia.gov/petroleum/heatingoilpropane/
     supports: "US average residential propane $2.674/gal; EIA publishes no commercial series"
     verified: false
   - id: s3
     publisher: US Energy Information Administration
-    title: "Natural Gas Prices, US commercial (Jan–May 2026; A20 default)"
+    title: "Natural Gas Prices, US commercial (Jan–May 2026)"
     year: 2026
     url: https://www.eia.gov/dnav/ng/ng_pri_sum_dcu_nus_m.htm
     supports: "Commercial natural gas averaged $9.03 per thousand cubic feet, Jan–May 2026, about $0.87 per therm at 10.36 therms per Mcf"
     verified: false
   - id: s4
     publisher: US Energy Information Administration
-    title: "Monthly Energy Review, Aug 2026 (A20 default)"
+    title: "Monthly Energy Review, Aug 2026"
     year: 2026
     url: https://www.eia.gov/totalenergy/data/monthly/
     supports: "US commercial electricity 13.54 cents/kWh, May 2026"
@@ -114,7 +114,7 @@ Freestanding propane patio heaters typically run on a 20 lb cylinder and are rat
 
 **Propane cost per hour = BTU/hr ÷ 91,500 × $/gallon**
 
-At $2.674 a gallon, the price the [five-year cost model](asset:A20) uses (EIA's US residential average; EIA publishes no commercial series),[^s2] a 40,000 BTU heater costs about **$1.17 an hour** and a 48,000 BTU heater about **$1.40**. [[VERIFY: 2026 rates — Finance; exchange cylinders are usually priced well above this bulk average]]
+At $2.674 a gallon (EIA's US residential average; EIA publishes no commercial series),[^s2] a 40,000 BTU heater costs about **$1.17 an hour** and a 48,000 BTU heater about **$1.40**. [[VERIFY: 2026 rates — Finance; exchange cylinders are usually priced well above this bulk average]]
 
 | Heater | Input | Fuel | Formula | Cost per hour |
 |---|---|---|---|---|
@@ -133,7 +133,7 @@ Mushroom heaters are not rated on a comparable coverage basis, so the number you
 
 ## A Season Of Heat, Heater By Heater
 
-These figures are illustrative, per heater, using the A20 model's defaults: 900 heated hours a year (6 hours a night for 150 nights), full output, the rates above, a 20 lb cylinder holding about 4.7 usable gallons, 10 staff minutes a swap and $15.71 an hour.[^s5] [[VERIFY: hours, cylinder fill and minutes per swap for your site — Hospitality sales]]
+These figures are illustrative, per heater, on these assumptions: 900 heated hours a year (6 hours a night for 150 nights), full output, the rates above, a 20 lb cylinder holding about 4.7 usable gallons, 10 staff minutes a swap and $15.71 an hour.[^s5] [[VERIFY: hours, cylinder fill and minutes per swap for your site — Hospitality sales]]
 
 | Per heater, 900 hours | Fuel a year | Cylinder swaps | Swap labour | Total |
 |---|---|---|---|---|
@@ -186,7 +186,7 @@ Hour for hour, natural gas, wherever a line reaches the patio. Over a whole seas
 
 Yes. Our [complimentary design service](https://www.bromic.com/design-your-space/) draws the heater count and coverage for your patio.
 
-Bring your own fuel prices and hours, and run the five-year cost model for your patio.
+Bring your own fuel prices, hours and seats, and get your ROI assessment for your patio.
 
 [^s1]: Fire Pit Surplus, propane patio heater buying guide, read 29 Oct 2026.
 [^s2]: U.S. EIA, Heating Oil and Propane Update, week of 30 Mar 2026.

@@ -5,13 +5,13 @@ title: "Elektro oder Flüssiggas für die Restaurantterrasse: die kurze Antwort"
 audience: [COM]
 stage: [CO]
 cell: COM-CO
-asset: A20
+asset: A21
 summary: "Was auf einer Restaurantterrasse im Betrieb günstiger ist, Elektro- oder Flüssiggas-Heizstrahler, mit der Rechnung pro Stunde und dem Aufwand, den Flüssiggas still mitbringt."
 primary_keyword: "[[VERIFY: local keyword research — 454 Creative]]"
 secondary_keywords: []
 ai_prompt: "Elektro- oder Flüssiggas-Heizstrahler für ein Restaurant?"
 meta_description: "Elektro- oder Flüssiggas-Heizstrahler für die Gastronomie: Kosten pro Stunde, Flaschenwechsel und Vorschriften, mit Formeln für Ihre Preise."
-cta: {label: "Fünf-Jahres-Kostenmodell berechnen", asset: A20}
+cta: {label: "Renditebewertung anfordern", asset: A21}
 hero: l-005-024
 owner_review: Vertrieb Gastronomie
 status: draft
@@ -71,7 +71,7 @@ Im US-Beispiel summieren sich rund 15.700 Liter in Flaschen mit je ca. 17,8 Lite
 
 WLAN- und App-Funktionen erfordern kompatible Affinity Smart-Heat Steuerungen, die separat erhältlich sind.[^s3] Erdgas und die Fünf-Jahres-Betrachtung finden Sie im [ausführlichen Vergleich](item:COM-CO-01).
 
-Setzen Sie Ihre eigenen Preise ein – berechnen Sie das Fünf-Jahres-Kostenmodell.
+Setzen Sie Ihre eigenen Preise und Plätze ein – fordern Sie Ihre Renditebewertung an.
 
 [^s1]: U.S. EIA, Monthly Energy Review, Januar–Mai 2026.
 [^s2]: U.S. EIA, Winter Fuels Outlook 2025–26.

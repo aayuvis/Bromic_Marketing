@@ -470,7 +470,7 @@ Ein Platinum Electric 4500 W verbraucht bei voller Leistung 4,5 kWh je Stunde, m
 | Platinum Electric 4500 W | ca. 13,3 m² | 4,5 kWh | 0,63 US-$ |
 | Tungsten Freestanding Gas, Flüssiggas | ca. 20,0 m² | ca. 1,6 L Flüssiggas | 1,02 US-$ |
 
-Die Dollarbeträge gelten für die USA: Gewerbestrom 14,07 US-Cent/kWh (EIA, Januar–Mai 2026)[^s18]; Erdgas 1,01 US-$ je Therm (EIA, Januar–April 2025)[^s19]; Propan 2,46 US-$ je Gallone (EIA, Winterprognose 2025–26; die EIA veröffentlicht keine Gewerbereihe)[^s20]. Wir rechnen nicht mit deutschen Tarifen; verwenden Sie Ihren eigenen Vertrag. Energie je Stunde: Strom, kW × Ihr Preis je kWh; Erdgas, kW × Ihr Gaspreis je kWh; Flüssiggas, kW ÷ ca. 7,1 kWh je Liter[^s23] × Ihr Preis je Liter. [[VERIFY: Gewerbetarife 2026, landesweit und je Bundesstaat, Preise für Tauschflaschen und Abgleich des A20-TCO-Modells mit diesen Tarifen — Finance]]
+Die Dollarbeträge gelten für die USA: Gewerbestrom 14,07 US-Cent/kWh (EIA, Januar–Mai 2026)[^s18]; Erdgas 1,01 US-$ je Therm (EIA, Januar–April 2025)[^s19]; Propan 2,46 US-$ je Gallone (EIA, Winterprognose 2025–26; die EIA veröffentlicht keine Gewerbereihe)[^s20]. Wir rechnen nicht mit deutschen Tarifen; verwenden Sie Ihren eigenen Vertrag. Energie je Stunde: Strom, kW × Ihr Preis je kWh; Erdgas, kW × Ihr Gaspreis je kWh; Flüssiggas, kW ÷ ca. 7,1 kWh je Liter[^s23] × Ihr Preis je Liter. [[VERIFY: Gewerbetarife 2026, landesweit und je Bundesstaat, Preise für Tauschflaschen und Abgleich des A21-Renditerechners mit diesen Tarifen — Finance]]
 
 **Fünf Jahre für dieselben 40 Plätze (US-Beispiel)**
 
@@ -480,7 +480,7 @@ Die Dollarbeträge gelten für die USA: Gewerbestrom 14,07 US-Cent/kWh (EIA, Jan
 | Strom | 7 × Platinum Electric 4500 W | 22.160 US-$ | Affinity Smart-Heat Dimmer, ein Heizstrahler je 6-kW-Kanal (ein Steuergerät mit 5 und eines mit 2 Kanälen), ein Wandschalter und die App |
 | Flüssiggas | 10 × Tungsten Freestanding Gas | 51.082 US-$, dazu 18.417 US-$ für den Flaschenwechsel | [[VERIFY: Steuerung des Tungsten Freestanding Gas — Produktteam]] |
 
-Energie für 1.000 Betriebsstunden je Heizstrahler und Jahr (zum Beispiel 5 Stunden an 200 Abenden), teilweise überdacht, kühle Abende: 7 Elektro-Heizstrahler (74 ÷ 11,3 = 6,6) oder 10 freistehende Gasheizstrahler mit bis zu vier Plätzen je Gerät[^s28]. Flüssiggas bedeutet etwa 884 Wechsel einer Flasche mit ca. 17,8 Litern im Jahr; bei 10 Minuten je Wechsel und 25 US-$ je Stunde sind das 3.683 US-$ im Jahr. Hardware, Installation und Genehmigungen kommen hinzu: **Kosten über 5 Jahre = Hardware + Steuerung + Installation + Genehmigungen + 5 × (Energie + Handhabung + Wartung)**, und der [Rechner für die Fünfjahreskosten](asset:A20) rechnet sie für Ihren Standort hinzu.
+Energie für 1.000 Betriebsstunden je Heizstrahler und Jahr (zum Beispiel 5 Stunden an 200 Abenden), teilweise überdacht, kühle Abende: 7 Elektro-Heizstrahler (74 ÷ 11,3 = 6,6) oder 10 freistehende Gasheizstrahler mit bis zu vier Plätzen je Gerät[^s28]. Flüssiggas bedeutet etwa 884 Wechsel einer Flasche mit ca. 17,8 Litern im Jahr; bei 10 Minuten je Wechsel und 25 US-$ je Stunde sind das 3.683 US-$ im Jahr. Hardware, Installation und Genehmigungen kommen hinzu: **Kosten über 5 Jahre = Hardware + Steuerung + Installation + Genehmigungen + 5 × (Energie + Handhabung + Wartung)**, und der [Renditerechner](asset:A21) stellt sie dem gegenüber, was die beheizten Plätze an Ihrem Standort einbringen.
 
 ![Elektro-Heizstrahler über einer Bar, nach Servicebereichen gezont](img:w-bromic-sep18th-14)
 

@@ -109,7 +109,7 @@ sources:
     verified: true
   - id: s13
     publisher: U.S. Energy Information Administration
-    title: "Monthly Energy Review, Aug 2026 (A20 five-year cost model default)"
+    title: "Monthly Energy Review, Aug 2026"
     year: 2026
     url: https://www.eia.gov/totalenergy/data/monthly/
     supports: "US commercial electricity 13.54 cents/kWh, May 2026"

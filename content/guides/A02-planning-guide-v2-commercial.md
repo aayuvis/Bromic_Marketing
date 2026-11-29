@@ -467,7 +467,7 @@ A Platinum Electric 4500 W costs about 63¢ an hour at full output at the US ave
 | Platinum Electric 4500 W | 143 ft² | 63¢ |
 | Tungsten Freestanding Gas, propane | 215 ft² | $1.02 |
 
-Per hour at full output: commercial electricity 14.07¢/kWh (EIA, January–May 2026)[^s18]; natural gas $1.01 a therm ($10.45 per thousand cubic feet at about 1,036 Btu per cubic foot, EIA, January–April 2025)[^s19]; propane $2.46 a gallon (EIA winter forecast 2025–26; the EIA publishes no commercial series, and exchange cylinders cost more)[^s20]. Your tariff will differ. Energy per hour: electric, kW × $/kWh; natural gas, Btu/h ÷ 100,000 × $/therm; propane, Btu/h ÷ 91,500[^s23] × $/gal. [[VERIFY: 2026 commercial rates, national and by state, cylinder-exchange propane prices, and alignment of the A20 TCO model with these rates — Finance]]
+Per hour at full output: commercial electricity 14.07¢/kWh (EIA, January–May 2026)[^s18]; natural gas $1.01 a therm ($10.45 per thousand cubic feet at about 1,036 Btu per cubic foot, EIA, January–April 2025)[^s19]; propane $2.46 a gallon (EIA winter forecast 2025–26; the EIA publishes no commercial series, and exchange cylinders cost more)[^s20]. Your tariff will differ. Energy per hour: electric, kW × $/kWh; natural gas, Btu/h ÷ 100,000 × $/therm; propane, Btu/h ÷ 91,500[^s23] × $/gal. [[VERIFY: 2026 commercial rates, national and by state, cylinder-exchange propane prices, and alignment of the A21 payback calculator with these rates — Finance]]
 
 **Five years for the same 40 seats**
 
@@ -477,7 +477,7 @@ Per hour at full output: commercial electricity 14.07¢/kWh (EIA, January–May 
 | Electric | 7 × Platinum Electric 4500 W | $22,160 | Affinity Smart-Heat Dimmer, one heater a 6 kW channel (a 5-channel and a 2-channel), a wall switch and the app |
 | Propane | 10 × Tungsten Freestanding Gas | $51,082, plus $18,417 of cylinder handling | [[VERIFY: controls for Tungsten Freestanding Gas — Product team]] |
 
-Energy for 1,000 heater hours a year (for example, 5 hours a night for 200 nights), partly covered, cool evenings: 7 electric heaters (800 ÷ 121.6 = 6.6), or 10 freestanding gas heaters at up to four seats each[^s28]. Propane adds about 884 swaps of a 4.7-gallon cylinder a year; at 10 minutes a swap and $25 an hour, that is $3,683 a year. Hardware, installation and permits come on top: **5-year cost = hardware + controls + installation + permits + 5 × (energy + handling + maintenance)**, and the [five-year cost calculator](asset:A20) adds them for your site.
+Energy for 1,000 heater hours a year (for example, 5 hours a night for 200 nights), partly covered, cool evenings: 7 electric heaters (800 ÷ 121.6 = 6.6), or 10 freestanding gas heaters at up to four seats each[^s28]. Propane adds about 884 swaps of a 4.7-gallon cylinder a year; at 10 minutes a swap and $25 an hour, that is $3,683 a year. Hardware, installation and permits come on top: **5-year cost = hardware + controls + installation + permits + 5 × (energy + handling + maintenance)**, and the [payback calculator](asset:A21) sets them against what the heated seats earn on your site.
 
 ![Electric heaters over a bar, zoned to service](img:w-bromic-sep18th-14)
 

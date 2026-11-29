@@ -11,7 +11,7 @@ primary_keyword: "[[VERIFY: local keyword research — 454 Creative]]"
 secondary_keywords: []
 ai_prompt: "Ist Flüssiggas oder Strom für Heizstrahler auf Restaurantterrassen günstiger?"
 meta_description: "Kosten gewerblicher Terrassenheizstrahler über fünf Jahre: Flüssiggas, Erdgas und Strom für eine Restaurantterrasse mit 40 Plätzen, mit jeder Formel."
-cta: {label: "Fünf-Jahres-Kostenmodell rechnen", asset: A20}
+cta: {label: "Renditebewertung anfordern", asset: A21}
 hero: l-019-164
 images: [l-010-067]
 owner_review: Vertrieb Gastronomie
@@ -163,7 +163,7 @@ Elektrische Infrarot-Heizstrahler lagern keinen Brennstoff vor Ort: keine Flasch
 
 ## Fünf Jahre auf einer Terrasse
 
-Dies ist eine Veranschaulichung auf Grundlage von Annahmen für ein Rechenbeispiel, weder ein Angebot noch ein Richtwert. Rechnen Sie Ihre eigenen Zahlen im [Fünf-Jahres-Kostenmodell](asset:A20).
+Dies ist eine Veranschaulichung auf Grundlage von Annahmen für ein Rechenbeispiel, weder ein Angebot noch ein Richtwert. Ihre eigenen Tarife verändern jede Zeile unten, und der [Renditerechner](asset:A21) stellt die Betriebskosten dem gegenüber, was Ihre beheizten Plätze einbringen.
 
 **Annahmen:** 40 Plätze mit je 1,9 m² = 74 m²,[^s8] teilweise überdacht, kühle Abende (ein kombinierter Faktor von 0,85); 1000 Betriebsstunden je Heizstrahler und Jahr (zum Beispiel 5 Stunden pro Abend an 200 Abenden); die Tarife oben, fünf Jahre lang unverändert; Flüssiggas in Flaschen mit rund 17,8 nutzbaren Litern, 10 Minuten je Wechsel, im US-Beispiel 25 $ Arbeitskosten pro Stunde inklusive Nebenkosten. Ihre eigene Rechnung, Zonen und das Dimmen senken jede Zahl unten.
 
@@ -229,11 +229,11 @@ Ein Platinum Electric verbraucht 2,3–4,5 kWh Strom pro Stunde, ein Gas-Heizstr
 
 Mit Ihren eigenen Rechnungen: Strom in Preis je kWh, einschließlich Leistungspreis, wo er anfällt, Erdgas in Preis je kWh und Flüssiggas zu Ihrem Lieferpreis für Flaschen statt zu einem Durchschnitt für lose Lieferung.
 
-### Enthält das Kostenmodell die Installation?
+### Enthält der Vergleich die Installation?
 
-Das [Fünf-Jahres-Kostenmodell](asset:A20) erfasst Anschaffung, Installation, Energie und Flaschenlogistik, sodass der Vergleich alles umfasst.
+Die Tabelle führt Anschaffung und Installation neben Energie und Flaschenlogistik auf; sobald Ihre Angebote vorliegen, umfasst der Vergleich alles. Der [Renditerechner](asset:A21) zeigt dann, wie schnell die beheizten Plätze das wieder einbringen.
 
-Sehen Sie, wie die Zahlen für Ihre eigene Terrasse ausfallen – rechnen Sie das Fünf-Jahres-Kostenmodell.
+Sehen Sie, wie schnell sich Wärme auf Ihrer eigenen Terrasse auszahlt – fordern Sie Ihre Renditebewertung an.
 
 [^s1]: U.S. EIA, Monthly Energy Review, Strompreis für Gewerbekunden, Jan.–Mai 2026.
 [^s2]: U.S. EIA, Natural Gas Monthly, Table 21, Jan.–Apr. 2025.

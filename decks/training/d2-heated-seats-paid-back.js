@@ -1,5 +1,5 @@
 // Training Hub · Hospitality track · D2: Heated Seats, Paid Back (30-minute workshop for restaurant, bar and hotel operators).
-// Figures: ONLY the method and defaults of tools/A21-roi and tools/A20-tco (README, config.json, logic.js) and
+// Figures: ONLY the method and defaults of tools/A21-roi (README, config.json, logic.js), the COM-CO-01 worked example and
 // templates/calculation-model.md; every revenue input is an assumption the operator replaces. Case studies: data/case-studies.json
 // (Bromic's own published pages only, no quotes). Zones, routine and care: content/articles/COM-BY-01. Gas rules:
 // reports/white-papers/pergola-2027/content.py (gas manual, FAQ), COM-BY-01 (IFC 605.5). BMS: content/sales/A25, deck B3.
@@ -221,7 +221,7 @@ async function main() {
   // 12 · five years of fuel
   {
     const s = L.content('Gas Or Electric', 'With These Inputs', 'Five Years Of Fuel For The Same 40 Seats',
-      'The five-year comparison from our cost tool, A20, test case 1 (2 min). Same terrace: 40 seats, 800 square feet, partly covered, cool evenings. Seven Platinum 4500 W against ten Tungsten Freestanding Gas, on natural gas and on propane, 1,000 heater hours a year. Prices: 14.07 cents a kWh, 1.01 dollars a therm, 2.46 dollars a gallon (the article\'s EIA figures); a propane cylinder swap takes 10 minutes at 25 dollars an hour. Electric: 31,500 kWh, 4,432 dollars a year, 22,160 over five years. Natural gas: 3,800 therms, 3,838 a year, 19,190 over five. Propane: 4,153 gallons, 10,216 a year, plus 884 cylinder swaps, 147 hours, 3,683 dollars of handling a year: 69,499 over five. Purchase, installation and maintenance are left out, because the tool holds them as placeholders, and prices are held flat. The point: electric and natural gas run close; propane\'s cost is the cylinders. Every input is an assumption: run the tool with your state\'s prices. The tool\'s newer EIA defaults differ slightly; which set to use is still to confirm with Finance.');
+      'The five-year comparison from the worked example in our COM-CO-01 cost article (2 min). Same terrace: 40 seats, 800 square feet, partly covered, cool evenings. Seven Platinum 4500 W against ten Tungsten Freestanding Gas, on natural gas and on propane, 1,000 heater hours a year. Prices: 14.07 cents a kWh, 1.01 dollars a therm, 2.46 dollars a gallon (the article\'s EIA figures); a propane cylinder swap takes 10 minutes at 25 dollars an hour. Electric: 31,500 kWh, 4,432 dollars a year, 22,160 over five years. Natural gas: 3,800 therms, 3,838 a year, 19,190 over five. Propane: 4,153 gallons, 10,216 a year, plus 884 cylinder swaps, 147 hours, 3,683 dollars of handling a year: 69,499 over five. Purchase, installation and maintenance are left out, because they are still placeholders, and prices are held flat. The point: electric and natural gas run close; propane\'s cost is the cylinders. Every input is an assumption: put in your own state\'s prices and the sums hold. Newer EIA state averages differ slightly; which set to use is still to confirm with Finance.');
     const C = [['Electric', '$22,160', '7 Platinum 4500 W', '31,500 kWh a year', '$4,432 a year · no handling'],
       ['Natural Gas', '$19,190', '10 Tungsten Freestanding Gas', '3,800 therms a year', '$3,838 a year · no handling'],
       ['Propane', '$69,499', '10 Tungsten Freestanding Gas', '4,153 gal a year', '$10,216 a year, plus 884 cylinder swaps']];
@@ -477,7 +477,7 @@ async function main() {
   L.closing({ section: 'Close', title: 'Heat The Seats You Can *Fill*',
     points: ['Run the payback on your own numbers.', 'Size from seats: 20 ft² a seat, coverage × 0.85.', 'Gas follows its ventilation rule; never recessed.', 'One channel a zone, a wall switch for each.', 'Clean weekly; licensed trades each season.'],
     next: 'Next: run the payback calculator with your own figures, and send us your floor plan.', img: 'rv-ts2-ai-06',
-    notes: 'Close (1 min). Read the five habits. Ask each operator to name the input they are least sure of, usually the share of seats filled, and how they will find out: their own booking data from last shoulder season. Leave the payback calculator (A21) and the five-year cost tool (A20) with them, and offer the design service for their floor plan.' });
+    notes: 'Close (1 min). Read the five habits. Ask each operator to name the input they are least sure of, usually the share of seats filled, and how they will find out: their own booking data from last shoulder season. Leave the payback calculator (A21) and the COM-CO-01 cost comparison with them, and offer the design service for their floor plan.' });
 
   await L.finish('Bromic-Hospitality-Heated-Seats-Paid-Back');
 }

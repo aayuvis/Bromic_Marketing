@@ -306,7 +306,6 @@
     "COM-IN-KB1",
     "COM-PP-01",
     "COM-PP-KB1",
-    "A20",
     "A21",
     "A02-commercial"
    ],
@@ -553,9 +552,9 @@
    ],
    "hub_items": [
     "COM-CO-01",
-    "A20"
+    "A21"
    ],
-   "notes": "Rebuilt on the A20 cost model (blog audit)."
+   "notes": "Rebuilt on the COM-CO-01 cost comparison (blog audit); the five-year cost tool was retired (owner, 29 Nov 2026), so the CTA goes to A21."
   },
   {
    "family": "patio heater maintenance",
@@ -1005,14 +1004,6 @@
    "owner_link": "https://www.bromic.com/design-your-space/",
    "reason": "Strategy names a coverage/sizing tool as proprietary value; no live tool exists.",
    "cannibalisation_risk": "low: https://www.bromic.com/design-your-space/ (the tool estimates, Design Request designs)"
-  },
-  {
-   "id": "A20",
-   "publish_as": "new",
-   "target_url": null,
-   "owner_link": "https://www.bromic.com/restaurants/",
-   "reason": "No live cost tool; linked from COM-CO-01.",
-   "cannibalisation_risk": "none"
   },
   {
    "id": "A21",
