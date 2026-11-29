@@ -105,7 +105,9 @@ def base(f):
     if b == OPEN:                                       # OFF plate -> ON plate, blended in (approximately) linear light: the glow fades up
         k = heater_on(t)
         if LOOK5:
-            bt = t - T['start'][OPEN]; cad = plate_frame('P0OFF', t, glow_ramp(img('P0OFF'), img('P0ON'), k))
+            bt = t - T['start'][OPEN]
+            if bt < PH_XF0: return photo_frame(bt)
+            cad = plate_frame('P0OFF', t, glow_ramp(img('P0OFF'), img('P0ON'), k))
             if bt >= PH_END: return cad
             x = E(clamp((bt - PH_XF0) / (PH_END - PH_XF0)))
             return Image.blend(photo_frame(bt), cad, x) if x > 0 else photo_frame(bt)

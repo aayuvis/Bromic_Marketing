@@ -183,8 +183,12 @@ const CD = (n) => require('path').join(__dirname, 'img', 'commercial-deck', 'cd-
     const DAYS = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31], MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
     const HOURS = [...Array(16)].map((_, k) => 8 + k); // 8 am to 11 pm, each cell the hour that starts there
     const EVE = [17, 18, 19, 20, 21, 22]; // dining hours, 5 to 11 pm
-    let added = 0; const heatMonths = [];
-    MON.forEach((_, m) => { const n = EVE.filter((h) => band(hourF(city.min_f[m], city.max_f[m], h)) === 'heat').length; added += n * DAYS[m]; if (n >= 3) heatMonths.push(MON[m]); });
+    let added = 0; const on = [];
+    MON.forEach((_, m) => { const n = EVE.filter((h) => band(hourF(city.min_f[m], city.max_f[m], h)) === 'heat').length; added += n * DAYS[m]; on.push(n >= 3); });
+    // the run of months where heat adds at least half the dining hours, read across the turn of the year
+    const LONG = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+    const first = on.findIndex((v, m) => v && !on[(m + 11) % 12]); let last = first; while (on[(last + 1) % 12] && (last + 1) % 12 !== first) last = (last + 1) % 12;
+    const SEASON = `${LONG[first]} to ${LONG[last]}`;
     const ADDED = Math.round(added / 10) * 10;
     const s = L.content('Why Heat The Outdoors', 'Southern California, An Example', 'Heat Adds Hours To The Year',
       `This rebuilds the commercial deck's "Take off the Chill" chart for one place: San Diego, an example of Southern California. Months run across, hours of the day up the side, from 8 am to midnight. Each cell is the estimated temperature for that hour of an average day in that month. Grey-white is comfortable without heat, 65 to 75 degrees; pale steel is warm, 75 and up; flame is the heater comfort zone, 50 to 65 degrees, when an unheated patio empties and a heated one fills; light flame is chilly, 45 to 50, when heaters help on the milder nights; dark grey, below 45, is too cold even with heaters, and San Diego never gets there. Read it: from June to October the evenings look after themselves. From November to April the afternoon is fine, but the dinner hours fall into the flame zone. Without heat the terrace closes at dusk for half the year; with heat those evenings are sellable. Count the flame cells in the dining hours, 5 to 11 pm, and multiply by the days in each month: about ${ADDED} evening hours a year (${added} counted). Method: the month's average daily low and high from NOAA NCEI U.S. Climate Normals 1991 to 2020, ${city.station}. Each hour is estimated with a standard diurnal curve: the low near sunrise at 6 am, rising on a half cosine to the high at 3 pm, then falling back to the low at 6 am. Real days scatter around the average, so this is a picture of a typical day, not a forecast. The comfort bands are Bromic working assumptions set for the payback calculator, informed by the National Restaurant Association's 2021 finding that diners, unheated, will eat outside down to about 60.5 degrees on average. Ask: what does this chart look like for your city?`);
@@ -205,14 +209,14 @@ const CD = (n) => require('path').join(__dirname, 'img', 'commercial-deck', 'cd-
     seg(s, gx + gw + 0.06, ey0, gx + gw + 0.12, ey0, HEX.INK, 1); seg(s, gx + gw + 0.06, ey1, gx + gw + 0.12, ey1, HEX.INK, 1);
     T(s, 'DINING\nHOURS\n5–11 PM', { x: gx + gw + 0.2, y: (ey0 + ey1) / 2 - 0.35, w: 0.9, h: 0.7, fontSize: 7.5, bold: true, color: HEX.INK, charSpacing: 1.5, valign: 'middle' });
     // the right column: the figure, the key, the source
-    const rx = 9.75, rw = W - M - rx;
-    stat(s, String(ADDED), `Evening hours a year heat adds between 5 and 11 pm, mostly ${heatMonths[0]}–${heatMonths[heatMonths.length - 1]}.`, rx, 1.9, rw, { size: 60, h: 0.95, lh: 0.75, ls: 13 });
-    [['warm', '75 °F and up: warm'], ['ok', '65–75 °F: comfortable without heat'], ['heat', '50–65 °F: comfortable with heaters'], ['chilly', '45–50 °F: chilly, heaters help'], ['cold', 'Below 45 °F: too cold, even with heat']].forEach(([b, t], i) => {
+    const rx = 9.55, rw = W - M - rx;
+    stat(s, String(ADDED), `Evening hours a year heat adds between 5 and 11 pm, mostly ${SEASON}.`, rx, 1.9, rw, { size: 60, h: 0.95, lh: 0.75, ls: 13 });
+    [['warm', '75 °F and up: warm'], ['ok', '65–75 °F: comfortable without heat'], ['heat', '50–65 °F: comfortable with heaters'], ['chilly', '45–50 °F: chilly, heaters help'], ['cold', 'Below 45 °F: too cold even with heat']].forEach(([b, t], i) => {
       const y = 4.0 + i * 0.36;
       rect(s, rx, y + 0.03, 0.3, 0.2, FILL[b], { line: b === 'ok' ? 'D6D6D3' : FILL[b], lw: 0.5, name: 'key-' + b });
-      T(s, t, { x: rx + 0.42, y, w: rw - 0.42, h: 0.26, fontSize: 11.5, color: HEX.INK, valign: 'middle' });
+      T(s, t, { x: rx + 0.42, y, w: rw - 0.42, h: 0.26, fontSize: 11, color: HEX.INK, valign: 'middle' });
     });
-    cap(s, `San Diego, NOAA NCEI U.S. Climate Normals 1991–2020. Each hour estimated from the month's average low and high: low at 6 am, high at 3 pm, a sine curve between. Comfort bands: working assumptions.`, gx - 0.95, 6.5, W - M - gx + 0.95, { fontSize: 9.5, h: 0.4 });
+    cap(s, `San Diego, NOAA NCEI U.S. Climate Normals 1991–2020. Each hour estimated from the month's average low and high: low at 6 am, high at 3 pm, a sine curve between. Comfort bands: working assumptions.`, gx - 0.95, 6.55, W - M - gx + 0.95, { fontSize: 9.5, h: 0.3 });
   }
 
   {
@@ -293,13 +297,12 @@ const CD = (n) => require('path').join(__dirname, 'img', 'commercial-deck', 'cd-
       const x = M + i * (cw + 0.25), last = i === 3;
       pic(s, img, x, 1.85, cw, 1.95);
       rule(s, x, 3.92, cw, last ? HEX.FLAME : HEX.INK, last ? 1.5 : 0.75);
-      num(s, i + 1, x, 4.02, { size: 15, h: 0.34, w: 0.45 });
-      H1(s, h, { x: x + 0.45, y: 3.99, w: cw - 0.45, h: 0.4, fontSize: 18 });
+      H1(s, h, { x, y: 3.99, w: cw, h: 0.4, fontSize: 17 });
       T(s, b, { x, y: 4.45, w: cw - 0.05, h: 0.6, fontSize: 12.5 });
       [['Heating effectiveness', heat], ['Aesthetic appeal', look]].forEach(([k, n], r) => {
-        const y = 5.12 + r * 0.5;
-        T(s, k.toUpperCase(), { x, y, w: 1.55, h: 0.2, fontSize: 7.5, bold: true, color: HEX.STEEL, charSpacing: 1.5, valign: 'middle' });
-        stars(n, x + 1.52, y);
+        const y = 5.08 + r * 0.55;
+        T(s, k.toUpperCase(), { x, y, w: cw, h: 0.2, fontSize: 8, bold: true, color: HEX.STEEL, charSpacing: 2, valign: 'middle' });
+        stars(n, x, y + 0.24);
       });
     });
     fbar(s, M, 6.2, 0.6);
@@ -309,7 +312,7 @@ const CD = (n) => require('path').join(__dirname, 'img', 'commercial-deck', 'cd-
 
   {
     const s = L.content('Heat And Fuel', 'Infrared Wavelengths', 'Not All Infrared Is The Same',
-      'Infrared heaters differ by the wavelength they emit. Long wave runs at low temperature with almost no glow, but takes about five minutes to warm up and is the least efficient. Medium wave shows a dull red glow and warms in about 30 seconds. Short wave runs hottest with a sharp red glow, is instant, and is the most efficient at turning power into radiant heat. Direct heat mixes short and medium wave for the highest efficiency; indirect heat mixes medium and long wave. Open flames lose much of their heat to the air by convection, so fire features feel warm close up and fade fast. Efficiency figures are the comparative values used in this course; individual heaters vary, and some manufacturer guides quote short wave as high as 90% radiant. How far the heat carries: over patio distances, a few metres, the air absorbs almost none of any of the three bands, and near infrared in particular passes through air well. What sets the reach is the inverse-square fall-off with distance, the temperature of the emitter and the shape of the reflector. Short wave is strong but concentrated: intense close to the heater and in a narrow beam, which is where its glare and its harshness up close come from. Long wave is gentle and fades quickly from the heater. Medium wave gives the most even warmth across a seating area at a useful distance. That medium wave leads on coverage, temperature rise and the distance its heat carries is one manufacturer\'s test finding (Bromic\'s); the data is still to be confirmed by its Product team, so present it as the balance of the three, not as a measured fact. The takeaway for the drawing: medium wave is the best balance outdoors, the widest comfortable coverage, warmth that carries, and little glare.');
+      'Infrared heaters differ by the wavelength they emit. Long wave runs at low temperature with almost no glow, but takes about five minutes to warm up and is the least efficient. Medium wave shows a dull red glow and warms in about 30 seconds. Short wave runs hottest with a sharp red glow, is instant, and is the most efficient at turning power into radiant heat. Direct heat mixes short and medium wave for the highest efficiency; indirect heat mixes medium and long wave. Open flames lose much of their heat to the air by convection, so fire features feel warm close up and fade fast. Efficiency figures are the comparative values used in this course; individual heaters vary, and some manufacturer guides quote short wave as high as 90% radiant. How far the heat carries: over patio distances, a few metres, the air absorbs almost none of any of the three bands, and near infrared in particular passes through air well. What sets the reach is the inverse-square fall-off with distance, the temperature of the emitter and the shape of the reflector. Short wave is strong but concentrated: intense close to the heater and in a narrow beam, which is where its glare and its harshness up close come from. Long wave is gentle and fades quickly from the heater. Medium wave gives the most even warmth across a seating area at a useful distance. That medium wave leads on coverage, temperature rise and the distance its heat carries is one manufacturer\'s test finding (Bromic\'s); the data is still to be confirmed by its Product team, so present it as the balance of the three, not as a measured fact. The two photographs: left, short-wave lamps on an umbrella pole on a restaurant terrace (from the Bromic commercial deck\'s short-wave page, not a Bromic product), with the harsh red glare diners complain about; right, a medium-wave heater on a pole over a terrace table at night (Bromic\'s photo library), a soft amber glow by comparison. The takeaway for the drawing: medium wave is the best balance outdoors, the widest comfortable coverage, warmth that carries, and little glare.');
     const TB = [['', 'Long Wave', 'Medium Wave', 'Short Wave'], ['Temperature', 'Low', 'Medium', 'High'], ['Visible light', 'Minimal', 'Dull red', 'Sharp red'],
       ['Warm-up time', '5 minutes', '30 seconds', 'Instant'], ['How far the heat carries', 'Short reach, gentle', 'Furthest useful reach, even warmth', 'Strong but narrow, harsh up close'], ['Efficiency', '40%', '60%', '80%']];
     const tx = M, ty = 2.25, colW = [1.85, 1.95, 1.95, 1.95];
@@ -320,7 +323,14 @@ const CD = (n) => require('path').join(__dirname, 'img', 'commercial-deck', 'cd-
     T(s, 'BEST BALANCE OUTDOORS', { x: mx, y: ty - 0.32, w: colW[2], h: 0.26, fontSize: 9, bold: true, color: HEX.FLAME, charSpacing: 2.5, align: 'center', valign: 'middle' });
     fbar(s, M, 5.55, 0.95);
     T(s, 'Medium wave: the widest comfortable coverage, warmth that carries, and little glare.', { x: M + 0.25, y: 5.55, w: 7.3, h: 0.95, fontSize: 19, fontFace: 'Bodoni MT', color: HEX.INK, valign: 'middle' });
-    bleed(s, 'w-bromic-eclipse-pendant-light', 8.95);
+    // what the two look like at night: a short-wave lamp's glare beside a medium-wave heater's soft glow
+    const pw = (W - M - 8.95 - 0.2) / 2;
+    [[CD('026-005'), 'Short wave: intense, glaring red.'], ['w-23-03-12-bromic-heating-hyatt-dehradun-85', 'Medium wave: a soft, even glow.']].forEach(([img, c], i) => {
+      const x = 8.95 + i * (pw + 0.2);
+      pic(s, img, x, 1.85, pw, 4.45);
+      rule(s, x, 6.4, pw, i ? HEX.FLAME : HEX.INK, i ? 1.5 : 0.75);
+      cap(s, c, x, 6.47, pw, { fontSize: 10.5, h: 0.42, color: HEX.INK });
+    });
   }
 
   const ex1 = L.exercise({ section: 'Heat And Fuel', n: 1, minutes: 4, title: 'Feel The Wavelength',
@@ -337,7 +347,8 @@ const CD = (n) => require('path').join(__dirname, 'img', 'commercial-deck', 'cd-
 
   L.quiz({ section: 'Heat And Fuel', n: 1, q: 'A Breeze Crosses The Terrace. Which Heat Still Reaches The Diners?',
     options: ['Warm air from a forced-air heater', 'Infrared from a radiant heater above the table', 'Warm air rising from a fire pit', 'A heated floor two tables away'],
-    answer: 1, why: 'Radiant heat travels as infrared and warms people and surfaces directly, so moving air does not carry it away. Forced air and the convective heat from a fire pit blow downwind; a heated floor only warms what touches it.' });
+    imgs: [CD('023-151'), 'd-eclipse-pendant-dining', CD('030-107-fire'), 'w-tungsten-electric-marylebone-hotel-london'],
+    answer: 1, why: 'Radiant heat travels as infrared and warms people and surfaces directly, so moving air does not carry it away. Forced air and the convective heat from a fire pit blow downwind; a heated floor only warms what touches it. The photographs show each option without giving the answer away: A, a forced-air heater (from the Bromic commercial deck, its maker\'s mark blurred); B, a radiant heater above a terrace table, at rest; C, a fire bowl; D, a tiled terrace floor, which looks the same heated or not (B and D from Bromic\'s photo library).' });
 
   {
     const s = L.content('Heat And Fuel', 'Fuel Sources', 'Three Fuels, Three Kinds Of Site',

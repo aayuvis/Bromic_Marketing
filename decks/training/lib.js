@@ -193,12 +193,20 @@ function exercise({ section, n, title, task, minutes, steps = [], img, imgMode =
   return s;
 }
 // quiz: the question, then 3-4 options under hairline rules with Didot letters; the answer goes in the notes
-function quiz({ section, n, q, options, answer, why }) {
+// quiz: optional `imgs`, one photograph over each option (the letter and text move down under it)
+function quiz({ section, n, q, options, answer, why, imgs }) {
   const s = slide('CONTENT', section);
   kt(s, `Check ${n}`, q);
   const cw = (W - 2 * M - (options.length - 1) * 0.35) / options.length;
   options.forEach((o, i) => {
     const x = M + i * (cw + 0.35);
+    if (imgs) {
+      pic(s, imgs[i], x, 1.95, cw, 2.35);
+      rule(s, x, 4.45, cw, HEX.INK, 0.75);
+      T(s, String.fromCharCode(65 + i), { x, y: 4.52, w: 1, h: 0.7, fontFace: 'Bodoni MT', fontSize: 38, color: HEX.FLAME });
+      T(s, o, { x, y: 5.3, w: cw - 0.1, h: 1.4, fontSize: 16, color: HEX.INK });
+      return;
+    }
     rule(s, x, 2.35, cw, HEX.INK, 0.75);
     T(s, String.fromCharCode(65 + i), { x, y: 2.5, w: 1, h: 0.9, fontFace: 'Bodoni MT', fontSize: 48, color: HEX.FLAME });
     T(s, o, { x, y: 3.55, w: cw - 0.1, h: 2.6, fontSize: 17, color: HEX.INK });
