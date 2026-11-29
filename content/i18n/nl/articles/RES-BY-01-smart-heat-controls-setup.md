@@ -54,7 +54,7 @@ sources:
     verified: true
 ---
 
-Ja. Bromic-verwarmers werken met Amazon Alexa en Google Assistant via compatibele Affinity Smart-Heat® Controls, die ze verbinden met de Bromic Smart-Heat app.[^s1] Is alles ingesteld, dan zet je de warmte aan met één woord, groepeer je verwarmers in zones en plan je ze rond je avonden. Wifi-, app- en spraakfuncties vragen om compatibele Affinity-regelaars, die apart worden verkocht; zonder die regelaars werken je verwarmers.[^s1]
+Ja. Bromic-verwarmers werken met Amazon Alexa en Google Assistant via compatibele Affinity Smart-Heat® Controls, die ze verbinden met de Bromic Smart-Heat app.[^s1] Is alles ingesteld, dan zet je de warmte aan met één woord, groepeer je verwarmers in zones en plan je ze rond je avonden. Wifi-, app- en spraakfuncties vragen om compatibele Affinity-regelaars, die apart worden verkocht.[^s1]
 
 ## Alles wat je nodig hebt voor app- en spraakbediening
 

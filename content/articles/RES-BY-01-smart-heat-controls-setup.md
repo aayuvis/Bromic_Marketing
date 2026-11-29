@@ -51,7 +51,7 @@ sources:
     verified: true
 ---
 
-Yes. Bromic heaters work with Amazon Alexa and Google Assistant through compatible Affinity Smart-Heat® Controls, which connect them to the Bromic Smart-Heat app.[^s1] Once everything is set up, you can bring the warmth on with a word, group heaters into zones and schedule them around your evenings. Wi-Fi, app and voice features need compatible Affinity controls, sold separately, and without them your heaters run from a manual wall switch.[^s1]
+Yes. Bromic heaters work with Amazon Alexa and Google Assistant through compatible Affinity Smart-Heat® Controls, which connect them to the Bromic Smart-Heat app.[^s1] Once everything is set up, you can bring the warmth on with a word, group heaters into zones and schedule them around your evenings. Wi-Fi, app and voice features need compatible Affinity controls, sold separately.[^s1]
 
 ## Everything You Need For App And Voice Control
 
