@@ -122,161 +122,267 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 /* Inside an embedded preview (?framed=1) print and downloads are blocked: hide those controls. */
 .framed .no-frame { display: none !important; }
 /* @inline:end ../_shared/brand.css */
-</style>
 <style>
-/* ---- A03 visual layout ------------------------------------------------------------------------ */
-:root { --ink2: #2E2A2B; --ink3: #3A3536; --paper2: #ECE7DF; --glow: 239, 65, 35; }
-.page { max-width: 1200px; }
-.masthead { display: grid; gap: 4px; }
-.masthead h1 { font-size: clamp(1.9rem, 4.4vw, 3rem); letter-spacing: -.01em; max-width: 18ch; }
+/* ---- A03 · the heat planner: an editorial page, the plan as the hero ------------------------------------------------ */
+:root { --hair: #E4E1DC; --soft: #F6F4F1; --ink2: #4A4547; --night: #17151A; --night2: #23202A; --glow: 239, 65, 35; }
+body { background: var(--white); }
+.page { max-width: 1320px; padding: 40px 32px 56px; }
+h1, h2 { text-transform: capitalize; }
 
-.layout { display: grid; gap: 28px; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); align-items: start; }
-.steps { display: grid; gap: 18px; }
-.step { background: var(--white); border: 1px solid var(--mist); padding: 22px 22px 24px; }
-.step-h { display: flex; align-items: baseline; gap: 12px; margin: 0 0 14px; }
-.step-h .n { font: 600 .72rem/1 var(--sans); letter-spacing: .14em; color: var(--steel-ink); border: 1px solid var(--mist); padding: 6px 7px; min-width: 30px; text-align: center; }
-.step-h h2 { margin: 0; font-size: 1.25rem; }
-.step-h .aside { margin-left: auto; font-size: .82rem; color: var(--steel-ink); }
+/* masthead */
+.masthead { display: grid; gap: 0; border-bottom: 1px solid var(--hair); padding-bottom: 28px; margin-bottom: 0; }
+.masthead .eyebrow { border: 0; padding: 0; color: var(--flame); letter-spacing: .2em; font-size: .7rem; }
+.masthead h1 { font-size: clamp(2.1rem, 3.6vw, 3rem); line-height: 1.04; letter-spacing: -.01em; margin: .25em 0 .35em; max-width: 20ch; }
+.masthead .lede { font-weight: 300; font-size: 1.08rem; line-height: 1.6; color: var(--ink2); max-width: 54ch; margin: 0; }
 
-/* tiles: a radio inside a label, styled as a card */
-.tiles { display: grid; gap: 10px; }
-.tile { position: relative; display: flex; flex-direction: column; align-items: center; gap: 8px; cursor: pointer;
-  border: 1px solid var(--mist); background: var(--white); padding: 14px 8px 12px; text-align: center; transition: border-color .15s, box-shadow .15s, transform .15s; }
-.tile:hover { border-color: var(--steel); }
+/* layout: inputs on the left, the plan on the right (sticky); on a phone the plan comes first */
+.layout { display: grid; gap: 0 64px; grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr); grid-template-areas: "inputs stage"; align-items: start; }
+.inputs { grid-area: inputs; }
+.stage { grid-area: stage; position: sticky; top: 0; padding: 28px 0 24px; display: grid; gap: 18px; }
+
+/* steps: Didot flame numerals, hairline rules, no boxes */
+.step { border-top: 1px solid var(--hair); padding: 30px 0 34px; }
+.step:first-child { border-top: 0; }
+.step-h { display: grid; grid-template-columns: 54px minmax(0, 1fr) auto; align-items: baseline; margin: 0 0 20px; }
+.step-h .n { font: 400 1.9rem/1 var(--serif); color: var(--flame); }
+.step-h h2 { margin: 0; font-size: 1.5rem; line-height: 1.15; }
+.step-h .aside { font: 400 1.05rem/1 var(--serif); color: var(--ink); white-space: nowrap; }
+.step-body { padding-left: 54px; }
+.k, legend.k, label.k { font: 500 .68rem/1.3 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--steel-ink); }
+
+/* tiles: line drawings with a flame rule under the one chosen */
+.tiles { display: grid; gap: 4px; }
+.tile { position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px; cursor: pointer; text-align: center;
+  padding: 12px 4px 14px; border-bottom: 1px solid var(--hair); transition: border-color .2s, background-color .2s; }
+.tile:hover { background: var(--soft); }
 .tile input { position: absolute; opacity: 0; pointer-events: none; }
-.tile:has(input:checked) { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
-.tile:has(input:checked)::before { content: ''; position: absolute; left: -1px; right: -1px; top: -1px; height: 4px; background: var(--flame); }
-.tile:has(input:focus-visible) { outline: 3px solid var(--flame); outline-offset: 2px; }
-.tile .t { font-size: .84rem; font-weight: 600; line-height: 1.2; }
-.tile .s { font-size: .76rem; color: var(--steel-ink); line-height: 1.3; }
+.tile:has(input:checked) { border-bottom: 2px solid var(--flame); padding-bottom: 13px; }
+.tile:has(input:focus-visible) { outline: 2px solid var(--flame); outline-offset: 2px; }
+.tile .t { font: 400 .95rem/1.2 var(--serif); color: var(--ink); }
+.tile .s { font-size: .74rem; font-weight: 300; color: var(--steel-ink); line-height: 1.3; }
 .shapes { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-.shapes svg { width: 100%; max-width: 72px; height: 52px; }
-.shapes .fill { fill: var(--paper2); stroke: var(--steel); stroke-width: 1.5; }
-.shapes .tile:has(input:checked) .fill { fill: rgba(var(--glow), .14); stroke: var(--ink); }
+.shapes svg { width: 100%; max-width: 74px; height: 50px; overflow: visible; }
+.ln { fill: none; stroke: var(--ink); stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: miter; }
+.lt { fill: none; stroke: #B9B4AE; stroke-width: .8; vector-effect: non-scaling-stroke; }
+.tile .hf { fill: none; stroke: var(--steel); stroke-width: 1; }
+.tile:has(input:checked) .ln.sh { stroke: var(--flame); stroke-width: 1.4; fill: rgba(239, 65, 35, .06); }
+.tile:has(input:checked) .hf { fill: var(--flame); stroke: var(--flame); }
 .enclosures { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.enclosures svg { width: 64px; height: 44px; }
-.enclosures .tile .ln { stroke: var(--ink); stroke-width: 1.6; fill: none; stroke-linecap: square; }
-.enclosures .tile .gd { stroke: var(--steel); stroke-width: 1.2; }
-.enclosures .tile .hf { fill: var(--flame); }
+.enclosures svg { width: 72px; height: 48px; overflow: visible; }
 
+/* chips: hairline, the chosen one in ink with a flame underline */
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.mount-field { display: flex; flex-direction: column; gap: 8px; margin: 0 0 18px; }
-.mount-field .k { font: 600 11px/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--steel-ink); }
-.chip { position: relative; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; border: 1px solid var(--mist);
-  background: var(--white); padding: 9px 14px; min-height: 44px; font-size: .9rem; }
+.chip { position: relative; display: inline-flex; align-items: center; gap: 9px; cursor: pointer; border: 1px solid var(--hair);
+  background: var(--white); padding: 9px 15px; min-height: 42px; font-size: .88rem; font-weight: 400; color: var(--ink2); transition: border-color .2s, color .2s; }
+.chip:hover { border-color: #B9B4AE; color: var(--ink); }
 .chip input { position: absolute; opacity: 0; pointer-events: none; }
-.chip:has(input:checked) { border-color: var(--ink); background: var(--ink); color: var(--white); }
-.chip:has(input:focus-visible) { outline: 3px solid var(--flame); outline-offset: 2px; }
-.chip .dot { width: 10px; height: 10px; border-radius: 50%; border: 1px solid currentColor; }
-.chip[data-c="mild"] .dot { background: transparent; }
+.chip:has(input:checked) { border-color: var(--ink); color: var(--ink); box-shadow: inset 0 -2px 0 var(--flame); }
+.chip:has(input:focus-visible) { outline: 2px solid var(--flame); outline-offset: 2px; }
+.chip .dot { width: 9px; height: 9px; border-radius: 50%; border: 1px solid currentColor; }
 .chip[data-c="cool"] .dot { background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
 .chip[data-c="cold"] .dot { background: currentColor; }
-.sub-q { margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--mist); }
-.hint-line { font-size: .84rem; color: var(--steel-ink); margin: 10px 0 0; min-height: 1.3em; }
+.chip[data-c="recessed"] .dot, .chip[data-c="ceiling"] .dot, .chip[data-c="wall"] .dot { display: none; }
+.sub-q { margin-top: 22px; display: grid; gap: 10px; }
+.sub-q legend { margin-bottom: 10px; }
+.hint-line { font-size: .84rem; font-weight: 300; color: var(--steel-ink); margin: 12px 0 0; min-height: 1.3em; line-height: 1.5; }
+.sub-q .hint-line { margin: 0; }
+.hint-line:empty { display: none; }
+#gas-note { font-size: .8rem; }
 
-/* dimensions */
-.dims { display: grid; gap: 14px 18px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.dim { display: grid; gap: 6px; }
-.dim .row { display: flex; align-items: center; gap: 10px; }
-.dim .num { position: relative; flex: 0 0 96px; }
-.dim .num input { padding-right: 30px; font-size: 1.05rem; font-variant-numeric: tabular-nums; }
+/* number fields: a Didot figure on a hairline, then a fine slider with a flame thumb */
+.dims { display: grid; gap: 22px 36px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.dim { display: grid; gap: 8px; align-content: start; }
+.dim .row { display: flex; align-items: center; gap: 16px; }
+.dim .num { position: relative; flex: 0 0 92px; }
+.dim .num input { border: 0; border-bottom: 1px solid var(--ink); padding: 4px 26px 6px 0; min-height: 40px; background: transparent;
+  font: 400 1.6rem/1 var(--serif); color: var(--ink); font-variant-numeric: lining-nums tabular-nums; -moz-appearance: textfield; }
+.dim .num input::-webkit-outer-spin-button, .dim .num input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.dim .num input:focus-visible { outline: 0; border-bottom: 2px solid var(--flame); }
+.dim .num::after { content: attr(data-u); position: absolute; right: 2px; bottom: 10px; font-size: .78rem; font-weight: 300; color: var(--steel-ink); pointer-events: none; }
 .dim .num.nu::after { content: none; }
-.dim .num::after { content: attr(data-u); position: absolute; right: 10px; top: 50%; transform: translateY(-50%); font-size: .8rem; color: var(--steel-ink); pointer-events: none; }
-input[type=range] { flex: 1; min-width: 0; accent-color: var(--flame); height: 28px; }
-.dim .hint { font-size: .82rem; color: var(--steel-ink); line-height: 1.35; }
-.dim .err { color: var(--flame-ink); font-size: .8rem; }
-.dim.invalid input[type=number] { border-color: var(--flame); box-shadow: inset 0 0 0 1px var(--flame); }
+.dim .hint { font-size: .8rem; font-weight: 300; color: var(--steel-ink); line-height: 1.45; }
+.dim .err { color: var(--flame-ink); font-size: .8rem; border-left: 2px solid var(--flame); padding-left: 6px; }
+.dim .err:empty { display: none; }
+.dim.invalid .num input { border-bottom: 2px solid var(--flame); }
+input[type=range] { -webkit-appearance: none; appearance: none; flex: 1; min-width: 0; height: 28px; background: transparent; cursor: pointer; margin: 0; }
+input[type=range]::-webkit-slider-runnable-track { height: 1px; background: #C9C5BF; }
+input[type=range]::-moz-range-track { height: 1px; background: #C9C5BF; }
+input[type=range]::-moz-range-progress { height: 1px; background: var(--ink); }
+input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 15px; height: 15px; border-radius: 50%; background: var(--flame); border: 3px solid var(--white); box-shadow: 0 0 0 1px var(--flame); margin-top: -7px; transition: transform .15s; }
+input[type=range]::-moz-range-thumb { width: 11px; height: 11px; border-radius: 50%; background: var(--flame); border: 3px solid var(--white); box-shadow: 0 0 0 1px var(--flame); }
+input[type=range]:hover::-webkit-slider-thumb { transform: scale(1.15); }
+input[type=range]:focus-visible { outline: 2px solid var(--flame); outline-offset: 4px; }
 
-/* heater cards */
-.families { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.fam { padding: 0 0 12px; align-items: stretch; text-align: left; gap: 0; }
-.fam .pic { aspect-ratio: 4 / 3; background: #fff; display: flex; align-items: center; justify-content: center; overflow: hidden; border-bottom: 1px solid var(--mist); }
-.fam .pic > img { max-width: 88%; max-height: 88%; object-fit: contain; transition: transform .25s; }
+/* heater cards: product on white, Didot name, live count */
+.families { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 14px; }
+.fam { padding: 0 0 12px; align-items: stretch; text-align: left; gap: 0; border-bottom: 1px solid var(--hair); }
+.fam:hover { background: transparent; }
+.fam .pic { aspect-ratio: 4 / 3; background: #fff; display: flex; align-items: center; justify-content: center; overflow: hidden; outline: 1px solid var(--hair); outline-offset: -1px; transition: outline-color .2s; }
+.fam:hover .pic { outline-color: #C9C5BF; }
+.fam:has(input:checked) .pic { outline: 1px solid var(--ink); }
+.fam .pic > img { max-width: 84%; max-height: 84%; object-fit: contain; transition: transform .4s ease; }
 .fam:hover .pic > img { transform: scale(1.04); }
 .fam .mosaic { display: grid; grid-template-rows: 1fr 1fr; grid-template-columns: 1fr 1fr; width: 100%; height: 100%; }
-.fam .mosaic img { width: 100%; height: 100%; min-height: 0; object-fit: contain; padding: 6px; }
-.fam .t { padding: 10px 10px 0; font-family: var(--serif); font-weight: normal; font-size: .98rem; }
-.fam .s { padding: 3px 10px 0; }
-.fam .count { margin: 8px 10px 0; font: 600 .7rem/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--steel-ink); }
-.fam .count b { font-size: .95rem; color: var(--ink); letter-spacing: 0; }
-.fam:has(input:checked) .count b { color: var(--ink); border-bottom: 2px solid var(--flame); }
-.prefs { margin-top: 14px; display: grid; gap: 10px; }
+.fam .mosaic img { width: 100%; height: 100%; min-height: 0; object-fit: contain; padding: 8px; }
+.fam .t { padding: 12px 0 0; font-size: 1rem; }
+.fam .s { padding: 4px 0 0; }
+.fam .count { margin: 10px 0 0; font: 500 .64rem/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--steel-ink); }
+.fam .count b { font: 400 1.15rem/1 var(--serif); letter-spacing: 0; color: var(--ink); margin-right: 2px; }
+.fam:has(input:checked) .count b { color: var(--flame); }
+.prefs { margin-top: 24px; display: grid; gap: 18px; grid-template-columns: repeat(2, max-content); }
+.mount-field { display: grid; gap: 10px; margin: 0 0 26px; }
+.mount-field .hint { font-size: .84rem; font-weight: 300; color: var(--steel-ink); }
 
-/* the plan card */
-.stage { position: sticky; top: 16px; background: var(--ink); color: var(--paper); padding: 22px; display: grid; gap: 18px; }
-.stage .label, .stage .k { color: #B9B4AE; }
-.stage-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
-.stage-top .area { font-family: var(--serif); font-size: 1.05rem; }
-.plan { position: relative; background: radial-gradient(120% 90% at 50% 40%, #2C2829 0%, #1B1819 100%); border: 1px solid #3A3536; }
-.plan svg { display: block; width: 100%; height: auto; max-height: 440px; }
-.legend { font-size: .76rem; color: #B9B4AE; margin-top: -8px; }
-.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: radial-gradient(circle, rgba(var(--glow), .9), rgba(var(--glow), 0) 70%); vertical-align: -2px; margin-right: 5px; }
-@keyframes breathe { 0%, 100% { opacity: .92; } 50% { opacity: .72; } }
-.glow { animation: breathe 5s ease-in-out infinite; }
-@media (prefers-reduced-motion: reduce) { .glow { animation: none; } .fam .pic img { transition: none; } }
+/* ---- the stage: view bar, the plan or 3D, the result ---- */
+.vbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.vbar .ttl { display: flex; align-items: baseline; gap: 14px; }
+.vbar .ttl .label { color: var(--flame); letter-spacing: .2em; font-size: .66rem; font-weight: 500; }
+.vbar .ttl .area { font: 400 1.15rem/1 var(--serif); }
+.vtools { display: flex; gap: 10px; align-items: center; }
+.seg { display: inline-flex; border: 1px solid var(--hair); }
+.seg button { font: 500 .66rem/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--steel-ink); background: transparent;
+  border: 0; padding: 0 14px; min-height: 36px; min-width: 44px; cursor: pointer; transition: color .2s, background-color .2s; }
+.seg button + button { border-left: 1px solid var(--hair); }
+.seg button:hover { color: var(--ink); }
+.seg button[aria-pressed="true"] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--flame); }
+.seg button:focus-visible { outline: 2px solid var(--flame); outline-offset: -2px; }
+.icon-btn { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border: 1px solid var(--hair); background: var(--white); color: var(--ink); cursor: pointer; }
+.icon-btn:hover { border-color: var(--ink); }
+.icon-btn svg { width: 16px; height: 16px; }
 
-#teaser { display: grid; gap: 18px; }
-#teaser > p { margin: 0; }
-.result { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 18px; align-items: center; }
-.big { font-family: var(--serif); font-size: clamp(3.4rem, 7vw, 4.8rem); line-height: .9; color: var(--white); }
-.big small { display: block; font-family: var(--sans); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: #B9B4AE; margin-top: 8px; }
-.pick { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 14px; align-items: center; }
-.pick .ph { background: #fff; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-.pick .ph img { max-width: 90%; max-height: 90%; object-fit: contain; }
-.pick .nm { font-family: var(--serif); font-size: 1.12rem; line-height: 1.25; color: var(--white); }
-.pick .meta { font-size: .82rem; color: #B9B4AE; margin-top: 4px; }
+.view { position: relative; background: var(--soft); overflow: hidden; transition: background-color .5s ease; }
+.view .plan svg { display: block; width: 100%; height: auto; max-height: min(560px, calc(100vh - 380px)); min-height: 240px; }
+.view .v3d { position: relative; height: min(560px, max(300px, calc(100vh - 380px))); }
+.view .v3d canvas { display: block; width: 100% !important; height: 100% !important; outline: 0; touch-action: none; cursor: grab; }
+.view .v3d canvas:active { cursor: grabbing; }
+.view .v3d:focus-within { box-shadow: inset 0 0 0 2px var(--flame); }
+.v3d .msg { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; padding: 24px; gap: 8px; font-size: .9rem; font-weight: 300; color: var(--steel-ink); }
+.v3d .msg b { font: 400 1.25rem/1.2 var(--serif); color: var(--ink); }
+.v3d .hint3d { position: absolute; left: 14px; bottom: 12px; font-size: .7rem; letter-spacing: .06em; color: var(--steel-ink); pointer-events: none; transition: opacity .6s; }
+.legend { font-size: .76rem; font-weight: 300; color: var(--steel-ink); margin: -6px 0 0; display: flex; align-items: center; gap: 8px; }
+.legend i { flex: 0 0 auto; width: 14px; height: 14px; border-radius: 50%; background: radial-gradient(circle, rgba(var(--glow), .55), rgba(var(--glow), 0) 70%); }
+.legend:empty { display: none; }
 
-.kit { border-top: 1px solid #3A3536; padding-top: 16px; }
-.kit-h { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; margin-bottom: 10px; }
-.kit-h .label { color: var(--paper); border-left: 3px solid var(--flame); padding-left: 8px; }
-.kit-items { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
-.kit-item { background: #2C2829; border: 1px solid #3A3536; padding: 10px; display: grid; gap: 8px; align-content: start; }
-.kit-item .ph { background: #fff; height: 96px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-.kit-item .ph img { max-width: 86%; max-height: 86%; width: auto; height: auto; object-fit: contain; }
-.kit-item .ph.icon { background: #383334; }
-.kit-item .ph.icon svg { width: 46px; height: 56px; }
-.kit-item .q { font-family: var(--serif); font-size: 1.3rem; color: var(--white); line-height: 1; }
-.kit-item .d { font-size: .78rem; color: #CFCAC4; line-height: 1.3; }
-.kit .note, .stage .note { color: #B9B4AE; }
-.stage .warn { background: #2C2829; color: var(--paper); border-left-color: var(--flame); font-size: .88rem; }
-.alts { display: flex; flex-wrap: wrap; gap: 8px; }
-.alts button { font: inherit; font-size: .82rem; color: var(--paper); background: transparent; border: 1px solid #4A4446; padding: 8px 12px; min-height: 40px; cursor: pointer; }
-.alts button:hover { border-color: var(--paper); }
-.alts button b { color: var(--white); }
-.empty { padding: 30px 6px; text-align: center; color: #CFCAC4; }
-.empty .big { font-size: 2.2rem; margin-bottom: 10px; }
+/* evening: the stage goes to night, the warmth carries the picture */
+.stage.evening .view { background: var(--night); }
+.stage.evening .v3d .hint3d { color: #A7A1A5; }
+.stage.evening .v3d .msg b { color: #F4F1EC; }
 
-.below { margin-top: 28px; }
-.report-plan { background: var(--ink); margin: 0 0 16px; }
-.report-plan svg { display: block; width: 100%; height: auto; max-height: 380px; }
+/* plan motion: glows ease in when the plan changes */
+.plan .glows circle { transform-box: fill-box; transform-origin: center; }
+.plan .fresh .glows circle { animation: warm .7s cubic-bezier(.2, .7, .2, 1) both; }
+@keyframes warm { from { opacity: 0; transform: scale(.82); } to { opacity: 1; transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .plan .fresh .glows circle { animation: none; } .fam .pic img, .view, .tile, .chip { transition: none; } }
 
-/* phone: a peek bar keeps the count in view while the plan card is off screen */
-.peek { position: fixed; left: 0; right: 0; bottom: 0; z-index: 5; background: var(--ink); color: var(--paper); display: none;
-  align-items: center; gap: 12px; padding: 10px 16px; border-top: 3px solid var(--flame); }
-.peek b { font-family: var(--serif); font-weight: normal; font-size: 1.5rem; color: var(--white); }
-.peek span { font-size: .82rem; flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.peek a { color: var(--paper); font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; white-space: nowrap; }
+/* the result under the plan */
+#teaser { display: grid; gap: 14px; }
+#teaser .warn { background: var(--soft); border-left: 2px solid var(--flame); font-size: .84rem; font-weight: 300; margin: 0; }
+.result { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 26px; align-items: center; padding-top: 4px; }
+.big { font: 400 clamp(4rem, 7vw, 5.6rem)/.82 var(--serif); color: var(--ink); font-variant-numeric: lining-nums; }
+.big small { display: block; font: 500 .64rem/1 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--steel-ink); margin-top: 12px; }
+.pick { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 18px; align-items: center; border-left: 1px solid var(--hair); padding-left: 24px; }
+.pick .ph { aspect-ratio: 1; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #fff; }
+.pick .ph img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.pick .nm { font: 400 1.22rem/1.25 var(--serif); color: var(--ink); }
+.pick .meta { font-size: .8rem; font-weight: 300; color: var(--steel-ink); margin-top: 6px; line-height: 1.5; }
+.ctl-line { margin: 0; padding-top: 12px; border-top: 1px solid var(--hair); font-size: .82rem; font-weight: 300; color: var(--ink2); line-height: 1.55; }
+.ctl-line .k { margin-right: 8px; color: var(--ink); }
+.ctl-line a { white-space: nowrap; }
+.empty { padding: 26px 0 8px; color: var(--steel-ink); font-weight: 300; }
+.empty .big { font-size: 2rem; line-height: 1.15; margin-bottom: 10px; }
 
+/* ---- the specification, white-paper style ---- */
+.spec { border-top: 1px solid var(--ink); margin-top: 24px; padding: 34px 0 10px; }
+.spec-h { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; flex-wrap: wrap; margin-bottom: 26px; }
+.spec-h h2 { margin: 0; font-size: clamp(1.6rem, 2.6vw, 2.2rem); }
+.spec-h .label { color: var(--flame); letter-spacing: .2em; font-size: .66rem; font-weight: 500; }
+.spec-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 0 56px; }
+.spec-hero { display: grid; gap: 18px; align-content: start; }
+.spec-hero .ph { aspect-ratio: 16 / 9; background: #fff; display: flex; align-items: center; justify-content: center; outline: 1px solid var(--hair); outline-offset: -1px; }
+.spec-hero .ph img { max-width: 80%; max-height: 80%; object-fit: contain; }
+.spec-hero .nm { font: 400 1.4rem/1.25 var(--serif); margin: 0; }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; margin: 0; }
+.facts div { border-top: 1px solid var(--hair); padding: 10px 0 12px; }
+.facts dt { font: 500 .62rem/1.3 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--steel-ink); }
+.facts dd { margin: 4px 0 0; font: 400 1.12rem/1.3 var(--serif); }
+.kit-h { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; margin-bottom: 4px; }
+.kit-h .label { color: var(--ink); }
+.kit-items { display: grid; gap: 0; }
+.kit-item { display: grid; grid-template-columns: 72px 64px minmax(0, 1fr); align-items: center; gap: 18px; padding: 14px 0; border-top: 1px solid var(--hair); }
+.kit-item:last-child { border-bottom: 1px solid var(--hair); }
+.kit-item .ph { width: 72px; height: 72px; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #fff; }
+.kit-item .ph img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.kit-item .ph.icon svg { width: 34px; height: 42px; }
+.kit-item .q { font: 400 2rem/1 var(--serif); color: var(--ink); white-space: nowrap; }
+.kit-item .d { font-size: .9rem; font-weight: 300; line-height: 1.4; color: var(--ink); }
+.kit .note { margin: 14px 0 0; font-weight: 300; }
+.alts-wrap { margin-top: 26px; }
+.alts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.alts button { font: inherit; font-size: .84rem; font-weight: 300; color: var(--ink2); background: transparent; border: 1px solid var(--hair); padding: 9px 14px; min-height: 42px; cursor: pointer; }
+.alts button:hover { border-color: var(--ink); color: var(--ink); }
+.alts button b { font: 400 1.05rem/1 var(--serif); color: var(--ink); margin-right: 2px; }
+.spec > .note { margin-top: 22px; font-weight: 300; }
+
+.below { margin-top: 40px; }
+.gate.card { border: 0; border-top: 1px solid var(--ink); padding: 34px 0 10px; }
+.gate h2 { font-size: clamp(1.6rem, 2.6vw, 2.2rem); }
+#report.card { border: 0; border-top: 1px solid var(--ink); padding: 34px 0 10px; }
+.report-plan { margin: 0 0 18px; background: var(--soft); }
+.report-plan svg { display: block; width: 100%; height: auto; max-height: 420px; }
+.foot { border-top: 1px solid var(--hair); font-weight: 300; }
+
+/* phone: a peek bar keeps the count in view while the plan is off screen */
+.peek { position: fixed; left: 0; right: 0; bottom: 0; z-index: 5; background: var(--white); color: var(--ink); display: none;
+  align-items: center; gap: 14px; padding: 10px 16px; border-top: 1px solid var(--hair); box-shadow: 0 -8px 24px rgba(35, 31, 32, .06); }
+.peek b { font: 400 1.7rem/1 var(--serif); color: var(--ink); }
+.peek span { font-size: .82rem; font-weight: 300; flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.peek a { color: var(--ink); font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 500; white-space: nowrap; text-decoration: none; box-shadow: inset 0 -2px 0 var(--flame); padding-bottom: 3px; }
+
+@media (max-width: 1120px) {
+  .layout { gap: 0 40px; }
+  .spec-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .spec-hero { grid-template-columns: minmax(0, 220px) minmax(0, 1fr); align-items: start; }
+}
 @media (max-width: 960px) {
-  .layout { grid-template-columns: minmax(0, 1fr); }
-  .stage { position: static; }
+  .page { padding: 28px 20px 48px; }
+  .layout { grid-template-columns: minmax(0, 1fr); grid-template-areas: "stage" "inputs"; }
+  .stage { position: static; padding-top: 22px; }
+  .view .plan svg { max-height: 62vh; }
+  .view .v3d { height: min(62vh, 520px); }
   .peek.on { display: flex; }
   body { padding-bottom: 64px; }
 }
 @media (max-width: 560px) {
-  .step { padding: 16px 14px 18px; }
-  .shapes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .page { padding: 22px 16px 40px; }
+  .masthead { padding-bottom: 20px; }
+  .masthead h1 { font-size: 2.15rem; }
+  .masthead .lede { font-size: .98rem; }
+  .stage { margin: 0 -16px; padding: 18px 0 20px; gap: 14px; }
+  .stage > .vbar, .stage > .legend, .stage > #teaser { padding: 0 16px; }
+  .vbar { gap: 10px; }
+  .seg button { padding: 0 11px; }
+  .step { padding: 24px 0 28px; }
+  .step-h { grid-template-columns: 42px minmax(0, 1fr) auto; margin-bottom: 16px; }
+  .step-h .n { font-size: 1.5rem; }
+  .step-h h2 { font-size: 1.25rem; }
+  .step-body { padding-left: 0; }
+  .shapes { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .shapes .s { display: none; }
+  .tile .t { font-size: .8rem; }
   .families { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .dims { grid-template-columns: minmax(0, 1fr); }
-  .stage { padding: 16px; margin: 0 -14px; }
-  .kit-items { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
-  .kit-item { padding: 6px; }
-  .kit-item .d { font-size: .7rem; }
-  .result { grid-template-columns: minmax(0, 1fr); gap: 12px; }
-  .pick { grid-template-columns: 64px minmax(0, 1fr); }
+  .prefs { grid-template-columns: minmax(0, 1fr); }
+  .result { gap: 0 18px; }
+  .pick { grid-template-columns: 64px minmax(0, 1fr); gap: 12px; padding-left: 16px; }
+  .pick .nm { font-size: 1.02rem; }
+  .spec-hero { grid-template-columns: minmax(0, 1fr); }
+  .facts { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .kit-item { grid-template-columns: 56px 48px minmax(0, 1fr); gap: 12px; }
+  .kit-item .ph { width: 56px; height: 56px; }
+  .kit-item .q { font-size: 1.6rem; }
 }
 @media print {
-  .layout, .peek { display: none !important; }
+  .layout, .peek, .spec { display: none !important; }
   .report-plan { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
 </style>
@@ -287,91 +393,113 @@ input[type=range] { flex: 1; min-width: 0; accent-color: var(--flame); height: 2
   <header class="masthead">
     <span class="eyebrow">Sizing calculator</span>
     <h1>How many heaters does your space need?</h1>
-    <p class="lede">Every great outdoor space begins with the right warmth in the right place. Choose the shape of your space, its size and the heater you love, and we will show you how many you need, where they belong and the Affinity Smart-Heat® Controls that bring them to life.</p>
+    <p class="lede">Shape your outdoor space below and we will show you how many heaters it needs, where they belong and the Affinity Smart-Heat® Controls that bring them to life.</p>
   </header>
 
   <div class="layout">
-    <form id="inputs" class="steps inputs" novalidate aria-label="Your space">
+    <aside class="stage" id="stage" aria-label="Your heating plan">
+      <div class="vbar">
+        <div class="ttl"><span class="label">Your heating plan</span><span class="area" id="stage-area"></span></div>
+        <div class="vtools">
+          <div class="seg" role="group" aria-label="View">
+            <button type="button" data-view="plan" aria-pressed="true">Plan</button><button type="button" data-view="3d" aria-pressed="false">3D</button>
+          </div>
+          <div class="seg" role="group" aria-label="Light">
+            <button type="button" data-light="day" aria-pressed="true">Day</button><button type="button" data-light="evening" aria-pressed="false">Evening</button>
+          </div>
+          <button type="button" class="icon-btn" id="reset3d" hidden aria-label="Reset the 3D view" title="Reset the 3D view"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3.2 6.2A5 5 0 1 1 3 9.5"/><path d="M2.6 2.8v3.6h3.6"/></svg></button>
+        </div>
+      </div>
+      <div class="view" id="view">
+        <div class="plan" id="plan"></div>
+        <div class="v3d" id="v3d" hidden></div>
+      </div>
+      <p class="legend" id="legend"></p>
+      <div id="teaser" aria-live="polite" aria-atomic="true"></div>
+    </aside>
+
+    <form id="inputs" class="inputs" novalidate aria-label="Your space">
 
       <section class="step" aria-labelledby="s1">
         <div class="step-h"><span class="n">01</span><h2 id="s1">The shape of the space</h2></div>
-        <div class="tiles shapes" id="shape-tiles" role="radiogroup" aria-labelledby="s1"></div>
+        <div class="step-body"><div class="tiles shapes" id="shape-tiles" role="radiogroup" aria-labelledby="s1"></div></div>
       </section>
 
       <section class="step" aria-labelledby="s2">
         <div class="step-h"><span class="n">02</span><h2 id="s2">Its size</h2><span class="aside" id="area-aside"></span></div>
-        <div class="dims" id="dims"></div>
+        <div class="step-body"><div class="dims" id="dims"></div></div>
       </section>
 
       <section class="step" aria-labelledby="s3">
         <div class="step-h"><span class="n">03</span><h2 id="s3">Cover and climate</h2></div>
-        <div class="tiles enclosures" id="enclosure-tiles" role="radiogroup" aria-label="Overhead cover"></div>
-        <p class="hint-line" id="enclosure-hint"></p>
-        <fieldset class="sub-q" id="walls-field">
-          <legend class="k">For gas: how many walls are around it?</legend>
-          <div class="chips" id="walls-chips"></div>
-          <p class="hint-line" id="walls-hint"></p>
-          <p class="hint-line" id="gas-note"></p>
-        </fieldset>
-        <p class="hint-line" id="electric-note" hidden></p>
-        <fieldset class="sub-q">
-          <legend class="k">How cold are the evenings you heat?</legend>
-          <div class="chips" id="climate-chips"></div>
-          <p class="hint-line" id="climate-hint"></p>
-        </fieldset>
+        <div class="step-body">
+          <div class="tiles enclosures" id="enclosure-tiles" role="radiogroup" aria-label="Overhead cover"></div>
+          <p class="hint-line" id="enclosure-hint"></p>
+          <fieldset class="sub-q" id="walls-field">
+            <legend class="k">For gas: how many walls are around it?</legend>
+            <div class="chips" id="walls-chips"></div>
+            <p class="hint-line" id="walls-hint"></p>
+            <p class="hint-line" id="gas-note"></p>
+          </fieldset>
+          <p class="hint-line" id="electric-note" hidden></p>
+          <fieldset class="sub-q">
+            <legend class="k">How cold are the evenings you heat?</legend>
+            <div class="chips" id="climate-chips"></div>
+            <p class="hint-line" id="climate-hint"></p>
+          </fieldset>
+        </div>
       </section>
 
       <section class="step" aria-labelledby="s4">
-        <div class="step-h"><span class="n">04</span><h2 id="s4">The heater</h2><span class="aside">Tap a heater to size it</span></div>
-        <div class="tiles families" id="family-tiles" role="radiogroup" aria-labelledby="s4"></div>
-        <div class="prefs" id="prefs">
-          <fieldset><legend class="k">Fuel</legend>
-            <div class="chips">
-              <label class="chip"><input type="radio" name="fuel" value="any" checked> Either</label>
-              <label class="chip"><input type="radio" name="fuel" value="electric"> Electric</label>
-              <label class="chip"><input type="radio" name="fuel" value="gas"> Gas</label>
-            </div></fieldset>
-          <fieldset><legend class="k">Style</legend>
-            <div class="chips">
-              <label class="chip"><input type="radio" name="style" value="any" checked> Either</label>
-              <label class="chip"><input type="radio" name="style" value="built-in"> Built-in</label>
-              <label class="chip"><input type="radio" name="style" value="freestanding"> Freestanding</label>
-            </div></fieldset>
+        <div class="step-h"><span class="n">04</span><h2 id="s4">The heater</h2></div>
+        <div class="step-body">
+          <div class="tiles families" id="family-tiles" role="radiogroup" aria-labelledby="s4"></div>
+          <div class="prefs" id="prefs">
+            <fieldset><legend class="k">Fuel</legend>
+              <div class="chips">
+                <label class="chip"><input type="radio" name="fuel" value="any" checked> Either</label>
+                <label class="chip"><input type="radio" name="fuel" value="electric"> Electric</label>
+                <label class="chip"><input type="radio" name="fuel" value="gas"> Gas</label>
+              </div></fieldset>
+            <fieldset><legend class="k">Style</legend>
+              <div class="chips">
+                <label class="chip"><input type="radio" name="style" value="any" checked> Either</label>
+                <label class="chip"><input type="radio" name="style" value="built-in"> Built-in</label>
+                <label class="chip"><input type="radio" name="style" value="freestanding"> Freestanding</label>
+              </div></fieldset>
+          </div>
         </div>
       </section>
 
       <section class="step" aria-labelledby="s5">
         <div class="step-h"><span class="n">05</span><h2 id="s5">Mounting, height and zones</h2></div>
-        <div class="mount-field" id="mount-field">
-          <span class="k">How the heaters are mounted</span>
-          <div class="chips" id="mount-chips"></div>
-          <span class="hint" id="mount-hint"></span>
-        </div>
-        <div class="dims">
-          <div class="dim" data-field="mount_height_ft" id="height-field">
-            <label class="k" for="mount_height_ft">Mount height</label>
-            <div class="row"><span class="num"><input id="mount_height_ft" name="mount_height_ft" type="number" inputmode="decimal" min="5" max="30" step="0.5" aria-describedby="mount_height_ft-err"></span>
-              <input type="range" min="5" max="20" step="0.5" data-for="mount_height_ft" aria-label="Mount height slider"></div>
-            <span class="hint">Where built-in heaters would go, on the wall or ceiling.</span>
-            <span class="err" id="mount_height_ft-err"></span>
+        <div class="step-body">
+          <div class="mount-field" id="mount-field">
+            <span class="k">How the heaters are mounted</span>
+            <div class="chips" id="mount-chips"></div>
+            <span class="hint" id="mount-hint"></span>
           </div>
-          <div class="dim" data-field="zones">
-            <label class="k" for="zones">Zones</label>
-            <div class="row"><span class="num nu"><input id="zones" name="zones" type="number" inputmode="numeric" min="1" max="20" step="1"></span>
-              <input type="range" min="1" max="8" step="1" data-for="zones" aria-label="Zones slider"></div>
-            <span class="hint">Areas you switch or dim on their own, such as dining and lounge.</span>
+          <div class="dims">
+            <div class="dim" data-field="mount_height_ft" id="height-field">
+              <label class="k" for="mount_height_ft">Mount height</label>
+              <div class="row"><span class="num"><input id="mount_height_ft" name="mount_height_ft" type="number" inputmode="decimal" min="5" max="30" step="0.5" aria-describedby="mount_height_ft-err"></span>
+                <input type="range" min="5" max="20" step="0.5" data-for="mount_height_ft" aria-label="Mount height slider"></div>
+              <span class="hint">Where built-in heaters would go, on the wall or ceiling.</span>
+              <span class="err" id="mount_height_ft-err"></span>
+            </div>
+            <div class="dim" data-field="zones">
+              <label class="k" for="zones">Zones</label>
+              <div class="row"><span class="num nu"><input id="zones" name="zones" type="number" inputmode="numeric" min="1" max="20" step="1"></span>
+                <input type="range" min="1" max="8" step="1" data-for="zones" aria-label="Zones slider"></div>
+              <span class="hint">Areas you switch or dim on their own, such as dining and lounge.</span>
+            </div>
           </div>
         </div>
       </section>
     </form>
-
-    <aside class="stage" id="stage" aria-label="Your heating plan">
-      <div class="stage-top"><span class="label">Your heating plan</span><span class="area" id="stage-area"></span></div>
-      <div class="plan" id="plan"></div>
-      <p class="legend" id="legend"></p>
-      <div id="teaser" aria-live="polite" aria-atomic="true"></div>
-    </aside>
   </div>
+
+  <section class="spec" id="spec" aria-labelledby="spec-h"></section>
 
   <div class="below">
     <section id="gate" class="card gate" aria-labelledby="gate-h">
@@ -1921,7 +2049,6 @@ function mountLeadGate({ el, assetId, matrixCell, getInputs, onUnlock, defaultSi
 return { ROLES, TIMINGS, SIZE_UNITS, UTM_KEYS, MATRIX_CELL, isProfessional, readTracking, validateLead, buildPayload, mountLeadGate };
 })();
 /* @inline:end ../_shared/lead.js */
-
 // ---- Page ------------------------------------------------------------------------------------------
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -1935,14 +2062,15 @@ const RC = Region.current();                     // region and language from the
 const LEN_KEYS = ['length_ft', 'width_ft', 'arm_l_ft', 'arm_w_ft', 'diameter_ft', 'mount_height_ft'];
 const toShow = (ft) => (RC.metric ? Math.round(Region.lenOut(ft, RC) * 10) / 10 : ft);   // feet → what the visitor types
 const toFeet = (v) => (RC.metric ? Math.round(Region.lenIn(Number(v), RC) * 100) / 100 : v);
+const REDUCED = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// Shape silhouettes for the picker (a 72 × 52 box).
+// Shape line drawings for the picker (a 72 × 50 box): the outline, with a faint inner line like a paving edge.
 const SHAPE_ICON = {
-  rect: '<rect class="fill" x="8" y="10" width="56" height="32"/>',
-  l: '<path class="fill" d="M8 6h56v18H26v22H8z"/>',
-  u: '<path class="fill" d="M6 6h60v40H50V22H22v24H6z"/>',
-  narrow: '<rect class="fill" x="3" y="19" width="66" height="14"/>',
-  round: '<circle class="fill" cx="36" cy="26" r="20"/>',
+  rect: '<rect class="ln sh" x="6" y="9" width="60" height="32"/><rect class="lt" x="10" y="13" width="52" height="24"/>',
+  l: '<path class="ln sh" d="M6 5h60v20H28v20H6z"/><path class="lt" d="M10 9h52v12H24v20H10z"/>',
+  u: '<path class="ln sh" d="M6 5h60v40H48V23H24v22H6z"/><path class="lt" d="M10 9h52v32h-10V19H20v22H10z"/>',
+  narrow: '<rect class="ln sh" x="2" y="18" width="68" height="14"/><line class="lt" x1="6" y1="25" x2="66" y2="25"/>',
+  round: '<circle class="ln sh" cx="36" cy="25" r="21"/><circle class="lt" cx="36" cy="25" r="16"/>',
 };
 const SHAPE_SUB = { rect: 'Patio, deck', l: 'Wraps a corner', u: 'Courtyard', narrow: 'Balcony, bar', round: 'Fire pit, terrace' };
 // Each shape opens with sizes that suit it; the visitor then edits them.
@@ -1958,28 +2086,32 @@ const DIMS = {
   arm_w_ft: { l: 'Arm, width', u: 'Each arm, width' },
   diameter_ft: { round: 'Diameter' },
 };
+// Cover, as an architect's elevation: ground line, posts, roof; the heater as a small bar.
 const ENC_ICON = {
-  open: '<line class="gd" x1="4" y1="40" x2="60" y2="40"/><circle class="ln" cx="48" cy="12" r="6"/><rect class="hf" x="14" y="26" width="16" height="4"/><line class="ln" x1="22" y1="30" x2="22" y2="40"/>',
-  partial: '<line class="gd" x1="4" y1="40" x2="60" y2="40"/><line class="ln" x1="10" y1="10" x2="10" y2="40"/><line class="ln" x1="54" y1="10" x2="54" y2="40"/><path class="ln" d="M6 10h52M16 10v4M26 10v4M36 10v4M46 10v4"/><rect class="hf" x="24" y="16" width="16" height="4"/>',
-  covered: '<line class="gd" x1="4" y1="40" x2="60" y2="40"/><path class="ln" d="M4 12 32 4l28 8"/><line class="ln" x1="10" y1="11" x2="10" y2="40"/><line class="ln" x1="54" y1="11" x2="54" y2="40"/><rect class="hf" x="24" y="14" width="16" height="4"/>',
+  open: '<line class="lt" x1="2" y1="42" x2="70" y2="42"/><circle class="ln" cx="56" cy="11" r="5"/><line class="ln" x1="24" y1="17" x2="24" y2="42"/><rect class="hf" x="15" y="14" width="18" height="3"/>',
+  partial: '<line class="lt" x1="2" y1="42" x2="70" y2="42"/><line class="ln" x1="10" y1="9" x2="10" y2="42"/><line class="ln" x1="62" y1="9" x2="62" y2="42"/><path class="ln" d="M6 9h60"/><path class="lt" d="M16 9v4M24 9v4M32 9v4M40 9v4M48 9v4M56 9v4"/><rect class="hf" x="27" y="15" width="18" height="3"/>',
+  covered: '<line class="lt" x1="2" y1="42" x2="70" y2="42"/><path class="ln" d="M4 12 36 3l32 9"/><line class="ln" x1="10" y1="10.5" x2="10" y2="42"/><line class="ln" x1="62" y1="10.5" x2="62" y2="42"/><line class="lt" x1="10" y1="13" x2="62" y2="13"/><rect class="hf" x="27" y="15" width="18" height="3"/>',
 };
 const ICON = {
-  controller: '<svg viewBox="0 0 40 40" fill="none" stroke="#F4F1EC" stroke-width="2"><rect x="8" y="4" width="24" height="32"/><path d="M14 12h12M14 18h12M14 24h6"/></svg>',
-  switch: '<svg viewBox="0 0 40 40" fill="none" stroke="#F4F1EC" stroke-width="2"><rect x="10" y="4" width="20" height="32"/><rect x="16" y="10" width="8" height="20"/></svg>',
-  app: '<svg viewBox="0 0 40 40" fill="none" stroke="#F4F1EC" stroke-width="2"><rect x="11" y="3" width="18" height="34" rx="3"/><path d="M17 31h6"/><circle cx="20" cy="17" r="5" stroke="#EF4123"/></svg>',
-  gas: '<svg viewBox="0 0 40 40" fill="none" stroke="#F4F1EC" stroke-width="2"><path d="M20 4c6 8 10 13 10 20a10 10 0 0 1-20 0c0-5 3-8 5-11 1 4 3 5 5 5 0-5-2-9 0-14z" stroke="#EF4123"/></svg>',
+  controller: '<svg viewBox="0 0 40 40" fill="none" stroke="#231F20" stroke-width="1.4"><rect x="8" y="4" width="24" height="32"/><path d="M14 12h12M14 18h12M14 24h6"/></svg>',
+  switch: '<svg viewBox="0 0 40 40" fill="none" stroke="#231F20" stroke-width="1.4"><rect x="10" y="4" width="20" height="32"/><rect x="16" y="10" width="8" height="20"/></svg>',
+  app: '<svg viewBox="0 0 40 40" fill="none" stroke="#231F20" stroke-width="1.4"><rect x="11" y="3" width="18" height="34" rx="3"/><path d="M17 31h6"/><circle cx="20" cy="17" r="5" stroke="#EF4123"/></svg>',
+  gas: '<svg viewBox="0 0 40 40" fill="none" stroke="#231F20" stroke-width="1.4"><path d="M20 4c6 8 10 13 10 20a10 10 0 0 1-20 0c0-5 3-8 5-11 1 4 3 5 5 5 0-5-2-9 0-14z" stroke="#EF4123"/></svg>',
 };
 
 function tile(name, value, checked, inner, cls = '') {
   return `<label class="tile ${cls}"><input type="radio" name="${name}" value="${value}"${checked ? ' checked' : ''}>${inner}</label>`;
 }
 
+// The stage: Plan or 3D, Day or Evening. The 3D engine loads only when 3D is first opened.
+const VIEW = { mode: 'plan', evening: false, three: null, loading: null, last: null, lastKey: '' };
+
 function init() {
   const d = Logic.defaults(CONFIG);
   $('#shape-tiles').innerHTML = CONFIG.shapes.map((s) => tile('shape', s.id, s.id === d.shape,
-    `<svg viewBox="0 0 72 52" aria-hidden="true">${SHAPE_ICON[s.id]}</svg><span class="t">${esc(s.name)}</span><span class="s">${esc(SHAPE_SUB[s.id] || '')}</span>`)).join('');
+    `<svg viewBox="0 0 72 50" aria-hidden="true">${SHAPE_ICON[s.id]}</svg><span class="t">${esc(s.name)}</span><span class="s">${esc(SHAPE_SUB[s.id] || '')}</span>`)).join('');
   $('#enclosure-tiles').innerHTML = Object.entries(CONFIG.enclosure).map(([k, e]) => tile('enclosure', k, k === d.enclosure,
-    `<svg viewBox="0 0 64 44" aria-hidden="true">${ENC_ICON[k] || ''}</svg><span class="t">${esc(e.label)}</span>`)).join('');
+    `<svg viewBox="0 0 72 48" aria-hidden="true">${ENC_ICON[k] || ''}</svg><span class="t">${esc(e.label)}</span>`)).join('');
   $('#mount-chips').innerHTML = Logic.MOUNTS.map((k) =>
     `<label class="chip" data-c="${k}"><input type="radio" name="mount" value="${k}"${k === d.mount ? ' checked' : ''}><span class="dot" aria-hidden="true"></span>${esc(CONFIG.mounts[k].label)}</label>`).join('');
   $('#climate-chips').innerHTML = Object.entries(CONFIG.climate).map(([k, c]) =>
@@ -2019,9 +2151,15 @@ function init() {
     update();
   });
   form.addEventListener('change', (e) => { if (e.target.name === 'shape') { applyPreset(e.target.value); update(); } });
-  $('#teaser').addEventListener('click', (e) => {
+  $('#spec').addEventListener('click', (e) => {
     const b = e.target.closest('[data-pick]'); if (!b) return;
     const r = form.querySelector(`input[name=family][value="${b.dataset.pick}"]`); if (r) { r.checked = true; update(); }
+  });
+  $('#stage').addEventListener('click', (e) => {
+    const vb = e.target.closest('[data-view]'), lb = e.target.closest('[data-light]');
+    if (vb) setView(vb.dataset.view);
+    if (lb) setLight(lb.dataset.light === 'evening');
+    if (e.target.closest('#reset3d') && VIEW.three) VIEW.three.reset();
   });
   Region.localise(document.body, RC);
   Lead.mountLeadGate({
@@ -2030,9 +2168,42 @@ function init() {
     onUnlock: () => { unlocked = true; $('#gate').classList.add('hidden'); update(); $('#report').focus(); },
   });
   if ('IntersectionObserver' in window) {
-    new IntersectionObserver(([e]) => $('#peek').classList.toggle('on', !e.isIntersecting && e.boundingClientRect.top > 0)).observe($('#stage'));
+    new IntersectionObserver(([e]) => $('#peek').classList.toggle('on', !e.isIntersecting && e.boundingClientRect.top < 0)).observe($('#view'));
   }
+  const q = new URLSearchParams(location.search);
+  if (q.get('light') === 'evening') setLight(true);
   update();
+  if (q.get('view') === '3d') setView('3d');
+}
+
+function setLight(evening) {
+  VIEW.evening = evening;
+  $('#stage').classList.toggle('evening', evening);
+  document.querySelectorAll('[data-light]').forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.light === 'evening') === evening)));
+  if (VIEW.last) { $('#plan').innerHTML = planSvg(VIEW.last, { evening }); }
+  if (VIEW.three) VIEW.three.setEvening(evening);
+}
+
+async function setView(mode) {
+  VIEW.mode = mode;
+  document.querySelectorAll('[data-view]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === mode)));
+  $('#plan').hidden = mode !== 'plan';
+  $('#v3d').hidden = mode !== '3d';
+  $('#reset3d').hidden = mode !== '3d';
+  if (mode !== '3d') return;
+  if (!VIEW.three && !VIEW.loading) {
+    const box = $('#v3d');
+    box.innerHTML = '<div class="msg"><b>Building the 3D view</b></div>';
+    VIEW.loading = import('./view3d.js')
+      .then((m) => m.mount(box, sceneFor(VIEW.last), { evening: VIEW.evening, reducedMotion: REDUCED }))
+      .then((t) => { VIEW.three = t; })
+      .catch((err) => {
+        console.warn('3D view unavailable', err);
+        box.innerHTML = `<div class="msg"><b>The 3D view could not open here</b>${location.protocol === 'file:' ? 'Open the planner from the website to walk around it in 3D.' : 'This browser has no 3D graphics (WebGL) turned on.'} The plan shows the same space.</div>`;
+      });
+  }
+  await VIEW.loading;
+  if (VIEW.three && VIEW.last) VIEW.three.update(sceneFor(VIEW.last));
 }
 
 let lastShape = 'rect';
@@ -2068,7 +2239,9 @@ function showErrors(errors) {
 
 const plural = (n, w) => `${n} ${RC.lang === 'en' ? w + (n === 1 ? '' : 's') : T(n === 1 ? w : w + 's')}`;
 const controlsText = (c) => c.items.map((i) => `${i.qty} × ${i.name}`).join('; ');
+const shortName = (n) => n.replace(/\s*\[\[VERIFY[^\]]*\]\]/g, '').replace(/\s*\((controllers come|dimming is not|zones, schedules)[^)]*\)/i, '');
 
+let frame = 0;
 function update() {
   const raw = readInputs();
   const shape = raw.shape;
@@ -2108,26 +2281,35 @@ function update() {
   const r = Logic.size(raw, CONFIG);
   showErrors(r.ok ? {} : r.errors);
   if (!r.ok) {
+    VIEW.last = null;
     $('#stage-area').textContent = '';
     $('#area-aside').textContent = '';
-    $('#plan').innerHTML = ''; $('#legend').innerHTML = '';
+    $('#plan').innerHTML = ''; $('#legend').innerHTML = ''; $('#spec').innerHTML = '';
     $('#teaser').innerHTML = '<div class="empty">Enter the size of your space to see the plan.</div>';
     peek('', 'Enter the size of your space');
     return;
   }
+  r.furniture = furnish(r);
+  r.fuelShown = fuel;
+  VIEW.last = r;
   $('#stage-area').textContent = Region.fmtArea(r.area, RC);
   $('#area-aside').textContent = Region.fmtArea(r.area, RC);
-  $('#plan').innerHTML = planSvg(r);
-  $('#legend').innerHTML = r.recommended ? `<i></i>${esc(T('legend', { a: Region.fmtArea(r.recommended.coverage_effective, RC) }))}` : '';
+  // the glows ease in only when the heaters change, never on every keystroke of the same plan
+  const key = [r.recommended && r.recommended.id, (r.placement || []).length, r.radius_ft, r.input.shape].join('|');
+  $('#plan').innerHTML = planSvg(r, { evening: VIEW.evening, fresh: key !== VIEW.lastKey && !REDUCED });
+  VIEW.lastKey = key;
+  $('#legend').innerHTML = r.recommended ? `<i></i><span>${esc(T('legend', { a: Region.fmtArea(r.recommended.coverage_effective, RC) }))}</span>` : '';
   renderTeaser(r);
+  renderSpec(r);
   if (unlocked) renderReport(r);
   Region.localise(document.querySelector('main'), RC);
   Region.localise($('#peek'), RC);
+  if (VIEW.three && VIEW.mode === '3d') { cancelAnimationFrame(frame); frame = requestAnimationFrame(() => VIEW.three.update(sceneFor(r))); }
 }
 
 // Sentences with live numbers, per language (static words come from tools/_shared/strings.json).
 const TPL = {
-  en: { legend: "Each glow is one heater's reach, about {a} in this space. Positions are illustrative." },
+  en: { legend: "Each glow is one heater's reach, about {a} in this space. Furniture at 20 ft² a seat; positions are illustrative." },
   de: { legend: 'Jeder Lichtkreis zeigt die Reichweite eines Heizstrahlers, hier etwa {a}. Die Positionen sind schematisch.', heater: 'Heizstrahler', heaters: 'Heizstrahler', zone: 'Zone', zones: 'Zonen' },
   nl: { legend: 'Elke gloed is het bereik van één verwarmer, hier ongeveer {a}. De posities zijn schematisch.', heater: 'verwarmer', heaters: 'verwarmers', zone: 'zone', zones: 'zones' },
 };
@@ -2135,47 +2317,144 @@ function T(k, v = {}) { const s = (TPL[RC.lang] && TPL[RC.lang][k]) || TPL.en[k]
 
 function peek(n, t) { $('#peek-n').textContent = n; $('#peek-t').textContent = t; }
 
-// The plan drawing: the shape to scale on a 5 ft grid, each heater's reach as a glow clipped to the space.
-function planSvg(r) {
+// ---- Heater footprints (ft), drawn to scale in the plan and modelled in 3D --------------------------------------------
+// Lengths from the launch deck and product frameworks (Tungsten Series II 1144 / 1436 mm long, 183 mm wide; Platinum Electric
+// 840 / 1275 / 1351 mm; Platinum Gas 22.1 / 29.8 in; Tungsten Gas 19.3 / 25.4 in). Widths not published are drawn in proportion.
+const IN = 1 / 12;
+function heaterForm(rec) {
+  if (!rec) return null;
+  const id = rec.id;
+  if (/^tungsten-electric/.test(id)) return { kind: 'bar', L: (/2000|4000/.test(id) ? 45 : 56.5) * IN, W: 7.2 * IN, D: 5.5 * IN, finish: 'black' };
+  if (/^cobalt/.test(id)) return { kind: 'bar', L: (/4000/.test(id) ? 46 : 55) * IN, W: 8.4 * IN, D: 6 * IN, finish: 'silver' };
+  if (/^platinum-electric/.test(id)) return { kind: 'panel', L: ({ 2300: 840, 3400: 1275, 4500: 1351 }[(id.match(/\d{4}/) || [])[0]] || 1275) / 25.4 * IN, W: 7.5 * IN, D: 2.1 * IN, finish: 'black' };
+  if (id === 'eclipse-electric') return { kind: 'disc', L: 27 * IN, W: 27 * IN, D: 3 * IN, finish: 'black' };
+  if (id === 'eclipse-freestanding') return { kind: 'arch', L: 27 * IN, W: 27 * IN, D: 3 * IN, finish: 'black' };
+  if (/^platinum-gas/.test(id)) return { kind: 'gas', L: (/-l$/.test(id) ? 29.8 : 22.1) * IN, W: 13 * IN, D: 7 * IN, finish: 'steel' };
+  if (/^tungsten-gas/.test(id)) return { kind: 'gas', L: (/-l$/.test(id) ? 25.4 : 19.3) * IN, W: 12 * IN, D: 8 * IN, finish: 'black' };
+  if (id === 'tungsten-freestanding-gas') return { kind: 'post', L: 20 * IN, W: 20 * IN, D: 88 * IN, finish: 'black' };
+  return { kind: 'bar', L: 4, W: .6, D: .45, finish: 'black' };
+}
+
+// ---- Furniture to scale, from the seat count (calculation model: 20 ft² a seat; a table of four, or of two where it is narrow)
+function furnish(r) {
+  const g = r.geom, per = v(CONFIG.seating.ft2_per_seat);
+  const seats = Math.max(2, Math.floor(r.area / per));
+  let tables = Math.max(1, Math.round(seats / 4));
+  const items = [];
+  const posts = needsPosts(r) || (r.recommended && r.recommended.style === 'freestanding') ? (r.placement || []) : [];
+  const place = (x, y, kind, rot = 0) => {
+    // keep a table clear of a heater post or a freestanding heater
+    for (const p of posts) { const dx = x - p.x, dy = y - p.y, d = Math.hypot(dx, dy); if (d < 3.2) { const push = 3.2 - d; if (d < .01) x += push; else { x += dx / d * push; y += dy / d * push; } } }
+    items.push({ kind, x: +x.toFixed(2), y: +y.toFixed(2), rot });
+  };
+  if (g.circle) {
+    const { cx, cy, r: R } = g.circle;
+    if (tables === 1 || R < 7) { place(cx, cy, 'round4'); return { seats, items }; }
+    const ring = Math.min(tables, Math.max(2, Math.floor((2 * Math.PI * R * 0.58) / 7.5)));
+    const rr = R * 0.58;
+    for (let k = 0; k < ring; k++) { const a = -Math.PI / 2 + Math.PI / ring + (2 * Math.PI * k) / ring; place(cx + rr * Math.cos(a), cy + rr * Math.sin(a), 'round4'); }
+    if (tables > ring && R > 11) place(cx, cy, 'round4');
+    return { seats, items };
+  }
+  const rects = g.rects.filter((q) => q.w > 0 && q.h > 0);
+  const total = rects.reduce((a, q) => a + q.w * q.h, 0);
+  rects.forEach((q, i) => {
+    let k = Math.max(1, Math.round((q.w * q.h) / total * tables));
+    const narrow = Math.min(q.w, q.h) < 7;
+    const along = q.w >= q.h;
+    let c, rows;
+    if (narrow) { c = Math.max(1, Math.min(k * 2, Math.floor((along ? q.w : q.h) / 5))); rows = 1; k = c; }
+    else {
+      c = Math.max(1, Math.min(k, Math.round(Math.sqrt(k * q.w / q.h)))); rows = Math.ceil(k / c);
+      while (rows > 1 && q.h / rows < 7) { rows--; } c = Math.min(Math.ceil(k / rows), Math.max(1, Math.floor(q.w / 6.5))); k = Math.min(k, c * rows);
+    }
+    for (let j = 0; j < k; j++) {
+      const row = Math.floor(j / c), inRow = Math.min(c, k - row * c), col = j % c;
+      if (narrow) {
+        const t = (col + 0.5) / c;
+        place(along ? q.x + q.w * t : q.x + q.w / 2, along ? q.y + q.h / 2 : q.y + q.h * t, 'table2', along ? 0 : 90);
+      } else {
+        place(q.x + q.w * (col + 0.5) / inRow, q.y + q.h * (row + 0.5) / rows, 'table4');
+      }
+    }
+  });
+  return { seats, items };
+}
+// Built-in heaters with nothing overhead stand on a single slim post.
+function needsPosts(r) {
+  const rec = r.recommended; if (!rec) return false;
+  return rec.style !== 'freestanding' && r.input.enclosure === 'open' && rec.mount !== 'wall';
+}
+
+// ---- The plan: an architect's top-down drawing, to scale ------------------------------------------------------------------
+function planSvg(r, opt = {}) {
+  const night = !!opt.evening;
   const g = r.geom, W = g.bbox.w, H = g.bbox.h, M = Math.max(W, H);
-  const fs = M / 24, pad = fs * 2.2, padR = fs * 4.2;
-  const vb = [-pad, -pad * 1.2, W + pad + padR, H + pad * 2.4];
+  const fs = Math.max(0.9, M / 30), pad = fs * 3, padR = fs * 5;
+  const vb = [-pad, -pad * 1.15, W + pad + padR, H + pad * 2.6];
   const id = 'p' + Math.random().toString(36).slice(2, 7);
-  const C = { fill: '#2A2627', edge: '#F4F1EC', grid: 'rgba(244,241,236,.08)', text: '#CFCAC4', heater: '#F4F1EC' };
+  const C = night
+    ? { ground: '#17151A', floor: '#26232B', grain: 'rgba(244,241,236,.07)', edge: '#E9E4DE', dim: '#8E888C', text: '#BDB6B9', furn: '#4C4650', furnFill: '#2C2931', heater: '#0E0D10', heaterEdge: '#E9E4DE', glow: ['#FF6A2B', .55, .22] }
+    : { ground: '#F6F4F1', floor: '#FFFFFF', grain: 'rgba(35,31,32,.075)', edge: '#231F20', dim: '#8B8580', text: '#575C61', furn: '#B5AEA7', furnFill: '#FFFFFF', heater: '#231F20', heaterEdge: '#231F20', glow: ['#F2602E', .34, .13] };
   const shapeEls = g.circle ? `<circle cx="${g.circle.cx}" cy="${g.circle.cy}" r="${g.circle.r}"/>`
     : g.rects.map((q) => `<rect x="${q.x}" y="${q.y}" width="${q.w}" height="${q.h}"/>`).join('');
-  // outline: union of rectangles, drawn as one path by tracing the cells (rects share edges cleanly here)
   const outline = g.circle ? `<circle cx="${g.circle.cx}" cy="${g.circle.cy}" r="${g.circle.r}"/>` : outlinePath(r.input.shape, g);
-  let grid = '';
-  for (let x = 5; x < W; x += 5) grid += `<line x1="${x}" y1="0" x2="${x}" y2="${H}"/>`;
-  for (let y = 5; y < H; y += 5) grid += `<line x1="0" y1="${y}" x2="${W}" y2="${y}"/>`;
+  // material: deck boards for decks and runs, stone pavers for courtyards and round terraces
+  const pavers = r.input.shape === 'round' || r.input.shape === 'u';
+  const bw = Math.max(0.5, M / 90);                      // board width, coarser on very large spaces so the grain stays fine
+  const pv = Math.max(2, M / 30);
+  const pattern = pavers
+    ? `<pattern id="${id}m" width="${pv * 2}" height="${pv}" patternUnits="userSpaceOnUse"><path d="M0 0H${pv * 2}M0 ${pv / 2}H${pv * 2}M${pv * .5} 0V${pv / 2}M${pv * 1.5} 0V${pv / 2}M${pv} ${pv / 2}V${pv}M0 ${pv / 2}V${pv}" stroke="${C.grain}" stroke-width="${pv * .02}" fill="none"/></pattern>`
+    : `<pattern id="${id}m" width="${bw * 16}" height="${bw * 4}" patternUnits="userSpaceOnUse"><path d="M0 0H${bw * 16}M0 ${bw}H${bw * 16}M0 ${bw * 2}H${bw * 16}M0 ${bw * 3}H${bw * 16}M${bw * 3} 0V${bw}M${bw * 11} ${bw}V${bw * 2}M${bw * 6} ${bw * 2}V${bw * 3}M${bw * 14} ${bw * 3}V${bw * 4}" stroke="${C.grain}" stroke-width="${bw * .05}" fill="none"/></pattern>`;
   const rad = r.radius_ft || 0;
   const pts = r.placement || [];
-  const famId = r.recommended ? r.recommended.family : null;
-  const marker = /eclipse/.test(famId || '') ? 'disc' : famId === 'tungsten-freestanding-gas' ? 'post' : 'bar';
-  const glows = pts.map((p) => { const cy = p.wall ? p.y + (p.y < H / 2 ? 1 : -1) * rad * 0.45 : p.y; return `<circle cx="${p.x}" cy="${cy}" r="${rad}" fill="url(#${id}g)"/>`; }).join('');   // a wall heater throws its warmth into the room
-  const hs = Math.max(1.2, Math.min(4, M / 14));
-  const heaters = pts.map((p) => {
-    if (marker === 'disc') return `<circle cx="${p.x}" cy="${p.y}" r="${hs * 0.32}" fill="#1B1819" stroke="${C.heater}" stroke-width="${hs * 0.08}"/><circle cx="${p.x}" cy="${p.y}" r="${hs * 0.16}" fill="#EF4123"/>`;
-    if (marker === 'post') return `<circle cx="${p.x}" cy="${p.y}" r="${hs * 0.3}" fill="${C.heater}"/><circle cx="${p.x}" cy="${p.y}" r="${hs * 0.14}" fill="#EF4123"/>`;
-    const cell = cellOf(g, p); const horiz = !cell || cell.w >= cell.h;
-    const w = horiz ? hs : hs * 0.24, h = horiz ? hs * 0.24 : hs;
-    return `<rect x="${p.x - w / 2}" y="${p.y - h / 2}" width="${w}" height="${h}" fill="#1B1819" stroke="${C.heater}" stroke-width="${hs * 0.05}"/><rect x="${p.x - w / 2 + (horiz ? hs * .1 : hs * .06)}" y="${p.y - h / 2 + (horiz ? hs * .06 : hs * .1)}" width="${w - (horiz ? hs * .2 : hs * .12)}" height="${h - (horiz ? hs * .12 : hs * .2)}" fill="#EF4123"/>`;
+  const form = heaterForm(r.recommended);
+  const glows = pts.map((p) => { const cy = p.wall ? p.y + (p.y < H / 2 ? 1 : -1) * rad * 0.45 : p.y; return `<circle cx="${p.x}" cy="${cy}" r="${rad}" fill="url(#${id}g)"/>`; }).join('');
+  const sw = (k) => `stroke-width="${k}" vector-effect="non-scaling-stroke"`;
+  // furniture, as an architect draws it: a table, chairs tucked in, one hairline weight
+  const fur = (r.furniture ? r.furniture.items : []).map((f) => {
+    const ch = (x, y, a) => `<g transform="translate(${x} ${y}) rotate(${a})"><rect x="-.78" y="-.72" width="1.56" height="1.44" rx=".22"/><line x1="-.72" y1=".62" x2=".72" y2=".62"/></g>`;
+    if (f.kind === 'round4') return `<g transform="translate(${f.x} ${f.y})"><circle r="1.75"/>${[0, 90, 180, 270].map((a) => { const t = (a * Math.PI) / 180; return ch(Math.sin(t) * 2.55, -Math.cos(t) * 2.55, a + 180); }).join('')}</g>`;
+    if (f.kind === 'table2') return `<g transform="translate(${f.x} ${f.y}) rotate(${f.rot})"><rect x="-1.25" y="-1.25" width="2.5" height="2.5"/>${ch(0, -2, 180)}${ch(0, 2, 0)}</g>`;
+    return `<g transform="translate(${f.x} ${f.y})"><rect x="-1.5" y="-1.5" width="3" height="3"/>${ch(0, -2.3, 180)}${ch(0, 2.3, 0)}${ch(-2.3, 0, 90)}${ch(2.3, 0, 270)}</g>`;
   }).join('');
-  const dims = dimLabels(r.input, g, fs);
+  // heaters to scale (with a floor on the drawn size so a heater still reads on a very large space)
+  const minL = M / 34;
+  const heaters = form ? pts.map((p) => {
+    const cell = cellOf(g, p); const horiz = p.wall ? true : (!cell || cell.w >= cell.h);
+    const L = Math.max(form.L, minL), Wd = Math.max(form.W, minL * form.W / form.L, M / 220);
+    if (form.kind === 'disc' || form.kind === 'arch') {
+      const rr = Math.max(form.L / 2, minL / 2);
+      return `<g><circle cx="${p.x}" cy="${p.y}" r="${rr}" fill="${C.heater}" stroke="${C.heaterEdge}" ${sw(.8)}/><circle cx="${p.x}" cy="${p.y}" r="${rr * .62}" fill="none" stroke="#EF4123" ${sw(1.2)}/></g>`;
+    }
+    if (form.kind === 'post') {
+      const s = Math.max(form.L, minL * .6);
+      return `<g><rect x="${p.x - s / 2}" y="${p.y - s / 2}" width="${s}" height="${s}" fill="${C.heater}" stroke="${C.heaterEdge}" ${sw(.8)}/><rect x="${p.x - s * .22}" y="${p.y - s * .22}" width="${s * .44}" height="${s * .44}" fill="#EF4123"/></g>`;
+    }
+    const w = horiz ? L : Wd, h = horiz ? Wd : L;
+    const ix = horiz ? L * .07 : Wd * .22, iy = horiz ? Wd * .22 : L * .07;
+    const face = form.kind === 'gas' ? '#EF4123' : '#EF4123';
+    return `<g><rect x="${p.x - w / 2}" y="${p.y - h / 2}" width="${w}" height="${h}" fill="${C.heater}" stroke="${C.heaterEdge}" ${sw(.8)}/><rect x="${p.x - w / 2 + ix}" y="${p.y - h / 2 + iy}" width="${w - 2 * ix}" height="${h - 2 * iy}" fill="${face}" opacity="${form.kind === 'panel' ? .75 : 1}"/></g>`;
+  }).join('') : '';
+  const dims = dimLabels(r.input, g, fs, C);
+  const north = northMark(W + padR * .5, H + pad * .55, fs, C);
+  const scale = scaleBar(W - ([5, 10, 20, 25, 50, 100].find((n) => n >= M / 5) || 100), H + pad * 0.62, M, fs, C);
   return `<svg viewBox="${vb.join(' ')}" role="img" aria-label="Plan of a ${r.area} square foot space with ${pts.length} heaters">
     <defs>
       <clipPath id="${id}c">${shapeEls}</clipPath>
-      <radialGradient id="${id}g"><stop offset="0" stop-color="#EF4123" stop-opacity=".62"/><stop offset=".55" stop-color="#EF4123" stop-opacity=".3"/><stop offset="1" stop-color="#EF4123" stop-opacity="0"/></radialGradient>
+      ${pattern}
+      <radialGradient id="${id}g"><stop offset="0" stop-color="${C.glow[0]}" stop-opacity="${C.glow[1]}"/><stop offset=".5" stop-color="${C.glow[0]}" stop-opacity="${C.glow[2]}"/><stop offset="1" stop-color="${C.glow[0]}" stop-opacity="0"/></radialGradient>
     </defs>
-    <g fill="${C.fill}">${shapeEls}</g>
+    <rect x="${vb[0]}" y="${vb[1]}" width="${vb[2]}" height="${vb[3]}" fill="${C.ground}"/>
+    <g fill="${C.floor}">${shapeEls}</g>
     <g clip-path="url(#${id}c)">
-      <g stroke="${C.grid}" stroke-width="1" vector-effect="non-scaling-stroke">${grid.replace(/<line /g, '<line vector-effect="non-scaling-stroke" ')}</g>
-      <g class="glow" style="mix-blend-mode:screen">${glows}</g>
+      <rect x="0" y="0" width="${W}" height="${H}" fill="url(#${id}m)"/>
+      <g class="${opt.fresh ? 'fresh' : ''}"><g class="glows" style="mix-blend-mode:${night ? 'screen' : 'multiply'}">${glows}</g></g>
     </g>
+    <g fill="${C.furnFill}" stroke="${C.furn}" ${sw(.7)}>${fur.replace(/<(rect|circle|line) /g, `<$1 vector-effect="non-scaling-stroke" `)}</g>
     <g fill="none" stroke="${C.edge}" stroke-width="1.6">${outline.replace(/<(path|circle) /, '<$1 vector-effect="non-scaling-stroke" ')}</g>
     ${heaters}
-    <g fill="${C.text}" stroke="${C.text}" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="${fs}">${dims}</g>
+    <g fill="${C.text}" stroke="${C.dim}" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="${fs * .78}" font-weight="400" letter-spacing="${fs * .04}">${dims}${north}${scale}</g>
   </svg>`;
 }
 
@@ -2190,26 +2469,54 @@ function outlinePath(shape, g) {
   return `<path d="${d}"/>`;
 }
 
-// Dimension lines with ticks, outside the shape.
-function dimLabels(i, g, fs) {
-  const off = fs * 1.1, t = fs * 0.35, sw = `stroke-width="1" vector-effect="non-scaling-stroke"`;
-  const h = (x1, x2, y, label) => `<path d="M${x1} ${y}H${x2}M${x1} ${y - t}V${y + t}M${x2} ${y - t}V${y + t}" ${sw} fill="none"/><text x="${(x1 + x2) / 2}" y="${y - fs * 0.45}" text-anchor="middle" stroke="none">${label}</text>`;
-  const vt = (x, y1, y2, label) => `<path d="M${x} ${y1}V${y2}M${x - t} ${y1}H${x + t}M${x - t} ${y2}H${x + t}" ${sw} fill="none"/><text x="${x + fs * 0.5}" y="${(y1 + y2) / 2 + fs * 0.35}" stroke="none">${label}</text>`;
+// Dimension lines, architect style: hairline, extension gaps, 45° ticks, the figure set above the line.
+function dimLabels(i, g, fs, C) {
+  const off = fs * 1.5, t = fs * 0.32, sw = `stroke-width=".8" vector-effect="non-scaling-stroke"`;
+  const tick = (x, y) => `M${x - t} ${y + t}L${x + t} ${y - t}`;
+  const h = (x1, x2, y, label) => `<path d="M${x1 - t} ${y}H${x2 + t}${tick(x1, y)}${tick(x2, y)}" ${sw} fill="none"/><text x="${(x1 + x2) / 2}" y="${y - fs * 0.42}" text-anchor="middle" stroke="none">${label}</text>`;
+  const vt = (x, y1, y2, label) => `<path d="M${x} ${y1 - t}V${y2 + t}${tick(x, y1)}${tick(x, y2)}" ${sw} fill="none"/><text x="${x + fs * 0.55}" y="${(y1 + y2) / 2 + fs * 0.3}" stroke="none">${label}</text>`;
   const ft = (n) => `${+n.toFixed(1)} ft`;
-  if (g.circle) { const { cx, cy, r } = g.circle; return h(cx - r, cx + r, -off, `${ft(r * 2)} across`) ; }
+  if (g.circle) { const { cx, r } = g.circle; return h(cx - r, cx + r, -off, `${ft(r * 2)} across`); }
   const [a, b, c] = g.rects;
   let s = h(0, a.w, -off, ft(a.w));
   const rightX = a.w + off;
   if (i.shape === 'l') {
     s += vt(rightX, 0, a.h, ft(a.h));
     s += vt(b.w + off, a.h, a.h + b.h, ft(b.h));
-    s += h(0, b.w, a.h + b.h + off * 1.7, ft(b.w));
+    s += h(0, b.w, a.h + b.h + off, ft(b.w));
   } else if (i.shape === 'u') {
     s += vt(rightX, 0, a.h, ft(a.h));
     s += vt(rightX, a.h, a.h + c.h, ft(c.h));
-    s += h(0, b.w, a.h + b.h + off * 1.7, ft(b.w));
+    s += h(0, b.w, a.h + b.h + off, ft(b.w));
   } else s += vt(rightX, 0, a.h, ft(a.h));
   return s;
+}
+function northMark(x, y, fs, C) {
+  const r = fs * .9;
+  return `<g transform="translate(${x} ${y})"><circle r="${r}" fill="none" stroke-width=".8" vector-effect="non-scaling-stroke"/><path d="M0 ${-r * .78}L${r * .34} ${r * .5}L0 ${r * .22}L${-r * .34} ${r * .5}Z" fill="${C.text}" stroke="none"/><text y="${-r * 1.35}" text-anchor="middle" stroke="none" font-size="${fs * .7}">N</text></g>`;
+}
+function scaleBar(x, y, M, fs, C) {
+  const nice = [5, 10, 20, 25, 50, 100].find((n) => n >= M / 5) || 100;
+  const seg = nice / 2, h = fs * .32;
+  return `<g transform="translate(${x} ${y})"><rect width="${seg}" height="${h}" fill="${C.text}" stroke="none"/><rect x="${seg}" width="${seg}" height="${h}" fill="none" stroke-width=".8" vector-effect="non-scaling-stroke"/>
+    <text x="0" y="${h + fs * .95}" stroke="none" font-size="${fs * .66}">0</text><text x="${seg}" y="${h + fs * .95}" stroke="none" text-anchor="middle" font-size="${fs * .66}">${seg}</text><text x="${nice}" y="${h + fs * .95}" stroke="none" text-anchor="middle" font-size="${fs * .66}">${nice} ft</text></g>`;
+}
+
+// ---- What the 3D view is given: the same space, heaters, cover and furniture as the plan --------------------------------
+function sceneFor(r) {
+  if (!r) return null;
+  const rec = r.recommended, i = r.input;
+  const fuel = r.fuelShown;
+  const roofed = i.enclosure !== 'open';
+  return {
+    shape: i.shape, rects: r.geom.rects, circle: r.geom.circle, bbox: r.geom.bbox,
+    material: i.shape === 'round' || i.shape === 'u' ? 'pavers' : 'deck',
+    enclosure: i.enclosure,
+    walls: roofed && fuel !== 'electric' ? i.walls : null,
+    heaters: r.placement || [], heater: heaterForm(rec), mount: rec ? rec.mount : i.mount, style: rec ? rec.style : 'built-in',
+    posts: needsPosts(r), height: Number(i.mount_height_ft) || 9, radius: r.radius_ft || 0,
+    furniture: r.furniture ? r.furniture.items : [],
+  };
 }
 
 function kitHtml(rec) {
@@ -2222,13 +2529,15 @@ function kitHtml(rec) {
     if (p.controls === 'gas-freestanding') return `<span class="ph icon">${ICON.gas}</span>`;
     return `<span class="ph icon">${ICON.controller}</span>`;
   };
-  const short = (n) => n.replace(/\s*\[\[VERIFY[^\]]*\]\]/g, '').replace(/\s*\((controllers come|dimming is not|zones, schedules)[^)]*\)/i, '');
   return `<div class="kit">
     <div class="kit-h"><span class="label">Controls for a complete system</span><span class="note">${plural(rec.controls.zones, 'zone')}</span></div>
-    <div class="kit-items">${items.map((it, k) => `<div class="kit-item">${pic(it, k)}<span class="q">${it.qty} ×</span><span class="d">${esc(short(it.name))}</span></div>`).join('')}</div>
-    <p class="note" style="margin:12px 0 0">${esc(rec.controls.app_note)}</p>
+    <div class="kit-items">${items.map((it, k) => `<div class="kit-item">${pic(it, k)}<span class="q">${it.qty} ×</span><span class="d">${esc(shortName(it.name))}</span></div>`).join('')}</div>
+    <p class="note">${esc(rec.controls.app_note)}</p>
   </div>`;
 }
+
+const metaOf = (rec) => [rec.fuel === 'gas' ? 'Gas' : 'Electric', rec.style === 'freestanding' ? 'freestanding' : ((CONFIG.mounts[rec.mount] || {}).label || 'built-in').toLowerCase(),
+  rec.load_kw ? `${rec.load_kw} kW in total` : null].filter(Boolean).join(' · ');
 
 function renderTeaser(r) {
   const t = $('#teaser');
@@ -2239,28 +2548,56 @@ function renderTeaser(r) {
   }
   const rec = r.recommended;
   const fam = FAM[rec.family] || {};
-  const meta = [rec.fuel === 'gas' ? 'Gas' : 'Electric', rec.style === 'freestanding' ? 'freestanding' : ((CONFIG.mounts[rec.mount] || {}).label || 'built-in').toLowerCase(),
-    rec.load_kw ? `${rec.load_kw} kW in total` : null].filter(Boolean).join(' · ');
-  // other heaters that fit, one per family, so the visitor can compare with a tap
-  const alts = [];
-  if (r.input.family === 'any') {
-    const seen = new Set([rec.family]);
-    for (const o of r.options) if (o.status === 'current' && o.count != null && !seen.has(o.family) && FAM[o.family]) { seen.add(o.family); alts.push(o); }
-  }
   t.innerHTML = `
     ${r.warnings.map((w) => `<p class="warn">${esc(w)}</p>`).join('')}
     <div class="result">
       <div class="big">${rec.count}<small>${RC.lang === 'en' ? (rec.count === 1 ? 'heater' : 'heaters') : T(rec.count === 1 ? 'heater' : 'heaters')}</small></div>
       <div class="pick">
         <span class="ph">${fam.image ? `<img src="${img(fam.image)}" alt="${esc(fam.name)}">` : ''}</span>
-        <div><div class="nm">${esc(rec.name)}</div><div class="meta">${esc(meta)}</div></div>
+        <div><div class="nm">${esc(rec.name)}</div><div class="meta">${esc(metaOf(rec))}</div></div>
       </div>
     </div>
-    ${kitHtml(rec)}
-    ${alts.length ? `<div><span class="label" style="display:block;margin-bottom:10px">Also fits · tap to compare</span><div class="alts">${alts.slice(0, 4).map((o) =>
-      `<button type="button" data-pick="${o.family}"><b>${o.count}</b> × ${esc(FAM[o.family].name)}</button>`).join('')}</div></div>` : ''}
-    <p class="note">The full report below compares every model that fits and the controls each needs.</p>`;
+    <p class="ctl-line"><span class="k">Controls</span>${rec.controls.items.map((i) => `${i.qty} × ${esc(shortName(i.name))}`).join(' · ')} <a href="#spec">Specification</a></p>`;
   peek(String(rec.count), `${rec.count === 1 ? 'heater' : 'heaters'} · ${rec.name}`);
+}
+
+// The specification: the heater, what it does here, and the controls that run it.
+function renderSpec(r) {
+  const el = $('#spec');
+  const rec = r.recommended;
+  if (r.blocked || !rec) { el.innerHTML = ''; return; }
+  const fam = FAM[rec.family] || {};
+  const p = PROD[rec.id] || {};
+  const w = v(p.watts);
+  const out = w ? `${(w / 1000).toLocaleString(RC.locale)} kW each` : rec.btu_each ? `${rec.btu_each.toLocaleString('en-US')} BTU/hr each` : 'To confirm';
+  const mount = rec.style === 'freestanding' ? 'Freestanding' : `${(CONFIG.mounts[rec.mount] || {}).label || 'Built-in'}, ${toShow(r.input.mount_height_ft)} ${Region.uLen(RC)}`;
+  const facts = [
+    ['Heaters', `${rec.count}${rec.count_area ? ` (area needs ${rec.count_area})` : ''}`],
+    ['Output', out],
+    ['Coverage here', rec.coverage_effective ? `${Region.fmtArea(rec.coverage_effective, RC)} each` : 'To confirm'],
+    ['Mounting', mount],
+    ['Total load', rec.load_kw ? `${rec.load_kw} kW` : rec.fuel === 'gas' ? 'Gas' : 'To confirm'],
+    ['Space', Region.fmtArea(r.area, RC)],
+  ];
+  const alts = [];
+  if (r.input.family === 'any') {
+    const seen = new Set([rec.family]);
+    for (const o of r.options) if (o.status === 'current' && o.count != null && !seen.has(o.family) && FAM[o.family]) { seen.add(o.family); alts.push(o); }
+  }
+  el.innerHTML = `
+    <div class="spec-h"><h2 id="spec-h">Your specification</h2><span class="label">Recommended</span></div>
+    <div class="spec-grid">
+      <div class="spec-hero">
+        <span class="ph">${fam.image ? `<img src="${img(fam.image)}" alt="${esc(fam.name)}">` : ''}</span>
+        <div><p class="nm">${rec.count} × ${esc(rec.name)}</p>
+        <dl class="facts">${facts.map(([k, val]) => `<div><dt>${esc(k)}</dt><dd>${esc(val)}</dd></div>`).join('')}</dl></div>
+      </div>
+      <div>${kitHtml(rec)}
+        ${alts.length ? `<div class="alts-wrap"><span class="label">Also fits · tap to compare</span><div class="alts">${alts.slice(0, 4).map((o) =>
+          `<button type="button" data-pick="${o.family}"><b>${o.count}</b> × ${esc(FAM[o.family].name)}</button>`).join('')}</div></div>` : ''}
+      </div>
+    </div>
+    <p class="note">The full report below compares every model that fits and the controls each needs.</p>`;
 }
 
 function describe(r) {

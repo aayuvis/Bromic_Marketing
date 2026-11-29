@@ -1,0 +1,4 @@
+{
+  "_readme": "Reviewed vs not reviewed (owner, 29 Nov 2026). app/scripts/build.mjs marks Bromic's own published material reviewed and everything made in this project with AI not reviewed. When an asset has been through the owner's review process, flip it here (true) or with `reviewed: true` in its front matter or data record. Keys: item:<id>, item:<id>:<lang>, image:<id>, case:<id>, site:<url>, approval:<id>, paper:<id>, trend:<id>, guide:<dir>, retail:<id>, kit:<id>, designed:<id>, course:<id>, pm:<id>, campaign:<id>, tool:<dir>, video:<file>, icons.",
+  "overrides": {}
+}

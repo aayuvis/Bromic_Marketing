@@ -48,6 +48,11 @@
   const audChips = (it) => it.audience.map((a) => `<span class="chip">${esc(a)}</span>`).join('');
   const stgChips = (it) => it.stage.map((s) => `<span class="chip">${esc(STG[s]?.name || s)}</span>`).join('');
   const isGated = (it) => it.gated || GATED_TYPES.includes(it.type);
+  // Reviewed vs not reviewed (owner, 29 Nov 2026): computed by scripts/build.mjs on every record (`reviewed`, `review_basis`).
+  const rvBadge = (o, cls = '') => !o || typeof o.reviewed !== 'boolean' ? '' : `<span class="rvb ${o.reviewed ? 'rvb-ok' : 'rvb-no'}${cls ? ' ' + cls : ''}" title="${esc(o.review_basis || '')}">${o.reviewed ? 'Reviewed' : 'Not Reviewed'}</span>`;
+  const rvOf = (k, id) => (((H.rv || {})[k]) || {})[id];
+  const rvMatch = (o, want) => !want || (want === 'yes') === !!(o && o.reviewed);
+  const rvCount = (list) => list.filter((o) => o && o.reviewed === false).length;
   const itemsFor = (pred) => H.items.filter(pred);
   const unverified = (it) => it.sources.filter((s) => !s.verified).length;
 
@@ -248,7 +253,7 @@
         <h3>${esc(it.title)}</h3>
         ${it.summary ? `<p>${esc(it.summary)}</p>` : ''}
         <div class="chips">${audChips(it)}${stgChips(it)}</div>
-        <div class="meta"><span class="status ${esc(it.status)}">${esc(it.status.replace('-', ' '))}</span>
+        <div class="meta"><span class="status ${esc(it.status)}">${esc(it.status.replace('-', ' '))}${rvBadge(it)}</span>
           <span>${it.words ? it.words.toLocaleString() + ' words' : ''}${v ? ` · <span class="vcount">${v} to verify</span>` : ''}</span></div>
       </div></a>`;
   }
@@ -404,19 +409,19 @@
     const papersN = pdfList().length + (HUB.wpapers || []).length + ((HUB.trends || {}).reports || []).length + (HUB.vguides || []).length;
     const rv = HUB.review || [];
     const ws = [
-      { t: 'Knowledge', ic: 'idea', h: '#/knowledge', pic: img('l-010-070'), n: arts.length, u: 'articles and answers', p: [ok(arts), arts.length, 'approved'] },
-      { t: 'White Papers', ic: 'plan', h: '#/whitepapers', pic: img('t-001-000'), n: papersN, u: 'finished PDFs', p: null },
-      { t: 'Case Studies', ic: 'covered-patio', h: '#/cases', pic: img('l-016-131'), n: (CS.records || []).length, u: 'projects', p: [ok(csItems), csItems.length, 'drafts approved'] },
-      { t: 'Retail', ic: 'dealer', h: '#/retail', pic: img('l-001-000'), n: ((HUB.retail || {}).pages || []).length, u: 'one-pagers', p: null, extra: (HUB.retailKit || []).length ? `${HUB.retailKit.length} print-ready PDFs` : '' },
-      { t: 'Training', ic: 'exercise', h: '#/training', pic: img('l-010-075'), n: cReady.length, u: 'courses ready', p: [cReady.length, courses.length, 'courses built'] },
-      { t: 'Image Approvals', ic: 'check', h: '#/approvals', pic: rv[0] && rv.find((r) => r.status === 'approved' && r.thumb) ? `<img src="${esc(rv.find((r) => r.status === 'approved' && r.thumb).thumb)}" alt="" loading="lazy">` : img('t2-select-black'), n: imgPending.length, u: 'waiting', p: [rv.length - imgPending.length, rv.length, 'decided'] },
+      { t: 'Knowledge', ic: 'idea', h: '#/knowledge', pic: img('l-010-070'), n: arts.length, u: 'articles and answers', p: [ok(arts), arts.length, 'approved'], nr: rvCount(arts) },
+      { t: 'White Papers', ic: 'plan', h: '#/whitepapers', pic: img('t-001-000'), n: papersN, u: 'finished PDFs', p: null, nr: rvCount([...pdfList(), ...(HUB.wpapers || []), ...((HUB.trends || {}).reports || []), ...(HUB.vguides || [])]) },
+      { t: 'Case Studies', ic: 'covered-patio', h: '#/cases', pic: img('l-016-131'), n: (CS.records || []).length, u: 'projects', p: [ok(csItems), csItems.length, 'drafts approved'], nr: rvCount(CS.records || []) },
+      { t: 'Retail', ic: 'dealer', h: '#/retail', pic: img('l-001-000'), n: ((HUB.retail || {}).pages || []).length, u: 'one-pagers', p: null, extra: (HUB.retailKit || []).length ? `${HUB.retailKit.length} print-ready PDFs` : '', nr: rvCount([...((HUB.retail || {}).pages || []), ...(HUB.retailKit || [])]) },
+      { t: 'Training', ic: 'exercise', h: '#/training', pic: img('l-010-075'), n: cReady.length, u: 'courses ready', p: [cReady.length, courses.length, 'courses built'], nr: rvCount(courses) },
+      { t: 'Image Approvals', ic: 'check', h: '#/approvals', pic: rv[0] && rv.find((r) => r.status === 'approved' && r.thumb) ? `<img src="${esc(rv.find((r) => r.status === 'approved' && r.thumb).thumb)}" alt="" loading="lazy">` : img('t2-select-black'), n: imgPending.length, u: 'waiting', p: [rv.length - imgPending.length, rv.length, 'decided'], nr: rvCount(rv) },
     ];
     const bar = (a, b) => `<span class="pbar" aria-hidden="true"><i style="--w:${b ? Math.round(100 * a / b) : 0}%"></i></span>`;
     const wsCard = (w) => `<a class="pc ws" href="${w.h}"><span class="pc-pic">${w.pic}</span>
       <span class="pc-b"><span class="pc-k">${icon(w.ic, 'bi sm')}${esc(w.t)}</span>
         <span class="pc-n"><b data-count="${w.n}">${w.n}</b> ${esc(w.u)}</span>
         ${w.p ? `${bar(w.p[0], w.p[1])}<span class="pc-s">${w.p[0]} of ${w.p[1]} ${esc(w.p[2])}</span>` : `<span class="pc-s">${esc(w.extra || '')}</span>`}
-        <span class="pc-go">Continue ${ic.arrow}</span></span></a>`;
+        ${w.nr ? `<span class="rvb rvb-no rvb-lt" title="AI-generated, not yet through the review process">${w.nr} Not Reviewed</span>` : ''}<span class="pc-go">Continue ${ic.arrow}</span></span></a>`;
     // new this week: the newest dates the content itself carries
     const dOf = (i) => [i.updated, i.last_reviewed].filter(Boolean).sort().pop() || '';
     const newest = live.map((i) => [dOf(i), i]).filter(([d]) => d).sort((a, b) => b[0].localeCompare(a[0]) || (FLAGSHIP.includes(b[1].id) - FLAGSHIP.includes(a[1].id)));
@@ -428,14 +433,15 @@
       <div class="bx bx-hello"><span class="bx-k">${esc(now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }))}</span>
         <h2>${hello}</h2>
         <a class="nx-big" href="${next.h}"><b data-count="${next.n}">${next.n}</b><span>${esc(next.t)}</span></a>
-        <div class="bx-row"><a class="btn primary flame" href="${next.h}">${esc(next.b)} ${ic.arrow}</a></div></div>
+        <div class="bx-row"><a class="btn primary flame" href="${next.h}">${esc(next.b)} ${ic.arrow}</a></div>
+        ${(H.reviewSummary || {}).notReviewedPieces ? `<a class="rv-line" href="#/library?review=no" title="Everything made with AI is marked Not Reviewed until it goes through the review process${H.reviewSummary.notReviewedImages ? `; ${H.reviewSummary.notReviewedImages} images too` : ''}"><span class="rvb rvb-no">Not Reviewed</span><span><b>${H.reviewSummary.notReviewedPieces}</b> pieces not yet reviewed</span></a>` : ''}</div>
       <div class="bx bx-pipe"><div class="bx-pipe-h"><div><span class="bx-k">Review Pipeline</span><h3>From Draft To bromic.com</h3></div>
         <svg class="ring" viewBox="0 0 80 80" role="img" aria-label="${Math.round(pct * 100)}% approved or live"><circle cx="40" cy="40" r="34" class="ring-bg"/><circle cx="40" cy="40" r="34" class="ring-fg" style="--c:${C.toFixed(1)};--o:${(C * (1 - pct)).toFixed(1)}"/><text x="40" y="45" text-anchor="middle">${Math.round(pct * 100)}%</text></svg></div>
         <ol class="pipe">${steps.map(([t, n, h]) => `<li><a href="${h}"><span class="pipe-t">${esc(t)}</span><span class="pbar" aria-hidden="true"><i style="--w:${Math.max(n ? 3 : 0, Math.round(100 * n / maxS))}%"></i></span><b data-count="${n}">${n}</b></a></li>`).join('')}</ol>
         <p class="bx-foot">${done} of ${live.length} pieces approved or live</p></div>
       <div class="bx bx-fact" id="bx-fact">${factCard()}</div>
       <div class="bx bx-new"><span class="bx-k">New This Week</span><h3><span data-count="${thisWeek.length}">${thisWeek.length}</span> Pieces Updated</h3>
-        <ul class="nw">${thisWeek.slice(0, 5).map(([d, i]) => `<li><a href="#/item/${esc(i.id)}"><span class="nw-t">${esc(shortTitle(i.title))}</span><span class="nw-m">${esc(TYPES[i.type] || i.type)} · ${esc(fmtD(d))}</span></a></li>`).join('')}</ul>
+        <ul class="nw">${thisWeek.slice(0, 5).map(([d, i]) => `<li><a href="#/item/${esc(i.id)}"><span class="nw-t">${esc(shortTitle(i.title))}</span><span class="nw-m">${esc(TYPES[i.type] || i.type)} · ${esc(fmtD(d))}</span>${rvBadge(i)}</a></li>`).join('')}</ul>
         ${thisWeek.length > 5 ? `<a class="fp-more" href="#/library?shelf=all">See everything ${ic.arrow}</a>` : ''}</div>
       </section>
       <section class="fp-sec ws-sec" aria-labelledby="ws-h"><div class="fp-h"><span class="fp-k">Workspaces</span><h2 id="ws-h">Pick Up Where You Left Off</h2></div>
@@ -538,7 +544,7 @@
     const hero = it.hero || (it.type === 'tool' ? 't-009-025' : '');
     return `<a class="arow" href="#/item/${esc(it.id)}">
       <span class="arow-pic">${img(hero)}</span>
-      <span class="arow-main"><span class="label">${esc(TYPES[it.type] || it.type)}${hasPdf(it) ? ' · PDF' : ''}${it.origin === 'web-search' ? ' · Web find' : ''}</span>
+      <span class="arow-main"><span class="label">${esc(TYPES[it.type] || it.type)}${hasPdf(it) ? ' · PDF' : ''}${it.origin === 'web-search' ? ' · Web find' : ''}</span>${rvBadge(it)}
         <span class="arow-t">${esc(it.title)}</span>
         <span class="arow-for">For ${esc(it.audience.map((a) => (AUD_FRONT[a]?.short || AUD[a]?.name || a).toLowerCase()).join(', '))}</span></span>
       <span class="arow-st"><span class="status ${esc(it.status)}">${esc(PLAIN[it.status] || it.status)}</span></span>
@@ -608,19 +614,19 @@
       <section class="todo-sec" id="partial"><div class="todo-h"><h2>Case studies to finish</h2><p>Found on the web; each needs a call to the venue or installer for controls, photos and consent.</p></div>${list(partial, 'None.')}</section>`;
   }
 
-  function parseQ() { const q = new URLSearchParams((location.hash.split('?')[1]) || ''); return { stage: q.get('stage') || '', aud: q.get('aud') || '', type: q.get('type') || '', status: q.get('status') || '', gated: q.get('gated') || '', shelf: q.get('shelf') || '', view: q.get('view') || '', sort: q.get('sort') || 'journey' }; }
+  function parseQ() { const q = new URLSearchParams((location.hash.split('?')[1]) || ''); return { stage: q.get('stage') || '', aud: q.get('aud') || '', type: q.get('type') || '', status: q.get('status') || '', gated: q.get('gated') || '', shelf: q.get('shelf') || '', review: q.get('review') || '', view: q.get('view') || '', sort: q.get('sort') || 'journey' }; }
   function libHref(st) { const q = new URLSearchParams(); for (const [k, v] of Object.entries(st)) if (v && !(k === 'sort' && v === 'journey')) q.set(k, v); const s = q.toString(); return '#/library' + (s ? '?' + s : ''); }
   function match(it, st, skip) {
     return (skip === 'stage' || !st.stage || it.stage.includes(st.stage)) && (skip === 'aud' || !st.aud || it.audience.includes(st.aud))
       && (skip === 'type' || !st.type || it.type === st.type) && (skip === 'status' || !st.status || it.status === st.status)
-      && (skip === 'gated' || !st.gated || (st.gated === 'yes') === isGated(it)) && (skip === 'shelf' || !st.shelf || st.shelf === 'all' || shelfOf(it) === st.shelf) && (!searchTerm || hay(it).includes(searchTerm));
+      && (skip === 'gated' || !st.gated || (st.gated === 'yes') === isGated(it)) && (skip === 'shelf' || !st.shelf || st.shelf === 'all' || shelfOf(it) === st.shelf) && (skip === 'review' || rvMatch(it, st.review)) && (!searchTerm || hay(it).includes(searchTerm));
   }
   const hay = (it) => (hay.c ||= {})[it.id] ||= [it.id, it.title, it.summary, it.primary_keyword, ...it.secondary_keywords, it.ai_prompt, it.markdown, ...it.sources.map((s) => s.publisher + ' ' + s.title)].join(' ').toLowerCase();
   let searchTerm = '';
 
   function library() {
     const st = parseQ();
-    if (!searchTerm && !['stage', 'aud', 'type', 'status', 'gated', 'shelf'].some((k) => st[k])) return shelvesPage();
+    if (!searchTerm && !['stage', 'aud', 'type', 'status', 'gated', 'shelf', 'review'].some((k) => st[k])) return shelvesPage();
     const groups = [
       ['shelf', 'Where it goes', SHELVES.map((x) => [x.id, x.name])],
       ['stage', 'Buyer stage', SK.map((k) => [k, STG[k].name])],
@@ -628,6 +634,7 @@
       ['type', 'Type', Object.keys(TYPES).map((k) => [k, TYPES[k]])],
       ['gated', 'Access', [['yes', 'Behind a form'], ['no', 'Open to all']]],
       ['status', 'Status', STATUSES.concat('template').map((k) => [k, PLAIN[k] || k])],
+      ['review', 'Review', [['yes', 'Reviewed'], ['no', 'Not reviewed']]],
     ];
     const f = groups.map(([key, label, opts]) => `<div class="fgroup"><span class="label">${label}</span>${opts.map(([v, l]) => {
       const n = H.items.filter((i) => match(i, { ...st, [key]: v }, '')).length;
@@ -670,7 +677,7 @@
     <div class="ed-start">${(it.langs || []).length || hasUnits(it) ? contentBar('#/item/' + encodeURIComponent(it.id), ['en', ...(it.langs || [])], hasUnits(it)) : ''}${it.tr ? `<span class="cx-draft">${it.tr.status === 'machine-draft' ? 'Machine draft · native review pending' : esc(String(it.tr.status).replace(/-/g, ' '))}</span>` : ''}<button type="button" class="btn" data-edit-page>${ic.pen}${esc(STR('Edit this page'))}</button></div>
     ${hero ? `<div class="reader-hero">${img(hero, '', false)}${ED ? ED.heroButton(it) : ''}${it.hero_caption && hero === it.hero ? `<p class="hero-cap">${esc(it.hero_caption)}</p>` : ''}</div>` : ED && ED.active(it.id) ? `<div class="reader-hero ed-nohero">${ED.heroButton(it)}</div>` : ''}
     <div class="reader"><article>
-      <span class="label">${esc(TYPES[it.type] || it.type)} · ${esc(it.id)}${isGated(it) ? ' · Gated' : ''}</span>
+      <span class="label">${esc(TYPES[it.type] || it.type)} · ${esc(it.id)}${isGated(it) ? ' · Gated' : ''}</span>${rvBadge(it, 'rvb-head')}
       <h1>${ED ? ED.title(it) : esc(it.title)}</h1>
       ${it.summary || (ED && ED.active(it.id)) ? `<p class="dek">${ED ? ED.summary(it) : esc(it.summary)}</p>` : ''}
       ${tool ? `<p><a class="btn primary" href="#/tool/${esc(tool)}">${ic.arrow} ${esc(STR('Open the tool'))}</a></p>` : ''}
@@ -696,6 +703,7 @@
       ${cta ? `<a class="cta" href="${ctaAsset ? '#/assets/' + esc(cta.asset) : '#'}"><span><span class="label" style="color:inherit;opacity:.7">Call to action${cta.asset ? ' → ' + esc(cta.asset) : ''}</span><br>${esc(cta.label || '')}</span>${ic.arrow}</a>` : ''}
       <div class="panel"><h4>Details</h4><dl class="kv">
         <dt>Status</dt><dd><span class="status ${esc(it.status)}">${esc(it.status)}</span></dd>
+        <dt>Review</dt><dd>${rvBadge(it)}<br><span class="muted" style="font-size:13px">${esc(it.review_basis || '')}</span></dd>
         <dt>Audience</dt><dd>${it.audience.map((a) => esc(AUD[a]?.name || a)).join(', ')}</dd>
         <dt>Lifecycle</dt><dd>${it.stage.map((s) => esc(STG[s]?.name || s)).join(', ')}</dd>
         ${it.asset ? `<dt>Asset</dt><dd><a href="#/assets/${esc(it.asset)}">${esc(it.asset)} · ${esc(ASSET[it.asset]?.name || '')}</a></dd>` : ''}
@@ -775,28 +783,28 @@
   function tools() {
     const cards = H.items.filter((i) => i.type === 'tool');
     return `<div class="ph"><div><span class="label">Tools</span><h1>Plan Your Space</h1><p>Result on screen as a teaser; the full report sits behind the lead form. Every assumption lives in the tool's <code>config.json</code>.</p></div></div>
-    <div class="grid">${H.tools.map((t) => { const c = cards.find((i) => t.startsWith(i.asset || '#')) || {}; return `<a class="card" href="#/tool/${esc(t)}"><div class="ph-img">${img(c.hero || 't-009-025')}</div><div class="body"><span class="label">Tool · ${esc(t.split('-')[0])}</span><h3>${esc(c.title || t)}</h3>${c.summary ? `<p>${esc(c.summary)}</p>` : ''}<div class="meta"><span>Open ${ic.arrow.replace('<svg', '<svg width="12" height="12" style="fill:none;stroke:currentColor;stroke-width:1.8;vertical-align:-1px"')}</span></div></div></a>`; }).join('') || '<div class="empty">No tools built yet.</div>'}</div>`;
+    <div class="grid">${H.tools.map((t) => { const c = cards.find((i) => t.startsWith(i.asset || '#')) || {}; return `<a class="card" href="#/tool/${esc(t)}"><div class="ph-img">${img(c.hero || 't-009-025')}</div><div class="body"><span class="label">Tool · ${esc(t.split('-')[0])}</span><h3>${esc(c.title || t)}</h3>${c.summary ? `<p>${esc(c.summary)}</p>` : ''}<div class="meta">${rvBadge(rvOf('tool', t))}<span>Open ${ic.arrow.replace('<svg', '<svg width="12" height="12" style="fill:none;stroke:currentColor;stroke-width:1.8;vertical-align:-1px"')}</span></div></div></a>`; }).join('') || '<div class="empty">No tools built yet.</div>'}</div>`;
   }
   function tool(t) {
     const c = H.items.find((i) => i.type === 'tool' && t.startsWith(i.asset || '#'));
     return `<nav class="crumbs"><a href="#/tools">Tools</a><span>/</span><span>${esc(t)}</span></nav>
-      <div class="ph"><div><h1>${esc(c?.title || t)}</h1>${c?.summary ? `<p>${esc(c.summary)}</p>` : ''}</div>
+      <div class="ph"><div>${rvBadge(rvOf('tool', t), 'rvb-head')}<h1>${esc(c?.title || t)}</h1>${c?.summary ? `<p>${esc(c.summary)}</p>` : ''}</div>
       <div class="btns"><a class="btn" href="tools/${esc(t)}/index.html?region=us&lang=en${cMetric ? '&units=metric' : ''}${FRAMED ? '&framed=1' : ''}" target="_blank" rel="noopener">${ic.ext}Open full page</a>${c ? `<a class="btn" href="#/item/${esc(c.id)}">About this tool</a>` : ''}</div></div>
       <div class="ed-start">${contentBar('#/tool/' + encodeURIComponent(t), ['en'], true)}</div>
       <iframe class="tool-frame" src="tools/${esc(t)}/index.html?embed=1&region=us&lang=en${cMetric ? '&units=metric' : ''}${FRAMED ? '&framed=1' : ''}" title="${esc(c?.title || t)}"></iframe>`;
   }
 
-  let imgFilter = { product: '', aud: '', src: '' };
+  let imgFilter = { product: '', aud: '', src: '', rv: '' };
   function images() {
     const prods = [...new Set(H.images.map((i) => i.product.replace(/ \(.*\)$/, '')))].sort();
     const srcs = [...new Set(H.images.map((i) => i.source))];
-    const list = H.images.filter((i) => (!imgFilter.product || i.product.startsWith(imgFilter.product)) && (!imgFilter.aud || i.audiences.includes(imgFilter.aud) || i.audiences.includes('ALL')) && (!imgFilter.src || i.source === imgFilter.src));
+    const list = H.images.filter((i) => (!imgFilter.product || i.product.startsWith(imgFilter.product)) && (!imgFilter.aud || i.audiences.includes(imgFilter.aud) || i.audiences.includes('ALL')) && (!imgFilter.src || i.source === imgFilter.src) && rvMatch(i, imgFilter.rv === 'Reviewed' ? 'yes' : imgFilter.rv === 'Not reviewed' ? 'no' : ''));
     const sel = (k, opts, label) => `<label class="muted" style="font-size:13px">${label} <select data-imgf="${k}"><option value="">All</option>${opts.map((o) => `<option ${imgFilter[k] === o ? 'selected' : ''}>${esc(o)}</option>`).join('')}</select></label>`;
     return `<div class="ph"><div><span class="label">Image library</span><h1>The Bromic Image Library</h1><p>bromic.com photography (case studies, gallery, product pages), the Lookbook 2026, Trends 2026 and the 2021 Planning Guide. Order of preference: bromic.com → Bromic asset library → Bromic publications → generated, labelled.</p></div></div>
       <div class="callout"><b>bromic.com:</b> <code>python3 scripts/bromic_site_images.py fetch</code> pulls every image the site inventory names; <code>sheets</code> makes contact sheets to look at; <code>ingest</code> adds the kept ones with their page link. Rights stay [[VERIFY]] until Marketing confirms.</div>
       <div class="callout"><b>Add images:</b> drop files into <code>images/inbox/</code> in the Bromic_Marketing repo, then run <code>python3 scripts/ingest_images.py</code> — they are resized, tagged and appear here on the next build.</div>
-      <div class="toolbar"><span class="muted">${list.length} images</span><span class="btns">${sel('product', prods, 'Product')}${sel('aud', AK, 'Audience')}${sel('src', srcs, 'Source')}</span></div>
-      <div class="masonry">${list.map((i) => `<button class="tile" data-img="${i.id}"><img src="${i.thumb}" alt="${esc(i.alt)}" loading="lazy" width="${i.w}" height="${i.h}"><span class="cap"><span><b>${esc(i.product)}</b><br>${esc(i.setting)}</span><span>${(H.usage[i.id] || []).length ? (H.usage[i.id].length + '×') : ''}</span></span></button>`).join('')}</div>`;
+      <div class="toolbar"><span class="muted">${list.length} images</span><span class="btns">${sel('product', prods, 'Product')}${sel('aud', AK, 'Audience')}${sel('src', srcs, 'Source')}${sel('rv', ['Reviewed', 'Not reviewed'], 'Review')}</span></div>
+      <div class="masonry">${list.map((i) => `<button class="tile" data-img="${i.id}"><img src="${i.thumb}" alt="${esc(i.alt)}" loading="lazy" width="${i.w}" height="${i.h}"><span class="cap"><span><b>${esc(i.product)}</b><br>${esc(i.setting)}<br>${rvBadge(i)}</span><span>${(H.usage[i.id] || []).length ? (H.usage[i.id].length + '×') : ''}</span></span></button>`).join('')}</div>`;
   }
   function lightbox(id) {
     const i = IMG[id]; if (!i) return;
@@ -804,8 +812,8 @@
     const el = document.createElement('div');
     el.className = 'lightbox'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', i.alt);
     el.innerHTML = `<div class="pic"><img src="${i.file}" alt="${esc(i.alt)}"></div><button class="x" aria-label="Close">×</button>
-      <aside><span class="label">${esc(i.id)}</span><h3 style="font-size:22px;margin:8px 0 12px">${esc(i.product)}</h3><p style="margin:0 0 16px">${esc(i.alt)}</p>
-      <dl class="kv"><dt>Setting</dt><dd>${esc(i.setting)}</dd><dt>Audience</dt><dd>${i.audiences.join(', ')}</dd><dt>Source</dt><dd>${i.page_url ? `<a href="${esc(i.page_url)}" target="_blank" rel="noopener">${esc(i.source)}</a>${i.used_on && i.used_on.length > 1 ? ` (+${i.used_on.length - 1} pages)` : ''}` : `${esc(i.source)}, p.${i.page}`}</dd>${i.notes ? `<dt>Note</dt><dd>${esc(i.notes)}</dd>` : ''}<dt>Size</dt><dd>${i.w}×${i.h}, ${i.orientation}</dd><dt>Rights</dt><dd>${esc(i.rights)}</dd>
+      <aside><span class="label">${esc(i.id)}</span>${rvBadge(i, 'rvb-head')}<h3 style="font-size:22px;margin:8px 0 12px">${esc(i.product)}</h3><p style="margin:0 0 16px">${esc(i.alt)}</p>
+      <dl class="kv"><dt>Setting</dt><dd>${esc(i.setting)}</dd><dt>Audience</dt><dd>${i.audiences.join(', ')}</dd><dt>Source</dt><dd>${i.page_url ? `<a href="${esc(i.page_url)}" target="_blank" rel="noopener">${esc(i.source)}</a>${i.used_on && i.used_on.length > 1 ? ` (+${i.used_on.length - 1} pages)` : ''}` : `${esc(i.source)}, p.${i.page}`}</dd>${i.notes ? `<dt>Note</dt><dd>${esc(i.notes)}</dd>` : ''}<dt>Size</dt><dd>${i.w}×${i.h}, ${i.orientation}</dd><dt>Rights</dt><dd>${esc(i.rights)}</dd><dt>Review</dt><dd>${esc(i.review_basis || '')}</dd>
       <dt>Used in</dt><dd>${used.length ? used.map((u) => `<a href="#/item/${esc(u)}">${esc(u)}</a>`).join(', ') : 'Not yet'}</dd></dl>
       <div class="btns" style="margin-top:18px"><button class="btn" data-copyid="${esc(i.id)}">${ic.copy}Copy id</button><button class="btn" data-fbel="image:${esc(i.id)}" data-fblabel="Image ${esc(i.id)}">${ic.chat}Feedback</button><a class="btn no-frame" href="${i.file}" download>${ic.down}Download</a></div></aside>`;
     const close = () => { el.remove(); document.removeEventListener('keydown', k); };
@@ -851,15 +859,15 @@
   function whitepapersPage() {
     const TRS = (HUB.trends && HUB.trends.reports) || [], VGL = HUB.vguides || [];
     const seen = new Set(), uniq = (t) => { const k = String(t).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); if (seen.has(k)) return false; seen.add(k); return true; };
-    const tile = (href, cover, label, title, pdf, open) => `<article class="wp-tile"><a class="wp-cover" href="${href}">${cover}</a><div class="wp-body"><span class="label">${esc(label)}</span><h3><a href="${href}">${esc(title)}</a></h3>
+    const tile = (href, cover, label, title, pdf, open, rv) => `<article class="wp-tile"><a class="wp-cover" href="${href}">${cover}</a><div class="wp-body"><span class="label">${esc(label)}</span>${rvBadge(rv)}<h3><a href="${href}">${esc(title)}</a></h3>
       <div class="wp-btns">${pdf ? `<a class="btn primary" href="${esc(pdf)}" download>${ic.down}PDF</a>` : ''}${open ? `<a class="btn" href="${esc(open)}" target="_blank" rel="noopener">${ic.ext}Open</a>` : ''}</div></div></article>`;
     const pic = (src, alt) => `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy">`;
-    const trends = TRS.filter((r) => uniq(r.title + ' ' + r.region)).map((r) => tile('#/trends', pic(`trends-2027/${r.id}/cover-letter.webp`, 'Cover of ' + r.title + ', ' + r.region), 'Trend report · ' + r.region, r.title + ' · ' + r.region, `trends-2027/${r.id}/${r.file}-Letter.pdf`, `trends-2027/${r.id}/index.html`));
-    const guides = VGL.filter((g) => uniq(g.title)).map((g) => tile('#/guides', pic(`${g.dir}/${g.cover}`, 'Cover of ' + g.title), 'Planning guide', g.title.split('·').pop().trim(), `${g.dir}/${g.file}.pdf`, ''));
+    const trends = TRS.filter((r) => uniq(r.title + ' ' + r.region)).map((r) => tile('#/trends', pic(`trends-2027/${r.id}/cover-letter.webp`, 'Cover of ' + r.title + ', ' + r.region), 'Trend report · ' + r.region, r.title + ' · ' + r.region, `trends-2027/${r.id}/${r.file}-Letter.pdf`, `trends-2027/${r.id}/index.html`, r));
+    const guides = VGL.filter((g) => uniq(g.title)).map((g) => tile('#/guides', pic(`${g.dir}/${g.cover}`, 'Cover of ' + g.title), 'Planning guide', g.title.split('·').pop().trim(), `${g.dir}/${g.file}.pdf`, '', g));
     const L = pdfList().filter((it) => uniq(it.title));
     const twin = (it) => L.filter((x) => shortTitle(x.title) === shortTitle(it.title)).length > 1;  // three statistics pages share a short title: name each by its subtitle
-    const rest = L.map((it) => tile(`#/item/${esc(it.id)}`, DZ[it.id] && DZ[it.id].thumbHref ? pic(DZ[it.id].thumbHref, 'Cover of ' + it.title) : img(it.hero), (TYPES[it.type] || it.type) + (twin(it) ? ' · ' + shortTitle(it.title) : ''), twin(it) ? it.title.split(/[:—]/).slice(1).join(':').trim() || it.title : shortTitle(it.title), FRAMED ? '' : pdfHref(it), FRAMED ? '' : pdfHref(it)));
-    const papers = (HUB.wpapers || []).filter((w) => uniq(w.title)).map((w) => tile(`${w.dir}/letter.html`, pic(`${w.dir}/${w.cover}`, 'Cover of ' + w.title), w.label || 'White paper', w.title, `${w.dir}/${w.file}.pdf`, `${w.dir}/letter.html`));
+    const rest = L.map((it) => tile(`#/item/${esc(it.id)}`, DZ[it.id] && DZ[it.id].thumbHref ? pic(DZ[it.id].thumbHref, 'Cover of ' + it.title) : img(it.hero), (TYPES[it.type] || it.type) + (twin(it) ? ' · ' + shortTitle(it.title) : ''), twin(it) ? it.title.split(/[:—]/).slice(1).join(':').trim() || it.title : shortTitle(it.title), FRAMED ? '' : pdfHref(it), FRAMED ? '' : pdfHref(it), it));
+    const papers = (HUB.wpapers || []).filter((w) => uniq(w.title)).map((w) => tile(`${w.dir}/letter.html`, pic(`${w.dir}/${w.cover}`, 'Cover of ' + w.title), w.label || 'White paper', w.title, `${w.dir}/${w.file}.pdf`, `${w.dir}/letter.html`, w));
     const total = papers.length + trends.length + guides.length + rest.length;
     const sec = (h, a) => a.length ? `<h2 class="dl-h">${h} <span class="wp-n">${a.length}</span></h2><div class="wp-grid">${a.join('')}</div>` : '';
     return `<div class="wp-head"><span class="label">White papers</span><h1>White Papers</h1><span class="muted">${total} documents, each a finished PDF</span></div>
@@ -870,17 +878,17 @@
   function signature() {
     const TRS = (HUB.trends && HUB.trends.reports) || [], VGL = HUB.vguides || [];
     const pic = (src, alt) => `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy">`;
-    const tile = (href, cover, label, title, pdf) => `<article class="wp-tile"><a class="wp-cover" href="${href}">${cover}</a><div class="wp-body"><span class="label">${esc(label)}</span><h3><a href="${href}">${esc(title)}</a></h3><div class="wp-btns">${pdf && !FRAMED ? `<a class="btn primary" href="${esc(pdf)}" download>${ic.down}PDF</a>` : ''}<a class="btn" href="${href}">${ic.arrow}Open</a></div></div></article>`;
+    const tile = (href, cover, label, title, pdf, rv) => `<article class="wp-tile"><a class="wp-cover" href="${href}">${cover}</a><div class="wp-body"><span class="label">${esc(label)}</span>${rvBadge(rv)}<h3><a href="${href}">${esc(title)}</a></h3><div class="wp-btns">${pdf && !FRAMED ? `<a class="btn primary" href="${esc(pdf)}" download>${ic.down}PDF</a>` : ''}<a class="btn" href="${href}">${ic.arrow}Open</a></div></div></article>`;
     const out = [];
-    for (const w of HUB.wpapers || []) out.push(tile(`${w.dir}/letter.html`, pic(`${w.dir}/${w.cover}`, 'Cover of ' + w.title), w.label || 'White paper', w.title, `${w.dir}/${w.file}.pdf`));
+    for (const w of HUB.wpapers || []) out.push(tile(`${w.dir}/letter.html`, pic(`${w.dir}/${w.cover}`, 'Cover of ' + w.title), w.label || 'White paper', w.title, `${w.dir}/${w.file}.pdf`, w));
     const tr = TRS.find((r) => /north america/i.test(r.region)) || TRS[0];
-    if (tr) out.push(tile('#/trends', pic(`trends-2027/${tr.id}/cover-letter.webp`, 'Cover of ' + tr.title), 'Trend report · ' + tr.region, tr.title + ' · ' + tr.region, `trends-2027/${tr.id}/${tr.file}-Letter.pdf`));
+    if (tr) out.push(tile('#/trends', pic(`trends-2027/${tr.id}/cover-letter.webp`, 'Cover of ' + tr.title), 'Trend report · ' + tr.region, tr.title + ' · ' + tr.region, `trends-2027/${tr.id}/${tr.file}-Letter.pdf`, tr));
     const g = VGL.find((x) => /pro/i.test(x.title)) || VGL[0];
-    if (g) out.push(tile('#/guides', pic(`${g.dir}/${g.cover}`, 'Cover of ' + g.title), 'Planning guide', g.title, `${g.dir}/${g.file}.pdf`));
+    if (g) out.push(tile('#/guides', pic(`${g.dir}/${g.cover}`, 'Cover of ' + g.title), 'Planning guide', g.title, `${g.dir}/${g.file}.pdf`, g));
     for (const id of ['A11', 'A01-stats', 'A01-stats-au', 'A01-stats-eu']) {
       const it = ITEM[id], z = DZ[id]; if (!it || !z) continue;
       const sub = it.title.split(/[:—]/).slice(1).join(':').trim();
-      out.push(tile(`#/item/${esc(id)}`, z.thumbHref ? pic(z.thumbHref, 'Cover of ' + it.title) : img(it.hero), TYPES[it.type] || it.type, /stats/.test(id) && sub ? sub : (z.title || shortTitle(it.title)), pdfHref(it)));
+      out.push(tile(`#/item/${esc(id)}`, z.thumbHref ? pic(z.thumbHref, 'Cover of ' + it.title) : img(it.hero), TYPES[it.type] || it.type, /stats/.test(id) && sub ? sub : (z.title || shortTitle(it.title)), pdfHref(it), it));
     }
     return out.join('');
   }
@@ -895,7 +903,7 @@
     const after = P.length - n('merged') - n('retired');
     const list = P.filter((r) => !blogF || kind(r) === blogF || (blogF === 'post' && kind(r) === 'post'));
     const pill = { post: '<span class="chip solid">New post</span>', merged: '<span class="chip">Merged, 301</span>', article: '<span class="chip ok">Hub article</span>', retired: '<span class="chip warn">Retire / unpublish</span>', todo: '<span class="chip warn">Not yet written</span>' };
-    const tgt = (r) => { const id = r.post || r.into || r.article; const it = id && ITEM[id]; return it ? `<a href="#/item/${esc(id)}">${esc(id)} · ${esc(it.title)}</a>${r.into ? ' <span class="muted">(merged into)</span>' : ''}<br><span class="muted" style="font-size:12.5px">${esc(it.status)} · ${it.words.toLocaleString()} words${it.verifies.length ? ` · <span class="vcount">${it.verifies.length} to verify</span>` : ''}</span>` : `<span class="muted">${esc(r.why).slice(0, 140)}</span>`; };
+    const tgt = (r) => { const id = r.post || r.into || r.article; const it = id && ITEM[id]; return it ? `<a href="#/item/${esc(id)}">${esc(id)} · ${esc(it.title)}</a>${r.into ? ' <span class="muted">(merged into)</span>' : ''} ${rvBadge(it)}<br><span class="muted" style="font-size:12.5px">${esc(it.status)} · ${it.words.toLocaleString()} words${it.verifies.length ? ` · <span class="vcount">${it.verifies.length} to verify</span>` : ''}</span>` : `<span class="muted">${esc(r.why).slice(0, 140)}</span>`; };
     const words = posts.reduce((a, i) => a + i.words, 0);
     return `<div class="ph"><div><span class="label">Blog</span><h1>The Bromic Blog, Renewed</h1><p>${P.length} live posts become ${after}: each keeps its URL (the SEO plan recovers existing pages rather than adding new ones), merged posts redirect into the strongest one, and every rewrite follows the answer-first template with its controls, sources and one next step.</p></div></div>
       <div class="stats"><div class="stat"><span class="label">Live today</span><b>${P.length}</b><span class="sub">posts on bromic.com/blog</span></div>
@@ -905,7 +913,7 @@
         <div class="stat"><span class="label">Retire</span><b>${n('retired')}</b><span class="sub">${n('todo') ? n('todo') + ' still to write' : 'nothing left to write'}</span></div></div>
       <div class="toolbar" style="margin-top:22px"><span class="muted">${list.length} of ${P.length} live posts</span><span class="btns"><label class="muted" style="font-size:13px">Show <select data-blogf><option value="">All</option>${['post', 'merged', 'article', 'retired', 'todo'].map((k) => `<option value="${k}" ${blogF === k ? 'selected' : ''}>${{ post: 'New posts', merged: 'Merged', article: 'Hub articles', retired: 'Retire', todo: 'Not yet written' }[k]}</option>`).join('')}</select></label></span></div>
       <div class="tbl-wrap"><table class="data"><thead><tr><th>Live post</th><th>Cell</th><th>Call</th><th>Replaced by</th></tr></thead><tbody>
-      ${list.map((r) => `<tr><td style="min-width:220px"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a></td><td><a href="#/journey/${esc(r.cell)}">${esc(r.cell)}</a></td><td style="min-width:150px">${pill[kind(r)]}<br><span class="muted" style="font-size:12.5px">${esc(r.call)}</span></td><td style="min-width:260px">${tgt(r)}</td></tr>`).join('')}
+      ${list.map((r) => `<tr><td style="min-width:220px"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a><br>${rvBadge({ reviewed: true, review_basis: 'Bromic published blog post' })}</td><td><a href="#/journey/${esc(r.cell)}">${esc(r.cell)}</a></td><td style="min-width:150px">${pill[kind(r)]}<br><span class="muted" style="font-size:12.5px">${esc(r.call)}</span></td><td style="min-width:260px">${tgt(r)}</td></tr>`).join('')}
       </tbody></table></div>
       <p class="muted" style="font-size:13px;margin-top:14px">The redirect plan and the reasons behind each call: <a href="#/item/R-BLOG-AUDIT">Blog audit</a> · ownership of each search intent: <a href="#/item/R-SEO-AEO">SEO and AEO gap analysis</a>.</p>`;
   }
@@ -913,11 +921,11 @@
   // ---------- case studies: library, whitespace, capture ----------
   const CS = H.cs || { records: [], tax: null, collections: [], targets: [] };
   const TG = (g, id) => CS.tax?.groups[g]?.tags.find((t) => t.id === id)?.label || id;
-  let csF = {}; let csKind = 'all'; let csColl = ''; let wsF = { product: '', space: '', install: '' };
+  let csF = {}; let csKind = 'all'; let csRev = ''; let csColl = ''; let wsF = { product: '', space: '', install: '' };
   const matchQ = (r, q) => Object.entries(q).every(([g, ids]) => !ids.length || ids.some((id) => (r.tags[g] || []).includes(id)));
   function csList() {
     const coll = CS.collections.find((c) => c.id === csColl);
-    return CS.records.filter((r) => (csKind === 'all' || (csKind === 'written' ? r.kind === 'case-study' : csKind === 'web' ? r.kind === 'web-find' : r.kind === 'project' && !r.written_as))
+    return CS.records.filter((r) => rvMatch(r, csRev) && (csKind === 'all' || (csKind === 'written' ? r.kind === 'case-study' : csKind === 'web' ? r.kind === 'web-find' : r.kind === 'project' && !r.written_as))
       && matchQ(r, csF) && (!coll || matchQ(r, coll.query) || (coll.named || []).includes(r.id))
       && (!searchTerm || [r.title, r.customer, r.location, r.summary].join(' ').toLowerCase().includes(searchTerm)));
   }
@@ -928,7 +936,7 @@
   function csTile(r) {
     // One source tag, top right (owner, 23 Nov 2026): the site the story comes from, e.g. bromic.com, patioheatandshade.com.
     let host = ''; try { host = r.url ? new URL(r.url).hostname.replace(/^www\./, '') : ''; } catch (e) { host = ''; }
-    return `<a class="cs-tile" href="#/cases/${encodeURIComponent(r.id)}" data-cstile="${esc(r.id)}"><span class="cs-tile-img">${csThumb(r)}${host ? `<span class="cs-src">${esc(host)}</span>` : ''}</span><span class="cs-tile-b"><b class="cs-tile-t">${esc(r.title || r.customer || r.id)}</b><span class="cs-tile-l">${esc(r.location || '')}</span></span></a>`;
+    return `<a class="cs-tile" href="#/cases/${encodeURIComponent(r.id)}" data-cstile="${esc(r.id)}"><span class="cs-tile-img">${csThumb(r)}${host ? `<span class="cs-src">${esc(host)}</span>` : ''}</span><span class="cs-tile-b"><b class="cs-tile-t">${esc(r.title || r.customer || r.id)}</b><span class="cs-tile-l">${esc(r.location || '')}</span>${rvBadge(r)}</span></a>`;
   }
   function csDetail(r) {
     const img = r.images?.length ? IMG[r.images[0]] : null;
@@ -936,7 +944,7 @@
     const badge = r.kind === 'web-find' ? (r.case_study_item ? `<a class="chip solid" href="#/item/${esc(r.case_study_item)}">Case-study draft ${esc(r.case_study_item)}</a><span class="chip">Found on the web</span>` : '<span class="chip warn">Web lead: confirm</span>') : r.kind === 'case-study' ? (r.read === 'search-snippet-only' ? '<span class="chip warn">Search listing only</span>' : '<span class="chip solid">Case study</span>') : r.written_as ? '<span class="chip">Photos of a written study</span>' : '<span class="chip">Photos only, not written up</span>';
     const z = DZC[r.id] || (r.case_study_item && DZ[r.case_study_item]);
     return `<article class="cs-detail">${img ? `<figure class="cs-d-img"><img src="${img.file || img.thumb}" alt="${esc(img.alt)}"></figure>` : '<div class="cs-d-img none">No photo in the library yet</div>'}
-      <div class="cs-d-body"><div class="row gap">${badge}${(r.tags.market || []).map((m) => `<span class="chip">${esc(m)}</span>`).join('')}${r.year ? `<span class="muted" style="font-size:13px">${r.year}</span>` : ''}</div>
+      <div class="cs-d-body"><div class="row gap">${rvBadge(r)}${badge}${(r.tags.market || []).map((m) => `<span class="chip">${esc(m)}</span>`).join('')}${r.year ? `<span class="muted" style="font-size:13px">${r.year}</span>` : ''}</div>
       <h2 id="cs-d-title">${esc(r.title || r.customer || r.id)}</h2>
       <p class="muted cs-d-loc">${esc(r.location || '')}</p>${r.summary ? `<p>${esc(r.summary)}</p>` : ''}
       ${chips ? `<div class="chips">${chips}</div>` : ''}
@@ -972,7 +980,7 @@
     if (!CS.tax) return '<div class="empty">No case-study data. Run <code>python3 scripts/build_case_studies.py</code>.</div>';
     const list = csList();
     const groupSel = (g) => `<label class="cs-f"><span class="label">${esc(CS.tax.groups[g].label)}</span><select data-csf="${g}"><option value="">All</option>${CS.tax.groups[g].tags.filter((t) => CS.records.some((r) => (r.tags[g] || []).includes(t.id))).map((t) => `<option value="${t.id}" ${(csF[g] || [])[0] === t.id ? 'selected' : ''}>${esc(t.label)}</option>`).join('')}</select></label>`;
-    const nOn = Object.values(csF).filter((x) => x.length).length + (csKind !== 'all' ? 1 : 0);
+    const nOn = Object.values(csF).filter((x) => x.length).length + (csKind !== 'all' ? 1 : 0) + (csRev ? 1 : 0);
     const pills = CS.collections.map((c) => { const n = CS.records.filter((r) => matchQ(r, c.query) || (c.named || []).includes(r.id)).length; const r0 = CS.records.find((r) => ((c.named || []).includes(r.id) || matchQ(r, c.query)) && r.images?.length); const im = r0 && IMG[r0.images[0]];
       return `<button class="cs-pill ${csColl === c.id ? 'on' : ''}" data-cscoll="${c.id}" aria-pressed="${csColl === c.id}" title="${esc(c.place || '')}">${im ? `<img src="${im.thumb}" alt="" loading="lazy">` : '<span class="cs-pill-none"></span>'}<span>${esc(c.title)}</span><small>${n}</small></button>`; }).join('');
     const deck = csColl ? (() => { const c = CS.collections.find((x) => x.id === csColl); return (c.deck_only || []).length ? `<p class="cs-deck"><b>${esc(c.title)}: in the sales deck, not on any Bromic site.</b> ${c.deck_only.map((d) => `${esc(d.place)} <a href="#/cases/capture?segment=${esc((c.query.segment || [''])[0])}&market=${esc(d.market)}">Capture it</a>`).join(' · ')}</p>` : ''; })() : '';
@@ -983,6 +991,7 @@
         <aside class="cs-side" id="cs-side" aria-label="Filters">
           <div class="cs-side-h"><span class="label">Filters</span><button type="button" class="cs-side-x" data-csside-x aria-label="Close filters">×</button></div>
           <label class="cs-f"><span class="label">Show</span><select data-cskind><option value="all" ${csKind === 'all' ? 'selected' : ''}>All</option><option value="written" ${csKind === 'written' ? 'selected' : ''}>Written case studies</option><option value="photos" ${csKind === 'photos' ? 'selected' : ''}>Photo-only projects</option><option value="web" ${csKind === 'web' ? 'selected' : ''}>Found on the web</option></select></label>
+          <label class="cs-f"><span class="label">Review</span><select data-csrev><option value="">All</option><option value="yes" ${csRev === 'yes' ? 'selected' : ''}>Reviewed</option><option value="no" ${csRev === 'no' ? 'selected' : ''}>Not reviewed</option></select></label>
           ${['segment', 'market', 'space', 'install', 'product', 'theme', 'proof', 'origin', 'evidence', 'completeness'].filter((g) => CS.tax.groups[g]).map(groupSel).join('')}
           ${csColl || nOn ? '<button class="btn cs-clear" data-csclear>Clear all</button>' : ''}
         </aside>
@@ -1071,7 +1080,7 @@
       </tbody></table></div><p class="muted" style="font-size:13px">Pages per cell (a page can sit in several). Pale cells are where bromic.com has least to offer that reader.</p></div>
       <div><div class="sec-h"><h2>By type</h2></div><ul class="list">${kinds.map((k) => `<li><button class="row linkish" data-sitef-kind="${k}"><span class="t" style="font-size:16px">${esc(KINDS[k])}</span><span class="muted">${S.filter((r) => r.kind === k).length}</span></button></li>`).join('')}</ul></div></div>
       <div class="toolbar"><span class="muted">${list.length} of ${words.length} pages${searchTerm ? ` matching “${esc(searchTerm)}”` : ''}</span><span class="btns">${sel('kind', kinds.filter((k) => k !== 'gallery'), 'Type', KINDS)}${sel('market', [...new Set(words.map((r) => r.market).filter(Boolean))].sort(), 'Market')}${sel('aud', AK, 'Audience')}${sel('stg', SK, 'Stage', Object.fromEntries(SK.map((s) => [s, STG[s].name])))}<label class="muted" style="font-size:13px"><input type="checkbox" data-sitef="issues" ${siteF.issues ? 'checked' : ''}> With issues</label></span></div>
-      <div class="sitelist">${list.map((r) => `<details class="oq"><summary><span class="chip">${esc(KINDS[r.kind] || r.kind)}</span> <b>${esc(r.title || r.url)}</b>${r.market ? ` <span class="chip">${esc(r.market)}</span>` : ''}${r.read === 'search-snippet-only' ? ' <span class="chip warn">Search listing only</span>' : ''} <span class="muted" style="font-size:13px">${r.audience.join(' ')} · ${r.stage.join(' ')}${r.issues.length ? ` · <span class="vcount">${r.issues.length} issue${r.issues.length > 1 ? 's' : ''}</span>` : ''}</span></summary>
+      <div class="sitelist">${list.map((r) => `<details class="oq"><summary><span class="chip">${esc(KINDS[r.kind] || r.kind)}</span>${rvBadge(r)} <b>${esc(r.title || r.url)}</b>${r.market ? ` <span class="chip">${esc(r.market)}</span>` : ''}${r.read === 'search-snippet-only' ? ' <span class="chip warn">Search listing only</span>' : ''} <span class="muted" style="font-size:13px">${r.audience.join(' ')} · ${r.stage.join(' ')}${r.issues.length ? ` · <span class="vcount">${r.issues.length} issue${r.issues.length > 1 ? 's' : ''}</span>` : ''}</span></summary>
         <p>${esc(r.summary)}</p>${r.q ? `<p class="muted">Answers: “${esc(r.q)}”</p>` : ''}
         <dl class="kv"><dt>URL</dt><dd>${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.url.replace(/^https:\/\/www\./, ''))}</a>` : 'No URL found'}${r.also && r.also.length ? ` · also on <a href="${esc(r.also[0])}" target="_blank" rel="noopener">bromic.com.au</a>` : ''}</dd>
         ${r.customer ? `<dt>Customer</dt><dd>${esc(r.customer)}${r.location ? ', ' + esc(r.location) : ''}${r.segment ? ' · ' + esc(r.segment) : ''}</dd>` : ''}
@@ -1264,7 +1273,7 @@
         </tbody></table></div>` : '<div class="empty">Research in progress.</div>'}`;
     }
     const srcs = P.sources || [];
-    return `<div class="ph"><div><span class="label">Product marketing</span><h1>${esc(P.name)}</h1><p>${esc(P.launch.summary)}</p></div>
+    return `<div class="ph"><div><span class="label">Product marketing</span>${rvBadge(P, 'rvb-head')}<h1>${esc(P.name)}</h1><p>${esc(P.launch.summary)}</p></div>
       ${all.length > 1 ? `<label class="who-pick"><span class="label">Product</span><select id="pmprod">${all.map((x) => `<option value="${esc(x.id)}" ${x.id === P.id ? 'selected' : ''}>${esc(x.short || x.name)}</option>`).join('')}</select></label>` : ''}</div>
       ${P.deck ? `<p><a class="btn primary" href="${esc(P.deck)}" download>${ic.down}Download the launch playbook (PowerPoint)</a></p>` : ''}
       ${(P.tiers || []).length ? `<div class="pm-tiers">${tierCards}</div>` : ''}
@@ -1360,7 +1369,7 @@
     return `<section class="cm">
       <div class="cm-logo"><img class="lg-dark" src="images/portfolio/bromic-logo.png" alt="Bromic Heating"><img class="lg-light" src="images/portfolio/bromic-logo-white.png" alt="" aria-hidden="true"></div>
       <header class="cm-hero${cmTab === 'platform' ? '' : ' slim'}"><div><span class="label">${esc(I.kicker || 'Campaign')}</span><h1>${esc(cmTab === 'platform' ? (I.headline || C.name) : C.name)}</h1>${cmTab === 'platform' ? (I.lines || []).map((l) => `<p>${esc(l)}</p>`).join('') : ''}
-        <div class="cm-meta"><span><b>Promise</b> ${esc(C.promise)}</span><span><b>Endline</b> ${esc(C.endline)}</span><span><b>Markets</b> ${esc((C.markets || []).join(' and '))}</span><span><b>Status</b> ${esc(C.status)}</span></div></div>
+        <div class="cm-meta"><span><b>Promise</b> ${esc(C.promise)}</span><span><b>Endline</b> ${esc(C.endline)}</span><span><b>Markets</b> ${esc((C.markets || []).join(' and '))}</span><span><b>Status</b> ${esc(C.status)}</span>${rvBadge(C)}</div></div>
         ${C.films?.[0] && cmTab === 'platform' ? `<div class="cm-hero-pic">${pic(C.films[0].img_warm)}</div>` : ''}</header>
       ${all.length > 1 ? `<select id="cmsel">${all.map((c) => `<option value="${esc(c.id)}"${c.id === C.id ? ' selected' : ''}>${esc(c.name)}</option>`).join('')}</select>` : ''}
       <nav class="pm-tabs" role="tablist">${tabs.map(([k, l]) => `<button type="button" role="tab" aria-selected="${cmTab === k}" data-cmtab="${k}">${l}</button>`).join('')}</nav>
@@ -1380,7 +1389,7 @@
     { id: 'live', name: 'Live With It', line: 'Controls, schedules, maintenance and more evenings outside.', img: 't-009-025', re: /app|control|zone|schedule|voice|maintenance|year.?round|season|evening/i },
   ];
   const khTopic = (it) => (KH_TOPICS.find((t) => t.re.test(it.title)) || KH_TOPICS[4]).id;
-  let khT = '', khA = '';
+  let khT = '', khA = '', khR = '';
   function knowledgePage(sub) {
     if (sub && KH_TOPICS.some((t) => t.id === sub)) khT = sub;
     const all = H.items.filter((i) => ['article', 'kb'].includes(i.type));
@@ -1392,24 +1401,24 @@
       if (!id) { const alt = pool.find((m) => !used.has(m.id) && (m.audiences || []).some((a) => it.audience.includes(a) || a === 'ALL')) || pool.find((m) => !used.has(m.id)); id = alt ? alt.id : it.hero; }
       used.add(id); pic[it.id] = id;
     }
-    const list = all.filter((i) => (!khT || khTopic(i) === khT) && (!khA || i.audience.includes(khA)));
+    const list = all.filter((i) => (!khT || khTopic(i) === khT) && (!khA || i.audience.includes(khA)) && rvMatch(i, khR));
     const audName = (a) => AUD_FRONT[a]?.short || AUD[a]?.name || a;
     const tile = (it, big) => `<a class="kh-tile${big ? ' big' : ''}" href="#/item/${esc(it.id)}">
         <span class="kh-pic">${img(pic[it.id], '', !big)}</span>
         <span class="kh-b"><span class="kh-meta"><span class="kh-type ${it.type}">${it.type === 'kb' ? 'Quick answer' : 'Article'}</span><span>${esc(it.audience.map(audName).join(' · '))}</span></span>
         <b>${esc((() => { const t = it.type === 'kb' ? it.title : shortTitle(it.title); return t.length > 70 ? t.split('?')[0] + (t.includes('?') ? '?' : '') : t; })())}</b>
         ${big && (it.summary || it.meta_description) ? `<small>${esc(it.summary || it.meta_description)}</small>` : ''}
-        <span class="kh-st"><span class="dot ${esc(it.status)}"></span>${esc(PLAIN[it.status] || it.status)}</span></span></a>`;
+        <span class="kh-st"><span class="dot ${esc(it.status)}"></span>${esc(PLAIN[it.status] || it.status)}${rvBadge(it)}</span></span></a>`;
     const T = KH_TOPICS.find((t) => t.id === khT);
-    const feat = !khT && !khA ? all.filter((i) => i.type === 'article').sort((a, b) => (FLAGSHIP.includes(b.id) - FLAGSHIP.includes(a.id)) || a.id.localeCompare(b.id))[0] : null;
+    const feat = !khT && !khA && !khR ? all.filter((i) => i.type === 'article').sort((a, b) => (FLAGSHIP.includes(b.id) - FLAGSHIP.includes(a.id)) || a.id.localeCompare(b.id))[0] : null;
     const rest = list.filter((i) => i !== feat);
     const arts = rest.filter((i) => i.type === 'article'), kbs = rest.filter((i) => i.type === 'kb');
     return `<section class="kh">
       <header class="kh-hero"><div><span class="label">Knowledge hub</span><h1>${T ? esc(T.name) : 'Everything Worth Knowing About Outdoor Heat'}</h1>
         <p>${T ? esc(T.line) : `${all.filter((i) => i.type === 'article').length} articles and ${all.filter((i) => i.type === 'kb').length} quick answers, from the first sketch to the last warm evening.`}</p></div></header>
       <nav class="kh-nav" aria-label="Topics"><a href="#/knowledge" data-kht="" aria-current="${!khT}">All topics <span>${all.length}</span></a>${KH_TOPICS.map((t) => `<a href="#/knowledge/${t.id}" data-kht="${t.id}" aria-current="${khT === t.id}">${esc(t.name)} <span>${all.filter((i) => khTopic(i) === t.id).length}</span></a>`).join('')}</nav>
-      <div class="kh-aud"><span class="label">For</span>${['', 'RES', 'ARC', 'BLD', 'COM'].map((a) => `<button type="button" data-kha="${a}" aria-pressed="${khA === a}">${a ? esc(audName(a)) : 'Everyone'}</button>`).join('')}</div>
-      ${!khT && !khA ? `<div class="kh-topics">${KH_TOPICS.map((t) => `<a class="kh-topic" href="#/knowledge/${t.id}" data-kht="${t.id}"><span class="kh-pic">${img(t.img)}</span><span class="kh-tb"><b>${esc(t.name)}</b><small>${esc(t.line)}</small><span class="kh-n">${all.filter((i) => khTopic(i) === t.id).length} pieces ${ic.arrow}</span></span></a>`).join('')}</div>` : ''}
+      <div class="kh-aud"><span class="label">For</span>${['', 'RES', 'ARC', 'BLD', 'COM'].map((a) => `<button type="button" data-kha="${a}" aria-pressed="${khA === a}">${a ? esc(audName(a)) : 'Everyone'}</button>`).join('')}<span class="label kh-rl">Review</span>${[['', 'All'], ['yes', 'Reviewed'], ['no', 'Not reviewed']].map(([v, l]) => `<button type="button" data-khr="${v}" aria-pressed="${khR === v}">${l}</button>`).join('')}</div>
+      ${!khT && !khA && !khR ? `<div class="kh-topics">${KH_TOPICS.map((t) => `<a class="kh-topic" href="#/knowledge/${t.id}" data-kht="${t.id}"><span class="kh-pic">${img(t.img)}</span><span class="kh-tb"><b>${esc(t.name)}</b><small>${esc(t.line)}</small><span class="kh-n">${all.filter((i) => khTopic(i) === t.id).length} pieces ${ic.arrow}</span></span></a>`).join('')}</div>` : ''}
       ${feat ? `<div class="kh-feat">${tile(feat, true)}</div>` : ''}
       ${arts.length ? `<div class="kh-sec"><h2>Articles <span>${arts.length}</span></h2></div><div class="kh-grid">${arts.map((i) => tile(i)).join('')}</div>` : ''}
       ${kbs.length ? `<div class="kh-sec"><h2>Quick Answers <span>${kbs.length}</span></h2></div><div class="kh-grid kb">${kbs.map((i) => tile(i)).join('')}</div>` : ''}
@@ -1444,7 +1453,7 @@
       <div class="ap-bar"><div class="ap-f">${[['pending', 'Waiting'], ['redo', 'Redone for your notes'], ['approved', 'Approved'], ['download', 'Marked for download'], ['rejected', 'Rejected'], ['all', 'All']].map(([k, t]) => `<button class="${apF === k ? 'on' : ''}" data-apf="${k}">${t} <span>${k === 'all' ? all.length : n(k)}</span></button>`).join('')}</div>
         <div class="ap-act"><button class="btn primary" data-apcopy title="Copies every approve, reject and comment so you can paste it to the content team">Send decisions to the content team</button>${dirty ? `<button class="btn primary" data-apsave>Save ${dirty} ${dirty === 1 ? 'decision' : 'decisions'}</button>` : ''}${okSaved ? ((HUB.approvedZips || []).length > 1 ? `<span class="muted">Download marked (${okSaved}):</span> ${(HUB.approvedZips || []).map((z, i) => `<a class="btn" href="${esc(z.href)}" download>Part ${i + 1} (${z.n})</a>`).join(' ')}` : `<a class="btn" href="${esc(((HUB.approvedZips || [])[0] || {}).href || 'review/approved-1.zip')}" download>Download marked (${okSaved}) as zip</a>`) : '<span class="muted">Nothing marked for download yet: approve an image, tick Mark for download, then save.</span>'}</div></div>
       <div class="ap-grid">${show.map((r) => `<figure class="ap-card st-${r.status}">${r.video ? `<video controls preload="none" playsinline poster="${esc(r.thumb)}" src="${esc(r.file)}"></video>` : `<a href="${esc(r.file)}" data-aplb="${esc(r.id)}" title="Open full screen: arrows to move, A approve, R reject"><img loading="lazy" src="${esc(r.thumb)}" alt="${esc(r.title)}"></a>`}
-        <figcaption><b>${esc(r.title)}</b><small>${esc(r.kind)} · ${esc(r.finish)} · ${r.w}×${r.h}</small>${r.redo && r.status === 'pending' ? `<small class="ap-note">Redone: ${esc(r.redo)}</small>` : ''}${r.note ? `<small class="ap-note">${esc(r.note)}</small>` : ''}
+        <figcaption><span class="ap-rv">${rvBadge(r)}${r.status === 'approved' ? '<small>Owner-approved image</small>' : ''}</span><b>${esc(r.title)}</b><small>${esc(r.kind)} · ${esc(r.finish)} · ${r.w}×${r.h}</small>${r.redo && r.status === 'pending' ? `<small class="ap-note">Redone: ${esc(r.redo)}</small>` : ''}${r.note ? `<small class="ap-note">${esc(r.note)}</small>` : ''}
         <textarea class="ap-c" data-apnote="${esc(r.id)}" rows="2" placeholder="${r.status === 'rejected' ? 'Why not? (required)' : 'Comment (optional): what works, what to change'}">${esc(apNote[r.id] ?? r.note ?? '')}</textarea>
         <span class="ap-btns"><button data-apset="${esc(r.id)}|approved" aria-pressed="${r.status === 'approved'}">Approve</button><button data-apset="${esc(r.id)}|rejected" aria-pressed="${r.status === 'rejected'}">Reject</button><a href="${esc(r.file)}" download>Full size</a></span>${r.status === 'approved' ? `<label class="ap-dl"><input type="checkbox" data-apdl="${esc(r.id)}"${(apDl[r.id] ?? !!r.download) ? ' checked' : ''}> Mark for download</label>` : ''}</figcaption></figure>`).join('') || '<p class="muted">Nothing here.</p>'}</div>`;
   }
@@ -1537,7 +1546,7 @@
     return `<div class="ph"><div><span class="label">Planning guides</span><h1>Plan Your Outdoor Heat 2027</h1><p>Three editions of the designed planning guide, each as a landscape PDF for screens and a US Letter PDF for print. Draft for review.</p></div></div>
       <div class="tr-grid">${G.map((g) => `<article class="tr-card">
         <a class="tr-cover" href="${esc(g.dir)}/letter.html" target="_blank" rel="noopener" style="background:var(--paper-2);display:flex;justify-content:center"><img src="${esc(g.dir)}/${esc(g.cover)}" alt="Cover of ${esc(g.title)}" loading="lazy" style="width:auto;height:340px;aspect-ratio:auto;object-fit:contain"></a>
-        <div class="tr-body"><span class="label">${esc(g.title.split('·').pop().trim())}</span><h3>${esc(g.title.split('·')[0].trim())}</h3><p>${esc(who[g.item] || '')}</p>
+        <div class="tr-body"><span class="label">${esc(g.title.split('·').pop().trim())}</span>${rvBadge(g)}<h3>${esc(g.title.split('·')[0].trim())}</h3><p>${esc(who[g.item] || '')}</p>
         <div class="btns">${pdf(g, '', 'Landscape PDF')}${pdf(g, '-Letter', 'Letter PDF')}<a class="btn" href="${esc(g.dir)}/index.html" target="_blank" rel="noopener">${ic.ext}View</a><a class="btn" href="#/item/${esc(g.item)}">Guide page</a></div></div></article>`).join('')}</div>`;
   }
 
@@ -1547,7 +1556,7 @@
     const T = HUB.training; if (!T) return '<div class="empty">No training yet.</div>';
     const course = (c) => `<article class="tr-c${c.ready ? '' : ' next'}">
       ${c.ready && c.coverReady ? `<a class="tr-cv" href="training/${esc(c.file)}.pdf" target="_blank" rel="noopener"${c.slides ? ` data-deck="${esc(c.file)}" data-n="${c.slides}" data-title="${esc(c.title)}"` : ''}><img src="training/${esc(c.file)}-cover.jpg" alt="Cover of ${esc(c.title)}" loading="lazy"></a>` : `<div class="tr-cv ph"><span>${c.ready ? '' : 'Coming next'}</span></div>`}
-      <div class="tr-cb"><span class="label">${esc(c.id)} · ${esc(c.format)} · ${c.minutes} min</span><h3>${esc(c.title)}</h3>
+      <div class="tr-cb"><span class="label">${esc(c.id)} · ${esc(c.format)} · ${c.minutes} min</span>${rvBadge(c)}<h3>${esc(c.title)}</h3>
       <ul>${(c.objectives || []).map((o) => `<li>${esc(o)}</li>`).join('')}</ul>
       ${(c.exercises || []).length ? `<p class="tr-ex"><b>Exercises</b> ${c.exercises.map(esc).join(' · ')}</p>` : ''}
       ${c.ready ? `<div class="btns">${c.slides ? `<button class="btn primary" data-deck="${esc(c.file)}" data-n="${c.slides}" data-title="${esc(c.title)}">${ic.ext}View full screen</button>` : ''}<a class="btn" href="training/${esc(c.file)}.pptx" download>${ic.down}PowerPoint${c.mb ? ' · ' + c.mb + ' MB' : ''}</a>${c.pdfReady ? `<a class="btn" href="training/${esc(c.file)}.pdf" target="_blank" rel="noopener">${ic.ext}PDF</a>` : ''}</div>` : ''}</div></article>`;
@@ -1561,7 +1570,8 @@
   function deckViewer(file, n, title, at = 0) {
     const src = (i) => `training/slides/${file}/${String(i + 1).padStart(2, '0')}.webp`;
     const el = document.createElement('div'); el.className = 'dv-x'; el.tabIndex = -1; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', title);
-    el.innerHTML = `<div class="dv-top"><b>${esc(title)}</b><span class="dv-c"></span><button data-dv="fs" title="Full screen (F)">Full screen</button><button data-dv="x" title="Close (Esc)" aria-label="Close">✕</button></div>
+    const crs = ((HUB.training || {}).tracks || []).flatMap((t) => t.courses).find((c) => c.file === file);
+    el.innerHTML = `<div class="dv-top"><b>${esc(title)}</b>${rvBadge(crs, 'rvb-lt')}<span class="dv-c"></span><button data-dv="fs" title="Full screen (F)">Full screen</button><button data-dv="x" title="Close (Esc)" aria-label="Close">✕</button></div>
       <div class="dv-stage"><button class="dv-a l" data-dv="p" aria-label="Previous slide">‹</button><img alt=""><button class="dv-a r" data-dv="n" aria-label="Next slide">›</button></div>
       <div class="dv-strip">${Array.from({ length: n }, (_, i) => `<button data-dv-i="${i}"><img loading="lazy" src="${src(i)}" alt="Slide ${i + 1}"></button>`).join('')}</div>`;
     const im = el.querySelector('.dv-stage img'); let i = at;
@@ -1586,7 +1596,7 @@
     const groups = [...new Set(I.map((i) => i.group))];
     const tile = (i) => `<figure class="ic-t"><div class="ic-p"><img src="icons/svg/${esc(i.name)}.svg" alt="${esc(i.label)}" loading="lazy"></div><div class="ic-p dk"><img src="icons/png/white/${esc(i.name)}.png" alt="" loading="lazy"></div>
       <figcaption><b>${esc(i.label)}</b><small>${esc(i.name)}</small><span><a href="icons/svg/${esc(i.name)}.svg" download>SVG</a><a href="icons/png/ink/${esc(i.name)}.png" download>PNG</a><a href="icons/png/white/${esc(i.name)}.png" download>PNG white</a></span></figcaption></figure>`;
-    return `<div class="ph"><div><span class="label">Brand Assets</span><h1>Bromic Icons</h1><p>${I.length} line icons drawn for Bromic: ink lines with one flame detail, the glow. Use them in decks, documents and the website. On dark or photo backgrounds, use the white version.</p>
+    return `<div class="ph"><div><span class="label">Brand Assets</span>${rvBadge((H.rv || {}).icons, 'rvb-head')}<h1>Bromic Icons</h1><p>${I.length} line icons drawn for Bromic: ink lines with one flame detail, the glow. Use them in decks, documents and the website. On dark or photo backgrounds, use the white version.</p>
       <div class="btns"><a class="btn primary" href="icons/Bromic-Icons.zip" download>${ic.down}Download all (SVG and PNG)</a></div></div></div>
       ${groups.map((g) => `<section class="ic-g"><h2>${esc(g)}</h2><div class="ic-grid">${I.filter((i) => i.group === g).map(tile).join('')}</div></section>`).join('')}`;
   }
@@ -1597,7 +1607,7 @@
     return `<div class="ph"><div><span class="label">Trend reports</span><h1>${esc(T.title)}</h1><p>Four visual reports: North America, Australia, the United Kingdom and global hospitality. Each comes as a landscape report for screens and a US Letter portrait version for print. ${esc(T.note)}</p></div></div>
       <div class="tr-grid">${T.reports.map((r) => `<article class="tr-card">
         <a class="tr-cover" href="trends-2027/${esc(r.id)}/index.html" target="_blank" rel="noopener"><img src="trends-2027/${esc(r.id)}/cover.webp" alt="Cover of ${esc(r.title)}, ${esc(r.region)}" loading="lazy"></a>
-        <div class="tr-body"><span class="label">${esc(r.region)}</span><h3>${esc(r.title)}</h3><p>${esc(r.summary)}</p>
+        <div class="tr-body"><span class="label">${esc(r.region)}</span>${rvBadge(r)}<h3>${esc(r.title)}</h3><p>${esc(r.summary)}</p>
         <div class="btns">${pdf(r, '', 'Landscape PDF')}${pdf(r, '-Letter', 'Letter PDF')}<a class="btn" href="trends-2027/${esc(r.id)}/index.html" target="_blank" rel="noopener">${ic.ext}View</a><a class="btn" href="trends-2027/${esc(r.id)}/letter.html" target="_blank" rel="noopener">${ic.ext}View Letter</a></div></div></article>`).join('')}</div>
       <p class="muted" style="margin-top:22px;font-size:13px">These replace the 2026 reports (${[...SUPERSEDED].map((id) => `<a href="#/item/${esc(id)}">${esc(id)}</a>`).join(', ')}), which stay in the library for reference.</p>`;
   }
@@ -1610,12 +1620,12 @@
     if (!P) return `<div class="rt-head"><span class="label">Retail Hub</span><h1>Everything A Retailer Needs To Sell Bromic</h1>
         <p class="muted">${pages.length} one-pagers to print, send or keep on the shop floor. Each fits one page; facts come from Bromic's product data, and anything not yet confirmed is marked.</p></div>
       ${(HUB.retailKit || []).length ? `<section class="rk"><div class="rk-h"><span class="label">Print-Ready Retail Kit</span><h2>Brochures And Sell Sheets</h2><p class="muted">Designed PDFs to print, email or hand over on the floor. Drafts for review until signed off.</p></div>
-        <div class="rk-grid">${HUB.retailKit.map((k) => `<figure class="rk-card"><a href="${esc(k.href)}" target="_blank" rel="noopener"><img loading="lazy" src="${esc(k.thumbHref)}" alt="${esc(k.title)}"></a><figcaption><span class="label">${esc(k.kicker)}</span><b>${esc(k.title)}</b><small>${esc(k.desc)}</small><span class="rk-dl"><a class="btn" href="${esc(k.href)}" download>${ic.down}PDF · ${k.mb} MB</a>${k.alt ? `<a href="${esc(k.alt.href)}" download>${esc(k.alt.label)}</a>` : ''}</span></figcaption></figure>`).join('')}</div></section>
+        <div class="rk-grid">${HUB.retailKit.map((k) => `<figure class="rk-card"><a href="${esc(k.href)}" target="_blank" rel="noopener"><img loading="lazy" src="${esc(k.thumbHref)}" alt="${esc(k.title)}"></a><figcaption><span class="label">${esc(k.kicker)}</span>${rvBadge(k)}<b>${esc(k.title)}</b><small>${esc(k.desc)}</small><span class="rk-dl"><a class="btn" href="${esc(k.href)}" download>${ic.down}PDF · ${k.mb} MB</a>${k.alt ? `<a href="${esc(k.alt.href)}" download>${esc(k.alt.label)}</a>` : ''}</span></figcaption></figure>`).join('')}</div></section>
         <div class="rk-h"><span class="label">Retail Notes</span><h2>The Twelve One-Pagers</h2></div>` : ''}
-      <div class="rt-grid">${pages.map((p, i) => `<a class="rt-card" href="#/retail/${esc(p.id)}"><span class="rt-pic">${img(heroOf(p))}</span><span class="rt-cb"><span class="label">${String(i + 1).padStart(2, '0')} · ${esc(p.kicker || 'One-pager')}</span><b>${esc(p.title)}</b><small>${esc(p.summary || '')}</small>${open(p) ? `<em class="rt-open">${open(p)} to confirm</em>` : ''}</span></a>`).join('')}</div>`;
+      <div class="rt-grid">${pages.map((p, i) => `<a class="rt-card" href="#/retail/${esc(p.id)}"><span class="rt-pic">${img(heroOf(p))}</span><span class="rt-cb"><span class="label">${String(i + 1).padStart(2, '0')} · ${esc(p.kicker || 'One-pager')}</span>${rvBadge(p)}<b>${esc(p.title)}</b><small>${esc(p.summary || '')}</small>${open(p) ? `<em class="rt-open">${open(p)} to confirm</em>` : ''}</span></a>`).join('')}</div>`;
     const i = pages.indexOf(P), prev = pages[i - 1], next = pages[i + 1];
     const sec = (x) => `<section class="rt-sec"><h3>${esc(x.h || '')}</h3>${(x.body || []).map((t) => `<p>${rtText(t)}</p>`).join('')}${x.bullets ? `<ul>${x.bullets.map((t) => `<li>${rtText(t)}</li>`).join('')}</ul>` : ''}${x.table ? `<table class="rt-t"><thead><tr>${x.table.head.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${x.table.rows.map((r) => `<tr>${r.map((c) => `<td>${rtText(String(c))}</td>`).join('')}</tr>`).join('')}</tbody></table>` : ''}</section>`;
-    return `<div class="rt-bar"><a href="#/retail">‹ All one-pagers</a><span class="rt-nav">${prev ? `<a href="#/retail/${esc(prev.id)}">‹ ${esc(prev.title)}</a>` : ''}${next ? `<a href="#/retail/${esc(next.id)}">${esc(next.title)} ›</a>` : ''}</span><button class="btn" data-rtprint>Print or save as PDF</button></div>
+    return `<div class="rt-bar"><a href="#/retail">‹ All one-pagers</a>${rvBadge(P)}<span class="rt-nav">${prev ? `<a href="#/retail/${esc(prev.id)}">‹ ${esc(prev.title)}</a>` : ''}${next ? `<a href="#/retail/${esc(next.id)}">${esc(next.title)} ›</a>` : ''}</span><button class="btn" data-rtprint>Print or save as PDF</button></div>
       ${(P.needs_approval || []).length ? `<p class="rt-note">Needs sign-off: ${P.needs_approval.map(esc).join(', ')}.</p>` : ''}
       <article class="rt-sheet${R.status === 'draft' ? ' rt-draft' : ''}">
         <header class="rt-sh"><span class="rt-logo"><img src="images/portfolio/bromic-logo.png" alt="Bromic Heating"></span><span class="label">${esc(P.kicker || 'Retail one-pager')}</span></header>
@@ -1629,7 +1639,8 @@
   function megaMenus() {
     const L = $('#mega-library'), M = $('#mega-marketing'); if (!L) return;
     const n = (sh) => H.items.filter((i) => shelfOf(i) === sh).length;
-    const lk = (href, t, d, k) => `<a class="mg-l" href="${href}"><b>${esc(t)}${k != null ? ` <span>${k}</span>` : ''}</b>${d ? `<small>${esc(d)}</small>` : ''}</a>`;
+    const lk = (href, t, d, k, rv) => `<a class="mg-l" href="${href}"><b>${esc(t)}${k != null ? ` <span>${k}</span>` : ''}</b>${d ? `<small>${esc(d)}</small>` : ''}${rv ? rvBadge(rv) : ''}</a>`;
+    const vid = (f) => rvOf('video', f) || { reviewed: false, review_basis: 'AI-made film' };
     L.innerHTML = `<div class="mg-col"><span class="label">Publish on bromic.com</span>
         ${lk('#/knowledge', 'Knowledge Hub', 'Articles and quick answers, by topic', n('web'))}
         ${lk('#/blog', 'The Bromic Blog', 'Every live post and what replaces it', n('blog'))}
@@ -1643,7 +1654,7 @@
         <a href="#/journey">Buyer journey map</a><a href="#/assets">Asset backlog</a><a href="#/sources">Sources</a><a href="#/site">bromic.com audit</a><a href="#/review">Review numbers</a><a href="${libHref({ shelf: 'internal' })}">Behind the scenes</a></div>`;
     M.innerHTML = `<div class="mg-col"><span class="label">Product marketing</span>${(H.pm || []).map((x) => lk('#/pm/' + x.id, x.short || x.name, (x.m3 && x.m3.competitors ? 'Against ' + x.m3.competitors.map((c) => c.name.split(/[ (]/)[0]).join(', ') : 'Benefits, claims, matrices and the launch playbook'))).join('')}</div>
       <div class="mg-col"><span class="label">Brand</span>${lk('#/campaigns', 'Campaigns', 'Get Bromic: films, receipts, concept bank, trade and the audit')}${lk('#/retail', 'Retail Hub', 'One-pagers a retailer needs to sell Bromic', (HUB.retail && HUB.retail.pages || []).length || null)}</div>
-      <div class="mg-col"><span class="label">Video</span>${lk('decks/video/Tungsten-Series-II-Recess-Airflow-3D.mp4', 'Recess Kit Film', 'Tungsten Series II, 85 s, 16:9, US voice')}${lk('decks/video/Tungsten-Series-II-Recess-Airflow-3D-AU.mp4', 'Recess Kit Film · Australia', '85 s, 16:9, Australian voice')}${lk('decks/video/Tungsten-Series-II-Recess-Airflow-3D-Reels.mp4', 'Recess Kit Reels', '32 s, 9:16, US voice')}${lk('decks/video/Tungsten-Series-II-Recess-Airflow-3D-Reels-AU.mp4', 'Recess Kit Reels · Australia', '32 s, 9:16, Australian voice')}</div>`;
+      <div class="mg-col"><span class="label">Video</span>${lk('decks/video/Tungsten-Series-II-Recess-Airflow-3D.mp4', 'Recess Kit Film', 'Tungsten Series II, 85 s, 16:9, US voice', null, vid('Tungsten-Series-II-Recess-Airflow-3D.mp4'))}${lk('decks/video/Tungsten-Series-II-Recess-Airflow-3D-AU.mp4', 'Recess Kit Film · Australia', '85 s, 16:9, Australian voice', null, vid('Tungsten-Series-II-Recess-Airflow-3D-AU.mp4'))}${lk('decks/video/Tungsten-Series-II-Recess-Airflow-3D-Reels.mp4', 'Recess Kit Reels', '32 s, 9:16, US voice', null, vid('Tungsten-Series-II-Recess-Airflow-3D-Reels.mp4'))}${lk('decks/video/Tungsten-Series-II-Recess-Airflow-3D-Reels-AU.mp4', 'Recess Kit Reels · Australia', '32 s, 9:16, Australian voice', null, vid('Tungsten-Series-II-Recess-Airflow-3D-Reels-AU.mp4'))}</div>`;
     const nItems = H.items.filter(awaiting).length, nImg = (HUB.review || []).filter((r) => r.status === 'pending').length;
     const R = $('#mega-review'); if (R) R.innerHTML = `<div class="mg-col"><span class="label">Review</span>${lk('#/todo', 'Content To Review', 'Case studies and articles awaiting approval, facts to confirm', nItems)}${lk('#/approvals', 'Image Approvals', 'Generated images and videos for sign-off', nImg || null)}</div>`;
     const rn = $('#review-n'); if (rn) rn.textContent = nItems + nImg;
@@ -1734,6 +1745,7 @@
     const pt = e.target.closest('[data-pmtab]'); if (pt) { pmTab = pt.dataset.pmtab; route.keepScroll = true; route(); return; }
     const kt = e.target.closest('[data-kht]'); if (kt) { e.preventDefault(); khT = kt.dataset.kht; location.hash = khT ? '#/knowledge/' + khT : '#/knowledge'; route(); return; }
     const ka = e.target.closest('[data-kha]'); if (ka) { khA = ka.dataset.kha; route.keepScroll = true; route(); return; }
+    const kr = e.target.closest('[data-khr]'); if (kr) { khR = kr.dataset.khr; route.keepScroll = true; route(); return; }
     const ct = e.target.closest('[data-cmtab]'); if (ct) { cmTab = ct.dataset.cmtab; route.keepScroll = true; route(); return; }
     const cw = e.target.closest('[data-cmwarm]'); if (cw) { const k = cw.dataset.cmwarm; cmWarm.has(k) ? cmWarm.delete(k) : cmWarm.add(k); route.keepScroll = true; route(); return; }
     const cto = e.target.closest('[data-cmtone]'); if (cto) { const [k, i] = cto.dataset.cmtone.split('|'); cmTone[k] = +i; route.keepScroll = true; route(); return; }
@@ -1772,7 +1784,7 @@
     if (e.target.closest('[data-csside]')) { csSideSet(!csSide); return; }
     if (e.target.closest('[data-csside-x]')) { csSideSet(false); return; }
     const cc = e.target.closest('[data-cscoll]'); if (cc) { csColl = csColl === cc.dataset.cscoll ? '' : cc.dataset.cscoll; route.keepScroll = true; view.innerHTML = casesPage(); return; }
-    if (e.target.closest('[data-csclear]')) { csF = {}; csColl = ''; csKind = 'all'; view.innerHTML = casesPage(); return; }
+    if (e.target.closest('[data-csclear]')) { csF = {}; csColl = ''; csKind = 'all'; csRev = ''; view.innerHTML = casesPage(); return; }
     const wc = e.target.closest('[data-ws]'); if (wc) { const [sg, m] = wc.dataset.ws.split('|'); const d = $('#wsdetail'); if (d) { d.innerHTML = wsDetail(sg, m); d.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } return; }
     if (e.target.closest('[data-wscsv]')) { download('case-study-whitespace.csv', csCSV()); return; }
     const sc = e.target.closest('[data-sitecell]'); if (sc) { const [a, s] = sc.dataset.sitecell.split('|'); siteF = { ...siteF, aud: a, stg: s }; route.keepScroll = true; view.innerHTML = sitePage(); return; }
@@ -1792,6 +1804,7 @@
     if (e.target.dataset.blogf !== undefined) { blogF = e.target.value; view.innerHTML = blogPage(); return; }
     if (e.target.dataset.csf) { const g = e.target.dataset.csf; csF[g] = e.target.value ? [e.target.value] : []; view.innerHTML = casesPage(); return; }
     if (e.target.dataset.cskind !== undefined) { csKind = e.target.value; view.innerHTML = casesPage(); return; }
+    if (e.target.dataset.csrev !== undefined) { csRev = e.target.value; view.innerHTML = casesPage(); return; }
     if (e.target.dataset.wsf) { wsF[e.target.dataset.wsf] = e.target.value; view.innerHTML = casesPage(); return; }
     if (e.target.dataset.sitef) { const k = e.target.dataset.sitef; siteF[k] = e.target.type === 'checkbox' ? (e.target.checked ? '1' : '') : e.target.value; view.innerHTML = sitePage(); }
   });
@@ -1820,17 +1833,17 @@
   let CMDK = null, cmdkSel = 0, cmdkRows = [], cmdkBack = null;
   function cmdkIndex() {
     if (CMDK) return CMDK;
-    const r = (kind, t, h, sub, extra = '') => ({ kind, t, h, sub, s: (t + ' ' + sub + ' ' + extra).toLowerCase() });
+    const r = (kind, t, h, sub, extra = '', rv = null) => ({ kind, t, h, sub, rv, s: (t + ' ' + sub + ' ' + extra).toLowerCase() });
     const pages = [['Home', '#/home'], ['Knowledge', '#/knowledge'], ['White Papers', '#/whitepapers'], ['Case Studies', '#/cases'], ['Retail Hub', '#/retail'], ['Training', '#/training'], ['Review', '#/todo'], ['Image Approvals', '#/approvals'], ['Image Library', '#/images'], ['Icon Library', '#/icons'], ['Campaigns', '#/campaigns'], ['The Bromic Blog', '#/blog'], ['Design Tools', '#/tools'], ['Outdoor Living Trends 2027', '#/trends'], ['All Assets', '#/library']]
       .map(([t, h]) => r('Page', t, h, ''));
-    const items = H.items.filter((i) => shelfOf(i) !== 'internal').map((i) => r(i.type === 'tool' ? 'Tool' : TYPES[i.type] || i.type, i.title, `#/item/${encodeURIComponent(i.id)}`, i.id, (i.primary_keyword || '') + ' ' + (i.summary || '')));
-    const tools = (H.tools || []).map((t) => { const c = H.items.find((i) => i.type === 'tool' && t.startsWith(i.asset || '#')); return r('Tool', (c ? shortTitle(c.title) : t) + ' · open', `#/tool/${t}`, t); });
-    const cases = (CS.records || []).map((c) => r('Case study', String(c.title || c.customer || c.id).replace(/\s*[-–|]\s*Bromic.*$/i, ''), `#/cases/${encodeURIComponent(c.id)}`, [c.location, c.year].filter(Boolean).join(' · '), c.customer || ''));
-    const papers = [...(HUB.wpapers || []).map((w) => r('White paper', w.title, `${w.dir}/letter.html`, w.label || '')),
-      ...((HUB.trends || {}).reports || []).map((t) => r('Trend report', t.title + ' · ' + t.region, '#/trends', t.region || '')),
-      ...(HUB.vguides || []).map((g) => r('Planning guide', g.title, '#/guides', ''))];
-    const courses = ((HUB.training || {}).tracks || []).flatMap((t) => t.courses.map((c) => r('Training', c.title, '#/training', `${c.id} · ${t.name}`, (c.objectives || []).join(' '))));
-    const pm = (H.pm || []).map((x) => r('Product marketing', x.name, `#/pm/${x.id}`, x.short || ''));
+    const items = H.items.filter((i) => shelfOf(i) !== 'internal').map((i) => r(i.type === 'tool' ? 'Tool' : TYPES[i.type] || i.type, i.title, `#/item/${encodeURIComponent(i.id)}`, i.id, (i.primary_keyword || '') + ' ' + (i.summary || ''), i));
+    const tools = (H.tools || []).map((t) => { const c = H.items.find((i) => i.type === 'tool' && t.startsWith(i.asset || '#')); return r('Tool', (c ? shortTitle(c.title) : t) + ' · open', `#/tool/${t}`, t, '', rvOf('tool', t)); });
+    const cases = (CS.records || []).map((c) => r('Case study', String(c.title || c.customer || c.id).replace(/\s*[-–|]\s*Bromic.*$/i, ''), `#/cases/${encodeURIComponent(c.id)}`, [c.location, c.year].filter(Boolean).join(' · '), c.customer || '', c));
+    const papers = [...(HUB.wpapers || []).map((w) => r('White paper', w.title, `${w.dir}/letter.html`, w.label || '', '', w)),
+      ...((HUB.trends || {}).reports || []).map((t) => r('Trend report', t.title + ' · ' + t.region, '#/trends', t.region || '', '', t)),
+      ...(HUB.vguides || []).map((g) => r('Planning guide', g.title, '#/guides', '', '', g))];
+    const courses = ((HUB.training || {}).tracks || []).flatMap((t) => t.courses.map((c) => r('Training', c.title, '#/training', `${c.id} · ${t.name}`, (c.objectives || []).join(' '), c)));
+    const pm = (H.pm || []).map((x) => r('Product marketing', x.name, `#/pm/${x.id}`, x.short || '', '', x));
     return (CMDK = [...pages, ...papers, ...courses, ...tools, ...pm, ...items, ...cases]);
   }
   function cmdkFind(q) {
@@ -1841,7 +1854,7 @@
   }
   function cmdkDraw() {
     const q = $('#cmdk-q').value; cmdkRows = cmdkFind(q); cmdkSel = Math.min(cmdkSel, Math.max(0, cmdkRows.length - 1));
-    $('#cmdk-list').innerHTML = cmdkRows.length ? cmdkRows.map((x, n) => `<li role="option" id="cmdk-o${n}" aria-selected="${n === cmdkSel}"><a href="${esc(x.h)}" tabindex="-1"${/\.html$/.test(x.h) ? ' target="_blank" rel="noopener"' : ''}><span class="ck-k">${esc(x.kind)}</span><span class="ck-t">${esc(x.t)}</span>${x.sub ? `<span class="ck-s">${esc(x.sub)}</span>` : ''}</a></li>`).join('')
+    $('#cmdk-list').innerHTML = cmdkRows.length ? cmdkRows.map((x, n) => `<li role="option" id="cmdk-o${n}" aria-selected="${n === cmdkSel}"><a href="${esc(x.h)}" tabindex="-1"${/\.html$/.test(x.h) ? ' target="_blank" rel="noopener"' : ''}><span class="ck-k">${esc(x.kind)}</span><span class="ck-t">${esc(x.t)}${rvBadge(x.rv)}</span>${x.sub ? `<span class="ck-s">${esc(x.sub)}</span>` : ''}</a></li>`).join('')
       : `<li class="ck-none">Nothing found for “${esc(q)}”. Try fewer words.</li>`;
     $('#cmdk-q').setAttribute('aria-activedescendant', cmdkRows.length ? 'cmdk-o' + cmdkSel : '');
     document.getElementById('cmdk-o' + cmdkSel)?.scrollIntoView({ block: 'nearest' });

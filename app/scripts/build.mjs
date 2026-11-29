@@ -107,6 +107,7 @@ for (const f of files) {
     secondary_keywords: arr(fm.secondary_keywords), ai_prompt: fm.ai_prompt || '', meta_description: fm.meta_description || '',
     cta: fm.cta || null, hero: fm.hero || '', hero_caption: fm.hero_caption || '', source_kind: fm.source_kind || '', origin: fm.origin || '', evidence: fm.evidence || '', completeness: fm.completeness || '', owner_review: fm.owner_review || '', status: fm.status || 'draft',
     gated: !!fm.gated, related: arr(fm.related).map(String), updated: fm.updated ? (fm.updated instanceof Date ? fm.updated.toISOString().slice(0, 10) : String(fm.updated).slice(0, 10)) : '',
+    reviewed: typeof fm.reviewed === 'boolean' ? fm.reviewed : undefined, review_basis: fm.review_basis || '',
     needs_approval: fm.needs_approval || '', live_url: fm.live_url || '', images: arr(fm.images).map(String), dek: fm.dek || '', action: fm.action || '', merges: arr(fm.merges).map(String),
     technical_reviewer: fm.technical_reviewer || '', last_reviewed: fm.last_reviewed ? (fm.last_reviewed instanceof Date ? fm.last_reviewed.toISOString().slice(0, 10) : String(fm.last_reviewed)) : '', sources: arr(fm.sources).map((s) => ({ ...s, id: String(s.id) })),
   };
@@ -292,8 +293,69 @@ const designed = { items: {}, cases: {} };
   if (fs.existsSync(cf)) { const j = JSON.parse(fs.readFileSync(cf, 'utf8')); for (const m of (Array.isArray(j) ? j : j.built || j.items || j.studies || [])) add(m, 'case'); } }
 const RVF = path.join(ROOT, 'data', 'image-review.json');
 const review = fs.existsSync(RVF) ? JSON.parse(fs.readFileSync(RVF, 'utf8')).items : [];
-const HUB = { built: new Date().toISOString(), commit, repo, regions, roles, langsAvailable: Object.fromEntries(Object.entries(tr).map(([l, m]) => [l, Object.keys(m).length])), matrix, assets, facts, images, usage, tools, site, cs, blogPlan, pm, campaigns, portfolio, retail, retailKit, trends, vguides, wpapers, training, designed, review, openQuestions: [...extraReviews, ...openQuestions], types: TYPES, items };
+// ---------- Reviewed vs not reviewed (owner, 29 Nov 2026) ----------
+// "Any existing piece of content must be marked reviewed, whereas any new AI-generated content must be marked as not reviewed."
+// Every asset the Hub renders gets `reviewed` (true/false) and `review_basis` (why), computed here and nowhere else.
+// Reviewed = Bromic's own existing, published material. Everything made in this project with AI is not reviewed.
+// Override: `reviewed: true` (and optionally `review_basis`) in an item's front matter or on a data record, or a key in
+// data/review-overrides.json ("item:<id>", "image:<id>", "case:<id>", "paper:<id>", "trend:<id>", "guide:<id>", "retail:<id>",
+// "kit:<id>", "course:<id>", "pm:<id>", "campaign:<id>", "tool:<id>", "video:<file>", "approval:<id>", "icons", "site:<url>").
+const RVO_F = path.join(ROOT, 'data', 'review-overrides.json');
+const RVO = fs.existsSync(RVO_F) ? (JSON.parse(fs.readFileSync(RVO_F, 'utf8')).overrides || {}) : {};
+const RV_COUNT = {};
+function flag(o, key, type, reviewed, basis) {
+  const ov = typeof RVO[key] === 'boolean' ? RVO[key] : typeof o.reviewed === 'boolean' ? o.reviewed : null;
+  if (ov !== null && ov !== reviewed) { o.reviewed = ov; o.review_basis = o.review_basis || (ov ? 'Marked reviewed by the owner' : 'Marked not reviewed by the owner'); }
+  else { o.reviewed = reviewed; o.review_basis = basis; }
+  const c = (RV_COUNT[type] ||= { reviewed: 0, not: 0 }); c[o.reviewed ? 'reviewed' : 'not']++;
+  return o;
+}
+const AI = 'AI-generated draft';
+const ITEM_KIND = { article: 'Articles', kb: 'Quick answers', blog: 'Blog rewrites', 'gated-guide': 'Guides', report: 'Reports', 'stats-page': 'Stats pages',
+  'spec-kit': 'Spec kits', 'sales-kit': 'Sales kits', 'case-study': 'Case-study drafts', tool: 'Tool pages' };
+for (const it of items) { flag(it, 'item:' + it.id, ITEM_KIND[it.type] || 'Other items', false, it.origin === 'web-search' ? 'AI-written case study from a web find' : AI); }
+for (const m of Object.values(tr)) for (const t of Object.values(m)) flag(t, `item:${t.id}:${t.lang}`, 'Translations', false, 'Machine translation of an AI-generated draft');
+for (const r of site) flag(r, 'site:' + r.url, 'bromic.com pages', true, r.kind === 'blog' ? 'Bromic published blog post' : 'Bromic published page');
+for (const r of cs.records) {
+  if (r.kind === 'web-find') flag(r, 'case:' + r.id, 'Case studies · found on the web', false, 'AI-compiled from a web find');
+  else flag(r, 'case:' + r.id, r.kind === 'project' ? 'Case studies · Bromic gallery projects' : 'Case studies · Bromic published', true, r.kind === 'project' ? 'Bromic published gallery project' : 'Bromic published case study');
+}
+// Images: Bromic's own photography and publications are reviewed; generated, composited and third-party web finds are not.
+const BROMIC_IMG = /^(bromic\.com|Bromic\b)/i;
+for (const im of images) {
+  const gen = /generated/i.test(im.status || '') || /generated|gemini|image model/i.test(im.source || '') || /^g-/.test(im.id);
+  const third = im.status === 'third-party' || /^v-/.test(im.id);
+  if (gen) flag(im, 'image:' + im.id, 'Images · generated', false, 'AI-generated image');
+  else if (third) flag(im, 'image:' + im.id, 'Images · third-party', false, 'Third-party photo found on the web');
+  else if (BROMIC_IMG.test(im.source || '')) flag(im, 'image:' + im.id, 'Images · Bromic', true, /^bromic\.com/i.test(im.source) ? 'Bromic website photography' : 'Bromic publication or asset library');
+  else flag(im, 'image:' + im.id, 'Images · other', false, 'Source unclear');
+}
+for (const r of review) flag(r, 'approval:' + r.id, r.video ? 'Image Approvals · videos' : 'Image Approvals · images', false, r.video ? 'AI-made film' : 'AI-generated or composited image');
+for (const w of wpapers) flag(w, 'paper:' + w.id, 'White papers', false, AI);
+if (trends) for (const r of trends.reports) flag(r, 'trend:' + r.id, 'Trend reports 2027', false, AI);
+for (const g of vguides) flag(g, 'guide:' + g.dir, 'Planning guides 2027', false, AI);
+if (retail) for (const p of retail.pages || []) flag(p, 'retail:' + p.id, 'Retail one-pagers', false, AI);
+for (const k of retailKit) flag(k, 'kit:' + (k.id || k.title), 'Retail kit PDFs', false, 'AI-designed brochure');
+for (const e of [...Object.entries(designed.items), ...Object.entries(designed.cases)]) flag(e[1], 'designed:' + e[0], 'Designed editions', false, 'AI-designed edition');
+if (training) for (const t of training.tracks) for (const c of t.courses) flag(c, 'course:' + c.id, 'Training courses', false, 'AI-built training deck');
+for (const x of pm) flag(x, 'pm:' + x.id, 'Product marketing frameworks', false, 'AI-drafted framework and playbook');
+for (const x of campaigns) flag(x, 'campaign:' + x.id, 'Campaigns', false, 'AI-drafted campaign');
+// Things the Hub lists by name rather than as records: the tools, the recess-kit films and the icon set.
+const RV = { tool: {}, video: {}, icons: null };
+for (const t of tools) RV.tool[t] = flag({}, 'tool:' + t, 'Calculators and tools', false, 'AI-built calculator');
+const VID = fs.existsSync(path.join(ROOT, 'decks', 'video')) ? fs.readdirSync(path.join(ROOT, 'decks', 'video')).filter((x) => /-3D(-Reels|-Loop)?(-AU)?\.mp4$/.test(x)) : [];
+for (const v of VID) RV.video[v] = flag({}, 'video:' + v, 'Films and Reels', false, 'AI-made film');
+if (fs.existsSync(path.join(ROOT, 'decks', 'icons', 'icons.json'))) RV.icons = flag({}, 'icons', 'Icon set', false, 'AI-drawn icon set');
+const IMG_TYPES = (t) => /^Images|^Image Approvals|^bromic\.com|^Case studies · Bromic/.test(t);
+// Home's count: one per piece someone would read, play or hand on. Translations and designed editions are versions of an item, and a
+// web find already written up as a CSW/CSP draft is counted once, as that draft.
+const notReviewedPieces = Object.entries(RV_COUNT).filter(([t]) => !IMG_TYPES(t) && !['Translations', 'Designed editions', 'Case studies · found on the web'].includes(t)).reduce((n, [, c]) => n + c.not, 0)
+  + cs.records.filter((r) => r.kind === 'web-find' && !r.reviewed && !r.case_study_item).length;
+const reviewSummary = { byType: RV_COUNT, notReviewedPieces, notReviewedImages: Object.entries(RV_COUNT).filter(([t]) => /^Images|^Image Approvals/.test(t)).reduce((n, [, c]) => n + c.not, 0) };
 
+const HUB = { built: new Date().toISOString(), commit, repo, regions, roles, langsAvailable: Object.fromEntries(Object.entries(tr).map(([l, m]) => [l, Object.keys(m).length])), matrix, assets, facts, images, usage, tools, site, cs, blogPlan, pm, campaigns, portfolio, retail, retailKit, trends, vguides, wpapers, training, designed, review, rv: RV, reviewSummary, openQuestions: [...extraReviews, ...openQuestions], types: TYPES, items };
+
+console.log('review  ' + Object.entries(RV_COUNT).map(([t, c]) => `${t} ${c.reviewed}/${c.reviewed + c.not}`).join(' · ') + ` · not reviewed pieces ${notReviewedPieces}`);
 console.log(`items ${items.length} · tools ${tools.length} · images ${images.length} · site pages ${site.length} · errors ${errors.length} · warnings ${warn.length}`);
 warn.forEach((w) => console.log('  warn  ' + w));
 errors.forEach((e) => console.log('  ERROR ' + e));
