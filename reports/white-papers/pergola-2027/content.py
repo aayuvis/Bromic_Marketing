@@ -377,7 +377,7 @@ PAGES.append(dict(type='plan', kicker='Planning · 2 of 2', h2='Circuits, Contro
     ]}),
     ('p', f'Platinum and Eclipse from the product pages [{c("site")}]; Tungsten calculated as watts ÷ volts. On 208 V supplies, choose 208 V models.'),
     ('h4', 'Controls on every quote'),
-    ('ul', ['**Affinity On/Off or Dimmer:** 1, 2 or 5 channels, up to 6 kW a channel at 208–277 V.', '**Affinity Eclipse controller:** one Eclipse a channel; or the Eclipse Dimmer Controller with remote.', '**Manual wall switch** as the local disconnect where the code asks for one.']),
+    ('ul', ['**Affinity On/Off or Dimmer:** 1, 2 or 5 channels, up to 6 kW a channel at 208–277 V.', '**Affinity Eclipse controller:** one Eclipse a channel; or the Eclipse Dimmer Controller with remote.', '**Bromic Smart-Heat app:** zones, schedules and timers. Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately.']),
   ], [
     ('h4', 'The circuit'),
     ('ul', [
