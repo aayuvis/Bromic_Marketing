@@ -21,3 +21,7 @@ Sound cues (also all sine-based): a soft click and warm two-note swell as the he
 a low hum as the fans spin up.
 
 v3's track remains documented here for the record: "Another August" – The Cynic Project, OpenGameArt, CC0 1.0. It is no longer used.
+
+**v4.2 (29 Nov 2026):** the protection beat (VO line 7, "…with a manual reset") is cut on the owner's word (`recut.py`): 7.5 s, exactly three
+bars, taken out between the last kit line and the hero end, with an equal-power crossfade in the voice-free gap, so the beat grid runs on
+unbroken. The 16:9 films are now 77.3 s; the Reels (kit beat and end only) never carried the line and are unchanged.

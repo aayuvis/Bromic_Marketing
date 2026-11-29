@@ -319,8 +319,8 @@ def frame_h(f):
         legend(d, clamp((bt - 1.0) / 0.6), 1500, 930)
     if b == 5:
         kicker(d, 'Built-in protection', clamp(bt / 0.6)); title(d, 'Over-Temperature Cut-Out', 0.3, bt)
-        text(d, (72, 168), 'In the terminal box · manual reset', LS(26), INK, alpha=clamp((bt - 0.8) / 0.6))
-        callout(d, t, (-0.779, -0.017, 0.073), 'Over-temperature cut-out (manual reset)', (220, -200), clamp((u - 0.20) / 0.15))
+        text(d, (72, 168), 'In the terminal box', LS(26), INK, alpha=clamp((bt - 0.8) / 0.6))
+        callout(d, t, (-0.779, -0.017, 0.073), 'Over-temperature cut-out', (220, -200), clamp((u - 0.20) / 0.15))
     if b == 6:
         a = clamp((bt - 0.8) / 0.8); y = 640 + 30 * (1 - E(a))
         kicker(d, 'Tungsten Smart-Heat Electric Series II', a, 110, y - 56, (255, 190, 160))

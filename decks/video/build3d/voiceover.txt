@@ -5,6 +5,8 @@ recess kit instructions and the named parts of the 6 kW heater and recess kit CA
 Pronunciation: Bromic is said BROH-mik (long O as in "bro", stress on the first syllable). The TTS text is respelled "Broh-mick" (tts_batch.py SAY);
 on-screen text and subtitles stay "Bromic". Every take is listen-checked with hear.py (Whisper + the first vowel's F1). v4.1 (29 Nov 2026): the US
 line 4 take said "Braumik" (F1 720 Hz) and was replaced (Chirp 3 HD Achernar, F1 477 Hz); the AU line 4 and both line 8 takes already said BROH-mik.
+Line 7 (built-in protection) was cut on 29 Nov 2026 (owner: never say the terminal box has a manual reset; it suggests more work for
+installers). The beat is cut from the film (v4.2, 77.3 s, recut.py); the numbering of the other lines is kept.
 Which way the fans blow and what the fan thermostat does are to be confirmed by the Product team, so neither is stated. No timer duration is stated.
 
 [1 · Cold open]
@@ -24,9 +26,6 @@ Without a ventilated kit, heat behind the heater has nowhere to go. It rises, an
 
 [6 · With the kit]
 With the kit, the fans draw air in at one end, carry it behind the heater, and out at the other. The radiant barrier also reduces heat build-up in the cavity. The cavity stays cool, and the radiant heat goes down to the seats.
-
-[7 · Built-in protection]
-And built in: an over-temperature cut-out in the terminal box, with a manual reset.
 
 [8 · Hero end]
 The only six-kilowatt recessed outdoor heater with a dual fan-ventilated, low-clearance recess kit. Plan it in at bromic dot com, and contact us for a complimentary design plan.

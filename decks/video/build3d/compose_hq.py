@@ -701,7 +701,7 @@ def frame_h(f):
         if not LOOK5: colour_key(d, clamp((bt - 1.6) / 0.6), 1500, 862)
     if b == PROT:
         kicker(d, 'Built-in protection', clamp(bt / 0.6)); title(d, 'Over-Temperature Cut-Out', 0.3, bt)
-        text(d, (72, 168), 'In the terminal box · manual reset', LS(26), INK, alpha=clamp((bt - 0.8) / 0.6))
+        text(d, (72, 168), 'In the terminal box', LS(26), INK, alpha=clamp((bt - 0.8) / 0.6))
         prot_inset(L, d, t, bt, D)
     if b == END: end_card(L, d, bt, col=WHITE if LOOK5 else INK)
     if b != END or bt < vo_t(END, 0.8): logo_bug(L, clamp(t / 0.8) * (clamp((vo_t(END, 0.8) + 0.6 - bt) / 0.6) if b == END else 1.0), 1730, 44, 150, dark=not (LOOK5 and b in (OPEN, END)))
@@ -736,7 +736,7 @@ def prot_inset(L, d, t, bt, D, cx=1600, cy=870, r=170, crop=None, scale=1.0):
     # where the cut-out sits inside the inset
     ix = ccx - R + (p[0] - x0) / side * 2 * R; iy = ccy - R + (p[1] - y0) / side * 2 * R
     d.ellipse((ix - 16, iy - 16, ix + 16, iy + 16), outline=(*FLAME, int(255 * clamp((bt - 1.5) / 0.4))), width=3)
-    f = LS(int(24 * max(1, scale)), True); s = 'Over-temperature cut-out · manual reset'; w = d.textlength(s, font=f)
+    f = LS(int(24 * max(1, scale)), True); s = 'Over-temperature cut-out'; w = d.textlength(s, font=f)
     a2 = clamp((bt - 1.5) / 0.5)
     xr = ccx - R - 28
     d.rounded_rectangle((xr - w - 12, ccy + 40, xr + 12, ccy + 80), 8, fill=(255, 255, 255, int(215 * a2)))
@@ -823,7 +823,12 @@ def frame_loop(f):
     L, d = new_layer((1920, 1080)); logo_bug(L, 1.0, 1730, 44, 150, dark=True); im = over(im, reduce(L, (1920, 1080)))
     return grade(im)
 
-fn = {'h': frame_h, 'v': frame_v, 'loop': frame_loop}[MODE]
+def frame_h_cut(f):
+    """The 16:9 film after the v4.2 cut (no protection beat): output frame -> source frame."""
+    c = T.get('cut')
+    if c and f >= int(round(c[0] * FPS)): f += int(round(c[1] * FPS))
+    return frame_h(f)
+fn = {'h': frame_h_cut, 'v': frame_v, 'loop': frame_loop}[MODE]
 if os.environ.get('PIPE'):
     out = sys.stdout.buffer
     for f in range(F0, F1): out.write(fn(f).convert('RGB').tobytes())

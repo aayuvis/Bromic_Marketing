@@ -5,7 +5,9 @@ import sys, os, re, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import shots
 WORK, VER, OUT = sys.argv[1:4]
 T = shots.load_timeline(WORK); L = T['vo'][VER]
-VO = [' '.join(v.split()) for v in re.findall(r'\[\d · [^\]]*\]\n(.+?)(?:\n\n|\Z)', open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'voiceover.txt')).read(), re.S)]
+VO = {int(k) - 1: ' '.join(v.split()) for k, v in re.findall(r'\[(\d) · [^\]]*\]\n(.+?)(?:\n\n|\Z)', open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'voiceover.txt')).read(), re.S)}   # beat -> line (line 7 is cut)
+CUT = T.get('cut')                                         # [c0, length]: the picture after c0 runs `length` s earlier
+def out_t(x): return x if not CUT or x < CUT[0] else x - CUT[1]
 def chunks(s, n=11):
     w = s.split(); out = []; cur = []
     for i, x in enumerate(w):
@@ -38,8 +40,8 @@ Style: Sub,Liberation Sans,31,&H00FFFFFF,&H00FFFFFF,&H4C141412,&H4C141412,0,0,0,
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
 ev = []
-for i, s in enumerate(VO):
-    t0 = T['start'][i] + shots.LEAD[i]; cs = chunks(s); wts = [len(c) + 6 for c in cs]; tot = sum(wts); acc = t0
+for i, s in VO.items():
+    t0 = out_t(T['start'][i] + shots.LEAD[i]); cs = chunks(s); wts = [len(c) + 6 for c in cs]; tot = sum(wts); acc = t0
     for c, w in zip(cs, wts):
         dt = L[i] * w / tot; ev.append('Dialogue: 0,%s,%s,Sub,,0,0,0,,%s' % (ts(acc), ts(acc + dt - 0.04), show(c))); acc += dt
 open(OUT, 'w').write(head + '\n'.join(ev) + '\n'); print(OUT, len(ev), 'lines')
