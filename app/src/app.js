@@ -299,7 +299,7 @@
   const icon = (name, cls = 'bi') => (HUB.iconSvg && HUB.iconSvg[name] ? `<svg class="${cls}" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke-linecap="square" stroke-linejoin="miter">${HUB.iconSvg[name]}</svg>` : '');
   function tabIcons() { document.querySelectorAll('.tab-ic[data-ic]').forEach((el) => { el.innerHTML = icon(el.dataset.ic, 'ti'); }); }
   const dayOfYear = (d = new Date()) => Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 864e5);
-  const FACTS = () => (H.facts && H.facts.principles || []).filter((p) => p.fact && p.source && !/^Owner/i.test(p.source));
+  const FACTS = () => (H.facts && H.facts.principles || []).filter((p) => p.fact && p.source && !/^Owner/i.test(p.source) && p.fact.length <= 240);
   let factN = null;
   function factCard() {
     const F = FACTS(); if (!F.length) return '';
@@ -461,47 +461,6 @@
     const p1 = H.assets.filter((a) => a.priority === 'P1');
     const gaps = p1.filter((a) => !linked(a.id).length).length;
     const inReview = H.items.filter((i) => i.status === 'in-review').length;
-
-    const audCards = AK.map((a) => {
-      const f0 = AUD_FRONT[a] || {}; const f = { ...f0, short: STR(f0.short || ''), job: lang === 'en' ? f0.job : STR('JOB_' + a) }; const its = itemsFor((i) => i.audience.includes(a));
-      const top = [...its].sort((x, y) => rankFront(x) - rankFront(y)).slice(0, 3);
-      return `<article class="fp-aud">
-        <a class="fp-aud-pic" href="#/library?aud=${a}" tabindex="-1" aria-hidden="true">${img(f.img)}</a>
-        <div class="fp-aud-b">
-          <span class="label">${esc(AUD[a].persona)}</span>
-          <h3><a href="#/library?aud=${a}">${esc(f.short || AUD[a].name)}</a></h3>
-          <p>${esc(f.job || '')}</p>
-          <ul>${top.map((i) => `<li><a href="#/item/${esc(i.id)}"><span class="fp-t">${esc(TYPES[i.type] || i.type)}</span>${esc(shortTitle(i.title))}</a></li>`).join('')}</ul>
-          <a class="fp-more" href="#/library?aud=${a}">${esc(STR('All'))} ${its.length} ${esc(STR('for'))} ${esc((f.short || '').toLowerCase())} ${ic.arrow}</a>
-        </div></article>`;
-    }).join('');
-
-    const stages = SK.map((s, n) => {
-      const its = itemsFor((i) => i.stage.includes(s));
-      const top = [...its].filter((i) => i.type !== 'blog').sort((x, y) => rankFront(x) - rankFront(y)).slice(0, 2);
-      return `<a class="fp-stg" href="#/library?stage=${s}">
-        <span class="fp-stg-n">${String(n + 1).padStart(2, '0')}</span>
-        <h3>${esc(STG[s].name)}</h3>
-        <p>${esc(lang === 'en' ? STG_FRONT[s] || '' : STR('STG_' + s))}</p>
-        <span class="fp-stg-eg">${top.map((i) => esc(shortTitle(i.title))).join(' · ')}</span>
-        <span class="fp-stg-c">${its.length} ${esc(STR('pieces'))} ${ic.arrow}</span></a>`;
-    }).join('');
-
-    const tools = H.items.filter((i) => i.type === 'tool');
-    const needs = [
-      { t: STR('Read and answer'), d: lang === 'en' ? 'Articles, answers and blog posts that rank and get quoted by AI search.' : STR('NEED_READ'), n: byType(['article', 'kb', 'blog']), href: '#/library?type=article', img: 'l-022-201',
-        links: [['Articles', '#/library?type=article'], ['Answers', '#/library?type=kb'], ['Blog', '#/blog']] },
-      { t: STR('Download'), d: lang === 'en' ? 'Reports, planning guides and spec kits, each a finished PDF behind a form.' : STR('NEED_DL'), n: pdfList().length, href: '#/whitepapers', img: 't-001-000',
-        links: pdfList().slice(0, 3).map((i) => [shortTitle(i.title), `#/item/${i.id}`]) },
-      { t: STR('Try a tool'), d: lang === 'en' ? 'Calculators that turn a visit into a lead: sizing, five-year cost, revenue.' : STR('NEED_TOOL'), n: tools.length, href: '#/tools', img: 'p-003-006',
-        links: tools.map((i) => [shortTitle(i.title), `#/item/${i.id}`]) },
-      { t: STR('Prove it'), d: lang === 'en' ? 'Case studies tagged by project type, and the Bromic image library.' : STR('NEED_PROVE'), n: (H.cs?.records?.length || 0), href: '#/cases', img: 'l-016-131',
-        links: [['Case studies', '#/cases'], ['Find the gaps', '#/cases/whitespace'], ['Images', '#/images']] },
-    ];
-    const needCards = needs.map((x) => `<article class="fp-need">
-        <a class="fp-need-pic" href="${x.href}" tabindex="-1" aria-hidden="true">${img(x.img)}<span class="fp-need-n">${x.n}</span></a>
-        <div class="fp-need-b"><h3><a href="${x.href}">${esc(x.t)}</a></h3><p>${esc(x.d)}</p>
-        <div class="fp-links">${x.links.map(([l, h]) => `<a href="${h}">${esc(l)}</a>`).join('')}</div></div></article>`).join('');
 
     const flag = FLAGSHIP.map((id) => ITEM[id]).filter(Boolean);
 

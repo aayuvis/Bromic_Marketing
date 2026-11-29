@@ -1415,3 +1415,25 @@ main:has(.home-glow) { position: relative; isolation: isolate; }
 .rm-idx b { font: 400 16px/1.2 var(--serif); } .rm-idx small { font-size: 11.5px; color: var(--steel); line-height: 1.3; }
 .rm-idx .bi { width: 26px; height: 26px; margin-bottom: 4px; }
 @media (max-width: 1100px) { .rm-idx { display: none; } }
+/* keep it simple (owner, 29 Nov 2026): calm motion, six workspaces, one photo and a clean panel */
+.fp-hero img { animation: none; }
+.rm-dot::after { display: none; }
+.ws-grid .pc:last-child { grid-column: auto; }
+.bx-hello { justify-content: space-between; }
+.bx-hello .nx-big { margin: auto 0; }
+.rm-p .rm-ctrl { display: flex; gap: 10px; font-size: 12.5px; color: var(--ink-2); margin: 0 0 18px; padding: 12px 0 0; border-top: 1px solid var(--line); line-height: 1.5; }
+.rm-p .rm-ctrl b { font: 500 12.5px var(--sans); margin-right: 4px; color: var(--ink); }
+.rm-rec { border-top: 0; padding-top: 4px; grid-template-columns: 120px minmax(0, 1fr); }
+.rm-rec b { font-size: 21px; }
+.rm-g li a { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 10px; align-items: baseline; padding: 8px 0; border-top: 1px solid var(--line); }
+.rm-g li:first-child a { border-top: 0; }
+.rm-g li a::before { display: none; }
+.rm-g li a small { font: 600 9.5px/1.6 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--steel); }
+.rm-p { display: flex; flex-direction: column; }
+.rm-cap { margin-top: 12px; }
+.ws-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ws-grid .pc:first-child { grid-column: auto; grid-row: auto; }
+.ws-grid .pc:first-child .pc-k { font-size: 22px; }
+.pc { min-height: 250px; }
+@media (max-width: 1100px) { .ws-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 700px) { .ws-grid .pc:first-child { grid-column: auto; } .ws-grid .pc:first-child .pc-k { font-size: 18px; } .pc { min-height: 180px; } }
