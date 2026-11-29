@@ -15,7 +15,7 @@
 | BLOG-27 | Removed the live post's "3x more efficient" and $16,752/yr claims and the ungated HubSpot ROI PDF link; retire that PDF in favour of A20/A21 | Hospitality sales |
 | BLOG-27 | page-ownership.json maps COM-CO-01 onto this URL; decide whether BLOG-27 or COM-CO-01 is the published body | Digital marketing |
 | BLOG-28 | Rate mismatch: COM-IN-01/A21 use 14.07¢/kWh (Jan–May 2026), A20 uses 13.54¢ (May 2026); the post shows both. Align | Finance |
-| BLOG-28 | Revenue example inputs (40 seats, $45 check, 60 nights, 50% capture, 30% margin, $30,000 installed) are COM-IN-01's illustrative assumptions, not benchmarks | Hospitality sales |
+| BLOG-28 | Revenue example inputs (40 seats, $45 check, 120 nights, 50% capture, 30% margin, $35,000 installed) are COM-IN-01's illustrative assumptions, not benchmarks | Hospitality sales |
 | BLOG-28 | A more recent operator figure for outdoor share of sales than NRA Sept 2021 | Hospitality sales |
 | BLOG-28 | IP rating per model (live post's "IP54, some IP55" removed; product pages give IPX4 Tungsten Electric, IPX5 Platinum Marine) | Product team |
 | BLOG-28 | page-ownership.json maps COM-AW-01 onto this URL; decide whether BLOG-28 or COM-AW-01 is the published body | Digital marketing |

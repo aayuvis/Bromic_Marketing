@@ -594,9 +594,9 @@ figure.ph figcaption{font-size:11.5px;color:var(--ink-2);margin-top:5px;letter-s
 <section class="pg g side-r2 worth">
   <div class="qt"><header class="hd"><div><div class="kick">The Business Case</div><h2>What A Heated Seat Is Worth</h2></div></header>
     <p class="lede2">Guests settle in when they can count on being comfortable, so a heated terrace becomes space you can book, staff and sell whatever the forecast. Count only the nights the terrace would stay empty without heat, and work on contribution, not sales.</p>
-    <ol class="chain"><li><b>40</b><span>heated seats</span></li><li><b>1.5</b><span>turns a night</span></li><li><b>$45</b><span>average check</span></li><li><b>60</b><span>extra nights a year</span></li><li><b>50%</b><span>of the heated seats filled</span></li></ol>
+    <ol class="chain"><li><b>40</b><span>heated seats</span></li><li><b>1.5</b><span>turns a night</span></li><li><b>$45</b><span>average check</span></li><li><b>120</b><span>extra nights a year (4 months)</span></li><li><b>50%</b><span>of the heated seats filled</span></li></ol>
     <figure class="ph wimg"><img class="" src="img/w-commercial-australia-sydney-manly-wharf-15.webp" alt="Guests at a heated waterfront café terrace"><figcaption>Guests at a heated waterfront café terrace</figcaption></figure></div>
-  <div class="qv"><div class="kick">The Worked Example</div><ul class="wex"><li><span>Added revenue</span><b>$81,000</b></li><li><span>Contribution at a 30% margin</span><b>$24,300</b></li><li><span>Running cost: 7 × Platinum Electric 4500 W, 5 h, 60 nights</span><b>$1,330</b></li><li><span>Net gain a year</span><b>$22,970</b></li></ul>
+  <div class="qv"><div class="kick">The Worked Example</div><ul class="wex"><li><span>Added revenue</span><b>$162,000</b></li><li><span>Contribution at a 30% margin</span><b>$48,600</b></li><li><span>Running cost: 7 × Platinum Electric 4500 W, 5 h, 120 nights</span><b>$2,659</b></li><li><span>Net gain a year</span><b>$45,941</b></li></ul>
     <div class="kick" style="margin-top:18px">Payback, By How Full The Heated Seats Are</div><svg class="chart" data-chart="payback" viewBox="0 0 700 250"></svg>
     <p class="src">On a $35,000 installed placeholder for heaters, Affinity Smart-Heat Controls, wiring and permits – not a Bromic price. Turns, check, nights and margin are planning assumptions; your POS and last year’s weather closures give your own. The ROI calculator runs the numbers for your site.</p></div><div class="folio"><span>Outdoor Heating Planning Guide · Commercial Edition</span><span class="draft">Draft for review</span><span>03</span></div></section>
 <section class="pg g qp side-l">
@@ -1232,7 +1232,7 @@ window.REPORT_CHARTS = (BZ) => {
 
   // payback on the worked example by the share of heated seats filled (placeholder installed cost)
   CH.payback = (svg) => {
-    const rc = rough.svg(svg), rows = [['A quarter filled', 38.8], ['Half filled', 18.3, 1], ['Three quarters filled', 12.0]], W = 360, max = 40;
+    const rc = rough.svg(svg), rows = [['A quarter filled', 19.4], ['Half filled', 9.1, 1], ['Three quarters filled', 6.0]], W = 360, max = 20;
     rows.forEach(([t, v, hl], i) => {
       const y = 18 + i * 74, w = W * v / max;
       T(svg, 0, y + 24, t, { size: 15, weight: hl ? 700 : 400, fill: hl ? INK : INK2 });

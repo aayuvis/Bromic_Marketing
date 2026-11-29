@@ -217,7 +217,7 @@
 
   // payback on the worked example by the share of heated seats filled (placeholder installed cost)
   CH.payback = (svg) => {
-    const rc = rough.svg(svg), rows = [['A quarter filled', 38.8], ['Half filled', 18.3, 1], ['Three quarters filled', 12.0]], W = 360, max = 40;
+    const rc = rough.svg(svg), rows = [['A quarter filled', 19.4], ['Half filled', 9.1, 1], ['Three quarters filled', 6.0]], W = 360, max = 20;
     rows.forEach(([t, v, hl], i) => {
       const y = 18 + i * 74, w = W * v / max;
       T(svg, 0, y + 24, t, { size: 15, weight: hl ? 700 : 400, fill: hl ? INK : INK2 });

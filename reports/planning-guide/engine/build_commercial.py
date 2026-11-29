@@ -110,8 +110,8 @@ def build(inline=False, letter=False):
     <figure class="istrip">{img('w-bromic-sep18th-9-1-sketch', alt='Sketch of a restaurant arcade with heaters on poles over the tables')}</figure></div>
   <div class="ir"><div class="kick">Six Questions</div><ol class="six">{qs}</ol></div>{folio()}</section>''')
     # what a heated seat is worth
-    chain = ''.join(f'<li><b>{E(a)}</b><span>{E(b)}</span></li>' for a, b in [('40', 'heated seats'), ('1.5', 'turns a night'), ('$45', 'average check'), ('60', 'extra nights a year'), ('50%', 'of the heated seats filled')])
-    ex = ''.join(f'<li><span>{E(a)}</span><b>{E(b)}</b></li>' for a, b in [('Added revenue', '$81,000'), ('Contribution at a 30% margin', '$24,300'), ('Running cost: 7 × Platinum Electric 4500 W, 5 h, 60 nights', '$1,330'), ('Net gain a year', '$22,970')])
+    chain = ''.join(f'<li><b>{E(a)}</b><span>{E(b)}</span></li>' for a, b in [('40', 'heated seats'), ('1.5', 'turns a night'), ('$45', 'average check'), ('120', 'extra nights a year (4 months)'), ('50%', 'of the heated seats filled')])
+    ex = ''.join(f'<li><span>{E(a)}</span><b>{E(b)}</b></li>' for a, b in [('Added revenue', '$162,000'), ('Contribution at a 30% margin', '$48,600'), ('Running cost: 7 × Platinum Electric 4500 W, 5 h, 120 nights', '$2,659'), ('Net gain a year', '$45,941')])
     pages.append(f'''<section class="pg g side-r2 worth">
   <div class="qt">{head('The Business Case', 'What A Heated Seat Is Worth')}
     <p class="lede2">Guests settle in when they can count on being comfortable, so a heated terrace becomes space you can book, staff and sell whatever the forecast. Count only the nights the terrace would stay empty without heat, and work on contribution, not sales.</p>

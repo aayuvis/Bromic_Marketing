@@ -97,7 +97,7 @@ The ten answers that unblock the most content (basis: docs/HANDOVER-next-session
 
 | item id | question | suggested owner |
 |---|---|---|
-| COM-IN-01, A02-commercial, A21 | ROI benchmarks: average check, turns, extra nights by climate, capture rate, contribution margin, typical installed cost; the 1,000 h/yr illustration (worked example: 40 seats, 1.5 turns, $45, 60 nights, 50%, 30%, $30,000). | Hospitality sales |
+| COM-IN-01, A02-commercial, A21 | ROI benchmarks: average check, turns, extra nights by climate, capture rate, contribution margin, typical installed cost; the 1,000 h/yr illustration (worked example: 40 seats, 1.5 turns, $45, 120 nights (4 months, the A21 default), 50%, 30%, $35,000). | Hospitality sales |
 | COM-CO-01 | Purchase prices (heaters and Affinity controls), electrical install, gas-line extension, propane storage cage or cabinet costs for the 5-year table. | Hospitality sales |
 | A12 | Current FDNY and DOT/DOB outdoor dining heater rules (the 2020 winter guidance was for the emergency programme). | Hospitality sales |
 | forms/hubspot-form-spec §5 | Commercial owner per territory. | Hospitality sales |
