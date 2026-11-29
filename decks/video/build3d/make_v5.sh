@@ -25,10 +25,11 @@ NV=$(python3 -c "import json,sys;sys.path.insert(0,'$B');import shots;T=json.loa
 mkdir -p snd; for v in us au; do sfx=$([ $v = au ] && echo "-AU" || echo "")
   [ -f snd/h_$v.mp4 ] || cp "${AUD_H:-$WORK}/v42$sfx.mp4" snd/h_$v.mp4
   python3 "$B/subs.py" "$WORK" $v subs_$v.ass
-  ffmpeg -y -loglevel error -i master_h.mkv -i snd/h_$v.mp4 -map 0:v -map 1:a -vf "ass=subs_$v.ass" $X264 -c:a copy -shortest -movflags +faststart "$OUT/Tungsten-Series-II-Recess-Airflow-3D$sfx.mp4"
+  [ -n "${SKIP_H:-}" ] || ffmpeg -y -loglevel error -i master_h.mkv -i snd/h_$v.mp4 -map 0:v -map 1:a -vf "ass=subs_$v.ass" $X264 -c:a copy -shortest -movflags +faststart "$OUT/Tungsten-Series-II-Recess-Airflow-3D$sfx.mp4"
   ffmpeg -y -loglevel error -i master_v.mkv -i "snd/v_$v.mp4" -map 0:v -map 1:a $X264 -c:a copy -shortest -movflags +faststart "$OUT/Tungsten-Series-II-Recess-Airflow-3D-Reels$sfx.mp4"
 done
 ffmpeg -y -loglevel error -i master_loop.mkv $X264 -an -movflags +faststart "$OUT/Tungsten-Series-II-Recess-Airflow-3D-Loop.mp4"
+[ -n "${SKIP_H:-}" ] && { ls -la "$OUT"/Tungsten-Series-II-Recess-Airflow-3D*; exit 0; }
 TP=$(python3 -c "import json,sys;sys.path.insert(0,'$B');import shots;T=json.load(open('timeline.json'));print(round(T['start'][shots.KIT]+T['dur'][shots.KIT]*0.62,2))")
 ffmpeg -y -loglevel error -ss $TP -i master_h.mkv -frames:v 1 -q:v 2 "$OUT/Tungsten-Series-II-Recess-Airflow-3D-poster.jpg"
 ls -la "$OUT"/Tungsten-Series-II-Recess-Airflow-3D*

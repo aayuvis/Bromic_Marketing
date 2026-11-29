@@ -757,10 +757,9 @@ def frame_v(f):
         crop = (0, 0, 1080 / 1920); PW, PH = 1080, 608
         panel = full.resize((PW, PH), Image.LANCZOS)
         spin_in = clamp(bt / shots.SPINUP)
-        if LOOK5:
-            panel = add_light(panel, radiant(src_t, 1.0, (PW, PH), crop), 1.0)
-            halo, core = glow_layer((PW, PH), [], wisps_kit(src_t, spin_in, crop, 0.75), 5)
-            panel = add_light(panel, halo, 1.6); panel = over(panel, core.filter(ImageFilter.GaussianBlur(1.0)))
+        if LOOK5:                                     # round 3: thin single-tone wisps, no radiant wash
+            halo, core = glow_layer((PW, PH), [], wisps_kit(src_t, spin_in, crop, 0.75), 2.0)
+            panel = over(panel, halo); panel = over(panel, core)
         else:
             dots, lines = trail_dots(particles_kit(src_t, u, spin_in), particles_kit(src_t - 0.12, u, clamp((bt - 0.12) / shots.SPINUP)), src_t, crop, 0.75)
             rh, _ = glow_layer((PW, PH), [], ray_lines(src_t, 0.65, crop, 0.75), 7); panel = add_light(panel, rh, 1.6)
@@ -782,7 +781,7 @@ def frame_v(f):
                                          ('Radiant heat goes down to the seats', s3, T['dur'][KIT] - 0.2))):
             a = clamp((bt - t0) / 0.5) * clamp((t1 - bt) / 0.4)
             text(d, (540, 1640), s, LS(46, True), INK, 'mm', a)
-        colour_key(d, clamp((bt - 1.6) / 0.6), 438, 1740)
+        if not LOOK5: colour_key(d, clamp((bt - 1.6) / 0.6), 438, 1740)
     else:
         end_card(L, d, bt, vertical=True)
     if b != END or bt < vo_t(END, 0.8):
@@ -799,13 +798,12 @@ def frame_loop(f):
     ca = cavity_air(src_t)
     if ca is not None: im = over(im, ca)
     if LOOK5:                                          # wisps are periodic in t with period 1/0.55 s per packet: blend the seam as before
-        im = add_light(im, radiant(src_t, 1.0), 1.0)
-        def wl(tt): return glow_layer((1920, 1080), [], wisps_kit(tt), 7)
+        def wl(tt): return glow_layer((1920, 1080), [], wisps_kit(tt), 2.5)
         t = f / FPS; w = clamp((t - (P - 1.0)) / 1.0); h1, c1 = wl(t)
         if w > 0: h0, c0 = wl(t - P); h1 = Image.blend(h1, h0, w); c1 = Image.blend(c1, c0, w)
-        im = add_light(im, h1, 1.6); im = over(im, c1.filter(ImageFilter.GaussianBlur(1.2)))
-        L, d = new_layer((1920, 1080)); logo_bug(L, 1.0, 1730, 44, 150, dark=True); im = over(im, reduce(L, (1920, 1080)))
-        return filmic(im)
+        im = over(im, h1); im = over(im, c1)
+        im = filmic(im, 0.0, 0.0025, white_clean=True, warm=False)
+        L, d = new_layer((1920, 1080)); logo_bug(L, 1.0, 1730, 44, 150, dark=True); return over(im, reduce(L, (1920, 1080)))
     def layer(tt):
         dots, lines = trail_dots(particles_kit(tt, 0.5, 1.0), particles_kit(tt - 0.12, 0.5, 1.0), src_t)
         rays_ = []
