@@ -154,7 +154,7 @@ Met inbouwsets zit Platinum vlak in de plafondruimte[^s2], en worden Tungsten Se
 
 ## De bediening waar het gezin haar gebruikt
 
-Zet de regelaar waar het gezin staat als het warmte wil, meestal binnen bij de terrasdeur. Elke verwarmer van Bromic wordt gecombineerd met zijn bediening, een Affinity Smart-Heat® On/Off- of Dimmer-regelaar (de Eclipse-regelaar voor Eclipse-verwarmers) en een handmatige wandschakelaar[^s1].
+Zet de regelaar waar het gezin staat als het warmte wil, meestal binnen bij de terrasdeur. Elke verwarmer van Bromic wordt gecombineerd met zijn bediening, een Affinity Smart-Heat® On/Off- of Dimmer-regelaar (de Eclipse-regelaar voor Eclipse-verwarmers) en de Bromic Smart-Heat app[^s1].
 
 Tijdens de ruwbouw:
 

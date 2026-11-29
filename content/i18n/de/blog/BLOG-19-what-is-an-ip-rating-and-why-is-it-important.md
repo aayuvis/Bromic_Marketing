@@ -144,7 +144,7 @@ Ein elektrischer Heizstrahler hat spannungsführende Teile hinter seiner Front, 
 
 ## Auch Ihre Steuerung hat eine Schutzart
 
-Jeder Heizstrahler läuft über sein Steuergerät – ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät, das Eclipse-Steuergerät für Eclipse oder einen manuellen Wandschalter.[^s7] WLAN- und Smart-Heat-App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind.[^s8] Planen Sie den Ort des Steuergeräts so sorgfältig wie den des Heizstrahlers. Das On/Off-Steuergerät hat IP54,[^s7] montieren Sie es also dort, wo die Anleitung es zulässt, und gut entfernt von allen Stellen, an denen es durchnässt werden könnte.
+Jeder Heizstrahler läuft über sein Steuergerät – ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät, das Eclipse-Steuergerät für Eclipse.[^s7] WLAN- und Smart-Heat-App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind.[^s8] Planen Sie den Ort des Steuergeräts so sorgfältig wie den des Heizstrahlers. Das On/Off-Steuergerät hat IP54,[^s7] montieren Sie es also dort, wo die Anleitung es zulässt, und gut entfernt von allen Stellen, an denen es durchnässt werden könnte.
 
 Die Schutzart ist der Ausgangspunkt; alles Weitere regelt die Installationsanleitung des jeweiligen Modells. Folgen Sie ihr und stimmen Sie die Installation mit Ihrem örtlichen Bauamt und einem Elektrofachbetrieb ab; maßgeblich ist DIN VDE 0100. [[VERIFY: aktuelle VDE- und DVGW-Regeln für Heizstrahler im Außenbereich — Partner Deutschland]]
 

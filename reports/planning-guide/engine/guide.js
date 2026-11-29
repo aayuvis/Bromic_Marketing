@@ -280,7 +280,7 @@ window.REPORT_CHARTS = (BZ) => {
 
   CH.timeline = (svg) => {
     const cols = +(svg.dataset.cols || 4); let G = svg;
-    const rc = rcOf(svg), P = [['1', 'Frame', 'Mark each heater’s place and add blocking'], ['2', 'Rough-In', 'Circuits, junction boxes, recess kits, the controller’s spot'], ['3', 'Ceiling Closes', 'The wiring is hidden, exactly where the heaters hang'], ['4', 'Heaters Fitted', 'Heaters, controller, wall switch and app set up']];
+    const rc = rcOf(svg), P = [['1', 'Frame', 'Mark each heater’s place and add blocking'], ['2', 'Rough-In', 'Circuits, junction boxes, recess kits, the controller’s spot'], ['3', 'Ceiling Closes', 'The wiring is hidden, exactly where the heaters hang'], ['4', 'Heaters Fitted', 'Heaters, controller and app set up']];
     P.forEach(([n, h, d], i) => {
       G = cols >= 4 ? svg : el('g', { transform: `translate(${((i % cols) - i) * 365},${Math.floor(i / cols) * 330})` }, svg);
       const x0 = 10 + i * 365, y = 110;

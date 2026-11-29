@@ -51,7 +51,7 @@ sources:
 
 At the home of the Green Bay Packers, the Alumni Suite opens onto an 800 sq ft outdoor terrace in one of the coldest markets in the US. Gunn & Pegelow and Somerville Architects specified six black Tungsten 4 kW 277V electric heaters with dimmer controls, so each can be turned up or down and the terrace stays welcoming for late-season games. [^s1]
 
-**Controls.** Every complete Bromic installation is paired with its controls: an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, a wall switch and the Bromic Smart-Heat app, so the warmth is there exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+**Controls.** Every complete Bromic installation is paired with its controls: an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is there exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why This Story Travels
 

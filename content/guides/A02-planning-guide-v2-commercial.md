@@ -474,7 +474,7 @@ Per hour at full output: commercial electricity 14.07¢/kWh (EIA, January–May 
 | Option | Heaters | Energy over five years | Controls |
 |---|---|---|---|
 | Natural gas | 10 × Tungsten Freestanding Gas | $19,190 | [[VERIFY: controls for Tungsten Freestanding Gas — Product team]] |
-| Electric | 7 × Platinum Electric 4500 W | $22,160 | Affinity Smart-Heat Dimmer, one heater a 6 kW channel (a 5-channel and a 2-channel), a wall switch and the app |
+| Electric | 7 × Platinum Electric 4500 W | $22,160 | Affinity Smart-Heat Dimmer, one heater a 6 kW channel (a 5-channel and a 2-channel) and the app |
 | Propane | 10 × Tungsten Freestanding Gas | $51,082, plus $18,417 of cylinder handling | [[VERIFY: controls for Tungsten Freestanding Gas — Product team]] |
 
 Energy for 1,000 heater hours a year (for example, 5 hours a night for 200 nights), partly covered, cool evenings: 7 electric heaters (800 ÷ 121.6 = 6.6), or 10 freestanding gas heaters at up to four seats each[^s28]. Propane adds about 884 swaps of a 4.7-gallon cylinder a year; at 10 minutes a swap and $25 an hour, that is $3,683 a year. Hardware, installation and permits come on top: **5-year cost = hardware + controls + installation + permits + 5 × (energy + handling + maintenance)**, and the [payback calculator](asset:A21) sets them against what the heated seats earn on your site.
@@ -510,8 +510,8 @@ Seats, cover, mount, heater and controls for eight venues, each like a real Brom
 
 | Layout | Seats | Cover | Mount | Heaters | Controls |
 |---|---|---|---|---|---|
-| Restaurant covered terrace | 24 | Covered (canopy) | On the canopy edges, angled in over the tables | 4 × Tungsten Smart-Heat Electric 6000 W | Affinity Smart-Heat Dimmer, 5-channel (one channel a heater), a wall switch at the host stand and the app |
-| Street dining enclosure | 16 | Covered, sidewalk side open | On the ceiling, a row along the table line | 3 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 5-channel, a wall switch and the app |
+| Restaurant covered terrace | 24 | Covered (canopy) | On the canopy edges, angled in over the tables | 4 × Tungsten Smart-Heat Electric 6000 W | Affinity Smart-Heat Dimmer, 5-channel (one channel a heater) and the app |
+| Street dining enclosure | 16 | Covered, sidewalk side open | On the ceiling, a row along the table line | 3 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 5-channel and the app |
 
 **Covered terrace.** Two rows of tables, two heaters along each long edge: every table sits inside a warm zone, and each half of the terrace can open on its own.
 **Street dining.** One heater wide, so the heaters run in a row over the tables. With gas, keep the walls as open as its manual sets[^s33]; electric has no openness rule. Check the enclosure with the fire marshal either way.
@@ -524,7 +524,7 @@ Seats, cover, mount, heater and controls for eight venues, each like a real Brom
 
 | Layout | Seats | Cover | Mount | Heaters | Controls |
 |---|---|---|---|---|---|
-| Rooftop bar | 16 | Partly covered (pergola) | Pendant from the pergola beams | 4 × Eclipse Smart-Heat Electric | Affinity Smart-Heat Eclipse controller, 5-channel (one Eclipse a channel), a wall switch behind the bar and the app |
+| Rooftop bar | 16 | Partly covered (pergola) | Pendant from the pergola beams | 4 × Eclipse Smart-Heat Electric | Affinity Smart-Heat Eclipse controller, 5-channel (one Eclipse a channel) and the app |
 | Hotel pool cabanas | 12 | Covered (cabana roofs) | Pendant, one in each cabana | 3 × Eclipse Smart-Heat Electric | Affinity Smart-Heat Eclipse controller, 5-channel (a channel per cabana), schedules in the app |
 
 **Rooftop bar.** Two pendants over the bar rail, about 10 ft up for high-tops, and two over the lounge: heat and a dimmable rim light in one fixture.
@@ -538,8 +538,8 @@ Seats, cover, mount, heater and controls for eight venues, each like a real Brom
 
 | Layout | Seats | Cover | Mount | Heaters | Controls |
 |---|---|---|---|---|---|
-| Pergola garden, long tables | 32 | Partly covered (pergola) | On the perimeter beams, facing in | 6 × Platinum Smart-Heat Electric 4500 W | Affinity Smart-Heat Dimmer, 5-channel and 1-channel (one channel a heater), a wall switch and the app |
-| Café frontage under an awning | 12 | Partly covered (awning) | On the shopfront wall, 72 in or more | 3 × Tungsten Smart-Heat Electric 3000 W | Affinity Smart-Heat Dimmer, 2-channel (two 3000 W heaters on one channel), a wall switch inside and the app |
+| Pergola garden, long tables | 32 | Partly covered (pergola) | On the perimeter beams, facing in | 6 × Platinum Smart-Heat Electric 4500 W | Affinity Smart-Heat Dimmer, 5-channel and 1-channel (one channel a heater) and the app |
+| Café frontage under an awning | 12 | Partly covered (awning) | On the shopfront wall, 72 in or more | 3 × Tungsten Smart-Heat Electric 3000 W | Affinity Smart-Heat Dimmer, 2-channel (two 3000 W heaters on one channel) and the app |
 
 **Pergola garden.** Heaters on the beams around the edge, angled in over the long tables, so guests on both sides stay warm.
 **Café frontage.** Wall heaters angled down over the pavement tables; the walkway stays clear, and the sidewalk permit sets the seating line.
@@ -552,8 +552,8 @@ Seats, cover, mount, heater and controls for eight venues, each like a real Brom
 
 | Layout | Seats | Cover | Mount | Heaters | Controls |
 |---|---|---|---|---|---|
-| Hotel entrance and valet | Standing and waiting, about 200 ft² | Covered (entrance canopy) | On the entrance wall, about 12 ft up for standing guests | 2 × Tungsten Smart-Heat Electric 6000 W | Affinity Smart-Heat On/Off or Dimmer, 2-channel, on a schedule, a wall switch at the concierge and the app |
-| Open terrace on natural gas | 24 | Open to the sky | Built-in gas on the building wall, 96 in or more | 4 × Platinum Smart-Heat Gas 39,800 Btu/h | Affinity Smart-Heat On/Off controller (gas switches on and off; up to 10 gas heaters a channel), a wall switch and the app |
+| Hotel entrance and valet | Standing and waiting, about 200 ft² | Covered (entrance canopy) | On the entrance wall, about 12 ft up for standing guests | 2 × Tungsten Smart-Heat Electric 6000 W | Affinity Smart-Heat On/Off or Dimmer, 2-channel, on a schedule and the app |
+| Open terrace on natural gas | 24 | Open to the sky | Built-in gas on the building wall, 96 in or more | 4 × Platinum Smart-Heat Gas 39,800 Btu/h | Affinity Smart-Heat On/Off controller (gas switches on and off; up to 10 gas heaters a channel) and the app |
 
 **Entrance.** About 200 ft² of waiting space under the canopy: warmth for arrivals and the valet line, a space guests once hurried through.
 **Open terrace.** A large open terrace with a gas line in place: built-in heaters on the wall, angled down over the tables. A licensed gas fitter runs the line and a 110 V supply[^s10].
@@ -571,7 +571,7 @@ Plan the rough-in with your contractor while the canopy or ceiling is open, beca
 | 1. Frame | Mark each heater's place and add blocking |
 | 2. Rough-in | Circuits, junction boxes, recess kits, the controller's spot |
 | 3. Ceiling closes | The wiring is hidden, exactly where the heaters hang |
-| 4. Heaters fitted | Heaters, controller, wall switch and app set up |
+| 4. Heaters fitted | Heaters, controller and app set up |
 
 - **Electric.** Hard-wired by a licensed electrician to NFPA 70[^s21], each circuit sized from the heater's current draw (amps are in the [Professional edition](item:A02-pro)). No gas line or venting, which usually makes electric the smoother path under a strict fire code[^s29].
 - **Gas.** Built-in gas needs a licensed gas fitter to NFPA 54[^s22] and a 110 V, 2 A supply[^s10][^s11]. Gas heaters generally need larger clearances to combustibles, and the space must stay ventilated[^s29].

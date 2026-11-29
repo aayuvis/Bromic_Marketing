@@ -92,7 +92,7 @@ De post trekt een paar lessen voor projecten op het land: haal het meeste uit be
 | Weinig ruimte op het dek | Balkons, kleine terrassen | Ingebouwde of plafondverwarmers houden de vloer vrij |
 | Gebruik verandert door de dag | Terrassen van hotels en resorts | Verdeel de verwarmers in zones en stel het vermogen per zone in |
 
-Voor plekken aan zee is [Platinum Electric Marine](https://www.bromic.com/super-yacht-cruise-ships/) (Engelstalig) de verwarmer om te specificeren, bediend met een Affinity Smart-Heat On/Off- of Dimmer-regelaar en een wandschakelaar. Schema's en zones via de Smart-Heat app vragen om compatibele Affinity-bediening, die apart wordt verkocht. Plan de bediening vanaf de eerste tekening samen met de verwarmers, want ze is een wezenlijk onderdeel van het ontwerp.
+Voor plekken aan zee is [Platinum Electric Marine](https://www.bromic.com/super-yacht-cruise-ships/) (Engelstalig) de verwarmer om te specificeren, bediend met een Affinity Smart-Heat On/Off- of Dimmer-regelaar. Schema's en zones via de Smart-Heat app vragen om compatibele Affinity-bediening, die apart wordt verkocht. Plan de bediening vanaf de eerste tekening samen met de verwarmers, want ze is een wezenlijk onderdeel van het ontwerp.
 
 <div class="diagram">Diagram: doorsnede van een overdekt terras met de windrichting, het stralingsbereik van een ingebouwde verwarmer boven de zitplekken, en het scherm dat het beschermt.</div>
 

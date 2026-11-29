@@ -115,7 +115,7 @@ Yes, with electric radiant heat. An electric infrared heater burns nothing and m
 - [ ] Read the installation manual for the model: clearances, mounting height and water rating[^s1]
 - [ ] Keep the heater's path clear of fuel, paint, solvents and stored items
 - [ ] A dedicated circuit, sized and installed by a licensed electrician to NFPA 70 and the local code[^s9]
-- [ ] Controls with every heater: an Affinity Smart-Heat On/Off or Dimmer controller and a wall switch. App timers switch the heat off when you leave; Wi-Fi and app features need compatible Affinity controls, sold separately.[^s8]
+- [ ] Controls with every heater: an Affinity Smart-Heat On/Off or Dimmer controller. App timers switch the heat off when you leave; Wi-Fi and app features need compatible Affinity controls, sold separately.[^s8]
 
 *Confirm the installation with your local building authority and a licensed electrician.*
 

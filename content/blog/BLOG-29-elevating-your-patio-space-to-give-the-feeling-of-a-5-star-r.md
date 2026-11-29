@@ -108,7 +108,7 @@ Dining, lounging and cooking each deserve their own warmth and light. Zone the h
 
 ## 6. Set The Mood With A Single Touch
 
-True luxury means the mood is set from your seat. The Eclipse Freestanding ships with the Eclipse Dimmer Controller and remote, which step the heat through 33, 66 and 100% and dim the light without you having to get up.[^s1][^s2] Fixed Platinum or Tungsten Electric heaters run on an Affinity Smart-Heat On/Off or Dimmer controller and a wall switch. Zones, schedules and voice control come through the Bromic Smart-Heat app; Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately.[^s1] To get started, see [Smart-Heat controls](item:RES-BY-01).
+True luxury means the mood is set from your seat. The Eclipse Freestanding ships with the Eclipse Dimmer Controller and remote, which step the heat through 33, 66 and 100% and dim the light without you having to get up.[^s1][^s2] Fixed Platinum or Tungsten Electric heaters run on an Affinity Smart-Heat On/Off or Dimmer controller. Zones, schedules and voice control come through the Bromic Smart-Heat app; Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately.[^s1] To get started, see [Smart-Heat controls](item:RES-BY-01).
 
 ![Arched Eclipse heater over lounge chairs on a terrace overlooking a valley at sunset](img:w-bromiceclipseheater-scottsdalehome-10)
 

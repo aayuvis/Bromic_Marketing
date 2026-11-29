@@ -65,7 +65,7 @@ sources:
     title: "Product page: Tungsten Smart-Heat Electric (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "Tungsten Electric 2,000–6,000 W, 65–160 ft²; 4000/6000 W have two separately controllable elements; Affinity On/Off or Dimmer and manual wall switch"
+    supports: "Tungsten Electric 2,000–6,000 W, 65–160 ft²; 4000/6000 W have two separately controllable elements; Affinity On/Off or Dimmer and the Bromic Smart-Heat app"
     verified: false
   - id: s7
     publisher: Bromic Heating
@@ -123,9 +123,9 @@ The guide groups the bands by application, and medium wave sits in both groups: 
 
 | Heater | Coverage (approx.) | Mounting | Controls to specify |
 |---|---|---|---|
-| Platinum Smart-Heat Electric | 65–143 ft²[^s4] | Recessed, ceiling, wall | Affinity On/Off or Dimmer controller, manual wall switch |
-| Tungsten Smart-Heat Electric | 65–160 ft²[^s6] | Wall, ceiling, pole, recessed | Affinity On/Off or Dimmer controller, manual wall switch; two elements on 4,000 and 6,000 W[^s6] |
-| Eclipse Smart-Heat Electric | 121 ft²[^s4] | Single, twin or curved pole | Affinity Eclipse controller or Eclipse Dimmer, manual wall switch |
+| Platinum Smart-Heat Electric | 65–143 ft²[^s4] | Recessed, ceiling, wall | Affinity On/Off or Dimmer controller |
+| Tungsten Smart-Heat Electric | 65–160 ft²[^s6] | Wall, ceiling, pole, recessed | Affinity On/Off or Dimmer controller; two elements on 4,000 and 6,000 W[^s6] |
+| Eclipse Smart-Heat Electric | 121 ft²[^s4] | Single, twin or curved pole | Affinity Eclipse controller or Eclipse Dimmer |
 
 Wi-Fi, app scheduling and zones need compatible Affinity Smart-Heat Controls, sold separately[^s4]. [[VERIFY: product-page values read from bromic.com; confirm against 2026 cut sheets — Product team]] Compare the [electric outdoor heaters](https://www.bromic.com/outdoor-heaters/outdoor-electric-heaters/) and [gas outdoor heaters](https://www.bromic.com/outdoor-heaters/outdoor-gas-heaters/), or send your plans to our [Design Your Space](https://www.bromic.com/design-your-space/) team for coverage drawings.
 

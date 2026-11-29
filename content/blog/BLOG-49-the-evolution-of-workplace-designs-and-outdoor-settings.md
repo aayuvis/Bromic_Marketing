@@ -171,6 +171,6 @@ Tenants are gathering in the best buildings, and attendance peaks mid-week. Outd
 In many US climates they can, given cover, power and radiant heat. Heat extends the use of an outdoor space into mornings, evenings and the cooler months.
 
 ### How are office heaters controlled?
-By zone and by schedule, through Affinity Smart-Heat controllers, a wall switch for each zone and the Smart-Heat app. Wi-Fi and app features require compatible Affinity controls, sold separately.
+By zone and by schedule, through Affinity Smart-Heat controllers and the Smart-Heat app. Wi-Fi and app features require compatible Affinity controls, sold separately.
 
 Explore the full outdoor living picture in the Outdoor Living Trends 2027 report.

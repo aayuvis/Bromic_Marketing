@@ -51,7 +51,7 @@ In Blainville, north of Montréal, Mughet planned a backyard as one outdoor room
 
 Mughet's lesson from the job is the order of work: screens before heaters. Once the exposed side was closed, two Tungsten heaters were enough where the first calculation called for four. [^s1]
 
-**Controls.** The sources do not name the controls. Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller with a wall switch and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+**Controls.** The sources do not name the controls. Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why This Story Travels
 

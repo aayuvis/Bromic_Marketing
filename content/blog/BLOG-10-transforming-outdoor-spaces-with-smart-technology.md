@@ -37,7 +37,7 @@ sources:
     title: "Outdoor Lookbook 2026, p.41 — Affinity Smart-Heat Control System"
     year: 2026
     url: sources/Bromic_Lookbook_2026.pdf
-    supports: "On/Off, Dimmer, Eclipse controllers and wall switch; app zones, schedules, timers; Alexa, Google Assistant, Control4, Crestron, Lutron; Wi-Fi and app features need compatible Affinity controls, sold separately"
+    supports: "On/Off, Dimmer, Eclipse controllers; app zones, schedules, timers; Alexa, Google Assistant, Control4, Crestron, Lutron; Wi-Fi and app features need compatible Affinity controls, sold separately"
     verified: true
   - id: s3
     publisher: Bromic Heating
@@ -71,7 +71,7 @@ As the post summarises him, Smith sees the outdoor space as no longer an afterth
 
 At Bromic, that experience comes through the Affinity Smart-Heat range:[^s2]
 
-- **An On/Off, Dimmer or Eclipse controller**, or a manual wall switch, with every installed heater.
+- **An On/Off, Dimmer or Eclipse controller** and the Bromic Smart-Heat app, with every installed heater.
 - **The Bromic app** for zones, schedules and timers.
 - **Alexa and Google Assistant**, with no extra hardware.[^s3]
 - **Control4, Crestron and Lutron** through the Affinity expansion board's Ethernet and 0–10 V connection; compatibility varies by system.[^s2][^s3]

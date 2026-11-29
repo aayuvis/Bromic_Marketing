@@ -117,7 +117,7 @@ Begin with how your space is built.
 - **An open dining terrace.** The Eclipse Smart-Heat® Electric pendant brings heat and dimmable rim lighting together, covering approx. 121 ft², with 33/66/100% output steps.[^s5]
 - **A deck or lawn you like to rearrange.** Eclipse Smart-Heat® Freestanding Electric (approx. 121 ft², wheels, weighted base) or Tungsten Smart-Heat® Freestanding Gas (approx. 215 ft², 38,000 BTU, natural gas or propane, tilting head, anti-tilt design).[^s5]
 
-Every built-in system is complete with its controls: an Affinity Smart-Heat® On/Off, Dimmer or Eclipse controller, or a manual wall switch. App scheduling, zones and voice control through Amazon Alexa or Google Assistant need compatible Affinity Smart-Heat® Controls, sold separately.[^s5] Freestanding heaters are operated per the product's manual [[VERIFY: controls for Eclipse Freestanding and Tungsten Freestanding Gas — Product team]].
+Every built-in system is complete with its controls: an Affinity Smart-Heat® On/Off, Dimmer or Eclipse controller. App scheduling, zones and voice control through Amazon Alexa or Google Assistant need compatible Affinity Smart-Heat® Controls, sold separately.[^s5] Freestanding heaters are operated per the product's manual [[VERIFY: controls for Eclipse Freestanding and Tungsten Freestanding Gas — Product team]].
 
 ![An Eclipse freestanding heater warming the patio of a forest cabin](img:l-016-135)
 

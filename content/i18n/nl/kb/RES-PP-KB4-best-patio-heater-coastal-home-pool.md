@@ -89,6 +89,6 @@ Roestvrij staal is niet vlekvrij.[^s3] Veeg zoutaanslag af, maak de verwarmer aa
 - [ ] Kies Coastal of Marine voor een huis aan zee of een zwembadterras
 - [ ] Monteer op de hoogtes en afstanden uit de handleiding
 - [ ] Veeg af en maak schoon volgens het kustschema
-- [ ] Bediening: een Affinity Smart-Heat On/Off- of Dimmer-regelaar en een wandschakelaar. Wifi- en appfuncties vereisen compatibele Affinity-bediening, apart verkrijgbaar.[^s5]
+- [ ] Bediening: een Affinity Smart-Heat On/Off- of Dimmer-regelaar en de Bromic Smart-Heat app. Wifi- en appfuncties vereisen compatibele Affinity-bediening, apart verkrijgbaar.[^s5]
 
 Meer over ontwerpen aan de kust: [stijlvolle, robuuste buitenverwarmers voor de kust](item:BLOG-20).

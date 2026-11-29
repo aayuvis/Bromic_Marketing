@@ -139,10 +139,10 @@ Aanbevolen hoogtes: Tungsten 2 en 3 kW 2,4–2,7 m, 4 kW 2,4–3,0 m en 6 kW 2,4
 
 | Verwarmer | Verwarmd oppervlak (ca.) | Montage | Voor te schrijven bediening |
 |---|---|---|---|
-| Platinum Smart-Heat Electric, 2300/3400/4500W | 6–13 m² | Inbouw, plafond, wand | Affinity On/Off of Dimmer, wandschakelaar, Smart-Heat app |
-| Tungsten Smart-Heat Electric Series II, Select (Classic vanaf januari 2027), 2/3/4/6 kW | ca. 6 / 9 / 12 / 15 m² | Select: inbouw (inbouwset voor geringe inbouwdiepte met dubbele ventilatoren), plafond, wand, enkele paal; Classic: plafond, wand, standaard inbouwset | Affinity On/Off of Dimmer, wandschakelaar, Smart-Heat app |
-| Tungsten Smart-Heat Electric Series II, Coastal, 4/6 kW | ca. 12 / 15 m² | Inbouw (zeewaterbestendige inbouwset voor geringe inbouwdiepte), plafond, wand, enkele paal | Affinity On/Off of Dimmer, wandschakelaar, Smart-Heat app |
-| Eclipse Smart-Heat Electric | 11 m² | Enkele, dubbele of gebogen paal | Eclipse-regelaar, wandschakelaar, Smart-Heat app |
+| Platinum Smart-Heat Electric, 2300/3400/4500W | 6–13 m² | Inbouw, plafond, wand | Affinity On/Off of Dimmer, Smart-Heat app |
+| Tungsten Smart-Heat Electric Series II, Select (Classic vanaf januari 2027), 2/3/4/6 kW | ca. 6 / 9 / 12 / 15 m² | Select: inbouw (inbouwset voor geringe inbouwdiepte met dubbele ventilatoren), plafond, wand, enkele paal; Classic: plafond, wand, standaard inbouwset | Affinity On/Off of Dimmer, Smart-Heat app |
+| Tungsten Smart-Heat Electric Series II, Coastal, 4/6 kW | ca. 12 / 15 m² | Inbouw (zeewaterbestendige inbouwset voor geringe inbouwdiepte), plafond, wand, enkele paal | Affinity On/Off of Dimmer, Smart-Heat app |
+| Eclipse Smart-Heat Electric | 11 m² | Enkele, dubbele of gebogen paal | Eclipse-regelaar, Smart-Heat app |
 | Tungsten Smart-Heat Freestanding Gas | 20 m² | Vrijstaand | [[VERIFY: bedieningsopties voor Tungsten Freestanding Gas — productteam]] |
 
 Bron: Lookbook 2026[^s3]; verwarmd oppervlak en modellen van Tungsten Series II: lanceringsmateriaal en besluit van de fabrikant van 28 nov. 2026[^s7]. Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht.

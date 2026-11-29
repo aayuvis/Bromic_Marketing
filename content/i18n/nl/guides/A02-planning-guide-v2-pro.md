@@ -260,7 +260,7 @@ Komt de warmte laat, dan komt ze vaak als opbouwleiding, een plafond dat niet me
 | 02 | Hoe open is het? | Configuratie, wanden en openingen: bepaalt gas of elektrisch |
 | 03 | Waaraan kan de warmte hangen? | Montage per vlak, afgewerkte hoogtes boven vloer, inbouwdetails |
 | 04 | Hoe koud zijn de avonden? | Overkappings- en klimaatfactor vermeld; montagehoogte per gebruik |
-| 05 | Welke verwarmer, hoeveel, welke bediening? | Model en aantal per zone, regelaar en kanalen, wandschakelaar, app of GBS |
+| 05 | Welke verwarmer, hoeveel, welke bediening? | Model en aantal per zone, regelaar en kanalen, app of GBS |
 | 06 | Ligt de stroom er voordat het plafond dichtgaat? | Stroom per verwarmer, groepen, gasbelasting, ruwbouw, regelgeving |
 
 ## Vraag 01. Breng de warmte in kaart voordat het plafond volloopt
@@ -445,7 +445,7 @@ Steeds meer steden beperken nieuwe gasaansluitingen en verplaatsbare propaantoes
 | Platinum 4500 W | 13,3[^s5] |
 | Vrijstaand gas | 20,0[^s12] |
 
-**Rekenvoorbeeld.** Een overdekt eetterras van 7,3 × 4,9 m, twee zijden open, koele avonden: ca. 35,7 m², ongeveer 19 zitplaatsen. Tungsten Electric 6000 W: 14,9 × 1,1 × 0,85 = ca. 13,9 m² effectief; 35,7 ÷ 13,9 = 2,6, dus **drie verwarmers** in een rij, elk op een eigen kanaal van een Affinity Smart-Heat Dimmer (een regelaar met 5 kanalen), met een wandschakelaar en de app.
+**Rekenvoorbeeld.** Een overdekt eetterras van 7,3 × 4,9 m, twee zijden open, koele avonden: ca. 35,7 m², ongeveer 19 zitplaatsen. Tungsten Electric 6000 W: 14,9 × 1,1 × 0,85 = ca. 13,9 m² effectief; 35,7 ÷ 13,9 = 2,6, dus **drie verwarmers** in een rij, elk op een eigen kanaal van een Affinity Smart-Heat Dimmer (een regelaar met 5 kanalen) en de app.
 
 Reken elke zone door met de gratis [calculator Hoeveel verwarmers?](asset:A03), en stuur het plan daarna naar de ontwerpservice van Bromic voor tekeningen van het verwarmde oppervlak.
 
@@ -474,7 +474,7 @@ Alle waarden zijn W ÷ 230 V. De productpagina's publiceren stroomwaarden alleen
 
 ### Schrijf bij elke verwarmer de bediening voor
 
-Zoneren is de efficiëntiestrategie: één kanaal per zone die apart opengaat, elk op een eigen stand[^s25]. Elke verwarmerslijst krijgt een regel voor de bediening: regelaar en kanalen, wandschakelaar, en app of GBS.
+Zoneren is de efficiëntiestrategie: één kanaal per zone die apart opengaat, elk op een eigen stand[^s25]. Elke verwarmerslijst krijgt een regel voor de bediening: regelaar en kanalen en app of GBS.
 
 | Onderdeel | Kanalen | Capaciteit per kanaal (VS-gegevens) | Voorschrijven bij |
 |---|---|---|---|
@@ -486,7 +486,7 @@ Zoneren is de efficiëntiestrategie: één kanaal per zone die apart opengaat, e
 
 **Verwarmers op één kanaal:** Tungsten 2000 W × 3, 3000 W × 2, 4000 of 6000 W × 1; Platinum 2300 W × 2, 3400 of 4500 W × 1; Cobalt × 1; Eclipse × 1 op een Eclipse-regelaar; ingebouwd gas tot 10 op een On/Off-regelaar[^s13]. De groep kan een nog lagere grens stellen.
 
-**Schrijf de besturingsfilosofie uit.** Omdat de GBS-modus de app uitschakelt[^s17], kiest u één route en legt u die vast. Bij route A regelen de app en de wandschakelaars schema's en handbediening. Bij route B stuurt het GBS elke zone via de Ethernet- of 0–10 V-interface van de uitbreidingskaart, met de wandschakelaar als lokale bediening. Teken de regelaar, de data- en voedingsleidingen en het kanaal van elke zone op de besturingstekening.
+**Schrijf de besturingsfilosofie uit.** Omdat de GBS-modus de app uitschakelt[^s17], kiest u één route en legt u die vast. Bij route A regelen de app schema's en handbediening. Bij route B stuurt het GBS elke zone via de Ethernet- of 0–10 V-interface van de uitbreidingskaart als lokale bediening. Teken de regelaar, de data- en voedingsleidingen en het kanaal van elke zone op de besturingstekening.
 
 De regelaars zijn IP54, −20 tot 30 °C; wifi 2,4 GHz, Bluetooth ca. 9 m, optioneel Ethernet; UL 60730-1[^s13]. Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, apart verkrijgbaar. De compatibiliteit met Control4, Crestron en Lutron verschilt en kan extra hardware vragen[^s2][^s17]. [[VERIFY: capaciteit van de regelaars, compatibiliteit met Cobalt en gas (specificatietabel tegenover FAQ), en bediening van de Tungsten Freestanding Gas — productteam]]
 
@@ -509,7 +509,7 @@ Zone, verwarmers, montage, bediening en groepen voor zes ruimten, elk zoals een 
 | Zone | 7,3 × 4,9 m, ca. 35,7 m², ongeveer 19 zitplaatsen; overdekt, twee zijden open | 6,1 × 4,3 m, ca. 26 m², ongeveer 14 zitplaatsen; overdekt, twee zijden met schermen |
 | Verwarmers | 3 × Tungsten Smart-Heat Electric 6000 W, ingebouwd, in een rij | 2 × Tungsten Smart-Heat Electric 6000 W |
 | Montage | Inbouwsets tussen de balken, 2,44 m of hoger boven de vloer | Adapter voor schuine plafonds bij elke dakrand; stang verticaal, verwarmer waterpas |
-| Bediening | Affinity Smart-Heat Dimmer, 5 kanalen (één verwarmer per kanaal), wandschakelaar, app | Affinity Smart-Heat Dimmer, 2 kanalen, wandschakelaar, app |
+| Bediening | Affinity Smart-Heat Dimmer, 5 kanalen (één verwarmer per kanaal), app | Affinity Smart-Heat Dimmer, 2 kanalen, app |
 | Groepen | 3 × ca. 26,1 A bij 230 V | 2 × ca. 26,1 A bij 230 V |
 | Plaatsing | Een rij evenwijdig aan de open rand, boven de tafel en de lounge; de zones raken elkaar en overlappen | Eén verwarmer bij de gevel boven de bank, één bij de open zijde boven de tafel, elk naar de zitplekken gericht |
 
@@ -524,7 +524,7 @@ Zone, verwarmers, montage, bediening en groepen voor zes ruimten, elk zoals een 
 | Zone | 6,7 × 4,3 m, ca. 28,6 m², ongeveer 15 zitplaatsen; deels overdekt | 9,1 × 3,0 m, ca. 27,9 m², ongeveer 15 zitplaatsen; overdekt |
 | Verwarmers | 3 × Tungsten Smart-Heat Electric 4000 W | 3 × Tungsten Smart-Heat Electric 4000 W, ingebouwd |
 | Montage | Enkele stang aan de randbalken, niet meer dan 30° naar de zitplekken gekanteld | Inbouwsets in een rij evenwijdig aan de gevel, ten minste 500 mm ervandaan |
-| Bediening | Affinity Smart-Heat Dimmer, 5 kanalen (drie in gebruik), wandschakelaar, app | Affinity Smart-Heat Dimmer, 5 kanalen (drie in gebruik), wandschakelaar, app |
+| Bediening | Affinity Smart-Heat Dimmer, 5 kanalen (drie in gebruik), app | Affinity Smart-Heat Dimmer, 5 kanalen (drie in gebruik), app |
 | Groepen | 3 × ca. 17,4 A bij 230 V | 3 × ca. 17,4 A bij 230 V |
 | Plaatsing | Verwarmers aan de open rand kijken naar binnen, boven de barkrukken en de lounge, nooit boven de grill | Gelijkmatig verdeeld boven elke zitgroep, zodat de rij bij het plafond hoort |
 
@@ -539,7 +539,7 @@ Zone, verwarmers, montage, bediening en groepen voor zes ruimten, elk zoals een 
 | Zone | 6,1 × 3,7 m, ca. 22 m², ongeveer 12 zitplaatsen; overdekt, één zijde open | 12 zitplaatsen, ca. 22 m²; open naar de hemel |
 | Verwarmers | 2 × Tungsten Smart-Heat Electric 6000 W | 2 × Platinum Smart-Heat Gas ca. 11,7 kW |
 | Montage | Schuine muurbeugels op het glaskozijn, 1,83 m of hoger boven de vloer | Aan de gevel, 2,44 m of hoger, warmtedeflectors erboven |
-| Bediening | Affinity Smart-Heat Dimmer, 2 kanalen, wandschakelaar, app | Affinity Smart-Heat On/Off, één kanaal (tot 10 gasverwarmers), wandschakelaar, app |
+| Bediening | Affinity Smart-Heat Dimmer, 2 kanalen, app | Affinity Smart-Heat On/Off, één kanaal (tot 10 gasverwarmers), app |
 | Groepen of voorziening | 2 × ca. 26,1 A bij 230 V | Gas gedimensioneerd voor ca. 23,3 kW volgens NEN 1078; voeding bij elke verwarmer volgens de handleiding |
 | Plaatsing | Hoog op het kozijn en schuin omlaag gericht, op de lounge en de eettafel | Ingebouwd gas voor een groot, open terras; een erkend gasinstallateur legt de leiding aan |
 
@@ -556,7 +556,7 @@ Plan de ruwbouw terwijl het plafond nog open is, dan gaat de bekabeling er één
 | 1. Skelet | Markeer de plek van elke verwarmer en breng versterkingen aan |
 | 2. Ruwbouw | Groepen, aansluitdozen, inbouwsets, de plek van de regelaar |
 | 3. Plafond dicht | De bekabeling zit weggewerkt, precies waar de verwarmers hangen |
-| 4. Verwarmers gemonteerd | Verwarmers, regelaar, wandschakelaar en app ingesteld |
+| 4. Verwarmers gemonteerd | Verwarmers, regelaar en app ingesteld |
 
 **Checklist ruwbouw**
 
@@ -605,7 +605,7 @@ Stuur plattegronden, doorsneden of foto's naar de ontwerpservice van Bromic, en 
 - [ ] Pagina's uit de handleiding: montagehoogtes en vrije afstanden
 - [ ] Keuring en keurmerk
 - [ ] Aansluitschema, stroom en groepenschema
-- [ ] Besturingsschema: regelaar, kanalen, wandschakelaar, app of GBS
+- [ ] Besturingsschema: regelaar, kanalen, app of GBS
 - [ ] Details van inbouw, stang of deflector
 - [ ] Tekening van het verwarmde oppervlak van de ontwerpservice; garantievoorwaarden
 

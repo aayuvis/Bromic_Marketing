@@ -228,7 +228,7 @@ The best-run terraces are also the warmest, with heat exactly where guests sit a
 - Heat running all night over an empty terrace is margin quietly lost.
 - Outdoor heat cannot be held by a thermostat, so precise control keeps the cost in check.[^s14] Running cost follows a formula you can share with your team: kW × $/kWh.
 
-**Bromic insight.** The heater sets what is possible and the controls shape what it costs, which is why every Bromic recommendation includes an Affinity Smart-Heat On/Off or Dimmer controller, or the Eclipse controller, a wall switch and the Bromic Smart-Heat app.
+**Bromic insight.** The heater sets what is possible and the controls shape what it costs, which is why every Bromic recommendation includes an Affinity Smart-Heat On/Off or Dimmer controller, or the Eclipse controller and the Bromic Smart-Heat app.
 
 **Design move.** Zone the heat to sections and servers, schedule it to the reservation book and use output steps (Eclipse runs at 33, 66 or 100%).[^s15] App zones, schedules and timers need compatible Affinity Smart-Heat Controls, sold separately. For a five-year cost by fuel, see [the TCO comparison](item:COM-CO-01).
 
@@ -310,7 +310,7 @@ Birthdays, tastings and long celebrations bring guests back, and the terrace can
 
 **Bromic insight.** Heat that is also light, such as Eclipse with dimmable rim lighting, lets one fixture set both the scene and the temperature.[^s15]
 
-**Design move.** Treat the terrace as a room guests can book, heated in zones that match your private-hire sections, each on its own Affinity controller and wall switch.
+**Design move.** Treat the terrace as a room guests can book, heated in zones that match your private-hire sections, each on its own Affinity controller and the Bromic Smart-Heat app.
 
 **Bromic project.** [Pink Hill Hotel](https://www.bromic.com/case-study/eclipse-electric-and-tungsten-electric-at-pink-hill-hotel/), Australia: a pub and live-music venue pairs Eclipse and Tungsten Electric heaters with Eclipse Dimmer Controller presets.
 

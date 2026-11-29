@@ -91,7 +91,7 @@ Resident expectations have shifted, and the same deck may host yoga one morning 
 | Flexible lawn or yoga deck | Freestanding heaters that move with the layout |
 | Shared dining and grill areas | Zoned heat, so one occupied table does not heat the whole deck |
 
-Integrated heating works best when it is drawn alongside the structure. Recessed Platinum Electric heaters sit flush in a cabana or canopy soffit and run from an Affinity Smart-Heat On/Off or Dimmer controller with a wall switch. For open decks, the Eclipse freestanding heater covers about 121 ft², rolls on integrated wheels and ships with its Eclipse Dimmer Controller and remote[^s4]. Scheduling and zones through the Smart-Heat app need compatible Affinity controls, sold separately. Visit the [architects and designers hub](https://www.bromic.com/architects-designers/) for project support.
+Integrated heating works best when it is drawn alongside the structure. Recessed Platinum Electric heaters sit flush in a cabana or canopy soffit and run from an Affinity Smart-Heat On/Off or Dimmer controller. For open decks, the Eclipse freestanding heater covers about 121 ft², rolls on integrated wheels and ships with its Eclipse Dimmer Controller and remote[^s4]. Scheduling and zones through the Smart-Heat app need compatible Affinity controls, sold separately. Visit the [architects and designers hub](https://www.bromic.com/architects-designers/) for project support.
 
 ## Frequently asked
 

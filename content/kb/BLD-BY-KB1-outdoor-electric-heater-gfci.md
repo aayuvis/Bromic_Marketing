@@ -46,7 +46,7 @@ sources:
     title: "Lookbook 2026"
     year: 2026
     url: sources/Bromic_Lookbook_2026.pdf
-    supports: "Affinity Smart-Heat controllers and manual wall switch; Wi-Fi/app need compatible Affinity controls, sold separately"
+    supports: "Affinity Smart-Heat controllers; Wi-Fi/app need compatible Affinity controls, sold separately"
     verified: true
 ---
 
@@ -69,7 +69,7 @@ The rule speaks of "outlets". Some authorities read a hard-wired connection poin
 
 ## How GFCI is provided on a 240 V heater circuit
 
-Usually with a two-pole GFCI breaker at the panel, sized as the circuit requires. It sits ahead of the Affinity Smart-Heat controller and wall switch[^s4], as the wiring diagram shows.
+Usually with a two-pole GFCI breaker at the panel, sized as the circuit requires. It sits ahead of the Affinity Smart-Heat controller[^s4], as the wiring diagram shows.
 
 ## Signing off at commissioning
 

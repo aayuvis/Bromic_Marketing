@@ -48,7 +48,7 @@ sources:
 
 A Venue magazine feature on the Imperial Hotel, the corner pub at Bourke and Spring Streets, is summarised in search results as saying Bromic gas heaters take the edge off cool Melbourne evenings. [^s1] We could not read the article, so where the heaters are and how many is not known.
 
-Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller with a wall switch and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why this story matters
 

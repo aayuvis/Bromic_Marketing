@@ -102,10 +102,10 @@ For gas, divide the heater's BTU per hour by 100,000 and multiply by your price 
 
 | Heater | Output | Coverage (approx.) | Water rating | Controls |
 |---|---|---|---|---|
-| Platinum Smart-Heat Electric | 2,300 / 3,400 / 4,500 W | 65 / 108 / 143 ft²[^s4][^s5] | [[VERIFY: IP rating — Product team]] | Affinity On/Off or Dimmer, manual wall switch |
-| Platinum Smart-Heat Electric Marine | 2,300 / 3,400 / 4,500 W | 65 / 108 / 143 ft²[^s5] | IPX5[^s5] | Affinity On/Off or Dimmer, manual wall switch |
-| Tungsten Smart-Heat Electric | 2,000–6,000 W | 65–160 ft²[^s5] | IPX4[^s5] | Affinity On/Off or Dimmer, manual wall switch |
-| Eclipse Smart-Heat Electric | 33 / 66 / 100% steps | 121 ft²[^s4] | [[VERIFY: IP rating — Product team]] | Affinity Eclipse controller or Eclipse Dimmer, manual wall switch |
+| Platinum Smart-Heat Electric | 2,300 / 3,400 / 4,500 W | 65 / 108 / 143 ft²[^s4][^s5] | [[VERIFY: IP rating — Product team]] | Affinity On/Off or Dimmer |
+| Platinum Smart-Heat Electric Marine | 2,300 / 3,400 / 4,500 W | 65 / 108 / 143 ft²[^s5] | IPX5[^s5] | Affinity On/Off or Dimmer |
+| Tungsten Smart-Heat Electric | 2,000–6,000 W | 65–160 ft²[^s5] | IPX4[^s5] | Affinity On/Off or Dimmer |
+| Eclipse Smart-Heat Electric | 33 / 66 / 100% steps | 121 ft²[^s4] | [[VERIFY: IP rating — Product team]] | Affinity Eclipse controller or Eclipse Dimmer |
 
 Controls are part of every installation, and Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately[^s4]. For what IP ratings mean in wet weather, see [patio heaters in the rain](https://www.bromic.com/blog/patio-heaters-in-the-rain-what-you-need-to-know/). [[VERIFY: product-page values read from bromic.com; confirm against 2026 cut sheets — Product team]]
 

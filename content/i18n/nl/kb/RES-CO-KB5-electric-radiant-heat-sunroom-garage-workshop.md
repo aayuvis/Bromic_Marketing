@@ -118,7 +118,7 @@ Ja, met elektrische stralingswarmte. Een elektrische infraroodverwarmer verbrand
 - [ ] Lees de installatiehandleiding van het model: afstanden, montagehoogte en waterdichtheid[^s1]
 - [ ] Houd het stralingsbereik vrij van brandstof, verf, oplosmiddelen en opslag
 - [ ] Een eigen groep, berekend en aangelegd door een erkend installateur volgens NEN 1010 (in de VS NFPA 70)[^s9]
-- [ ] Bij elke verwarmer de bediening: een Affinity Smart-Heat On/Off- of Dimmer-regelaar en een wandschakelaar. Apptimers schakelen de warmte uit als je weggaat; wifi- en appfuncties vereisen compatibele Affinity-bediening, apart verkrijgbaar.[^s8]
+- [ ] Bij elke verwarmer de bediening: een Affinity Smart-Heat On/Off- of Dimmer-regelaar en de Bromic Smart-Heat app. Apptimers schakelen de warmte uit als je weggaat; wifi- en appfuncties vereisen compatibele Affinity-bediening, apart verkrijgbaar.[^s8]
 
 *Stem de installatie af met je gemeente en een erkende installateur.*
 

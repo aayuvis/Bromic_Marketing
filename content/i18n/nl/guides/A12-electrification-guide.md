@@ -227,7 +227,7 @@ Warmte die op de gasten valt en uitgaat als het terras leegloopt, is al wat veel
 Ze bepaalt het ontwerp op twee manieren.
 
 1. **Buitenverwarmers met geforceerde lucht of convectie vallen bij utiliteitsprojecten buiten deze voorschriften**, zodat stralingswarmte de keuze is die voldoet.
-2. **Bediening wordt onderdeel van de naleving.** Affinity Smart-Heat Controls bieden schema's en timers via de Bromic Smart-Heat app, met zones en een handmatige wandschakelaar.[^s19] Wifi- en app-functies vragen om compatibele Affinity-bediening, apart verkrijgbaar. [[VERIFY: of Affinity-schema's voldoen aan de "timer switch" uit het voorschrift, en een goedgekeurde koppeling met een aanwezigheidssensor — productteam]]
+2. **Bediening wordt onderdeel van de naleving.** Affinity Smart-Heat Controls bieden schema's en timers via de Bromic Smart-Heat app, met zones.[^s19] Wifi- en app-functies vragen om compatibele Affinity-bediening, apart verkrijgbaar. [[VERIFY: of Affinity-schema's voldoen aan de "timer switch" uit het voorschrift, en een goedgekeurde koppeling met een aanwezigheidssensor — productteam]]
 
 ## Nog vier plekken die het terras vormgeven
 
@@ -253,7 +253,7 @@ Buitenwarmte kost het minst en oogt het mooist als ze wordt toegevoegd voordat h
 - **Ruimte in de groepenkast.** Reserveer plaatsen voor elke verwarmingszone plus één reserve. Late toevoegingen zijn waar projecten vastlopen.
 - **Leidingen.** Lege buizen met trekdraad naar elke toekomstige positie van verwarmer en regelaar, plus een reservebuis naar de groepenkast. Zo kan warmte worden toegevoegd zonder afwerking open te maken.
 - **Inbouwholtes.** Maak regelwerk en achterhout in het overstek op de maat van de inbouwset. Ingebouwde verwarmers vragen diepte die later moeilijk toe te voegen is. [[VERIFY: holtediepte per model — productteam]]
-- **Bediening.** Bepaal de plek van regelaars en wandschakelaars; plan wifi-dekking bij de regelaars; stem een eventuele koppeling met Control4, Crestron of Lutron af.[^s19] Bediening is verplicht, en energievoorschriften kunnen uitschakeling via aanwezigheid of timer eisen.
+- **Bediening.** Bepaal de plek van regelaars en de Bromic Smart-Heat app; plan wifi-dekking bij de regelaars; stem een eventuele koppeling met Control4, Crestron of Lutron af.[^s19] Bediening is verplicht, en energievoorschriften kunnen uitschakeling via aanwezigheid of timer eisen.
 - **Zones.** Eén zone per gebied dat op verschillende momenten wordt gebruikt. Zo sluiten schema's aan op het gebruik, wat energie bespaart.
 - **Vochtige en natte locaties.** Dozen, componenten en verwarmers die geschikt zijn voor de locatie.[^s18] Buitenlocaties zijn vochtig of nat.
 
@@ -263,7 +263,7 @@ Buitenwarmte kost het minst en oogt het mooist als ze wordt toegevoegd voordat h
 
 Naast elkaar gezet is elektrische stralingswarmte de optie die het best past bij de regels in deze gids.
 
-**Elektrische stralingswarmte (ingebouwd).** Volledig elektrische nieuwbouw (NYC LL154, staat New York): verenigbaar; energievoorschriften met warmtepomp als referentie (CA 2025): niet geraakt in de geraadpleegde bronnen; regel voor buitenverwarming (IECC/WSEC C403.11.1): voldoet als stralingswarmte met aanwezigheids- of timerbediening; gasdefinities tot de perceelgrens (model-Berkeley): niet geraakt; Denver 2025 "electric resistance space heat": [[VERIFY: interpretatie]]; vergunningstraject (VS): elektrische vergunning; erkende elektricien; bediening en schema's: Affinity-regelaars, wandschakelaar, schema's en zones in de app[^s19]; toekomstbestendigheid: past bij elke richting die de regels opgaan.
+**Elektrische stralingswarmte (ingebouwd).** Volledig elektrische nieuwbouw (NYC LL154, staat New York): verenigbaar; energievoorschriften met warmtepomp als referentie (CA 2025): niet geraakt in de geraadpleegde bronnen; regel voor buitenverwarming (IECC/WSEC C403.11.1): voldoet als stralingswarmte met aanwezigheids- of timerbediening; gasdefinities tot de perceelgrens (model-Berkeley): niet geraakt; Denver 2025 "electric resistance space heat": [[VERIFY: interpretatie]]; vergunningstraject (VS): elektrische vergunning; erkende elektricien; bediening en schema's: Affinity-regelaars, schema's en zones in de app[^s19]; toekomstbestendigheid: past bij elke richting die de regels opgaan.
 
 **Aardgas via een leiding (ingebouwd).** Volledig elektrische nieuwbouw (NYC LL154, staat New York): geen gastoevoer in een volledig elektrisch gebouw; energievoorschriften met warmtepomp als referentie (CA 2025): niet verboden; de referentie voor verwarming binnen gaat er niet over; regel voor buitenverwarming (IECC/WSEC C403.11.1): voldoet als stralingswarmte en bediend; gasdefinities tot de perceelgrens (model-Berkeley): valt eronder; Denver 2025 "electric resistance space heat": fossiele beperkingen kunnen gelden; vergunningstraject (VS): vergunning voor leidingwerk/installaties; erkende gasinstallateur; aNSI Z223.1/NFPA 54[^s20]; bediening en schema's: gasbediening per model; toekomstbestendigheid: kwetsbaar voor nieuwe lokale regels.
 
@@ -277,7 +277,7 @@ Naast elkaar gezet is elektrische stralingswarmte de optie die het best past bij
 - [ ] Schrijf bij utiliteitsprojecten stralingsverwarmers voor met aanwezigheids- of timerbediening.
 - [ ] Neem de belasting van buitenverwarmers op in de berekening van de aansluiting; reserveer ruimte in de groepenkast.
 - [ ] Leg buizen, dozen en inbouwregelwerk aan vóór de afwerking.
-- [ ] Plan bediening voor elke zone: een Affinity On/Off-, Dimmer- of Eclipse-regelaar, wandschakelaar, app.
+- [ ] Plan bediening voor elke zone: een Affinity On/Off-, Dimmer- of Eclipse-regelaar, app.
 - [ ] Gebruik sectie 23 83 33 van de spec kit, zodat de elektrische oplossing bij de aanbesteding niet wordt vervangen.
 
 ## FAQ

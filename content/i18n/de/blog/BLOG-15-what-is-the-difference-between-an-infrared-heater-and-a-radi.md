@@ -122,10 +122,10 @@ Infrarot beschreibt die Wärme, die ein Heizstrahler abgibt, ganz gleich, mit we
 
 | Heizstrahler | Energieträger | Heizfläche (ca.) | Steuerung, die mitgeplant wird |
 |---|---|---|---|
-| Platinum Smart-Heat Electric | Strom | 6–13 m²[^s5] | Affinity On/Off- oder Dimmer-Steuergerät, manueller Wandschalter |
-| Tungsten Smart-Heat Electric | Strom | 6–15 m²[^s6] | Affinity On/Off- oder Dimmer-Steuergerät, manueller Wandschalter |
-| Eclipse Smart-Heat Electric | Strom | 11 m²[^s5] | Affinity Eclipse-Steuergerät oder Eclipse Dimmer, manueller Wandschalter |
-| Platinum Smart-Heat Gas | Erdgas oder Flüssiggas (Propan) | 15–20 m² je nach Modell[^s6] | Affinity On/Off-Steuergerät, manueller Wandschalter |
+| Platinum Smart-Heat Electric | Strom | 6–13 m²[^s5] | Affinity On/Off- oder Dimmer-Steuergerät |
+| Tungsten Smart-Heat Electric | Strom | 6–15 m²[^s6] | Affinity On/Off- oder Dimmer-Steuergerät |
+| Eclipse Smart-Heat Electric | Strom | 11 m²[^s5] | Affinity Eclipse-Steuergerät oder Eclipse Dimmer |
+| Platinum Smart-Heat Gas | Erdgas oder Flüssiggas (Propan) | 15–20 m² je nach Modell[^s6] | Affinity On/Off-Steuergerät |
 
 Jeder Heizstrahler wird mit seiner Steuerung kombiniert. Die Smart-Heat-App ergänzt Zonen, Zeitpläne und Timer, und WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat-Steuerungen voraus, die separat erhältlich sind[^s5]. Die Werte der Produktseiten warten noch auf Freigabe. [[VERIFY: Werte von bromic.com; mit den Datenblättern 2026 abgleichen — Produktteam]]
 

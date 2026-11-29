@@ -172,6 +172,6 @@ Huurders verzamelen zich in de beste gebouwen, en de bezetting piekt midden in d
 In veel Amerikaanse klimaten wel, met overkapping, stroom en stralingswarmte. Warmte verlengt het gebruik van een buitenruimte naar de ochtend, de avond en de koelere maanden.
 
 ### Hoe worden kantoorverwarmers bediend?
-Per zone en met tijdschema's, via Affinity Smart-Heat-regelaars, een wandschakelaar per zone en de Bromic Smart-Heat app. Wifi- en app-functies vereisen compatibele Affinity-bediening, die apart wordt verkocht.
+Per zone en met tijdschema's, via Affinity Smart-Heat-regelaars en de Bromic Smart-Heat app. Wifi- en app-functies vereisen compatibele Affinity-bediening, die apart wordt verkocht.
 
 Ontdek het hele beeld van buitenleven in het Outdoor Living Trends 2027-rapport.

@@ -85,7 +85,7 @@ sources:
     verified: true
 ---
 
-Ein Einbau-Heizstrahler beginnt mit vier Prüfungen: einer Deckenbekleidung von 10–30 mm Stärke, einem Hohlraum, der tief genug für den Einbaurahmen ist (180 mm beim Platinum Low Clearance Kit, bis ca. 536 mm bei Tungsten), einem Tragwerk, das den Heizstrahler trägt und trocken bleibt, und einem eigenen Stromkreis mit Affinity Smart-Heat-Steuerung und Wandschalter. Jede davon gehört in die Pläne, lange bevor die Decke geschlossen wird.
+Ein Einbau-Heizstrahler beginnt mit vier Prüfungen: einer Deckenbekleidung von 10–30 mm Stärke, einem Hohlraum, der tief genug für den Einbaurahmen ist (180 mm beim Platinum Low Clearance Kit, bis ca. 536 mm bei Tungsten), einem Tragwerk, das den Heizstrahler trägt und trocken bleibt, und einem eigenen Stromkreis mit Affinity Smart-Heat-Steuerung. Jede davon gehört in die Pläne, lange bevor die Decke geschlossen wird.
 
 *Halten Sie sich an die Montageanleitung des genauen Modells und Einbaurahmens. Die Elektroarbeiten muss ein Elektrofachbetrieb nach den örtlich geltenden Vorschriften ausführen, in Deutschland nach DIN VDE 0100 (in den USA nach [NFPA 70](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70)[^s8]); klären Sie die Anforderungen mit Ihrem Bauamt.* [[VERIFY: current VDE and DVGW rules for outdoor heaters — Partner Deutschland]]
 
@@ -130,7 +130,7 @@ Ist ein Heizstrahler einmal eingebaut, gehört er dauerhaft zur Architektur, und
 
 Die Bromic Smart-Heat App ergänzt Zonen, Zeitpläne und Timer. WLAN- und App-Funktionen erfordern kompatible Affinity Smart-Heat Controls, separat erhältlich[^s7]. Setzen Sie das Steuergerät dorthin, wo es auch nach dem Schließen der Decke noch gewartet werden kann.
 
-<div class="diagram">Diagramm: Deckenschnitt durch einen eingelassenen Platinum-Heizstrahler mit Stärke der Bekleidung, Hohlraumtiefe je Einbaurahmen, Balken und Aufdoppelungen, dem Stromkreis des Heizstrahlers und der getrennten Lüfterversorgung des Low Clearance Kits sowie Affinity-Steuergerät und Wandschalter an der Wand</div>
+<div class="diagram">Diagramm: Deckenschnitt durch einen eingelassenen Platinum-Heizstrahler mit Stärke der Bekleidung, Hohlraumtiefe je Einbaurahmen, Balken und Aufdoppelungen, dem Stromkreis des Heizstrahlers und der getrennten Lüfterversorgung des Low Clearance Kits sowie Affinity-Steuergerät an der Wand</div>
 
 ## Was in die Pläne gehört
 
@@ -139,7 +139,7 @@ Die Bromic Smart-Heat App ergänzt Zonen, Zeitpläne und Timer. WLAN- und App-Fu
 - [ ] Montagehöhe: mindestens ca. 2,44 m über Fertigfußboden[^s4]
 - [ ] Abstände laut Anleitung, dazu Leuchten, Ventilatoren und Sprinkler
 - [ ] Stromkreis, Leitungsweg und Anschlussdose; die Lüfterversorgung bei einem Low Clearance Kit
-- [ ] Lage von Affinity-Steuergerät, Wandschalter und Erweiterungsplatine
+- [ ] Lage von Affinity-Steuergerät und Erweiterungsplatine
 
 Zur Detaillierung einer Untersicht siehe [kann ein Heizstrahler in eine Untersicht eingebaut werden?](item:ARC-IN-KB1)
 
@@ -155,7 +155,7 @@ Oft ja. Der Low Clearance Kit passt bei Nachrüstungen ebenso wie im Neubau zwis
 
 ### Braucht ein Einbaustrahler eine besondere Steuerung?
 
-Er nutzt dieselbe Steuerung wie jeder elektrische Bromic-Heizstrahler, ein Affinity On/Off- oder Dimmer-Steuergerät und einen manuellen Wandschalter[^s4]. Ein Low Clearance Kit braucht außerdem eine Versorgung für seinen Lüfter[^s3].
+Er nutzt dieselbe Steuerung wie jeder elektrische Bromic-Heizstrahler, ein Affinity On/Off- oder Dimmer-Steuergerät und die Bromic Smart-Heat App[^s4]. Ein Low Clearance Kit braucht außerdem eine Versorgung für seinen Lüfter[^s3].
 
 ### Darf Dämmung einen Einbaustrahler berühren?
 

@@ -56,7 +56,7 @@ Ice-class expedition ships carry a few hundred guests at a time to Antarctica an
 
 All four ships carry Platinum Smart-Heat Electric Marine heaters. On SH Minerva, Bromic's presentation names the top-deck bar, the restaurant and the suite balconies, and a 2024 trade feature names her sister ship, SH Vega.
 
-**Controls.** [[VERIFY: which controls were installed, and how many zones — Marine team]] Every complete Bromic installation is paired with its controls: an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, a wall switch and the Bromic Smart-Heat app, so the warmth is there exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+**Controls.** [[VERIFY: which controls were installed, and how many zones — Marine team]] Every complete Bromic installation is paired with its controls: an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is there exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why This Story Travels
 

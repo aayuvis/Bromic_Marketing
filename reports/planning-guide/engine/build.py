@@ -34,28 +34,28 @@ QUESTIONS = [
 LAYOUT_PHOTOS = {"L1": ["w-bromic-tungsten-electric-residential", "Tungsten Electric in a covered terrace ceiling"], "L2": ["l-013-100", "Eclipse pendants over a long dining table"], "L3": ["w-dsc05737-courtney-saib", "Tungsten Electric over a porch with a fireplace"], "L4": ["w-dsc07397-1", "Tungsten Electric on the wall above a compact deck"], "L5": ["l-015-125", "Eclipse Freestanding over a fire table"], "L6": ["w-bromic-tungsten-electric-black-recessed", "Tungsten Electric over a lounge by the pool"], "L7": ["w-240619-yorba-linda-ca-dc-64", "Electric heaters over an outdoor kitchen"], "L8": ["w-bromic-pg-residential-hr", "Platinum Gas on the eave over courtyard dining"]}
 LAYOUTS = [
     dict(key='L1', title='Covered Patio: Dining And Lounge', seats=14, cover='Covered (solid roof)', mount='Recessed in the ceiling',
-         heater='3 × Tungsten Smart-Heat Electric 4000 W', controls='Affinity Smart-Heat Dimmer, 5-channel (one channel a heater), a wall switch and the app',
+         heater='3 × Tungsten Smart-Heat Electric 4000 W', controls='Affinity Smart-Heat Dimmer, 5-channel (one channel a heater) and the app',
          note='Two heaters along the table warm both sides; one more over the lounge. The zones meet and overlap – no cold seams.'),
     dict(key='L2', title='Pergola Over The Dining Table', seats=8, cover='Partly covered (pergola)', mount='Pendant from the beams',
-         heater='2 × Eclipse Smart-Heat Electric', controls='Affinity Smart-Heat Eclipse controller (one channel each), a wall switch and the app',
+         heater='2 × Eclipse Smart-Heat Electric', controls='Affinity Smart-Heat Eclipse controller (one channel each) and the app',
          note='Two pendants along the table, so every chair sits inside a warm zone, back and front.'),
     dict(key='L3', title='Covered Porch With A Fireplace', seats=10, cover='Covered, two sides open', mount='Recessed in the ceiling',
-         heater='2 × Tungsten Smart-Heat Electric 4000 W', controls='Affinity Smart-Heat Dimmer, 2-channel, a wall switch and the app',
+         heater='2 × Tungsten Smart-Heat Electric 4000 W', controls='Affinity Smart-Heat Dimmer, 2-channel and the app',
          note='The fireplace is the focal point; the heaters keep the whole porch warm, from the sofa to the table.'),
     dict(key='L4', title='Balcony Or Rooftop Terrace', seats=4, cover='Partly covered (soffit above)', mount='On the wall',
-         heater='1 × Tungsten Smart-Heat Electric 3000 W', controls='Affinity Smart-Heat Dimmer, 1-channel, a wall switch and the app',
+         heater='1 × Tungsten Smart-Heat Electric 3000 W', controls='Affinity Smart-Heat Dimmer, 1-channel and the app',
          note='Mounted on the wall at 72 in or more, angled down over the table – the floor stays free.'),
     dict(key='L5', title='Open Courtyard Around A Fire Table', seats=8, cover='Open to the sky', mount='Freestanding – nothing overhead',
          heater='2 × Eclipse Smart-Heat Freestanding', controls='Each comes with its own Eclipse Dimmer Controller and remote',
          note='Freestanding heaters warm up to four seats each, because guests block some of the warmth. The fire table is the focal point, not the heat.'),
     dict(key='L6', title='Pool Cabana', seats=6, cover='Covered (cabana roof)', mount='Recessed in the ceiling',
-         heater='1 × Tungsten Smart-Heat Electric 4000 W', controls='Affinity Smart-Heat Dimmer, 1-channel, a wall switch and the app',
+         heater='1 × Tungsten Smart-Heat Electric 4000 W', controls='Affinity Smart-Heat Dimmer, 1-channel and the app',
          note='One heater over the cabana’s seating – warmth for after the swim.'),
     dict(key='L7', title='Outdoor Kitchen Under Cover', seats=8, cover='Covered (solid roof)', mount='On the ceiling',
-         heater='2 × Tungsten Smart-Heat Electric 4000 W', controls='Affinity Smart-Heat Dimmer, 2-channel, a wall switch and the app',
+         heater='2 × Tungsten Smart-Heat Electric 4000 W', controls='Affinity Smart-Heat Dimmer, 2-channel and the app',
          note='Warm the guests, not the grill: one heater over the bar stools, one over the lounge.'),
     dict(key='L8', title='Open Terrace, Long Table, On Gas', seats=12, cover='Open to the sky', mount='On the house wall',
-         heater='2 × Platinum Smart-Heat Gas 39,800 Btu', controls='Affinity Smart-Heat On/Off controller (gas switches on and off), a wall switch and the app',
+         heater='2 × Platinum Smart-Heat Gas 39,800 Btu', controls='Affinity Smart-Heat On/Off controller (gas switches on and off) and the app',
          note='Built-in gas on the house wall for a large, open terrace, at 96 in or more; a licensed gas fitter runs the line.'),
 ]
 
@@ -74,7 +74,7 @@ SOURCES = [
     'Bromic Heating, The Official Outdoor Heating Planning Guide, US v1.2 (2021): the heat cloud, the radiant principle, warm-up times, code references.',
     'Bromic Heating, Platinum Smart-Heat Gas installation manual (US and Canada), Appendix A, and Tungsten Smart-Heat Gas installation manual (US-Canada): gas heaters are not approved for indoor use; outdoor areas only, under a roof with no more than two walls, or with at least 25% of the total wall area fully open plus 30% of the rest.',
     'Bromic product pages, bromic.com, read 29 October 2026: Tungsten Electric (65/100/130/160 ft²; wall 72 in, ceiling 96 in), Platinum Electric and Marine (65/108/143 ft²), Eclipse Electric (121 ft², 96 in), Eclipse Freestanding (121 ft², Eclipse Dimmer Controller and remote included), Platinum Gas and Tungsten Gas (160 or 215 ft², 110 V supply, 96 in), Tungsten Freestanding Gas (215 ft²).',
-    'Bromic product pages, bromic.com, read 29 October 2026: Affinity Smart-Heat On/Off, Dimmer and Eclipse controllers (6 kW a channel at 208–277 V; one Eclipse a channel); manual wall switch.',
+    'Bromic product pages, bromic.com, read 29 October 2026: Affinity Smart-Heat On/Off, Dimmer and Eclipse controllers (6 kW a channel at 208–277 V; one Eclipse a channel).',
     'U.S. Energy Information Administration: residential electricity 18.3¢/kWh and natural gas, July 2026 (running costs per hour at full output).',
     'NFPA 70, National Electrical Code; NFPA 54 / ANSI Z223.1, National Fuel Gas Code.',
     'Bromic sizing model (Content Hub, templates/calculation-model.md and the How many heaters? calculator): 20 ft² a seat; open 0.85, partly covered 1.0, covered 1.1; mild 1.0, cool 0.85, cold 0.7; freestanding up to four seats each. Factors are planning assumptions confirmed by the design team for each project.',
@@ -175,7 +175,7 @@ def build(ed='homeowner', inline=False, letter=False):
     pages.append(f'''<section class="pg g side-r2">
   <div class="qt">{head('Question 05 · The Fuel', 'Electric Or Gas', None, '05')}
     <div class="eg"><div><h3>Electric</h3><ul><li>Covered patios, pergolas, loggias</li><li>Ceilings, walls, poles</li><li>On/off or dimming, zones, schedules, app</li><li>Hard-wired by a licensed electrician</li><li>65–160 ft² a heater</li></ul></div>
-      <div><h3>Gas</h3><ul><li>Larger, more open areas</li><li>Built-in: wall or ceiling. Or freestanding</li><li>On/off, wall switch, schedules</li><li>A licensed gas fitter, plus a 110 V supply for built-in</li><li>160–215 ft² a heater</li></ul></div></div>
+      <div><h3>Gas</h3><ul><li>Larger, more open areas</li><li>Built-in: wall or ceiling. Or freestanding</li><li>On/off, schedules</li><li>A licensed gas fitter, plus a 110 V supply for built-in</li><li>160–215 ft² a heater</li></ul></div></div>
     <div class="pair">{ph('w-connecticut-privateresidence-tungstenelectri', 'Electric, recessed in a porch ceiling')}{ph('w-apex-building-plat-500-residential', 'Gas, on the walls of a pavilion')}</div></div>
   <div class="qv cost"><div class="kick">What An Evening Costs</div><div class="hero"><div class="fig">About 73¢</div><p>an hour for a Tungsten Electric 4000 W at full output – less when you dim it.</p></div>
     {svg('cost', '640 330')}<p class="src">Per hour at full output, at US average residential prices: electricity July 2026, natural gas July 2026 (EIA). Your rate will differ.</p></div>{folio()}</section>''')

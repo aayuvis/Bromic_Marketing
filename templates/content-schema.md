@@ -70,5 +70,5 @@ sources:
 - A `## Key takeaways` or `## Planning checklist` block.
 - Articles end with `## FAQ` holding 4–6 `### Question?` + answer pairs. The Hub generates the `FAQPage` JSON-LD from them.
 - No CTA text in the body except one closing line; the `cta` field drives the button.
-- Product recommendations name the controls (Affinity On/Off, Dimmer or Eclipse controller, wall switch, app; Wi-Fi/app features
+- Product recommendations name the controls (Affinity On/Off, Dimmer or Eclipse controller, app; Wi-Fi/app features
   need compatible Affinity controls, sold separately).

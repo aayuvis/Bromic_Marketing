@@ -172,7 +172,7 @@ Electric radiant heat removes that dependency. It runs on the circuits an all-el
 - **Architectural recessing and marine settings.** Tungsten Smart-Heat® Electric Series II, Select and Coastal, approx. 65, 100, 130 or 160 ft² at 2, 3, 4 or 6 kW (Coastal 4 and 6 kW), IPX5, recessed with the dual fan-ventilated low-clearance kit in a 7.5 in cavity[^s13].
 - **Open terraces and pergolas.** Eclipse Smart-Heat® Electric, approx. 121 ft², pole mounted with dimmable rim lighting, and Eclipse Freestanding where nothing can be fixed[^s12].
 
-Each is paired with its Affinity Smart-Heat® Controls: an On/Off, Dimmer or Eclipse controller, a wall switch and the Bromic Smart-Heat app for schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s12].
+Each is paired with its Affinity Smart-Heat® Controls: an On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app for schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s12].
 
 Where a code asks for a timer, as Washington's C403.11.1 does, the app gives each heater its own timer, runs scenes on a seven-day schedule that set on and off times, and switches any heater off from anywhere[^s14]. Show the timer on the controls schematic and confirm it with the authority having jurisdiction. Never quote a default timer length. [[VERIFY: controller timer behaviour and default — Product team]]
 

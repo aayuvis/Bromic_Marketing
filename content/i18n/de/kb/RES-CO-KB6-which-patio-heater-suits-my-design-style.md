@@ -69,6 +69,6 @@ Viele moderne Räume nutzen beides: Platinum über der Lounge, Eclipse über dem
 
 ## Jeder Stil mit seiner Steuerung
 
-Welche Optik es auch wird, jeder Heizstrahler kommt mit seiner Steuerung: ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät für Tungsten und Platinum, das Affinity Eclipse-Steuergerät für Eclipse und ein Wandschalter.[^s1] WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind.[^s3]
+Welche Optik es auch wird, jeder Heizstrahler kommt mit seiner Steuerung: ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät für Tungsten und Platinum, das Affinity Eclipse-Steuergerät für Eclipse.[^s1] WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind.[^s3]
 
 Farben passend zum Rahmen finden Sie unter [Farben und Ausführungen](item:RES-CO-KB7). Der Planungsservice von Bromic platziert und zeichnet die Heizstrahler für Ihren Raum.[^s3]

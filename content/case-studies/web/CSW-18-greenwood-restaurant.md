@@ -55,7 +55,7 @@ sources:
 
 Greenwood's interior pairs mid-century modern lines with rustic warmth, and that character carries straight out onto the patio. The team chose the Bromic Platinum gas heater for both its looks and its output, and Gunn & Pegelow worked with WT Engineering to fit each heater around the patio's table layout, traffic paths and heat requirements. [^s1][^s2]
 
-**Controls.** Every complete Bromic installation is paired with its controls: an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, a wall switch and the Bromic Smart-Heat app, so the warmth is there exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+**Controls.** Every complete Bromic installation is paired with its controls: an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is there exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why This Story Travels
 

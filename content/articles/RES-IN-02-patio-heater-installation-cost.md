@@ -28,7 +28,7 @@ sources:
     title: "Tungsten Smart-Heat Electric product page (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "List prices $798–$1,246; 2000/3000/4000/6000 W, 65/100/130/160 ft²; 220–240 V, 208 V, 277 V on 4000/6000 W; Affinity On/Off or Dimmer, manual wall switch"
+    supports: "List prices $798–$1,246; 2000/3000/4000/6000 W, 65/100/130/160 ft²; 220–240 V, 208 V, 277 V on 4000/6000 W; Affinity On/Off or Dimmer"
     verified: false
   - id: s2
     publisher: Bromic Heating
@@ -49,7 +49,7 @@ sources:
     title: "Platinum Smart-Heat Gas and Tungsten Smart-Heat Freestanding product pages (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-gas/
-    supports: "Platinum Gas list prices $2,367–$2,657, 110 V 2 A supply, Affinity On/Off controller or manual wall switch; Tungsten Freestanding Gas list price $2,431"
+    supports: "Platinum Gas list prices $2,367–$2,657, 110 V 2 A supply, Affinity On/Off controller and the Bromic Smart-Heat app; Tungsten Freestanding Gas list price $2,431"
     verified: false
   - id: s5
     publisher: Bromic Heating
@@ -96,14 +96,14 @@ Prices are bromic.com list prices read on 29 October 2026 and confirmed with the
 
 | Heater | Fuel | Output | List price (USD) | Controls |
 |---|---|---|---|---|
-| Tungsten Smart-Heat® Electric Series II, Select | Electric, 208, 240 or 277 V (2 kW 240 V only) | 2–6 kW | $923–$1,170[^s9] [[VERIFY: launch list prices by model and region — Sales operations]] | Affinity On/Off or Dimmer controller, or manual wall switch |
-| Tungsten Smart-Heat® Electric Series II, Coastal | Electric, 208 or 240 V | 4 and 6 kW | $1,195–$1,321[^s9] | Affinity On/Off or Dimmer controller, or manual wall switch |
-| Tungsten Smart-Heat® Electric Series II, Classic (from January 2027) | Electric, Series I voltages | 2–6 kW | $643–$921[^s9] | Affinity On/Off or Dimmer controller, or manual wall switch |
-| Tungsten Smart-Heat® Electric Series I (selling through) | Electric, 208–240 V | 2000–6000 W | $798–$1,246[^s1] | Affinity On/Off or Dimmer controller, or manual wall switch |
-| Platinum Smart-Heat® Electric | Electric, 208–240 V | 2300–4500 W | $1,527–$2,936[^s2] | Sold separately: Affinity On/Off or Dimmer, or manual wall switch[^s2] |
+| Tungsten Smart-Heat® Electric Series II, Select | Electric, 208, 240 or 277 V (2 kW 240 V only) | 2–6 kW | $923–$1,170[^s9] [[VERIFY: launch list prices by model and region — Sales operations]] | Affinity On/Off or Dimmer controller and the Bromic Smart-Heat app |
+| Tungsten Smart-Heat® Electric Series II, Coastal | Electric, 208 or 240 V | 4 and 6 kW | $1,195–$1,321[^s9] | Affinity On/Off or Dimmer controller and the Bromic Smart-Heat app |
+| Tungsten Smart-Heat® Electric Series II, Classic (from January 2027) | Electric, Series I voltages | 2–6 kW | $643–$921[^s9] | Affinity On/Off or Dimmer controller and the Bromic Smart-Heat app |
+| Tungsten Smart-Heat® Electric Series I (selling through) | Electric, 208–240 V | 2000–6000 W | $798–$1,246[^s1] | Affinity On/Off or Dimmer controller and the Bromic Smart-Heat app |
+| Platinum Smart-Heat® Electric | Electric, 208–240 V | 2300–4500 W | $1,527–$2,936[^s2] | Sold separately: Affinity On/Off or Dimmer and the Bromic Smart-Heat app[^s2] |
 | Eclipse Smart-Heat® Electric | Electric | 2900 W | $2,849[^s3] | Affinity Eclipse controller or Eclipse Dimmer Controller, sold separately |
 | Eclipse Smart-Heat® Freestanding | Electric | 2900 W | $5,149[^s3] | Eclipse Dimmer Controller and remote included[^s3] |
-| Platinum Smart-Heat® Gas | Natural gas or LPG | Two models | $2,367–$2,657[^s4] | Affinity On/Off controller or manual wall switch[^s4] |
+| Platinum Smart-Heat® Gas | Natural gas or LPG | Two models | $2,367–$2,657[^s4] | Affinity On/Off controller and the Bromic Smart-Heat app[^s4] |
 | Tungsten Smart-Heat® Freestanding Gas | Natural gas or LPG | 38,000 BTU | $2,431[^s4] | [[VERIFY: freestanding gas controls — Product team]] |
 
 ## The Controls Every Heater Needs
@@ -161,7 +161,7 @@ Bromic built-in electric heaters list from $798 to $2,936 and freestanding heate
 For a hard-wired heater, yes. It needs a dedicated 208 V or 240 V circuit run by a licensed electrician to NFPA 70.[^s1][^s7]
 
 ### Are the controls included?
-Eclipse Freestanding includes its Eclipse Dimmer Controller and remote; other heaters are paired with an Affinity controller or a manual wall switch, sold separately.[^s2][^s3][^s5]
+Eclipse Freestanding includes its Eclipse Dimmer Controller and remote; other heaters are paired with an Affinity controller and the Bromic Smart-Heat app, sold separately.[^s2][^s3][^s5]
 
 ### Is a gas patio heater cheaper to install?
 It depends on how close a gas line runs. Built-in gas needs a gas fitter and, for Platinum Gas, a 110 V supply as well.[^s4]

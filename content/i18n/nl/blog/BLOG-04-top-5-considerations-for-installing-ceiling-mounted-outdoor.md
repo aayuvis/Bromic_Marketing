@@ -92,7 +92,7 @@ translation_status: machine-draft
 native_reviewer: "[[VERIFY: native reviewer — Bromic Benelux distributor]]"
 ---
 
-Een plafondverwarmer geeft zijn beste warmte op 2,4–2,7 m boven de vloer, nooit lager dan 2,4 m, met een pendel overal waar het plafond hoger komt dan ongeveer 2,7 m. Houd boven de verwarmer de vrije ruimte aan die de handleiding voorschrijft (ongeveer 360 mm voor gas met een warmtedeflector, ongeveer 0,9 m zonder), bevestig hem aan een constructie die op het gewicht van de verwarmer is berekend, en houd 0,9 m afstand tot brandbare materialen. Elke verwarmer wordt daarna aangesloten met een Affinity Smart-Heat-regelaar en een wandschakelaar.
+Een plafondverwarmer geeft zijn beste warmte op 2,4–2,7 m boven de vloer, nooit lager dan 2,4 m, met een pendel overal waar het plafond hoger komt dan ongeveer 2,7 m. Houd boven de verwarmer de vrije ruimte aan die de handleiding voorschrijft (ongeveer 360 mm voor gas met een warmtedeflector, ongeveer 0,9 m zonder), bevestig hem aan een constructie die op het gewicht van de verwarmer is berekend, en houd 0,9 m afstand tot brandbare materialen. Elke verwarmer wordt daarna aangesloten met een Affinity Smart-Heat-regelaar en de Bromic Smart-Heat app.
 
 *Volg de installatiehandleiding van het exacte model. Elektrisch werk moet worden uitgevoerd door een vakbekwaam elektrotechnisch installateur en gaswerk door een vakbekwaam gasinstallateur, volgens de geldende voorschriften (in Nederland NEN 1010 en NEN 1078); stem de eisen af met uw gemeente.*
 
@@ -151,13 +151,13 @@ Houd elke verwarmer minstens 0,9 m van gordijnen, zonneschermen, parasols, lampe
 
 Elke plafondverwarmer krijgt een regelaar en een schakelaar, aangelegd samen met zijn groep:
 
-- **Voor elektrische verwarmers** legt u een aparte groep aan per verwarmer of per kanaal van de regelaar, gedimensioneerd voor continue belasting volgens NEN 1010, met een Affinity On/Off- of Dimmer-regelaar (6 kW per kanaal; de Amerikaanse productpagina noemt 208–277 V) en een handmatige wandschakelaar[^s5]. Eclipse Electric gebruikt de Affinity Eclipse-regelaar, één verwarmer per kanaal[^s5]. [[VERIFY: uitvoering en kanaalbelasting van de Affinity-regelaars bij 230 V — Bromic Benelux distributor]]
-- **Voor gasverwarmers** voorziet u een elektrische voeding per verwarmer (de Amerikaanse uitvoering vraagt 110 V, 2 A), een Affinity On/Off-regelaar (tot 10 gasverwarmers per kanaal) en een wandschakelaar[^s3][^s5]. [[VERIFY: voedingsspanning en stroom van de gasverwarmers in de Europese uitvoering — Bromic Benelux distributor]]
+- **Voor elektrische verwarmers** legt u een aparte groep aan per verwarmer of per kanaal van de regelaar, gedimensioneerd voor continue belasting volgens NEN 1010, met een Affinity On/Off- of Dimmer-regelaar (6 kW per kanaal; de Amerikaanse productpagina noemt 208–277 V) en de Bromic Smart-Heat app[^s5]. Eclipse Electric gebruikt de Affinity Eclipse-regelaar, één verwarmer per kanaal[^s5]. [[VERIFY: uitvoering en kanaalbelasting van de Affinity-regelaars bij 230 V — Bromic Benelux distributor]]
+- **Voor gasverwarmers** voorziet u een elektrische voeding per verwarmer (de Amerikaanse uitvoering vraagt 110 V, 2 A), een Affinity On/Off-regelaar (tot 10 gasverwarmers per kanaal) en de Bromic Smart-Heat app[^s3][^s5]. [[VERIFY: voedingsspanning en stroom van de gasverwarmers in de Europese uitvoering — Bromic Benelux distributor]]
 - **Met de app** stelt u via de Bromic Smart-Heat app zones, schema's en timers in. Voor wifi- en app-functies zijn compatibele Affinity Smart-Heat Controls nodig, die apart worden verkocht[^s6].
 
 Houd de aansluitdoos bereikbaar. De details van de voorbekabeling staan in [onze gids voor de voorbekabeling](item:BLD-IN-01).
 
-<div class="diagram">Diagram: doorsnede van een overdekt terras met een verwarmer aan een pendel op 2,4–2,7 m, de vrije ruimte boven de kop, een straal van 0,9 m tot brandbare materialen, de aansluitdoos boven aan de pendel en de groep naar een Affinity-regelaar en wandschakelaar</div>
+<div class="diagram">Diagram: doorsnede van een overdekt terras met een verwarmer aan een pendel op 2,4–2,7 m, de vrije ruimte boven de kop, een straal van 0,9 m tot brandbare materialen, de aansluitdoos boven aan de pendel en de groep naar een Affinity-regelaar en de Bromic Smart-Heat app</div>
 
 ## De voorschriften achter een veilige installatie
 

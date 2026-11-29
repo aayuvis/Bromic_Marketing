@@ -66,7 +66,7 @@ sources:
     title: "Product pages: Tungsten Smart-Heat Electric, Platinum Smart-Heat Electric Marine, Affinity On/Off controllers (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-electric-marine/
-    supports: "Tungsten Electric 65–160 ft², Affinity On/Off or Dimmer and wall switch; Platinum Electric Marine 316 marine-grade stainless steel, IPX5; Affinity On/Off controller operating range -4°F to 86°F"
+    supports: "Tungsten Electric 65–160 ft², Affinity On/Off or Dimmer and the Bromic Smart-Heat app; Platinum Electric Marine 316 marine-grade stainless steel, IPX5; Affinity On/Off controller operating range -4°F to 86°F"
     verified: false
   - id: s7
     publisher: Bromic Heating
@@ -116,9 +116,9 @@ Medium wave fares best. Bromic's electric heaters use it because its warmth cove
 
 | Space | Heater | Coverage (approx.) | Controls |
 |---|---|---|---|
-| Covered patio or porch | Platinum Smart-Heat Electric | 65–143 ft²[^s5] | Affinity On/Off or Dimmer controller, manual wall switch |
-| Covered patio, pergola or deck | Tungsten Smart-Heat Electric | 65–160 ft²[^s6] | Affinity On/Off or Dimmer controller, manual wall switch |
-| Terrace wanting heat and light | Eclipse Smart-Heat Electric | 121 ft²[^s5] | Affinity Eclipse controller or Eclipse Dimmer, manual wall switch |
+| Covered patio or porch | Platinum Smart-Heat Electric | 65–143 ft²[^s5] | Affinity On/Off or Dimmer controller |
+| Covered patio, pergola or deck | Tungsten Smart-Heat Electric | 65–160 ft²[^s6] | Affinity On/Off or Dimmer controller |
+| Terrace wanting heat and light | Eclipse Smart-Heat Electric | 121 ft²[^s5] | Affinity Eclipse controller or Eclipse Dimmer |
 | Open area, no fixed install | Tungsten Smart-Heat Freestanding Gas | 215 ft², wind resistant[^s5] | [[VERIFY: control options — Product team]] |
 
 In winter, controls matter all the more. Dimming lets you raise the warmth as the evening cools, and the Smart-Heat app's schedules and timers can have the space warm and waiting when you step outside[^s5]. Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately. If you plan to mount a controller outdoors, check its rating, since the Affinity On/Off controller is listed for -4°F to 86°F[^s6]. [[VERIFY: product-page values, including controller operating range, against 2026 cut sheets — Product team]]

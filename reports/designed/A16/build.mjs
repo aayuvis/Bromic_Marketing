@@ -227,10 +227,10 @@ const p8 = `<section class="page p8">
   <div class="x txt8 blk">
     <span class="label">Wiring The Controls</span>
     <h2>Warmth Exactly Where, And When, They Want It</h2>
-    <p>Affinity Smart-Heat® Controls let your buyers enjoy warmth exactly where, and when, they want it, so rough them in together with the heater circuits. Specify the matching control for every heater, plus a wall switch.</p>
+    <p>Affinity Smart-Heat® Controls let your buyers enjoy warmth exactly where, and when, they want it, so rough them in together with the heater circuits. Specify the matching control for every heater and the Bromic Smart-Heat app.</p>
     <div class="rows ctl">
-      <div><b>Platinum, Tungsten electric</b><span>Affinity Smart-Heat On/Off or Dimmer controller, with a wall switch.</span></div>
-      <div><b>Eclipse</b><span>Eclipse controller, with a wall switch.</span></div>
+      <div><b>Platinum, Tungsten electric</b><span>Affinity Smart-Heat On/Off or Dimmer controller and the Bromic Smart-Heat app.</span></div>
+      <div><b>Eclipse</b><span>Eclipse controller and the Bromic Smart-Heat app.</span></div>
       <div><b>Wi-Fi and app</b><span>Bromic Smart-Heat app features require compatible Affinity Smart-Heat Controls, sold separately.${sup(2)}</span></div>
     </div>
   </div>

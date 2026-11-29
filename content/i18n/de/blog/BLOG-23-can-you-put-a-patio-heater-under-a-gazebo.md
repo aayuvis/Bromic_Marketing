@@ -120,10 +120,10 @@ Ein Teildach bringt einen willkommenen Vorteil mit, wie unser Planungsleitfaden 
 
 | Heizstrahler | Leistung und Heizfläche | Spannung (laut US-Angaben) | Mindesthöhe | Steuerung |
 |---|---|---|---|---|
-| Tungsten Smart-Heat Electric | 2000–6000 W; ca. 6–15 m² | 208 V, 220–240 V; 277 V bei 4000/6000 W | ca. 1,83 m Wand, ca. 2,44 m Decke | Affinity On/Off oder Dimmer, oder Wandschalter[^s2] |
-| Platinum Smart-Heat Electric | 2300–4500 W; ca. 6–13 m² | 208 V, 220–240 V | ca. 1,83 m Wand, ca. 2,44 m Decke | Affinity On/Off oder Dimmer, oder Wandschalter[^s3] |
+| Tungsten Smart-Heat Electric | 2000–6000 W; ca. 6–15 m² | 208 V, 220–240 V; 277 V bei 4000/6000 W | ca. 1,83 m Wand, ca. 2,44 m Decke | Affinity On/Off oder Dimmer und die Bromic Smart-Heat App[^s2] |
+| Platinum Smart-Heat Electric | 2300–4500 W; ca. 6–13 m² | 208 V, 220–240 V | ca. 1,83 m Wand, ca. 2,44 m Decke | Affinity On/Off oder Dimmer und die Bromic Smart-Heat App[^s3] |
 | Eclipse Smart-Heat Electric | 2900 W; ca. 11 m² | 208–240 V | ca. 2,44 m | Affinity Eclipse Controller oder Eclipse Dimmer Controller[^s4] |
-| Platinum Gas | ca. 6,9 oder 11,7 kW; ca. 15 oder 20 m² | Erdgas oder Flüssiggas | ca. 2,44 m; Wärmeabweiser, wenn weniger als ca. 1,1 m bis zur Decke | Affinity On/Off, oder Wandschalter[^s5] |
+| Platinum Gas | ca. 6,9 oder 11,7 kW; ca. 15 oder 20 m² | Erdgas oder Flüssiggas | ca. 2,44 m; Wärmeabweiser, wenn weniger als ca. 1,1 m bis zur Decke | Affinity On/Off und die Bromic Smart-Heat App[^s5] |
 | Eclipse Smart-Heat Freestanding | 2900 W; ca. 11 m² | 220–240 V | ca. 2,0 m Abstand | Eclipse Dimmer Controller und Fernbedienung im Lieferumfang[^s4] |
 | Tungsten Smart-Heat Freestanding | ca. 20 m² | Flüssiggas oder Erdgas | Nur bei offenen Seiten | Manuelle Bedienung am Gerät [[VERIFY: Bedienart des Tungsten Freestanding — Produktteam]] |
 

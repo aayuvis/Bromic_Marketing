@@ -91,7 +91,7 @@ Die kan er zijn. In de VS lezen vakmensen artikel 424.4(A) van de NEC zo dat een
 
 ## Waarom één verwarmer per groep u meestal het best dient
 
-- Elke verwarmer, of elke zone, krijgt een eigen Affinity Smart-Heat On/Off- of Dimmer-regelaar en wandschakelaar, zodat u elk deel van het terras apart kunt verwarmen.
+- Elke verwarmer, of elke zone, krijgt een eigen Affinity Smart-Heat On/Off- of Dimmer-regelaar en de Bromic Smart-Heat app, zodat u elk deel van het terras apart kunt verwarmen.
 - Een uitval treft één verwarmer, en de rest van het terras blijft warm terwijl de storing wordt gezocht.
 - Elk kanaal van een Affinity On/Off- of Dimmer-regelaar draagt tot 6 kW, in uitvoeringen met 1, 2 en 5 kanalen[^s4]; een Tungsten van 6 kW neemt dus één kanaal, en aparte groepen houden elk kanaal overzichtelijk. [[VERIFY: belastbaarheid van de Affinity-regelaar bij 230 V — productteam]]
 - Een koper die een stap hoger gaat, kan een verwarmer toevoegen zonder een gedeelde leiding opnieuw te bekabelen.

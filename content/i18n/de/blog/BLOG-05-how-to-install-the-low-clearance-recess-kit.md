@@ -85,7 +85,7 @@ sources:
     verified: true
 ---
 
-Der Low Clearance Recess Kit setzt einen Platinum-Electric-Heizstrahler bündig in einen Deckenhohlraum von nur 180 mm Tiefe zwischen üblichen Deckenbalken. Sie schneiden die Öffnung passend zur Leistung aus, befestigen den Einbaukasten an den Balken, setzen die Blende ein, schließen das Gerätekabel und die getrennte Lüfterversorgung im Anschlusskasten an, hängen den Heizstrahler dann in den Kasten ein und ziehen ihn bündig fest. Verdrahtet wird er mit einem Affinity Smart-Heat-Steuergerät und einem Wandschalter.
+Der Low Clearance Recess Kit setzt einen Platinum-Electric-Heizstrahler bündig in einen Deckenhohlraum von nur 180 mm Tiefe zwischen üblichen Deckenbalken. Sie schneiden die Öffnung passend zur Leistung aus, befestigen den Einbaukasten an den Balken, setzen die Blende ein, schließen das Gerätekabel und die getrennte Lüfterversorgung im Anschlusskasten an, hängen den Heizstrahler dann in den Kasten ein und ziehen ihn bündig fest. Verdrahtet wird er mit einem Affinity Smart-Heat-Steuergerät und die Bromic Smart-Heat App.
 
 *Dies ist eine Zusammenfassung. Maßgeblich für jeden Schritt ist die [Montageanleitung](https://pim.bromic.com/wp-content/uploads/2021/08/Platinum-Electric-Low-Clearance-Ceiling-Recess-Instruction-Manual-REV3.pdf)[^s7]. Die Elektroarbeiten muss ein Elektrofachbetrieb nach den örtlich geltenden Vorschriften ausführen, in Deutschland nach DIN VDE 0100 (in den USA nach [NFPA 70](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70)[^s8]); klären Sie die Anforderungen mit Ihrem Bauamt.* [[VERIFY: current VDE and DVGW rules for outdoor heaters — Partner Deutschland]]
 

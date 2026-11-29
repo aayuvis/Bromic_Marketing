@@ -73,11 +73,11 @@ De Tungsten Series II van 6 kW is de enige inbouwbare buitenverwarmer van 6 kW m
 - [ ] Regelwerk, raveelwerk en achterhout rond de inbouwdoos
 - [ ] Montagehoogte in doorsnede: een ingebouwde Tungsten Series II minimaal 2,4 m van vloer tot voorkant[^s4]; plafondmontage minimaal 2,4 m, afhankelijk van het vermogen[^s1]
 - [ ] Leidingtracé en positie van de aansluitdoos
-- [ ] Positie van regelaar en wandschakelaar
+- [ ] Positie van regelaar en de Bromic Smart-Heat app
 
 [[VERIFY: sparingsmaten van de inbouwset per model — productteam]]
 
-Schrijf bij elke ingebouwde verwarmer de bediening voor: een Affinity Smart-Heat On/Off- of Dimmer-regelaar, een wandschakelaar en de Bromic Smart-Heat app. Wifi- en app-functies vragen om compatibele Affinity Smart-Heat Controls, apart verkrijgbaar[^s2].
+Schrijf bij elke ingebouwde verwarmer de bediening voor: een Affinity Smart-Heat On/Off- of Dimmer-regelaar en de Bromic Smart-Heat app. Wifi- en app-functies vragen om compatibele Affinity Smart-Heat Controls, apart verkrijgbaar[^s2].
 
 Gasverwarmers worden nooit ingebouwd; daarvoor zijn er hitteschermen en plafondstangen[^s1][^s4]. Montagehoogtes per model vindt u bij [warmtezones](item:ARC-CO-KB3).
 

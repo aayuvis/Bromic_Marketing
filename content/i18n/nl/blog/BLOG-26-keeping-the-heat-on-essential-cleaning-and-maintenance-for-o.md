@@ -71,7 +71,7 @@ Een buitenverwarmer verzorgen is eenvoudig als je het doet terwijl hij uit en af
 
 Onze eigen richtlijnen, in volgorde:[^s1]
 
-1. **Uitschakelen en laten afkoelen.** Schakel een elektrische verwarmer af met de wandschakelaar of de installatieautomaat, en draai bij een gasverwarmer de gastoevoer dicht.
+1. **Uitschakelen en laten afkoelen.** Schakel een elektrische verwarmer af en de Bromic Smart-Heat app of de installatieautomaat, en draai bij een gasverwarmer de gastoevoer dicht.
 2. **Maak de omgeving vrij.** Haal alles weg wat brandbaar is, en vuil, nesten of afgevallen bladeren rond en boven de verwarmer.
 3. **Ventileer.** Gasverwarmers hebben open lucht nodig om rookgassen af te voeren.
 4. **Controleer gasaansluitingen op lekkage** door er een sopje van water en zeep overheen te kwasten. Bellen betekenen een lek, dus draai het gas dicht en bel meteen een vakman.
@@ -89,7 +89,7 @@ Dit zijn algemene richtlijnen; de installatie- en gebruikshandleiding van je mod
 | Behuizing en front afnemen, afgekoeld | Eigenaar of personeel | Regelmatig in het seizoen |
 | Rooster, brander of element vrijmaken van vuil, spinnenwebben en nesten | Eigenaar of personeel | Regelmatig in het seizoen |
 | Beugels, palen en bevestigingsmiddelen controleren | Eigenaar of bedrijfsleider | Begin van het seizoen |
-| Snoeren, wandschakelaars en regelaars controleren op schade | Eigenaar of bedrijfsleider | Begin van het seizoen |
+| Snoeren en regelaars controleren op schade | Eigenaar of bedrijfsleider | Begin van het seizoen |
 | Gasslangen en koppelingen inspecteren; versleten onderdelen vervangen; losse aansluitingen vastzetten | Erkend gasinstallateur | Begin van het seizoen[^s1] |
 | Vakkundige inspectie van de gastoevoer op verstoppingen en vuil (Tungsten Gas, Platinum Gas) | Erkend gasinstallateur | Ten minste één keer per jaar[^s1] |
 | Groepen en aansluitingen controleren | Erkend elektrotechnisch installateur | Volgens de handleiding |
@@ -101,7 +101,7 @@ Dit zijn algemene richtlijnen; de installatie- en gebruikshandleiding van je mod
 
 ## Je bediening goed afgestemd houden
 
-Je bediening bepaalt hoe en wanneer de verwarmers branden, dus die verdient een eigen controle. Test aan het begin van elk seizoen elke zone vanaf de Affinity Smart-Heat On/Off- of Dimmer-regelaar, de Eclipse-regelaar en de handmatige wandschakelaar, en zet daarna de schema's en timers in de app opnieuw voor de komende maanden.[^s2] Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht. Een schema dat nog van de zomer staat, kan verwarmers boven een leeg terras laten branden. Meer over zones en schema's lees je als horecazaak in [een verwarmd terras runnen](item:COM-BY-01), en als huiseigenaar in [Smart-Heat-bediening instellen](item:RES-BY-01).
+Je bediening bepaalt hoe en wanneer de verwarmers branden, dus die verdient een eigen controle. Test aan het begin van elk seizoen elke zone vanaf de Affinity Smart-Heat On/Off- of Dimmer-regelaar, de Eclipse-regelaar, en zet daarna de schema's en timers in de app opnieuw voor de komende maanden.[^s2] Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht. Een schema dat nog van de zomer staat, kan verwarmers boven een leeg terras laten branden. Meer over zones en schema's lees je als horecazaak in [een verwarmd terras runnen](item:COM-BY-01), en als huiseigenaar in [Smart-Heat-bediening instellen](item:RES-BY-01).
 
 ## Je verwarmers opbergen tussen de seizoenen
 

@@ -74,7 +74,7 @@ De Amerikaanse regel spreekt over "outlets", aansluitpunten. Sommige instanties 
 
 ## Hoe de aardlekbeveiliging wordt uitgevoerd
 
-Meestal met een aardlekschakelaar of aardlekautomaat in de groepenkast, gedimensioneerd zoals de groep en NEN 1010 vragen. Die zit vóór de Affinity Smart-Heat-regelaar en de wandschakelaar[^s4], zoals het aansluitschema laat zien. De stroom van de groep rekent u bij 230 V uit: A = W ÷ 230; neem geen Amerikaanse automaatgroottes over.
+Meestal met een aardlekschakelaar of aardlekautomaat in de groepenkast, gedimensioneerd zoals de groep en NEN 1010 vragen. Die zit vóór de Affinity Smart-Heat-regelaar en de Bromic Smart-Heat app[^s4], zoals het aansluitschema laat zien. De stroom van de groep rekent u bij 230 V uit: A = W ÷ 230; neem geen Amerikaanse automaatgroottes over.
 
 ## Afronden bij oplevering
 

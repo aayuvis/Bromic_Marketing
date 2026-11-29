@@ -130,8 +130,8 @@ Beginnen Sie mit den Menschen, die den Bereich nutzen werden. Ein Esstisch verla
 
 | Serie | Stand | Leistung | Oberflächen | Heizfläche je Gerät (ca.) | Montage | Geeignet für | Steuerung (vorgeschrieben) |
 |---|---|---|---|---|---|---|---|
-| Platinum Smart-Heat Electric | Aktuell | 2300 W, 3400 W, 4500 W | Schwarz, Weiß; Varianten Classic und Marine | 6–13 m² (je nach Modell und Größe) | Eingelassen, Decke, Wand | Überdachte Terrassen, Untersichten, Außenküchen, Küstenlagen (Marine) | Affinity On/Off- oder Dimmer-Steuergerät + manueller Wandschalter; App über kompatible Affinity-Steuerung |
-| Eclipse Smart-Heat Electric | Aktuell | Heizstufen 33 / 66 / 100 % [[VERIFY: Nennleistung und Spannung — Produktteam]] | Schwarz, dimmbare Randbeleuchtung | ca. 11 m² | Einzelstange 200 mm, 610 mm oder 1220 mm; Doppelstange; gebogene Stange | Esstische und Lounges, an denen Wärme und Licht aus einer Leuchte kommen | Affinity Eclipse-Steuergerät + manueller Wandschalter; App über kompatible Affinity-Steuerung |
+| Platinum Smart-Heat Electric | Aktuell | 2300 W, 3400 W, 4500 W | Schwarz, Weiß; Varianten Classic und Marine | 6–13 m² (je nach Modell und Größe) | Eingelassen, Decke, Wand | Überdachte Terrassen, Untersichten, Außenküchen, Küstenlagen (Marine) | Affinity On/Off- oder Dimmer-Steuergerät; App über kompatible Affinity-Steuerung |
+| Eclipse Smart-Heat Electric | Aktuell | Heizstufen 33 / 66 / 100 % [[VERIFY: Nennleistung und Spannung — Produktteam]] | Schwarz, dimmbare Randbeleuchtung | ca. 11 m² | Einzelstange 200 mm, 610 mm oder 1220 mm; Doppelstange; gebogene Stange | Esstische und Lounges, an denen Wärme und Licht aus einer Leuchte kommen | Affinity Eclipse-Steuergerät; App über kompatible Affinity-Steuerung |
 | Eclipse Smart-Heat Freestanding Electric | Aktuell | 33 / 66 / 100 % | Schwarz, dimmbare Randbeleuchtung | ca. 11 m² | Freistehend: integrierte Räder, beschwerter Fuß, gebogener Arm | Flexible Lounge- und Terrassenaufteilungen; Ausstattung (FF&E) statt Einbau | Affinity Eclipse-Steuergerät [[VERIFY: Steuerungsart der freistehenden Variante — Produktteam]] |
 | Tungsten Smart-Heat Electric, Coastal collection | Aktuell (seit Oktober 2026) | [[VERIFY: Leistungen — Produktteam]] | Schwarz, Weiß; Edelstahl 316 in Marinequalität; Signature Diamond Pattern-Gitter | 6–13 m² (je nach Modell und Größe) | Eingelassen (Marine-Ausführung mit geringer Einbautiefe), Decke, Wand, Einzelpfosten | Lagen am Wasser und in Meeresnähe | Affinity-Steuerung wie bei Platinum [[VERIFY: Kompatibilität der Steuergeräte — Produktteam]] |
 | Tungsten Smart-Heat Electric, Select collection | Aktuell (seit Oktober 2026) | [[VERIFY: Leistungen — Produktteam]] | Schwarz, Weiß, Graphit; erweiterte Blendenoptionen | 6–13 m² (je nach Modell und Größe) | Eingelassen (geringe Einbautiefe), Decke, Wand, Einzelpfosten | Gestaltungsorientierte Wohn- und Hotelprojekte | Affinity-Steuerung wie bei Platinum [[VERIFY: Kompatibilität der Steuergeräte — Produktteam]] |
@@ -154,7 +154,7 @@ Einmal angepasst, kommt die Wärme, die Sie geplant haben, genau wie gezeichnet 
 
 A. Der Abschnitt umfasst:
 1. Elektrische Infrarot-Heizstrahler für Außen- und Halbaußenbereiche: eingelassen, an der Decke, an der Wand und an Abhängestangen montiert.
-2. Steuerung der Heizstrahler: Steuergeräte, Wandschalter und Zeitpläne per App. Die Steuerung ist Teil der Heizungsanlage und vorgeschrieben.
+2. Steuerung der Heizstrahler: Steuergeräte und Zeitpläne per App. Die Steuerung ist Teil der Heizungsanlage und vorgeschrieben.
 3. Montagezubehör: Einbaurahmen und Abhängestangen.
 
 B. Angrenzende Leistungen:
@@ -307,7 +307,7 @@ E. Gemessene Spannung und Stromstärke je Stromkreis im Inbetriebnahmeprotokoll 
 
 **3.6 EINWEISUNG**
 
-A. Das Personal des Bauherrn vor Ort einweisen [eine Stunde] [zwei Stunden]: Bedienung, Zonen, Zeitpläne, Wandschalter, App, Reinigung und Sicherheitsabstände.
+A. Das Personal des Bauherrn vor Ort einweisen [eine Stunde] [zwei Stunden]: Bedienung, Zonen, Zeitpläne, App, Reinigung und Sicherheitsabstände.
 B. Betriebs- und Wartungsunterlagen, Garantieunterlagen und das Inbetriebnahmeprotokoll übergeben.
 
 **ENDE ABSCHNITT 23 83 33**
@@ -360,7 +360,7 @@ Mit dem Heizstrahler in Ihrem Modell zeigt jede Ansicht, vom Deckenspiegel bis z
 - [ ] Einhausung bestätigt (offen, teilweise oder ganz geschlossen); bei einem geschlossenen Raum die Zulassung des Modells für Innenräume geprüft. [[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]]
 - [ ] Serie nach Nutzung gewählt: Sitzen, Stehen, Lounge; Küstenlage vermerkt.
 - [ ] Heizflächenplan (D4) über dem Möblierungsplan gezeichnet und vom Bromic-Planungsteam geprüft.
-- [ ] Steuerung für jede Zone festgelegt: Art des Steuergeräts, Wandschalter, App, etwaige Integration.
+- [ ] Steuerung für jede Zone festgelegt: Art des Steuergeräts, App, etwaige Integration.
 - [ ] Montagehöhen und Abstände für jedes Modell aus der aktuellen Montageanleitung übernommen.
 - [ ] Einbauhohlräume und Unterkonstruktion in den Architekturschnitten dargestellt (D1).
 - [ ] Stromkreise, Spannung (230 V) und Trennvorrichtungen mit dem Elektroplaner abgestimmt.

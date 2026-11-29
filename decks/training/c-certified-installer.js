@@ -439,7 +439,7 @@ pic(s, 'w-eclipse-electric-24twin-pole-residential-sce', 7.3, 4.3, 5.43, 2.45);
 exPanel({ section: C2, n: 2, minutes: 10, title: 'Lay Out The Recess Cut-Out',
   task: 'The design plan shows two 6 kW Select heaters, recessed. Mark them up.',
   steps: ['Size each cut-out for a 6 kW heater.', 'Keep the distances to the wall, the other heater and the terminal-box end.', 'Check the cavity, lining, slope and height against the site notes.', 'Say what goes on the fan supply and how many controller channels you need.'],
-  notes: 'How to run it: hand out a printed copy of the plan, or work on the screen in pairs. Ten minutes, then one pair talks the room through their layout. Debrief: each cut-out is 1550 by 255 mm, with its long side along the joists. The bays are 14.5 in clear, about 368 mm, which beats the 255 mm needed, so no joist is touched. Each cut-out starts at least 500 mm, 19.7 in, from the house wall, the two heaters sit in different bays at least 500 mm apart, and there is 200 mm clear at the terminal-box end. The site notes pass: a 9 in cavity beats 7.5 in, a 1/2 in lining is 12.7 mm, inside 10 to 30 mm, the ceiling is flat, and 9 ft is 108 in, above the 94 in minimum. The fans go on a dedicated, unswitched supply under 1 A. Controls: two 6 kW heaters, two channels, so a 2-channel Affinity Dimmer, or a 5-channel for growth, with a wall switch.',
+  notes: 'How to run it: hand out a printed copy of the plan, or work on the screen in pairs. Ten minutes, then one pair talks the room through their layout. Debrief: each cut-out is 1550 by 255 mm, with its long side along the joists. The bays are 14.5 in clear, about 368 mm, which beats the 255 mm needed, so no joist is touched. Each cut-out starts at least 500 mm, 19.7 in, from the house wall, the two heaters sit in different bays at least 500 mm apart, and there is 200 mm clear at the terminal-box end. The site notes pass: a 9 in cavity beats 7.5 in, a 1/2 in lining is 12.7 mm, inside 10 to 30 mm, the ceiling is flat, and 9 ft is 108 in, above the 94 in minimum. The fans go on a dedicated, unswitched supply under 1 A. Controls: two 6 kW heaters, two channels, so a 2-channel Affinity Dimmer, or a 5-channel for growth and the Bromic Smart-Heat app.',
   draw: (s, X, Y) => {
     T(s, 'PLAN  ·  PORCH CEILING', { x: X, y: Y, w: 3, h: 0.25, fontSize: 9, bold: true, color: HEX.STEEL, charSpacing: 3 });
     hatch(s, X + 0.1, Y + 0.45, 0.2, 3.3);
@@ -503,7 +503,7 @@ action(s, M, 4.9, 7.1, 1.8, 'Can\'t meet it? Specify electric.', 'No gas line, n
 bleed(s, 'w-bromic-centrico-photos-29', 8.2);
 
 s = L.content(C3, 'Mounting Gas', 'Aim The Warmth At The Seats',
-  'Tungsten Gas mounts on a wall or ceiling with a pivot arm that turns 25 degrees each way, and ceiling poles from 9.69 to 41.18 in hang it vertical; the heat shield is optional. Platinum Gas tilts at 0, 10 or 20 degrees, wall brackets are included and poles are optional; two units can go back to back on a ceiling pole. Set the angle before lighting, then leave it. Controls are on and off only: an Affinity On/Off controller or a manual wall switch. To confirm with the Product team: whether the Affinity On/Off spec lists Tungsten Gas. Never quote a Btu figure for Tungsten Gas; it is unpublished until verified.');
+  'Tungsten Gas mounts on a wall or ceiling with a pivot arm that turns 25 degrees each way, and ceiling poles from 9.69 to 41.18 in hang it vertical; the heat shield is optional. Platinum Gas tilts at 0, 10 or 20 degrees, wall brackets are included and poles are optional; two units can go back to back on a ceiling pole. Set the angle before lighting, then leave it. Controls are on and off only: an Affinity On/Off controller and the Bromic Smart-Heat app. To confirm with the Product team: whether the Affinity On/Off spec lists Tungsten Gas. Never quote a Btu figure for Tungsten Gas; it is unpublished until verified.');
 // two heaters side by side, each under its hairline, three lines each
 [['Tungsten Gas', ['Wall or ceiling; pivot arm ±25°.', 'Ceiling poles 9.69–41.18 in, hanging vertical.', 'Heat shield optional.']],
  ['Platinum Gas', ['Tilt at 0°, 10° or 20°.', 'Wall brackets included; poles optional.', 'Two back to back on a ceiling pole.']]].forEach(([t, b], k) => {
@@ -512,7 +512,7 @@ s = L.content(C3, 'Mounting Gas', 'Aim The Warmth At The Seats',
   H1(s, t, { x, y: 2.07, w, h: 0.5, fontSize: 24 });
   b.forEach((l, j) => { rule(s, x, 2.75 + j * 0.72, w, HEX.LINE); T(s, l, { x, y: 2.8 + j * 0.72, w, h: 0.62, fontSize: 14, color: HEX.INK, valign: 'middle' }); });
 });
-action(s, M, 5.15, 6.65, 1.55, 'On and off only', 'Affinity On/Off controller or a manual wall switch.', { icon: 'controller-onoff', size: 19 });
+action(s, M, 5.15, 6.65, 1.55, 'On and off only', 'Affinity On/Off controller and the Bromic Smart-Heat app.', { icon: 'controller-onoff', size: 19 });
 pic(s, 'w-gasceilingmountpole246mm-lifestyle2-1', 7.55, 1.95, W - M - 7.55, 4.75);
 
 L.exercise({ section: C3, n: 3, minutes: 10, title: 'Gas Or Electric? Make The Call', img: 'w-aba-restaurant',
@@ -585,7 +585,7 @@ s = L.content(C4, 'Wiring', 'How It All Connects',
 callout(s, 'BMS mode turns off the app. Follow the wiring diagram in the manual.', 7.75, 6.1, 4.98, 0.6, 14);
 
 s = L.content(C4, 'Commissioning', 'Commission It Before You Leave',
-  'Commissioning is the last hour on site and the part the customer remembers. Power up and check every heater and every zone runs, from the controller and from the wall switch. Pair the controller in the Bromic app, name the zones the way the client talks about the space, set schedules and timers with them, and add Alexa or Google Assistant if they use them. Source: Series II training module 5 and the pergola guide checklist.');
+  'Commissioning is the last hour on site and the part the customer remembers. Power up and check every heater and every zone runs, from the controller. Pair the controller in the Bromic app, name the zones the way the client talks about the space, set schedules and timers with them, and add Alexa or Google Assistant if they use them. Source: Series II training module 5 and the pergola guide checklist.');
 // six numbered steps under hairlines, Didot numerals, the photograph bled off the right
 ['Power up; check every heater and zone runs.', 'Pair the controller in the Bromic app.', 'Name the zones: dining, lounge, bar.', 'Set schedules and timers with the client.', 'Add Alexa or Google Assistant if they use them.', 'Test the wall switch, then show it.'].forEach((t, k) => {
   const y = 1.95 + k * 0.8;
@@ -611,7 +611,7 @@ pic(s, 'w-bromic-home-automation-hero', 7.7, 1.95, 5.03, 4.75);
 L.exercise({ section: C4, n: 4, minutes: 8, title: 'Which Controller, How Many Channels?', img: 'w-affinity-dimmer-5ch', imgMode: 'contain',
   task: 'Four jobs. Name the controller and count the channels for each.',
   steps: ['A pergola: three 6 kW Select heaters; the owner wants to dim from the phone.', 'A restaurant: two Eclipse pendants, heat and light set separately.', 'A patio: two Platinum Gas heaters.', 'A hotel terrace run from the building management system.'],
-  notes: 'How to run it: individual work for four minutes, then compare in pairs, then take one answer per job from the room. Debrief. Job 1: three 6 kW heaters, three channels, so a 5-channel Affinity Dimmer, plus a wall switch and the app. Job 2: the Affinity Eclipse controller, one Eclipse a channel, so two channels: the 5-channel, or two 1-channel controllers. Job 3: gas is on and off only, so an Affinity On/Off controller or a manual wall switch; whether the On/Off spec lists every gas model is to confirm with the Product team. Job 4: the 5-channel controller has the expansion board built in, with Ethernet and 0 to 10 V for the BMS; remind them BMS mode turns off the app. Every answer includes its wall switch.' });
+  notes: 'How to run it: individual work for four minutes, then compare in pairs, then take one answer per job from the room. Debrief. Job 1: three 6 kW heaters, three channels, so a 5-channel Affinity Dimmer and the app. Job 2: the Affinity Eclipse controller, one Eclipse a channel, so two channels: the 5-channel, or two 1-channel controllers. Job 3: gas is on and off only, so an Affinity On/Off controller; whether the On/Off spec lists every gas model is to confirm with the Product team. Job 4: the 5-channel controller has the expansion board built in, with Ethernet and 0 to 10 V for the BMS; remind them BMS mode turns off the app. Every answer includes its wall switch.' });
 
 L.quiz({ section: C4, n: 'C4', q: 'How Many 6 kW Heaters On One Dimmer Channel?', options: ['One', 'Two', 'Three'], answer: 0,
   why: 'Each Affinity On/Off or Dimmer channel carries up to 6 kW at 208–277 V: one 6 kW Tungsten a channel. Source: pergola guide, controls box.' });

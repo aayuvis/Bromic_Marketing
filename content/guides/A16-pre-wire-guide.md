@@ -174,7 +174,7 @@ On site:
 
 ## Wiring The Controls
 
-Affinity Smart-Heat® Controls let your buyers enjoy warmth exactly where, and when, they want it, so rough them in together with the heater circuits. Specify the matching control for every heater: an Affinity Smart-Heat On/Off or Dimmer controller (Platinum, Tungsten electric) or Eclipse controller (Eclipse), plus a wall switch. Wi-Fi and Bromic Smart-Heat app features require compatible Affinity Smart-Heat Controls, sold separately[^s2].
+Affinity Smart-Heat® Controls let your buyers enjoy warmth exactly where, and when, they want it, so rough them in together with the heater circuits. Specify the matching control for every heater: an Affinity Smart-Heat On/Off or Dimmer controller (Platinum, Tungsten electric) or Eclipse controller (Eclipse). Wi-Fi and Bromic Smart-Heat app features require compatible Affinity Smart-Heat Controls, sold separately[^s2].
 
 - **Line voltage:** panel → Affinity controller → heaters, one controller channel per zone. [[VERIFY: controller wiring topology — Product team]]
 - **Wall switch:** controller → switch box at the threshold. [[VERIFY: line-voltage or low-voltage switch leg; box size — Product team]]

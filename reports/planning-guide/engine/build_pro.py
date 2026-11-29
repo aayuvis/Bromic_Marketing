@@ -16,7 +16,7 @@ SEQ = [
     ('02', 'How Open Is It?', 'Configuration, walls and openings: it decides gas or electric.', 'house'),
     ('03', 'What Can The Heat Hang From?', 'Mount per surface, finished heights AFF, recess details.', 'ruler'),
     ('04', 'How Cold Are The Evenings?', 'Cover and climate factors stated; mounting height by use.', 'thermometer-sun'),
-    ('05', 'Which Heater, How Many, Which Controls?', 'Model and count per zone, controller and channels, wall switch, app or BMS.', 'flame'),
+    ('05', 'Which Heater, How Many, Which Controls?', 'Model and count per zone, controller and channels, app or BMS.', 'flame'),
     ('06', 'Is The Power In Before The Ceiling Closes?', 'Amps per heater, circuits at 125%, gas load, rough-in, code path.', 'plug'),
 ]
 
@@ -25,32 +25,32 @@ SEQ = [
 LAYOUTS = [
     dict(key='P1', title='Covered Dining Terrace', photo=('w-bromic-tungsten-electric-black-recessed', 'Tungsten Electric recessed in a row in a covered terrace'),
          rows=[('Zone', '24 × 16 ft, 384 ft², about 19 seats; covered, two sides open'), ('Heaters', '3 × Tungsten Smart-Heat Electric 6000 W, recessed, in a row'),
-               ('Mount', 'Recess kits between the joists, 96 in or more AFF'), ('Controls', 'Affinity Smart-Heat Dimmer, 5-channel (one heater a channel), wall switch, app'),
+               ('Mount', 'Recess kits between the joists, 96 in or more AFF'), ('Controls', 'Affinity Smart-Heat Dimmer, 5-channel (one heater a channel), app'),
                ('Circuits', '3 × 25.0 A at 240 V; conductors and OCPD at 31.3 A or more')],
          note='A row parallel to the open edge, over the table and the lounge; the zones meet and overlap.'),
     dict(key='P2', title='Screened Porch, Vaulted Ceiling', photo=('w-dsc05737-courtney-saib', 'Tungsten Electric over a porch with a fireplace'),
          rows=[('Zone', '20 × 14 ft, 280 ft², about 14 seats; covered, two sides screened'), ('Heaters', '2 × Tungsten Smart-Heat Electric 6000 W'),
-               ('Mount', 'Pitched-ceiling adaptor near each eave; post vertical, heater level'), ('Controls', 'Affinity Smart-Heat Dimmer, 2-channel, wall switch, app'),
+               ('Mount', 'Pitched-ceiling adaptor near each eave; post vertical, heater level'), ('Controls', 'Affinity Smart-Heat Dimmer, 2-channel, app'),
                ('Circuits', '2 × 25.0 A at 240 V; conductors and OCPD at 31.3 A or more')],
          note='One heater near the house wall over the sofa, one near the open side over the table – each facing the seats.'),
     dict(key='P3', title='Outdoor Kitchen Under A Louvred Pergola', photo=('w-240619-yorba-linda-ca-dc-64', 'Electric heaters under a louvred pergola over an outdoor kitchen'),
          rows=[('Zone', '22 × 14 ft, 308 ft², about 15 seats; partly covered'), ('Heaters', '3 × Tungsten Smart-Heat Electric 4000 W'),
-               ('Mount', 'Single post on the perimeter beams, tilted no more than 30° toward the seats'), ('Controls', 'Affinity Smart-Heat Dimmer, 5-channel (three in use), wall switch, app'),
+               ('Mount', 'Single post on the perimeter beams, tilted no more than 30° toward the seats'), ('Controls', 'Affinity Smart-Heat Dimmer, 5-channel (three in use), app'),
                ('Circuits', '3 × 16.7 A at 240 V; conductors and OCPD at 20.8 A or more')],
          note='Heaters on the open edge face back in, over the bar stools and the lounge – never over the grill.'),
     dict(key='P4', title='Front Porch, Recessed Row', photo=('w-tungsten-electric-white-recessed', 'White Tungsten Electric recessed in a porch ceiling'),
          rows=[('Zone', '30 × 10 ft, 300 ft², about 15 seats; covered'), ('Heaters', '3 × Tungsten Smart-Heat Electric 4000 W, recessed'),
-               ('Mount', 'Recess kits in a row parallel to the house wall, at least 500 mm from it'), ('Controls', 'Affinity Smart-Heat Dimmer, 5-channel (three in use), wall switch, app'),
+               ('Mount', 'Recess kits in a row parallel to the house wall, at least 500 mm from it'), ('Controls', 'Affinity Smart-Heat Dimmer, 5-channel (three in use), app'),
                ('Circuits', '3 × 16.7 A at 240 V; conductors and OCPD at 20.8 A or more')],
          note='Evenly spaced over each seating group: the row reads as part of the ceiling.'),
     dict(key='P5', title='Rooftop Lounge Against Glazing', photo=('w-2014-01-29-17-10-54', 'Tungsten Electric on a glazing frame over a rooftop lounge'),
          rows=[('Zone', '20 × 12 ft, 240 ft², about 12 seats; covered, one side open'), ('Heaters', '2 × Tungsten Smart-Heat Electric 6000 W'),
-               ('Mount', 'Angled wall brackets on the glazing frame, 72 in or more AFF'), ('Controls', 'Affinity Smart-Heat Dimmer, 2-channel, wall switch, app'),
+               ('Mount', 'Angled wall brackets on the glazing frame, 72 in or more AFF'), ('Controls', 'Affinity Smart-Heat Dimmer, 2-channel, app'),
                ('Circuits', '2 × 25.0 A at 240 V; conductors and OCPD at 31.3 A or more')],
          note='Mounted high on the frame and angled down into the lounge and the dining table.'),
     dict(key='P6', title='Open Terrace On Gas', photo=('w-bromic-pg-residential-hr', 'Platinum Gas on the eave over courtyard dining'),
          rows=[('Zone', '12 seats, 240 ft²; open to the sky'), ('Heaters', '2 × Platinum Smart-Heat Gas 39,800 Btu/h'),
-               ('Mount', 'On the house wall, 96 in or more, heat deflectors above'), ('Controls', 'Affinity Smart-Heat On/Off, one channel (up to 10 gas heaters), wall switch, app'),
+               ('Mount', 'On the house wall, 96 in or more, heat deflectors above'), ('Controls', 'Affinity Smart-Heat On/Off, one channel (up to 10 gas heaters), app'),
                ('Supply', 'Gas sized to NFPA 54 for 79,600 Btu/h; 110 V, 2 A at each heater')],
          note='Built-in gas for a large, open terrace; a licensed gas fitter runs the line.'),
 ]
@@ -69,7 +69,7 @@ SOURCES = [
     'Bromic Heating, Lookbook 2026; The Official Outdoor Heating Planning Guide, US v1.2 (2021): the heat cloud, warm-up times, certification.',
     'Bromic Heating, Platinum Smart-Heat Gas installation manual (US and Canada), Appendix A, and Tungsten Smart-Heat Gas installation manual (US-Canada): gas heaters are not approved for indoor use; outdoor areas only, under a roof with no more than two walls, or with at least 25% of the total wall area fully open plus 30% of the rest.',
     'Bromic product pages, bromic.com, read 29 October 2026: coverage, ratings, mounting heights, published amps, certifications (Tungsten, Platinum, Platinum Marine, Eclipse, Eclipse Freestanding, Cobalt, Platinum Gas, Tungsten Gas, Tungsten Freestanding Gas).',
-    'Bromic product pages: Affinity Smart-Heat On/Off, Dimmer and Eclipse controllers (6 kW a channel at 208–277 V; up to 10 gas heaters; one Eclipse a channel), manual wall switch, expansion board (Ethernet and 0–10 V; BMS mode disables the app).',
+    'Bromic product pages: Affinity Smart-Heat On/Off, Dimmer and Eclipse controllers (6 kW a channel at 208–277 V; up to 10 gas heaters; one Eclipse a channel), expansion board (Ethernet and 0–10 V; BMS mode disables the app).',
     'Bromic Tungsten Smart-Heat Electric Select and Coastal (Series II) installation manual: single post, pitched-ceiling and wall adaptors, tilt limits, clearances (cdn.shopify.com, Bromic-Tungsten-Electric-Select-Coastal-Manual.pdf).',
     'Bromic Tungsten Select and Coastal low-clearance recess kit instructions: 7.5 in cavity, 94 in above the floor, 500 mm from walls and between cut-outs, slope limit (cdn.shopify.com, Bromic-Tungsten-Select-Coastal-LC-Recess-Kit-Instructions.pdf).',
     'Bromic Heating, The Evolution of Outdoor Heating (AIA/CES course AIA4041002): heat mapping, coordination, mounting height by use, inverse-square intensity, the dead zone under a wall heater.',
@@ -210,7 +210,7 @@ def build(ed='pro', inline=False, letter=False):
   <p class="foot">Indicative only. The adopted code edition and local amendments govern. Confirm with the local building authority, and have heaters installed by a licensed electrician or gas fitter to the manufacturer’s instructions.</p>{folio()}</section>''')
     # 19 submittal + design service
     sub = ''.join(tick(t) for t in ['Cut sheet: model, wattage or Btu/h, voltage, finish, SKU', 'Manual pages: mounting heights and clearances', 'Listing and certification mark', 'Wiring diagram, amps and circuit schedule',
-                                    'Controls schedule: controller, channels, wall switch, app or BMS', 'Recess, pole or deflector details', 'Coverage drawing from the design service; warranty terms'])
+                                    'Controls schedule: controller, channels, app or BMS', 'Recess, pole or deflector details', 'Coverage drawing from the design service; warranty terms'])
     pages.append(f'''<section class="pg g brief">
   <figure class="bimg">{img('w-kion-sui-madrid-spain-tungsten-electric-5-split', alt='A restaurant terrace under a louvred pergola, half sketch and half finished photograph, Tungsten heaters on the beams')}</figure>
   <div class="qt"><div class="kick">Design Service And Submittals</div><h2>Design It With Us</h2>

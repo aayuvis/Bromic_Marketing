@@ -48,7 +48,7 @@ sources:
 
 Bistro Guillaume is a French bistro at the Crown entertainment complex on the Yarra. A Melbourne awning and outdoor-heating firm's Bromic product page lists Bistro Guillaume at Crown as a project using the Bromic range. The page gives no detail of the heaters or the space, and the venue may have changed since. [^s1]
 
-Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller with a wall switch and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why this story matters
 

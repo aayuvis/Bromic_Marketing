@@ -65,7 +65,7 @@ Im US-Beispiel summieren sich rund 15.700 Liter in Flaschen mit je ca. 17,8 Lite
 
 ## Die richtige Wahl für Ihre Terrasse
 
-- Auf einer überdachten Terrasse mit Wand oder Decke für die Montage: Platinum Smart-Heat Electric mit einem Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und einem Wandschalter.
+- Auf einer überdachten Terrasse mit Wand oder Decke für die Montage: Platinum Smart-Heat Electric mit einem Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und die Bromic Smart-Heat App.
 - Bei offener Aufstellung mit Strom in der Nähe: Eclipse Smart-Heat Freestanding Electric mit dem Eclipse Steuergerät.
 - Wo es keinen Strom gibt, die Aufstellung flexibel ist und Flüssiggas zulässig ist: Tungsten Smart-Heat Freestanding Gas. [[VERIFY: Affinity-Steuerungsoptionen für Tungsten Freestanding Gas — Produktteam]]
 

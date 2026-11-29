@@ -91,7 +91,7 @@ Een topklasse buitenverwarmer zorgt dat iedereen het comfortabel heeft over de h
 | Onafhankelijke keuring | Een erkend keurmerk; in Noord-Amerika ETL, cETL, UL of CSA | Intertek ETL/cETL op Tungsten en Platinum Electric[^s3][^s4] [[VERIFY: CE-markering en Europese keuring per model — Bromic Benelux distributor]] |
 | Garantie | Aantal jaren, en wat eronder valt | Tungsten: 2 jaar op de verwarmer, 7 jaar op de elementen; Platinum: 3 jaar[^s3][^s4] [[VERIFY: garantievoorwaarden in Nederland — Bromic Benelux distributor]] |
 | Passende montage | Wand, plafond, inbouw, paal of vrijstaand; minimale hoogtes | Platinum wordt vlak ingebouwd, met een kit voor geringe inbouwhoogte[^s4] |
-| Bediening | Zoneren, dimmen, schema's, spraak; wat apart wordt verkocht | Affinity On/Off-, Dimmer- of Eclipse-regelaar, of een wandschakelaar[^s5] |
+| Bediening | Zoneren, dimmen, schema's, spraak; wat apart wordt verkocht | Affinity On/Off-, Dimmer- of Eclipse-regelaar en de Bromic Smart-Heat app[^s5] |
 | Ontwerp | Verblinding, afwerking, profiel, of hij ook licht geeft | Eclipse heeft dimbare randverlichting[^s6] |
 
 ## Waarom verwarmd oppervlak meer zegt dan vermogen
@@ -116,7 +116,7 @@ Woningen aan de kust vragen om roestvast staal van maritieme kwaliteit, en Tungs
 
 ## Waarom de bediening in elke beoordeling hoort
 
-Een verwarmer die je op de avond kunt afstemmen, blijf je ook gebruiken. Affinity Dimmer-regelaars stellen het vermogen van Platinum en Tungsten Electric in stappen van 1% in, On/Off-regelaars laten gas- en elektrische verwarmers op vol vermogen werken, de Eclipse-regelaar stelt warmte en licht samen in, en een handmatige wandschakelaar dekt de basis.[^s5] Zones, schema's en Alexa of Google Home lopen via de Bromic-app, waarvoor compatibele Affinity-bediening nodig is, die apart wordt verkocht.[^s5][^s6] Bekijk het bedieningsassortiment op [bromic.nl](https://www.bromic.nl/).
+Een verwarmer die je op de avond kunt afstemmen, blijf je ook gebruiken. Affinity Dimmer-regelaars stellen het vermogen van Platinum en Tungsten Electric in stappen van 1% in, On/Off-regelaars laten gas- en elektrische verwarmers op vol vermogen werken, de Eclipse-regelaar stelt warmte en licht samen in dekt de basis.[^s5] Zones, schema's en Alexa of Google Home lopen via de Bromic-app, waarvoor compatibele Affinity-bediening nodig is, die apart wordt verkocht.[^s5][^s6] Bekijk het bedieningsassortiment op [bromic.nl](https://www.bromic.nl/).
 
 ## Erkend door wie beoordeelt
 

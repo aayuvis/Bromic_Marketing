@@ -94,7 +94,7 @@ Neuffer beschreibt, wie elektrische Heizstrahler Geräte mit Erdgas und Flüssig
 | Erdgas, Flüssiggas oder Strom? | Elektrisch ist einfacher zu installieren und zu warten als Flaschengeräte |
 | Stören die Heizstrahler die Optik? | Wählen Sie schlanke Geräte, die zugleich Licht spenden |
 
-Für eine Terrasse wie die oben gezeigte beheizt der [Eclipse](https://www.bromic.de/) Standheizstrahler ca. 11 m² und wird mit dem Eclipse Dimmer Controller und einer Fernbedienung geliefert[^s5]. Fest montierte Eclipse- und Platinum-Electric-Heizstrahler laufen über ein Affinity Smart-Heat Steuergerät (das Eclipse-Steuergerät oder On/Off bzw. Dimmer) mit Wandschalter. Zeitpläne in der App setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind. Um die Energieart abzuwägen, finden Sie Elektro- und Gas-Heizstrahler auf [bromic.de](https://www.bromic.de/).
+Für eine Terrasse wie die oben gezeigte beheizt der [Eclipse](https://www.bromic.de/) Standheizstrahler ca. 11 m² und wird mit dem Eclipse Dimmer Controller und einer Fernbedienung geliefert[^s5]. Fest montierte Eclipse- und Platinum-Electric-Heizstrahler laufen über ein Affinity Smart-Heat Steuergerät (das Eclipse-Steuergerät oder On/Off bzw. Dimmer). Zeitpläne in der App setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind. Um die Energieart abzuwägen, finden Sie Elektro- und Gas-Heizstrahler auf [bromic.de](https://www.bromic.de/).
 
 ## Häufige Fragen
 

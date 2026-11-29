@@ -129,7 +129,7 @@ Bei Control4, Crestron oder Lutron hängt die Kompatibilität vom System ab und 
 - [ ] Leerrohrführung und Dosen in der Untersicht vor dem Schließen
 - [ ] Einbauöffnung, Auswechslung und Hohlraumtiefe in den Plänen der Unterkonstruktion
 - [ ] Abstandsbereich im Deckenspiegel und in den Schnitten
-- [ ] Affinity Steuergerät, Wandschalter, App; Verantwortung für die Integration zugewiesen
+- [ ] Affinity Steuergerät, App; Verantwortung für die Integration zugewiesen
 - [ ] Prüfzeichen und Garantie
 
 *Hinweise auf Normen und Regeln dienen nur der Orientierung. Klären Sie die Anforderungen mit dem örtlichen Bauamt und einem Elektrofachbetrieb (DIN VDE 0100); bei Gasgeräten mit einem Gasinstallateur nach DVGW-TRGI bzw. TRF. In den USA gilt für Gas NFPA 54[^s1].*

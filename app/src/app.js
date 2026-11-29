@@ -330,9 +330,9 @@
   const PF = () => Object.fromEntries((H.pm || []).map((x) => [x.id, x.portfolio || []]));
   // Every heater is shown with its controls (hard rule 4); words as the articles have them.
   const ctrlFor = (p) => /Freestanding \(|Freestanding Gas/.test(p) && /Tungsten/.test(p) ? 'Controlled at the heater.'
-    : /Eclipse/.test(p) ? 'Affinity Smart-Heat® Eclipse controller, a wall switch and the Bromic Smart-Heat app.'
-    : /Gas/.test(p) ? 'Affinity Smart-Heat® On/Off controller or a manual wall switch, and the Bromic Smart-Heat app.'
-    : 'Affinity Smart-Heat® On/Off or Dimmer controller, a wall switch and the Bromic Smart-Heat app.';
+    : /Eclipse/.test(p) ? 'Affinity Smart-Heat® Eclipse controller and the Bromic Smart-Heat app.'
+    : /Gas/.test(p) ? 'Affinity Smart-Heat® On/Off controller, and the Bromic Smart-Heat app.'
+    : 'Affinity Smart-Heat® On/Off or Dimmer controller and the Bromic Smart-Heat app.';
   let roomSel = 'pergola';
   function roomPanel(id) {
     const s = SPACES.find((x) => x.id === id) || SPACES[0], pf = PF();

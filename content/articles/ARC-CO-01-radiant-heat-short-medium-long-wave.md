@@ -137,10 +137,10 @@ Recommended heights: Tungsten 2 and 3 kW 8–9 ft, 4 kW 8–10 ft and 6 kW 8–1
 
 | Heater | Coverage (approx.) | Mounting | Controls to specify |
 |---|---|---|---|
-| Platinum Smart-Heat Electric, 2300/3400/4500W | 65–143 ft² | Recessed, ceiling, wall | Affinity On/Off or Dimmer, wall switch, Smart-Heat app |
-| Tungsten Smart-Heat Electric Series II, Select (Classic from January 2027), 2/3/4/6 kW | 65 / 100 / 130 / 160 ft² | Select: recessed (dual fan-ventilated low-clearance kit), ceiling, wall, single post; Classic: ceiling, wall, standard recess kit | Affinity On/Off or Dimmer, wall switch, Smart-Heat app |
-| Tungsten Smart-Heat Electric Series II, Coastal, 4/6 kW | 130 / 160 ft² | Recessed (marine-grade low-clearance kit), ceiling, wall, single post | Affinity On/Off or Dimmer, wall switch, Smart-Heat app |
-| Eclipse Smart-Heat Electric | 121 ft² | Single, double or curved pole | Eclipse controller, wall switch, Smart-Heat app |
+| Platinum Smart-Heat Electric, 2300/3400/4500W | 65–143 ft² | Recessed, ceiling, wall | Affinity On/Off or Dimmer, Smart-Heat app |
+| Tungsten Smart-Heat Electric Series II, Select (Classic from January 2027), 2/3/4/6 kW | 65 / 100 / 130 / 160 ft² | Select: recessed (dual fan-ventilated low-clearance kit), ceiling, wall, single post; Classic: ceiling, wall, standard recess kit | Affinity On/Off or Dimmer, Smart-Heat app |
+| Tungsten Smart-Heat Electric Series II, Coastal, 4/6 kW | 130 / 160 ft² | Recessed (marine-grade low-clearance kit), ceiling, wall, single post | Affinity On/Off or Dimmer, Smart-Heat app |
+| Eclipse Smart-Heat Electric | 121 ft² | Single, double or curved pole | Eclipse controller, Smart-Heat app |
 | Tungsten Smart-Heat Freestanding Gas | 215 ft² | Freestanding | [[VERIFY: control options for Tungsten Freestanding Gas — Product team]] |
 
 Source: Lookbook 2026[^s3]; Tungsten Series II coverage and ranges: launch material and owner decision, 28 Nov 2026[^s7]. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately.

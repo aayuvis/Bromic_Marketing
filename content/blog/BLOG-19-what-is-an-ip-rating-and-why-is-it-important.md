@@ -44,7 +44,7 @@ sources:
     title: "Tungsten Smart-Heat Electric (product page)"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "Tungsten Electric IPX4; warranty 2 years heater, 7 years elements; controls Affinity On/Off or Dimmer, manual wall switch"
+    supports: "Tungsten Electric IPX4; warranty 2 years heater, 7 years elements; controls Affinity On/Off or Dimmer"
     verified: false
   - id: s4
     publisher: Bromic Heating
@@ -143,7 +143,7 @@ An electric heater has live parts behind its face, and the second digit tells yo
 
 ## Your Controls Carry A Rating Too
 
-Every heater runs from its controller – an Affinity Smart-Heat On/Off or Dimmer controller, the Eclipse controller for Eclipse, or a manual wall switch.[^s7] Wi-Fi and Smart-Heat app features need compatible Affinity Smart-Heat Controls, sold separately.[^s8] Plan where the controller goes as carefully as the heater itself. The On/Off controller is rated IP54,[^s7] so mount it where the manual allows and well away from anywhere it could be soaked.
+Every heater runs from its controller – an Affinity Smart-Heat On/Off or Dimmer controller, the Eclipse controller for Eclipse.[^s7] Wi-Fi and Smart-Heat app features need compatible Affinity Smart-Heat Controls, sold separately.[^s8] Plan where the controller goes as carefully as the heater itself. The On/Off controller is rated IP54,[^s7] so mount it where the manual allows and well away from anywhere it could be soaked.
 
 A rating is the place to begin, and the installation manual for each model sets out the rest. Follow it, and confirm the installation with your local building authority and a licensed electrician.
 

@@ -174,7 +174,7 @@ Sitzfläche ÷ (Heizfläche des Heizstrahlers × 0,85), aufgerundet, für eine P
 | 4,3 × 6,1 m | 26 m² | 3 | 3 | 3 | 3 |
 | 6,1 × 6,1 m | 37,2 m² | 4 | 3 | 4 | 4 |
 
-Beispiel: Eine Pergola von 4,3 × 6,1 m hat 26 m². 26 ÷ (14,9 × 0,85) = 2,05, also drei Tungsten 6 kW an einem Affinity Smart-Heat Dimmer mit 5 Kanälen und einem Wandschalter.[^s8][^s9]
+Beispiel: Eine Pergola von 4,3 × 6,1 m hat 26 m². 26 ÷ (14,9 × 0,85) = 2,05, also drei Tungsten 6 kW an einem Affinity Smart-Heat Dimmer mit 5 Kanälen und die Bromic Smart-Heat App.[^s8][^s9]
 
 ![Lange Tafel in einem Gartenpavillon mit Zedernholzdach, schwarze Heizstrahler an Halterungen entlang beider Traufen](img:w-p1020710-hdr-2-denoiseai-clear)
 
@@ -193,7 +193,7 @@ Tungsten Coastal gibt es in Schwarz oder Weiß, Classic in Schwarz.[^s1] Am Meer
 
 ## Steuerung und Vorverkabelung
 
-- **Steuerung in jedem Angebot.** Affinity Smart-Heat On/Off oder Dimmer mit 1, 2 oder 5 Kanälen, bis zu 6 kW je Kanal, also ein Tungsten 6 kW je Kanal; das Affinity Eclipse-Steuergerät für Eclipse; ein Wandschalter.[^s9][^s6]
+- **Steuerung in jedem Angebot.** Affinity Smart-Heat On/Off oder Dimmer mit 1, 2 oder 5 Kanälen, bis zu 6 kW je Kanal, also ein Tungsten 6 kW je Kanal; das Affinity Eclipse-Steuergerät für Eclipse.[^s9][^s6]
 - **Die App gehört zum Dach.** Zonen für Tisch, Lounge und Bar, Zeitpläne und Timer sowie Ausschalten aus der Ferne in der Bromic App. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind.[^s10]
 - **Spannung.** In Deutschland beträgt die Netzspannung 230 V, 50 Hz. Select ist für die US-Spannungen 208, 240 oder 277 V ausgelegt (2 kW nur 240 V), Coastal für 208 oder 240 V.[^s1] Prüfen Sie die Modellspannung mit Ihrem Bromic Partner.
 - **Leitungen.** Ein eigener Stromkreis zu jeder Heizstrahlerposition, im hohlen Pfosten und Träger geführt, mit Leitungen für Feuchträume, wo der Pfosten zugleich Fallrohr ist, verlegt von einem Elektrofachbetrieb nach DIN VDE 0100.[^s3]
@@ -208,13 +208,13 @@ Die Sicht der Hausbesitzer auf eine beheizte Pergola finden Sie unter [Wärme f�
 - [ ] Freigegebene Befestigungen und Rahmengarantie des Pergolaherstellers geklärt
 - [ ] Ausführung des Heizstrahlers auf den Rahmen abgestimmt; Coastal oder Marine am Meer oder am Pool
 - [ ] Ein eigener Stromkreis durch Pfosten und Träger zu jeder Position vorverkabelt
-- [ ] Affinity-Steuergerät und Wandschalter platziert; App bei der Übergabe eingerichtet
+- [ ] Affinity-Steuergerät platziert; App bei der Übergabe eingerichtet
 
 ## FAQ
 
 ### Kann ein Heizstrahler an einer Lamellenpergola montiert werden?
 
-Ja, an der tragenden Konstruktion: am Randträger, an einem Querträger oder an einem Nebenträger, nie an einer drehbaren Lamelle.[^s3] Üblich ist Tungsten Select am Einzelpfosten, auf die Sitzplätze geneigt, mit Affinity-Steuergerät und Wandschalter.
+Ja, an der tragenden Konstruktion: am Randträger, an einem Querträger oder an einem Nebenträger, nie an einer drehbaren Lamelle.[^s3] Üblich ist Tungsten Select am Einzelpfosten, auf die Sitzplätze geneigt, mit Affinity-Steuergerät und die Bromic Smart-Heat App.
 
 ### Wie hoch sollte ein Heizstrahler an einer Pergola hängen?
 

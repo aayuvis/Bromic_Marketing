@@ -92,7 +92,7 @@ Het doel van Bromic, zei onze gast, is dat verwarmers elegant opgaan in de ruimt
 | [Platinum](https://www.bromic.com/platinum-collection/) | Elektrische en gasmodellen, plus een elektrische versie voor maritieme omstandigheden | Vlak verzonken in een afgewerkt plafond, of aan de kust |
 | [Tungsten](https://www.bromic.com/tungsten-collection/) | Elektrische en gasverwarmers met een hoger vermogen en flexibele montage | Grotere terrassen en veranda's, hoge en schuine plafonds |
 
-Elke elektrische verwarmer hoort bij Affinity Smart-Heat-bediening: een On/Off- of Dimmer-regelaar voor Platinum en Tungsten, de Eclipse-regelaar voor Eclipse, samen met een wandschakelaar. Schema's en zones via de Smart-Heat app vereisen compatibele Affinity-bediening, die apart wordt verkocht. Bouwers prijzen de bediening daarom samen met de verwarmers en nemen haar mee in de voorbekabeling.
+Elke elektrische verwarmer hoort bij Affinity Smart-Heat-bediening: een On/Off- of Dimmer-regelaar voor Platinum en Tungsten, de Eclipse-regelaar voor Eclipse, samen. Schema's en zones via de Smart-Heat app vereisen compatibele Affinity-bediening, die apart wordt verkocht. Bouwers prijzen de bediening daarom samen met de verwarmers en nemen haar mee in de voorbekabeling.
 
 ## Afgestemd en geplaatst voor gelijkmatig comfort
 

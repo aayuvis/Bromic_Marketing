@@ -49,7 +49,7 @@ sources:
     title: "Platinum Smart-Heat Electric product page (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-electric/
-    supports: "2300/3400/4500 W covering about 65/108/143 ft²; 8 in stainless pole included; wall, pole or recessed; black or white; controls sold separately: Affinity On/Off or Dimmer, manual wall switch"
+    supports: "2300/3400/4500 W covering about 65/108/143 ft²; 8 in stainless pole included; wall, pole or recessed; black or white; controls sold separately: Affinity On/Off or Dimmer"
     verified: false
   - id: s5
     publisher: Bromic Heating
@@ -171,7 +171,7 @@ Seating area ÷ (heater coverage × 0.85), rounded up, for a pergola on cool eve
 | 14 × 20 ft | 280 ft² | 3 | 3 | 3 | 3 |
 | 20 × 20 ft | 400 ft² | 4 | 3 | 4 | 4 |
 
-Example: a 14 × 20 ft pergola is 280 ft². 280 ÷ (160 × 0.85) = 2.06, so three Tungsten 6 kW heaters, on one Affinity Smart-Heat 5-channel Dimmer with a manual wall switch.[^s8][^s9]
+Example: a 14 × 20 ft pergola is 280 ft². 280 ÷ (160 × 0.85) = 2.06, so three Tungsten 6 kW heaters, on one Affinity Smart-Heat 5-channel Dimmer and the Bromic Smart-Heat app.[^s8][^s9]
 
 ![Long dining table in a cedar-roofed garden pavilion with black heaters on brackets along both eaves](img:w-p1020710-hdr-2-denoiseai-clear)
 
@@ -190,7 +190,7 @@ Tungsten Coastal comes in black or white, and Classic in black.[^s1] By the sea 
 
 ## Controls And The Pre-Wire
 
-- **Controls on every quote.** Affinity Smart-Heat On/Off or Dimmer in 1, 2 or 5 channels, up to 6 kW a channel at 208–277 V, so one 6 kW Tungsten a channel; the Affinity Eclipse controller for Eclipse; a manual wall switch.[^s9][^s6]
+- **Controls on every quote.** Affinity Smart-Heat On/Off or Dimmer in 1, 2 or 5 channels, up to 6 kW a channel at 208–277 V, so one 6 kW Tungsten a channel; the Affinity Eclipse controller for Eclipse.[^s9][^s6]
 - **The app joins the roof.** Zones for the table, lounge and bar, schedules and timers, and remote off from the Bromic app. Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately.[^s10]
 - **Voltage.** Select runs on 208, 240 or 277 V (2 kW on 240 V only); Coastal on 208 or 240 V.[^s1]
 - **Wiring.** A dedicated circuit to every heater position, run inside the hollow post and beam, with wet-location wiring where the post is also the downspout, by a licensed electrician to NFPA 70 and the local code.[^s3]
@@ -205,13 +205,13 @@ For the homeowner's view of heating a pergola, see [bringing warmth to your outd
 - [ ] The pergola maker's approved fixings and frame warranty confirmed
 - [ ] Heater finish matched to the frame; Coastal or Marine by the sea or a pool
 - [ ] A dedicated circuit pre-wired through the post and beam to every position
-- [ ] Affinity controller and wall switch located; app set up at handover
+- [ ] Affinity controller located; app set up at handover
 
 ## FAQ
 
 ### Can a heater be mounted on a louvered pergola?
 
-Yes, on the main structure: the perimeter beam, a fan beam or a sub-beam, never a rotating louvre.[^s3] Tungsten Select on its single post is the usual choice, angled at the seats, with an Affinity controller and wall switch.
+Yes, on the main structure: the perimeter beam, a fan beam or a sub-beam, never a rotating louvre.[^s3] Tungsten Select on its single post is the usual choice, angled at the seats, with an Affinity controller and the Bromic Smart-Heat app.
 
 ### How high should a heater be on a pergola?
 

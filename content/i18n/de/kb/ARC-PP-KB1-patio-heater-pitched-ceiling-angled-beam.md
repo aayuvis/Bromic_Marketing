@@ -82,6 +82,6 @@ Quelle: Launch-Präsentation Series II.[^s1]
 - [ ] Neigung der Decke oder des Balkens und die passende Bohrung des Adapters
 - [ ] Massive Hinterlegung zwischen den Sparren an jeder Position
 - [ ] Montagehöhe bis zum Boden und Neigung zu den Sitzplätzen
-- [ ] Ein eigener Stromkreis, ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und ein Wandschalter. WLAN- und App-Funktionen setzen kompatible Affinity Controls voraus, die separat erhältlich sind.[^s3]
+- [ ] Ein eigener Stromkreis, ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät. WLAN- und App-Funktionen setzen kompatible Affinity Controls voraus, die separat erhältlich sind.[^s3]
 
 *Klären Sie die Befestigung anhand der Montageanleitung, mit dem zuständigen Bauamt und einem Elektrofachbetrieb. Elektroinstallation nach DIN VDE 0100.*

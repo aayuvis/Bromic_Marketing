@@ -83,12 +83,12 @@ Veiligheidskeuring is een aparte kwestie. De elektrische verwarmers van Bromic h
 
 | Verwarmer | Waterbescherming | Opmerkingen | Bediening |
 |---|---|---|---|
-| Tungsten Smart-Heat Electric | IPX4[^s3] | Intertek ETL/cETL | Affinity On/Off- of Dimmer-regelaar, handmatige wandschakelaar |
-| Platinum Smart-Heat Electric Marine | IPX5[^s3] | Maritiem roestvast staal 316; goedgekeurd door Lloyd's Register voor maritiem gebruik | Affinity On/Off- of Dimmer-regelaar, handmatige wandschakelaar |
-| Platinum Smart-Heat Electric (Classic) | [[VERIFY: IP-waarde — productteam]] | Chassis van roestvast staal 304 | Affinity On/Off- of Dimmer-regelaar, handmatige wandschakelaar |
-| Cobalt Electric | IPX4[^s3] | | Affinity On/Off- of Dimmer-regelaar, handmatige wandschakelaar |
-| Eclipse Smart-Heat Electric en Freestanding | [[VERIFY: IP-waarde — productteam]] | | Affinity Eclipse-regelaar of Eclipse Dimmer, handmatige wandschakelaar |
-| Platinum Smart-Heat Gas | Niet als getal gepubliceerd[^s3] | Deflector aanbevolen op blootgestelde plekken | Affinity On/Off-regelaar, handmatige wandschakelaar |
+| Tungsten Smart-Heat Electric | IPX4[^s3] | Intertek ETL/cETL | Affinity On/Off- of Dimmer-regelaar |
+| Platinum Smart-Heat Electric Marine | IPX5[^s3] | Maritiem roestvast staal 316; goedgekeurd door Lloyd's Register voor maritiem gebruik | Affinity On/Off- of Dimmer-regelaar |
+| Platinum Smart-Heat Electric (Classic) | [[VERIFY: IP-waarde — productteam]] | Chassis van roestvast staal 304 | Affinity On/Off- of Dimmer-regelaar |
+| Cobalt Electric | IPX4[^s3] | | Affinity On/Off- of Dimmer-regelaar |
+| Eclipse Smart-Heat Electric en Freestanding | [[VERIFY: IP-waarde — productteam]] | | Affinity Eclipse-regelaar of Eclipse Dimmer |
+| Platinum Smart-Heat Gas | Niet als getal gepubliceerd[^s3] | Deflector aanbevolen op blootgestelde plekken | Affinity On/Off-regelaar |
 | Affinity On/Off-regelaar | IP54[^s3] | | |
 
 Het oorspronkelijke artikel gaf elke Bromic-verwarmer "tot IPX5". Volgens de huidige gepubliceerde cijfers geldt dat alleen voor het Marine-model, daarom staat hier de waarde per model. Voor wifi- en app-functies zijn compatibele Affinity Smart-Heat Controls nodig, die apart worden verkocht[^s4]. [[VERIFY: waarden van de productpagina's op bromic.com; controleren tegen de specificatiebladen van 2026 — productteam]]

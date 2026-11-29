@@ -53,7 +53,7 @@ translation_status: machine-draft
 native_reviewer: "[[VERIFY: native reviewer — Bromic Benelux distributor]]"
 ---
 
-Hangende verwarmers (aan plafond, wand of overkapping) telt u op basis van het oppervlak, en elke vrijstaande verwarmer verwarmt hooguit vier zitplaatsen. Met ongeveer 1,9 m² per zitplaats nemen 40 zitplaatsen zo'n 74 m² in beslag.[^s3] Deel dat door het verwarmd oppervlak van elke hangende verwarmer, gecorrigeerd voor overkapping en klimaat, en rond naar boven af: op een gedeeltelijk overdekt terras op koele avonden zijn dat zeven Platinum 4500 W (met Affinity On/Off- of Dimmer-bediening en een wandschakelaar) of acht Eclipse (met de Eclipse-regelaar). Vrijstaande verwarmers: minstens tien.
+Hangende verwarmers (aan plafond, wand of overkapping) telt u op basis van het oppervlak, en elke vrijstaande verwarmer verwarmt hooguit vier zitplaatsen. Met ongeveer 1,9 m² per zitplaats nemen 40 zitplaatsen zo'n 74 m² in beslag.[^s3] Deel dat door het verwarmd oppervlak van elke hangende verwarmer, gecorrigeerd voor overkapping en klimaat, en rond naar boven af: op een gedeeltelijk overdekt terras op koele avonden zijn dat zeven Platinum 4500 W (met Affinity On/Off- of Dimmer-bediening en de Bromic Smart-Heat app) of acht Eclipse (met de Eclipse-regelaar). Vrijstaande verwarmers: minstens tien.
 
 ## Verwarmers tellen voor uw zitplaatsen
 
@@ -75,9 +75,9 @@ De factoren zijn planningsaannames en geen gepubliceerde waarden. [[VERIFY: fact
 
 | Verwarmer | Verwarmd oppervlak | Berekening | Aantal | Benodigde bediening |
 |---|---|---|---|---|
-| Platinum Smart-Heat Electric 4500 W | ca. 13,3 m² | 74 ÷ (13,3 × 0,85) = 6,5 | 7 | Affinity On/Off- of Dimmer-regelaar, wandschakelaar |
-| Eclipse Smart-Heat Electric | ca. 11,2 m² | 74 ÷ (11,2 × 0,85) = 74 ÷ 9,52 = 7,8 | 8 | Eclipse-regelaar, wandschakelaar |
-| Tungsten Smart-Heat Electric 6 kW | ca. 14,9 m²[^s4] | 74 ÷ (14,9 × 0,85) = 74 ÷ 12,67 = 5,8 | 6 | Affinity On/Off- of Dimmer-regelaar (één kanaal per stuk), wandschakelaar |
+| Platinum Smart-Heat Electric 4500 W | ca. 13,3 m² | 74 ÷ (13,3 × 0,85) = 6,5 | 7 | Affinity On/Off- of Dimmer-regelaar |
+| Eclipse Smart-Heat Electric | ca. 11,2 m² | 74 ÷ (11,2 × 0,85) = 74 ÷ 9,52 = 7,8 | 8 | Eclipse-regelaar |
+| Tungsten Smart-Heat Electric 6 kW | ca. 14,9 m²[^s4] | 74 ÷ (14,9 × 0,85) = 74 ÷ 12,67 = 5,8 | 6 | Affinity On/Off- of Dimmer-regelaar (één kanaal per stuk) |
 | Tungsten Smart-Heat Freestanding Gas | ca. 20 m² | 74 ÷ (20 × 0,85) = 4,4, maar 40 zitplaatsen ÷ 4 = 10 | 10 | [[VERIFY: bedieningsopties — productteam]] |
 
 Een open terras of koudere avonden verlagen de factor en verhogen het aantal hangende verwarmers; een dicht dak verhoogt de factor en verlaagt het aantal. Het aantal vrijstaande verwarmers blijft bij 40 zitplaatsen hoe dan ook tien. Tungsten Classic en Select verwarmen hetzelfde oppervlak, dus de zes gelden voor beide; de uitstraling kiest u daarna.[^s4] Kleinere Platinum-modellen verwarmen een kleiner oppervlak (3400 W ca. 10 m², 2300 W ca. 6 m²) en u hebt er dus meer nodig.[^s1] [[VERIFY: verwarmd oppervlak per Platinum-vermogen en montagehoogte — productteam]] Voor wifi- en app-functies – zones, schema's, timers – zijn compatibele Affinity Smart-Heat Controls nodig, die apart worden verkocht.[^s1]

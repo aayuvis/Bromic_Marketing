@@ -93,7 +93,7 @@ Eine Zahl zeigt Architekten, wo die Heizung steht. Von den Loungebereichen haben
 
 Die Heizung gehört neben die Beleuchtung in die Pläne. In einem von Habers Häusern hängt ein Tungsten Smart-Heat Electric Heizstrahler auf der Terrasse[^s1]. Das aktuelle Tungsten-Electric-Sortiment reicht von 2.000 bis 6.000 W und beheizt je nach Modell und Installation ca. 6–15 m²[^s4].
 
-Schreiben Sie die Steuerung zusammen mit dem Heizstrahler aus: ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät, einen Wandschalter und die Bromic Smart-Heat App für Zonen und Zeitpläne. WLAN- und App-Funktionen erfordern kompatible Affinity Smart-Heat Controls, die separat erhältlich sind[^s5]. Legen Sie Stromkreis und Schalterposition in der Entwurfsphase fest, damit jedes Kabel sauber verdeckt bleibt. Den Anschluss führt ein Elektrofachbetrieb nach DIN VDE 0100 aus.
+Schreiben Sie die Steuerung zusammen mit dem Heizstrahler aus: ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und die Bromic Smart-Heat App für Zonen und Zeitpläne. WLAN- und App-Funktionen erfordern kompatible Affinity Smart-Heat Controls, die separat erhältlich sind[^s5]. Legen Sie Stromkreis und Schalterposition in der Entwurfsphase fest, damit jedes Kabel sauber verdeckt bleibt. Den Anschluss führt ein Elektrofachbetrieb nach DIN VDE 0100 aus.
 
 Für Anordnungen und Heizflächenpläne arbeitet unser Planungsservice mit Ihren Grundrissen oder Fotos, und das gesamte Sortiment entdecken Sie auf [bromic.de](https://www.bromic.de/).
 

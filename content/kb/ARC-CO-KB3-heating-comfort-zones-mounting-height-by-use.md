@@ -109,6 +109,6 @@ The same applies across the floor: a chair 12 ft from a wall heater feels less w
 
 [[DIAGRAM: section of a wall-mounted heater with a table against the wall (dead zone), the table moved out (single-heater zone) and heaters on both sides (optimal zone)]]
 
-Dimming refines what height alone cannot. Pair every Platinum or Tungsten Smart-Heat® Electric heater with an Affinity Smart-Heat® On/Off or Dimmer controller and a wall switch, and Eclipse with its Eclipse controller and its 33/66/100% steps. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s4].
+Dimming refines what height alone cannot. Pair every Platinum or Tungsten Smart-Heat® Electric heater with an Affinity Smart-Heat® On/Off or Dimmer controller, and Eclipse with its Eclipse controller and its 33/66/100% steps. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s4].
 
 *Mounting heights and clearances are set by the installation manual and local code. Confirm with your local building authority and a licensed electrician or gas fitter.*

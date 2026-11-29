@@ -78,6 +78,6 @@ Show each heater's clearances on the set so every trade can see the space the wa
 - [ ] Mounting height dimensioned to finished floor
 - [ ] Recessed heaters: the cavity (7.5 in Tungsten, 7.1 in Platinum) and the kit's fan ventilation, from the kit manual[^s4]; see [recessing into a soffit](item:ARC-IN-KB1)
 
-Specify each heater with its controls: an Affinity Smart-Heat On/Off or Dimmer controller, a wall switch and the Bromic Smart-Heat app. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s2].
+Specify each heater with its controls: an Affinity Smart-Heat On/Off or Dimmer controller and the Bromic Smart-Heat app. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s2].
 
 *Codes cover where heaters may be installed and their clearance from combustibles[^s1]. Confirm with the installation manual, the authority having jurisdiction, and a licensed electrician or gas fitter.*

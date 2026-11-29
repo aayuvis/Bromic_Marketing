@@ -139,7 +139,7 @@ Bron: Lookbook 2026[^s4]; Tungsten Series II: lanceringsmateriaal en besluiten v
 - **Installatie.** Volgens de installatiehandleiding van de fabrikant. De richtlijnen van Bromic noemen minimale montagehoogtes van minstens 1,83 m boven de vloer voor wandmontage en minstens 2,44 m voor plafondmontage, afhankelijk van het vermogen[^s5]. Neem de vrije afstanden tot brandbare materialen over uit de handleiding zelf, niet uit een schatting in het bestek.
 - **Elektrische aansluitingen.** Door de elektrotechnisch installateur, op groepen die zijn gedimensioneerd op de belasting van de verwarmer, volgens NEN 1010. Ter vergelijking: de Amerikaanse NEC-regels voor vaste elektrische ruimteverwarming dimensioneren de groepsleidingen op minimaal 125% van de belasting[^s7]. Laat de geldende eisen bevestigen door de installatieadviseur; stroom bij 230 V = vermogen ÷ 230. [[VERIFY: huidige Nederlandse normen voor de installatie van buitenverwarmers — Bromic Benelux distributor]]
 - **Bediening.** Monteer regelaars op een plek die zo beschermd is als de handleiding vraagt, programmeer zones en tijdschema's, en zorg voor automatische uitschakeling waar energievoorschriften dat eisen. De energiecode voor utiliteitsbouw van de Amerikaanse staat Washington eist bijvoorbeeld dat warmte buiten stralingswarmte is, geregeld door een aanwezigheidssensor of tijdschakelaar[^s6].
-- **Kwaliteitscontrole en overdracht.** Test elke zone en neem daarna met de eigenaar de app, de wandschakelaar en de tijdschema's door.
+- **Kwaliteitscontrole en overdracht.** Test elke zone en neem daarna met de eigenaar de app en de tijdschema's door.
 
 ## Uw ontwerpintentie door de aanbesteding heen houden
 
@@ -150,7 +150,7 @@ Schrijf prestaties in de bepalingen waaraan een alternatief het minst snel voldo
 - [ ] Sectie 23 83 33 (elektrisch) of 23 83 26 (gas), of de overeenkomstige bestekshoofdstukken, met verwijzing naar het elektrotechnische deel
 - [ ] Referentiemodel, vermogen, spanning, afwerking, uitvoering
 - [ ] Montagetoebehoren (inbouwset, stang) als eigen post
-- [ ] Affinity-bediening en wandschakelaar voorgeschreven; verantwoordelijkheid voor app en integratie toegewezen
+- [ ] Affinity-bediening voorgeschreven; verantwoordelijkheid voor app en integratie toegewezen
 - [ ] Indeling met verwarmd oppervlak bijgevoegd; montagehoogtes in doorsnede aangegeven
 - [ ] Vrije afstanden verwijzen naar de installatiehandleiding
 - [ ] Bediening volgens energievoorschriften (tijdschakelaar of aanwezigheidsdetectie) waar vereist
@@ -166,7 +166,7 @@ Wij bevelen 23 83 33 Electric Radiant Heaters aan voor vaste elektrische toestel
 Nee. Unit heaters zijn convectietoestellen met een ventilator, en buiten stijgt de warme lucht die ze maken op en waait weg, terwijl het product dat u voorschrijft een stralingsverwarmer is.
 
 ### Hoort de bediening in de sectie van de verwarmer?
-Ja. Schrijf de Affinity-regelaar, de wandschakelaar en de app voor samen met de verwarmer, en stem de bekabeling af in het elektrotechnische deel. Bediening die aan "derden" wordt overgelaten, is het meest voorkomende gat bij de oplevering.
+Ja. Schrijf de Affinity-regelaar en de app voor samen met de verwarmer, en stem de bekabeling af in het elektrotechnische deel. Bediening die aan "derden" wordt overgelaten, is het meest voorkomende gat bij de oplevering.
 
 ### Kunnen buitenverwarmers koppelen met Crestron, Control4 of Lutron?
 Ja, via Affinity Smart-Heat-bediening. De compatibiliteit verschilt en kan extra integratiehardware of configuratie vragen[^s4]; wijs de integratie daarom toe aan een met naam genoemde partij.

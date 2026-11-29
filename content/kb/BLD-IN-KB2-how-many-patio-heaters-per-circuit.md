@@ -90,7 +90,7 @@ There may be. Practitioners read NEC 424.4(A) as limiting a branch circuit that 
 
 ## Why one heater per circuit usually serves you best
 
-- Each heater, or each zone, gets its own Affinity Smart-Heat On/Off or Dimmer controller and wall switch, so every part of the space can be warmed on its own.
+- Each heater, or each zone, gets its own Affinity Smart-Heat On/Off or Dimmer controller and the Bromic Smart-Heat app, so every part of the space can be warmed on its own.
 - A trip affects one heater, and the rest of the patio stays warm while the fault is found.
 - Each Affinity On/Off or Dimmer channel carries up to 6 kW at 208–277 V, in 1-, 2- and 5-channel controllers[^s4], so a 6 kW Tungsten takes one channel and separate circuits keep each channel simple to respect.
 - A buyer stepping from one tier to the next can add a heater without re-wiring a shared run.

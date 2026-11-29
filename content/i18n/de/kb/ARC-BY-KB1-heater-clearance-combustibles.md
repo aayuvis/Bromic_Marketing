@@ -80,6 +80,6 @@ Zeigen Sie die Abstände jedes Heizstrahlers in den Plänen, damit jedes Gewerk 
 - [ ] Die Montagehöhe, bemaßt ab Oberkante Fertigfußboden
 - [ ] Eingebaute Heizstrahler: der Hohlraum (190 mm Tungsten, 180 mm Platinum) und die Lüfterbelüftung des Einbausatzes, laut Anleitung des Einbausatzes[^s4]; siehe [Einbau in die Dachuntersicht](item:ARC-IN-KB1)
 
-Planen Sie jeden Heizstrahler mit seiner Steuerung: einem Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät, einem Wandschalter und der Bromic Smart-Heat App. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind[^s2].
+Planen Sie jeden Heizstrahler mit seiner Steuerung: einem Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und der Bromic Smart-Heat App. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind[^s2].
 
 *Vorschriften regeln, wo Heizstrahler installiert werden dürfen und welchen Abstand sie zu brennbaren Materialien einhalten müssen[^s1]. Klären Sie die Details mit der Installationsanleitung, Ihrer zuständigen Baubehörde (Bauamt) und einem eingetragenen Elektrofachbetrieb bzw. Gasinstallateur ab; elektrisch gilt DIN VDE 0100, für Gas die DVGW-TRGI und die TRF. [[VERIFY: current VDE and DVGW rules for outdoor heaters — Partner Deutschland]]*

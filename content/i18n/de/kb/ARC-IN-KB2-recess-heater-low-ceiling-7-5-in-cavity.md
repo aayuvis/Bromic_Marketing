@@ -94,7 +94,7 @@ Ein Heizstrahler lässt sich mit bis zu 6 kW in einen Deckenhohlraum von nur 190
 - [ ] Vorderseite des Heizstrahlers mindestens 2,39 m über dem fertigen Boden[^s1][^s4]; Platinum mindestens 500 mm von einer Wand[^s4]
 - [ ] Deckenbekleidung zwischen 10 und 30 mm dick[^s5]
 - [ ] Eine Dauerversorgung für die Lüfter des Einbausatzes, getrennt vom geschalteten Heizstrahlerkreis[^s1][^s3]
-- [ ] Ein eigener Stromkreis für den Heizstrahler, ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und ein Wandschalter
+- [ ] Ein eigener Stromkreis für den Heizstrahler, ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät
 
 Planen Sie zu jedem eingelassenen Heizstrahler die Steuerung mit ein: Der Affinity Dimmer passt zu den Tungsten-Modellen mit zwei Heizelementen (4 und 6 kW), und die Bromic App ergänzt Zonen, Zeitpläne und Timer. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind.[^s6]
 

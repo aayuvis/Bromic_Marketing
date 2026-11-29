@@ -89,7 +89,7 @@ async function main() {
     const P = [
       ['Where The Room Already Is', 'Beside the pergolas, the kitchens and the lounge sets.'],
       ['Mounted As At Home', 'On a beam, a ceiling or a wall, at its listed height.'],
-      ['Controls Beside It', 'The controller and the wall switch, with one label for both.'],
+      ['Controls Beside It', 'The controller and the Bromic Smart-Heat app, with one label for both.'],
       ['A Seat Under It', 'Set the table so a customer sits in the heat.'],
     ];
     P.forEach(([h, d], i) => {
@@ -104,7 +104,7 @@ async function main() {
   // 6 · the neighbours
   {
     const s = L.content('Where Heat Sits On The Floor', 'Its Neighbours', 'Next To Pergolas, Kitchens And Furniture',
-      'Three neighbours, each with a reason. Pergolas: heat on the beam is the pergola sold for more evenings; show Tungsten Select on its single post with the cable inside. Outdoor kitchens: the room people already cover and wire; show a wall or ceiling heater over the counter. Furniture: the dining set and the lounge are where people sit, so hang Eclipse over the table or arch Eclipse Freestanding over the sofa. Every heater on show has its controls: Affinity On/Off or Dimmer for Tungsten and Platinum, the Eclipse controller for Eclipse, with a wall switch; Eclipse Freestanding comes with its Eclipse Dimmer Controller and remote. About 2 minutes.');
+      'Three neighbours, each with a reason. Pergolas: heat on the beam is the pergola sold for more evenings; show Tungsten Select on its single post with the cable inside. Outdoor kitchens: the room people already cover and wire; show a wall or ceiling heater over the counter. Furniture: the dining set and the lounge are where people sit, so hang Eclipse over the table or arch Eclipse Freestanding over the sofa. Every heater on show has its controls: Affinity On/Off or Dimmer for Tungsten and Platinum, the Eclipse controller for Eclipse and the Bromic Smart-Heat app; Eclipse Freestanding comes with its Eclipse Dimmer Controller and remote. About 2 minutes.');
     const C = [
       ['pergola', 'w-gazebo-bromic', 'Pergolas', 'Tungsten Select on the beam, on its single post, the cable inside.'],
       ['dining', 'w-bromic-platinum-electric-4500w', 'Outdoor Kitchens', 'A wall or ceiling heater over the counter.'],
@@ -124,16 +124,16 @@ async function main() {
   // 7 · controls beside every heater
   {
     const s = L.content('Where Heat Sits On The Floor', 'On Every Display', 'Controls Beside Every Heater',
-      'A heater on display without its controls teaches the customer that controls are extra. Put the matching controller and the wall switch beside each heater, with one shelf label covering both, so the price they see is the price they will pay. Tungsten and Platinum Electric: Affinity Dimmer, in 1% steps, or On/Off; 1, 2 or 5 channels, 6 kW a channel at 208 to 277 V. Eclipse Electric: the Affinity Eclipse Controller, or the Eclipse Dimmer Controller with remote. Mounted gas: Affinity On/Off. Wi-Fi and app features need compatible Affinity controls, sold separately. Source: data/retail/retail.json, Controls and Display And Merchandising. About 1 minute.');
+      'A heater on display without its controls teaches the customer that controls are extra. Put the matching controller beside each heater, with one shelf label covering both, so the price they see is the price they will pay. Tungsten and Platinum Electric: Affinity Dimmer, in 1% steps, or On/Off; 1, 2 or 5 channels, 6 kW a channel at 208 to 277 V. Eclipse Electric: the Affinity Eclipse Controller, or the Eclipse Dimmer Controller with remote. Mounted gas: Affinity On/Off. Wi-Fi and app features need compatible Affinity controls, sold separately. Source: data/retail/retail.json, Controls and Display And Merchandising. About 1 minute.');
     pic(s, DIM, M, 1.85, 4.6, 4.3, 'contain', 'controller');
     T(s, 'Affinity Smart-Heat Dimmer, 5 channels.', { x: M, y: 6.25, w: 4.6, h: 0.3, fontSize: 10, color: HEX.STEEL });
     const hd = { bold: true, color: HEX.WHITE, fill: { color: HEX.INK }, fontSize: 9, charSpacing: 1 };
     const rows = [
       [{ text: 'ON DISPLAY', options: hd }, { text: 'BESIDE IT, ON ONE LABEL', options: hd }],
-      ['Tungsten Series II, Platinum Electric', 'Affinity Dimmer or On/Off, and a wall switch'],
+      ['Tungsten Series II, Platinum Electric', 'Affinity Dimmer or On/Off and the Bromic Smart-Heat app'],
       ['Eclipse Electric pendant', 'Affinity Eclipse Controller, or Eclipse Dimmer Controller with remote'],
       ['Eclipse Freestanding', 'Eclipse Dimmer Controller and remote, included'],
-      ['Platinum Gas, Tungsten Gas (mounted)', 'Affinity On/Off, and a wall switch'],
+      ['Platinum Gas, Tungsten Gas (mounted)', 'Affinity On/Off and the Bromic Smart-Heat app'],
     ].map((r, i) => i ? [{ text: r[0], options: { bold: true, color: HEX.INK } }, { text: r[1] }] : r);
     s.addTable(rows, { x: 5.75, y: 1.9, w: 6.98, colW: [2.95, 4.03], rowH: [0.45, 0.72, 0.72, 0.72, 0.72], fontFace: 'Arial', fontSize: 13, color: HEX.BODY, valign: 'middle', margin: [0, 0.12, 0, 0.12],
       border: [{ type: 'none' }, { type: 'none' }, { type: 'solid', pt: 0.75, color: 'C9C9C6' }, { type: 'none' }] });
@@ -173,7 +173,7 @@ async function main() {
   // 10 · design style
   {
     const s = L.content('Show The Choice', 'The Design-Style Question', '“How Would You Describe The Style Of Your Space?”',
-      'Ask the style question before you walk them anywhere; the answer tells you which display to stand at. Modern, contemporary or minimal: show Platinum and Eclipse first, by default. Platinum is tinted glass-ceramic, 2.1 in deep, and can sit flush; Eclipse is heat and a dimmable light over the table. Transitional or farmhouse: Tungsten Select in black, white or graphite. Timber or traditional: Tungsten on the beam in black or graphite, or recessed. By the water: Tungsten Coastal or Platinum Electric Marine. Every one with its Affinity controls and a wall switch. Sources: How To Sell deck (b1) and Portfolio By Application, page 11. About 2 minutes.');
+      'Ask the style question before you walk them anywhere; the answer tells you which display to stand at. Modern, contemporary or minimal: show Platinum and Eclipse first, by default. Platinum is tinted glass-ceramic, 2.1 in deep, and can sit flush; Eclipse is heat and a dimmable light over the table. Transitional or farmhouse: Tungsten Select in black, white or graphite. Timber or traditional: Tungsten on the beam in black or graphite, or recessed. By the water: Tungsten Coastal or Platinum Electric Marine. Every one with its Affinity controls and the Bromic Smart-Heat app. Sources: How To Sell deck (b1) and Portfolio By Application, page 11. About 2 minutes.');
     // the modern default, big, on white: Platinum and Eclipse cut-outs on the left
     T(s, 'MODERN · THE DEFAULT', { x: M, y: 1.95, w: 6, h: 0.3, fontSize: 10, bold: true, color: HEX.FLAME, charSpacing: 4 });
     H1(s, 'Platinum And Eclipse, First', { x: M, y: 2.25, w: 6, h: 0.6, fontSize: 28 });
@@ -191,7 +191,7 @@ async function main() {
       H1(s, b, { x: 7.3, y: y + 0.45, w: 5.4, h: 0.55, fontSize: 19 });
     });
     rule(s, 7.3, 2.75 + 3 * 1.12, W - M - 7.3);
-    T(s, 'Every one with its Affinity controls and a wall switch.', { x: 7.3, y: 6.25, w: 5.4, h: 0.4, fontSize: 13, color: HEX.STEEL });
+    T(s, 'Every one with its Affinity controls and the Bromic Smart-Heat app.', { x: 7.3, y: 6.25, w: 5.4, h: 0.4, fontSize: 13, color: HEX.STEEL });
   }
 
   // 11 · price-point display
@@ -221,9 +221,9 @@ async function main() {
   // 12 · exercise 1
   L.exercise({ section: 'Show The Choice', n: 1, minutes: 7, title: 'Plan A Heat Room Set',
     task: 'Sketch a heat room set for your own store, beside a pergola, outdoor kitchen or furniture set you already show.',
-    steps: ['Choose the neighbour: a pergola, an outdoor kitchen or a dining or lounge set.', 'Choose the heater for its style, and its finish for the frame colour.', 'Mark where it mounts, at its listed height, and where the controls and wall switch sit.', 'Mark the seat under it, the demo spot and where the flyer and brochure live.'],
+    steps: ['Choose the neighbour: a pergola, an outdoor kitchen or a dining or lounge set.', 'Choose the heater for its style, and its finish for the frame colour.', 'Mark where it mounts, at its listed height, and where the controls and the Bromic Smart-Heat app sit.', 'Mark the seat under it, the demo spot and where the flyer and brochure live.'],
     img: 'w-dorrington-homes-platinum-electric-2',
-    notes: 'Give 7 minutes: 4 to sketch alone or in pairs on paper, 3 to share two or three plans. No dimensions: use your own floor. A model answer: beside the black louvered pergola already on the floor, two Tungsten Select 6 kW in black on single posts from the beam (mount height 8 to 12 ft, if the store ceiling allows; otherwise a smaller model at its own listed height), an Affinity 2-channel Dimmer and a wall switch on the post beside the entrance to the set, one label covering heater and controls; a dining set for six under the heaters; a store tablet on a stand with the Bromic app; the flyers in a holder at the table and the Portfolio By Application brochure at the counter. For a modern set: Platinum Electric 4500 W in black glass on the beam (8 to 10 ft) and an Eclipse pendant over the table on its Eclipse controller. Debrief: did every heater have its controls beside it? Could a customer sit in the heat? Installation by a licensed electrician to local code. Display kits and fixtures from Bromic: to confirm with Marketing.' });
+    notes: 'Give 7 minutes: 4 to sketch alone or in pairs on paper, 3 to share two or three plans. No dimensions: use your own floor. A model answer: beside the black louvered pergola already on the floor, two Tungsten Select 6 kW in black on single posts from the beam (mount height 8 to 12 ft, if the store ceiling allows; otherwise a smaller model at its own listed height), an Affinity 2-channel Dimmer on the post beside the entrance to the set, one label covering heater and controls; a dining set for six under the heaters; a store tablet on a stand with the Bromic app; the flyers in a holder at the table and the Portfolio By Application brochure at the counter. For a modern set: Platinum Electric 4500 W in black glass on the beam (8 to 10 ft) and an Eclipse pendant over the table on its Eclipse controller. Debrief: did every heater have its controls beside it? Could a customer sit in the heat? Installation by a licensed electrician to local code. Display kits and fixtures from Bromic: to confirm with Marketing.' });
 
   // 13 · check 1
   L.quiz({ section: 'Show The Choice', n: 1, q: 'A Customer Says Their Home Is Modern And Minimal. Where Do You Walk Them First?',
@@ -237,7 +237,7 @@ async function main() {
   // 15 · feel it
   {
     const s = L.content('A Live Demo', 'Let Them Feel It', 'A Heater On A Dimmer, Switched On In Front Of Them',
-      'The demo is a live electric heater, mounted at its listed height, on an Affinity Dimmer, with the wall switch beside it. Switch it on in front of the customer. Platinum, Tungsten and Eclipse Electric are medium wave infrared and warm up in about 30 seconds (product facts: principles.wavelength, Planning Guide v1.2). Radiant heat warms people and objects directly, so they feel it on their face and hands, not in the air of the store. Then hand them the dimmer: turn it up for a cold night, down for a mild one. Listed heights: Tungsten 2 and 3 kW 8 to 9 ft, 4 kW 8 to 10 ft, 6 kW 8 to 12 ft; Platinum 2300 and 3400 W 8 to 9 ft, 4500 W 8 to 10 ft; Eclipse 8 ft and up. Pick the model your ceiling suits. Installation by a licensed electrician to local code. A space counts as outdoor when at least 30% of its perimeter is permanently open: a store demo is a short demonstration, so ask your rep and electrician what applies indoors (to confirm with the Product team). About 2 minutes.');
+      'The demo is a live electric heater, mounted at its listed height, on an Affinity Dimmer and the Bromic Smart-Heat app beside it. Switch it on in front of the customer. Platinum, Tungsten and Eclipse Electric are medium wave infrared and warm up in about 30 seconds (product facts: principles.wavelength, Planning Guide v1.2). Radiant heat warms people and objects directly, so they feel it on their face and hands, not in the air of the store. Then hand them the dimmer: turn it up for a cold night, down for a mild one. Listed heights: Tungsten 2 and 3 kW 8 to 9 ft, 4 kW 8 to 10 ft, 6 kW 8 to 12 ft; Platinum 2300 and 3400 W 8 to 9 ft, 4500 W 8 to 10 ft; Eclipse 8 ft and up. Pick the model your ceiling suits. Installation by a licensed electrician to local code. A space counts as outdoor when at least 30% of its perimeter is permanently open: a store demo is a short demonstration, so ask your rep and electrician what applies indoors (to confirm with the Product team). About 2 minutes.');
     stat(s, '30 s', 'To warm up: medium wave infrared.', M, 1.9, 4.2, { size: 72, h: 1.15, lh: 0.4 });
     const K = [['controller-dimmer', 'On An Affinity Dimmer', 'Hand them the dimmer: up for a cold night, down for a mild one.'],
       ['mount-height', 'At Its Listed Height', 'Mounted as it would be at home, by a licensed electrician.'],
@@ -280,12 +280,12 @@ async function main() {
   // 17 · staff demo script
   {
     const s = L.content('A Live Demo', 'Staff Demo Script', 'Two Minutes, Five Moves',
-      'Every member of staff runs the same demo, in their own words. 0:00, ask the evening question: "When do you picture using it?" 0:15, ask the style question, and stand at the right display. 0:30, switch the heater on at the wall switch and let them stand under it; in about 30 seconds they feel it. 1:00, hand them the dimmer and the tablet: turn it down, set a zone, show a schedule. 1:30, close with the controls and the next step: every heater comes with its Affinity controls and a wall switch, app features need compatible Affinity controls sold separately, and here is the flyer with the QR code to Bromic\'s free design service. Switch the heater off when they leave. Never quote a price or a spec you are unsure of: "I\'ll confirm that for you." About 2 minutes.');
+      'Every member of staff runs the same demo, in their own words. 0:00, ask the evening question: "When do you picture using it?" 0:15, ask the style question, and stand at the right display. 0:30, switch the heater on at the wall switch and let them stand under it; in about 30 seconds they feel it. 1:00, hand them the dimmer and the tablet: turn it down, set a zone, show a schedule. 1:30, close with the controls and the next step: every heater comes with its Affinity controls, app features need compatible Affinity controls sold separately, and here is the flyer with the QR code to Bromic\'s free design service. Switch the heater off when they leave. Never quote a price or a spec you are unsure of: "I\'ll confirm that for you." About 2 minutes.');
     const S = [['0:00', 'Ask The Evening', '"When do you picture using it?"'],
       ['0:15', 'Ask The Style', '"How would you describe the style of your space?"'],
       ['0:30', 'Switch It On', '"Stand here. You\'ll feel it in about 30 seconds."'],
       ['1:00', 'Hand Them Control', '"Turn it down. Now set the dining zone on the tablet."'],
-      ['1:30', 'Close With The Next Step', '"It comes with its controls and a wall switch. Scan this, and our design team will plan your space, free."']];
+      ['1:30', 'Close With The Next Step', '"It comes with its controls and the Bromic Smart-Heat app. Scan this, and our design team will plan your space, free."']];
     caps(s, 'Time', M, 1.8, 1); caps(s, 'Move', M + 1.6, 1.8, 3); caps(s, 'Say it', 5.6, 1.8, 4);
     S.forEach(([t, h, say], i) => {
       const y = 2.15 + i * 0.92;
@@ -302,7 +302,7 @@ async function main() {
     task: 'In pairs, run the demo script on a customer, then swap. Keep it to two minutes.',
     steps: ['The customer names their space and style; the dealer asks both questions.', 'The dealer switches the heater on (or mimes it) and hands over the dimmer and the tablet.', 'The dealer closes with the controls and the flyer, before the two minutes are up.', 'The customer scores out of 3, then swap roles.'],
     img: 'w-eclipse-electric-w-bromic-heating-app',
-    notes: 'Give 6 minutes: about 2 each way plus a minute to debrief. Use the store\'s live heater if you have one; otherwise mime the switch and use a phone for the app. Time it with a phone. Scoring, 1 point each: both questions asked before any product is named; the customer was handed the controls (dimmer or app) rather than watching; the close named the controls, said app features need compatible Affinity controls sold separately, and handed over the flyer with its QR code. A model run: "When do you picture using it?" "Evenings on the terrace." "And the style?" "Modern." Walk to Platinum and Eclipse, switch on at the wall switch, "stand here, you\'ll feel it in about 30 seconds", hand over the dimmer, set the dining zone on the tablet, then: "It comes with its Affinity controls and a wall switch; the app needs compatible Affinity controls, sold separately. Scan this and our design team will plan your space, free." Debrief: who ran over time, and where?' });
+    notes: 'Give 6 minutes: about 2 each way plus a minute to debrief. Use the store\'s live heater if you have one; otherwise mime the switch and use a phone for the app. Time it with a phone. Scoring, 1 point each: both questions asked before any product is named; the customer was handed the controls (dimmer or app) rather than watching; the close named the controls, said app features need compatible Affinity controls sold separately, and handed over the flyer with its QR code. A model run: "When do you picture using it?" "Evenings on the terrace." "And the style?" "Modern." Walk to Platinum and Eclipse, switch on at the wall switch, "stand here, you\'ll feel it in about 30 seconds", hand over the dimmer, set the dining zone on the tablet, then: "It comes with its Affinity controls; the app needs compatible Affinity controls, sold separately. Scan this and our design team will plan your space, free." Debrief: who ran over time, and where?' });
 
   // 19 · divider
   L.divider({ n: '04', title: 'Out The *Door*', line: 'Seasonal resets, the flyer and the brochure.', img: 'l-007-039',
@@ -385,7 +385,7 @@ async function main() {
 
   // 25 · closing
   L.closing({ title: 'Make Heat A *Room*',
-    points: ['Set heat beside the pergolas, kitchens and furniture.', 'Put the controls and wall switch beside every heater.', 'Show finishes, frames and the ladder; modern starts at Platinum and Eclipse.', 'Switch it on in front of them, then hand over the dimmer and the tablet.', 'Send every customer home with the flyer and its QR code.'],
+    points: ['Set heat beside the pergolas, kitchens and furniture.', 'Put the controls and the Bromic Smart-Heat app beside every heater.', 'Show finishes, frames and the ladder; modern starts at Platinum and Eclipse.', 'Switch it on in front of them, then hand over the dimmer and the tablet.', 'Send every customer home with the flyer and its QR code.'],
     next: 'Before your next shift: walk your floor and mark where heat will sit.', img: 'l-013-100',
     notes: 'Close with the five habits. Ask everyone to name the one change they will make to their floor this week. Display kits, fixtures and a Bromic showroom guide: to confirm with Marketing; ask your Bromic rep. About 1 minute.' });
 

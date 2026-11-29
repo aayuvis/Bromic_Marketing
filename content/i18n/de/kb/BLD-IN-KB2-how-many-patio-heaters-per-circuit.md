@@ -95,7 +95,7 @@ Das kann sein. In den USA lesen Praktiker den NEC so, dass ein Stromkreis, der z
 
 ## Warum ein Heizstrahler je Stromkreis meist am besten passt
 
-- Jeder Heizstrahler oder jede Zone erhält ein eigenes Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und einen Wandschalter, sodass sich jeder Bereich für sich wärmen lässt.
+- Jeder Heizstrahler oder jede Zone erhält ein eigenes Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und die Bromic Smart-Heat App, sodass sich jeder Bereich für sich wärmen lässt.
 - Löst eine Sicherung aus, ist nur ein Heizstrahler betroffen, und der Rest der Terrasse bleibt warm, während der Fehler gesucht wird.
 - Jeder Kanal eines Affinity On/Off- oder Dimmer-Steuergeräts trägt bis zu 6 kW, in Ausführungen mit 1, 2 und 5 Kanälen[^s4]; ein 6-kW-Tungsten belegt also einen Kanal, und getrennte Stromkreise halten jeden Kanal einfach einzuhalten. [[VERIFY: Lastangabe der Affinity-Steuergeräte bei 230 V — Produktteam]]
 - Wer später eine Stufe höher geht, ergänzt einen Heizstrahler, ohne eine gemeinsame Leitung neu zu verlegen.

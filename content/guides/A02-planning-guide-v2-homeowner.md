@@ -390,7 +390,7 @@ Get your number in a minute with the free [How many heaters? calculator](asset:A
 |---|---|---|
 | Suits | Covered patios, pergolas, loggias | Larger, more open areas |
 | Mounts | Ceilings, walls, poles | Built-in on a wall or ceiling, or freestanding |
-| Control | On/off or dimming, zones, schedules, app | On/off, wall switch, schedules |
+| Control | On/off or dimming, zones, schedules, app | On/off, schedules |
 | Install | Hard-wired by a licensed electrician | A licensed gas fitter, plus a 110 V supply for built-in gas[^s10][^s11] |
 | Coverage per heater | 65–160 ft² | 160–215 ft² |
 
@@ -415,7 +415,7 @@ Per hour at full output, at US average residential prices: electricity 18.3¢/kW
 
 ### Effortless Warmth At A Touch
 
-Every heater comes with its controls. Soften the warmth on a mild night, or have it waiting when you step outside. A complete system runs from the heater to an Affinity controller, a wall switch and the Bromic Smart-Heat app.
+Every heater comes with its controls. Soften the warmth on a mild night, or have it waiting when you step outside. A complete system runs from the heater to an Affinity controller and the Bromic Smart-Heat app.
 
 | Part | What it does |
 |---|---|
@@ -442,8 +442,8 @@ Seats, cover, mount, heater and controls for eight spaces, each like a real Brom
 
 | Layout | Seats | Cover | Mount | Heaters | Controls |
 |---|---|---|---|---|---|
-| Covered patio: dining and lounge | 14 | Covered (solid roof) | Recessed in the ceiling | 3 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 5-channel (one channel a heater), a wall switch and the app |
-| Pergola over the dining table | 8 | Partly covered (pergola) | Pendant from the beams | 2 × Eclipse Smart-Heat Electric | Affinity Smart-Heat Eclipse controller (one channel each), a wall switch and the app |
+| Covered patio: dining and lounge | 14 | Covered (solid roof) | Recessed in the ceiling | 3 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 5-channel (one channel a heater) and the app |
+| Pergola over the dining table | 8 | Partly covered (pergola) | Pendant from the beams | 2 × Eclipse Smart-Heat Electric | Affinity Smart-Heat Eclipse controller (one channel each) and the app |
 
 **Covered patio.** Two heaters along the table warm both sides; one more sits over the lounge. The zones meet and overlap, with no cold seams.
 **Pergola.** Two pendants along the table, so every chair sits inside a warm zone, back and front.
@@ -454,8 +454,8 @@ Seats, cover, mount, heater and controls for eight spaces, each like a real Brom
 
 | Layout | Seats | Cover | Mount | Heaters | Controls |
 |---|---|---|---|---|---|
-| Covered porch with a fireplace | 10 | Covered, two sides open | Recessed in the ceiling | 2 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 2-channel, a wall switch and the app |
-| Balcony or rooftop terrace | 4 | Partly covered (soffit above) | On the wall | 1 × Tungsten Smart-Heat Electric 3000 W | Affinity Smart-Heat Dimmer, 1-channel, a wall switch and the app |
+| Covered porch with a fireplace | 10 | Covered, two sides open | Recessed in the ceiling | 2 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 2-channel and the app |
+| Balcony or rooftop terrace | 4 | Partly covered (soffit above) | On the wall | 1 × Tungsten Smart-Heat Electric 3000 W | Affinity Smart-Heat Dimmer, 1-channel and the app |
 
 **Porch.** The fireplace is the focal point; the heaters keep the whole porch warm, from the sofa to the table.
 **Balcony.** Mounted on the wall at 72 in or more[^s4], angled down over the table, so the floor stays free.
@@ -469,7 +469,7 @@ Seats, cover, mount, heater and controls for eight spaces, each like a real Brom
 | Layout | Seats | Cover | Mount | Heaters | Controls |
 |---|---|---|---|---|---|
 | Open courtyard around a fire table | 8 | Open to the sky | Freestanding, nothing overhead | 2 × Eclipse Smart-Heat Freestanding | Each comes with its own Eclipse Dimmer Controller and remote[^s8] |
-| Pool cabana | 6 | Covered (cabana roof) | Recessed in the ceiling | 1 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 1-channel, a wall switch and the app |
+| Pool cabana | 6 | Covered (cabana roof) | Recessed in the ceiling | 1 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 1-channel and the app |
 
 **Courtyard.** Freestanding heaters warm up to four seats each, because guests block some of the warmth. The fire table is the focal point, and the heaters do the warming.
 **Cabana.** One heater over the cabana's seating, for warmth after the swim.
@@ -480,8 +480,8 @@ Seats, cover, mount, heater and controls for eight spaces, each like a real Brom
 
 | Layout | Seats | Cover | Mount | Heaters | Controls |
 |---|---|---|---|---|---|
-| Outdoor kitchen under cover | 8 | Covered (solid roof) | On the ceiling | 2 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 2-channel, a wall switch and the app |
-| Open terrace, long table, on gas | 12 | Open to the sky | On the house wall | 2 × Platinum Smart-Heat Gas 39,800 Btu | Affinity Smart-Heat On/Off controller (gas switches on and off), a wall switch and the app |
+| Outdoor kitchen under cover | 8 | Covered (solid roof) | On the ceiling | 2 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 2-channel and the app |
+| Open terrace, long table, on gas | 12 | Open to the sky | On the house wall | 2 × Platinum Smart-Heat Gas 39,800 Btu | Affinity Smart-Heat On/Off controller (gas switches on and off) and the app |
 
 **Kitchen.** Warm the guests and leave the grill alone: one heater over the bar stools, one over the lounge.
 **Terrace.** Built-in gas on the house wall for a large, open terrace, at 96 in or more[^s10]; a licensed gas fitter runs the line.
@@ -499,7 +499,7 @@ Plan the power while the ceiling is open and the wiring goes in once, hidden, an
 | 1. Frame | Mark each heater's place and add blocking |
 | 2. Rough-in | Circuits, junction boxes, recess kits and the controller's spot |
 | 3. Ceiling closes | The wiring is hidden, exactly where the heaters hang |
-| 4. Heaters fitted | Heaters, controller, wall switch and app set up |
+| 4. Heaters fitted | Heaters, controller and app set up |
 
 - **Electric.** Hard-wired by a licensed electrician, who sizes each circuit from the heater's current draw, listed in the [Professional edition](item:A02-pro) and the cut sheets.
 - **Gas.** Built-in gas needs a gas line from a licensed gas fitter and a 110 V, 2 A supply[^s10][^s11]. The Tungsten Freestanding Gas runs on a 20 lb propane cylinder or a 10 ft natural-gas quick-connect[^s12].

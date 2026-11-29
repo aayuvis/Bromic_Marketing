@@ -60,7 +60,7 @@ sources:
     title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
     year: 2026
     url: data/product-marketing/tungsten-electric-series-ii.json
-    supports: "Tungsten Series II 6 kW covers approx. 160 ft² (owner, 28 Nov 2026); Select and Coastal on Affinity On/Off or Dimmer controllers with a wall switch"
+    supports: "Tungsten Series II 6 kW covers approx. 160 ft² (owner, 28 Nov 2026); Select and Coastal on Affinity On/Off or Dimmer controllers and the Bromic Smart-Heat app"
     verified: true
 ---
 
@@ -96,7 +96,7 @@ Extra nights is the simplest case. If the heaters instead lengthen evenings you 
 
 This example is illustrative, with every input chosen to show the method, and it should be read as neither a benchmark nor a promise. [[VERIFY: benchmarks — Hospitality sales]]
 
-**Assumptions:** 40 heated seats; 1.5 turns a night; $45 average check; 120 extra nights a year (4 months, the calculator's default when no city is chosen); 50% of seats filled; 30% contribution margin; seven Platinum Smart-Heat® Electric 4500W heaters with Affinity Smart-Heat® On/Off or Dimmer controls and a wall switch, running 5 hours a night on those nights; electricity at 14.07¢/kWh, the US commercial average for January–May 2026[^s2]; installed cost $35,000 (7 × $5,000, a placeholder for a full quote including controls, wiring and permits, not a Bromic price). [[VERIFY: installed cost per heater — Hospitality sales]]
+**Assumptions:** 40 heated seats; 1.5 turns a night; $45 average check; 120 extra nights a year (4 months, the calculator's default when no city is chosen); 50% of seats filled; 30% contribution margin; seven Platinum Smart-Heat® Electric 4500W heaters with Affinity Smart-Heat® On/Off or Dimmer controls, running 5 hours a night on those nights; electricity at 14.07¢/kWh, the US commercial average for January–May 2026[^s2]; installed cost $35,000 (7 × $5,000, a placeholder for a full quote including controls, wiring and permits, not a Bromic price). [[VERIFY: installed cost per heater — Hospitality sales]]
 
 Seven heaters is the sizing for 40 seats: 40 × 20 ft² a seat = 800 ft²[^s5], ÷ (143 ft² coverage[^s3] × 0.85 for a partly covered patio on cool evenings) = 6.6, rounded up to 7. Tungsten Select 6 kW gets there with six: 800 ÷ (160 ft²[^s6] × 0.85) = 5.9, rounded up to 6, at 6 × 6 kW × 5 h × 120 nights = 21,600 kWh, or about $3,040 a year to run. See [how many heaters a 40-seat patio needs](item:COM-IN-KB1).
 
@@ -127,7 +127,7 @@ Share this table with whoever signs. A case that still pays back at the low end 
 ## Details That Are Easy To Overlook
 
 - **The full installed cost.** Heaters are one line among several. Controls, circuits or gas line, mounting, permits and any storage for propane belong in it as well, and Bromic recommends quoting all-in.[^s4]
-- **Controls.** Each heater works as a complete system with its controls: an Affinity Smart-Heat On/Off or Dimmer controller and a wall switch for Platinum and Tungsten Electric, Select and Coastal included,[^s6] and the Eclipse controller for Eclipse. Wi-Fi and app features – zones, schedules, timers – require compatible Affinity Smart-Heat Controls, sold separately.[^s3]
+- **Controls.** Each heater works as a complete system with its controls: an Affinity Smart-Heat On/Off or Dimmer controller for Platinum and Tungsten Electric, Select and Coastal included,[^s6] and the Eclipse controller for Eclipse. Wi-Fi and app features – zones, schedules, timers – require compatible Affinity Smart-Heat Controls, sold separately.[^s3]
 - **The hours you actually heat.** Zoning by section and scheduling to the book keep running cost tied to covers.
 - **Fuel handling.** Propane adds cylinder labour and storage, set out in [the five-year cost comparison](item:COM-CO-01).
 - **Permits and lead time.** Heaters earn only once they are signed off for the season, so plan with [the permit checklist](item:COM-PP-01).

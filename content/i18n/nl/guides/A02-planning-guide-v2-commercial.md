@@ -477,7 +477,7 @@ De dollarbedragen gelden voor de VS: zakelijke elektriciteit 14,07 dollarcent/kW
 | Optie | Verwarmers | Energie over vijf jaar | Bediening |
 |---|---|---|---|
 | Aardgas | 10 × Tungsten Freestanding Gas | $ 19.190 | [[VERIFY: bediening van de Tungsten Freestanding Gas — productteam]] |
-| Elektrisch | 7 × Platinum Electric 4500 W | $ 22.160 | Affinity Smart-Heat Dimmer, één verwarmer per kanaal van 6 kW (een regelaar met 5 en een met 2 kanalen), een wandschakelaar en de app |
+| Elektrisch | 7 × Platinum Electric 4500 W | $ 22.160 | Affinity Smart-Heat Dimmer, één verwarmer per kanaal van 6 kW (een regelaar met 5 en een met 2 kanalen) en de app |
 | Propaan | 10 × Tungsten Freestanding Gas | $ 51.082, plus $ 18.417 voor het wisselen van flessen | [[VERIFY: bediening van de Tungsten Freestanding Gas — productteam]] |
 
 Energie voor 1.000 branduren per verwarmer per jaar (bijvoorbeeld 5 uur per avond, 200 avonden), deels overdekt, koele avonden: 7 elektrische verwarmers (74 ÷ 11,3 = 6,6), of 10 vrijstaande gasverwarmers met tot vier zitplaatsen per stuk[^s28]. Propaan betekent ongeveer 884 wissels van een fles van ca. 17,8 liter per jaar; bij 10 minuten per wissel en $ 25 per uur is dat $ 3.683 per jaar. Hardware, installatie en vergunningen komen erbij: **kosten over 5 jaar = hardware + bediening + installatie + vergunningen + 5 × (energie + handling + onderhoud)**, en de [ROI-calculator](asset:A21) zet ze af tegen wat de verwarmde zitplaatsen op uw locatie opleveren.
@@ -514,7 +514,7 @@ Zitplaatsen, overkapping, montage, verwarmer en bediening voor acht locaties, el
 | Indeling | Zitplaatsen | Overkapping | Montage | Verwarmers | Bediening |
 |---|---|---|---|---|---|
 | Overdekt restaurantterras | 24 | Overdekt (luifel) | Aan de randen van de luifel, schuin naar binnen boven de tafels | 4 × Tungsten Smart-Heat Electric 6000 W | Affinity Smart-Heat Dimmer, 5 kanalen (één kanaal per verwarmer), een wandschakelaar bij de ontvangst en de app |
-| Omsloten stoepterras | 16 | Overdekt, stoepzijde open | Op het plafond, een rij langs de tafels | 3 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 5 kanalen, een wandschakelaar en de app |
+| Omsloten stoepterras | 16 | Overdekt, stoepzijde open | Op het plafond, een rij langs de tafels | 3 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 5 kanalen en de app |
 
 **Overdekt terras.** Twee rijen tafels, twee verwarmers langs elke lange rand: elke tafel zit in een warme zone, en elke helft van het terras kan apart open.
 **Stoepterras.** Eén verwarmer breed, dus de verwarmers lopen in een rij boven de tafels. Bij gas blijven de wanden zo open als de handleiding voorschrijft[^s33]; voor elektrisch geldt geen openheidsregel. Laat de omsluiting in elk geval toetsen door de brandweer.
@@ -541,7 +541,7 @@ Zitplaatsen, overkapping, montage, verwarmer en bediening voor acht locaties, el
 
 | Indeling | Zitplaatsen | Overkapping | Montage | Verwarmers | Bediening |
 |---|---|---|---|---|---|
-| Pergolatuin, lange tafels | 32 | Deels overdekt (pergola) | Aan de randbalken, naar binnen gericht | 6 × Platinum Smart-Heat Electric 4500 W | Affinity Smart-Heat Dimmer, 5 kanalen en 1 kanaal (één kanaal per verwarmer), een wandschakelaar en de app |
+| Pergolatuin, lange tafels | 32 | Deels overdekt (pergola) | Aan de randbalken, naar binnen gericht | 6 × Platinum Smart-Heat Electric 4500 W | Affinity Smart-Heat Dimmer, 5 kanalen en 1 kanaal (één kanaal per verwarmer) en de app |
 | Caféfront onder een zonnescherm | 12 | Deels overdekt (zonnescherm) | Aan de gevel, 1,83 m of hoger | 3 × Tungsten Smart-Heat Electric 3000 W | Affinity Smart-Heat Dimmer, 2 kanalen (twee verwarmers van 3000 W op één kanaal), een wandschakelaar binnen en de app |
 
 **Pergolatuin.** Verwarmers aan de balken rondom, schuin naar binnen boven de lange tafels, zodat gasten aan beide kanten warm blijven.
@@ -556,7 +556,7 @@ Zitplaatsen, overkapping, montage, verwarmer en bediening voor acht locaties, el
 | Indeling | Zitplaatsen | Overkapping | Montage | Verwarmers | Bediening |
 |---|---|---|---|---|---|
 | Hotelentree en valet | Staan en wachten, ca. 19 m² | Overdekt (luifel bij de entree) | Aan de entreemuur, ca. 3,7 m hoog voor staande gasten | 2 × Tungsten Smart-Heat Electric 6000 W | Affinity Smart-Heat On/Off of Dimmer, 2 kanalen, op een schema, een wandschakelaar bij de conciërge en de app |
-| Open terras op aardgas | 24 | Open naar de hemel | Ingebouwd gas aan de gevel, 2,44 m of hoger | 4 × Platinum Smart-Heat Gas 11,7 kW | Affinity Smart-Heat On/Off-regelaar (gas schakelt aan en uit; tot 10 gasverwarmers per kanaal), een wandschakelaar en de app |
+| Open terras op aardgas | 24 | Open naar de hemel | Ingebouwd gas aan de gevel, 2,44 m of hoger | 4 × Platinum Smart-Heat Gas 11,7 kW | Affinity Smart-Heat On/Off-regelaar (gas schakelt aan en uit; tot 10 gasverwarmers per kanaal) en de app |
 
 **Entree.** Ongeveer 19 m² wachtruimte onder de luifel: warmte voor aankomende gasten en de valetrij, een ruimte waar gasten vroeger doorheen haastten.
 **Open terras.** Een groot open terras met een gasleiding: ingebouwde verwarmers aan de muur, schuin omlaag boven de tafels. Een erkend gasinstallateur legt de leiding aan, en volgens de Amerikaanse gegevens een voeding van 110 V[^s10].
@@ -574,7 +574,7 @@ Plan de ruwbouw met uw aannemer terwijl de luifel of het plafond nog open is, wa
 | 1. Skelet | Markeer de plek van elke verwarmer en breng versterkingen aan |
 | 2. Ruwbouw | Groepen, aansluitdozen, inbouwsets, de plek van de regelaar |
 | 3. Plafond dicht | De bekabeling zit weggewerkt, precies waar de verwarmers hangen |
-| 4. Verwarmers gemonteerd | Verwarmers, regelaar, wandschakelaar en app ingesteld |
+| 4. Verwarmers gemonteerd | Verwarmers, regelaar en app ingesteld |
 
 - **Elektrisch.** Vast aangesloten door een erkend elektrotechnisch installateur volgens NEN 1010 (in de VS NFPA 70[^s21]), elke groep bepaald op de stroom die de verwarmer opneemt (de waarden staan in de [editie voor professionals](item:A02-pro)). Geen gasleiding of afvoer, wat elektrisch bij strenge brandveiligheidseisen meestal het eenvoudigste traject maakt[^s29].
 - **Gas.** Ingebouwd gas vraagt een erkend gasinstallateur volgens NEN 1078 (in de VS NFPA 54[^s22]) en volgens de Amerikaanse gegevens een voeding van 110 V, 2 A[^s10][^s11]. Gasverwarmers hebben doorgaans grotere afstanden tot brandbare materialen nodig, en de ruimte moet geventileerd blijven[^s29].

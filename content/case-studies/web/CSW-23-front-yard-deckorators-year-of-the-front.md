@@ -50,7 +50,7 @@ sources:
 
 A Deckorators press release presents a front-of-home redesign at a New Jersey farmhouse-style home belonging to the owner of Premier Outdoor Living. At its heart is an all-season lounge with Bromic Platinum Electric heaters built in, beside a custom Deckorators swing bed. [^s1]
 
-**Controls.** Every complete Bromic installation is paired with its controls: an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, a wall switch and the Bromic Smart-Heat app, so the warmth is there exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+**Controls.** Every complete Bromic installation is paired with its controls: an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is there exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why This Story Travels
 

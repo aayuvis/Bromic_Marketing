@@ -54,7 +54,7 @@ sources:
 
 High above the redeveloped Olympia in west London, Lillies is a rooftop wine bar and restaurant designed by Studio Found. LinkedIn posts by Bromic staff say Platinum heaters were specified so that they sit within the architecture and extend the outdoor season. [^s1][^s2]
 
-Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller with a wall switch and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why this story matters
 

@@ -126,7 +126,7 @@ Tiers are shown for one covered patio. Heater count depends on the patio's size,
 | Output and finish | 2300 W or 3400 W; Black or White[^s5] | 3400 W or 4500 W; Black or White | Platinum 3400 W or 4500 W; Eclipse with dimmable rim lighting, Black |
 | Approx. coverage per heater | 65–143 ft² by model[^s5] | 65–143 ft² by model | Platinum 65–143 ft²; Eclipse 121 ft²; Tungsten 64–144 ft² |
 | Mounting | Wall or ceiling bracket | Recess kit[^s6] | Recess kit; Eclipse on single, double or curved pole |
-| Controls (required) | Affinity Smart-Heat On/Off controller + manual wall switch | Affinity Smart-Heat Dimmer controller + manual wall switch + Bromic Smart-Heat app (schedules, timers) | Affinity Dimmer controller (Platinum) + Affinity Eclipse controller + wall switches + app with zones; integration with Control4, Crestron or Lutron where the home has it (compatibility varies; may need extra integration hardware)[^s5] |
+| Controls (required) | Affinity Smart-Heat On/Off controller | Affinity Smart-Heat Dimmer controller + Bromic Smart-Heat app (schedules, timers) | Affinity Dimmer controller (Platinum) + Affinity Eclipse controller + app with zones; integration with Control4, Crestron or Lutron where the home has it (compatibility varies; may need extra integration hardware)[^s5] |
 | Zones | One | One or two | Two or more (dining, lounge) |
 | Pre-wire scope | Dedicated circuit(s), box at heater, box at switch | Dedicated circuits, recess framing and blocking, controller location, Wi-Fi coverage | As Better, plus pendant structure, extra zone circuits, integrator coordination |
 | Option price to buyer | [[VERIFY — Trade sales / Sales operations]] | [[VERIFY — Trade sales / Sales operations]] | [[VERIFY — Trade sales / Sales operations]] |

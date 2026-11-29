@@ -135,7 +135,7 @@ Propaan brengt warmte naar plekken die een gasleiding of zware elektrische groep
 1. **Bepaal het oppervlak.** Tungsten Freestanding verwarmt ongeveer 20 m², Platinum Gas ongeveer 15 of 20 m².[^s4][^s6]
 2. **Kies de montage.** Een vrijstaande verwarmer past waar je niet kunt monteren, of waar je de warmte graag verplaatst; een verwarmer aan wand of plafond houdt de vloer onder een overkapping vrij.[^s7]
 3. **Denk aan de wind.** Tungsten Freestanding is geschikt voor windsnelheden tot ongeveer 13 km/u.[^s5] Platinum Gas staat op de ene plek vermeld met 20 km/u en op een andere met ongeveer 19 km/u. [[VERIFY: windwaarde van Platinum Gas — productteam]]
-4. **Plan de bediening.** Platinum Gas en Tungsten Gas werken met een Affinity Smart-Heat On/Off-regelaar of een handmatige wandschakelaar, met een uitbreidingskaart voor gebouwbeheersystemen.[^s6] Voor wifi- en app-functies is compatibele Affinity-bediening nodig, die apart wordt verkocht.[^s4]
+4. **Plan de bediening.** Platinum Gas en Tungsten Gas werken met een Affinity Smart-Heat On/Off-regelaar, met een uitbreidingskaart voor gebouwbeheersystemen.[^s6] Voor wifi- en app-functies is compatibele Affinity-bediening nodig, die apart wordt verkocht.[^s4]
 
 ## De frisse lucht die een propaanverwarmer nodig heeft
 

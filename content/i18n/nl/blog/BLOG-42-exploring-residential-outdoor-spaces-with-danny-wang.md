@@ -93,7 +93,7 @@ Wang ziet dat betere materialen de integratie makkelijker maken, vooral keramisc
 | Minder, maar betere armaturen | Eclipse: warmte en dimbaar ledlicht uit één schijf, ongeveer 11 m²[^s4] |
 | Aanpassen aan het klimaat | Plan warmte in koude streken vanaf de eerste tekeningen |
 
-Elke verwarmer hoort bij Affinity Smart-Heat-bediening, met een On/Off- of Dimmer-regelaar voor Platinum Electric en de Eclipse-regelaar voor Eclipse, samen met een wandschakelaar. Schema's via de Smart-Heat app vragen om compatibele Affinity-bediening, die apart wordt verkocht. Laat de aansluiting doen door een erkend installateur volgens NEN 1010. Ontdek [buitenverwarming voor woningen](https://www.bromic.com/residential/) of vraag een gratis indeling aan via [bromic.nl](https://www.bromic.nl/).
+Elke verwarmer hoort bij Affinity Smart-Heat-bediening, met een On/Off- of Dimmer-regelaar voor Platinum Electric en de Eclipse-regelaar voor Eclipse, samen. Schema's via de Smart-Heat app vragen om compatibele Affinity-bediening, die apart wordt verkocht. Laat de aansluiting doen door een erkend installateur volgens NEN 1010. Ontdek [buitenverwarming voor woningen](https://www.bromic.com/residential/) of vraag een gratis indeling aan via [bromic.nl](https://www.bromic.nl/).
 
 ## Veelgestelde vragen
 

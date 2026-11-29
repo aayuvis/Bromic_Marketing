@@ -107,11 +107,11 @@ Alle drei laufen an 220–240 V oder 208 V.[^s1] [[VERIFY: Marine-Daten von brom
 
 Platinum Electric Marine lässt sich an der Wand montieren, an einer Deckenabhängung befestigen oder bündig in die Decke einbauen, wo er fast ganz in den Linien des Schiffs aufgeht.[^s1][^s2] Beide Platinum-Einbausätze passen auch für die Marine-Ausführung: der Standard-[Recess Kit](https://www.bromic.com/product/platinum-electric-recess-kit/) und der [Low-Clearance Recess Kit](https://www.bromic.com/product/platinum-electric-low-clearance-recess-kit/) für flache Deckenhohlräume (Seiten auf Englisch). An Land gelten Mindesthöhen von 1,8 m an der Wand und 2,4 m an der Decke;[^s1] an Bord legen die Klassenvorschriften des Schiffs und die Werft fest, was gilt.
 
-<div class="diagram">Diagramm: ein Schnitt durch ein Achterdeck mit Marine-Heizstrahlern, die über den Sitzplätzen in die Decke eingebaut sind, der beheizten Fläche auf dem Deck sowie Steuergerät und Wandschalter am angrenzenden Schott.</div>
+<div class="diagram">Diagramm: ein Schnitt durch ein Achterdeck mit Marine-Heizstrahlern, die über den Sitzplätzen in die Decke eingebaut sind, der beheizten Fläche auf dem Deck sowie Steuergerät und die Bromic Smart-Heat App am angrenzenden Schott.</div>
 
 ## Wärme genau dort, wo sich die Gäste versammeln
 
-Jede Installation wird mit Affinity Smart-Heat On/Off- oder Dimmer-Steuergeräten oder einem manuellen Wandschalter kombiniert, jeweils separat erhältlich.[^s1] Der Dimmer regelt die Leistung für mildere Abende in Stufen herunter, und mit Zonen kann die Crew den Esstisch wärmen, während eine leere Lounge ausgeschaltet bleibt. WLAN- und App-Funktionen setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind,[^s4] und die Anbindung an eine Gebäudeleittechnik erfolgt über die Affinity-Erweiterungsplatine. Der Beitrag von 2020 nannte einen „wireless dimmer“; heute tritt die Affinity-Serie an seine Stelle. In der [Übersicht zur Steuerung](https://www.bromic.com/controls/) (auf Englisch) sehen Sie die gesamte Serie.
+Jede Installation wird mit Affinity Smart-Heat On/Off- oder Dimmer-Steuergeräten kombiniert, jeweils separat erhältlich.[^s1] Der Dimmer regelt die Leistung für mildere Abende in Stufen herunter, und mit Zonen kann die Crew den Esstisch wärmen, während eine leere Lounge ausgeschaltet bleibt. WLAN- und App-Funktionen setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind,[^s4] und die Anbindung an eine Gebäudeleittechnik erfolgt über die Affinity-Erweiterungsplatine. Der Beitrag von 2020 nannte einen „wireless dimmer“; heute tritt die Affinity-Serie an seine Stelle. In der [Übersicht zur Steuerung](https://www.bromic.com/controls/) (auf Englisch) sehen Sie die gesamte Serie.
 
 ## Schon heute auf Decks in aller Welt
 
@@ -133,6 +133,6 @@ ENV5 ist die Umweltkategorie von Lloyd's Register, nach der der Heizstrahler zer
 
 ### Ist die Steuerung im Lieferumfang?
 
-Affinity-Steuergeräte und der manuelle Wandschalter sind separat erhältlich,[^s1] und jede Installation braucht eines davon.
+Affinity-Steuergeräte und die Bromic Smart-Heat App sind separat erhältlich,[^s1] und jede Installation braucht eines davon.
 
 Wenn Sie Ihr Deck planen möchten, zeichnet unser Team einen Entwurf für Sie. Vereinbaren Sie dazu ein Planungsgespräch.

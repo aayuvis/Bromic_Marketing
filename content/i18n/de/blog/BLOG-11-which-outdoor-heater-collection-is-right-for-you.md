@@ -99,7 +99,7 @@ sources:
     verified: false
 ---
 
-Der richtige Bromic Heizstrahler beginnt mit drei Fragen zu Ihrem Außenbereich: wie offen er ist (offen, überdacht oder teilweise geschlossen), welche Energie Sie haben (Strom oder Gas) und wie die Wärme ihren Platz finden soll (eingelassen, an der Decke, an der Wand oder freistehend). Elektro ist auf überdachten und teilweise geschlossenen Terrassen zu Hause, Gas auf großen, gut belüfteten Flächen und freistehende Modelle auf offenem Gelände ohne Konstruktion darüber. Jeder installierte Heizstrahler wird mit seiner Steuerung kombiniert – einem Affinity Smart-Heat On/Off-, Dimmer- oder Eclipse-Steuergerät oder einem manuellen Wandschalter.[^s1]
+Der richtige Bromic Heizstrahler beginnt mit drei Fragen zu Ihrem Außenbereich: wie offen er ist (offen, überdacht oder teilweise geschlossen), welche Energie Sie haben (Strom oder Gas) und wie die Wärme ihren Platz finden soll (eingelassen, an der Decke, an der Wand oder freistehend). Elektro ist auf überdachten und teilweise geschlossenen Terrassen zu Hause, Gas auf großen, gut belüfteten Flächen und freistehende Modelle auf offenem Gelände ohne Konstruktion darüber. Jeder installierte Heizstrahler wird mit seiner Steuerung kombiniert – einem Affinity Smart-Heat On/Off-, Dimmer- oder Eclipse-Steuergerät und die Bromic Smart-Heat App.[^s1]
 
 ## Wärmen Terrassenheizstrahler im Freien wirklich?
 
@@ -109,13 +109,13 @@ Strahlungsheizer (Infrarot) tun es, weil sie die Menschen und Oberflächen um si
 
 | Ihr Bereich | Energie | Montage | Passende Familien | Steuerung |
 |---|---|---|---|---|
-| Überdachte Terrasse, Veranda oder Pergola | Strom | Eingelassen oder Decke | Platinum Electric, Tungsten Electric | Affinity On/Off oder Dimmer; Wandschalter[^s2][^s3] |
-| Niedrige Decke, klare Optik | Strom | Eingelassen (Einbausatz für geringe Einbautiefe) | Platinum Electric | Affinity On/Off oder Dimmer; Wandschalter[^s3] |
-| Wand über einem Sitzbereich | Strom | Wand | Tungsten, Platinum oder Cobalt Electric | Affinity On/Off oder Dimmer; Wandschalter[^s5] |
-| Küste oder am Wasser | Strom | Eingelassen, Decke oder Wand | Platinum Electric Marine; Tungsten Coastal | Affinity On/Off oder Dimmer; Wandschalter[^s4] |
+| Überdachte Terrasse, Veranda oder Pergola | Strom | Eingelassen oder Decke | Platinum Electric, Tungsten Electric | Affinity On/Off oder Dimmer[^s2][^s3] |
+| Niedrige Decke, klare Optik | Strom | Eingelassen (Einbausatz für geringe Einbautiefe) | Platinum Electric | Affinity On/Off oder Dimmer[^s3] |
+| Wand über einem Sitzbereich | Strom | Wand | Tungsten, Platinum oder Cobalt Electric | Affinity On/Off oder Dimmer[^s5] |
+| Küste oder am Wasser | Strom | Eingelassen, Decke oder Wand | Platinum Electric Marine; Tungsten Coastal | Affinity On/Off oder Dimmer[^s4] |
 | Wärme und Licht über Tisch oder Lounge | Strom | Stange, Pendel oder Wand | Eclipse Electric | Affinity Eclipse-Steuergerät[^s6] |
 | Offene Terrasse ohne Konstruktion, mit Steckdose | Strom | Freistehend | Eclipse Freestanding | Eclipse Dimmer Controller und Fernbedienung, im Lieferumfang[^s6] |
-| Große, gut belüftete Fläche mit Gasleitung | Erdgas oder Flüssiggas | Wand oder Decke | Platinum Gas, Tungsten Gas | Affinity On/Off-Steuergerät; Wandschalter[^s7] |
+| Große, gut belüftete Fläche mit Gasleitung | Erdgas oder Flüssiggas | Wand oder Decke | Platinum Gas, Tungsten Gas | Affinity On/Off-Steuergerät[^s7] |
 | Offenes Gelände ohne Strom- oder Gasleitung | Flüssiggas oder Erdgas | Freistehend | Tungsten Freestanding Gas | [[VERIFY: Steuerungsoptionen für Tungsten Freestanding Gas — Produktteam]] |
 
 Sie wägen noch Strom gegen Gas ab? Lesen Sie [Elektro- oder Gas-Terrassenheizstrahler](item:RES-CO-01).
@@ -134,7 +134,7 @@ Sie wägen noch Strom gegen Gas ab? Lesen Sie [Elektro- oder Gas-Terrassenheizst
 
 **Tungsten Coastal und Select**, im Oktober 2026 eingeführt, sind neue Tungsten-Kollektionen für ca. 6 bis 13 m², Coastal gefertigt aus seewasserbeständigem Edelstahl 316 und Select mit zusätzlichen Oberflächen.[^s1]
 
-Bei den elektrischen Kollektionen laufen Platinum, Tungsten und Cobalt über ein Affinity On/Off- (volle Leistung) oder Dimmer-Steuergerät (Leistung in 1-%-Schritten) oder einen manuellen Wandschalter.[^s9] Eclipse Electric läuft über das Affinity Eclipse-Steuergerät, das Wärme und Licht gemeinsam regelt.[^s6] [[VERIFY: ob Eclipse Electric weiterhin mit Eclipse Dimmer Controller und Fernbedienung als Alternative zum Affinity Eclipse-Steuergerät geliefert wird — Produktteam]]
+Bei den elektrischen Kollektionen laufen Platinum, Tungsten und Cobalt über ein Affinity On/Off- (volle Leistung) oder Dimmer-Steuergerät (Leistung in 1-%-Schritten) und die Bromic Smart-Heat App.[^s9] Eclipse Electric läuft über das Affinity Eclipse-Steuergerät, das Wärme und Licht gemeinsam regelt.[^s6] [[VERIFY: ob Eclipse Electric weiterhin mit Eclipse Dimmer Controller und Fernbedienung als Alternative zum Affinity Eclipse-Steuergerät geliefert wird — Produktteam]]
 
 ![Eingelassene Tungsten Electric Heizstrahler in einer Verandadecke](img:w-connecticut-privateresidence-tungstenelectri)
 
@@ -163,7 +163,7 @@ Strahlungswärme (Infrarot), die Menschen direkt wärmt und auch bei leichtem Wi
 Ja. Viele Projekte kombinieren eingelassene Elektro-Heizstrahler über dem Esstisch mit einem Eclipse über der Lounge, jeweils mit eigener Zone und eigenem Steuergerät.
 
 ### Brauche ich eine Steuerung?
-Ja. Jeder fest installierte Heizstrahler braucht ein Affinity-Steuergerät oder einen manuellen Wandschalter, und App, Zeitpläne und Sprachsteuerung setzen kompatible Affinity Smart-Heat Steuerungen voraus, die separat erhältlich sind.[^s1] Entdecken Sie [das Steuerungssortiment von Bromic](https://www.bromic.de/).
+Ja. Jeder fest installierte Heizstrahler braucht ein Affinity-Steuergerät, und App, Zeitpläne und Sprachsteuerung setzen kompatible Affinity Smart-Heat Steuerungen voraus, die separat erhältlich sind.[^s1] Entdecken Sie [das Steuerungssortiment von Bromic](https://www.bromic.de/).
 
 ### Wo sehe ich das gesamte Sortiment?
 Unter [Bromic Heizstrahler](https://www.bromic.de/), auch nach Energie getrennt: [Elektro](https://www.bromic.de/) und [Gas](https://www.bromic.de/).

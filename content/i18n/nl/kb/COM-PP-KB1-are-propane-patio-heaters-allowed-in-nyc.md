@@ -64,7 +64,7 @@ Ook de levering van propaan is gereguleerd: de Fire Code verbiedt het leveren va
 
 ## Bromic-verwarmers voor een terras in New York
 
-Elektrische warmte past het best bij New York. Platinum Smart-Heat Electric (2300, 3400 of 4500 W, een verwarmd oppervlak van ongeveer 6–13 m²) wordt gemonteerd aan een wand, een overstek of het frame van een zonnescherm, met een Affinity Smart-Heat On/Off- of Dimmer-regelaar en een wandschakelaar. Eclipse Smart-Heat Electric (ongeveer 11 m²) brengt warmte en licht samen op een paal, met de Eclipse-regelaar. Voor wifi- en app-functies – zones, schema's, timers – zijn compatibele Affinity Smart-Heat Controls nodig, die apart worden verkocht.
+Elektrische warmte past het best bij New York. Platinum Smart-Heat Electric (2300, 3400 of 4500 W, een verwarmd oppervlak van ongeveer 6–13 m²) wordt gemonteerd aan een wand, een overstek of het frame van een zonnescherm, met een Affinity Smart-Heat On/Off- of Dimmer-regelaar. Eclipse Smart-Heat Electric (ongeveer 11 m²) brengt warmte en licht samen op een paal, met de Eclipse-regelaar. Voor wifi- en app-functies – zones, schema's, timers – zijn compatibele Affinity Smart-Heat Controls nodig, die apart worden verkocht.
 
 ## Voordat u de aanvraag indient
 

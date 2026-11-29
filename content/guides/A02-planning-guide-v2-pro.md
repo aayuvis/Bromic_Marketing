@@ -257,7 +257,7 @@ When heat arrives late, it tends to arrive as surface conduit, a ceiling that no
 | 02 | How open is it? | Configuration, walls and openings: it decides gas or electric |
 | 03 | What can the heat hang from? | Mount per surface, finished heights AFF, recess details |
 | 04 | How cold are the evenings? | Cover and climate factors stated; mounting height by use |
-| 05 | Which heater, how many, which controls? | Model and count per zone, controller and channels, wall switch, app or BMS |
+| 05 | Which heater, how many, which controls? | Model and count per zone, controller and channels, app or BMS |
 | 06 | Is the power in before the ceiling closes? | Amps per heater, circuits at 125%, gas load, rough-in, code path |
 
 ## Question 01. Map The Heat Before The Ceiling Fills Up
@@ -442,7 +442,7 @@ More cities are restricting new gas connections and portable propane, and client
 | Platinum 4500 W | 143[^s5] |
 | Freestanding gas | 215[^s12] |
 
-**Worked example.** A 24 × 16 ft covered dining terrace, two sides open, cool evenings: 384 ft², about 19 seats. Tungsten Electric 6000 W: 160 × 1.1 × 0.85 = 150 ft² effective; 384 ÷ 150 = 2.6, so **three heaters** in a row, each on its own Affinity Smart-Heat Dimmer channel (a 5-channel controller), with a wall switch and the app.
+**Worked example.** A 24 × 16 ft covered dining terrace, two sides open, cool evenings: 384 ft², about 19 seats. Tungsten Electric 6000 W: 160 × 1.1 × 0.85 = 150 ft² effective; 384 ÷ 150 = 2.6, so **three heaters** in a row, each on its own Affinity Smart-Heat Dimmer channel (a 5-channel controller) and the app.
 
 Run each zone through the free [How many heaters? calculator](asset:A03), then send the plan to the Bromic design service for coverage drawings.
 
@@ -472,7 +472,7 @@ Published amps from the product pages[^s5][^s7][^s8][^s9]; Tungsten rows are W �
 
 ### Specify The Controls With Every Heater
 
-Zoning is the efficiency strategy: one channel per zone that opens on its own, each at its own level[^s25]. Every heater schedule carries a controls line: controller and channels, wall switch, and app or BMS.
+Zoning is the efficiency strategy: one channel per zone that opens on its own, each at its own level[^s25]. Every heater schedule carries a controls line: controller and channels and app or BMS.
 
 | Item | Channels | Capacity per channel | Specify with |
 |---|---|---|---|
@@ -484,7 +484,7 @@ Zoning is the efficiency strategy: one channel per zone that opens on its own, e
 
 **Heaters on one channel:** Tungsten 2000 W × 3, 3000 W × 2, 4000 or 6000 W × 1; Platinum 2300 W × 2, 3400 or 4500 W × 1; Cobalt × 1; Eclipse × 1 on an Eclipse controller; built-in gas up to 10 on an On/Off controller[^s13]. The circuit rating can set a lower limit still.
 
-**Write the sequence of operation.** Because BMS mode disables the app[^s17], choose one path and write it in. On path A, the app and wall switches run schedules and overrides. On path B, the BMS drives each zone through the expansion board's Ethernet or 0–10 V interface, with the wall switch kept as the local override. Show the controller, its data and power runs, and each zone's channel on the controls drawing.
+**Write the sequence of operation.** Because BMS mode disables the app[^s17], choose one path and write it in. On path A, the app run schedules and overrides. On path B, the BMS drives each zone through the expansion board's Ethernet or 0–10 V interface kept as the local override. Show the controller, its data and power runs, and each zone's channel on the controls drawing.
 
 Controllers are IP54, −4 to 86 °F; 2.4 GHz Wi-Fi, Bluetooth about 30 ft, optional Ethernet; UL 60730-1[^s13]. Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately. Control4, Crestron and Lutron compatibility varies and may need extra hardware[^s2][^s17]. [[VERIFY: controller capacities, Cobalt and gas compatibility (spec table vs FAQ), and Tungsten Freestanding Gas controls — Product team]]
 
@@ -507,7 +507,7 @@ Zone, heaters, mount, controls and circuits for six spaces, each like a real Bro
 | Zone | 24 × 16 ft, 384 ft², about 19 seats; covered, two sides open | 20 × 14 ft, 280 ft², about 14 seats; covered, two sides screened |
 | Heaters | 3 × Tungsten Smart-Heat Electric 6000 W, recessed, in a row | 2 × Tungsten Smart-Heat Electric 6000 W |
 | Mount | Recess kits between the joists, 96 in or more AFF | Pitched-ceiling adaptor near each eave; post vertical, heater level |
-| Controls | Affinity Smart-Heat Dimmer, 5-channel (one heater a channel), wall switch, app | Affinity Smart-Heat Dimmer, 2-channel, wall switch, app |
+| Controls | Affinity Smart-Heat Dimmer, 5-channel (one heater a channel), app | Affinity Smart-Heat Dimmer, 2-channel, app |
 | Circuits | 3 × 25.0 A at 240 V; conductors and OCPD at 31.3 A or more | 2 × 25.0 A at 240 V; conductors and OCPD at 31.3 A or more |
 | Placement | A row parallel to the open edge, over the table and the lounge; the zones meet and overlap | One heater near the house wall over the sofa, one near the open side over the table, each facing the seats |
 
@@ -522,7 +522,7 @@ Zone, heaters, mount, controls and circuits for six spaces, each like a real Bro
 | Zone | 22 × 14 ft, 308 ft², about 15 seats; partly covered | 30 × 10 ft, 300 ft², about 15 seats; covered |
 | Heaters | 3 × Tungsten Smart-Heat Electric 4000 W | 3 × Tungsten Smart-Heat Electric 4000 W, recessed |
 | Mount | Single post on the perimeter beams, tilted no more than 30° toward the seats | Recess kits in a row parallel to the house wall, at least 500 mm from it |
-| Controls | Affinity Smart-Heat Dimmer, 5-channel (three in use), wall switch, app | Affinity Smart-Heat Dimmer, 5-channel (three in use), wall switch, app |
+| Controls | Affinity Smart-Heat Dimmer, 5-channel (three in use), app | Affinity Smart-Heat Dimmer, 5-channel (three in use), app |
 | Circuits | 3 × 16.7 A at 240 V; conductors and OCPD at 20.8 A or more | 3 × 16.7 A at 240 V; conductors and OCPD at 20.8 A or more |
 | Placement | Heaters on the open edge face back in, over the bar stools and the lounge, never over the grill | Evenly spaced over each seating group, so the row reads as part of the ceiling |
 
@@ -537,7 +537,7 @@ Zone, heaters, mount, controls and circuits for six spaces, each like a real Bro
 | Zone | 20 × 12 ft, 240 ft², about 12 seats; covered, one side open | 12 seats, 240 ft²; open to the sky |
 | Heaters | 2 × Tungsten Smart-Heat Electric 6000 W | 2 × Platinum Smart-Heat Gas 39,800 Btu/h |
 | Mount | Angled wall brackets on the glazing frame, 72 in or more AFF | On the house wall, 96 in or more, heat deflectors above |
-| Controls | Affinity Smart-Heat Dimmer, 2-channel, wall switch, app | Affinity Smart-Heat On/Off, one channel (up to 10 gas heaters), wall switch, app |
+| Controls | Affinity Smart-Heat Dimmer, 2-channel, app | Affinity Smart-Heat On/Off, one channel (up to 10 gas heaters), app |
 | Circuits or supply | 2 × 25.0 A at 240 V; conductors and OCPD at 31.3 A or more | Gas sized to NFPA 54 for 79,600 Btu/h; 110 V, 2 A at each heater |
 | Placement | Mounted high on the frame and angled down into the lounge and the dining table | Built-in gas for a large, open terrace; a licensed gas fitter runs the line |
 
@@ -554,7 +554,7 @@ Plan the rough-in while the ceiling is open and the wiring goes in once, hidden,
 | 1. Frame | Mark each heater's place and add blocking |
 | 2. Rough-in | Circuits, junction boxes, recess kits, the controller's spot |
 | 3. Ceiling closes | The wiring is hidden, exactly where the heaters hang |
-| 4. Heaters fitted | Heaters, controller, wall switch and app set up |
+| 4. Heaters fitted | Heaters, controller and app set up |
 
 **Rough-in checklist**
 
@@ -603,7 +603,7 @@ Send plans, sections or photos to the Bromic design service, and our team return
 - [ ] Manual pages: mounting heights and clearances
 - [ ] Listing and certification mark
 - [ ] Wiring diagram, amps and circuit schedule
-- [ ] Controls schedule: controller, channels, wall switch, app or BMS
+- [ ] Controls schedule: controller, channels, app or BMS
 - [ ] Recess, pole or deflector details
 - [ ] Coverage drawing from the design service; warranty terms
 

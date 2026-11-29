@@ -34,7 +34,7 @@ images do not display, and few carry a number a reader can use.
 | Segment | Residential · restaurant · hotel · marine · workplace · multifamily · healthcare |
 | Architect / designer / builder / installer | Names, with permission to credit |
 | Products | Model, wattage or BTU, finish, quantity, mounting (recess kit, pole, bracket) |
-| Controls | Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, wall switch, Bromic Smart-Heat app, number of zones. **Never blank** |
+| Controls | Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, Bromic Smart-Heat app, number of zones. **Never blank** |
 | Heated area | ft² (m² second, for AU/EU editions) |
 | Installed | Month and year |
 | Photography | Photographer credit, with the licence for web, print and social |

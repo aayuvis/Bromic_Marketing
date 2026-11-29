@@ -72,7 +72,7 @@ sources:
     title: "Outdoor Lookbook 2026"
     year: 2026
     url: sources/Bromic_Lookbook_2026.pdf
-    supports: "Affinity Smart-Heat Controls: On/Off, Dimmer, Eclipse controller, manual wall switch; app schedules and timers; Wi-Fi and app features need compatible Affinity controls, sold separately; Tungsten Freestanding anti-tilt; Eclipse Freestanding weighted base"
+    supports: "Affinity Smart-Heat Controls: On/Off, Dimmer, Eclipse controller; app schedules and timers; Wi-Fi and app features need compatible Affinity controls, sold separately; Tungsten Freestanding anti-tilt; Eclipse Freestanding weighted base"
     verified: true
   - id: s8
     publisher: Bromic Heating
@@ -136,7 +136,7 @@ Electric models give off no fumes. Gas models produce carbon monoxide, which you
 
 ## Controls, Part Of Every Safe Installation
 
-Every system runs from its control – an [Affinity Smart-Heat](https://www.bromic.com/controls/) On/Off or Dimmer controller, the Eclipse controller for Eclipse, or a manual wall switch.[^s7] Schedules and timers in the Smart-Heat app switch the warmth off when the evening ends, and Wi-Fi and app features need compatible Affinity controls, sold separately.[^s7]
+Every system runs from its control – an [Affinity Smart-Heat](https://www.bromic.com/controls/) On/Off or Dimmer controller, the Eclipse controller for Eclipse.[^s7] Schedules and timers in the Smart-Heat app switch the warmth off when the evening ends, and Wi-Fi and app features need compatible Affinity controls, sold separately.[^s7]
 
 Codes cover placement, supply, ventilation and clearance.[^s1] Confirm every installation with your local building authority and a licensed electrician or gas fitter, and read the [installation manual](https://www.bromic.com/technical-resources/) for your model.
 

@@ -69,6 +69,6 @@ Veel moderne ruimtes nemen beide: Platinum boven de lounge, Eclipse boven de eet
 
 ## Elke stijl met zijn bediening
 
-Welke uitstraling je ook kiest, elke verwarmer krijgt zijn bediening: een Affinity Smart-Heat On/Off- of Dimmer-regelaar voor Tungsten en Platinum, de Affinity Eclipse-regelaar voor Eclipse en een wandschakelaar.[^s1] Wifi- en appfuncties vereisen compatibele Affinity Smart-Heat Controls, apart verkrijgbaar.[^s3]
+Welke uitstraling je ook kiest, elke verwarmer krijgt zijn bediening: een Affinity Smart-Heat On/Off- of Dimmer-regelaar voor Tungsten en Platinum, de Affinity Eclipse-regelaar voor Eclipse en de Bromic Smart-Heat app.[^s1] Wifi- en appfuncties vereisen compatibele Affinity Smart-Heat Controls, apart verkrijgbaar.[^s3]
 
 Kleuren die bij het frame passen vind je bij [kleuren en afwerkingen](item:RES-CO-KB7). De ontwerpservice van Bromic plaatst en tekent de verwarmers voor jouw ruimte.[^s3]

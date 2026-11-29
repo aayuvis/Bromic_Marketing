@@ -60,7 +60,7 @@ sources:
     verified: false
   - id: s6
     publisher: Bromic Heating
-    title: "Affinity Smart-Heat controllers, manual wall switch and expansion board product pages"
+    title: "Affinity Smart-Heat controllers and expansion board product pages"
     year: 2026
     url: https://www.bromic.com/product/affinity-smart-heat-on-off-controllers/
     supports: "On/Off and Dimmer controllers 6 kW per channel at 208–277 V; On/Off IP54; Eclipse controller one heater per channel; wall switch 20 A, 120–277 V; expansion board adds Ethernet and 0–10 V for BMS and home automation; UL 60730-1 and CAN/CSA E60730-1"
@@ -153,7 +153,7 @@ Tungsten Smart-Heat® Electric runs on 220–240 V and 208 V, and the 4000 W and
 
 Every Bromic heater is paired with Affinity Smart-Heat® Controls, so the warmth is always exactly where, and when, your client wants it. Every recommendation in this guide includes them.
 
-- **Affinity Smart-Heat On/Off controller.** Switches heaters on and off by zone, by app or wall switch. Plan for 6 kW per channel at 208–277 V; IP54 enclosure.[^s6]
+- **Affinity Smart-Heat On/Off controller.** Switches heaters on and off by zone, by app. Plan for 6 kW per channel at 208–277 V; IP54 enclosure.[^s6]
 - **Affinity Smart-Heat Dimmer controller.** Sets heat output by zone, so owners turn it down on mild nights. Plan for 6 kW per channel at 208–277 V.[^s6]
 - **Affinity Eclipse controller.** Runs Eclipse heat and rim lighting. Plan for one Eclipse heater per channel.[^s6]
 - **Manual wall switch.** Local on and off, single or dual. Plan for 20 A, 120–277 V; indoor or outdoor kit.[^s6]
@@ -209,7 +209,7 @@ Partners receive an additional year of warranty coverage on qualifying products 
 Clients compare quotes, and most look alike, with a heater, a price and a date. With a little more care, yours stays in their mind.
 
 - **Send a heating plan with the quote.** A Bromic design plan shows where each heater goes and the space it warms, turning a line item into a picture of the evening ahead.[^s10]
-- **Quote the complete system.** Heaters, controllers, wall switch and app set-up belong in one price, because a heater is a finished job once its controls are in, and the client feels the difference on the first cold night.
+- **Quote the complete system.** Heaters, controllers and app set-up belong in one price, because a heater is a finished job once its controls are in, and the client feels the difference on the first cold night.
 - **Offer the pre-wire on every patio.** Rough-in at framing costs far less than opening a finished soffit later, and it lets the owner add heat after they move in. [[VERIFY: typical rough-in cost range from partner electricians — US field sales]]
 - **Talk about safety plainly.** Dedicated circuits, the right mounting height and outdoor-rated controls build confidence, and clients trust the contractor who explains why.
 - **Show it working.** A heated patio at dusk sells the next one. Ask to photograph the finished job; as a Bromic partner you can have projects featured (below).

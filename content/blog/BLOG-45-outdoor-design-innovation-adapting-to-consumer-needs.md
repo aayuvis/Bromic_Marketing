@@ -82,7 +82,7 @@ For Selzer, every product came back to comfort, because when people are comforta
 
 The structure, the circuit and the controls are best decided together. Both companies offer design help and education sessions for architects, which the guests said save time and lead to better-informed solutions[^s1].
 
-On a real project, that means the heater's mounting plane, recess depth and power run are on the drawings before the pergola is ordered, and the controls are chosen alongside the heater: an Affinity Smart-Heat On/Off or Dimmer controller, a wall switch, and the Bromic Smart-Heat app for zones, schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately. Integration with Control4, Crestron or Lutron is possible, though compatibility varies by system[^s4].
+On a real project, that means the heater's mounting plane, recess depth and power run are on the drawings before the pergola is ordered, and the controls are chosen alongside the heater: an Affinity Smart-Heat On/Off or Dimmer controller and the Bromic Smart-Heat app for zones, schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately. Integration with Control4, Crestron or Lutron is possible, though compatibility varies by system[^s4].
 
 Our [architects and designers](https://www.bromic.com/architects-designers/) page holds BIM files and spec sheets, and [Design Your Space](https://www.bromic.com/design-your-space/) returns a tailored layout with coverage drawings.
 

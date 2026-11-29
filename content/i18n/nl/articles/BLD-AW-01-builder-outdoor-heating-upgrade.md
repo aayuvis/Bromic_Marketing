@@ -145,7 +145,7 @@ De succesvolste pakketten vragen de koper om één beslissing en voegen één re
 | Onderdeel van het pakket | Wat het op de bouwplaats betekent | Opmerkingen |
 |---|---|---|
 | Verwarmers | Tungsten Smart-Heat Electric Classic of Select, 2, 3, 4 of 6 kW, op de balk, muur, plafond of één paal; of Platinum Smart-Heat Electric, 2300 W, 3400 W of 4500 W, inbouw, plafond- of muurmontage | Tungsten ca. 6, 9, 12 of 15 m² naar vermogen[^s11]; Platinum ca. 6,0–13,3 m² per verwarmer, afhankelijk van model en maat[^s9] |
-| Bediening | Affinity Smart-Heat On/Off- of Dimmer-regelaar, plus een handmatige wandschakelaar | Bediening hoort bij het pakket en is geen extraatje |
+| Bediening | Affinity Smart-Heat On/Off- of Dimmer-regelaar en de Bromic Smart-Heat app | Bediening hoort bij het pakket en is geen extraatje |
 | App en smart home | Bromic Smart-Heat-app voor zones, schema's en timers; werkt met Alexa, Google Assistant, Control4, Crestron en Lutron | Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht; integratie kan extra hardware vragen[^s9] |
 | Elektra | Eigen groep per verwarmer of zone, aangelegd voordat gipsplaat of overstek dichtgaat | Zie de [checklist voor voorbekabeling](item:BLD-IN-01) |
 | Montage | Inbouwsets: Platinum komt vlak, Tungsten Select wordt ingebouwd met de inbouwset voor geringe inbouwdiepte met dubbele ventilatoren, in een holte van 190 mm[^s11]; muurmontage ten minste 1,83 m boven de vloer, plafondmontage ten minste 2,44 m (afhankelijk van het vermogen) | Controleer dit met de producthandleiding en uw gemeente |
@@ -190,7 +190,7 @@ In de meeste nieuwbouwwoningen is het nog meerwerk. Aannemers die elk overdekt t
 Elektrisch is voor de meeste overdekte terrassen het eenvoudigste pakket, zonder afvoer en zonder gasleiding, alleen een eigen groep en een regelaar aan de muur. Gas past bij grotere, meer open ruimten waar al een gasaansluiting is, en de ontwerpservice van Bromic kan beide berekenen.
 
 ### Welke bediening heeft een verwarmd terras nodig?
-Minimaal een Affinity Smart-Heat On/Off- of Dimmer-regelaar en een wandschakelaar. Bediening via de app, schema's en spraakbediening vereisen compatibele Affinity-bediening, die apart wordt verkocht.
+Minimaal een Affinity Smart-Heat On/Off- of Dimmer-regelaar. Bediening via de app, schema's en spraakbediening vereisen compatibele Affinity-bediening, die apart wordt verkocht.
 
 ### Verhoogt verwarming de verkoopwaarde?
 Geen enkel onderzoek kijkt alleen naar terrasverwarming. Amerikaanse makelaars schatten de kostenterugwinning en tevredenheid bij nieuwe terrassen hoog in[^s5], en warmte is wat de ruimte in meer maanden van het jaar laat genieten.

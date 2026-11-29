@@ -35,7 +35,7 @@ sources:
     title: "Tungsten Smart-Heat Electric product page (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "2000/3000/4000/6000 W, 65/100/130/160 ft²; 4000 and 6000 W have two separately controllable elements; 220–240 V, 208 V, 277 V on 4000/6000 W; Affinity On/Off or Dimmer, manual wall switch"
+    supports: "2000/3000/4000/6000 W, 65/100/130/160 ft²; 4000 and 6000 W have two separately controllable elements; 220–240 V, 208 V, 277 V on 4000/6000 W; Affinity On/Off or Dimmer"
     verified: false
   - id: s3
     publisher: Bromic Heating

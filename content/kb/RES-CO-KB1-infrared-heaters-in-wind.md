@@ -64,7 +64,7 @@ Medium wave has limited sensitivity to wind, while long wave is the most easily 
 - Start by mapping the wind. Proximity to water and prevailing wind direction are part of Bromic's planning checklist.[^s1]
 - A screen, wall or planting on the windward side lets your heaters work far harder for you.[^s1] With gas, keep the walls as open as its manual sets;[^s3] electric heaters burn nothing and carry no openness rule.
 - Allow a little more heat on exposed ground. Coverage varies with environment and installation, and coastal and exposed sites often need more heaters or more output than a sheltered courtyard.[^s2]
-- Let the controls respond to the evening. A Dimmer or Eclipse controller lets you turn up output when the breeze rises. Every installation needs its control – Affinity On/Off, Dimmer or Eclipse controller, or a wall switch; app features need compatible Affinity controls, sold separately.[^s2]
+- Let the controls respond to the evening. A Dimmer or Eclipse controller lets you turn up output when the breeze rises. Every installation needs its control – Affinity On/Off, Dimmer or Eclipse controller; app features need compatible Affinity controls, sold separately.[^s2]
 
 ## Key takeaways
 

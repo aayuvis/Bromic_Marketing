@@ -85,7 +85,7 @@ translation_status: machine-draft
 native_reviewer: "[[VERIFY: native reviewer — Bromic Benelux distributor]]"
 ---
 
-Een inbouwverwarmer begint met vier controles: een plafondbeplating van 10–30 mm dik, een holte die diep genoeg is voor de inbouwkit (180 mm voor de Platinum Low Clearance-kit, tot ongeveer 535 mm voor Tungsten), een constructie die de verwarmer draagt en droog blijft, en een aparte groep met Affinity Smart-Heat-bediening en een wandschakelaar. Elk daarvan hoort op de tekeningen, ruim voordat het plafond dichtgaat.
+Een inbouwverwarmer begint met vier controles: een plafondbeplating van 10–30 mm dik, een holte die diep genoeg is voor de inbouwkit (180 mm voor de Platinum Low Clearance-kit, tot ongeveer 535 mm voor Tungsten), een constructie die de verwarmer draagt en droog blijft, en een aparte groep met Affinity Smart-Heat-bediening en de Bromic Smart-Heat app. Elk daarvan hoort op de tekeningen, ruim voordat het plafond dichtgaat.
 
 *Volg de installatiehandleiding van het exacte model en de exacte kit. Elektrisch werk moet worden uitgevoerd door een vakbekwaam elektrotechnisch installateur volgens de geldende voorschriften: in Nederland NEN 1010, in de VS doorgaans [NFPA 70](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70)[^s8]. Stem de eisen af met uw gemeente.*
 
@@ -130,7 +130,7 @@ Eenmaal ingebouwd hoort de verwarmer voorgoed bij de architectuur, dus de bedien
 
 De Bromic Smart-Heat app voegt zones, schema's en timers toe. Voor wifi- en app-functies zijn compatibele Affinity Smart-Heat Controls nodig, die apart worden verkocht[^s7]. Plaats de regelaar zo dat hij ook na het sluiten van het plafond nog bereikbaar is voor onderhoud.
 
-<div class="diagram">Diagram: plafonddoorsnede door een ingebouwde Platinum-verwarmer met de dikte van de beplating, de diepte van de holte per kit, balken en klossen, de groep van de verwarmer en de aparte voeding van de ventilator van de Low Clearance-kit, en de Affinity-regelaar en wandschakelaar aan de wand</div>
+<div class="diagram">Diagram: plafonddoorsnede door een ingebouwde Platinum-verwarmer met de dikte van de beplating, de diepte van de holte per kit, balken en klossen, de groep van de verwarmer en de aparte voeding van de ventilator van de Low Clearance-kit, en de Affinity-regelaar en de Bromic Smart-Heat app aan de wand</div>
 
 ## Wat er op de tekeningen hoort
 
@@ -139,7 +139,7 @@ De Bromic Smart-Heat app voegt zones, schema's en timers toe. Voor wifi- en app-
 - [ ] Montagehoogte: minstens 2,4 m boven de afgewerkte vloer[^s4]
 - [ ] Afstanden uit de handleiding, plus lampen, ventilatoren en sprinklers
 - [ ] Groep, leidingtracé en aansluitdoos; de voeding van de ventilator bij een Low Clearance-kit
-- [ ] Plaats van de Affinity-regelaar, de wandschakelaar en de uitbreidingskaart
+- [ ] Plaats van de Affinity-regelaar en de uitbreidingskaart
 
 Voor het detailleren van een overstek, zie [kan een verwarmer in een overstek worden ingebouwd?](item:ARC-IN-KB1)
 
@@ -155,7 +155,7 @@ Vaak wel. De Low Clearance-kit past tussen standaard balken, bij renovatie net z
 
 ### Heeft een inbouwverwarmer speciale bediening nodig?
 
-Hij gebruikt dezelfde bediening als elke elektrische Bromic-verwarmer, een Affinity On/Off- of Dimmer-regelaar en een handmatige wandschakelaar[^s4]. Een Low Clearance-kit heeft daarnaast een voeding voor de ventilator nodig[^s3].
+Hij gebruikt dezelfde bediening als elke elektrische Bromic-verwarmer, een Affinity On/Off- of Dimmer-regelaar en de Bromic Smart-Heat app[^s4]. Een Low Clearance-kit heeft daarnaast een voeding voor de ventilator nodig[^s3].
 
 ### Mag isolatie een inbouwverwarmer raken?
 

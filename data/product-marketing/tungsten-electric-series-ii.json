@@ -158,7 +158,7 @@
   {
    "id": "controls",
    "name": "Ease of controls",
-   "what": "Affinity Smart-Heat® Controls: dimming, app, schedules, zones, wall switch",
+   "what": "Affinity Smart-Heat® Controls: dimming, app, schedules, zones",
    "proposed": false
   },
   {
@@ -537,9 +537,9 @@
   {
    "benefit": "controls",
    "change": "same",
-   "s1": "Affinity Smart-Heat® On/Off and Dimmer controllers and the manual wall switch; the two elements on 4000/6000 W can be switched separately.",
+   "s1": "Affinity Smart-Heat® On/Off and Dimmer controllers and the Bromic Smart-Heat app; the two elements on 4000/6000 W can be switched separately.",
    "s2": "Same Affinity Smart-Heat® Controls, with the Affinity Dimmer as the recommended controller for the dual-element 4 and 6 kW models; app timers and schedules.",
-   "so_what": "Nothing new to learn for installers or homeowners: the same app, dimmer and wall switch."
+   "so_what": "Nothing new to learn for installers or homeowners: the same app, dimmer."
   },
   {
    "benefit": "install_flex",

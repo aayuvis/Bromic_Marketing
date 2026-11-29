@@ -233,7 +233,7 @@ Die bestgeführten Terrassen sind auch die wärmsten, mit Wärme genau dort, wo 
 - Wärme, die die ganze Nacht über einer leeren Terrasse läuft, ist Marge, die leise verloren geht.
 - Wärme im Freien lässt sich nicht über einen Thermostat halten, deshalb hält eine präzise Steuerung die Kosten im Griff.[^s14] Die Betriebskosten folgen einer Formel, die Sie mit Ihrem Team teilen können: kW × Ihr Preis je kWh.
 
-**Einschätzung von Bromic.** Der Heizstrahler bestimmt, was möglich ist, und die Steuerung prägt, was es kostet. Deshalb schließt jede Empfehlung von Bromic ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät oder das Eclipse-Steuergerät, einen Wandschalter und die Bromic Smart-Heat App.
+**Einschätzung von Bromic.** Der Heizstrahler bestimmt, was möglich ist, und die Steuerung prägt, was es kostet. Deshalb schließt jede Empfehlung von Bromic ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät oder das Eclipse-Steuergerät und die Bromic Smart-Heat App.
 
 **Planungsschritt.** Teilen Sie die Wärme in Zonen nach Bereichen und Servicestationen, planen Sie sie nach dem Reservierungsbuch und nutzen Sie Leistungsstufen (Eclipse läuft mit 33, 66 oder 100 %).[^s15] Zonen, Zeitpläne und Timer in der App setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind. Die Fünf-Jahres-Kosten je Energieträger finden Sie im [Kostenvergleich](item:COM-CO-01).
 
@@ -315,7 +315,7 @@ Geburtstage, Verkostungen und lange Feiern bringen Gäste zurück, und die Terra
 
 **Einschätzung von Bromic.** Wärme, die zugleich Licht ist, wie Eclipse mit dimmbarer Ringbeleuchtung, lässt eine einzige Leuchte Szene und Temperatur bestimmen.[^s15]
 
-**Planungsschritt.** Behandeln Sie die Terrasse wie einen Raum, den Gäste buchen können, beheizt in Zonen, die Ihren Bereichen für geschlossene Gesellschaften entsprechen, jede mit eigenem Affinity-Steuergerät und Wandschalter.
+**Planungsschritt.** Behandeln Sie die Terrasse wie einen Raum, den Gäste buchen können, beheizt in Zonen, die Ihren Bereichen für geschlossene Gesellschaften entsprechen, jede mit eigenem Affinity-Steuergerät und die Bromic Smart-Heat App.
 
 **Bromic-Projekt.** [Pink Hill Hotel](https://www.bromic.com/case-study/eclipse-electric-and-tungsten-electric-at-pink-hill-hotel/), Australien: Ein Pub mit Livemusik kombiniert Eclipse- und Tungsten-Electric-Heizstrahler mit Voreinstellungen am Eclipse Dimmer Controller.
 

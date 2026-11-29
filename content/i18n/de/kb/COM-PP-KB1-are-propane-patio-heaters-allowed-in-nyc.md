@@ -64,7 +64,7 @@ Auch die Anlieferung von Flüssiggas ist geregelt: Der Fire Code verbietet, gene
 
 ## Bromic-Heizstrahler für eine Terrasse in New York
 
-Elektrische Wärme passt am besten zu New York. Platinum Smart-Heat Electric (2300, 3400 oder 4500 W, ca. 6–13 m²) wird an Wand, Untersicht oder Markisengestell montiert, mit einem Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und einem Wandschalter. Eclipse Smart-Heat Electric (ca. 11 m²) vereint Wärme und Licht an einer Stange, mit dem Eclipse-Steuergerät. WLAN- und App-Funktionen – Zonen, Zeitpläne, Timer – erfordern kompatible Affinity Smart-Heat Controls, die separat erhältlich sind.
+Elektrische Wärme passt am besten zu New York. Platinum Smart-Heat Electric (2300, 3400 oder 4500 W, ca. 6–13 m²) wird an Wand, Untersicht oder Markisengestell montiert, mit einem Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät. Eclipse Smart-Heat Electric (ca. 11 m²) vereint Wärme und Licht an einer Stange, mit dem Eclipse-Steuergerät. WLAN- und App-Funktionen – Zonen, Zeitpläne, Timer – erfordern kompatible Affinity Smart-Heat Controls, die separat erhältlich sind.
 
 ## Bevor Sie den Antrag stellen
 

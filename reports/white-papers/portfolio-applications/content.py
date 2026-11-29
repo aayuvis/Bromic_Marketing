@@ -48,7 +48,7 @@ def card(i, t, show, why, ctl, sell):
             f'<div class="kv"><b>Controls</b><span>{ctl}</span></div><div class="kv"><b>Sell it to</b><span>{sell}</span></div></div></div>')
 
 
-AFF = 'Affinity On/Off or Dimmer, with a wall switch'
+AFF = 'Affinity On/Off or Dimmer and the Bromic Smart-Heat app'
 A1 = pg('apps', 'Under The Roof', 'Warmth For Every Kind Of Ceiling',
   ('html', '<div class="aps">' +
    card('w-connecticut-privateresidence-tungstenelectri-3', 'Covered Patio Or Porch', 'Tungsten Select', 'Slim, on one post, in black, white or graphite. Classic gives the same warmth at an entry price.', AFF, 'Homeowners finishing a patio, and their builders.') +
@@ -62,7 +62,7 @@ A2 = pg('apps', 'The Considered Room', 'Heat You Feel, Not See',
 A3 = pg('apps', 'Open Air And Hospitality', 'Warmth Wherever The Evening Goes',
   ('html', '<div class="aps">' +
    card('l-018-151', 'Lawn, Pool, No Roof', 'Eclipse Freestanding · Tungsten Gas tower', 'Eclipse arches heat and light over the sofa; the Tungsten tower runs on propane or natural gas.', 'Eclipse Dimmer and remote; the tower at its own knob', 'Pool decks, lawns and open terraces.') +
-   card('w-tungsten-gas-500-fiddler-sydney-2-1', 'Restaurant And Bar', 'Tungsten Gas · Platinum Gas', 'Compact gas heads on beams or drop poles, switched by zone; Platinum Gas for the front of house.', 'Affinity On/Off or a manual wall switch', 'Restaurant, bar and hotel owners.') +
+   card('w-tungsten-gas-500-fiddler-sydney-2-1', 'Restaurant And Bar', 'Tungsten Gas · Platinum Gas', 'Compact gas heads on beams or drop poles, switched by zone; Platinum Gas for the front of house.', 'Affinity On/Off and the Bromic Smart-Heat app', 'Restaurant, bar and hotel owners.') +
    card('w-platinum-electric-del-friscos-century-city-2', 'Rooftop Or Commercial Terrace', 'Tungsten Select · Platinum Electric', 'Tungsten up to 6 kW at 208, 240 or 277 V; Platinum on drop poles under high ceilings.', AFF, 'Hotels, restaurants and property owners.') + '</div>'))
 
 QS = [('Is there a roof, wall or post?', 'No: Eclipse Freestanding or the Tungsten Gas tower. Yes: mount it, and choose by ceiling.'),
@@ -71,7 +71,7 @@ QS = [('Is there a roof, wall or post?', 'No: Eclipse Freestanding or the Tungst
 floor = pg('floor', 'On The Floor', 'Three Questions, The Right Heater',
   ('html', '<div class="steps">' + ''.join(f'<div><span>{i}</span><h3>{q}</h3><p>{a}</p></div>' for i, (q, a) in enumerate(QS, 1)) + '</div>'),
   ('h4', 'Then close with the controls'),
-  ('p', 'Every heater leaves with its control: Affinity On/Off or Dimmer for Tungsten and Platinum, the Eclipse controller for Eclipse, and a wall switch. App features need compatible Affinity controls, sold separately.'),
+  ('p', 'Every heater leaves with its control: Affinity On/Off or Dimmer for Tungsten and Platinum, the Eclipse controller for Eclipse. App features need compatible Affinity controls, sold separately.'),
   ('photo', 'w-bromic-heating-app-blog-image', 300, 'The Bromic app.', '50% 40%'))
 
 smart = pg('issue', 'Controls', 'One App For Every Heater',

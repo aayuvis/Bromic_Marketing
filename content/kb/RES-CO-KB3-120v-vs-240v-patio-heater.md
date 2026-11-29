@@ -34,7 +34,7 @@ sources:
     title: "Tungsten Smart-Heat Electric product page (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "2000/3000/4000/6000 W; 65/100/130/160 ft²; 220–240 V, 208 V, 277 V on 4000/6000 W; Affinity On/Off or Dimmer, manual wall switch"
+    supports: "2000/3000/4000/6000 W; 65/100/130/160 ft²; 220–240 V, 208 V, 277 V on 4000/6000 W; Affinity On/Off or Dimmer"
     verified: false
   - id: s3
     publisher: Bromic Heating
@@ -77,7 +77,7 @@ A standard US outlet supplies 120 V, and a heater on an ordinary 15 A household 
 | Supply | Any outdoor outlet | A dedicated circuit from the panel, run by a licensed electrician |
 | Voltage options | 120 V | Tungsten Select 208, 240 or 277 V (the 2 kW is 240 V only); Tungsten Coastal 208 or 240 V; Platinum 208 or 240 V[^s3][^s6] |
 | Mounting | Tabletop, stand or bracket | Wall, ceiling, pole or recessed |
-| Controls | On-unit switch | Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, or a manual wall switch |
+| Controls | On-unit switch | Affinity Smart-Heat On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app |
 
 A 240 V plug will not fit a 120 V outlet, and adapters are never the answer.[^s1]
 
@@ -88,7 +88,7 @@ Choose the model built for the supply you have: on a 208 V supply, a 208 V model
 ## Where Each One Fits
 
 - **A balcony chair or a quick warm-up:** a 120 V plug-in can be enough.
-- **A dining table, lounge or covered patio:** a built-in heater on its own circuit. Tungsten Smart-Heat® Electric and Platinum Smart-Heat® Electric are hard-wired and paired with Affinity Smart-Heat® Controls: an On/Off or Dimmer controller, or a manual wall switch.[^s2][^s3]
+- **A dining table, lounge or covered patio:** a built-in heater on its own circuit. Tungsten Smart-Heat® Electric and Platinum Smart-Heat® Electric are hard-wired and paired with Affinity Smart-Heat® Controls: an On/Off or Dimmer controller.[^s2][^s3]
 - **A spot with no wall or ceiling to mount on:** Eclipse Smart-Heat® Freestanding runs at 2,900 W on 220–240 V and comes with its Eclipse Dimmer Controller and remote.[^s4] [[VERIFY: Eclipse Freestanding plug type and whether a 240 V outdoor receptacle is required — Product team]]
 
 App schedules, zones and voice control need compatible Affinity Smart-Heat Controls, sold separately.[^s5] Every new circuit is a job for a licensed electrician; confirm the work and any permit with your local building authority.

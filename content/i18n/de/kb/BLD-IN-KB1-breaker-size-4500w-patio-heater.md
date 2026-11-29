@@ -73,7 +73,7 @@ Bestellen Sie einen Heizstrahler, der für die Spannung vor Ort ausgelegt ist. I
 - Die Absicherung darf den Höchstwert auf dem Typenschild des Heizstrahlers nie überschreiten.
 - Lange Leitungen brauchen wegen des Spannungsfalls unter Umständen einen größeren Querschnitt.
 - An einem gemeinsamen Stromkreis rechnen Sie den Strom aller Heizstrahler zusammen; ein Heizstrahler je Stromkreis hält die Planung einfacher.
-- Der Stromkreis läuft über das zugehörige Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und einen Wandschalter[^s1]. Prüfen Sie deshalb die zulässige Last des Steuergeräts [[VERIFY: Affinity controller maximum load — Produktteam]].
+- Der Stromkreis läuft über das zugehörige Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät[^s1]. Prüfen Sie deshalb die zulässige Last des Steuergeräts [[VERIFY: Affinity controller maximum load — Produktteam]].
 
 ## Bevor die Leitungen verlegt werden
 
@@ -81,7 +81,7 @@ Bestellen Sie einen Heizstrahler, der für die Spannung vor Ort ausgelegt ist. I
 - Strom bei 230 V berechnet.
 - Absicherung und Leitungsquerschnitt vom Elektrofachbetrieb nach DIN VDE 0100 festgelegt, für Belastbarkeit und Leitungslänge.
 - Absicherung innerhalb des Höchstwerts auf dem Typenschild.
-- Steuergerät und Wandschalter im Stromlaufplan eingetragen.
+- Steuergerät und die Bromic Smart-Heat App im Stromlaufplan eingetragen.
 
 [^s1]: Bromic, Lookbook 2026.
 [^s2]: EC&M, NEC-Anforderungen an Geräte (Article 422; Article 100 zur Dauerlast) – US-Vorschrift.

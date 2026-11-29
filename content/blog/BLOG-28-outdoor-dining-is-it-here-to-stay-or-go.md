@@ -158,7 +158,7 @@ The restaurants that keep their patios full through the cooler months plan the c
 
 - **Cover what you can.** A roof or awning holds the warmth in and allows fixed heaters overhead.
 - **Warm the guests where they sit.** Radiant heat warms people directly, without heating the air around them. Over tables, Platinum Smart-Heat Electric mounts in the soffit or on the wall; where nothing can be mounted, the Eclipse Smart-Heat Freestanding Electric or the Tungsten Smart-Heat Freestanding Gas moves with the layout.[^s10]
-- **Control it precisely.** Platinum runs on an Affinity Smart-Heat On/Off or Dimmer controller and a wall switch, and Eclipse on the Eclipse controller, stepping through 33, 66 and 100%. Zones and schedules come through the Bromic Smart-Heat app; Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately.[^s10] [[VERIFY: control options for Tungsten Freestanding Gas — Product team]]
+- **Control it precisely.** Platinum runs on an Affinity Smart-Heat On/Off or Dimmer controller, and Eclipse on the Eclipse controller, stepping through 33, 66 and 100%. Zones and schedules come through the Bromic Smart-Heat app; Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately.[^s10] [[VERIFY: control options for Tungsten Freestanding Gas — Product team]]
 - **Plan the service.** A longer walk from the kitchen and bar calls for a stocked server station outside.
 
 Patio heaters are not waterproof. Ratings differ by model (Tungsten Smart-Heat Electric is IPX4; Platinum Electric Marine is IPX5), so check the model before it goes anywhere the rain can reach.[^s11] [[VERIFY: IP rating per model — Product team]]

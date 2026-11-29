@@ -110,7 +110,7 @@ Zout dat met opspattend water en aanlandige wind meekomt, slaat neer op metaal e
 - **Maritieme goedkeuring:** Bromic omschrijft hem als de eerste serie buitenverwarmers die door Lloyd's Register is goedgekeurd voor maritieme toepassingen, gecertificeerd volgens ENV5.[^s1][^s5] [[VERIFY: certificaatnummer van Lloyd's Register en de claim "de eerste" — productteam]]
 - **Afwerking:** zwart of wit. Monteer hem aan muur of plafond, of bouw hem in met de [Low Clearance Recess Kit](https://www.bromic.nl/).
 
-**Bediening.** Elke verwarmer wordt gecombineerd met een eigen regelaar, die apart wordt verkocht en niet in de doos zit.[^s1] Kies een [Affinity Smart-Heat On/Off-](https://www.bromic.nl/) of [Dimmer-regelaar](https://www.bromic.nl/), of een handmatige wandschakelaar. Wifi- en Smart-Heat-appfuncties vereisen compatibele Affinity-bediening, die apart wordt verkocht.[^s6] Zet de regelaar op een droge plek.
+**Bediening.** Elke verwarmer wordt gecombineerd met een eigen regelaar, die apart wordt verkocht en niet in de doos zit.[^s1] Kies een [Affinity Smart-Heat On/Off-](https://www.bromic.nl/) of [Dimmer-regelaar](https://www.bromic.nl/) en de Bromic Smart-Heat app. Wifi- en Smart-Heat-appfuncties vereisen compatibele Affinity-bediening, die apart wordt verkocht.[^s6] Zet de regelaar op een droge plek.
 
 ## Garantie op het land en op zee
 
@@ -118,7 +118,7 @@ De [garantiepagina](https://www.bromic.com/warranty/) en de specificatietabel op
 
 ## Tungsten Coastal, in 316 roestvast staal
 
-De collectie Tungsten Smart-Heat Electric Coastal, gelanceerd in oktober 2026, is vervaardigd uit 316 roestvast staal van scheepskwaliteit, in zwart of wit, met het Signature Diamond Pattern-rooster. Ze biedt inbouw met lage inbouwhoogte in scheepskwaliteit, en voor plafond-, muur- en enkele-paalmontage, met een verwarmd oppervlak van ongeveer 5,9–13,4 m² afhankelijk van het model.[^s6] Zoals elke elektrische verwarmer van Bromic werkt ze met Affinity Smart-Heat-bediening en een wandschakelaar; wifi- en app-functies vragen om compatibele Affinity-bediening, apart verkrijgbaar. Zoals heel Tungsten Series II heeft ze 3 jaar garantie op de verwarmer en 7 jaar op de elementen. [[VERIFY: IP-classificatie en vermogens van Tungsten Coastal — productteam]]
+De collectie Tungsten Smart-Heat Electric Coastal, gelanceerd in oktober 2026, is vervaardigd uit 316 roestvast staal van scheepskwaliteit, in zwart of wit, met het Signature Diamond Pattern-rooster. Ze biedt inbouw met lage inbouwhoogte in scheepskwaliteit, en voor plafond-, muur- en enkele-paalmontage, met een verwarmd oppervlak van ongeveer 5,9–13,4 m² afhankelijk van het model.[^s6] Zoals elke elektrische verwarmer van Bromic werkt ze met Affinity Smart-Heat-bediening; wifi- en app-functies vragen om compatibele Affinity-bediening, apart verkrijgbaar. Zoals heel Tungsten Series II heeft ze 3 jaar garantie op de verwarmer en 7 jaar op de elementen. [[VERIFY: IP-classificatie en vermogens van Tungsten Coastal — productteam]]
 
 ## Zorg voor een verwarmer bij zee
 

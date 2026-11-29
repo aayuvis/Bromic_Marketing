@@ -38,7 +38,7 @@ sources:
     title: "Eclipse Smart-Heat Electric product page (spec table and FAQ)"
     year: 2026
     url: https://www.bromic.com/product/eclipse-smart-heat-electric/
-    supports: "2900 W in the spec table (3000 W in the FAQ); 121 ft²; 0/33/66/100% output; 96 in minimum mounting height; 24 in twin pole standard, 8/24/48 in straight, curved and wall-mount poles optional; Affinity Eclipse Controller or Eclipse Dimmer Controller with remote; manual wall switch; 3-year warranty"
+    supports: "2900 W in the spec table (3000 W in the FAQ); 121 ft²; 0/33/66/100% output; 96 in minimum mounting height; 24 in twin pole standard, 8/24/48 in straight, curved and wall-mount poles optional; Affinity Eclipse Controller or Eclipse Dimmer Controller with remote; 3-year warranty"
     verified: false
   - id: s3
     publisher: Bromic Heating

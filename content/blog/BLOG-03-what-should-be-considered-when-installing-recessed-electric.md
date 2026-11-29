@@ -52,7 +52,7 @@ sources:
     title: "Platinum Smart-Heat Electric and Tungsten Smart-Heat Electric product pages (data/product-facts.json)"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-electric/
-    supports: "Platinum 2300/3400/4500 W: 17/22/33 lb; 9.6/14.2/18.8 A at 240 V, 11.1/16.3/21.6 A at 208 V; ceiling mounts at least 96 in; Tungsten 2000–6000 W, 277 V on 4000/6000; controls sold separately: Affinity On/Off or Dimmer, manual wall switch"
+    supports: "Platinum 2300/3400/4500 W: 17/22/33 lb; 9.6/14.2/18.8 A at 240 V, 11.1/16.3/21.6 A at 208 V; ceiling mounts at least 96 in; Tungsten 2000–6000 W, 277 V on 4000/6000; controls sold separately: Affinity On/Off or Dimmer"
     verified: false
   - id: s5
     publisher: Bromic Heating
@@ -84,7 +84,7 @@ sources:
     verified: true
 ---
 
-A recessed heater begins with four checks: a ceiling lining 0.39–1.2 in thick, a cavity deep enough for the recess kit (7.1 in for the Platinum Low Clearance kit, up to 21.1 in for Tungsten), structure that carries the heater and stays dry, and a dedicated circuit with Affinity Smart-Heat controls and a wall switch. Each belongs on the drawings well before the ceiling closes.
+A recessed heater begins with four checks: a ceiling lining 0.39–1.2 in thick, a cavity deep enough for the recess kit (7.1 in for the Platinum Low Clearance kit, up to 21.1 in for Tungsten), structure that carries the heater and stays dry, and a dedicated circuit with Affinity Smart-Heat controls. Each belongs on the drawings well before the ceiling closes.
 
 *Follow the installation manual for the exact model and kit. Electrical work must be done by a licensed electrician to the code adopted locally, [NFPA 70](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70) in most of the US[^s8]; confirm requirements with the local building authority.*
 
@@ -129,7 +129,7 @@ Once a heater is recessed, it is part of the architecture for good, so the contr
 
 The Bromic Smart-Heat app adds zones, schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s7]. Place the controller where it can still be serviced once the ceiling is closed.
 
-<div class="diagram">Diagram: ceiling section through a recessed Platinum heater showing lining thickness, cavity depth per kit, joists and blocking, the heater circuit and the separate fan supply to the Low Clearance kit, and the Affinity controller and wall switch on the wall</div>
+<div class="diagram">Diagram: ceiling section through a recessed Platinum heater showing lining thickness, cavity depth per kit, joists and blocking, the heater circuit and the separate fan supply to the Low Clearance kit, and the Affinity controller on the wall</div>
 
 ## What Belongs On The Drawings
 
@@ -138,7 +138,7 @@ The Bromic Smart-Heat app adds zones, schedules and timers. Wi-Fi and app featur
 - [ ] Mounting height: at least 96 in to finished floor[^s4]
 - [ ] Clearances from the manual, plus lights, fans and sprinklers
 - [ ] Circuit, conduit route and junction box; the fan supply for a low-clearance kit
-- [ ] Affinity controller, wall switch and expansion board locations
+- [ ] Affinity controller and expansion board locations
 
 For detailing a soffit, see [can a heater be recessed into a soffit?](item:ARC-IN-KB1)
 
@@ -154,7 +154,7 @@ Often, yes. The Low Clearance kit fits standard joists in retrofits as well as n
 
 ### Does a recessed heater need special controls?
 
-It uses the same controls as any Bromic electric heater, an Affinity On/Off or Dimmer controller and a manual wall switch[^s4]. A low-clearance kit also needs a supply for its fan[^s3].
+It uses the same controls as any Bromic electric heater, an Affinity On/Off or Dimmer controller and the Bromic Smart-Heat app[^s4]. A low-clearance kit also needs a supply for its fan[^s3].
 
 ### Can insulation touch a recessed heater?
 

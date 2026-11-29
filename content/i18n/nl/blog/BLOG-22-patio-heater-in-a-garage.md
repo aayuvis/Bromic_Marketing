@@ -111,7 +111,7 @@ Bromic-verwarmers zijn ontworpen en gecertificeerd als buitenverwarmers. Onze ga
 - **Monteer hem hoog.** Cobalt vraagt minstens 1,8 m op een wand en 2,4 m aan een plafond; Tungsten en Platinum Electric vragen 1,83 m en 2,44 m.[^s4][^s3] Zo hoog gemonteerd hangt de verwarmer ruim boven autodaken, ladders en opslag.
 - **Houd hem weg van brandstof en rommel.** Richt een verwarmer nooit op jerrycans, verf, oplosmiddelen, karton of de tankdop van een auto, en houd de afstanden uit de handleiding vrij.
 - **Gebruik een eigen groep.** Een Cobalt van 6000 W trekt op 230 V ongeveer 26 A, een Tungsten van 2000 W veel minder, ongeveer 9 A.[^s4] Een erkende installateur bepaalt de groep en de beveiliging volgens NEN 1010 – zie [welke groep en installatieautomaat](item:BLD-IN-KB1) en [aardlekbeveiliging](item:BLD-BY-KB1).
-- **Plan de bediening samen met de verwarmer.** Elke verwarmer werkt via een bediening: een Affinity Smart-Heat On/Off- of Dimmer-regelaar, of een handmatige wandschakelaar.[^s4] Timers en schema's in de app zorgen dat de warmte uitgaat als je klaar bent; wifi- en app-functies vragen om compatibele Affinity-bediening, apart verkrijgbaar.[^s6]
+- **Plan de bediening samen met de verwarmer.** Elke verwarmer werkt via een bediening: een Affinity Smart-Heat On/Off- of Dimmer-regelaar.[^s4] Timers en schema's in de app zorgen dat de warmte uitgaat als je klaar bent; wifi- en app-functies vragen om compatibele Affinity-bediening, apart verkrijgbaar.[^s6]
 
 <div class="diagram">Diagram: een garage in doorsnede, elektrische verwarmer op de wand hoger dan 1,83 m, gericht op de werkbank, een vrije zone van ca. 1 m eronder, en een verboden zone rond de plank met brandstof en verf</div>
 

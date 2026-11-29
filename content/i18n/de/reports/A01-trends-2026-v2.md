@@ -175,7 +175,7 @@ Unter einer Pergola bekommt der Garten eine Decke und damit einen Raum für Esse
 
 **Bromic Einblick** Eine Pergola ist ein idealer Träger für integrierte Strahlungswärme.
 
-**Planungsschritt** Verkabeln Sie jede Pergola für ihre Heizstrahler, die Affinity-Steuerung und den Wandschalter.
+**Planungsschritt** Verkabeln Sie jede Pergola für ihre Heizstrahler, die Affinity-Steuerung.
 
 ## 07 Smartes Wohnen im Freien wird selbstverständlich
 
@@ -189,7 +189,7 @@ Ein Tippen stimmt den Abend ein, und die Wärme ist da, bevor jemand an eine Jac
 
 **Bromic Einblick** Affinity-Steuergeräte verbinden Ihre Heizstrahler mit der Smart-Heat App und mit Sprachassistenten. WLAN- und App-Funktionen setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind.
 
-**Planungsschritt** Spezifizieren Sie jeden Heizstrahler mit seinem Steuergerät, Wandschalter und der App.
+**Planungsschritt** Spezifizieren Sie jeden Heizstrahler mit seinem Steuergerät und der App.
 
 ## 08 Design gibt den Ton an
 
@@ -203,7 +203,7 @@ Die schönsten Räume im Freien lassen Sie die Behaglichkeit spüren, ohne dass 
 
 **Bromic Einblick** Eingelassene Heizstrahler verschwinden in der Architektur. Wärme, die man spürt, aber nicht sieht.
 
-**Planungsschritt** Detaillieren Sie Einbaurahmen, Steuergerät und Wandschalter früh in den Zeichnungen.
+**Planungsschritt** Detaillieren Sie Einbaurahmen, Steuergerät und die Bromic Smart-Heat App früh in den Zeichnungen.
 
 ## 09 Kleine Flächen, schön genutzt
 
@@ -237,7 +237,7 @@ Die Wärme, die sich am ersten Abend so mühelos anfühlt, wurde in der ersten Z
 
 Das Wohnen im Freien rund ums Jahr beginnt in der Entwurfsphase, wenn die Wärme genau über dem Tisch geplant, in die Decke eingelassen und an ihren eigenen Schalter angeschlossen werden kann. Kommt die Heizung erst später, werden Strom, Montage und Steuerung zu Einschränkungen, um die man herumplanen muss.
 
-Jeder Bromic Heizstrahler wird mit einem Affinity On/Off-, Dimmer- oder Eclipse-Steuergerät, einem Wandschalter und der Smart-Heat App kombiniert. WLAN- und App-Funktionen setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind.
+Jeder Bromic Heizstrahler wird mit einem Affinity On/Off-, Dimmer- oder Eclipse-Steuergerät und der Smart-Heat App kombiniert. WLAN- und App-Funktionen setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind.
 
 > Verlängern Sie den Moment.
 

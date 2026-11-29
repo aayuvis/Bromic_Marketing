@@ -59,7 +59,7 @@ Propane delivery is also controlled: the Fire Code bars delivering permit-level 
 
 ## Bromic heaters suited to a New York patio
 
-Electric heat suits New York best. Platinum Smart-Heat Electric (2300, 3400 or 4500W, about 65–143 ft²) mounts on a wall, soffit or awning frame, with an Affinity Smart-Heat On/Off or Dimmer controller and a wall switch. Eclipse Smart-Heat Electric (about 121 ft²) brings heat and light together on a pole, with the Eclipse controller. Wi-Fi and app features – zones, schedules, timers – require compatible Affinity Smart-Heat Controls, sold separately.
+Electric heat suits New York best. Platinum Smart-Heat Electric (2300, 3400 or 4500W, about 65–143 ft²) mounts on a wall, soffit or awning frame, with an Affinity Smart-Heat On/Off or Dimmer controller. Eclipse Smart-Heat Electric (about 121 ft²) brings heat and light together on a pole, with the Eclipse controller. Wi-Fi and app features – zones, schedules, timers – require compatible Affinity Smart-Heat Controls, sold separately.
 
 ## Before you file
 

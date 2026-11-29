@@ -49,7 +49,7 @@ sources:
 
 From the Boneyard Saloon's upper deck, guests look out over the mountains, yet until now the space could only be enjoyed in the warmer months. StruXure Utah posted a plan to carry it into the colder season, with a StruXure pergola overhead, Bromic heaters, MistAmerica misting, AspectLED dimmable lighting and Progressive MagnaTrack vinyl screens that block the wind and hold the warmth in while keeping the mountain view. The post describes the work as planned and does not confirm it was finished. [^s1]
 
-Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller with a wall switch and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why this story matters
 

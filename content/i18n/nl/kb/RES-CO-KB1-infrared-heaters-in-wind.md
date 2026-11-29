@@ -67,7 +67,7 @@ Middengolf is beperkt gevoelig voor wind, langegolf verwaait het makkelijkst.[^s
 - Begin met het in kaart brengen van de wind. De nabijheid van water en de overheersende windrichting staan op de planningschecklist van Bromic.[^s1]
 - Een scherm, muur of beplanting aan de windzijde laat je verwarmers veel meer voor je doen.[^s1] Bij gas blijven de wanden zo open als de handleiding voorschrijft;[^s3] elektrische verwarmers verbranden niets en kennen geen openheidsregel.
 - Reken op een onbeschutte plek op wat meer warmte. Het verwarmde oppervlak verschilt met omgeving en installatie; locaties aan de kust en onbeschutte plekken hebben vaak meer verwarmers of meer vermogen nodig dan een beschutte binnenplaats.[^s2]
-- Laat de bediening meebewegen met de avond. Met een Dimmer- of Eclipse-regelaar zet je het vermogen hoger als de wind aantrekt. Elke installatie heeft bediening nodig – een Affinity On/Off-, Dimmer- of Eclipse-regelaar, of een wandschakelaar; app-functies vereisen compatibele Affinity-bediening, die apart wordt verkocht.[^s2]
+- Laat de bediening meebewegen met de avond. Met een Dimmer- of Eclipse-regelaar zet je het vermogen hoger als de wind aantrekt. Elke installatie heeft bediening nodig – een Affinity On/Off-, Dimmer- of Eclipse-regelaar; app-functies vereisen compatibele Affinity-bediening, die apart wordt verkocht.[^s2]
 
 ## De belangrijkste punten
 

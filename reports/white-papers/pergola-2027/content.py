@@ -362,7 +362,7 @@ PAGES.append(dict(type='plan', kicker='Planning · 1 of 2', h2='Where, How High,
   ('h4', 'How many heaters'),
   ('p', 'Seating area ÷ (heat area × 0.85), rounded up, for a pergola on cool evenings. Classic and Select share the same heat areas.'),
   ('table', {'head': ['Pergola', 'Area'] + [m for m, _ in MODELS], 'rows': [[f'**{n}**', f'{a} ft²'] + [str(n_heaters(a, cv)) for _, cv in MODELS] for n, a in SIZES]}),
-  ('p', 'Example: a 14 × 20 ft pergola is 280 ft²; 280 ÷ (160 × 0.85) = 2.06, so three Tungsten 6 kW heaters, on one Affinity 5-channel Dimmer with a wall switch.'),
+  ('p', 'Example: a 14 × 20 ft pergola is 280 ft²; 280 ÷ (160 × 0.85) = 2.06, so three Tungsten 6 kW heaters, on one Affinity 5-channel Dimmer and the Bromic Smart-Heat app.'),
 ]))
 
 amps = lambda w, v=240: f'{w / v:.1f} A'

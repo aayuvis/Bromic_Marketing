@@ -127,7 +127,7 @@ For Control4, Crestron or Lutron, compatibility varies by system and may need ad
 - [ ] Conduit routes and boxes in the soffit before close-up
 - [ ] Recess opening, blocking and cavity depth on framing drawings
 - [ ] Clearance envelope on RCP and sections
-- [ ] Affinity controller, wall switch, app; integration responsibility assigned
+- [ ] Affinity controller, app; integration responsibility assigned
 - [ ] Certification marks and warranty
 
 *Code references are for orientation only. Confirm with the local authority having jurisdiction and a licensed electrician; for gas units, a licensed gas fitter under NFPA 54[^s1].*

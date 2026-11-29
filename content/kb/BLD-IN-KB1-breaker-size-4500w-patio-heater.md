@@ -67,7 +67,7 @@ Order a heater rated for 208 V [[VERIFY: 208 V availability for Platinum 4500 W 
 - The breaker can never exceed the maximum on the heater's nameplate.
 - Long runs may need a larger conductor to manage voltage drop.
 - On a shared circuit, add every heater's current before applying 125%; one heater per circuit keeps things simpler.
-- The circuit runs through its Affinity Smart-Heat On/Off or Dimmer controller and a manual wall switch[^s1], so check the controller's load rating [[VERIFY: Affinity controller maximum load — Product team]].
+- The circuit runs through its Affinity Smart-Heat On/Off or Dimmer controller[^s1], so check the controller's load rating [[VERIFY: Affinity controller maximum load — Product team]].
 
 ## Before you rough in
 
@@ -75,7 +75,7 @@ Order a heater rated for 208 V [[VERIFY: 208 V availability for Platinum 4500 W 
 - Current × 1.25 calculated; next standard breaker chosen.
 - Breaker within nameplate maximum.
 - Conductor sized by the electrician for ampacity and run length.
-- Controller and wall switch on the circuit plan.
+- Controller on the circuit plan.
 
 [^s1]: Bromic, Lookbook 2026.
 [^s2]: EC&M, NEC appliance requirements (Article 422; Article 100 continuous load).

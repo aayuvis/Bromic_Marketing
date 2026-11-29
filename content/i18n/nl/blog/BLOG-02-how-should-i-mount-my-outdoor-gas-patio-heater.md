@@ -99,7 +99,7 @@ sources:
     verified: true
 ---
 
-Een gasverwarmer van Bromic kan aan zijn beugel of een ophangpaal aan het plafond hangen, of op de meegeleverde muurbeugel zitten. In beide posities hangt de verwarmer ten minste 2,44 m boven de vloer, met ten minste 0,91 m vrije ruimte erboven (0,36 m met een warmtedeflector) en 0,91 m afstand tot brandbare materialen[^s2][^s3]. Elke verwarmer heeft ook een elektrische voeding nodig, een Affinity Smart-Heat On/Off-regelaar en een wandschakelaar.
+Een gasverwarmer van Bromic kan aan zijn beugel of een ophangpaal aan het plafond hangen, of op de meegeleverde muurbeugel zitten. In beide posities hangt de verwarmer ten minste 2,44 m boven de vloer, met ten minste 0,91 m vrije ruimte erboven (0,36 m met een warmtedeflector) en 0,91 m afstand tot brandbare materialen[^s2][^s3]. Elke verwarmer heeft ook een elektrische voeding nodig, een Affinity Smart-Heat On/Off-regelaar en de Bromic Smart-Heat app.
 
 *Gaswerk moet worden uitgevoerd door een erkend gasinstallateur en elektrotechnisch werk door een erkend elektrotechnisch installateur, volgens de installatiehandleiding en de geldende normen: in Nederland NEN 1078 voor gas en NEN 1010 voor elektra. Controleer de eisen bij je gemeente.* [[VERIFY: actuele edities van NEN 1078 en NEN 1010 — Bromic Benelux distributor]]
 
@@ -150,7 +150,7 @@ Ook gasverwarmers zijn afhankelijk van elektriciteit, en elk krijgt een voeding 
 - **De uitbreidingskaart** verbindt het systeem met een gebouwbeheersysteem of domoticasysteem[^s3].
 - **De Bromic Smart-Heat-app** voegt zones, schema's en timers toe. Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht[^s7].
 
-<div class="diagram">Diagram: zijdoorsnede van een gasverwarmer aan een ophangpaal onder het plafond, met 2,44 m tot de vloer, 0,91 m erboven zonder deflector en 0,36 m met, 0,91 m tot brandbare materialen, de gasleiding en de elektrische voeding naar de Affinity On/Off-regelaar en de wandschakelaar</div>
+<div class="diagram">Diagram: zijdoorsnede van een gasverwarmer aan een ophangpaal onder het plafond, met 2,44 m tot de vloer, 0,91 m erboven zonder deflector en 0,36 m met, 0,91 m tot brandbare materialen, de gasleiding en de elektrische voeding naar de Affinity On/Off-regelaar en de Bromic Smart-Heat app</div>
 
 ## De normen achter een veilige installatie
 
@@ -172,6 +172,6 @@ Ja, zolang het plafond erboven ten minste 0,91 m vrij is van de verwarmer, of 0,
 
 ### Hebben gasverwarmers elektriciteit nodig?
 
-Ja. Elke verwarmer heeft een elektrische voeding nodig, een Affinity On/Off-regelaar en een wandschakelaar[^s3][^s6].
+Ja. Elke verwarmer heeft een elektrische voeding nodig, een Affinity On/Off-regelaar en de Bromic Smart-Heat app[^s3][^s6].
 
 Voor een indeling die de hoogte, palen en deflectors vastlegt voordat je bestelt, gebruik je [Design Your Space](https://www.bromic.nl/) samen met ons.

@@ -117,11 +117,11 @@ Wählen Sie nach Konstruktion, der Energie vor Ort und danach, wie oft sich die 
 
 | Situation | Heizstrahler | Heizfläche (ca.) | Benötigte Steuerung |
 |---|---|---|---|
-| Überdachte Terrasse, Wand oder Untersicht | Platinum Smart-Heat Electric (2300, 3400 oder 4500 W) | 6–13 m² | Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät, Wandschalter, App |
-| Pergola oder Markise, Wärme plus Licht | Eclipse Smart-Heat Electric (Stangenmontage) | ca. 11 m² | Eclipse-Steuergerät, Wandschalter, App |
+| Überdachte Terrasse, Wand oder Untersicht | Platinum Smart-Heat Electric (2300, 3400 oder 4500 W) | 6–13 m² | Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät, App |
+| Pergola oder Markise, Wärme plus Licht | Eclipse Smart-Heat Electric (Stangenmontage) | ca. 11 m² | Eclipse-Steuergerät, App |
 | Offene Bestuhlung, die sich jeden Abend ändert | Eclipse Smart-Heat Freestanding Electric | ca. 11 m², und nicht mehr als 4 Plätze je Heizstrahler | Eclipse-Steuergerät [[VERIFY: Zuordnung des Steuergeräts für den freistehenden Eclipse — Produktteam]] |
 | Große offene Fläche, Gas vor Ort | Tungsten Smart-Heat Freestanding Gas (ca. 11,1 kW, Erdgas oder Flüssiggas) | ca. 20 m², und nicht mehr als 4 Plätze je Heizstrahler | [[VERIFY: Affinity-Steuerungsoptionen für Tungsten Freestanding Gas — Produktteam]] |
-| Architektonischer Einbau | Tungsten Smart-Heat Electric Series II, Select (2–6 kW) oder Coastal (4 und 6 kW, am Wasser) | ca. 6, 9, 12 oder 15 m² bei 2, 3, 4 oder 6 kW[^s7] | Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät, Wandschalter, App |
+| Architektonischer Einbau | Tungsten Smart-Heat Electric Series II, Select (2–6 kW) oder Coastal (4 und 6 kW, am Wasser) | ca. 6, 9, 12 oder 15 m² bei 2, 3, 4 oder 6 kW[^s7] | Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät, App |
 
 Die Heizfläche hängt von Modell, Größe und Montagehöhe ab, und kalte, exponierte Standorte brauchen für dieselbe Fläche mehr Geräte. Ein freistehender Heizstrahler versorgt unabhängig von seiner Heizfläche nicht mehr als vier Plätze, weil sitzende Gäste seine Strahlungswärme abschirmen; 40 Plätze brauchen also mindestens zehn. WLAN- und App-Funktionen – Zonen, Zeitpläne und Timer in der Bromic Smart-Heat App – setzen kompatible Affinity Smart-Heat® Controls voraus, die separat erhältlich sind.[^s4]
 
@@ -166,7 +166,7 @@ Strom passt zu überdachten, festen Installationen und erspart den Umgang mit Br
 
 ### Wie viele Heizstrahler braucht eine Terrasse?
 
-Für Heizstrahler über Kopf teilen Sie die Sitzfläche (ca. 1,9 m² je Platz) durch die Heizfläche jedes Heizstrahlers, angepasst an Überdachung und Klima, und runden auf: 40 Plätze, teilweise überdacht, an kühlen Abenden ergeben 74 ÷ (13,3 × 0,85) = 6,6, also sieben Platinum 4500 W mit Affinity Smart-Heat On/Off- oder Dimmer-Steuerung und einem Wandschalter. Freistehende Heizstrahler versorgen jeweils nicht mehr als vier Plätze, dieselben 40 Plätze brauchen also zehn. Siehe [wie viele Heizstrahler für eine Terrasse mit 40 Plätzen](item:COM-IN-KB1).
+Für Heizstrahler über Kopf teilen Sie die Sitzfläche (ca. 1,9 m² je Platz) durch die Heizfläche jedes Heizstrahlers, angepasst an Überdachung und Klima, und runden auf: 40 Plätze, teilweise überdacht, an kühlen Abenden ergeben 74 ÷ (13,3 × 0,85) = 6,6, also sieben Platinum 4500 W mit Affinity Smart-Heat On/Off- oder Dimmer-Steuerung und die Bromic Smart-Heat App. Freistehende Heizstrahler versorgen jeweils nicht mehr als vier Plätze, dieselben 40 Plätze brauchen also zehn. Siehe [wie viele Heizstrahler für eine Terrasse mit 40 Plätzen](item:COM-IN-KB1).
 
 ### Brauche ich eine Genehmigung für Terrassenheizstrahler?
 

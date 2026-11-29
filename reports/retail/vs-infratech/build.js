@@ -199,7 +199,7 @@ const tallyBar = `<div class="tally">
 const renders = `<div class="renders">${[['r-post', 'Ceiling post', 'center 55%'], ['r-recess', 'Recessed in the low-clearance kit', 'center 35%'], ['r-wall', 'Angled wall bracket', 'center']].map(([k, c, pos]) => `<figure><div class="ri" style="${ph(k, pos)}"></div><figcaption>${c}</figcaption></figure>`).join('')}</div>`;
 
 // ---------- page 3: in use. Each setting names its heater and its controls (hard rule 4) ----------
-const CTL = `Affinity Smart-Heat${R} Dimmer, or On/Off where dimming is not wanted, with a manual wall switch. Wi-Fi and app features need compatible Affinity controls, sold separately.`;
+const CTL = `Affinity Smart-Heat${R} Dimmer, or On/Off where dimming is not wanted. Wi-Fi and app features need compatible Affinity controls, sold separately.`;
 const SETTINGS = [
   { img: 's-porch', pos: 'center 40%', title: 'The Covered Porch', cap: 'Series II recessed in the low-clearance kit, white, on a beach-house porch. Product render.',
     heater: `Tungsten Smart-Heat${R} Electric Series II, Coastal, recessed in the marine-grade low-clearance kit`,
@@ -239,7 +239,7 @@ const POINTS = [
     src: ['b1', 'b2', 'i12', 'i13'] },
   { h: 'Show The Whole Heater', t: 'Black, white or graphite carries through to the front, with three front patterns that swap without re-wiring. If the customer wants a specific colour, Infratech offers eight plus custom: say so, then show how the Bromic heater reads as one piece.',
     src: ['d1', 'i2', 'i14'] },
-  { h: 'Quote It With Its Controls', t: `Every heater goes on the quote with its Affinity Smart-Heat${R} control and a wall switch. Then the warranty: three years on the heater and seven on the elements.`,
+  { h: 'Quote It With Its Controls', t: `Every heater goes on the quote with its Affinity Smart-Heat${R} control and the Bromic Smart-Heat app. Then the warranty: three years on the heater and seven on the elements.`,
     src: ['b3', 'pf', 's4'] },
 ];
 for (const p of POINTS) cite(4, `${p.h}: ${p.t}`, p.src);

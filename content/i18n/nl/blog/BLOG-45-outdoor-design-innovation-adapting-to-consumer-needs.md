@@ -83,7 +83,7 @@ Voor Selzer kwam elk product terug op comfort, want als mensen het comfortabel h
 
 De constructie, de groep en de bediening worden het best samen bepaald. Beide bedrijven bieden ontwerphulp en kennissessies voor architecten, die volgens de gasten tijd besparen en tot beter onderbouwde oplossingen leiden[^s1].
 
-In een echt project betekent dat dat het montagevlak van de verwarmer, de inbouwdiepte en de voedingskabel op de tekeningen staan voordat de pergola wordt besteld, en dat de bediening samen met de verwarmer wordt gekozen: een Affinity Smart-Heat On/Off- of Dimmer-regelaar, een wandschakelaar en de Bromic Smart-Heat app voor zones, schema's en timers. Wifi- en app-functies vragen om compatibele Affinity Smart-Heat Controls, apart verkrijgbaar. Koppeling met Control4, Crestron of Lutron is mogelijk, maar de compatibiliteit verschilt per systeem[^s4].
+In een echt project betekent dat dat het montagevlak van de verwarmer, de inbouwdiepte en de voedingskabel op de tekeningen staan voordat de pergola wordt besteld, en dat de bediening samen met de verwarmer wordt gekozen: een Affinity Smart-Heat On/Off- of Dimmer-regelaar en de Bromic Smart-Heat app voor zones, schema's en timers. Wifi- en app-functies vragen om compatibele Affinity Smart-Heat Controls, apart verkrijgbaar. Koppeling met Control4, Crestron of Lutron is mogelijk, maar de compatibiliteit verschilt per systeem[^s4].
 
 Onze Engelstalige pagina voor [architecten en ontwerpers](https://www.bromic.com/architects-designers/) bevat BIM-bestanden en specificatiebladen, en [Design Your Space](https://www.bromic.com/design-your-space/) levert een indeling op maat met tekeningen van het verwarmde oppervlak. Voor Nederland: [bromic.nl](https://www.bromic.nl/).
 

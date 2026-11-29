@@ -65,7 +65,7 @@ sources:
     title: "Platinum Smart-Heat Gas and Tungsten Smart-Heat Gas (product pages)"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-gas/
-    supports: "Platinum Gas 23,600 BTU (about 160 ft²) and 39,800 BTU (about 215 ft²), LPG or natural gas, 96 in minimum, on/off only, wind 20 km/h vs 12 mph on one page; Tungsten Gas about 160 or 215 ft², pivot arm; both controlled by Affinity On/Off controller (plus expansion board for BMS) or manual wall switch; 2-year warranty excluding hoses and igniters"
+    supports: "Platinum Gas 23,600 BTU (about 160 ft²) and 39,800 BTU (about 215 ft²), LPG or natural gas, 96 in minimum, on/off only, wind 20 km/h vs 12 mph on one page; Tungsten Gas about 160 or 215 ft², pivot arm; both controlled by Affinity On/Off controller (plus expansion board for BMS) and the Bromic Smart-Heat app; 2-year warranty excluding hoses and igniters"
     verified: false
   - id: s7
     publisher: Bromic Heating
@@ -134,7 +134,7 @@ Propane brings warmth to places a gas line or heavy-duty circuit cannot reach. A
 1. **Size the area.** Tungsten Freestanding covers about 215 ft², and Platinum Gas about 160 or 215 ft².[^s4][^s6]
 2. **Choose the mounting.** A freestanding heater suits spaces where you cannot mount one, or where you like to move the warmth around; a wall or ceiling heater keeps the floor clear under a cover.[^s7]
 3. **Consider the wind.** Tungsten Freestanding is rated for winds up to 8 mph.[^s5] Platinum Gas is listed at 20 km/h in one place and 12 mph in another. [[VERIFY: Platinum Gas wind rating — Product team]]
-4. **Plan the controls.** Platinum Gas and Tungsten Gas run from an Affinity Smart-Heat On/Off controller or a manual wall switch, with an expansion board for building management systems.[^s6] Wi-Fi and app features need compatible Affinity controls, sold separately.[^s4]
+4. **Plan the controls.** Platinum Gas and Tungsten Gas run from an Affinity Smart-Heat On/Off controller, with an expansion board for building management systems.[^s6] Wi-Fi and app features need compatible Affinity controls, sold separately.[^s4]
 
 ## Giving A Propane Heater The Fresh Air It Needs
 

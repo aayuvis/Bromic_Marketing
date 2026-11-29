@@ -32,7 +32,7 @@ const heater = (x, y, w, h = 12) => `<g><rect x="${x}" y="${y}" width="${w}" hei
 const rays = (pts) => `<g class="ray">${pts.map(([a, b, c, d]) => `<path d="M${a} ${b} L${c} ${d}"/>`).join('')}</g>`;
 
 // ---------- Controls: how a system fits together ----------
-const ctlDiagram = `<svg viewBox="0 0 678 240" class="dwg" role="img" aria-label="An Affinity Smart-Heat controller with two channels feeding two zones of heaters, a manual wall switch, the Bromic app over Wi-Fi and the expansion board to building systems">
+const ctlDiagram = `<svg viewBox="0 0 678 240" class="dwg" role="img" aria-label="An Affinity Smart-Heat controller with two channels feeding two zones of heaters, the Bromic app over Wi-Fi and the expansion board to building systems">
   <!-- zones of heaters -->
   <rect x="6" y="14" width="236" height="84" class="zone"/>
   <text x="14" y="28" class="zonet">ZONE 1 · DINING</text>
@@ -234,7 +234,7 @@ const head = (eyebrow, h2, lede, photo, cap) => `<header class="s-head${photo ? 
 const controls = `<section class="page light">
   <div class="grid"></div>${zones()}<div class="frame"></div><div class="flow">
   ${head('AFFINITY SMART-HEAT® CONTROLS', 'Every Heater Leaves With Its Controls',
-    'Every Bromic heater is quoted with its Affinity Smart-Heat® Controls and a manual wall switch, so the warmth is always where, and when, your customer wants it. Controls are part of the heater, on the same quote.', null, '')}
+    'Every Bromic heater is quoted with its Affinity Smart-Heat® Controls and the Bromic Smart-Heat app, so the warmth is always where, and when, your customer wants it. Controls are part of the heater, on the same quote.', null, '')}
   <figure class="panel sys">
     <div class="hdr"><span class="lbl">HOW A SYSTEM FITS TOGETHER</span><span class="lbl r">ILLUSTRATIVE · TWO-CHANNEL DIMMER</span></div>
     ${ctlDiagram}
@@ -246,7 +246,7 @@ const controls = `<section class="page light">
   <div class="foot2"><p class="disc"><b>GOOD TO KNOW</b> Wi-Fi and app features need compatible Affinity Smart-Heat® Controls, sold separately. Alexa and Google Assistant need no expansion board; Control4, Crestron and Lutron may need extra hardware. Quote no default timer length. Controllers carry a 1-year warranty. Installation by a licensed electrician to local code.</p>
   <a class="btn">EXPLORE AFFINITY SMART-HEAT CONTROLS <span>→</span></a></div>
   </div>
-  ${strip('01', 'Affinity Smart-Heat® Controls', 'Bromic Lookbook 2026 p.41 · bromic.com Affinity controller, wall switch and expansion board pages, read 29 Oct 2026 · Retail Hub, controls page')}
+  ${strip('01', 'Affinity Smart-Heat® Controls', 'Bromic Lookbook 2026 p.41 · bromic.com Affinity controller and expansion board pages, read 29 Oct 2026 · Retail Hub, controls page')}
 </section>`;
 
 const mounting = `<section class="page light">
@@ -259,7 +259,7 @@ const mounting = `<section class="page light">
     ${legend}
   </figure>
   <div class="sec mxw2"><div class="hdr"><span class="lbl">MOUNTS BY SERIES</span><span class="lbl r">– NOT OFFERED</span></div>${mount}
-    <p class="fn">Published minimums, varying with output; Series II figures are from its manual, pending Product team sign-off. Recessed Series II heaters run with the joists, 500 mm or more from a wall. Quote every heater with its Affinity Smart-Heat® Controls and a manual wall switch; Wi-Fi and app features need compatible Affinity Smart-Heat® Controls, sold separately.</p>
+    <p class="fn">Published minimums, varying with output; Series II figures are from its manual, pending Product team sign-off. Recessed Series II heaters run with the joists, 500 mm or more from a wall. Quote every heater with its Affinity Smart-Heat® Controls; Wi-Fi and app features need compatible Affinity Smart-Heat® Controls, sold separately.</p>
   </div>
   <div class="foot2"><p class="disc"><b>BEFORE ANY HEATER GOES UP</b> Follow the installation manual for the model and local codes. Electric heaters are installed by a licensed electrician to NFPA 70 (NEC), gas heaters by a licensed gas fitter to ANSI Z223.1/NFPA 54. Check every install with the local building authority.</p>
   <a class="btn">REQUEST YOUR DESIGN PLAN <span>→</span></a></div>

@@ -90,7 +90,7 @@ Any place people pause outdoors can be warmed: a hotel arrival court, a valet st
 - **Mount higher where people stand.** Our guidance is about 12 ft over walkways and queues, roughly 6 ft above head height; see [heating comfort zones](item:ARC-CO-KB3).
 - **Warm the pause, rather than the whole path.** Concentrate heaters where people wait: the kerb, the stand, the door, the order window.
 - **Mind the light where food is served.** Short wave's strong red glow can change how a dish looks on the plate[^s1]; Bromic electric heaters are medium wave, with a softer light. [[VERIFY: medium wave test data for no intrusive visual glow — Product team]] [[VERIFY: short wave visible glow and glare — Product team]]
-- **Schedule it.** Pair each heater with Affinity Smart-Heat® controls and a wall switch, and set arrival zones to run on app schedules and timers around opening hours. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s7].
+- **Schedule it.** Pair each heater with Affinity Smart-Heat® controls, and set arrival zones to run on app schedules and timers around opening hours. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s7].
 
 ![Tungsten Portable freestanding heater beside lounge seating at a golf venue](img:w-tungsten-portable-top-golf-monterrey-1)
 

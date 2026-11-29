@@ -92,7 +92,7 @@ sources:
     verified: true
 ---
 
-Ein Deckenheizstrahler gibt seine beste Wärme in 2,4–2,7 m über dem Boden ab, nie unter ca. 2,44 m, mit einer Stange überall dort, wo die Decke höher als etwa 2,7 m ist. Halten Sie den Abstand nach oben ein, den die Anleitung vorgibt (bei Gas ca. 360 mm mit Hitzeschild, ca. 0,9 m ohne), befestigen Sie das Gerät an einem Tragwerk, das für sein Gewicht ausgelegt ist, und halten Sie ca. 0,9 m Abstand zu brennbaren Materialien. Jeder Heizstrahler wird dann mit einem Affinity Smart-Heat-Steuergerät und einem Wandschalter verdrahtet.
+Ein Deckenheizstrahler gibt seine beste Wärme in 2,4–2,7 m über dem Boden ab, nie unter ca. 2,44 m, mit einer Stange überall dort, wo die Decke höher als etwa 2,7 m ist. Halten Sie den Abstand nach oben ein, den die Anleitung vorgibt (bei Gas ca. 360 mm mit Hitzeschild, ca. 0,9 m ohne), befestigen Sie das Gerät an einem Tragwerk, das für sein Gewicht ausgelegt ist, und halten Sie ca. 0,9 m Abstand zu brennbaren Materialien. Jeder Heizstrahler wird dann mit einem Affinity Smart-Heat-Steuergerät verdrahtet.
 
 *Halten Sie sich an die Montageanleitung des genauen Modells. Elektroarbeiten muss ein Elektrofachbetrieb ausführen, Gasarbeiten ein Gasinstallateur, jeweils nach den örtlich geltenden Vorschriften; klären Sie die Anforderungen mit Ihrem Bauamt.*
 
@@ -151,13 +151,13 @@ Halten Sie jeden Heizstrahler mindestens ca. 0,9 m von Vorhängen, Markisen, Son
 
 Jeder Deckenheizstrahler wird mit einem Steuergerät und einem Schalter kombiniert, vorbereitet zusammen mit seinem Stromkreis:
 
-- **Für elektrische Heizstrahler** legen Sie einen eigenen Stromkreis je Heizstrahler oder Steuergerätekanal, für Dauerlast bemessen nach DIN VDE 0100, mit einem Affinity On/Off- oder Dimmer-Steuergerät (die US-Produktseiten nennen 6 kW je Kanal bei 208–277 V) und einem manuellen Wandschalter[^s5]. Eclipse Electric verwendet das Affinity Eclipse-Steuergerät, ein Heizstrahler je Kanal[^s5]. [[VERIFY: Kanalleistung der Steuergeräte und Wandschalter für 230 V — Produktteam]]
-- **Für Gasheizstrahler** sehen Sie eine Stromversorgung für jedes Gerät vor (die US-Produktseiten nennen 110 V, 2 A), dazu ein Affinity On/Off-Steuergerät (bis zu 10 Gasgeräte je Kanal) und einen Wandschalter[^s3][^s5]. [[VERIFY: Stromversorgung der Gasgeräte in Deutschland (230 V) — Produktteam]]
+- **Für elektrische Heizstrahler** legen Sie einen eigenen Stromkreis je Heizstrahler oder Steuergerätekanal, für Dauerlast bemessen nach DIN VDE 0100, mit einem Affinity On/Off- oder Dimmer-Steuergerät (die US-Produktseiten nennen 6 kW je Kanal bei 208–277 V)[^s5]. Eclipse Electric verwendet das Affinity Eclipse-Steuergerät, ein Heizstrahler je Kanal[^s5]. [[VERIFY: Kanalleistung der Steuergeräte und die Bromic Smart-Heat App für 230 V — Produktteam]]
+- **Für Gasheizstrahler** sehen Sie eine Stromversorgung für jedes Gerät vor (die US-Produktseiten nennen 110 V, 2 A), dazu ein Affinity On/Off-Steuergerät (bis zu 10 Gasgeräte je Kanal) und die Bromic Smart-Heat App[^s3][^s5]. [[VERIFY: Stromversorgung der Gasgeräte in Deutschland (230 V) — Produktteam]]
 - **Mit der App** legt die Bromic Smart-Heat App Zonen, Zeitpläne und Timer fest. WLAN- und App-Funktionen erfordern kompatible Affinity Smart-Heat Controls, separat erhältlich[^s6].
 
 Lassen Sie die Anschlussdose zugänglich. Details zur Vorverkabelung finden Sie in [unserem Leitfaden zur Rohinstallation](item:BLD-IN-01).
 
-<div class="diagram">Diagramm: Schnitt durch eine überdachte Terrasse mit an einer Stange montiertem Heizstrahler auf 2,4–2,7 m, Abstand über dem Kopf, Radius von ca. 0,9 m zu brennbaren Materialien, Anschlussdose am oberen Ende der Stange und Stromkreis zu Affinity-Steuergerät und Wandschalter</div>
+<div class="diagram">Diagramm: Schnitt durch eine überdachte Terrasse mit an einer Stange montiertem Heizstrahler auf 2,4–2,7 m, Abstand über dem Kopf, Radius von ca. 0,9 m zu brennbaren Materialien, Anschlussdose am oberen Ende der Stange und Stromkreis zu Affinity-Steuergerät</div>
 
 ## Die Vorschriften für eine sichere Installation
 

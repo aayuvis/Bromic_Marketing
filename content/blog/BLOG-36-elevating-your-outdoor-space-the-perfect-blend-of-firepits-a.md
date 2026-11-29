@@ -45,7 +45,7 @@ sources:
     title: "Tungsten Smart-Heat Electric product page"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "2000–6000 W at 65–160 ft²; Affinity On/Off or Dimmer, manual wall switch"
+    supports: "2000–6000 W at 65–160 ft²; Affinity On/Off or Dimmer"
     verified: false
   - id: s4
     publisher: Bromic Heating
@@ -59,7 +59,7 @@ sources:
     title: "Platinum Smart-Heat Electric product page"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-electric/
-    supports: "Controls sold separately: Affinity On/Off or Dimmer, manual wall switch"
+    supports: "Controls sold separately: Affinity On/Off or Dimmer"
     verified: false
   - id: s6
     publisher: Bromic Heating
@@ -116,10 +116,10 @@ Radiant (infrared) heat warms people and surfaces directly rather than the air b
 | Heater | Suits | Controls |
 |---|---|---|
 | Eclipse Electric or Freestanding | Heat and dimmable light in one, about 121 ft² each; the freestanding model moves on wheels[^s2] | Affinity Eclipse Controller or Eclipse Dimmer Controller; Freestanding includes the Eclipse Dimmer and remote[^s4] |
-| Platinum Electric | A slim heater recessed or mounted on a ceiling or wall, about 65–143 ft²[^s2] | Affinity On/Off or Dimmer, or a manual wall switch[^s5] |
-| Tungsten Electric | A strong heater for a wall or beam, about 65–160 ft²[^s3] | Affinity On/Off or Dimmer, or a manual wall switch[^s3] |
+| Platinum Electric | A slim heater recessed or mounted on a ceiling or wall, about 65–143 ft²[^s2] | Affinity On/Off or Dimmer and the Bromic Smart-Heat app[^s5] |
+| Tungsten Electric | A strong heater for a wall or beam, about 65–160 ft²[^s3] | Affinity On/Off or Dimmer and the Bromic Smart-Heat app[^s3] |
 
-Every heater is paired with a controller or a wall switch. With an Affinity controller, the Bromic Smart-Heat app runs zones, schedules and timers; Wi-Fi and app features need compatible Affinity controls, sold separately.[^s2] Explore the [controls overview](https://www.bromic.com/controls/) to find the right one.
+Every heater is paired with a controller. With an Affinity controller, the Bromic Smart-Heat app runs zones, schedules and timers; Wi-Fi and app features need compatible Affinity controls, sold separately.[^s2] Explore the [controls overview](https://www.bromic.com/controls/) to find the right one.
 
 ![Timber garden pavilion lounge at dusk, warmed by an Eclipse heater on the ceiling](img:w-dsc01860-bearbeitet)
 

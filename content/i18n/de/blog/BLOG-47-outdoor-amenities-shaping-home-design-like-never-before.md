@@ -126,7 +126,7 @@ Saunen, Tauchbecken und Whirlpools finden ihren Weg nach draußen. Sie werden be
 - **Für eine überdachte Lounge oder einen überdachten Essbereich** ein eingebauter oder an der Decke montierter Elektro-Heizstrahler wie Platinum Smart-Heat Electric[^s7].
 - **Für eine Pergola oder offene Terrasse, auf der auch Licht zählt,** Eclipse Smart-Heat Electric, der Wärme mit dimmbarem Licht verbindet und ca. 11 m² beheizt[^s7].
 
-Jeder Heizstrahler wird mit seiner Steuerung kombiniert: ein Affinity Smart-Heat On/Off-, Dimmer- oder Eclipse-Steuergerät, ein Wandschalter und die Bromic Smart-Heat App für Zonen und Zeitpläne. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind[^s7].
+Jeder Heizstrahler wird mit seiner Steuerung kombiniert: ein Affinity Smart-Heat On/Off-, Dimmer- oder Eclipse-Steuergerät und die Bromic Smart-Heat App für Zonen und Zeitpläne. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind[^s7].
 
 Entdecken Sie das gesamte Sortiment an Heizstrahlern und unseren kostenlosen Planungsservice auf [bromic.de](https://www.bromic.de/).
 

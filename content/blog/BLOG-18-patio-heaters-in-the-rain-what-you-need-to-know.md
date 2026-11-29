@@ -82,12 +82,12 @@ Safety certification is a separate matter. Bromic's electric heaters carry Inter
 
 | Heater | Water rating | Notes | Controls |
 |---|---|---|---|
-| Tungsten Smart-Heat Electric | IPX4[^s3] | Intertek ETL/cETL | Affinity On/Off or Dimmer controller, manual wall switch |
-| Platinum Smart-Heat Electric Marine | IPX5[^s3] | 316 marine-grade stainless; Lloyd's Register approval for marine use | Affinity On/Off or Dimmer controller, manual wall switch |
-| Platinum Smart-Heat Electric (Classic) | [[VERIFY: IP rating — Product team]] | 304 stainless chassis | Affinity On/Off or Dimmer controller, manual wall switch |
-| Cobalt Electric | IPX4[^s3] | | Affinity On/Off or Dimmer controller, manual wall switch |
-| Eclipse Smart-Heat Electric and Freestanding | [[VERIFY: IP rating — Product team]] | | Affinity Eclipse controller or Eclipse Dimmer, manual wall switch |
-| Platinum Smart-Heat Gas | Not published as a number[^s3] | Deflector recommended where exposed | Affinity On/Off controller, manual wall switch |
+| Tungsten Smart-Heat Electric | IPX4[^s3] | Intertek ETL/cETL | Affinity On/Off or Dimmer controller |
+| Platinum Smart-Heat Electric Marine | IPX5[^s3] | 316 marine-grade stainless; Lloyd's Register approval for marine use | Affinity On/Off or Dimmer controller |
+| Platinum Smart-Heat Electric (Classic) | [[VERIFY: IP rating — Product team]] | 304 stainless chassis | Affinity On/Off or Dimmer controller |
+| Cobalt Electric | IPX4[^s3] | | Affinity On/Off or Dimmer controller |
+| Eclipse Smart-Heat Electric and Freestanding | [[VERIFY: IP rating — Product team]] | | Affinity Eclipse controller or Eclipse Dimmer |
+| Platinum Smart-Heat Gas | Not published as a number[^s3] | Deflector recommended where exposed | Affinity On/Off controller |
 | Affinity On/Off controller | IP54[^s3] | | |
 
 The live post rated every Bromic heater "up to IPX5". On current published figures that holds only for the Marine model, so this page gives the rating model by model. Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately[^s4]. [[VERIFY: product-page values read from bromic.com; confirm against 2026 cut sheets — Product team]]

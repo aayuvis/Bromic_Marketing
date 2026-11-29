@@ -56,7 +56,7 @@ Seven floors above the city, the rooftop of Madrid's Círculo de Bellas Artes cu
 
 According to a Bromic trade listing, Platinum Smart-Heat Electric heaters warm the rooftop, so guests can stay out with the skyline as the evening cools. The venue's own page does not mention the heaters.
 
-**Controls.** The sources do not say which controls were fitted. Every complete Bromic installation is paired with its controls: an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, a wall switch and the Bromic Smart-Heat app, so the warmth is there exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+**Controls.** The sources do not say which controls were fitted. Every complete Bromic installation is paired with its controls: an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is there exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why This Story Travels
 

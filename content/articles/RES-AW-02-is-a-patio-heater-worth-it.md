@@ -70,7 +70,7 @@ sources:
     title: "Tungsten Smart-Heat Electric product page (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "2000–6000 W, 65–160 ft²; warranty 2 years heater, 7 years elements; Affinity On/Off or Dimmer, manual wall switch"
+    supports: "2000–6000 W, 65–160 ft²; warranty 2 years heater, 7 years elements; Affinity On/Off or Dimmer"
     verified: false
   - id: s8
     publisher: Bromic Heating
@@ -119,7 +119,7 @@ The larger decision is the setup, and the right one depends on how you live outs
 | Example | Tungsten Smart-Heat® Electric Series II, 2, 3, 4 or 6 kW[^s9] | Eclipse Smart-Heat® Freestanding[^s6] | Tungsten Smart-Heat® Freestanding Gas, 38,000 BTU[^s6] |
 | Coverage | 65, 100, 130 or 160 ft² a heater[^s7][^s9] | 121 ft²[^s6] | About 215 ft²[^s6] |
 | Best for | Covered patios, porches, pergolas | Open terraces, moving with the furniture | Open-air spaces with no roof |
-| Controls | Affinity Smart-Heat® On/Off or Dimmer controller, or manual wall switch | Eclipse Dimmer Controller and remote | [[VERIFY: freestanding gas controls — Product team]] |
+| Controls | Affinity Smart-Heat® On/Off or Dimmer controller and the Bromic Smart-Heat app | Eclipse Dimmer Controller and remote | [[VERIFY: freestanding gas controls — Product team]] |
 | Setup | A circuit and a licensed electrician | An outdoor outlet | A propane cylinder or a gas line |
 
 Built-in heaters are the quietest in the design: nothing on the floor, warmth from above, and on Tungsten Select and Coastal a 3-year warranty on the heater and 7 years on the elements (2 years on Tungsten Classic).[^s9]

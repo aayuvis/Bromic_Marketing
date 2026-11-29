@@ -139,7 +139,7 @@ Elektrische Modelle geben keine Abgase ab. Gasmodelle erzeugen Kohlenmonoxid, da
 
 ## Die Steuerung, Teil jeder sicheren Installation
 
-Jedes System läuft über seine Steuerung – ein [Affinity Smart-Heat](https://www.bromic.de/) On/Off- oder Dimmer-Steuergerät, das Eclipse-Steuergerät für Eclipse oder einen manuellen Wandschalter.[^s7] Zeitpläne und Timer in der Smart-Heat App schalten die Wärme ab, wenn der Abend endet, und WLAN- und App-Funktionen setzen kompatible Affinity-Steuerungen voraus, die separat erhältlich sind.[^s7]
+Jedes System läuft über seine Steuerung – ein [Affinity Smart-Heat](https://www.bromic.de/) On/Off- oder Dimmer-Steuergerät, das Eclipse-Steuergerät für Eclipse.[^s7] Zeitpläne und Timer in der Smart-Heat App schalten die Wärme ab, wenn der Abend endet, und WLAN- und App-Funktionen setzen kompatible Affinity-Steuerungen voraus, die separat erhältlich sind.[^s7]
 
 Vorschriften regeln Aufstellung, Versorgung, Belüftung und Abstände.[^s1] Klären Sie jede Installation mit Ihrem örtlichen Bauamt und einem eingetragenen Elektrofachbetrieb bzw. Gasinstallateur ab und lesen Sie die [Installationsanleitung](https://www.bromic.com/technical-resources/) Ihres Modells.
 

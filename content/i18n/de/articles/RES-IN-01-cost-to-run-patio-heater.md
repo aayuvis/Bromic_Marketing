@@ -149,7 +149,7 @@ Am ersten Tag sind die Betriebskosten der kleinste Posten im Budget. Bromic empf
 | Posten | Was ihn bestimmt | Richtwert |
 |---|---|---|
 | Heizstrahler | Modell, Leistung, Oberfläche, Anzahl | [[VERIFY: US-Listenpreise 2026 je Modell — Digitales Marketing]] |
-| Steuerung (vorgeschrieben) | Affinity On/Off-, Dimmer- oder Eclipse-Steuergerät oder Wandschalter; App und Sprachsteuerung setzen kompatible Affinity-Steuergeräte voraus, separat erhältlich[^s6] | [[VERIFY: Listenpreise Steuerung — Digitales Marketing]] |
+| Steuerung (vorgeschrieben) | Affinity On/Off-, Dimmer- oder Eclipse-Steuergerät; App und Sprachsteuerung setzen kompatible Affinity-Steuergeräte voraus, separat erhältlich[^s6] | [[VERIFY: Listenpreise Steuerung — Digitales Marketing]] |
 | Montagezubehör | Einbaurahmen, Abhängestangen (Elektro); Hitzeschilde, Deckenstangen (Gas)[^s7] | [[VERIFY: Listenpreise Zubehör — Digitales Marketing]] |
 | Elektroarbeiten | Neue Stromkreise, Entfernung zum Verteiler, Kapazität des Verteilers, offene oder fertige Decken | Angebot eines Elektrofachbetriebs |
 | Gasarbeiten | Leitungsweg, Armaturen oder Flüssiggasversorgung | Angebot eines Gasinstallateurs |

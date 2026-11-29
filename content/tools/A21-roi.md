@@ -82,7 +82,7 @@ San Diego, mostly December to March. The hours explain the season; the payback s
 what you keep a year after food, drink, labour and electricity. Below it, payback when the patio is quiet, typical or busy (a
 quarter, half or three quarters of the heated seats filled). When you share your details, the full report adds the working line by
 line, the city's month-by-month table with the rule and its source, where each added dollar goes, cash over three years, the heaters and the controls the installed cost should cover (Affinity
-Smart-Heat controller, wall switch, app) and every assumption with its source.
+Smart-Heat controller, app) and every assumption with its source.
 
 ## The Thinking Behind The Numbers
 

@@ -79,7 +79,7 @@ Revision 2 (29 Oct 2026) answers the owner's instruction: new numbers, new conte
 | Running cost | $0.40 / $2.50 / $0.88 per hour for 200 ft² (2021 prices) | Formula plus per-heater cost at the EIA rates, source and month stated |
 | Electrical | 208/240/277 V listed | Amps per model at 208 and 240 V (pro adds 277 V and × 1.25); gas built-ins need 110 V 2 A |
 | Mount heights | 72 in wall, 96 in ceiling | Per model, incl. Cobalt 6/8 ft, Eclipse 96 in, Eclipse Freestanding 79 in |
-| Controls | Step 08, marked optional in 2021 | Required Step 7: controller, channels (6 kW per channel; up to 10 gas heaters per On/Off channel; one Eclipse per channel), wall switch, app, expansion board; Wi-Fi/app sold-separately note |
+| Controls | Step 08, marked optional in 2021 | Required Step 7: controller, channels (6 kW per channel; up to 10 gas heaters per On/Off channel; one Eclipse per channel), app, expansion board; Wi-Fi/app sold-separately note |
 | Warranty | Not given | By product |
 | Flow | Eight steps, controls last and not required | Nine steps, one sequence in every edition, checklist per step |
 

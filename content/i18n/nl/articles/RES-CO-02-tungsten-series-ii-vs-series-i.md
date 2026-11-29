@@ -90,11 +90,11 @@ Tungsten Series II geeft dezelfde warmte als Series I, in een verwarmer die onge
 | Kleuren | Zwart; wit bij 4000 en 6000 W[^s3] | Select zwart, wit, grafiet (grafiet bij 4 en 6 kW); Coastal zwart, wit; Classic zwart[^s1] |
 | Fronten | Eén front met honingraatgaas[^s1] | Select: Diamond Pattern, ovale en driehoekige fronten apart verkrijgbaar[^s1] |
 | Garantie | 2 jaar verwarmer, 7 jaar elementen[^s3] | Select en Coastal 3 jaar verwarmer, 7 jaar elementen; Classic 2 jaar[^s2] |
-| Bediening | Affinity On/Off of Dimmer, wandschakelaar[^s3] | Dezelfde Affinity-bediening en app[^s1] |
+| Bediening | Affinity On/Off of Dimmer[^s3] | Dezelfde Affinity-bediening en app[^s1] |
 
 ## Wat hetzelfde blijft
 
-De warmte. Beide series werken met middengolf-infraroodelementen in dezelfde vier vermogens en verwarmen dezelfde oppervlakken, dus een terras dat voor Series I is berekend, klopt ook voor Series II.[^s2][^s3] Ook de bediening verandert niet: Affinity Smart-Heat On/Off of Dimmer, een wandschakelaar en de Bromic app, met de Dimmer als aanbeveling voor de modellen van 4 en 6 kW met twee elementen.[^s1] Wifi- en appfuncties vereisen compatibele Affinity Smart-Heat Controls, apart verkrijgbaar.[^s6]
+De warmte. Beide series werken met middengolf-infraroodelementen in dezelfde vier vermogens en verwarmen dezelfde oppervlakken, dus een terras dat voor Series I is berekend, klopt ook voor Series II.[^s2][^s3] Ook de bediening verandert niet: Affinity Smart-Heat On/Off of Dimmer en de Bromic app, met de Dimmer als aanbeveling voor de modellen van 4 en 6 kW met twee elementen.[^s1] Wifi- en appfuncties vereisen compatibele Affinity Smart-Heat Controls, apart verkrijgbaar.[^s6]
 
 ## Wat Series II verandert
 
@@ -130,7 +130,7 @@ Series I blijft te koop tot de voorraad op is; in januari 2027 vervangt Tungsten
 - Dezelfde warmte in dezelfde vier vermogens; niets opnieuw te berekenen.
 - Slanker, lichter, IPX5 en op een enkele paal.
 - Inbouw in 190 mm bij Select en Coastal.
-- Elke verwarmer met zijn bediening: Affinity On/Off of Dimmer, een wandschakelaar en de app.
+- Elke verwarmer met zijn bediening: Affinity On/Off of Dimmer en de app.
 
 ## FAQ
 
@@ -144,7 +144,7 @@ Select en Coastal worden ingebouwd met de low-clearance-inbouwset in een holte v
 
 ### Heb ik voor Series II een nieuwe bediening nodig?
 
-Nee. Series II gebruikt dezelfde Affinity Smart-Heat On/Off- en Dimmer-regelaars, de wandschakelaar en de Bromic app.[^s1]
+Nee. Series II gebruikt dezelfde Affinity Smart-Heat On/Off- en Dimmer-regelaars en de Bromic app.[^s1]
 
 ### Welke garantie heeft Tungsten Series II?
 

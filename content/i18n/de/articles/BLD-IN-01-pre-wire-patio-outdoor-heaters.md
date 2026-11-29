@@ -153,7 +153,7 @@ Mit Einbaurahmen sitzt Platinum bündig im Deckenhohlraum[^s2], und Tungsten Sel
 
 ## Die Steuerung dorthin, wo die Familie sie nutzt
 
-Setzen Sie das Steuergerät dorthin, wo die Familie steht, wenn sie Wärme möchte, meist innen neben der Terrassentür. Jeder Bromic-Heizstrahler wird mit seiner Steuerung kombiniert, einem Affinity Smart-Heat® On/Off- oder Dimmer-Steuergerät (dem Eclipse Steuergerät für Eclipse Heizstrahler) und einem manuellen Wandschalter[^s1].
+Setzen Sie das Steuergerät dorthin, wo die Familie steht, wenn sie Wärme möchte, meist innen neben der Terrassentür. Jeder Bromic-Heizstrahler wird mit seiner Steuerung kombiniert, einem Affinity Smart-Heat® On/Off- oder Dimmer-Steuergerät (dem Eclipse Steuergerät für Eclipse Heizstrahler) und die Bromic Smart-Heat App[^s1].
 
 In der Rohinstallation:
 

@@ -35,7 +35,7 @@ sources:
     title: "Platinum Smart-Heat Electric Marine product page (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-electric-marine/
-    supports: "AISI 316 marine-grade stainless steel; IPX5; 2300/3400/4500 W covering about 65/108/143 ft²; 5-year warranty land-based; Affinity On/Off or Dimmer, manual wall switch"
+    supports: "AISI 316 marine-grade stainless steel; IPX5; 2300/3400/4500 W covering about 65/108/143 ft²; 5-year warranty land-based; Affinity On/Off or Dimmer"
     verified: false
   - id: s3
     publisher: Bromic Heating
@@ -86,6 +86,6 @@ Stainless is not stain-free.[^s3] Wipe off salt spray, clean the heater fortnigh
 - [ ] Choose Coastal or Marine for a home by the sea or a poolside terrace
 - [ ] Mount it at the heights and clearances in its manual
 - [ ] Wipe down and clean on the coastal schedule
-- [ ] Controls: an Affinity Smart-Heat On/Off or Dimmer controller and a wall switch. Wi-Fi and app features need compatible Affinity controls, sold separately.[^s5]
+- [ ] Controls: an Affinity Smart-Heat On/Off or Dimmer controller. Wi-Fi and app features need compatible Affinity controls, sold separately.[^s5]
 
 For the full story on coastal design, see [stylish, resilient coastal outdoor heaters](item:BLOG-20).

@@ -247,7 +247,7 @@
     CH.bms = (svg) => {
       const rc = rcOf(svg), box = (x, y, w, t, sub, hl) => { add(svg, rc.rectangle(x, y, w, 52, O({ fill: hl ? '#FCE7E2' : '#fff', fillStyle: 'solid', stroke: hl ? FINK : INK, roughness: 0.6 }))); T(svg, x + w / 2, y + 22, t, { size: 14, anchor: 'middle', weight: 700 }); if (sub) T(svg, x + w / 2, y + 40, sub, { size: 11.5, anchor: 'middle', fill: INK2 }); };
       const arr = (x1, y1, x2, y2) => { add(svg, rc.line(x1, y1, x2, y2, O({ stroke: FINK, strokeWidth: 1.6, roughness: 0.3 }))); const a = Math.atan2(y2 - y1, x2 - x1); add(svg, rc.polygon([[x2, y2], [x2 - 9 * Math.cos(a - 0.4), y2 - 9 * Math.sin(a - 0.4)], [x2 - 9 * Math.cos(a + 0.4), y2 - 9 * Math.sin(a + 0.4)]], O({ stroke: FINK, fill: FINK, fillStyle: 'solid', roughness: 0.2 }))); };
-      T(svg, 0, 22, 'Path A · the app and wall switches run the heat', { size: 15, serif: true });
+      T(svg, 0, 22, 'Path A · the app run the heat', { size: 15, serif: true });
       box(0, 40, 150, 'Smart-Heat app', 'Schedules, zones'); box(0, 104, 150, 'Wall switch', 'At the door'); box(220, 70, 170, 'Affinity controller', 'One channel a zone', true); box(460, 70, 150, 'Heater zones', 'Each at its own level');
       arr(150, 66, 220, 92); arr(150, 130, 220, 104); arr(390, 96, 460, 96);
       T(svg, 0, 212, 'Path B · the BMS drives each zone', { size: 15, serif: true });

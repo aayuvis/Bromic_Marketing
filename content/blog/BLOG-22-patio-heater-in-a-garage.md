@@ -51,7 +51,7 @@ sources:
     title: "Tungsten Smart-Heat Electric, Cobalt Smart-Heat Electric and Platinum Smart-Heat Electric (product pages)"
     year: 2026
     url: https://www.bromic.com/product/cobalt-smart-heat-electric/
-    supports: "Cobalt 4000/6000 W, 130/160 ft², 6 ft wall and 8 ft ceiling minimum, IPX4; Tungsten Electric 2000–6000 W covering about 65–160 ft², 220–240 V, 208 V, 277 V (4000/6000), 72 in wall and 96 in ceiling; amps per model; controls Affinity On/Off or Dimmer, manual wall switch"
+    supports: "Cobalt 4000/6000 W, 130/160 ft², 6 ft wall and 8 ft ceiling minimum, IPX4; Tungsten Electric 2000–6000 W covering about 65–160 ft², 220–240 V, 208 V, 277 V (4000/6000), 72 in wall and 96 in ceiling; amps per model; controls Affinity On/Off or Dimmer"
     verified: false
   - id: s5
     publisher: Bromic Heating
@@ -108,7 +108,7 @@ Bromic heaters are designed and certified as outdoor heaters. Our gallery shows 
 - **Mount it high.** Cobalt needs at least 6 ft on a wall and 8 ft on a ceiling; Tungsten and Platinum Electric need 72 in and 96 in.[^s4][^s3] Set up high, the heater sits well above car roofs, ladders and storage.
 - **Keep it clear of fuel and clutter.** Never aim a heater at gasoline cans, paint, solvents, cardboard or a car's fuel filler, and keep the clearances in the manual free.
 - **Give it a dedicated circuit.** A Cobalt 6000 W draws 25 A at 240 V, while a Tungsten 2000 W draws far less.[^s4] A licensed electrician sizes the circuit and its protection – see [breaker size](item:BLD-IN-KB1) and [GFCI](item:BLD-BY-KB1).
-- **Plan the controls with the heater.** Every heater runs from a control: an Affinity Smart-Heat On/Off or Dimmer controller, or a manual wall switch.[^s4] App timers and schedules make sure the warmth switches off when you are done; Wi-Fi and app features need compatible Affinity controls, sold separately.[^s6]
+- **Plan the controls with the heater.** Every heater runs from a control: an Affinity Smart-Heat On/Off or Dimmer controller.[^s4] App timers and schedules make sure the warmth switches off when you are done; Wi-Fi and app features need compatible Affinity controls, sold separately.[^s6]
 
 <div class="diagram">Diagram: a garage in section, electric heater on the wall above 72 in, angled at the work bench, a 3 ft clear zone below it, and a no-go zone round the fuel and paint shelf</div>
 

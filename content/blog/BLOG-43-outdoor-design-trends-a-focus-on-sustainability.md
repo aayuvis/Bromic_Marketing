@@ -95,7 +95,7 @@ Outdoor spaces can be as comfortable as indoor ones when they are designed aroun
 | Durable, lasting materials | Specify heaters rated for the exposure, and draw them in so they are not replaced by ad hoc units |
 | Flexible, multi-use spaces | Zone heaters and schedule them to occupancy |
 
-Outdoor heat cannot be run by thermostat[^s4], which makes thoughtful control the key to saving energy. Electric heaters such as Platinum Electric and Tungsten Electric are paired with an Affinity Smart-Heat On/Off or Dimmer controller and a wall switch, and the Smart-Heat app adds zones, schedules and timers[^s5]; these features need compatible Affinity controls, sold separately. Our [guide on sustainable design principles](https://www.bromic.com/sustainable-design-principles/) explores the subject further.
+Outdoor heat cannot be run by thermostat[^s4], which makes thoughtful control the key to saving energy. Electric heaters such as Platinum Electric and Tungsten Electric are paired with an Affinity Smart-Heat On/Off or Dimmer controller, and the Smart-Heat app adds zones, schedules and timers[^s5]; these features need compatible Affinity controls, sold separately. Our [guide on sustainable design principles](https://www.bromic.com/sustainable-design-principles/) explores the subject further.
 
 ## Frequently asked
 

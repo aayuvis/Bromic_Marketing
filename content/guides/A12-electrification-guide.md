@@ -222,7 +222,7 @@ Warmth that falls on the guests, and switches off when the terrace empties, is a
 It shapes the design in two ways.
 
 1. **Forced-air or convective outdoor heaters fall outside these codes** on commercial projects, leaving radiant heat as the compliant choice.
-2. **Controls become part of compliance.** Affinity Smart-Heat Controls provide schedules and timers through the Bromic Smart-Heat app, with zones and a manual wall switch.[^s19] Wi-Fi and app features require compatible Affinity controls, sold separately. [[VERIFY: whether Affinity schedules satisfy the code's "timer switch", and an approved occupancy-sensor interface — Product team]]
+2. **Controls become part of compliance.** Affinity Smart-Heat Controls provide schedules and timers through the Bromic Smart-Heat app, with zones.[^s19] Wi-Fi and app features require compatible Affinity controls, sold separately. [[VERIFY: whether Affinity schedules satisfy the code's "timer switch", and an approved occupancy-sensor interface — Product team]]
 
 ## Four More Places Shaping The Terrace
 
@@ -248,7 +248,7 @@ Outdoor heat costs least, and looks its best, when it is added before the ceilin
 - **Panel space.** Reserve breaker spaces for every heater zone plus one spare. Late additions are where projects stall.
 - **Conduit.** Empty conduit with pull string to every future heater and controller location, plus spare conduit to the panel. Lets heat be added without opening finishes.
 - **Recess cavities.** Frame and block soffit cavities to the recess kit's dimensions. Recessed heaters need depth that is hard to add later. [[VERIFY: cavity depth per model — Product team]]
-- **Controls.** Locate controllers and wall switches; plan Wi-Fi coverage at controller locations; coordinate any Control4, Crestron or Lutron interface.[^s19] Controls are required, and energy codes may require occupancy or timer shut-off.
+- **Controls.** Locate controllers and the Bromic Smart-Heat app; plan Wi-Fi coverage at controller locations; coordinate any Control4, Crestron or Lutron interface.[^s19] Controls are required, and energy codes may require occupancy or timer shut-off.
 - **Zoning.** One zone per area used at different times. Lets schedules match use, which saves energy.
 - **Damp and wet locations.** Boxes, devices and heaters listed for the location.[^s18] Outdoor locations are damp or wet.
 
@@ -258,7 +258,7 @@ Outdoor heat costs least, and looks its best, when it is added before the ceilin
 
 Set side by side, electric radiant heat is the option that sits most comfortably with the rules in this guide.
 
-**Electric radiant (built-in).** Compatible with all-electric new buildings (NYC LL154, NY State). Not affected by heat-pump-baseline energy codes (CA 2025) or property-line gas definitions (the Berkeley model) in the sources reviewed. Compliant with the outdoor heating rule (IECC/WSEC C403.11.1) when radiant and on occupancy or timer control. Denver's "electric resistance space heat" rule: [[VERIFY: interpretation]]. Electrical permit and a licensed electrician; Affinity controllers, wall switch, app schedules and zones.[^s19] It aligns with every direction of travel.
+**Electric radiant (built-in).** Compatible with all-electric new buildings (NYC LL154, NY State). Not affected by heat-pump-baseline energy codes (CA 2025) or property-line gas definitions (the Berkeley model) in the sources reviewed. Compliant with the outdoor heating rule (IECC/WSEC C403.11.1) when radiant and on occupancy or timer control. Denver's "electric resistance space heat" rule: [[VERIFY: interpretation]]. Electrical permit and a licensed electrician; Affinity controllers, app schedules and zones.[^s19] It aligns with every direction of travel.
 
 **Piped natural gas (built-in).** No gas supply in an all-electric building. Not banned by heat-pump baselines, which address indoor heating. Compliant with the outdoor rule when radiant and controlled. Covered by property-line gas definitions, and fossil restrictions may apply in Denver. Plumbing or mechanical permit and a licensed gas fitter, to ANSI Z223.1/NFPA 54;[^s20] gas controls per model. Exposed to new local rules.
 
@@ -272,7 +272,7 @@ Set side by side, electric radiant heat is the option that sits most comfortably
 - [ ] Specify radiant heaters with occupancy or timer control on commercial projects.
 - [ ] Include outdoor heater load in the service calculation; reserve panel space.
 - [ ] Rough in conduit, boxes and recess framing before finishes.
-- [ ] Schedule controls for every zone: Affinity On/Off, Dimmer or Eclipse controller, wall switch, app.
+- [ ] Schedule controls for every zone: Affinity On/Off, Dimmer or Eclipse controller, app.
 - [ ] Use the spec kit's Section 23 83 33 so the electric solution is not swapped at bid.
 
 ## FAQ

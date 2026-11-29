@@ -91,7 +91,7 @@ Ein erstklassiger Heizstrahler für den Außenbereich sorgt dafür, dass sich al
 | Unabhängige Zertifizierung | Ein anerkanntes Prüfzeichen; in Nordamerika ETL, cETL, UL oder CSA, in Europa die CE-Kennzeichnung | Intertek ETL/cETL bei Tungsten und Platinum Electric[^s3][^s4] [[VERIFY: CE-Kennzeichnung und europäische Prüfnachweise je Modell — Produktteam]] |
 | Garantie | Jahre und Umfang | Tungsten: 2 Jahre auf das Gerät, 7 Jahre auf die Heizelemente; Platinum: 3 Jahre[^s3][^s4] [[VERIFY: Garantiebedingungen für den deutschen Markt — Produktteam]] |
 | Passende Montage | Wand, Decke, eingelassen, Stange oder freistehend; Mindesthöhen | Platinum lässt sich bündig einbauen, auch mit Einbaurahmen für geringe Einbautiefe[^s4] |
-| Steuerung | Zonen, Dimmen, Zeitpläne, Sprachsteuerung; was separat erhältlich ist | Affinity On/Off-, Dimmer- oder Eclipse-Steuergerät oder ein Wandschalter[^s5] |
+| Steuerung | Zonen, Dimmen, Zeitpläne, Sprachsteuerung; was separat erhältlich ist | Affinity On/Off-, Dimmer- oder Eclipse-Steuergerät und die Bromic Smart-Heat App[^s5] |
 | Design | Blendung, Oberfläche, Profil, ob er auch Licht spendet | Eclipse ergänzt eine dimmbare Randbeleuchtung[^s6] |
 
 ## Warum die Heizfläche mehr zählt als die Leistung
@@ -116,7 +116,7 @@ Häuser an der Küste verlangen nach Edelstahl in Marinequalität, und Tungsten 
 
 ## Warum die Steuerung in jede Bewertung gehört
 
-Einen Heizstrahler, den Sie auf den Abend abstimmen können, nutzen Sie auch weiter. Affinity-Dimmer-Steuergeräte stellen die Leistung von Platinum und Tungsten Electric in 1-%-Schritten ein, On/Off-Steuergeräte betreiben Gas- und Elektroheizstrahler mit voller Leistung, das Eclipse-Steuergerät regelt Wärme und Licht gemeinsam, und ein manueller Wandschalter deckt das Wesentliche ab.[^s5] Zonen, Zeitpläne sowie Alexa oder Google Home stehen über die Bromic-App zur Verfügung, die kompatible Affinity-Steuergeräte voraussetzt, separat erhältlich.[^s5][^s6] Das Steuerungssortiment finden Sie auf [bromic.de](https://www.bromic.de/).
+Einen Heizstrahler, den Sie auf den Abend abstimmen können, nutzen Sie auch weiter. Affinity-Dimmer-Steuergeräte stellen die Leistung von Platinum und Tungsten Electric in 1-%-Schritten ein, On/Off-Steuergeräte betreiben Gas- und Elektroheizstrahler mit voller Leistung, das Eclipse-Steuergerät regelt Wärme und Licht gemeinsam deckt das Wesentliche ab.[^s5] Zonen, Zeitpläne sowie Alexa oder Google Home stehen über die Bromic-App zur Verfügung, die kompatible Affinity-Steuergeräte voraussetzt, separat erhältlich.[^s5][^s6] Das Steuerungssortiment finden Sie auf [bromic.de](https://www.bromic.de/).
 
 ## Anerkannt von denen, die bewerten
 

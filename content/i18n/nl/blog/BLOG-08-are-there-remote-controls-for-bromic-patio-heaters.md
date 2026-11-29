@@ -11,11 +11,11 @@ audience: [RES, BLD]
 stage: [PP]
 cell: RES-PP
 asset: A24
-summary: "Zo bedien je Bromic-verwarmers vandaag vanaf elke plek: met Affinity Smart-Heat On/Off-, Dimmer- en Eclipse-regelaars via de app, een handmatige wandschakelaar en een uitbreidingskaart, en de eerdere regelaars die ze vervangen."
+summary: "Zo bedien je Bromic-verwarmers vandaag vanaf elke plek: met Affinity Smart-Heat On/Off-, Dimmer- en Eclipse-regelaars via de app en een uitbreidingskaart, en de eerdere regelaars die ze vervangen."
 primary_keyword: "[[VERIFY: local keyword research — 454 Creative]]"
 secondary_keywords: []
 ai_prompt: "Kan ik mijn Bromic-terrasverwarmer met een afstandsbediening bedienen?"
-meta_description: "Afstandsbediening voor je terrasverwarmer: Affinity Smart-Heat-regelaars via je telefoon, je stem of een wandschakelaar, en welke bij welke verwarmer past."
+meta_description: "Afstandsbediening voor je terrasverwarmer: Affinity Smart-Heat-regelaars via je telefoon, je stem en de Bromic Smart-Heat app, en welke bij welke verwarmer past."
 cta: {label: "Boek een ontwerpadvies", asset: A07}
 hero: w-affinity-onoff
 images: [w-render-3]
@@ -92,7 +92,7 @@ sources:
     verified: true
 ---
 
-Vandaag is je telefoon de afstandsbediening. De huidige bediening van Bromic is het Affinity Smart-Heat-assortiment met On/Off-, Dimmer- en Eclipse-regelaars, die je bedient met de Bromic-app, met je stem via Alexa of Google Home, of met een handmatige wandschakelaar.[^s1] Affinity-regelaars worden geleverd zonder losse afstandsbediening, omdat de app die rol overneemt.[^s1] Elke geïnstalleerde verwarmer krijgt een van deze bedieningen, apart verkocht en gekozen op type verwarmer en belasting.
+Vandaag is je telefoon de afstandsbediening. De huidige bediening van Bromic is het Affinity Smart-Heat-assortiment met On/Off-, Dimmer- en Eclipse-regelaars, die je bedient met de Bromic-app, met je stem via Alexa of Google Home, of.[^s1] Affinity-regelaars worden geleverd zonder losse afstandsbediening, omdat de app die rol overneemt.[^s1] Elke geïnstalleerde verwarmer krijgt een van deze bedieningen, apart verkocht en gekozen op type verwarmer en belasting.
 
 ![De Affinity On/Off-regelaar naast de Bromic-app](img:w-affinity-onoff)
 
@@ -151,13 +151,13 @@ Affinity-regelaars hebben een IP54-classificatie en werken van −20 tot 30 °C,
 ## Veelgestelde vragen
 
 ### Kan ik nog een losse afstandsbediening kopen?
-Affinity-bediening werkt via de app en heeft geen fysieke afstandsbediening.[^s1] In plaats daarvan gebruik je de app, een spraakassistent of een wandschakelaar.
+Affinity-bediening werkt via de app en heeft geen fysieke afstandsbediening.[^s1] In plaats daarvan gebruik je de app, een spraakassistent.
 
 ### Heb ik wifi nodig?
 Het instellen gaat via Bluetooth binnen ongeveer 9 m, terwijl bediening op afstand, schema's en spraak wifi op 2,4 GHz of Ethernet vragen.[^s2] Onze gids over [de verwarmingsapp van Bromic gebruiken](https://www.bromic.com/blog/how-to-use-the-new-bromic-heating-app/) (Engelstalig) neemt je erdoorheen.
 
 ### Kunnen gasverwarmers worden gedimd?
-Nee. Gasverwarmers werken op de On/Off-regelaar of een wandschakelaar, op volle warmte of uit.[^s2][^s3]
+Nee. Gasverwarmers werken op de On/Off-regelaar en de Bromic Smart-Heat app, op volle warmte of uit.[^s2][^s3]
 
 ### Kan één app al mijn regelaars bedienen?
 Ja. Bromic stelt geen grens aan het aantal verwarmers per locatie of locaties per account.[^s9]

@@ -65,7 +65,7 @@ sources:
     title: "Product pages: Tungsten Smart-Heat Electric, Platinum Smart-Heat Gas (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "Tungsten Electric 2,000–6,000 W, 65–160 ft², Affinity On/Off or Dimmer and manual wall switch; Platinum Gas coverage 160 and 215 ft² by model, Affinity On/Off and manual wall switch"
+    supports: "Tungsten Electric 2,000–6,000 W, 65–160 ft², Affinity On/Off or Dimmer and the Bromic Smart-Heat app; Platinum Gas coverage 160 and 215 ft² by model, Affinity On/Off and the Bromic Smart-Heat app"
     verified: false
 ---
 
@@ -121,10 +121,10 @@ Infrared describes the warmth a heater gives, whatever fuel it runs on. Electric
 
 | Heater | Fuel | Coverage (approx.) | Controls to plan with it |
 |---|---|---|---|
-| Platinum Smart-Heat Electric | Electric | 65–143 ft²[^s5] | Affinity On/Off or Dimmer controller, manual wall switch |
-| Tungsten Smart-Heat Electric | Electric | 65–160 ft²[^s6] | Affinity On/Off or Dimmer controller, manual wall switch |
-| Eclipse Smart-Heat Electric | Electric | 121 ft²[^s5] | Affinity Eclipse controller or Eclipse Dimmer, manual wall switch |
-| Platinum Smart-Heat Gas | Natural gas or propane | 160–215 ft² by model[^s6] | Affinity On/Off controller, manual wall switch |
+| Platinum Smart-Heat Electric | Electric | 65–143 ft²[^s5] | Affinity On/Off or Dimmer controller |
+| Tungsten Smart-Heat Electric | Electric | 65–160 ft²[^s6] | Affinity On/Off or Dimmer controller |
+| Eclipse Smart-Heat Electric | Electric | 121 ft²[^s5] | Affinity Eclipse controller or Eclipse Dimmer |
+| Platinum Smart-Heat Gas | Natural gas or propane | 160–215 ft² by model[^s6] | Affinity On/Off controller |
 
 Every heater is paired with its control. The Smart-Heat app adds zones, schedules and timers, and Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately[^s5]. Product-page values are awaiting sign-off. [[VERIFY: values read from bromic.com; confirm against 2026 cut sheets — Product team]]
 

@@ -326,7 +326,7 @@ pages.push(`
     <article class="mod">
       <div class="mn">03</div>
       <h3>Controls Become Part Of Compliance</h3>
-      <p class="cap">Affinity Smart-Heat Controls provide schedules and timers through the Bromic Smart-Heat app, with zones and a manual wall switch. Every heater is specified with its controls: Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, wall switch and app.</p>
+      <p class="cap">Affinity Smart-Heat Controls provide schedules and timers through the Bromic Smart-Heat app, with zones. Every heater is specified with its controls: Affinity Smart-Heat On/Off, Dimmer or Eclipse controller and app.</p>
       <p class="cap sm">Wi-Fi and app features require compatible Affinity controls, sold separately.</p>
       ${src('s19')}
     </article>
@@ -397,7 +397,7 @@ const MOVES = [
   ['Panel space', 'Reserve breaker spaces for every heater zone plus one spare.', 'Late additions are where projects stall.'],
   ['Conduit', 'Empty conduit with pull string to every future heater and controller location, plus spare conduit to the panel.', 'Lets heat be added without opening finishes.'],
   ['Recess cavities', "Frame and block soffit cavities to the recess kit's dimensions.", 'Recessed heaters need depth that is hard to add later.'],
-  ['Controls', 'Locate controllers and wall switches; plan Wi-Fi coverage at controller locations; coordinate any Control4, Crestron or Lutron interface.', 'Controls are required, and energy codes may require occupancy or timer shut-off.'],
+  ['Controls', 'Locate controllers and the Bromic Smart-Heat app; plan Wi-Fi coverage at controller locations; coordinate any Control4, Crestron or Lutron interface.', 'Controls are required, and energy codes may require occupancy or timer shut-off.'],
   ['Zoning', 'One zone per area used at different times.', 'Lets schedules match use, which saves energy.'],
   ['Damp and wet locations', 'Boxes, devices and heaters listed for the location.', 'Outdoor locations are damp or wet.'],
 ];
@@ -464,7 +464,7 @@ const CHECK = [
   'Specify radiant heaters with occupancy or timer control on commercial projects.',
   'Include outdoor heater load in the service calculation; reserve panel space.',
   'Rough in conduit, boxes and recess framing before finishes.',
-  'Schedule controls for every zone: Affinity On/Off, Dimmer or Eclipse controller, wall switch, app.',
+  'Schedule controls for every zone: Affinity On/Off, Dimmer or Eclipse controller, app.',
   "Use the spec kit's Section 23 83 33 so the electric solution is not swapped at bid.",
 ];
 const CMP = [
@@ -474,7 +474,7 @@ const CMP = [
   ['Outdoor heating rule (IECC / WSEC C403.11.1)', 'Compliant when radiant and on occupancy or timer control', 'Compliant when radiant and controlled', 'Compliant when radiant, though automatic shut-off is harder'],
   ["Denver's new-building rules", 'Electric resistance space heat rule: ask Denver CPD', 'Fossil restrictions may apply', 'Depends on scope'],
   ['Permit and installer', 'Electrical permit and a licensed electrician', 'Plumbing or mechanical permit and a licensed gas fitter, to ANSI Z223.1/NFPA 54', 'Fire-department rules govern storage and use'],
-  ['Controls', 'Affinity controllers, wall switch, app schedules and zones', 'Gas controls per model', 'Manual at the unit'],
+  ['Controls', 'Affinity controllers, app schedules and zones', 'Gas controls per model', 'Manual at the unit'],
   ['Outlook', 'Aligns with every direction of travel', 'Exposed to new local rules', 'Exposed to fire and local rules'],
 ];
 pages.push(`
@@ -485,7 +485,7 @@ pages.push(`
     <thead><tr><th>Rule</th><th class="key">Electric radiant (built-in)</th><th>Piped natural gas (built-in)</th><th>Propane (portable)</th></tr></thead>
     <tbody>${CMP.map(([r, e, g, p]) => `<tr><td><b>${esc(r)}</b></td><td class="key">${esc(e)}</td><td>${esc(g)}</td><td>${esc(p)}</td></tr>`).join('')}</tbody>
   </table>
-  <p class="cap sm">Electric radiant is specified with its controls: Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, wall switch and app. Wi-Fi and app features require compatible Affinity controls, sold separately.</p>
+  <p class="cap sm">Electric radiant is specified with its controls: Affinity Smart-Heat On/Off, Dimmer or Eclipse controller and app. Wi-Fi and app features require compatible Affinity controls, sold separately.</p>
   ${src('s1', 's2', 's5', 's7', 's10', 's13', 's19', 's20')}
   <div class="mod mt">
     <div class="mn">Your Planning Checklist</div>

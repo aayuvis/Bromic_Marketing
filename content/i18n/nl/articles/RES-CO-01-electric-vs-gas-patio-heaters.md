@@ -97,7 +97,7 @@ Opwarmtijd en wind: Bromic Planning Guide v1.2[^s1]. Verwarmd oppervlak, tempera
 | Afvoer en omsluiting | Geen verbranding, dus geen uitlaatgassen | Verbrandt brandstof: heeft open lucht nodig; een met gas verwarmde ruimte omsluiten verhoogt het risico op koolmonoxide[^s4] |
 | Vrije afstanden | Aan de wand minstens 1,8 m, aan het plafond minstens 2,4 m, afhankelijk van het vermogen (richtlijn van Bromic; de handleiding is leidend)[^s1] | Afstand tot brandbare materialen volgens de installatiehandleiding [[VERIFY: vrije afstanden van de Tungsten Freestanding Gas — productteam]] |
 | Uitstraling | Onopvallend; Eclipse voegt dimbare randverlichting toe[^s2] | Een zichtbare gloed en een vrijstaande aanwezigheid |
-| Bediening | Affinity On/Off-, Dimmer- of Eclipse-regelaar, of wandschakelaar; app en spraakbediening vragen compatibele Affinity-bediening, die apart wordt verkocht[^s2] | [[VERIFY: bedieningsopties voor de Tungsten Freestanding Gas — productteam]] |
+| Bediening | Affinity On/Off-, Dimmer- of Eclipse-regelaar; app en spraakbediening vragen compatibele Affinity-bediening, die apart wordt verkocht[^s2] | [[VERIFY: bedieningsopties voor de Tungsten Freestanding Gas — productteam]] |
 | Gebruikskosten | kW × je prijs per kWh | kW × je gas- of propaanprijs – zie [wat het kost om te laten branden](item:RES-IN-01) |
 
 ## Waar elektrisch tot zijn recht komt
@@ -129,7 +129,7 @@ Deze snelle schatting geldt voor het oppervlak dat je warm wilt hebben, meestal 
 | Terras van ca. 6,1 × 4,9 m (ca. 30 m², ongeveer het gemiddelde bij Amerikaanse nieuwbouwwoningen[^s3]; 16 zitplaatsen) | 3–6 (30 ÷ 11,3 = 2,6; 30 ÷ 5,1 = 5,8) | 4 (16 zitplaatsen ÷ 4) |
 | Terras van ca. 9,1 × 6,1 m (ca. 56 m², 30 zitplaatsen) | 5–11 (56 ÷ 11,3 = 4,9; 56 ÷ 5,1 = 10,9) | 8 (30 zitplaatsen ÷ 4) |
 
-Elke ingebouwde verwarmer werkt met een Affinity Smart-Heat® On/Off- of Dimmer-regelaar en een wandschakelaar. [[VERIFY: bedieningsopties voor de Tungsten Freestanding Gas — productteam]] In elke rij bepaalt de grens van vier zitplaatsen het aantal gasverwarmers vóór het verwarmd oppervlak (56 ÷ (20 × 0,85) = 3,3 zou afgerond maar 4 opleveren). De bandbreedte bij elektrisch is groot omdat ze verschillende vermogens omvat, en het verwarmd oppervlak verandert ook met de montagehoogte en de installatie.[^s2] Een open locatie of koude avonden verlagen de factor en verhogen het aantal, terwijl een dicht dak de factor verhoogt, omdat een overkapping een "warmtewolk" vasthoudt.[^s1] Zie dit als je beginpunt. De [calculator](asset:A03) verfijnt het in een minuut, en de [plaatsing](item:RES-PP-01) zorgt dat de warmte terechtkomt waar mensen zitten.
+Elke ingebouwde verwarmer werkt met een Affinity Smart-Heat® On/Off- of Dimmer-regelaar en de Bromic Smart-Heat app. [[VERIFY: bedieningsopties voor de Tungsten Freestanding Gas — productteam]] In elke rij bepaalt de grens van vier zitplaatsen het aantal gasverwarmers vóór het verwarmd oppervlak (56 ÷ (20 × 0,85) = 3,3 zou afgerond maar 4 opleveren). De bandbreedte bij elektrisch is groot omdat ze verschillende vermogens omvat, en het verwarmd oppervlak verandert ook met de montagehoogte en de installatie.[^s2] Een open locatie of koude avonden verlagen de factor en verhogen het aantal, terwijl een dicht dak de factor verhoogt, omdat een overkapping een "warmtewolk" vasthoudt.[^s1] Zie dit als je beginpunt. De [calculator](asset:A03) verfijnt het in een minuut, en de [plaatsing](item:RES-PP-01) zorgt dat de warmte terechtkomt waar mensen zitten.
 
 ## Wat je meeneemt
 
@@ -137,7 +137,7 @@ Elke ingebouwde verwarmer werkt met een Affinity Smart-Heat® On/Off- of Dimmer-
 - Kies elektrisch voor overdekte, ingebouwde of gedeeltelijk omsloten ruimtes, en gas voor open, grotere of verplaatsbare indelingen.
 - Reken voor het zitgedeelte: ingebouwde verwarmers op oppervlak, aangepast aan overkapping en klimaat, en vrijstaande verwarmers met niet meer dan vier zitplaatsen per stuk.
 - Elektrisch werk is voor een vakbekwaam elektrotechnisch installateur, gaswerk voor een vakbekwaam gasinstallateur. Vraag de eisen na bij je gemeente.[^s1]
-- Elke verwarmer hoort bij zijn bediening, een Affinity On/Off-, Dimmer- of Eclipse-regelaar of een wandschakelaar, en app- en spraakfuncties vragen om compatibele Affinity-bediening, die apart wordt verkocht.
+- Elke verwarmer hoort bij zijn bediening, een Affinity On/Off-, Dimmer- of Eclipse-regelaar, en app- en spraakfuncties vragen om compatibele Affinity-bediening, die apart wordt verkocht.
 
 ## Veelgestelde vragen
 

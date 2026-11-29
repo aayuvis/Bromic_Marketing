@@ -233,7 +233,7 @@ De best geleide terrassen zijn ook de warmste, met warmte precies waar gasten zi
 - Warmte die de hele avond boven een leeg terras brandt, is marge die ongemerkt verloren gaat.
 - Buitenwarmte laat zich niet met een thermostaat vasthouden, dus precieze bediening houdt de kosten in de hand.[^s14] De gebruikskosten volgen een formule die u met uw team kunt delen: kW × uw prijs per kWh.
 
-**Inzicht van Bromic.** De verwarmer bepaalt wat mogelijk is en de bediening bepaalt wat het kost, daarom bevat elk advies van Bromic de Affinity Smart-Heat On/Off- of Dimmer-regelaar, of de Eclipse-regelaar, een wandschakelaar en de Bromic Smart-Heat app.
+**Inzicht van Bromic.** De verwarmer bepaalt wat mogelijk is en de bediening bepaalt wat het kost, daarom bevat elk advies van Bromic de Affinity Smart-Heat On/Off- of Dimmer-regelaar, of de Eclipse-regelaar en de Bromic Smart-Heat app.
 
 **Ontwerpkeuze.** Verdeel de warmte in zones per sectie en per bediening, stem de tijden af op het reserveringsboek en gebruik vermogensstappen (Eclipse werkt op 33, 66 of 100%).[^s15] Zones, schema's en timers in de app vragen om compatibele Affinity Smart-Heat Controls, die apart worden verkocht. Voor de kosten over vijf jaar per energiebron, zie [de TCO-vergelijking](item:COM-CO-01).
 
@@ -315,7 +315,7 @@ Verjaardagen, proeverijen en lange feesten brengen gasten terug, en het terras k
 
 **Inzicht van Bromic.** Warmte die ook licht is, zoals Eclipse met dimbare randverlichting, laat één armatuur zowel de sfeer als de temperatuur bepalen.[^s15]
 
-**Ontwerpkeuze.** Behandel het terras als een ruimte die gasten kunnen boeken, verwarmd in zones die passen bij uw secties voor besloten gezelschappen, elk met een eigen Affinity-regelaar en wandschakelaar.
+**Ontwerpkeuze.** Behandel het terras als een ruimte die gasten kunnen boeken, verwarmd in zones die passen bij uw secties voor besloten gezelschappen, elk met een eigen Affinity-regelaar en de Bromic Smart-Heat app.
 
 **Bromic-project.** [Pink Hill Hotel](https://www.bromic.com/case-study/eclipse-electric-and-tungsten-electric-at-pink-hill-hotel/), Australië: een café met livemuziek combineert Eclipse en Tungsten Electric verwarmers, met voorinstellingen op de Eclipse Dimmer Controller.
 

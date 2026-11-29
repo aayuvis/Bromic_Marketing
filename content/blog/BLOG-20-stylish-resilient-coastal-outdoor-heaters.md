@@ -30,7 +30,7 @@ sources:
     title: "Platinum Smart-Heat Electric Marine (product page)"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-electric-marine/
-    supports: "2300/3400/4500 W, 65/108/143 ft², 220–240 V or 208 V, AISI 316 marine-grade stainless (one FAQ says 314), IPX5, Lloyd's Register approval for marine applications, warranty 5 years land-based and 3 years marine vessels (spec table) vs land-based only (description), wall 72 in and ceiling 96 in minimum, controls sold separately: Affinity On/Off or Dimmer, manual wall switch"
+    supports: "2300/3400/4500 W, 65/108/143 ft², 220–240 V or 208 V, AISI 316 marine-grade stainless (one FAQ says 314), IPX5, Lloyd's Register approval for marine applications, warranty 5 years land-based and 3 years marine vessels (spec table) vs land-based only (description), wall 72 in and ceiling 96 in minimum, controls sold separately: Affinity On/Off or Dimmer"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -109,7 +109,7 @@ Salt carried on spray and onshore wind settles on metal and holds moisture again
 - **Marine approval:** Bromic describes it as the first outdoor heater series approved by Lloyd's Register for marine applications, certified to ENV5.[^s1][^s5] [[VERIFY: Lloyd's Register certificate number and the "first" claim — Product team]]
 - **Finish:** Black or White. Mount it on a wall or ceiling, or recess it with the [Low Clearance Recess Kit](https://www.bromic.com/product/platinum-electric-low-clearance-recess-kit/).
 
-**Controls.** Every heater is paired with its own controller, which is sold separately and not included in the box.[^s1] Choose an [Affinity Smart-Heat On/Off](https://www.bromic.com/product/affinity-smart-heat-on-off-controllers/) or [Dimmer controller](https://www.bromic.com/product/affinity-smart-heat-dimmer-controllers/), or a manual wall switch. Wi-Fi and Smart-Heat app features need compatible Affinity controls, sold separately.[^s6] Place the controller somewhere dry.
+**Controls.** Every heater is paired with its own controller, which is sold separately and not included in the box.[^s1] Choose an [Affinity Smart-Heat On/Off](https://www.bromic.com/product/affinity-smart-heat-on-off-controllers/) or [Dimmer controller](https://www.bromic.com/product/affinity-smart-heat-dimmer-controllers/). Wi-Fi and Smart-Heat app features need compatible Affinity controls, sold separately.[^s6] Place the controller somewhere dry.
 
 ## Warranty On Land And At Sea
 
@@ -117,7 +117,7 @@ The [warranty page](https://www.bromic.com/warranty/) and the product page's spe
 
 ## Tungsten Coastal, In 316 Stainless
 
-The Tungsten Smart-Heat Electric Coastal collection, launched in October 2026, is crafted in 316 marine-grade stainless steel, in Black or White, with the Signature Diamond Pattern grille. It offers marine-grade low-clearance recessing, ceiling, wall and single-post mounting, covering about 64–144 ft² depending on model.[^s6] Like every Bromic electric heater, it runs on Affinity Smart-Heat controls with a wall switch; Wi-Fi and app features need compatible Affinity controls, sold separately. Like all of Tungsten Series II, it carries a 3-year warranty on the heater and 7 years on the elements. [[VERIFY: Tungsten Coastal IP rating and wattages — Product team]]
+The Tungsten Smart-Heat Electric Coastal collection, launched in October 2026, is crafted in 316 marine-grade stainless steel, in Black or White, with the Signature Diamond Pattern grille. It offers marine-grade low-clearance recessing, ceiling, wall and single-post mounting, covering about 64–144 ft² depending on model.[^s6] Like every Bromic electric heater, it runs on Affinity Smart-Heat controls; Wi-Fi and app features need compatible Affinity controls, sold separately. Like all of Tungsten Series II, it carries a 3-year warranty on the heater and 7 years on the elements. [[VERIFY: Tungsten Coastal IP rating and wattages — Product team]]
 
 ## Caring For A Heater By The Sea
 

@@ -50,7 +50,7 @@ sources:
 
 Beneath the large covered patio of this Troon North home, a Scottsdale custom builder built three high-end Tungsten heaters into the ceiling to keep the residents warm, as its blog post describes. The post names the Tungsten line but not the Bromic brand. We have assumed electric from the in-ceiling mounting, and that should be checked. [^s1]
 
-Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller with a wall switch and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why this story matters
 

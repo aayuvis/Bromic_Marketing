@@ -26,7 +26,7 @@ sources:
     title: "Lookbook 2026"
     year: 2026
     url: sources/Bromic_Lookbook_2026.pdf
-    supports: "Affinity Smart-Heat Controls: On/Off, Dimmer, Eclipse controllers, wall switch, app with zones, schedules and timers; integrations; Eclipse 33/66/100% output"
+    supports: "Affinity Smart-Heat Controls: On/Off, Dimmer, Eclipse controllers, app with zones, schedules and timers; integrations; Eclipse 33/66/100% output"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -76,7 +76,7 @@ Draw your zones around how the floor is served, and let the wiring follow.
 | Lounge or waiting | Soft seating, host stand | Short dwell, lower output |
 | Event or private | Buyout area | Runs on its own schedule |
 
-Each zone has its own controller. For Platinum and Tungsten Electric, Coastal and Select included, that means an Affinity Smart-Heat® On/Off or Dimmer controller with a wall switch, and for Eclipse, the Eclipse controller. The Bromic Smart-Heat app adds zones, schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat® Controls, sold separately.[^s1] Sites with a building-management system connect through the Affinity expansion board, which adds Ethernet and 0–10 V; it is built into the 5-channel controller and added to the 1- and 2-channel ones, and in BMS mode the building runs the heat and the app is off.[^s4] Control4, Crestron and Lutron can also integrate; compatibility varies and may need extra hardware.[^s1]
+Each zone has its own controller. For Platinum and Tungsten Electric, Coastal and Select included, that means an Affinity Smart-Heat® On/Off or Dimmer controller, and for Eclipse, the Eclipse controller. The Bromic Smart-Heat app adds zones, schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat® Controls, sold separately.[^s1] Sites with a building-management system connect through the Affinity expansion board, which adds Ethernet and 0–10 V; it is built into the 5-channel controller and added to the 1- and 2-channel ones, and in BMS mode the building runs the heat and the app is off.[^s4] Control4, Crestron and Lutron can also integrate; compatibility varies and may need extra hardware.[^s1]
 
 ## Scheduling Warmth To Follow Your Covers
 
@@ -117,7 +117,7 @@ This is general guidance, and your model's installation and operating manual alw
 | Wipe housing and fascia when cool | Staff | Weekly in season |
 | Check grille and element area for debris, cobwebs, nests | Staff | Weekly in season |
 | Inspect brackets, poles and mounting fixings | Manager | Monthly |
-| Check cords, wall switches and controllers for damage | Manager | Monthly |
+| Check cords and controllers for damage | Manager | Monthly |
 | Gas: check hoses, regulator and connections | Licensed gas fitter | Per manual, and at season start |
 | Electrical: check circuits and connections | Licensed electrician | Per manual, and at season start |
 | Coastal sites: wipe off salt spray and clean stainless surfaces | Staff | Fortnightly by the coast[^s4] |

@@ -62,7 +62,7 @@ Swapping 4,153 gallons through 4.7-gallon cylinders adds up to 884 swaps a year,
 
 ## Choosing for your patio
 
-- On a covered terrace with a wall or soffit to mount to, Platinum Smart-Heat Electric with an Affinity Smart-Heat On/Off or Dimmer controller and a wall switch.
+- On a covered terrace with a wall or soffit to mount to, Platinum Smart-Heat Electric with an Affinity Smart-Heat On/Off or Dimmer controller and the Bromic Smart-Heat app.
 - On an open layout with power nearby, Eclipse Smart-Heat Freestanding Electric with the Eclipse controller.
 - Where there is no power, the layout is flexible and propane is permitted, Tungsten Smart-Heat Freestanding Gas. [[VERIFY: Affinity control options for Tungsten freestanding gas — Product team]]
 

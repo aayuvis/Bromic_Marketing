@@ -15,7 +15,7 @@ Houzz, IRS/ASHRAE where relevant. Every non-Bromic number gets a `sources:` entr
 
 Voice: Bromic — direct, expert, calm, mature. Pithy: short sentences, no filler, no "in today's world", no hype, no
 exclamation marks, no emoji. Sentence case headings. People and moments first, then numbers. Every product recommendation
-names the controls needed (Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, wall switch, Smart-Heat app; Wi-Fi/app
+names the controls needed (Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, Smart-Heat app; Wi-Fi/app
 features require compatible Affinity controls, sold separately). Tungsten Coastal/Select are always "(coming soon)". No legacy
 "500 series". No Tungsten built-in gas BTU. Competitors only if factual + sourced + `needs_approval: Specification and compliance` in frontmatter.
 Code/permit content: disclaimer to confirm with the local authority and a licensed electrician/gas fitter; link primary source.

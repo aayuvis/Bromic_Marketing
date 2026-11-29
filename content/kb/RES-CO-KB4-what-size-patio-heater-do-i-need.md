@@ -27,7 +27,7 @@ sources:
     title: "Tungsten Smart-Heat Electric product page (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "2000/3000/4000/6000 W cover about 65/100/130/160 ft²; Affinity On/Off or Dimmer, manual wall switch"
+    supports: "2000/3000/4000/6000 W cover about 65/100/130/160 ft²; Affinity On/Off or Dimmer"
     verified: false
   - id: s2
     publisher: Bromic Heating
@@ -94,6 +94,6 @@ No seat count? Allow 20 ft² a seat, so six dining chairs need about 120 ft².[^
 - Tungsten Electric 4000 W: 192 ÷ (130 × 0.85) = 1.7, so **2 heaters**.
 - Platinum Electric 3400 W: 192 ÷ (108 × 0.85) = 2.1, so **3 heaters**.
 
-Each layout is paired with Affinity Smart-Heat® Controls: an On/Off or Dimmer controller sized to the total load, or a manual wall switch.[^s1][^s4] App schedules and voice need compatible Affinity controls, sold separately.[^s4] For where each heater goes, see [patio heater placement](item:RES-PP-01).
+Each layout is paired with Affinity Smart-Heat® Controls: an On/Off or Dimmer controller sized to the total load.[^s1][^s4] App schedules and voice need compatible Affinity controls, sold separately.[^s4] For where each heater goes, see [patio heater placement](item:RES-PP-01).
 
 Try your own numbers with the sizing calculator.

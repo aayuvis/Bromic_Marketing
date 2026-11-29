@@ -117,10 +117,10 @@ Strahlungswärme (Infrarotwärme) wärmt Menschen und Oberflächen direkt statt 
 | Heizstrahler | Geeignet für | Steuerung |
 |---|---|---|
 | Eclipse Electric oder Freestanding | Wärme und dimmbares Licht in einem, je ca. 11 m²; das freistehende Modell rollt auf Rädern[^s2] | Affinity Eclipse Controller oder Eclipse Dimmer Controller; beim Freestanding sind Eclipse Dimmer und Fernbedienung dabei[^s4] |
-| Platinum Electric | Ein schlanker Heizstrahler, eingebaut oder an Decke oder Wand montiert, ca. 6–13 m²[^s2] | Affinity On/Off oder Dimmer oder ein manueller Wandschalter[^s5] |
-| Tungsten Electric | Ein leistungsstarker Heizstrahler für Wand oder Balken, ca. 6–15 m²[^s3] | Affinity On/Off oder Dimmer oder ein manueller Wandschalter[^s3] |
+| Platinum Electric | Ein schlanker Heizstrahler, eingebaut oder an Decke oder Wand montiert, ca. 6–13 m²[^s2] | Affinity On/Off oder Dimmer und die Bromic Smart-Heat App[^s5] |
+| Tungsten Electric | Ein leistungsstarker Heizstrahler für Wand oder Balken, ca. 6–15 m²[^s3] | Affinity On/Off oder Dimmer und die Bromic Smart-Heat App[^s3] |
 
-Jeder Heizstrahler wird mit einem Steuergerät oder einem Wandschalter kombiniert. Mit einem Affinity-Steuergerät steuert die Bromic Smart-Heat App Zonen, Zeitpläne und Timer; WLAN- und App-Funktionen setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind.[^s2] In der [Übersicht zur Steuerung](https://www.bromic.com/controls/) (auf Englisch) finden Sie die passende.
+Jeder Heizstrahler wird mit einem Steuergerät kombiniert. Mit einem Affinity-Steuergerät steuert die Bromic Smart-Heat App Zonen, Zeitpläne und Timer; WLAN- und App-Funktionen setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind.[^s2] In der [Übersicht zur Steuerung](https://www.bromic.com/controls/) (auf Englisch) finden Sie die passende.
 
 ![Lounge in einem Holz-Gartenpavillon in der Abenddämmerung, gewärmt von einem Eclipse-Heizstrahler an der Decke](img:w-dsc01860-bearbeitet)
 

@@ -83,7 +83,7 @@
         "Covered patio, wall or ceiling",
         "Tungsten Select (Series II); Tungsten Classic from January 2027",
         "Tungsten Gas, mounted",
-        "Affinity Dimmer (electric); Affinity On/Off (gas); manual wall switch"
+        "Affinity Dimmer (electric); Affinity On/Off (gas)"
        ],
        [
         "Shallow ceiling, flush look",
@@ -240,7 +240,7 @@
     {
      "h": "Recommended Controls & Accessories",
      "bullets": [
-      "Affinity Smart-Heat® Dimmer as standard, On/Off where dimming is not wanted, plus a manual wall switch. Wi-Fi and app features need compatible Affinity Smart-Heat® Controls, sold separately.",
+      "Affinity Smart-Heat® Dimmer as standard, On/Off where dimming is not wanted. Wi-Fi and app features need compatible Affinity Smart-Heat® Controls, sold separately.",
       "Low-Clearance Recess Kit, Pitched-Ceiling Adaptor (3/12 to 12/12), Wall-Mounting Bracket, Mounting Bracket (15°, 30°, 45°). [[VERIFY: 45° tilt on 4 and 6 kW against the manual's 30° — Product team]]"
      ]
     },
@@ -317,7 +317,7 @@
     {
      "h": "Recommended Controls & Accessories",
      "body": [
-      "Controls are sold separately and quoted with every heater: the Affinity Smart-Heat® Dimmer (1% steps) or On/Off, a manual wall switch, and the expansion board for building systems. Wi-Fi and app features need compatible Affinity Smart-Heat® Controls, sold separately. Where your customer needs 6 kW or 277 V, move to Tungsten Series II. Installation by a licensed electrician to local code."
+      "Controls are sold separately and quoted with every heater: the Affinity Smart-Heat® Dimmer (1% steps) or On/Off and the expansion board for building systems. Wi-Fi and app features need compatible Affinity Smart-Heat® Controls, sold separately. Where your customer needs 6 kW or 277 V, move to Tungsten Series II. Installation by a licensed electrician to local code."
      ]
     }
    ],
@@ -466,7 +466,7 @@
     {
      "h": "Recommended Controls & Accessories",
      "body": [
-      "Mounted Platinum and Tungsten Gas switch on and off from the Affinity Smart-Heat® On/Off Controller, up to 10 gas heaters a channel, or a manual wall switch; the expansion board links to building systems. Wi-Fi and app features need compatible Affinity Smart-Heat® Controls, sold separately. [[VERIFY: Affinity On/Off compatibility with Tungsten Gas — Product team]] The freestanding tower is set at its own knob and is not on the app."
+      "Mounted Platinum and Tungsten Gas switch on and off from the Affinity Smart-Heat® On/Off Controller, up to 10 gas heaters a channel; the expansion board links to building systems. Wi-Fi and app features need compatible Affinity Smart-Heat® Controls, sold separately. [[VERIFY: Affinity On/Off compatibility with Tungsten Gas — Product team]] The freestanding tower is set at its own knob and is not on the app."
      ]
     },
     {
@@ -502,7 +502,7 @@
     {
      "h": "The Attach Rule",
      "body": [
-      "Every Bromic heater is quoted with its Affinity Smart-Heat® Controls and a manual wall switch, so the warmth is always where, and when, your customer wants it. Controls are part of the heater, on the same quote."
+      "Every Bromic heater is quoted with its Affinity Smart-Heat® Controls and the Bromic Smart-Heat app, so the warmth is always where, and when, your customer wants it. Controls are part of the heater, on the same quote."
      ]
     },
     {
@@ -622,7 +622,7 @@
      "h": "Worked Example: 40 Seats, Partly Covered, Cool",
      "bullets": [
       "40 seats × 20 ft² = 800 ft².",
-      "Platinum Electric 4500 W (143 ft²): 800 ÷ (143 × 0.85) = 6.6, so 7 heaters, with Affinity Dimmers at one 4500 W heater a channel – seven channels, for example a 5-channel and a 2-channel Dimmer – and a manual wall switch.",
+      "Platinum Electric 4500 W (143 ft²): 800 ÷ (143 × 0.85) = 6.6, so 7 heaters, with Affinity Dimmers at one 4500 W heater a channel – seven channels, for example a 5-channel and a 2-channel Dimmer – and the Bromic Smart-Heat app.",
       "Tungsten Freestanding Gas (215 ft²): 800 ÷ (215 × 0.85) = 4.4, but a freestanding heater serves 4 seats at most, so 40 ÷ 4 = 10 towers, each set at its own knob."
      ]
     },
@@ -844,7 +844,7 @@
     {
      "h": "Controls Beside Every Heater",
      "bullets": [
-      "Suggested: place the matching controller and wall switch next to each heater on display, with one shelf label covering both."
+      "Suggested: place the matching controller and the Bromic Smart-Heat app next to each heater on display, with one shelf label covering both."
      ]
     },
     {
@@ -958,7 +958,7 @@
      "h": "Good To Know",
      "bullets": [
       "SKUs above were read from bromic.com. [[VERIFY: SKUs against the 2026 cut sheets — Product team]]",
-      "Every order line for a heater carries its Affinity Smart-Heat® Controls and wall switch.",
+      "Every order line for a heater carries its Affinity Smart-Heat® Controls and the Bromic Smart-Heat app.",
       "Prices stay off customer-facing material."
      ]
     }

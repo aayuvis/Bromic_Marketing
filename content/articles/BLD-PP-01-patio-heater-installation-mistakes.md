@@ -117,7 +117,7 @@ The [rough-in checklist](item:BLD-IN-01) and [heaters per circuit](item:BLD-IN-K
 
 Outdoor heat cannot be thermostatically controlled[^s2], so people adjust it by hand through the evening. When the controller is left off the plan, the heater tends to end up on a bare breaker or a switch in an awkward place.
 
-Every heater is paired with its control: an Affinity Smart-Heat® On/Off or Dimmer controller (the Eclipse controller for Eclipse) and a manual wall switch[^s1]. Place the controller by the patio door, where it falls naturally to hand. If the homeowner expects app control, schedules or voice, they need compatible Affinity Smart-Heat® Controls, sold separately, and smart-home integration may need extra hardware or configuration[^s1]. Promise only what is in the package, and the first evening will match the conversation you had at handover.
+Every heater is paired with its control: an Affinity Smart-Heat® On/Off or Dimmer controller (the Eclipse controller for Eclipse)[^s1]. Place the controller by the patio door, where it falls naturally to hand. If the homeowner expects app control, schedules or voice, they need compatible Affinity Smart-Heat® Controls, sold separately, and smart-home integration may need extra hardware or configuration[^s1]. Promise only what is in the package, and the first evening will match the conversation you had at handover.
 
 ## Three More On A Pergola
 
@@ -137,7 +137,7 @@ Order heaters, recess kits and controls together, against the rough-in date rath
 - Heater count sized for openness, wind and the coldest evening of use; design service drawing on file.
 - Site voltage confirmed; voltage-matched heaters ordered.
 - One dedicated circuit per heater, sized at 125%, within the nameplate maximum.
-- Controller and wall switch on the electrical plan by the patio door.
+- Controller on the electrical plan by the patio door.
 - App and smart-home features sold only with compatible Affinity controls.
 - Heaters, recess kits and controls ordered against the rough-in date.
 
@@ -156,7 +156,7 @@ Light wind has less effect on radiant heat than on forced air, though an open, w
 Usually the circuit is undersized for a continuous load or shared with other heaters. Size each circuit at 125% of the heater's current.
 
 ### Do I need a controller for every heater?
-Every heater needs a control: an Affinity Smart-Heat controller and a wall switch. How many heaters one controller can run depends on the controller and its load rating [[VERIFY: heaters and maximum load per Affinity controller — Product team]].
+Every heater needs a control: an Affinity Smart-Heat controller and the Bromic Smart-Heat app. How many heaters one controller can run depends on the controller and its load rating [[VERIFY: heaters and maximum load per Affinity controller — Product team]].
 
 Plan your next order around the rough-in date. Request builder pricing and lead times.
 

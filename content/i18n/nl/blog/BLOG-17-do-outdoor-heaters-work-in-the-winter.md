@@ -117,9 +117,9 @@ Middengolf doet het het best. De elektrische verwarmers van Bromic gebruiken mid
 
 | Ruimte | Verwarmer | Verwarmd oppervlak (ca.) | Bediening |
 |---|---|---|---|
-| Overdekt terras of veranda | Platinum Smart-Heat Electric | 6–13 m²[^s5] | Affinity On/Off- of Dimmer-regelaar, handmatige wandschakelaar |
-| Overdekt terras, pergola of vlonder | Tungsten Smart-Heat Electric | 6–15 m²[^s6] | Affinity On/Off- of Dimmer-regelaar, handmatige wandschakelaar |
-| Terras dat warmte en licht wil | Eclipse Smart-Heat Electric | 11 m²[^s5] | Affinity Eclipse-regelaar of Eclipse Dimmer, handmatige wandschakelaar |
+| Overdekt terras of veranda | Platinum Smart-Heat Electric | 6–13 m²[^s5] | Affinity On/Off- of Dimmer-regelaar |
+| Overdekt terras, pergola of vlonder | Tungsten Smart-Heat Electric | 6–15 m²[^s6] | Affinity On/Off- of Dimmer-regelaar |
+| Terras dat warmte en licht wil | Eclipse Smart-Heat Electric | 11 m²[^s5] | Affinity Eclipse-regelaar of Eclipse Dimmer |
 | Open ruimte, geen vaste installatie | Tungsten Smart-Heat Freestanding Gas | 20 m², windbestendig[^s5] | [[VERIFY: bedieningsopties — productteam]] |
 
 In de winter telt de bediening des te meer. Met dimmen zet je de warmte hoger als de avond afkoelt, en met de schema's en timers van de Smart-Heat-app staat de ruimte al warm klaar als je naar buiten stapt[^s5]. Wifi- en app-functies vragen om compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht. Wil je een regelaar buiten monteren, controleer dan de specificaties, want de Affinity On/Off-regelaar is opgegeven voor -20 °C tot 30 °C[^s6]. [[VERIFY: waarden van de productpagina, waaronder het werkbereik van de regelaar, tegen de productbladen van 2026 — productteam]]

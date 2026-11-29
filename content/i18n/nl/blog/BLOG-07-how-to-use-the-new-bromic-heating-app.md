@@ -117,7 +117,7 @@ Via compatibele Affinity-bediening koppel je de app vanuit de app van Alexa of G
 
 ## Als de wifi wegvalt
 
-De regelaar schakelt over op een andere beschikbare verbinding, of op Bluetooth, en gaat terug naar wifi of ethernet zodra die er weer is.[^s2] Valt de stroom van de regelaar weg, dan toont de app zijn verwarmers als offline.[^s2] [[VERIFY: stand van de verwarmers na een stroomstoring en of een wandschakelaar een Affinity-regelaar kan overrulen — productteam]]
+De regelaar schakelt over op een andere beschikbare verbinding, of op Bluetooth, en gaat terug naar wifi of ethernet zodra die er weer is.[^s2] Valt de stroom van de regelaar weg, dan toont de app zijn verwarmers als offline.[^s2] [[VERIFY: stand van de verwarmers na een stroomstoring en een Affinity-regelaar kan overrulen — productteam]]
 
 ## Veelgestelde vragen
 

@@ -96,7 +96,7 @@ Buitenruimten kunnen net zo comfortabel zijn als binnenruimten als ze zijn ontwo
 | Duurzame, blijvende materialen | Specificeer verwarmers die geschikt zijn voor de blootstelling, en teken ze in, zodat ze niet door losse noodoplossingen worden vervangen |
 | Flexibele ruimten met meerdere functies | Verdeel de verwarmers in zones en stem de schema's af op de bezetting |
 
-Buitenwarmte laat zich niet met een thermostaat regelen[^s4], en daarom is doordachte bediening de sleutel tot energiebesparing. Elektrische verwarmers zoals Platinum Electric en Tungsten Electric horen bij een Affinity Smart-Heat On/Off- of Dimmer-regelaar en een wandschakelaar, en de Smart-Heat-app voegt zones, schema's en timers toe[^s5]. Die functies vereisen compatibele Affinity-bediening, die apart wordt verkocht. Onze [gids over duurzame ontwerpprincipes](https://www.bromic.com/sustainable-design-principles/) (Engelstalig) gaat dieper op het onderwerp in.
+Buitenwarmte laat zich niet met een thermostaat regelen[^s4], en daarom is doordachte bediening de sleutel tot energiebesparing. Elektrische verwarmers zoals Platinum Electric en Tungsten Electric horen bij een Affinity Smart-Heat On/Off- of Dimmer-regelaar, en de Smart-Heat-app voegt zones, schema's en timers toe[^s5]. Die functies vereisen compatibele Affinity-bediening, die apart wordt verkocht. Onze [gids over duurzame ontwerpprincipes](https://www.bromic.com/sustainable-design-principles/) (Engelstalig) gaat dieper op het onderwerp in.
 
 ## Veelgestelde vragen
 

@@ -477,7 +477,7 @@ Die Dollarbeträge gelten für die USA: Gewerbestrom 14,07 US-Cent/kWh (EIA, Jan
 | Option | Heizstrahler | Energie über fünf Jahre | Steuerung |
 |---|---|---|---|
 | Erdgas | 10 × Tungsten Freestanding Gas | 19.190 US-$ | [[VERIFY: Steuerung des Tungsten Freestanding Gas — Produktteam]] |
-| Strom | 7 × Platinum Electric 4500 W | 22.160 US-$ | Affinity Smart-Heat Dimmer, ein Heizstrahler je 6-kW-Kanal (ein Steuergerät mit 5 und eines mit 2 Kanälen), ein Wandschalter und die App |
+| Strom | 7 × Platinum Electric 4500 W | 22.160 US-$ | Affinity Smart-Heat Dimmer, ein Heizstrahler je 6-kW-Kanal (ein Steuergerät mit 5 und eines mit 2 Kanälen) und die App |
 | Flüssiggas | 10 × Tungsten Freestanding Gas | 51.082 US-$, dazu 18.417 US-$ für den Flaschenwechsel | [[VERIFY: Steuerung des Tungsten Freestanding Gas — Produktteam]] |
 
 Energie für 1.000 Betriebsstunden je Heizstrahler und Jahr (zum Beispiel 5 Stunden an 200 Abenden), teilweise überdacht, kühle Abende: 7 Elektro-Heizstrahler (74 ÷ 11,3 = 6,6) oder 10 freistehende Gasheizstrahler mit bis zu vier Plätzen je Gerät[^s28]. Flüssiggas bedeutet etwa 884 Wechsel einer Flasche mit ca. 17,8 Litern im Jahr; bei 10 Minuten je Wechsel und 25 US-$ je Stunde sind das 3.683 US-$ im Jahr. Hardware, Installation und Genehmigungen kommen hinzu: **Kosten über 5 Jahre = Hardware + Steuerung + Installation + Genehmigungen + 5 × (Energie + Handhabung + Wartung)**, und der [Renditerechner](asset:A21) stellt sie dem gegenüber, was die beheizten Plätze an Ihrem Standort einbringen.
@@ -514,7 +514,7 @@ Plätze, Überdachung, Montage, Heizstrahler und Steuerung für acht Betriebe, j
 | Grundriss | Plätze | Überdachung | Montage | Heizstrahler | Steuerung |
 |---|---|---|---|---|---|
 | Überdachte Restaurantterrasse | 24 | Überdacht (Vordach) | An den Kanten des Vordachs, schräg nach innen über den Tischen | 4 × Tungsten Smart-Heat Electric 6000 W | Affinity Smart-Heat Dimmer, 5 Kanäle (ein Kanal je Heizstrahler), ein Wandschalter am Empfang und die App |
-| Eingehauster Gehwegbereich | 16 | Überdacht, zur Straße offen | An der Decke, eine Reihe entlang der Tische | 3 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 5 Kanäle, ein Wandschalter und die App |
+| Eingehauster Gehwegbereich | 16 | Überdacht, zur Straße offen | An der Decke, eine Reihe entlang der Tische | 3 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 5 Kanäle und die App |
 
 **Überdachte Terrasse.** Zwei Tischreihen, zwei Heizstrahler an jeder Längskante: Jeder Tisch sitzt in einer warmen Zone, und jede Hälfte der Terrasse kann für sich öffnen.
 **Gehwegbereich.** Eine Gerätebreite, also laufen die Heizstrahler in einer Reihe über den Tischen. Bei Gas bleiben die Wände so offen, wie die Anleitung es vorgibt[^s33]; für Strom gilt keine Offenheitsregel. Lassen Sie die Einhausung in jedem Fall von der Brandschutzbehörde prüfen.
@@ -541,7 +541,7 @@ Plätze, Überdachung, Montage, Heizstrahler und Steuerung für acht Betriebe, j
 
 | Grundriss | Plätze | Überdachung | Montage | Heizstrahler | Steuerung |
 |---|---|---|---|---|---|
-| Pergolagarten, lange Tische | 32 | Teilweise überdacht (Pergola) | An den Randbalken, nach innen gerichtet | 6 × Platinum Smart-Heat Electric 4500 W | Affinity Smart-Heat Dimmer, 5 Kanäle und 1 Kanal (ein Kanal je Heizstrahler), ein Wandschalter und die App |
+| Pergolagarten, lange Tische | 32 | Teilweise überdacht (Pergola) | An den Randbalken, nach innen gerichtet | 6 × Platinum Smart-Heat Electric 4500 W | Affinity Smart-Heat Dimmer, 5 Kanäle und 1 Kanal (ein Kanal je Heizstrahler) und die App |
 | Cafévorbereich unter einer Markise | 12 | Teilweise überdacht (Markise) | An der Ladenfassade, ca. 1,83 m oder höher | 3 × Tungsten Smart-Heat Electric 3000 W | Affinity Smart-Heat Dimmer, 2 Kanäle (zwei 3000-W-Geräte an einem Kanal), ein Wandschalter innen und die App |
 
 **Pergolagarten.** Heizstrahler an den Balken rundum, schräg nach innen über den langen Tischen, damit Gäste auf beiden Seiten warm bleiben.
@@ -556,7 +556,7 @@ Plätze, Überdachung, Montage, Heizstrahler und Steuerung für acht Betriebe, j
 | Grundriss | Plätze | Überdachung | Montage | Heizstrahler | Steuerung |
 |---|---|---|---|---|---|
 | Hoteleingang und Vorfahrt | Stehen und Warten, ca. 19 m² | Überdacht (Eingangsvordach) | An der Eingangswand, ca. 3,7 m hoch für stehende Gäste | 2 × Tungsten Smart-Heat Electric 6000 W | Affinity Smart-Heat On/Off oder Dimmer, 2 Kanäle, nach Zeitplan, ein Wandschalter am Concierge und die App |
-| Offene Terrasse mit Erdgas | 24 | Offen zum Himmel | Fest eingebautes Gas an der Gebäudewand, ca. 2,44 m oder höher | 4 × Platinum Smart-Heat Gas ca. 11,7 kW | Affinity Smart-Heat On/Off-Steuergerät (Gas schaltet ein und aus; bis zu 10 Gasheizstrahler je Kanal), ein Wandschalter und die App |
+| Offene Terrasse mit Erdgas | 24 | Offen zum Himmel | Fest eingebautes Gas an der Gebäudewand, ca. 2,44 m oder höher | 4 × Platinum Smart-Heat Gas ca. 11,7 kW | Affinity Smart-Heat On/Off-Steuergerät (Gas schaltet ein und aus; bis zu 10 Gasheizstrahler je Kanal) und die App |
 
 **Eingang.** Etwa 19 m² Wartefläche unter dem Vordach: Wärme für Ankommende und die Schlange an der Vorfahrt, ein Bereich, durch den Gäste früher hindurcheilten.
 **Offene Terrasse.** Eine große offene Terrasse mit Gasleitung: fest eingebaute Heizstrahler an der Wand, schräg nach unten über den Tischen. Ein Gasinstallateur verlegt die Leitung und laut US-Angaben eine 110-V-Versorgung[^s10].
@@ -574,7 +574,7 @@ Planen Sie die Rohinstallation mit Ihrem Bauunternehmer, solange Vordach oder De
 | 1. Rohbau | Die Position jedes Heizstrahlers markieren und Verstärkungen setzen |
 | 2. Rohinstallation | Stromkreise, Anschlussdosen, Einbausätze, der Platz des Steuergeräts |
 | 3. Decke geschlossen | Die Leitung liegt unsichtbar, genau dort, wo die Heizstrahler hängen |
-| 4. Heizstrahler montiert | Heizstrahler, Steuergerät, Wandschalter und App eingerichtet |
+| 4. Heizstrahler montiert | Heizstrahler, Steuergerät und App eingerichtet |
 
 - **Strom.** Fest angeschlossen von einem Elektrofachbetrieb nach DIN VDE 0100 (in den USA NFPA 70[^s21]), jeder Stromkreis nach der Stromaufnahme des Heizstrahlers bemessen (die Werte stehen in der [Ausgabe für Planer](item:A02-pro)). Keine Gasleitung und keine Abgasführung, deshalb ist Strom bei strengem Brandschutz meist der einfachere Weg[^s29].
 - **Gas.** Fest eingebautes Gas braucht einen Gasinstallateur nach DVGW-TRGI bzw. TRF (in den USA NFPA 54[^s22]) und laut US-Angaben eine Versorgung mit 110 V, 2 A[^s10][^s11]. Gasheizstrahler brauchen in der Regel größere Abstände zu brennbaren Materialien, und der Bereich muss belüftet bleiben[^s29].

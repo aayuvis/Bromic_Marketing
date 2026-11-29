@@ -64,7 +64,7 @@ In Glenview, a suburban backyard brings together a composite deck, an opening lo
 
 In Glenview, Bromic electric heaters hang from the aluminium pergola. For North Center, the firm's listing names Bromic heaters and the project page says the pergola is equipped with heaters.
 
-[[VERIFY: which controls were installed, and how many zones — US field sales]] Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller with a wall switch and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+[[VERIFY: which controls were installed, and how many zones — US field sales]] Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why this story matters
 

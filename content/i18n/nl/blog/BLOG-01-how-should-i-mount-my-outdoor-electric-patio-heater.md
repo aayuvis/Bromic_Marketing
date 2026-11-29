@@ -91,7 +91,7 @@ translation_of: BLOG-01
 translation_status: machine-draft
 native_reviewer: "[[VERIFY: native reviewer — Bromic Benelux distributor]]"
 ---
-Een elektrische verwarmer van Bromic kan aan een beugel of stang aan het plafond hangen, met een inbouwset in het plafond worden ingebouwd (Platinum vlak; Tungsten met zijn inbouwset voor geringe inbouwdiepte), of vanaf een wandbeugel naar je zitplekken kantelen. Platinum en Tungsten Electric hangen aan de wand minstens 1,83 m boven de vloer en aan het plafond minstens 2,44 m[^s3][^s4]. Elke verwarmer krijgt een eigen groep met Affinity Smart-Heat-bediening en een wandschakelaar, aangelegd door een erkend installateur.
+Een elektrische verwarmer van Bromic kan aan een beugel of stang aan het plafond hangen, met een inbouwset in het plafond worden ingebouwd (Platinum vlak; Tungsten met zijn inbouwset voor geringe inbouwdiepte), of vanaf een wandbeugel naar je zitplekken kantelen. Platinum en Tungsten Electric hangen aan de wand minstens 1,83 m boven de vloer en aan het plafond minstens 2,44 m[^s3][^s4]. Elke verwarmer krijgt een eigen groep met Affinity Smart-Heat-bediening en de Bromic Smart-Heat app, aangelegd door een erkend installateur.
 
 *Volg de installatiehandleiding van het exacte model. Elektrisch werk moet worden uitgevoerd door een erkend elektrotechnisch installateur volgens NEN 1010; vraag bij je gemeente na welke eisen gelden.*
 
@@ -150,7 +150,7 @@ Wandbeugels zijn er voor [Platinum](https://www.bromic.com/product/platinum-elec
 
 ## De bediening die bij elke verwarmer wordt aangesloten
 
-Elke verwarmer van Bromic wordt met zijn bediening geïnstalleerd, zodat de warmte er altijd precies is waar en wanneer je die wilt. Elke verwarmer heeft een Affinity Smart-Heat-regelaar en een handmatige wandschakelaar nodig[^s3][^s7].
+Elke verwarmer van Bromic wordt met zijn bediening geïnstalleerd, zodat de warmte er altijd precies is waar en wanneer je die wilt. Elke verwarmer heeft een Affinity Smart-Heat-regelaar en de Bromic Smart-Heat app nodig[^s3][^s7].
 
 | Bediening | Wat het aanstuurt | Aansluitnotities |
 |---|---|---|
@@ -189,6 +189,6 @@ Ja. Met een wig hangt de verwarmer haaks op de vloer, of je monteert hem in plaa
 
 ### Heb ik voor elke verwarmer een regelaar nodig?
 
-Elke verwarmer heeft een Affinity Smart-Heat-regelaar en een handmatige wandschakelaar nodig, en één kanaal van de regelaar kan meerdere verwarmers aansturen tot de nominale belasting[^s6].
+Elke verwarmer heeft een Affinity Smart-Heat-regelaar en de Bromic Smart-Heat app nodig, en één kanaal van de regelaar kan meerdere verwarmers aansturen tot de nominale belasting[^s6].
 
 Weet je niet welke montage bij je buitenruimte past? Met [Bromic](https://www.bromic.nl/) ontwerpen we je ruimte samen met jou.

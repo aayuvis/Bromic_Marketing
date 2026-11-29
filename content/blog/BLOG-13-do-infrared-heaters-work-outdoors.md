@@ -58,7 +58,7 @@ sources:
     title: "Product pages: Tungsten Smart-Heat Electric, Eclipse Smart-Heat Freestanding (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "Tungsten Electric 65–160 ft², Affinity On/Off or Dimmer and manual wall switch; Eclipse Freestanding 121 ft², Eclipse Dimmer Controller and remote included"
+    supports: "Tungsten Electric 65–160 ft², Affinity On/Off or Dimmer and the Bromic Smart-Heat app; Eclipse Freestanding 121 ft², Eclipse Dimmer Controller and remote included"
     verified: false
   - id: s6
     publisher: Bromic Heating
@@ -107,9 +107,9 @@ An electric resistance heater turns all the electricity it uses into heat at the
 
 | Your space | Usually suits | Bromic heaters | Controls |
 |---|---|---|---|
-| Covered patio, porch or pergola with power | Built-in electric | Platinum Smart-Heat Electric (65–143 ft²)[^s4], Tungsten Smart-Heat Electric (65–160 ft²)[^s5] | Affinity On/Off or Dimmer controller, manual wall switch |
-| Design-led terrace wanting heat and light | Electric with integrated light | Eclipse Smart-Heat Electric (121 ft²)[^s4] | Affinity Eclipse controller or Eclipse Dimmer, manual wall switch |
-| Larger open area with a gas supply | Gas | See the [gas range](https://www.bromic.com/outdoor-heaters/outdoor-gas-heaters/) | Affinity On/Off controller, manual wall switch |
+| Covered patio, porch or pergola with power | Built-in electric | Platinum Smart-Heat Electric (65–143 ft²)[^s4], Tungsten Smart-Heat Electric (65–160 ft²)[^s5] | Affinity On/Off or Dimmer controller |
+| Design-led terrace wanting heat and light | Electric with integrated light | Eclipse Smart-Heat Electric (121 ft²)[^s4] | Affinity Eclipse controller or Eclipse Dimmer |
+| Larger open area with a gas supply | Gas | See the [gas range](https://www.bromic.com/outdoor-heaters/outdoor-gas-heaters/) | Affinity On/Off controller |
 | No fixed install, or a space that changes | Freestanding | Eclipse Smart-Heat Freestanding (121 ft²)[^s5]; Tungsten Smart-Heat Freestanding Gas (215 ft², wind resistant)[^s4] | Eclipse: Dimmer Controller and remote included[^s5]. Tungsten Freestanding Gas: [[VERIFY: control options — Product team]] |
 
 Every installed heater is planned together with its control. The Smart-Heat app adds zones, schedules and timers, and Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately[^s4]. Coverage varies with model, mounting height, environment and installation[^s4]. [[VERIFY: product-page values read from bromic.com; confirm against 2026 cut sheets — Product team]]

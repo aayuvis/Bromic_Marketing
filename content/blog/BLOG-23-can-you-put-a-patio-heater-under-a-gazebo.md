@@ -37,28 +37,28 @@ sources:
     title: "Tungsten Smart-Heat Electric (product page)"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "2000–6000 W, 65–160 ft²; 220–240 V, 208 V, 277 V (4000/6000 W); IPX4; 72 in wall, 96 in ceiling; controls Affinity On/Off or Dimmer, manual wall switch"
+    supports: "2000–6000 W, 65–160 ft²; 220–240 V, 208 V, 277 V (4000/6000 W); IPX4; 72 in wall, 96 in ceiling; controls Affinity On/Off or Dimmer"
     verified: false
   - id: s3
     publisher: Bromic Heating
     title: "Platinum Smart-Heat Electric (product page)"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-electric/
-    supports: "2300/3400/4500 W, 65/108/143 ft², 17/22/33 lb; 220–240 V and 208 V; 72 in wall, 96 in ceiling; controls not included: Affinity On/Off or Dimmer, manual wall switch"
+    supports: "2300/3400/4500 W, 65/108/143 ft², 17/22/33 lb; 220–240 V and 208 V; 72 in wall, 96 in ceiling; controls not included: Affinity On/Off or Dimmer"
     verified: false
   - id: s4
     publisher: Bromic Heating
     title: "Eclipse Smart-Heat Electric and Eclipse Smart-Heat Freestanding (product pages)"
     year: 2026
     url: https://www.bromic.com/product/eclipse-smart-heat-electric/
-    supports: "Eclipse Electric 2900 W, 121 ft², 30 lb, 96 in minimum, Affinity Smart-Heat Eclipse Controller or Eclipse Dimmer Controller, manual wall switch; Eclipse Freestanding 79 in minimum clearance, Eclipse Dimmer Controller and remote included; mounting under cover recommended"
+    supports: "Eclipse Electric 2900 W, 121 ft², 30 lb, 96 in minimum, Affinity Smart-Heat Eclipse Controller or Eclipse Dimmer Controller; Eclipse Freestanding 79 in minimum clearance, Eclipse Dimmer Controller and remote included; mounting under cover recommended"
     verified: false
   - id: s5
     publisher: Bromic Heating
     title: "Platinum Smart-Heat Gas, Tungsten Smart-Heat Gas and Tungsten Smart-Heat Freestanding (product pages)"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-gas/
-    supports: "Platinum Gas 96 in minimum, deflector recommended under about 43 in (1,100 mm) above, 33/44 lb; Tungsten Gas 96 in minimum, deflector under 42 in; gas heaters controlled by Affinity On/Off controller or manual wall switch; Tungsten Freestanding 215 ft², anti-tilt design"
+    supports: "Platinum Gas 96 in minimum, deflector recommended under about 43 in (1,100 mm) above, 33/44 lb; Tungsten Gas 96 in minimum, deflector under 42 in; gas heaters controlled by Affinity On/Off controller and the Bromic Smart-Heat app; Tungsten Freestanding 215 ft², anti-tilt design"
     verified: false
   - id: s6
     publisher: Bromic Heating
@@ -119,10 +119,10 @@ A partial roof brings a welcome bonus, as our Planning Guide notes: the cover ho
 
 | Heater | Output and coverage | US voltage | Minimum height | Controls |
 |---|---|---|---|---|
-| Tungsten Smart-Heat Electric | 2000–6000 W; about 65–160 ft² | 208 V, 220–240 V; 277 V on 4000/6000 W | 72 in wall, 96 in ceiling | Affinity On/Off or Dimmer, or wall switch[^s2] |
-| Platinum Smart-Heat Electric | 2300–4500 W; about 65–143 ft² | 208 V, 220–240 V | 72 in wall, 96 in ceiling | Affinity On/Off or Dimmer, or wall switch[^s3] |
+| Tungsten Smart-Heat Electric | 2000–6000 W; about 65–160 ft² | 208 V, 220–240 V; 277 V on 4000/6000 W | 72 in wall, 96 in ceiling | Affinity On/Off or Dimmer and the Bromic Smart-Heat app[^s2] |
+| Platinum Smart-Heat Electric | 2300–4500 W; about 65–143 ft² | 208 V, 220–240 V | 72 in wall, 96 in ceiling | Affinity On/Off or Dimmer and the Bromic Smart-Heat app[^s3] |
 | Eclipse Smart-Heat Electric | 2900 W; about 121 ft² | 208–240 V | 96 in | Affinity Eclipse Controller or Eclipse Dimmer Controller[^s4] |
-| Platinum Gas | 23,600 or 39,800 BTU; about 160 or 215 ft² | Natural gas or propane | 96 in; deflector if under about 43 in above | Affinity On/Off, or wall switch[^s5] |
+| Platinum Gas | 23,600 or 39,800 BTU; about 160 or 215 ft² | Natural gas or propane | 96 in; deflector if under about 43 in above | Affinity On/Off and the Bromic Smart-Heat app[^s5] |
 | Eclipse Smart-Heat Freestanding | 2900 W; about 121 ft² | 220–240 V | 79 in clearance | Eclipse Dimmer Controller and remote included[^s4] |
 | Tungsten Smart-Heat Freestanding | About 215 ft² | Propane or natural gas | Open sides only | Manual controls on the unit [[VERIFY: Tungsten Freestanding control method — Product team]] |
 

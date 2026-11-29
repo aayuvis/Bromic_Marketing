@@ -89,7 +89,7 @@ Dies sind allgemeine Hinweise; die Installations- und Bedienungsanleitung Ihres 
 | Gehäuse und Blende abwischen, im kalten Zustand | Eigentümer oder Personal | Regelmäßig während der Saison |
 | Gitter, Brenner- oder Heizelementbereich von Schmutz, Spinnweben und Nestern befreien | Eigentümer oder Personal | Regelmäßig während der Saison |
 | Halterungen, Masten und Befestigungen prüfen | Eigentümer oder Betriebsleiter | Saisonbeginn |
-| Kabel, Wandschalter und Steuergeräte auf Schäden prüfen | Eigentümer oder Betriebsleiter | Saisonbeginn |
+| Kabel und Steuergeräte auf Schäden prüfen | Eigentümer oder Betriebsleiter | Saisonbeginn |
 | Gasschläuche und Verbinder prüfen; verschlissene Teile ersetzen; lose Verbindungen nachziehen | Gasinstallateur | Saisonbeginn[^s1] |
 | Fachkundige Prüfung der Gasversorgung auf Verstopfungen und Verschmutzung (Tungsten Gas, Platinum Gas) | Gasinstallateur | Mindestens einmal jährlich[^s1] |
 | Stromkreise und Anschlüsse prüfen | Elektrofachbetrieb | Laut Anleitung |

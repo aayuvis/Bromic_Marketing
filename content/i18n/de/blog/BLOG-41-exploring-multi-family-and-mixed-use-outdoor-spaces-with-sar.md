@@ -92,7 +92,7 @@ Die Erwartungen der Bewohner haben sich verändert, und dieselbe Terrasse dient 
 | Flexible Rasen- oder Yogafläche | Freistehende Heizstrahler, die mit der Aufstellung wandern |
 | Gemeinsame Ess- und Grillbereiche | Zonierte Wärme, damit ein besetzter Tisch nicht die ganze Terrasse beheizt |
 
-Integrierte Beheizung gelingt am besten, wenn sie zusammen mit dem Tragwerk gezeichnet wird. Eingelassene Platinum Electric Heizstrahler sitzen bündig in der Untersicht einer Cabana oder eines Vordachs und werden über ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät mit Wandschalter betrieben. Für offene Terrassen beheizt der freistehende Eclipse Heizstrahler ca. 11 m², rollt auf integrierten Rädern und wird mit seinem Eclipse Dimmer-Steuergerät und Fernbedienung geliefert[^s4]. Zeitpläne und Zonen über die Smart-Heat App erfordern kompatible Affinity-Steuerungen, die separat erhältlich sind. Unterstützung für Ihr Projekt finden Sie im [Bereich für Architekten und Planer](https://www.bromic.de/).
+Integrierte Beheizung gelingt am besten, wenn sie zusammen mit dem Tragwerk gezeichnet wird. Eingelassene Platinum Electric Heizstrahler sitzen bündig in der Untersicht einer Cabana oder eines Vordachs und werden über ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät betrieben. Für offene Terrassen beheizt der freistehende Eclipse Heizstrahler ca. 11 m², rollt auf integrierten Rädern und wird mit seinem Eclipse Dimmer-Steuergerät und Fernbedienung geliefert[^s4]. Zeitpläne und Zonen über die Smart-Heat App erfordern kompatible Affinity-Steuerungen, die separat erhältlich sind. Unterstützung für Ihr Projekt finden Sie im [Bereich für Architekten und Planer](https://www.bromic.de/).
 
 ## Häufige Fragen
 

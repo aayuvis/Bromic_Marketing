@@ -370,7 +370,7 @@
    },
    "controls": {
     "w": 2,
-    "claim": "No switch on the heater: power it from an Affinity Smart-Heat® On/Off Controller or a manual wall switch."
+    "claim": "No switch on the heater: power it from an Affinity Smart-Heat® On/Off Controller and the Bromic Smart-Heat app."
    },
    "aesthetics": {
     "w": 1,
@@ -493,7 +493,7 @@
   {
    "benefit": "controls",
    "change": "changed",
-   "s1": "No switch on the heater: it is switched by its power supply, from an Affinity Smart-Heat® On/Off Controller (Bromic app, zones, schedules, timers, smart-home and BMS integration) or a manual wall switch. On/off only, no dimming. [[VERIFY: Affinity On/Off spec table lists only electric heaters while its intro and FAQ add gas (up to 10 gas heaters a channel); confirm gas compatibility and capacity — Product team]]",
+   "s1": "No switch on the heater: it is switched by its power supply, from an Affinity Smart-Heat® On/Off Controller (Bromic app, zones, schedules, timers, smart-home and BMS integration). On/off only, no dimming. [[VERIFY: Affinity On/Off spec table lists only electric heaters while its intro and FAQ add gas (up to 10 gas heaters a channel); confirm gas compatibility and capacity — Product team]]",
    "s2": "At the heater: push-button spark ignition (one AAA battery), gas knob. Propane adjusts from high to low; natural gas runs on high only. No app control.",
    "so_what": "Mounted is the smart, zoned choice; the tower is the simple one. Offer Affinity controls with every mounted heater."
   },
@@ -757,7 +757,7 @@
    {
     "benefit": "controls",
     "edge": "mixed",
-    "bromic": "Mounted: switched by Affinity Smart-Heat® On/Off Controls (Bromic app, zones, schedules, timers; Alexa, Google Assistant, Control4, Crestron, Lutron, compatibility varies; BMS through the expansion board) or a manual wall switch. On/off only. Tower: knob and spark; propane high to low, natural gas high only. [[VERIFY: Affinity On/Off spec table lists only electric heaters while its intro and FAQ add gas (up to 10 gas heaters a channel); confirm gas compatibility and capacity — Product team]]",
+    "bromic": "Mounted: switched by Affinity Smart-Heat® On/Off Controls (Bromic app, zones, schedules, timers; Alexa, Google Assistant, Control4, Crestron, Lutron, compatibility varies; BMS through the expansion board). On/off only. Tower: knob and spark; propane high to low, natural gas high only. [[VERIFY: Affinity On/Off spec table lists only electric heaters while its intro and FAQ add gas (up to 10 gas heaters a channel); confirm gas compatibility and capacity — Product team]]",
     "vs": {
      "sunpak": "Two-stage Hi/Lo from a duplex wall switch (24 VAC); TSR version adds a handheld remote and wireless wall switch. No app found.",
      "schwank": "Single or two-stage; switches, patioPanel for up to 12 heaters, remote for up to 4 zones. No app found.",
@@ -995,7 +995,7 @@
    "year": 2026,
    "url": "https://www.bromic.com/product/tungsten-smart-heat-gas/",
    "verified": false,
-   "supports": "Coverage 160 and 215 ft², 33 and 44 lb, 110 V 2 A, matte black, 96 in minimum floor clearance, 8 ft optimum height, wind up to 8 mph, pivot arm ±25°, 2-year warranty excluding hoses and igniters, Affinity On/Off controller and manual wall switch, list $1,828–$2,087"
+   "supports": "Coverage 160 and 215 ft², 33 and 44 lb, 110 V 2 A, matte black, 96 in minimum floor clearance, 8 ft optimum height, wind up to 8 mph, pivot arm ±25°, 2-year warranty excluding hoses and igniters, Affinity On/Off controller and the Bromic Smart-Heat app, list $1,828–$2,087"
   },
   {
    "id": "b2",
@@ -1013,7 +1013,7 @@
    "year": 2026,
    "url": "https://www.bromic.com/wp-content/uploads/sites/2/2026/02/Product-Cut-Sheet-Tungsten-Gas-1.pdf",
    "verified": false,
-   "supports": "Coverage up to 215 ft² in ideal conditions, IPX4, Intertek 4009079, 96 in minimum floor clearance, Affinity On/Off or manual wall switch, honeycomb mesh, pivot arm bracket, poles 9.69 to 41.18 in"
+   "supports": "Coverage up to 215 ft² in ideal conditions, IPX4, Intertek 4009079, 96 in minimum floor clearance, Affinity On/Off and the Bromic Smart-Heat app, honeycomb mesh, pivot arm bracket, poles 9.69 to 41.18 in"
   },
   {
    "id": "b4",
@@ -1331,9 +1331,9 @@
   },
   {
    "space": "Residential covered patio with a gas line",
-   "product": "Tungsten Smart-Heat® Gas (mounted), Affinity Smart-Heat® On/Off Controls or a manual wall switch",
+   "product": "Tungsten Smart-Heat® Gas (mounted), Affinity Smart-Heat® On/Off Controls and the Bromic Smart-Heat app",
    "image": "w-residential-bogota-colombia-6",
-   "why": "The gas is already there for the grill; one or two mounted heaters, switched from the app or a wall switch."
+   "why": "The gas is already there for the grill; one or two mounted heaters, switched from the app."
   },
   {
    "space": "Pool deck, lawn and open-air lounge",

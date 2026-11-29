@@ -78,7 +78,7 @@ const SHEETS = [
     ],
     mounting: ['Single post', 'Flat ceiling', 'Pitched ceiling 3/12–12/12', 'Wall bracket, 14 or 18 in reach', 'Angled 15°, 30°, 45°', 'Low-clearance recess, 7.5 in'],
     mountNote: '45° on the 4 and 6 kW models: {TC}.',
-    controls: 'The Affinity Smart-Heat® Dimmer as standard, or the On/Off Controller where dimming is not wanted, plus a manual wall switch – 6 kW a channel at 208–277 V.',
+    controls: 'The Affinity Smart-Heat® Dimmer as standard, or the On/Off Controller where dimming is not wanted and the Bromic Smart-Heat app – 6 kW a channel at 208–277 V.',
     accessories: 'Low-Clearance Recess Kit · Pitched-Ceiling Adaptor · Wall-Mounting Bracket · Mounting Bracket',
     pair: [
       ['Design-forward California room', 'Platinum Smart-Heat® Electric', 'flush and minimal, with the Affinity Dimmer'],
@@ -117,7 +117,7 @@ const SHEETS = [
     ],
     mounting: ['Low-clearance recess, 7.1 in', 'Standard recess kit', 'Ceiling', 'Wall', '8 in pole, included', '2 ft and 4 ft poles'],
     mountNote: 'Recess kits and longer poles are sold separately.',
-    controls: 'Sold separately and quoted with every heater: the Affinity Smart-Heat® Dimmer in 1% steps or the On/Off Controller, a manual wall switch, and the expansion board for building systems.',
+    controls: 'Sold separately and quoted with every heater: the Affinity Smart-Heat® Dimmer in 1% steps or the On/Off Controller and the expansion board for building systems.',
     accessories: 'Low-Clearance Recess Kit · Standard Recess Kit · 2 ft and 4 ft Poles',
     pair: [
       ['Pergola, vaulted porch or 277 V', 'Tungsten Smart-Heat® Electric Series II', 'up to 6 kW, with the Affinity Dimmer'],
@@ -231,7 +231,7 @@ const SHEETS = [
     ],
     mounting: ['Wall', 'Ceiling', 'Drop poles, six lengths', 'Pivot arm ±25°', 'Heat deflector', 'Freestanding on wheels'],
     mountNote: 'A deflector cuts the clearance above a mounted heater from 3 ft to 14 in.',
-    controls: 'Mounted heaters switch from the Affinity Smart-Heat® On/Off Controller, up to 10 gas heaters a channel, or a manual wall switch; the expansion board links to building systems. On/Off with Tungsten Gas: {TC}. The tower is set at its own knob and is not on the app.',
+    controls: 'Mounted heaters switch from the Affinity Smart-Heat® On/Off Controller, up to 10 gas heaters a channel; the expansion board links to building systems. On/Off with Tungsten Gas: {TC}. The tower is set at its own knob and is not on the app.',
     accessories: 'Ceiling Poles · Heat Deflector',
     pair: [
       ['Black or stainless glass face', 'Platinum Smart-Heat® Gas', 'same heat areas, with Affinity On/Off'],

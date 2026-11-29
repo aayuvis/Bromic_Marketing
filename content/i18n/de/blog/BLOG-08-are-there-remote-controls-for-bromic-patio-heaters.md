@@ -7,11 +7,11 @@ audience: [RES, BLD]
 stage: [PP]
 cell: RES-PP
 asset: A24
-summary: "So steuern Sie Bromic Heizstrahler heute von überall: mit Affinity Smart-Heat On/Off-, Dimmer- und Eclipse-Steuergeräten, bedient über die App, mit einem manuellen Wandschalter und einer Erweiterungsplatine, dazu die früheren Steuergeräte, die sie ersetzen."
+summary: "So steuern Sie Bromic Heizstrahler heute von überall: mit Affinity Smart-Heat On/Off-, Dimmer- und Eclipse-Steuergeräten, bedient über die App und einer Erweiterungsplatine, dazu die früheren Steuergeräte, die sie ersetzen."
 primary_keyword: "[[VERIFY: local keyword research — 454 Creative]]"
 secondary_keywords: []
 ai_prompt: "Kann ich meinen Bromic Terrassenheizstrahler mit einer Fernbedienung steuern?"
-meta_description: "Fernbedienung für Terrassenheizstrahler: Affinity Smart-Heat Steuergeräte per Smartphone, Sprache oder Wandschalter, und welches zu welchem Gerät passt."
+meta_description: "Fernbedienung für Terrassenheizstrahler: Affinity Smart-Heat Steuergeräte per Smartphone, Sprache und die Bromic Smart-Heat App, und welches zu welchem Gerät passt."
 cta: {label: "Planungsgespräch vereinbaren", asset: A07}
 hero: w-affinity-onoff
 images: [w-render-3]
@@ -151,7 +151,7 @@ Affinity-Steuergeräte haben die Schutzart IP54 und arbeiten von −20 bis 30 °
 ## Häufige Fragen
 
 ### Kann ich noch eine Handfernbedienung kaufen?
-Affinity-Steuerungen sind App-basiert und haben keine physische Fernbedienung.[^s1] Stattdessen nutzen Sie die App, einen Sprachassistenten oder einen Wandschalter.
+Affinity-Steuerungen sind App-basiert und haben keine physische Fernbedienung.[^s1] Stattdessen nutzen Sie die App, einen Sprachassistenten.
 
 ### Brauche ich WLAN?
 Die Einrichtung läuft über Bluetooth in bis zu ca. 9 m Entfernung, während Fernsteuerung, Zeitpläne und Sprachsteuerung 2,4-GHz-WLAN oder Ethernet brauchen.[^s2] Unser Beitrag [So nutzen Sie die Bromic Heating App (auf Englisch)](https://www.bromic.com/blog/how-to-use-the-new-bromic-heating-app/) führt Sie hindurch.

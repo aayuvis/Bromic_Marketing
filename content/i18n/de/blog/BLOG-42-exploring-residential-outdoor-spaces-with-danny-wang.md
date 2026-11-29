@@ -93,7 +93,7 @@ Wang sieht, dass bessere Materialien die Integration erleichtern, allen voran Fe
 | Weniger, dafür bessere Elemente | Eclipse: Wärme und dimmbares LED-Licht aus einer Scheibe, ca. 11 m²[^s4] |
 | Anpassung an das Klima | In kalten Regionen die Wärme ab den ersten Zeichnungen einplanen |
 
-Jeder Heizstrahler wird mit einer Affinity Smart-Heat-Steuerung kombiniert, mit einem On/Off- oder Dimmer-Steuergerät für Platinum Electric und dem Eclipse-Steuergerät für Eclipse, jeweils mit Wandschalter. Zeitpläne über die Smart-Heat-App setzen kompatible Affinity-Steuerungen voraus, die separat erhältlich sind. Entdecken Sie die [Außenheizung für Wohnhäuser](https://www.bromic.de/) oder fordern Sie bei Bromic über den Planungsservice einen kostenlosen Planungsvorschlag an. [[VERIFY: ob Design Your Space für Deutschland angeboten wird und unter welcher Adresse — Partner Deutschland]]
+Jeder Heizstrahler wird mit einer Affinity Smart-Heat-Steuerung kombiniert, mit einem On/Off- oder Dimmer-Steuergerät für Platinum Electric und dem Eclipse-Steuergerät für Eclipse, jeweils. Zeitpläne über die Smart-Heat-App setzen kompatible Affinity-Steuerungen voraus, die separat erhältlich sind. Entdecken Sie die [Außenheizung für Wohnhäuser](https://www.bromic.de/) oder fordern Sie bei Bromic über den Planungsservice einen kostenlosen Planungsvorschlag an. [[VERIFY: ob Design Your Space für Deutschland angeboten wird und unter welcher Adresse — Partner Deutschland]]
 
 ## Häufige Fragen
 

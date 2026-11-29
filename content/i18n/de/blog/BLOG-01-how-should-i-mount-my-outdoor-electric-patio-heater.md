@@ -92,7 +92,7 @@ sources:
     verified: true
 ---
 
-Ein elektrischer Bromic-Heizstrahler kann mit Halterung oder Stange von der Decke hängen, mit einem Einbaurahmen in die Decke eingelassen werden (Platinum bündig; Tungsten mit seinem Einbausatz für geringe Einbautiefe) oder von einer Wandhalterung aus zu Ihren Sitzplätzen geneigt werden. Platinum und Tungsten Electric sitzen an der Wand mindestens 1,83 m und an der Decke mindestens 2,44 m über dem Boden[^s3][^s4]. Jeder Heizstrahler läuft auf einem eigenen Stromkreis mit Affinity Smart-Heat-Steuerung und Wandschalter, installiert von einem eingetragenen Elektrofachbetrieb.
+Ein elektrischer Bromic-Heizstrahler kann mit Halterung oder Stange von der Decke hängen, mit einem Einbaurahmen in die Decke eingelassen werden (Platinum bündig; Tungsten mit seinem Einbausatz für geringe Einbautiefe) oder von einer Wandhalterung aus zu Ihren Sitzplätzen geneigt werden. Platinum und Tungsten Electric sitzen an der Wand mindestens 1,83 m und an der Decke mindestens 2,44 m über dem Boden[^s3][^s4]. Jeder Heizstrahler läuft auf einem eigenen Stromkreis mit Affinity Smart-Heat-Steuerung, installiert von einem eingetragenen Elektrofachbetrieb.
 
 *Halten Sie sich an die Installationsanleitung des jeweiligen Modells. Elektroarbeiten muss ein eingetragener Elektrofachbetrieb nach DIN VDE 0100 ausführen; klären Sie die Anforderungen mit Ihrem Bauamt ab. [[VERIFY: current VDE and DVGW rules for outdoor heaters — Partner Deutschland]]*
 
@@ -151,7 +151,7 @@ Wandhalterungen gibt es für [Platinum](https://www.bromic.com/product/platinum-
 
 ## Die Steuerung, die mit jedem Heizstrahler verdrahtet wird
 
-Jeder Bromic-Heizstrahler wird mit seiner Steuerung installiert, damit die Wärme immer genau dort und dann ankommt, wo und wann Sie sie möchten. Jeder Heizstrahler braucht ein Affinity Smart-Heat-Steuergerät und einen manuellen Wandschalter[^s3][^s7].
+Jeder Bromic-Heizstrahler wird mit seiner Steuerung installiert, damit die Wärme immer genau dort und dann ankommt, wo und wann Sie sie möchten. Jeder Heizstrahler braucht ein Affinity Smart-Heat-Steuergerät und die Bromic Smart-Heat App[^s3][^s7].
 
 | Steuerung | Was sie betreibt | Hinweise zur Verdrahtung |
 |---|---|---|
@@ -190,6 +190,6 @@ Ja. Mit einem Keil hängt der Heizstrahler senkrecht zum Boden, oder Sie montier
 
 ### Brauche ich für jeden Heizstrahler ein Steuergerät?
 
-Jeder Heizstrahler braucht ein Affinity Smart-Heat-Steuergerät und einen manuellen Wandschalter, und ein Kanal eines Steuergeräts kann mehrere Heizstrahler bis zu seiner Nennlast betreiben[^s6].
+Jeder Heizstrahler braucht ein Affinity Smart-Heat-Steuergerät und die Bromic Smart-Heat App, und ein Kanal eines Steuergeräts kann mehrere Heizstrahler bis zu seiner Nennlast betreiben[^s6].
 
 Sie sind nicht sicher, welche Montage zu Ihrem Außenbereich passt? Mit dem Planungsservice von Bromic ([bromic.de](https://www.bromic.de/)) planen wir ihn gemeinsam mit Ihnen. [[VERIFY: ob Design Your Space für Deutschland angeboten wird — Partner Deutschland]]

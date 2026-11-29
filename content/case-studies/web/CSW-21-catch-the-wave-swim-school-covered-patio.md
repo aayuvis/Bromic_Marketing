@@ -51,7 +51,7 @@ sources:
 
 At Catch the Wave Swim School in South Beloit, a 40 by 20 ft covered patio is now warmed by Bromic Tungsten electric heaters, each placed to a Bromic layout. Every heater has its own dimmer, so staff can set the output anywhere from 0 to 100% and match the warmth to the day. [^s1]
 
-**Controls.** Every complete Bromic installation is paired with its controls: an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, a wall switch and the Bromic Smart-Heat app, so the warmth is there exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+**Controls.** Every complete Bromic installation is paired with its controls: an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is there exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why This Story Travels
 

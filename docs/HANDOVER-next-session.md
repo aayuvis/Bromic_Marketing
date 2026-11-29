@@ -54,7 +54,7 @@ All content is `draft` / `in-review`. Nothing is published.
    accent; Georgia headings, Helvetica body; uppercase only for small letterspaced labels; no emoji, no exclamation marks).
 3. Pithy, researched writing; every number sourced (`[^sN]` + `sources:`); unknowns `[[VERIFY: what — owner]]`.
 4. Asset preference: bromic.com → Bromic asset library → Bromic publications → generated.
-5. Every heater recommendation includes its controls (Affinity On/Off, Dimmer or Eclipse controller, wall switch, app; Wi-Fi/app
+5. Every heater recommendation includes its controls (Affinity On/Off, Dimmer or Eclipse controller, app; Wi-Fi/app
    features need compatible Affinity controls, sold separately). Tungsten Coastal/Select always "coming soon".
 
 ---

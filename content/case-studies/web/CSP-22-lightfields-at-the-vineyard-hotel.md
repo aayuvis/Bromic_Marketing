@@ -47,7 +47,7 @@ sources:
 
 A LinkedIn post by a Bromic Group staff member says Bromic supplied Tungsten Freestanding heaters for Lightfields at The Vineyard Hotel. One search summary describes it as a Zenith Hotels activation. The snippet did not give the location or the dates. [^s1]
 
-Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller with a wall switch and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why this story matters
 

@@ -90,11 +90,11 @@ Tungsten Series II gibt dieselbe Wärme wie Series I, in einem Heizstrahler, der
 | Farben | Schwarz; Weiß bei 4000 und 6000 W[^s3] | Select Schwarz, Weiß, Graphit (Graphit bei 4 und 6 kW); Coastal Schwarz, Weiß; Classic Schwarz[^s1] |
 | Fronten | Eine Wabengitter-Front[^s1] | Select: Diamond Pattern, Oval- und Dreieckfronten separat erhältlich[^s1] |
 | Garantie | 2 Jahre Heizstrahler, 7 Jahre Heizelemente[^s3] | Select und Coastal 3 Jahre Heizstrahler, 7 Jahre Heizelemente; Classic 2 Jahre[^s2] |
-| Steuerung | Affinity On/Off oder Dimmer, Wandschalter[^s3] | Dieselbe Affinity-Steuerung und App[^s1] |
+| Steuerung | Affinity On/Off oder Dimmer[^s3] | Dieselbe Affinity-Steuerung und App[^s1] |
 
 ## Was gleich bleibt
 
-Die Wärme. Beide Serien arbeiten mit mittelwelligen Infrarot-Heizelementen in denselben vier Leistungen und beheizen dieselben Flächen; eine für Series I geplante Terrasse ist also auch für Series II richtig geplant.[^s2][^s3] Auch die Steuerung ändert sich nicht: Affinity Smart-Heat On/Off oder Dimmer, ein Wandschalter und die Bromic App, wobei der Dimmer für die 4- und 6-kW-Modelle mit zwei Heizelementen empfohlen wird.[^s1] WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind.[^s6]
+Die Wärme. Beide Serien arbeiten mit mittelwelligen Infrarot-Heizelementen in denselben vier Leistungen und beheizen dieselben Flächen; eine für Series I geplante Terrasse ist also auch für Series II richtig geplant.[^s2][^s3] Auch die Steuerung ändert sich nicht: Affinity Smart-Heat On/Off oder Dimmer und die Bromic App, wobei der Dimmer für die 4- und 6-kW-Modelle mit zwei Heizelementen empfohlen wird.[^s1] WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind.[^s6]
 
 ## Was Series II ändert
 
@@ -130,7 +130,7 @@ Series I bleibt im Verkauf, bis der Bestand aufgebraucht ist; im Januar 2027 ers
 - Dieselbe Wärme in denselben vier Leistungen; nichts neu zu berechnen.
 - Schlanker, leichter, IPX5 und am Einzelpfosten.
 - Einbau in 190 mm bei Select und Coastal.
-- Jeder Heizstrahler mit seiner Steuerung: Affinity On/Off oder Dimmer, ein Wandschalter und die App.
+- Jeder Heizstrahler mit seiner Steuerung: Affinity On/Off oder Dimmer und die App.
 
 ## FAQ
 
@@ -144,7 +144,7 @@ Select und Coastal werden mit dem Low-Clearance-Einbausatz in einem Hohlraum von
 
 ### Brauche ich für Series II eine neue Steuerung?
 
-Nein. Series II nutzt dieselben Affinity Smart-Heat On/Off- und Dimmer-Steuergeräte, den Wandschalter und die Bromic App.[^s1]
+Nein. Series II nutzt dieselben Affinity Smart-Heat On/Off- und Dimmer-Steuergeräte und die Bromic App.[^s1]
 
 ### Welche Garantie hat Tungsten Series II?
 

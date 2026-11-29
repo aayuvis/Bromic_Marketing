@@ -26,14 +26,14 @@ sources:
     title: "Outdoor Lookbook 2026, p.41 — Affinity Smart-Heat Control System"
     year: 2026
     url: sources/Bromic_Lookbook_2026.pdf
-    supports: "Controllers (On/Off, Dimmer, Eclipse, wall switch); app zones, schedules, timers; Alexa, Google Assistant, Control4, Crestron, Lutron; compatibility and hardware notes; Wi-Fi/app needs compatible Affinity controls sold separately; Eclipse 33/66/100% output and dimmable rim lighting"
+    supports: "Controllers (On/Off, Dimmer, Eclipse); app zones, schedules, timers; Alexa, Google Assistant, Control4, Crestron, Lutron; compatibility and hardware notes; Wi-Fi/app needs compatible Affinity controls sold separately; Eclipse 33/66/100% output and dimmable rim lighting"
     verified: true
   - id: s2
     publisher: Bromic Heating
     title: "Official Outdoor Heating Planning Guide (US) v1.2, Step 08"
     year: 2021
     url: sources/Bromic_Planning_Guide_US_v1.2_2021.pdf
-    supports: "Electric control types include on/off, dimmed, wireless, wall switch and timer; outdoor heat cannot be thermostatically controlled"
+    supports: "Electric control types include on/off, dimmed, wireless and timer; outdoor heat cannot be thermostatically controlled"
     verified: true
   - id: s3
     publisher: Bromic Heating
@@ -60,7 +60,7 @@ Your system builds up in layers, from the wall upwards.
 | Layer | What it is | What it gives you |
 |---|---|---|
 | Heater | Platinum, Tungsten Electric (Coastal and Select) or Eclipse | The heat |
-| Controller | Affinity Smart-Heat On/Off, Dimmer or Eclipse controller (On/Off and Dimmer in 1, 2 or 5 channels, each up to 6 kW[^s4]); or a manual wall switch[^s1] | On/off; Dimmer adds output levels; Eclipse controller runs Eclipse heat and light |
+| Controller | Affinity Smart-Heat On/Off, Dimmer or Eclipse controller (On/Off and Dimmer in 1, 2 or 5 channels, each up to 6 kW[^s4]); and the Bromic Smart-Heat app[^s1] | On/off; Dimmer adds output levels; Eclipse controller runs Eclipse heat and light |
 | Bromic Smart-Heat app | Phone app, with compatible Affinity controls[^s1] | Adjust heat, set a timer on each heater, run scenes on a seven-day schedule, manage zones, switch off from anywhere; Admin and User roles for the household[^s1][^s3] |
 | Voice and smart home | Amazon Alexa, Google Assistant, Control4, Crestron, Lutron[^s1] | Hands-free and whole-home control; compatibility varies and may need extra integration hardware or configuration[^s1] |
 
@@ -94,7 +94,7 @@ Bromic designs schedules as a way to match heat to your routine and save energy.
 
 ## Dimming The Warmth To Suit The Night
 
-Heaters run by a Dimmer or Eclipse controller can be dimmed. Eclipse heaters step between 33%, 66% and 100% output, and their rim lighting dims as well.[^s1] On a Dimmer, Platinum and Tungsten Electric dim from 0 to 100% on the app's slider, in 1% steps, and on Eclipse you set the heat and the light separately.[^s3][^s4] An On/Off controller or wall switch gives full heat or none.
+Heaters run by a Dimmer or Eclipse controller can be dimmed. Eclipse heaters step between 33%, 66% and 100% output, and their rim lighting dims as well.[^s1] On a Dimmer, Platinum and Tungsten Electric dim from 0 to 100% on the app's slider, in 1% steps, and on Eclipse you set the heat and the light separately.[^s3][^s4] An On/Off controller gives full heat or none.
 
 Dimming matters outdoors because there is no room temperature for a thermostat to hold.[^s2] You set the level to the evening itself, gentle on a mild night and full when the wind picks up.
 
@@ -119,7 +119,7 @@ Affinity controls are listed as compatible with Control4, Crestron and Lutron. C
 
 The first week is when your controls become part of everyday life. Work through this list once, while your installer is still on call.
 
-- **On day one,** test every heater from its controller or wall switch, and note which switch runs which heater.
+- **On day one,** test every heater from its controller and the Bromic Smart-Heat app, and note which switch runs which heater.
 - **Name the zones** in the app after the places you gather – table, lounge, kitchen – rather than the circuit numbers.
 - **Set one weekday schedule and one weekend schedule,** then fine-tune them after a few evenings outside.
 - **Add a timer** for late nights, so the heat stops when you go in.
@@ -129,7 +129,7 @@ The first week is when your controls become part of everyday life. Work through 
 
 ## What To Take Away
 
-- Every heater is paired with a control: an Affinity On/Off, Dimmer or Eclipse controller, or a manual wall switch.
+- Every heater is paired with a control: an Affinity On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app.
 - App, schedules, zones and voice need compatible Affinity Smart-Heat Controls, sold separately.[^s1]
 - Plan zones around how you use the space, before the wiring goes in.
 - Schedules and timers trim wasted hours, and dimming matches the heat to the night.

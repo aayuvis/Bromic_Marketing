@@ -73,7 +73,7 @@ You can, and a covered patio is one of the loveliest places to add warmth, provi
 
 - **Openness.** Gas needs the open walls its manual sets: under a roof, no more than two walls, or at least 25% of the total wall area fully open plus 30% of the rest, and drop-down screens count against it when they are down.[^s4] Most manufacturers say gas heaters should never run in an enclosed area.[^s3] Electric burns nothing, so it carries no openness rule: close the patio in with glass walls or screens and electric heat still suits it, within the manual's clearances and the electrical code. [[VERIFY: indoor listing for each electric model – Product team]]
 - **Ceiling height and material.** Start with the minimum mounting heights, then the clearance from the ceiling, which varies with output.[^s1] A timber ceiling needs its clearance to combustibles. [[VERIFY: clearance table by model — Product team]]
-- **Controls.** Every heater needs one: an Affinity On/Off, Dimmer or Eclipse controller, or a wall switch. App zones and schedules need compatible Affinity Smart-Heat Controls, sold separately.[^s2]
+- **Controls.** Every heater needs one: an Affinity On/Off, Dimmer or Eclipse controller. App zones and schedules need compatible Affinity Smart-Heat Controls, sold separately.[^s2]
 - **Code.** Electric work follows ANSI/NFPA 70 and gas work ANSI Z223.1/NFPA 54.[^s1] Confirm with your local building authority and a licensed electrician or gas fitter.
 
 See [where to place patio heaters](item:RES-PP-01) for spacing and aim.

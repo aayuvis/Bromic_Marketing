@@ -159,7 +159,7 @@ Per 100 ft² of rated coverage, that comes to about $0.43 an hour for Platinum 4
 |---|---|---|
 | Open patio, layout that moves | Tungsten Smart-Heat Freestanding Gas | [[VERIFY: control options for Tungsten Freestanding Gas — Product team]] |
 | Gas line within reach | Tungsten Freestanding Gas on natural gas | as above |
-| Covered patio, soffit or wall | Platinum Smart-Heat Electric | Affinity Smart-Heat On/Off or Dimmer controller, wall switch, app |
+| Covered patio, soffit or wall | Platinum Smart-Heat Electric | Affinity Smart-Heat On/Off or Dimmer controller, app |
 | Propane restricted | Electric | Affinity controls as above |
 
 Fixed electric heat on Affinity controls can be zoned by section and scheduled to your bookings, so a heater that is switched off costs nothing at all. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately.[^s6] Explore [restaurant heating](https://www.bromic.com/restaurants/) and our [freestanding heaters](https://www.bromic.com/outdoor-heaters/freestanding/).

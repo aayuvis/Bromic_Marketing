@@ -120,7 +120,7 @@ De [checklist voor de voorbekabeling](item:BLD-IN-01) en [verwarmers per groep](
 
 Buitenwarmte kan niet met een thermostaat worden geregeld[^s2], dus mensen stellen haar in de loop van de avond met de hand bij. Staat de regelaar niet op de tekening, dan belandt de verwarmer al snel op een kale groep of achter een schakelaar op een onhandige plek.
 
-Elke verwarmer wordt gecombineerd met zijn bediening: een Affinity Smart-Heat® On/Off- of Dimmer-regelaar (de Eclipse-regelaar voor Eclipse) en een handmatige wandschakelaar[^s1]. Plaats de regelaar bij de terrasdeur, waar hij vanzelf binnen handbereik is. Verwacht de bewoner bediening via de app, schema's of spraak, dan is compatibele Affinity Smart-Heat®-bediening nodig, die apart wordt verkocht, en koppeling met domotica kan extra hardware of configuratie vragen[^s1]. Beloof alleen wat in het pakket zit, dan klopt de eerste avond met het gesprek dat u bij de overdracht hebt gevoerd.
+Elke verwarmer wordt gecombineerd met zijn bediening: een Affinity Smart-Heat® On/Off- of Dimmer-regelaar (de Eclipse-regelaar voor Eclipse)[^s1]. Plaats de regelaar bij de terrasdeur, waar hij vanzelf binnen handbereik is. Verwacht de bewoner bediening via de app, schema's of spraak, dan is compatibele Affinity Smart-Heat®-bediening nodig, die apart wordt verkocht, en koppeling met domotica kan extra hardware of configuratie vragen[^s1]. Beloof alleen wat in het pakket zit, dan klopt de eerste avond met het gesprek dat u bij de overdracht hebt gevoerd.
 
 ## Nog drie bij een pergola
 
@@ -140,7 +140,7 @@ Bestel verwarmers, inbouwsets en bediening samen, afgestemd op de datum van de v
 - Aantal verwarmers gedimensioneerd op openheid, wind en de koudste avond van gebruik; tekening van de ontwerpservice in het dossier.
 - Spanning op de locatie gecontroleerd; verwarmers in de passende uitvoering besteld.
 - Eén eigen groep per verwarmer, gedimensioneerd voor continue belasting volgens NEN 1010, binnen het maximum op het typeplaatje.
-- Regelaar en wandschakelaar op de elektrotechnische tekening, bij de terrasdeur.
+- Regelaar en de Bromic Smart-Heat app op de elektrotechnische tekening, bij de terrasdeur.
 - App- en domoticafuncties alleen verkocht met compatibele Affinity-bediening.
 - Verwarmers, inbouwsets en bediening besteld op de datum van de voorbekabeling.
 
@@ -159,7 +159,7 @@ Lichte wind heeft minder invloed op stralingswarmte dan op warmeluchtverwarming,
 Meestal is de groep te klein voor een continue belasting, of wordt hij gedeeld met andere verwarmers. Dimensioneer elke groep volgens NEN 1010 op de stroom van de verwarmer bij continu gebruik.
 
 ### Heb ik voor elke verwarmer een regelaar nodig?
-Elke verwarmer heeft een bediening nodig, een Affinity Smart-Heat-regelaar en een wandschakelaar. Hoeveel verwarmers één regelaar aankan, hangt af van de regelaar en zijn maximale belasting [[VERIFY: aantal verwarmers en maximale belasting per Affinity-regelaar — productteam]].
+Elke verwarmer heeft een bediening nodig, een Affinity Smart-Heat-regelaar en de Bromic Smart-Heat app. Hoeveel verwarmers één regelaar aankan, hangt af van de regelaar en zijn maximale belasting [[VERIFY: aantal verwarmers en maximale belasting per Affinity-regelaar — productteam]].
 
 Plan uw volgende bestelling rond de datum van de voorbekabeling. Vraag aannemersprijzen en levertijden aan.
 

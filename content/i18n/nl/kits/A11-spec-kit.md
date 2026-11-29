@@ -132,8 +132,8 @@ Begin bij de mensen die de ruimte gaan gebruiken. Een eettafel vraagt om gelijkm
 
 | Serie | Status | Vermogen | Afwerking | Verwarmd oppervlak per verwarmer, ongeveer | Montage | Het meest geschikt voor | Bediening (verplicht) |
 |---|---|---|---|---|---|---|---|
-| Platinum Smart-Heat Electric | Leverbaar | 2300 W, 3400 W, 4500 W | Zwart, wit; Classic- en Marine-uitvoering | 6–13 m² (per model en maat) | Inbouw, plafond, wand | Overdekte terrassen, overstekken, buitenkeukens, kust (Marine) | Affinity On/Off- of Dimmer-regelaar + handmatige wandschakelaar; app via compatibele Affinity-bediening |
-| Eclipse Smart-Heat Electric | Leverbaar | Warmteafgifte 33 / 66 / 100% [[VERIFY: nominaal vermogen en spanning — productteam]] | Zwart, dimbare randverlichting | 11 m² | Enkele pendel van ca. 200, 610 of 1220 mm; dubbele pendel; gebogen pendel | Eettafels en loungehoeken waar warmte en licht één armatuur zijn | Affinity Eclipse-regelaar + handmatige wandschakelaar; app via compatibele Affinity-bediening |
+| Platinum Smart-Heat Electric | Leverbaar | 2300 W, 3400 W, 4500 W | Zwart, wit; Classic- en Marine-uitvoering | 6–13 m² (per model en maat) | Inbouw, plafond, wand | Overdekte terrassen, overstekken, buitenkeukens, kust (Marine) | Affinity On/Off- of Dimmer-regelaar; app via compatibele Affinity-bediening |
+| Eclipse Smart-Heat Electric | Leverbaar | Warmteafgifte 33 / 66 / 100% [[VERIFY: nominaal vermogen en spanning — productteam]] | Zwart, dimbare randverlichting | 11 m² | Enkele pendel van ca. 200, 610 of 1220 mm; dubbele pendel; gebogen pendel | Eettafels en loungehoeken waar warmte en licht één armatuur zijn | Affinity Eclipse-regelaar; app via compatibele Affinity-bediening |
 | Eclipse Smart-Heat Freestanding Electric | Leverbaar | 33 / 66 / 100% | Zwart, dimbare randverlichting | 11 m² | Vrijstaand: geïntegreerde wieltjes, verzwaarde voet, gebogen arm | Flexibele indelingen van lounge en terras; los meubilair in plaats van inbouw | Affinity Eclipse-regelaar [[VERIFY: bedieningswijze vrijstaande uitvoering — productteam]] |
 | Tungsten Smart-Heat Electric, Coastal-collectie | Leverbaar (gelanceerd in oktober 2026) | [[VERIFY: vermogens — productteam]] | Zwart, wit; maritiem roestvast staal 316; Signature Diamond Pattern-rooster | 6–13 m² (per model en maat) | Inbouw (maritieme uitvoering met geringe inbouwhoogte), plafond, wand, enkele paal | Locaties aan het water en maritieme omgevingen | Affinity-bediening zoals bij Platinum [[VERIFY: compatibiliteit regelaars — productteam]] |
 | Tungsten Smart-Heat Electric, Select-collectie | Leverbaar (gelanceerd in oktober 2026) | [[VERIFY: vermogens — productteam]] | Zwart, wit, grafiet; uitgebreide keuze in frontplaten | 6–13 m² (per model en maat) | Inbouw (geringe inbouwhoogte), plafond, wand, enkele paal | Woningen en horeca waar ontwerp voorop staat | Affinity-bediening zoals bij Platinum [[VERIFY: compatibiliteit regelaars — productteam]] |
@@ -156,7 +156,7 @@ Eén keer aangepast, en de warmte die u ontwierp komt precies zoals getekend op 
 
 A. Deze sectie omvat:
 1. Elektrische infraroodstralingsverwarmers voor buitenruimtes en half-open ruimtes: ingebouwd, aan het plafond, aan de wand en aan een pendel.
-2. Bediening van de verwarmers: regelaars, wandschakelaars en planning via de app. De bediening maakt deel uit van het verwarmingssysteem en is verplicht.
+2. Bediening van de verwarmers: regelaars en planning via de app. De bediening maakt deel uit van het verwarmingssysteem en is verplicht.
 3. Montageaccessoires: inbouwkits en pendels.
 
 B. Verwante eisen:
@@ -302,14 +302,14 @@ E. Leg stuurbekabeling en netwerk aan volgens de eisen van de fabrikant van de r
 **3.5 INBEDRIJFSTELLING**
 
 A. Zet elke zone onder spanning; controleer of elke verwarmer zijn werkvermogen haalt en of elke stand van de regelaar reageert (aan/uit, dimniveaus, warmtestanden en randverlichting van de Eclipse).
-B. Controleer of de wandschakelaar werkt zoals bedoeld.
+B. Controleer en de Bromic Smart-Heat app werkt zoals bedoeld.
 C. Stel de Smart-Heat app in: zones benoemd zoals op de tekeningen, schema's en timers volgens de openingstijden van de opdrachtgever.
 D. Test elke koppeling met systemen van derden van begin tot eind.
 E. Leg de gemeten spanning en stroom per groep vast in het rapport van de inbedrijfstelling.
 
 **3.6 INSTRUCTIE**
 
-A. Instrueer het personeel van de opdrachtgever op locatie gedurende [één uur] [twee uur]: bediening, zones, schema's, wandschakelaar, app, reiniging en veilige afstanden.
+A. Instrueer het personeel van de opdrachtgever op locatie gedurende [één uur] [twee uur]: bediening, zones, schema's, app, reiniging en veilige afstanden.
 B. Draag de handleidingen voor gebruik en onderhoud, de garantiedocumenten en het rapport van de inbedrijfstelling over.
 
 **EINDE VAN SECTIE 23 83 33**
@@ -338,7 +338,7 @@ Een paar heldere details op de tekeningen zorgen ervoor dat een ingebouwde verwa
 
 **D4 Plan verwarmd oppervlak.** Posities van de verwarmers met het verwarmd oppervlak bij benadering over de meubelopstelling, zones, groepen, plaats van regelaar en schakelaar.
 
-[[DIAGRAM: plattegrond van een eetterras met meubels, symbolen voor de verwarmers, het verwarmd oppervlak bij benadering, zonegrenzen, labels voor de groepen en de plaats van de Affinity-regelaar en wandschakelaar]]
+[[DIAGRAM: plattegrond van een eetterras met meubels, symbolen voor de verwarmers, het verwarmd oppervlak bij benadering, zonegrenzen, labels voor de groepen en de plaats van de Affinity-regelaar en de Bromic Smart-Heat app]]
 
 ![Ingebouwde verwarmer in een wit plafond aan de kust](img:l-005-022)
 
@@ -362,7 +362,7 @@ Met de verwarmer in uw model laat elke weergave, van plafondplattegrond tot door
 - [ ] Omsluiting bevestigd (open, half of volledig omsloten); bij een omsloten ruimte de binnentoepassing van het model gecontroleerd. [[VERIFY: binnentoepassing van elk elektrisch model – productteam]]
 - [ ] Serie gekozen op gebruik: zittend, staand, lounge; blootstelling aan kustklimaat genoteerd.
 - [ ] Plan van het verwarmd oppervlak (D4) getekend over de meubelopstelling en gecontroleerd door het ontwerpteam van Bromic.
-- [ ] Bediening aangegeven voor elke zone: type regelaar, wandschakelaar, app, eventuele koppeling.
+- [ ] Bediening aangegeven voor elke zone: type regelaar, app, eventuele koppeling.
 - [ ] Montagehoogtes en vrije afstanden voor elk model overgenomen uit de huidige installatiehandleiding.
 - [ ] Inbouwholtes en klossen aangegeven op de bouwkundige doorsneden (D1).
 - [ ] Groepen, spanning (230 V, 50 Hz) en werkschakelaars afgestemd met de installatieadviseur.

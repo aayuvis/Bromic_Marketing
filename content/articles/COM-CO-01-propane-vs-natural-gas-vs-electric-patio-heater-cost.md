@@ -164,7 +164,7 @@ This is an illustration built on assumptions for a worked example, and it is nei
 
 **Assumptions:** 40 seats at 20 ft² a seat = 800 ft²,[^s8] partly covered, cool evenings (a combined factor of 0.85); 1,000 operating hours per heater per year (for example, 5 hours a night for 200 nights); the rates above, held flat for five years; propane in cylinders of about 4.7 usable gallons, 10 minutes per swap, $25 per hour loaded labour. Your own bill, zones and dimming will lower every figure below.
 
-- **Electric:** 800 ÷ (143 × 0.85) = 6.6 → 7 × Platinum 4500W, with Affinity Smart-Heat® On/Off or Dimmer controls and a wall switch. 31.5 kW × 1,000 h = 31,500 kWh × $0.1407 = **$4,432 a year**.
+- **Electric:** 800 ÷ (143 × 0.85) = 6.6 → 7 × Platinum 4500W, with Affinity Smart-Heat® On/Off or Dimmer controls and the Bromic Smart-Heat app. 31.5 kW × 1,000 h = 31,500 kWh × $0.1407 = **$4,432 a year**.
 - **Natural gas:** 10 × Tungsten Freestanding Gas. By area, 800 ÷ (215 × 0.85) = 4.4 would round to 5, but seated guests block a freestanding heater's radiant heat, so each serves no more than 4 seats: 40 ÷ 4 = 10. 10 × 0.38 therm × 1,000 h = 3,800 therms × $1.01 = **$3,838 a year**.
 - **Propane:** the same 10 heaters. 10 × 0.4153 gal × 1,000 h = 4,153 gal × $2.46 = **$10,216 a year**, plus 4,153 ÷ 4.7 = 884 swaps × 10 min = 147 hours × $25/h = **$3,683 a year** in labour.
 
@@ -184,10 +184,10 @@ On these assumptions, natural gas costs least to run where the line is already i
 
 | Site | Usually fits | Controls needed |
 |---|---|---|
-| Covered terrace, wall or soffit available | Platinum Smart-Heat Electric | Affinity Smart-Heat On/Off or Dimmer controller, wall switch, app |
+| Covered terrace, wall or soffit available | Platinum Smart-Heat Electric | Affinity Smart-Heat On/Off or Dimmer controller, app |
 | Large open patio, gas line within reach | Tungsten Smart-Heat Freestanding Gas on natural gas | [[VERIFY: Affinity control options — Product team]] |
 | Temporary or seasonal layout, no gas | Eclipse Smart-Heat Freestanding Electric | Eclipse controller |
-| Dense urban site with propane restrictions | Electric | Affinity Smart-Heat On/Off or Dimmer controller, wall switch, app |
+| Dense urban site with propane restrictions | Electric | Affinity Smart-Heat On/Off or Dimmer controller, app |
 
 Wi-Fi and app features – zones, schedules and timers – require compatible Affinity Smart-Heat® Controls, sold separately.[^s6] Zoning is the strongest running-cost lever of all, because a heater that is switched off costs nothing.
 

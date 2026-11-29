@@ -38,7 +38,7 @@ sources:
     title: "Lookbook 2026"
     year: 2026
     url: sources/Bromic_Lookbook_2026.pdf
-    supports: "Affinity Smart-Heat Controls: On/Off, Dimmer, Eclipse controller, wall switch; app zones, schedules and timers; Wi-Fi and app features need compatible Affinity controls, sold separately"
+    supports: "Affinity Smart-Heat Controls: On/Off, Dimmer, Eclipse controller; app zones, schedules and timers; Wi-Fi and app features need compatible Affinity controls, sold separately"
     verified: true
   - id: s3
     publisher: Bromic Heating
@@ -88,7 +88,7 @@ This is general guidance, and your model's installation and operating manual alw
 | Wipe housing and fascia, cool | Owner or staff | Regularly in season |
 | Clear grille, burner or element area of debris, cobwebs and nests | Owner or staff | Regularly in season |
 | Check brackets, poles and mounting fixings | Owner or manager | Season start |
-| Check cords, wall switches and controllers for damage | Owner or manager | Season start |
+| Check cords and controllers for damage | Owner or manager | Season start |
 | Inspect gas hoses and connectors; replace worn parts; tighten loose connections | Licensed gas fitter | Season start[^s1] |
 | Professional inspection of the gas supply for clogs and debris (Tungsten Gas, Platinum Gas) | Licensed gas fitter | At least once a year[^s1] |
 | Check circuits and connections | Licensed electrician | Per manual |
@@ -100,7 +100,7 @@ This is general guidance, and your model's installation and operating manual alw
 
 ## Keeping Your Controls In Tune
 
-Your controls decide how and when the heaters run, so they deserve a check of their own. At the start of each season, test every zone from its Affinity Smart-Heat On/Off or Dimmer controller, the Eclipse controller and the manual wall switch, then reset the app's schedules and timers for the months ahead.[^s2] Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately. A schedule left over from summer can leave heaters warming an empty patio. For more on zones and schedules, venues can read [running a heated patio](item:COM-BY-01), and homeowners [setting up Smart-Heat controls](item:RES-BY-01).
+Your controls decide how and when the heaters run, so they deserve a check of their own. At the start of each season, test every zone from its Affinity Smart-Heat On/Off or Dimmer controller, the Eclipse controller, then reset the app's schedules and timers for the months ahead.[^s2] Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately. A schedule left over from summer can leave heaters warming an empty patio. For more on zones and schedules, venues can read [running a heated patio](item:COM-BY-01), and homeowners [setting up Smart-Heat controls](item:RES-BY-01).
 
 ## Storing Your Heaters Between Seasons
 

@@ -109,7 +109,7 @@ Eten, loungen en koken verdienen elk hun eigen warmte en licht. Deel de verwarmi
 
 ## 6. Zet de sfeer met één aanraking
 
-Echte luxe betekent dat je de sfeer vanaf je stoel bepaalt. De Eclipse Freestanding wordt geleverd met de Eclipse Dimmer Controller en afstandsbediening, waarmee je de warmte in stappen van 33, 66 en 100% instelt en het licht dimt zonder op te staan.[^s1][^s2] Vaste Platinum- of Tungsten Electric-verwarmers werken met een Affinity Smart-Heat On/Off- of Dimmer-regelaar en een wandschakelaar. Zones, schema's en spraakbediening lopen via de Bromic Smart-Heat app; voor wifi- en app-functies zijn compatibele Affinity Smart-Heat Controls nodig, die apart worden verkocht.[^s1] Om te beginnen: [Smart-Heat-bediening](item:RES-BY-01).
+Echte luxe betekent dat je de sfeer vanaf je stoel bepaalt. De Eclipse Freestanding wordt geleverd met de Eclipse Dimmer Controller en afstandsbediening, waarmee je de warmte in stappen van 33, 66 en 100% instelt en het licht dimt zonder op te staan.[^s1][^s2] Vaste Platinum- of Tungsten Electric-verwarmers werken met een Affinity Smart-Heat On/Off- of Dimmer-regelaar. Zones, schema's en spraakbediening lopen via de Bromic Smart-Heat app; voor wifi- en app-functies zijn compatibele Affinity Smart-Heat Controls nodig, die apart worden verkocht.[^s1] Om te beginnen: [Smart-Heat-bediening](item:RES-BY-01).
 
 ![Gebogen Eclipse-verwarmer boven loungestoelen op een terras met uitzicht over een vallei bij zonsondergang](img:w-bromiceclipseheater-scottsdalehome-10)
 

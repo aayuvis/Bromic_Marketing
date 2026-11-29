@@ -178,7 +178,7 @@ Op de bouwplaats:
 
 ## De bediening bekabelen
 
-Met Affinity Smart-Heat® Controls genieten uw kopers van warmte precies waar en wanneer ze die willen, dus bereid de bediening voor samen met de groepen van de verwarmers. Specificeer bij elke verwarmer de bijbehorende bediening: een Affinity Smart-Heat On/Off- of Dimmer-regelaar (Platinum, Tungsten Electric) of een Eclipse-regelaar (Eclipse), plus een wandschakelaar. Wifi- en Bromic Smart-Heat-appfuncties vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht[^s2]. Controleer het wifi-signaal op de plek van de regelaar voordat er wordt dichtgemaakt. 
+Met Affinity Smart-Heat® Controls genieten uw kopers van warmte precies waar en wanneer ze die willen, dus bereid de bediening voor samen met de groepen van de verwarmers. Specificeer bij elke verwarmer de bijbehorende bediening: een Affinity Smart-Heat On/Off- of Dimmer-regelaar (Platinum, Tungsten Electric) of een Eclipse-regelaar (Eclipse) en de Bromic Smart-Heat app. Wifi- en Bromic Smart-Heat-appfuncties vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht[^s2]. Controleer het wifi-signaal op de plek van de regelaar voordat er wordt dichtgemaakt. 
 
 - **Netspanning:** Meterkast → Affinity-regelaar → verwarmers. Eén regelaarkanaal per zone. [[VERIFY: bedradingsschema van de regelaar — productteam]]
 - **Wandschakelaar:** Regelaar → schakelaardoos bij de doorgang. [[VERIFY: schakeldraad op netspanning of laagspanning; doosmaat — productteam]]

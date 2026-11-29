@@ -81,13 +81,13 @@ De producten hieronder vormen de Bromic-niveaus voor bouwbedrijven; Tungsten Cla
 | Typische ruimte | Overdekt terras, één zit- of eethoek | Terras met eet- en loungedeel, of buitenkeuken | Buitenkamer, pergola of overstek waar de koper naar kijkt |
 | Verwarmers | Tungsten Classic, montage aan muur, plafond of balk | Tungsten Select in twee of meer zones, op één paal, aan muur of plafond, of ingebouwd met de inbouwset voor geringe inbouwdiepte | Platinum Smart-Heat Electric vlak ingebouwd met inbouwsets |
 | Gegevens verwarmer | 2, 3, 4 of 6 kW; elk ca. 6, 9, 12 of 15 m²; zwart; 2 jaar garantie[^s5] | Dezelfde warmte als Classic; IPX5; zwart, wit of grafiet; 3 jaar op het toestel, 7 jaar op de elementen[^s5] | 2300, 3400 of 4500 W; elk ca. 6,0–13,3 m²; zwart of wit; Classic of Marine[^s1] |
-| Bediening (inbegrepen) | Affinity Smart-Heat On/Off-regelaar + handmatige wandschakelaar | Affinity Smart-Heat Dimmer-regelaar per zone + wandschakelaar | Affinity Smart-Heat-regelaars per zone + wandschakelaar + Bromic Smart-Heat-app; integratie met Alexa, Google Assistant, Control4, Crestron of Lutron |
+| Bediening (inbegrepen) | Affinity Smart-Heat On/Off-regelaar | Affinity Smart-Heat Dimmer-regelaar per zone | Affinity Smart-Heat-regelaars per zone + Bromic Smart-Heat-app; integratie met Alexa, Google Assistant, Control4, Crestron of Lutron |
 | Elektra | Eén eigen groep per verwarmer | Eén eigen groep per verwarmer, gegroepeerd per zone | Als Better, plus timmerwerk voor inbouwsets en een laagspanningsroute naar de plek van de AV-/domotica-installatie |
 | Prijs | [[VERIFY: prijs per niveau — verkoop vakhandel]] | [[VERIFY: prijs per niveau — verkoop vakhandel]] | [[VERIFY: prijs per niveau — verkoop vakhandel]] |
 
 App, schema's en spraakbediening in Best vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht, en integratie met het smart home verschilt per systeem en kan extra hardware of configuratie vragen[^s1]. Zet dit op de meerwerklijst, zodat elke koper weet dat app-bediening bij het Best-niveau hoort.
 
-Voeg in elk niveau Eclipse toe boven de eettafel: ca. 11,2 m², 33/66/100% vermogen en dimbaar randlicht, op een eigen Eclipse-regelaar met wandschakelaar[^s1]. Classic en Select geven dezelfde warmte; bepaal dus eerst het aantal voor het terras en laat de koper daarna de look kiezen[^s5].
+Voeg in elk niveau Eclipse toe boven de eettafel: ca. 11,2 m², 33/66/100% vermogen en dimbaar randlicht, op een eigen Eclipse-regelaar en de Bromic Smart-Heat app[^s1]. Classic en Select geven dezelfde warmte; bepaal dus eerst het aantal voor het terras en laat de koper daarna de look kiezen[^s5].
 
 ## Bediening hoort in elk niveau
 
@@ -144,7 +144,7 @@ Drie is genoeg. Good, Better en Best staan voor Tungsten Classic in één zone, 
 Ja, als de voorbekabeling voor Best is ontworpen. Met groepen en dozen op elke positie wordt een latere upgrade een eenvoudige kwestie van afmonteren in plaats van een verbouwing.
 
 ### Kan het Good-niveau zonder bediening?
-Nee. Elk niveau bevat de bijbehorende bediening, minimaal een Affinity Smart-Heat On/Off-regelaar en een handmatige wandschakelaar.
+Nee. Elk niveau bevat de bijbehorende bediening, minimaal een Affinity Smart-Heat On/Off-regelaar en de Bromic Smart-Heat app.
 
 ### Hebben alle niveaus app-bediening?
 Nee. App, schema's en spraakbediening vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht. Neem ze op in Best, of bied ze aan als benoemde stap omhoog.

@@ -55,7 +55,7 @@ const PRODUCTS = {
   'bromic': ['Bromic', 'Bromic heaters – model to confirm', null],
 };
 const TO_CONFIRM = 'To confirm – the source does not name them';
-const AFFINITY = 'Every Bromic heater is specified with its controls: an Affinity Smart-Heat® On/Off, Dimmer or Eclipse controller, a wall switch and the Bromic Smart-Heat app. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.';
+const AFFINITY = 'Every Bromic heater is specified with its controls: an Affinity Smart-Heat® On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.';
 const CTA = { label: 'Request Your Design Plan', url: 'bromic.com/design-your-space', href: 'https://www.bromic.com/design-your-space/' };
 
 // [[VERIFY: what — team]] never reaches a page: it becomes "to confirm".

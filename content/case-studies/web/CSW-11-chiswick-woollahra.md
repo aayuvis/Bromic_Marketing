@@ -50,7 +50,7 @@ Chiswick in Woollahra is a relaxed Sydney restaurant from a well-known chef, wit
 
 Tungsten Smart-Heat Gas heaters were chosen to keep diners comfortable wherever they sit, the terrace included, so a table outside feels just as inviting on a cool evening as one indoors.
 
-**Controls.** The sources do not say which controls were fitted. Every complete Bromic installation is paired with its controls: an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, a wall switch and the Bromic Smart-Heat app, so the warmth is there exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+**Controls.** The sources do not say which controls were fitted. Every complete Bromic installation is paired with its controls: an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is there exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why This Story Travels
 

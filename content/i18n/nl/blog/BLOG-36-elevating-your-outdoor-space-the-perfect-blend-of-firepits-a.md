@@ -117,10 +117,10 @@ Stralingswarmte (infrarood) verwarmt mensen en oppervlakken direct in plaats van
 | Verwarmer | Geschikt voor | Bediening |
 |---|---|---|
 | Eclipse Electric of Freestanding | Warmte en dimbaar licht in één, ca. 11 m² per stuk; het vrijstaande model rijdt op wielen[^s2] | Affinity Eclipse Controller of Eclipse Dimmer Controller; bij Freestanding zitten de Eclipse Dimmer en de afstandsbediening inbegrepen[^s4] |
-| Platinum Electric | Een slanke verwarmer, ingebouwd of op plafond of wand gemonteerd, ca. 6–13 m²[^s2] | Affinity On/Off of Dimmer, of een handmatige wandschakelaar[^s5] |
-| Tungsten Electric | Een krachtige verwarmer voor een wand of balk, ca. 6–15 m²[^s3] | Affinity On/Off of Dimmer, of een handmatige wandschakelaar[^s3] |
+| Platinum Electric | Een slanke verwarmer, ingebouwd of op plafond of wand gemonteerd, ca. 6–13 m²[^s2] | Affinity On/Off of Dimmer en de Bromic Smart-Heat app[^s5] |
+| Tungsten Electric | Een krachtige verwarmer voor een wand of balk, ca. 6–15 m²[^s3] | Affinity On/Off of Dimmer en de Bromic Smart-Heat app[^s3] |
 
-Elke verwarmer hoort bij een regelaar of een wandschakelaar. Met een Affinity-regelaar stuurt de Bromic Smart-Heat app zones, schema's en timers aan; wifi- en app-functies vragen om compatibele Affinity-bediening, apart verkrijgbaar.[^s2] Bekijk het [overzicht van de bediening](https://www.bromic.com/controls/) (Engelstalig) om de juiste te vinden.
+Elke verwarmer hoort bij een regelaar. Met een Affinity-regelaar stuurt de Bromic Smart-Heat app zones, schema's en timers aan; wifi- en app-functies vragen om compatibele Affinity-bediening, apart verkrijgbaar.[^s2] Bekijk het [overzicht van de bediening](https://www.bromic.com/controls/) (Engelstalig) om de juiste te vinden.
 
 ![Houten tuinpaviljoen met lounge bij schemering, verwarmd door een Eclipse-verwarmer aan het plafond](img:w-dsc01860-bearbeitet)
 

@@ -137,7 +137,7 @@ Elektrische modellen geven geen dampen af. Gasmodellen maken koolmonoxide, dat j
 
 ## Bediening, onderdeel van elke veilige installatie
 
-Elk systeem werkt via zijn bediening – een [Affinity Smart-Heat](https://www.bromic.com/controls/) On/Off- of Dimmer-regelaar, de Eclipse-regelaar voor Eclipse, of een handmatige wandschakelaar.[^s7] Schema's en timers in de Smart-Heat app zetten de warmte uit als de avond voorbij is, en wifi- en appfuncties vragen om compatibele Affinity-bediening, die apart wordt verkocht.[^s7]
+Elk systeem werkt via zijn bediening – een [Affinity Smart-Heat](https://www.bromic.com/controls/) On/Off- of Dimmer-regelaar, de Eclipse-regelaar voor Eclipse.[^s7] Schema's en timers in de Smart-Heat app zetten de warmte uit als de avond voorbij is, en wifi- en appfuncties vragen om compatibele Affinity-bediening, die apart wordt verkocht.[^s7]
 
 Voorschriften regelen plaatsing, aansluiting, ventilatie en vrije afstanden.[^s1] Stem elke installatie af met je gemeente en een erkend elektrotechnisch installateur (NEN 1010) of gasinstallateur (NEN 1078), en lees de [installatiehandleiding](https://www.bromic.com/technical-resources/) van je model.
 

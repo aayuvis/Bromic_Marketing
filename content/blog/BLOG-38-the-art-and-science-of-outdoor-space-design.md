@@ -102,7 +102,7 @@ He designs spaces to adapt to the weather and to different uses, with adjustable
 | Ambiance matters | Choose heaters that disappear into the ceiling or double as light |
 | Flexibility across seasons | Zone heaters so a half-full patio is not fully heated |
 
-For a covered patio like the one above, Eclipse heaters hung on poles bring warmth and dimmable light from a single fixture, while recessed Platinum Electric heaters sit flush in the soffit. Each is run from Affinity Smart-Heat controls, with the Eclipse controller for Eclipse and an On/Off or Dimmer controller for Platinum, alongside a wall switch. App scheduling needs compatible Affinity controls, sold separately. Explore the [restaurant heating page](https://www.bromic.com/restaurants/) or ask for a free layout through [Design Your Space](https://www.bromic.com/design-your-space/).
+For a covered patio like the one above, Eclipse heaters hung on poles bring warmth and dimmable light from a single fixture, while recessed Platinum Electric heaters sit flush in the soffit. Each is run from Affinity Smart-Heat controls, with the Eclipse controller for Eclipse and an On/Off or Dimmer controller for Platinum. App scheduling needs compatible Affinity controls, sold separately. Explore the [restaurant heating page](https://www.bromic.com/restaurants/) or ask for a free layout through [Design Your Space](https://www.bromic.com/design-your-space/).
 
 ## Frequently asked
 

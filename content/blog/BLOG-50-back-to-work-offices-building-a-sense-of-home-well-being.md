@@ -108,7 +108,7 @@ sources:
     title: "Outdoor Lookbook 2026"
     year: 2026
     url: sources/Bromic_Lookbook_2026.pdf
-    supports: "Tungsten Smart-Heat Electric Select (Black, White, Graphite; low-clearance recess, ceiling, wall, single-post) and Coastal (316 marine-grade stainless steel, Black and White, marine-grade low-clearance recessing, ceiling, wall, single-post), approx. 64–144 ft² by model; Eclipse Smart-Heat Electric approx. 121 ft², 33/66/100% output steps, dimmable rim lighting; Affinity Smart-Heat controllers (On/Off, Dimmer, Eclipse), manual wall switch, Bromic Smart-Heat app zones, schedules and timers; integrations vary by system; Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately. Series II (Select and Coastal) launched October 2026 with a 3-year heater and 7-year element warranty (owner, 22 Nov 2026, data/product-facts.json)"
+    supports: "Tungsten Smart-Heat Electric Select (Black, White, Graphite; low-clearance recess, ceiling, wall, single-post) and Coastal (316 marine-grade stainless steel, Black and White, marine-grade low-clearance recessing, ceiling, wall, single-post), approx. 64–144 ft² by model; Eclipse Smart-Heat Electric approx. 121 ft², 33/66/100% output steps, dimmable rim lighting; Affinity Smart-Heat controllers (On/Off, Dimmer, Eclipse), Bromic Smart-Heat app zones, schedules and timers; integrations vary by system; Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately. Series II (Select and Coastal) launched October 2026 with a 3-year heater and 7-year element warranty (owner, 22 Nov 2026, data/product-facts.json)"
     verified: true
   - id: s13
     publisher: Bromic Heating
@@ -122,7 +122,7 @@ sources:
     title: "Tungsten Smart-Heat Electric and Eclipse Smart-Heat Electric product pages (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "Tungsten Smart-Heat Electric (current range) minimum mounting 72 in on a wall and 96 in on a ceiling; 277 V on 4000 and 6000 W models; Eclipse minimum mounting 96 in, controlled by the Affinity Smart-Heat Eclipse Controller or Eclipse Dimmer Controller with a manual wall switch"
+    supports: "Tungsten Smart-Heat Electric (current range) minimum mounting 72 in on a wall and 96 in on a ceiling; 277 V on 4000 and 6000 W models; Eclipse minimum mounting 96 in, controlled by the Affinity Smart-Heat Eclipse Controller or Eclipse Dimmer Controller and the Bromic Smart-Heat app"
     verified: false
   - id: s15
     publisher: Bromic Heating
@@ -164,7 +164,7 @@ With radiant heat overhead, a summer lunch spot serves an early coffee in March,
 | Café terrace | Breakfast, lunch, the hour after work | Heat over tables, scheduled to service hours |
 | Covered loggia | Meetings and focus work through the cooler months | Recessed heaters in the soffit, dimmed to suit the day |
 
-Every one of these heaters runs with its controls: an Affinity Smart-Heat On/Off or Dimmer Controller (or the Eclipse Controller for Eclipse), a manual wall switch for each zone and the Bromic Smart-Heat app for schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s12].
+Every one of these heaters runs with its controls: an Affinity Smart-Heat On/Off or Dimmer Controller (or the Eclipse Controller for Eclipse) and the Bromic Smart-Heat app for schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s12].
 
 ![Eclipse heater above a rooftop table with city lights beyond](img:l-013-107)
 
@@ -187,7 +187,7 @@ Heat serves an office best when it is on the first set of drawings, as a system 
 
 ![Long covered terrace facing the sea with ceiling-mounted heaters](img:l-004-012)
 
-<div class="diagram">Diagram: plan of an office roof terrace split into four seating zones, each with its heaters on its own Affinity channel, a wall switch per zone, and a line to the building management system setting weekday hours</div>
+<div class="diagram">Diagram: plan of an office roof terrace split into four seating zones, each with its heaters on its own Affinity channel and a line to the building management system setting weekday hours</div>
 
 For coverage drawings and a heater layout from your plans, start with [Design Your Space](https://www.bromic.com/design-your-space/). Specification files are on the [architects and designers](https://www.bromic.com/architects-designers/) page.
 
@@ -200,6 +200,6 @@ Occupiers rank outdoor terraces first among the experience features that shape r
 Yes. Electric radiant heaters need only circuits and controls, so they suit buildings with no gas supply, as Albany's zero-emissions rooftop shows[^s11].
 
 ### How are office terrace heaters controlled?
-By zone and by schedule, through Affinity Smart-Heat controllers, a wall switch for each zone and the Bromic Smart-Heat app, or through the building management system with the expansion board[^s13]. Wi-Fi and app features require compatible Affinity controls, sold separately.
+By zone and by schedule, through Affinity Smart-Heat controllers and the Bromic Smart-Heat app, or through the building management system with the expansion board[^s13]. Wi-Fi and app features require compatible Affinity controls, sold separately.
 
 Plan the heat with your project team in the Planning Guide, pro edition.

@@ -127,8 +127,8 @@ Begin with the people who will use the space. A dining table calls for even warm
 
 | Series | Status | Output | Finishes | Approx. coverage per heater | Mounting | Best for | Controls (required) |
 |---|---|---|---|---|---|---|---|
-| Platinum Smart-Heat Electric | Current | 2300 W, 3400 W, 4500 W | Black, White; Classic and Marine variants | 65–143 ft² (by model and size) | Recessed, ceiling, wall | Covered terraces, soffits, outdoor kitchens, coastal (Marine) | Affinity On/Off or Dimmer controller + manual wall switch; app via compatible Affinity controls |
-| Eclipse Smart-Heat Electric | Current | Heat output 33 / 66 / 100% [[VERIFY: rated wattage and voltage — Product team]] | Black, dimmable rim lighting | 121 ft² | Single pole 8", 24" or 48"; double pole; curved pole | Dining tables and lounges where heat and light are one fixture | Affinity Eclipse controller + manual wall switch; app via compatible Affinity controls |
+| Platinum Smart-Heat Electric | Current | 2300 W, 3400 W, 4500 W | Black, White; Classic and Marine variants | 65–143 ft² (by model and size) | Recessed, ceiling, wall | Covered terraces, soffits, outdoor kitchens, coastal (Marine) | Affinity On/Off or Dimmer controller; app via compatible Affinity controls |
+| Eclipse Smart-Heat Electric | Current | Heat output 33 / 66 / 100% [[VERIFY: rated wattage and voltage — Product team]] | Black, dimmable rim lighting | 121 ft² | Single pole 8", 24" or 48"; double pole; curved pole | Dining tables and lounges where heat and light are one fixture | Affinity Eclipse controller; app via compatible Affinity controls |
 | Eclipse Smart-Heat Freestanding Electric | Current | 33 / 66 / 100% | Black, dimmable rim lighting | 121 ft² | Freestanding: integrated wheels, weighted base, curved arm | Flexible lounge and terrace layouts; FF&E rather than built-in | Affinity Eclipse controller [[VERIFY: freestanding control method — Product team]] |
 | Tungsten Smart-Heat Electric, Coastal collection | Current (launched October 2026) | [[VERIFY: wattages — Product team]] | Black, White; 316 marine-grade stainless; Signature Diamond Pattern grille | 64–144 ft² (by model and size) | Recessed (marine-grade low-clearance), ceiling, wall, single-post | Waterfront and marine environments | Affinity controls as for Platinum [[VERIFY: controller compatibility — Product team]] |
 | Tungsten Smart-Heat Electric, Select collection | Current (launched October 2026) | [[VERIFY: wattages — Product team]] | Black, White, Graphite; expanded fascia options | 64–144 ft² (by model and size) | Recessed (low-clearance), ceiling, wall, single-post | Design-led residential and hospitality | Affinity controls as for Platinum [[VERIFY: controller compatibility — Product team]] |
@@ -151,7 +151,7 @@ Edit it once, and the warmth you designed arrives on site exactly as drawn, with
 
 A. Section includes:
 1. Electric infrared radiant heaters for outdoor and semi-outdoor spaces: recessed, ceiling-mounted, wall-mounted and pole-suspended.
-2. Heater controls: controllers, wall switches and app-based scheduling. Controls are part of the heating system and are required.
+2. Heater controls: controllers and app-based scheduling. Controls are part of the heating system and are required.
 3. Mounting accessories: recess kits and suspension poles.
 
 B. Related requirements:
@@ -304,7 +304,7 @@ E. Record measured voltage and current per circuit in the commissioning report.
 
 **3.6 DEMONSTRATION**
 
-A. Train the Owner's staff on site [one hour] [two hours]: operation, zones, schedules, wall switch, app, cleaning and safe distances.
+A. Train the Owner's staff on site [one hour] [two hours]: operation, zones, schedules, app, cleaning and safe distances.
 B. Hand over O&M manuals, warranty documents and the commissioning report.
 
 **END OF SECTION 23 83 33**
@@ -325,7 +325,7 @@ A few clear details on the drawings are what let a recessed heater sit perfectly
 
 **D2 Wall-mount elevation.** Bracket, mounting height above finished floor, tilt, clearance to ceiling and openings, conduit entry, wall switch location.
 
-[[DIAGRAM: elevation of a wall-mounted heater with mounting height tag (min. per manual), tilt angle, ceiling clearance tag, conduit entry, wall switch and controller location]]
+[[DIAGRAM: elevation of a wall-mounted heater with mounting height tag (min. per manual), tilt angle, ceiling clearance tag, conduit entry and controller location]]
 
 **D3 Pole suspension.** Suspension pole or Eclipse single/double/curved pole, effective heater height, structural fixing.
 
@@ -357,7 +357,7 @@ With the heater in your model, every view, from the reflected ceiling plan to th
 - [ ] Enclosure confirmed (open, semi-enclosed or enclosed); for an enclosed space, the model's indoor listing checked. [[VERIFY: indoor listing for each electric model – Product team]]
 - [ ] Heater series chosen by use: seated, standing, lounge; coastal exposure noted.
 - [ ] Coverage plan (D4) drawn over the furniture layout and checked by Bromic's design team.
-- [ ] Controls scheduled for every zone: controller type, wall switch, app, any integration.
+- [ ] Controls scheduled for every zone: controller type, app, any integration.
 - [ ] Mounting heights and clearances taken from the current installation manual for each model.
 - [ ] Recess cavities and blocking shown on the architectural sections (D1).
 - [ ] Circuits, voltage and disconnects coordinated with the electrical engineer.

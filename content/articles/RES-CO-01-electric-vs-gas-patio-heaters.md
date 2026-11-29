@@ -94,7 +94,7 @@ Warm-up and wind: Bromic Planning Guide v1.2[^s1]. Coverage, temperature rise, d
 | Venting and enclosure | No combustion, so no exhaust | Burns fuel: needs open air; enclosing a gas-heated space raises carbon monoxide risk[^s4] |
 | Clearances | Wall mounts at least 72", ceiling at least 96", varying with output (Bromic guidance; manual governs)[^s1] | Clearance to combustibles per the installation manual [[VERIFY: Tungsten Freestanding Gas clearances — Product team]] |
 | Ambience | Discreet; Eclipse adds dimmable rim lighting[^s2] | A visible glow and a freestanding presence |
-| Controls | Affinity On/Off, Dimmer or Eclipse controller, or wall switch; app and voice need compatible Affinity controls, sold separately[^s2] | [[VERIFY: control options for Tungsten Freestanding Gas — Product team]] |
+| Controls | Affinity On/Off, Dimmer or Eclipse controller; app and voice need compatible Affinity controls, sold separately[^s2] | [[VERIFY: control options for Tungsten Freestanding Gas — Product team]] |
 | Running cost | Watts × electricity rate | BTU × gas or propane rate – see [what it costs to run](item:RES-IN-01) |
 
 ## Where Electric Comes Into Its Own
@@ -126,7 +126,7 @@ This quick estimate is for the area you want warm, which is usually the seating 
 | 20' × 16' patio (320 ft², about the new-home average[^s3]; 16 seats) | 3–6 (320 ÷ 121.6 = 2.6; 320 ÷ 55.3 = 5.8) | 4 (16 seats ÷ 4) |
 | 30' × 20' terrace (600 ft², 30 seats) | 5–11 (600 ÷ 121.6 = 4.9; 600 ÷ 55.3 = 10.9) | 8 (30 seats ÷ 4) |
 
-Each built-in heater runs from an Affinity Smart-Heat® On/Off or Dimmer controller and a wall switch. [[VERIFY: control options for Tungsten Freestanding Gas — Product team]] In every row the four-seat limit sets the gas count ahead of coverage (600 ÷ (215 × 0.85) = 3.3 would round up to only 4). The electric range is wide because it spans wattages, and coverage also changes with mounting height and installation.[^s2] An open site or cold evenings lower the factor and raise the count, while a solid roof raises the factor, because a cover holds a "heat cloud".[^s1] Treat this as your starting point. The [sizing calculator](asset:A03) narrows it in a minute, and [placement](item:RES-PP-01) makes sure the warmth lands where people sit.
+Each built-in heater runs from an Affinity Smart-Heat® On/Off or Dimmer controller and the Bromic Smart-Heat app. [[VERIFY: control options for Tungsten Freestanding Gas — Product team]] In every row the four-seat limit sets the gas count ahead of coverage (600 ÷ (215 × 0.85) = 3.3 would round up to only 4). The electric range is wide because it spans wattages, and coverage also changes with mounting height and installation.[^s2] An open site or cold evenings lower the factor and raise the count, while a solid roof raises the factor, because a cover holds a "heat cloud".[^s1] Treat this as your starting point. The [sizing calculator](asset:A03) narrows it in a minute, and [placement](item:RES-PP-01) makes sure the warmth lands where people sit.
 
 ## What To Take Away
 
@@ -134,7 +134,7 @@ Each built-in heater runs from an Affinity Smart-Heat® On/Off or Dimmer control
 - Choose electric for covered, built-in or partly enclosed spaces, and gas for open, larger or movable layouts.
 - Size for the seating: built-in heaters by area, adjusted for cover and climate, and freestanding heaters at no more than four seats each.
 - Electric work is for a licensed electrician and gas work for a licensed gas fitter. Confirm requirements with your local building authority.[^s1]
-- Every heater is paired with its controls, an Affinity On/Off, Dimmer or Eclipse controller, or wall switch, and app and voice features need compatible Affinity controls, sold separately.
+- Every heater is paired with its controls, an Affinity On/Off, Dimmer or Eclipse controller, and app and voice features need compatible Affinity controls, sold separately.
 
 ## FAQ
 

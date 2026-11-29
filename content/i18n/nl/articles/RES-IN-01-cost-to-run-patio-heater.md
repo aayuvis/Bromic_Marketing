@@ -149,7 +149,7 @@ Op de eerste dag zijn de gebruikskosten de kleinste post in het budget. Het advi
 | Post | Wat het bepaalt | Indicatie |
 |---|---|---|
 | Verwarmers | Model, vermogen, afwerking, aantal | [[VERIFY: adviesprijs 2026 per model voor Nederland — digitale marketing]] |
-| Bediening (verplicht) | Affinity On/Off-, Dimmer- of Eclipse-regelaar, of wandschakelaar; app en spraakbediening vragen compatibele Affinity-bediening, die apart wordt verkocht[^s6] | [[VERIFY: adviesprijs bediening — digitale marketing]] |
+| Bediening (verplicht) | Affinity On/Off-, Dimmer- of Eclipse-regelaar; app en spraakbediening vragen compatibele Affinity-bediening, die apart wordt verkocht[^s6] | [[VERIFY: adviesprijs bediening — digitale marketing]] |
 | Montageaccessoires | Inbouwkits, pendels (elektrisch); warmtedeflectors, plafondpendels (gas)[^s7] | [[VERIFY: adviesprijs accessoires — digitale marketing]] |
 | Elektrisch werk | Nieuwe groepen, afstand tot de meterkast, capaciteit van de meterkast, open of afgewerkte plafonds | Offerte van een vakbekwaam elektrotechnisch installateur |
 | Gaswerk | Leidingtracé, fittingen, of propaanvoorziening | Offerte van een vakbekwaam gasinstallateur |

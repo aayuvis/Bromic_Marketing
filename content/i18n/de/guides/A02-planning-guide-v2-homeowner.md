@@ -393,7 +393,7 @@ Ermitteln Sie Ihre Anzahl in einer Minute mit dem kostenlosen [Rechner „Wie vi
 |---|---|---|
 | Geeignet für | Überdachte Terrassen, Pergolen, Loggien | Größere, offenere Bereiche |
 | Montage | Decken, Wände, Stangen | Fest eingebaut an Wand oder Decke, oder freistehend |
-| Steuerung | Ein/Aus oder Dimmen, Zonen, Zeitpläne, App | Ein/Aus, Wandschalter, Zeitpläne |
+| Steuerung | Ein/Aus oder Dimmen, Zonen, Zeitpläne, App | Ein/Aus, Zeitpläne |
 | Installation | Fest angeschlossen von einem Elektrofachbetrieb | Ein Gasinstallateur, dazu laut US-Angaben eine 110-V-Versorgung für fest eingebautes Gas[^s10][^s11] |
 | Heizfläche je Heizstrahler | Ca. 6–15 m² | Ca. 15–20 m² |
 
@@ -418,7 +418,7 @@ Die Dollarbeträge gelten für die USA, zu durchschnittlichen Haushaltspreisen: 
 
 ### Mühelose Wärme auf Knopfdruck
 
-Zu jedem Heizstrahler gehört seine Steuerung. Lassen Sie die Wärme an einem milden Abend sanfter laufen, oder lassen Sie sie bereitstehen, wenn Sie nach draußen gehen. Ein vollständiges System reicht vom Heizstrahler über ein Affinity Steuergerät und einen Wandschalter bis zur Bromic Smart-Heat App.
+Zu jedem Heizstrahler gehört seine Steuerung. Lassen Sie die Wärme an einem milden Abend sanfter laufen, oder lassen Sie sie bereitstehen, wenn Sie nach draußen gehen. Ein vollständiges System reicht vom Heizstrahler über ein Affinity Steuergerät bis zur Bromic Smart-Heat App.
 
 | Teil | Was es tut |
 |---|---|
@@ -445,8 +445,8 @@ Sitzplätze, Überdachung, Montage, Heizstrahler und Steuerung für acht Bereich
 
 | Grundriss | Sitzplätze | Überdachung | Montage | Heizstrahler | Steuerung |
 |---|---|---|---|---|---|
-| Überdachte Terrasse: Essen und Lounge | 14 | Überdacht (festes Dach) | In die Decke eingelassen | 3 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 5 Kanäle (ein Kanal je Heizstrahler), ein Wandschalter und die App |
-| Pergola über dem Esstisch | 8 | Teilweise überdacht (Pergola) | Pendel an den Balken | 2 × Eclipse Smart-Heat Electric | Affinity Smart-Heat Eclipse-Steuergerät (ein Kanal je Gerät), ein Wandschalter und die App |
+| Überdachte Terrasse: Essen und Lounge | 14 | Überdacht (festes Dach) | In die Decke eingelassen | 3 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 5 Kanäle (ein Kanal je Heizstrahler) und die App |
+| Pergola über dem Esstisch | 8 | Teilweise überdacht (Pergola) | Pendel an den Balken | 2 × Eclipse Smart-Heat Electric | Affinity Smart-Heat Eclipse-Steuergerät (ein Kanal je Gerät) und die App |
 
 **Überdachte Terrasse.** Zwei Heizstrahler entlang des Tisches wärmen beide Seiten; ein dritter hängt über der Lounge. Die Zonen treffen sich und überlappen, ohne kalte Lücken.
 **Pergola.** Zwei Pendel entlang des Tisches, damit jeder Stuhl in einer warmen Zone sitzt, vorne wie hinten.
@@ -457,8 +457,8 @@ Sitzplätze, Überdachung, Montage, Heizstrahler und Steuerung für acht Bereich
 
 | Grundriss | Sitzplätze | Überdachung | Montage | Heizstrahler | Steuerung |
 |---|---|---|---|---|---|
-| Überdachte Veranda mit Kamin | 10 | Überdacht, zwei Seiten offen | In die Decke eingelassen | 2 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 2 Kanäle, ein Wandschalter und die App |
-| Balkon oder Dachterrasse | 4 | Teilweise überdacht (Dachüberstand) | An der Wand | 1 × Tungsten Smart-Heat Electric 3000 W | Affinity Smart-Heat Dimmer, 1 Kanal, ein Wandschalter und die App |
+| Überdachte Veranda mit Kamin | 10 | Überdacht, zwei Seiten offen | In die Decke eingelassen | 2 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 2 Kanäle und die App |
+| Balkon oder Dachterrasse | 4 | Teilweise überdacht (Dachüberstand) | An der Wand | 1 × Tungsten Smart-Heat Electric 3000 W | Affinity Smart-Heat Dimmer, 1 Kanal und die App |
 
 **Veranda.** Der Kamin ist der Mittelpunkt; die Heizstrahler halten die ganze Veranda warm, vom Sofa bis zum Tisch.
 **Balkon.** An der Wand in ca. 1,83 m Höhe oder höher[^s4], schräg nach unten auf den Tisch gerichtet, damit der Boden frei bleibt.
@@ -472,7 +472,7 @@ Sitzplätze, Überdachung, Montage, Heizstrahler und Steuerung für acht Bereich
 | Grundriss | Sitzplätze | Überdachung | Montage | Heizstrahler | Steuerung |
 |---|---|---|---|---|---|
 | Offener Innenhof um einen Feuertisch | 8 | Offen zum Himmel | Freistehend, nichts darüber | 2 × Eclipse Smart-Heat Freestanding | Jedes Gerät mit eigenem Eclipse Dimmer-Steuergerät und Fernbedienung[^s8] |
-| Poolcabana | 6 | Überdacht (Dach der Cabana) | In die Decke eingelassen | 1 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 1 Kanal, ein Wandschalter und die App |
+| Poolcabana | 6 | Überdacht (Dach der Cabana) | In die Decke eingelassen | 1 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 1 Kanal und die App |
 
 **Innenhof.** Freistehende Heizstrahler wärmen bis zu vier Sitzplätze je Gerät, weil Gäste einen Teil der Wärme abschirmen. Der Feuertisch ist der Mittelpunkt, die Heizstrahler übernehmen das Wärmen.
 **Cabana.** Ein Heizstrahler über den Sitzplätzen der Cabana, für Wärme nach dem Schwimmen.
@@ -483,8 +483,8 @@ Sitzplätze, Überdachung, Montage, Heizstrahler und Steuerung für acht Bereich
 
 | Grundriss | Sitzplätze | Überdachung | Montage | Heizstrahler | Steuerung |
 |---|---|---|---|---|---|
-| Überdachte Außenküche | 8 | Überdacht (festes Dach) | An der Decke | 2 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 2 Kanäle, ein Wandschalter und die App |
-| Offene Terrasse, langer Tisch, mit Gas | 12 | Offen zum Himmel | An der Hauswand | 2 × Platinum Smart-Heat Gas ca. 11,7 kW | Affinity Smart-Heat On/Off-Steuergerät (Gas schaltet ein und aus), ein Wandschalter und die App |
+| Überdachte Außenküche | 8 | Überdacht (festes Dach) | An der Decke | 2 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 2 Kanäle und die App |
+| Offene Terrasse, langer Tisch, mit Gas | 12 | Offen zum Himmel | An der Hauswand | 2 × Platinum Smart-Heat Gas ca. 11,7 kW | Affinity Smart-Heat On/Off-Steuergerät (Gas schaltet ein und aus) und die App |
 
 **Küche.** Wärmen Sie die Gäste und lassen Sie den Grill in Ruhe: ein Heizstrahler über den Barhockern, einer über der Lounge.
 **Terrasse.** Fest eingebautes Gas an der Hauswand für eine große, offene Terrasse, in ca. 2,44 m Höhe oder höher[^s10]; ein Gasinstallateur verlegt die Leitung.
@@ -502,7 +502,7 @@ Planen Sie den Strom, solange die Decke offen ist. Dann wird die Leitung nur ein
 | 1. Rohbau | Die Position jedes Heizstrahlers markieren und Verstärkungen setzen |
 | 2. Rohinstallation | Stromkreise, Anschlussdosen, Einbausätze und der Platz des Steuergeräts |
 | 3. Decke geschlossen | Die Leitung liegt unsichtbar, genau dort, wo die Heizstrahler hängen |
-| 4. Heizstrahler montiert | Heizstrahler, Steuergerät, Wandschalter und App eingerichtet |
+| 4. Heizstrahler montiert | Heizstrahler, Steuergerät und App eingerichtet |
 
 - **Strom.** Fest angeschlossen von einem Elektrofachbetrieb, der jeden Stromkreis nach der Stromaufnahme des Heizstrahlers bemisst; die Werte stehen in der [Ausgabe für Planer](item:A02-pro) und in den Datenblättern.
 - **Gas.** Fest eingebautes Gas braucht eine Gasleitung von einem Gasinstallateur und laut US-Angaben eine Versorgung mit 110 V, 2 A[^s10][^s11]. Der Tungsten Freestanding Gas läuft mit einer Flüssiggasflasche (US: 20 lb, ca. 9 kg) oder an einer Erdgas-Schnellkupplung von ca. 3 m[^s12].

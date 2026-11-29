@@ -178,7 +178,7 @@ async function main() {
   // 6a · design style (owner, 28 Nov 2026: "what's your design style... if it's modern, the default is Platinum and or Eclipse")
   {
     const s = L.content('How To Choose', 'Choice 4', 'What Is The Style Of Your Outdoor Room?',
-      'Ask it early: "How would you describe the style of your outdoor space?" The answer picks the series faster than any spec. Modern, contemporary or minimal: show Platinum and Eclipse first, by default. Platinum is the quiet glass-ceramic panel, 2.1 in deep, black or white, surface-mounted or flush in the ceiling with very little visible glow; Eclipse turns the heater into a piece of lighting, with radiant heat and a dimmable 3000K LED ring over the table. Many modern rooms take both: Platinum over the lounge, Eclipse over the dining table. Transitional, modern farmhouse or California casual: Tungsten Select, slim on a single post in black, white or graphite to match the window frames and the pergola; Classic where the budget is tighter, with the same warmth; or Platinum in white on a white ceiling, which disappears. Timber, craftsman or traditional, with exposed beams or tongue-and-groove: Tungsten in black or graphite on the beam, or recessed so the ceiling stays the feature; or Platinum recessed flush in the boards with its kit where the look must disappear. By the water, whatever the style: Platinum Electric Marine, in 316 stainless, or Tungsten Coastal. Industrial, rustic or a busy venue: Tungsten in graphite or black on the beam, Tungsten Gas where the line runs, or Platinum on drop poles under a high ceiling. Platinum suits every one of these styles, not only modern. Whatever the style, every heater leaves with its controls: Affinity On/Off or Dimmer for Tungsten and Platinum, the Eclipse controller for Eclipse, and a wall switch.');
+      'Ask it early: "How would you describe the style of your outdoor space?" The answer picks the series faster than any spec. Modern, contemporary or minimal: show Platinum and Eclipse first, by default. Platinum is the quiet glass-ceramic panel, 2.1 in deep, black or white, surface-mounted or flush in the ceiling with very little visible glow; Eclipse turns the heater into a piece of lighting, with radiant heat and a dimmable 3000K LED ring over the table. Many modern rooms take both: Platinum over the lounge, Eclipse over the dining table. Transitional, modern farmhouse or California casual: Tungsten Select, slim on a single post in black, white or graphite to match the window frames and the pergola; Classic where the budget is tighter, with the same warmth; or Platinum in white on a white ceiling, which disappears. Timber, craftsman or traditional, with exposed beams or tongue-and-groove: Tungsten in black or graphite on the beam, or recessed so the ceiling stays the feature; or Platinum recessed flush in the boards with its kit where the look must disappear. By the water, whatever the style: Platinum Electric Marine, in 316 stainless, or Tungsten Coastal. Industrial, rustic or a busy venue: Tungsten in graphite or black on the beam, Tungsten Gas where the line runs, or Platinum on drop poles under a high ceiling. Platinum suits every one of these styles, not only modern. Whatever the style, every heater leaves with its controls: Affinity On/Off or Dimmer for Tungsten and Platinum, the Eclipse controller for Eclipse and the Bromic Smart-Heat app.');
     const cols = [
       ['l-010-071', 'Modern · Default', 'Platinum And Eclipse', 'Flush glass panel, or heat and light as one fixture.', 1],
       ['w-bromic-patio-heater-platinum-electric', 'Transitional · Farmhouse', 'Tungsten Select · Platinum In White', 'Select slim on one post, or white Platinum on a white ceiling.', 0],
@@ -196,13 +196,13 @@ async function main() {
       T(s, d, { x, y: 5.72, w: cw, h: 0.75, fontSize: 13 });
     });
     rule(s, M, 6.5, W - 2 * M, 'C9C9C6', 0.5);
-    T(s, 'Every heater leaves with its controls: Affinity On/Off or Dimmer, the Eclipse controller for Eclipse, and a wall switch.', { x: M, y: 6.56, w: 12.1, h: 0.3, fontSize: 12, color: HEX.INK });
+    T(s, 'Every heater leaves with its controls: Affinity On/Off or Dimmer, the Eclipse controller for Eclipse and the Bromic Smart-Heat app.', { x: M, y: 6.56, w: 12.1, h: 0.3, fontSize: 12, color: HEX.INK });
   }
 
   // 7 · check 1
   L.quiz({ section: 'How To Choose', n: 1, q: 'A Covered Patio, No Gas Line, And The Heater Should Disappear. Which One?',
     options: ['Tungsten Gas on a drop pole', 'Platinum Electric, recessed flush', 'Tungsten Freestanding Gas', 'Eclipse Freestanding'],
-    answer: 1, why: 'Electric needs no gas line, and Platinum Electric recesses flush in a ceiling cavity as shallow as 7.1 in with the low-clearance kit: 2.1 in deep glass-ceramic with very little visible glow. It goes on an Affinity Dimmer with a wall switch. Tungsten Select recessed in a 7.5 in cavity is a fair second answer.' });
+    answer: 1, why: 'Electric needs no gas line, and Platinum Electric recesses flush in a ceiling cavity as shallow as 7.1 in with the low-clearance kit: 2.1 in deep glass-ceramic with very little visible glow. It goes on an Affinity Dimmer and the Bromic Smart-Heat app. Tungsten Select recessed in a 7.5 in cavity is a fair second answer.' });
 
   // 8 · divider
   L.divider({ n: '02', title: 'The Series', line: 'Each heater, four facts to remember, and its controls.', img: 'rv-pr-d-recess-black-timber-logo-f1-4',
@@ -211,7 +211,7 @@ async function main() {
   // 9 · Tungsten Series II: the hero render with callouts, as on the white paper's "Made For The Pergola"
   {
     const s = L.content('The Series', 'Electric · Launched October 2026', 'Tungsten Series II',
-      'Tungsten Series II is the slim, directional heater for patios and pergolas. Select and Coastal launched in October 2026; Classic follows in January 2027. Key facts: up to 6 kW, a single post with the cable inside, IPX5, and a low-clearance recess kit for a 7.5 in cavity with the box supplied. The angled bracket sets 15, 30 or 45 degrees, on every model from 2 to 6 kW. Controls: Affinity On/Off or Dimmer, each channel up to 6 kW at 208 to 277 V, so one 6 kW Tungsten a channel, plus a wall switch.');
+      'Tungsten Series II is the slim, directional heater for patios and pergolas. Select and Coastal launched in October 2026; Classic follows in January 2027. Key facts: up to 6 kW, a single post with the cable inside, IPX5, and a low-clearance recess kit for a 7.5 in cavity with the box supplied. The angled bracket sets 15, 30 or 45 degrees, on every model from 2 to 6 kW. Controls: Affinity On/Off or Dimmer, each channel up to 6 kW at 208 to 277 V, so one 6 kW Tungsten a channel and the Bromic Smart-Heat app.');
     pic(s, 'rv-pr-select-black-hero', M, 1.85, 7.35, 4.9, 'cover', 'hero-render');
     const CO = [
       ['Up To 6 kW', '2, 3, 4 and 6 kW; dual elements on 4 and 6 kW. Up to 160 ft² a heater.', M + 0.2, 2.02],
@@ -226,7 +226,7 @@ async function main() {
     });
     pic(s, 'rv-pr-select-family-three-finishes', 8.3, 1.85, 4.43, 2.95, 'cover', 'finishes');
     T(s, 'Select in black, white and graphite.', { x: 8.3, y: 4.86, w: 4.43, h: 0.25, fontSize: 10, color: HEX.STEEL });
-    controls(s, 8.3, 5.3, 4.43, 1.45, 'Affinity On/Off or Dimmer, 1, 2 or 5 channels, up to 6 kW a channel; a wall switch.', 'controller-dimmer');
+    controls(s, 8.3, 5.3, 4.43, 1.45, 'Affinity On/Off or Dimmer, 1, 2 or 5 channels, up to 6 kW a channel.', 'controller-dimmer');
   }
 
   // 10 · Classic / Select / Coastal: products on white over a dark-header spec table
@@ -251,7 +251,7 @@ async function main() {
       'Just 2.1 in deep. Flush in a cavity as shallow as 7.1 in with the low-clearance kit.',
       '2300, 3400 and 4500 W: up to 65, 108 and 143 ft². 208 V or 240 V.',
       'Marine: AISI 316 stainless, 5-year warranty on land. Platinum: 3-year warranty.'],
-    controls: 'Affinity Dimmer for 1% steps, zones and schedules in the app; a wall switch.',
+    controls: 'Affinity Dimmer for 1% steps, zones and schedules in the app.',
     notes: 'Platinum is the best tier and the design-led choice: a glass-ceramic face in stainless, 2.1 inches deep, that reads as part of the architecture. It recesses flush in a 7.1 inch cavity with the low-clearance kit, recess box supplied, and comes with an 8 inch pole and wall bracket. Mount 2300 and 3400 W at 8 to 9 ft, 4500 W at 8 to 10 ft. Do not quote a visible-light figure; none is published yet. Marine use on vessels is to confirm with the Product team, so sell Marine for homes and venues by the water.' });
 
   // 12 · Platinum Gas
@@ -260,7 +260,7 @@ async function main() {
       'Natural gas or propane, the same rated input on both.',
       'A ceramic-glass screen in a black or stainless body, designed to be seen.',
       'Wall bracket included, or two back to back on a ceiling pole. Tilts 0°, 10° or 20°. At least 8 ft up.'],
-    controls: 'Affinity On/Off to switch heaters by zone, or a manual wall switch.',
+    controls: 'Affinity On/Off to switch heaters by zone and the Bromic Smart-Heat app.',
     notes: 'Platinum Gas is the gas heater for restaurant, hotel and rooftop terraces where the heater is part of the look. Two sizes, natural gas or propane at the same input. Mount at least 8 ft above the floor; it is never recessed. Warranty is two years, excluding hoses and igniters. How many gas heaters one Affinity channel switches is to confirm with the Product team, so do not quote a number.' });
 
   // 13 · Tungsten Gas
@@ -269,7 +269,7 @@ async function main() {
       'Every model in natural gas or propane.',
       'Wall, beam or drop pole: pivot arm ±25°, poles in six lengths.',
       'A heat deflector brings top clearance from 3 ft to 14 in. 8 ft minimum height.'],
-    controls: 'Affinity On/Off by zone, or a manual wall switch.',
+    controls: 'Affinity On/Off by zone and the Bromic Smart-Heat app.',
     notes: 'Tungsten Gas is the compact, matte black honeycomb heater for covered bars, restaurants and alfresco areas. Coverage up to 160 or 215 square feet. Do not quote a BTU output for the mounted models: the published figures conflict and are to confirm with the Product team. Gas capacity on an Affinity channel is also to confirm.' });
 
   // 14 · Tungsten Freestanding Gas
@@ -387,7 +387,7 @@ async function main() {
   {
     const s = L.exercise({ section: 'Nine Spaces, The Right Heat', n: 1, minutes: 5, title: 'Match The Heater To The Photo',
       task: 'Name the Bromic heater in each photo, and the control you would sell with it.',
-      notes: 'Give five minutes, individually, then go round the room. Answers: 1, Eclipse pendant, on the Affinity Eclipse Controller or the Eclipse Dimmer Controller with remote. 2, Eclipse Freestanding, with the Eclipse Dimmer Controller and remote. 3, Platinum Gas, wall-mounted over a covered courtyard, switched by Affinity On/Off or a wall switch. 4, Platinum Electric recessed flush in the roof, on an Affinity Dimmer. 5, Tungsten Freestanding Gas, at its own knob. 6, Tungsten Coastal in white on a wall by the sea, on an Affinity Dimmer with a wall switch. Debrief: which pairs were confused? Usually Platinum Electric and Platinum Gas: the electric one is a flat glass panel with very little glow; the gas one has a ceramic-glass screen over a glowing burner.' });
+      notes: 'Give five minutes, individually, then go round the room. Answers: 1, Eclipse pendant, on the Affinity Eclipse Controller or the Eclipse Dimmer Controller with remote. 2, Eclipse Freestanding, with the Eclipse Dimmer Controller and remote. 3, Platinum Gas, wall-mounted over a covered courtyard, switched by Affinity On/Off and the Bromic Smart-Heat app. 4, Platinum Electric recessed flush in the roof, on an Affinity Dimmer. 5, Tungsten Freestanding Gas, at its own knob. 6, Tungsten Coastal in white on a wall by the sea, on an Affinity Dimmer and the Bromic Smart-Heat app. Debrief: which pairs were confused? Usually Platinum Electric and Platinum Gas: the electric one is a flat glass panel with very little glow; the gas one has a ceramic-glass screen over a glowing burner.' });
     const P = ['l-013-102', 'l-016-131', 'w-1', 'w-mountain-view-retreat-platinum-electric-rece', 'l-018-154', 'l-005-020'];
     const cw = (W - 2 * M - 2 * 0.25) / 3, ch = 1.95;
     P.forEach((im, i) => {
@@ -402,7 +402,7 @@ async function main() {
   {
     const s = L.exercise({ section: 'Nine Spaces, The Right Heat', n: 2, minutes: 10, title: 'Which One For This Customer?',
       task: 'In pairs, choose the heater to show first and its controls. Be ready to say why in one line.',
-      notes: 'Ten minutes in pairs, then take one answer per scenario from the room. Model answers. 1, beach house: Tungsten Coastal in white, 4 or 6 kW, on an Affinity Dimmer with a wall switch; Platinum Electric Marine in white if they want it flush and quiet. 2, restaurant with a gas line: Platinum Gas where the heater is seen, or Tungsten Gas on drop poles, switched by zone on Affinity On/Off or a wall switch; check the open-wall rule under the roof. 3, lawn by the pool with no roof: Eclipse Freestanding for heat and light, with its Eclipse Dimmer Controller and remote, on a 220 to 240 V IP54 outdoor outlet; or the Tungsten Freestanding Gas tower where there is no outlet. 4, dining table under a pergola centre beam: an Eclipse pendant from the fan or centre beam on the Affinity Eclipse Controller; Tungsten Select on the perimeter beams if the table is long. Debrief: did every answer include its controls?' });
+      notes: 'Ten minutes in pairs, then take one answer per scenario from the room. Model answers. 1, beach house: Tungsten Coastal in white, 4 or 6 kW, on an Affinity Dimmer and the Bromic Smart-Heat app; Platinum Electric Marine in white if they want it flush and quiet. 2, restaurant with a gas line: Platinum Gas where the heater is seen, or Tungsten Gas on drop poles, switched by zone on Affinity On/Off and the Bromic Smart-Heat app; check the open-wall rule under the roof. 3, lawn by the pool with no roof: Eclipse Freestanding for heat and light, with its Eclipse Dimmer Controller and remote, on a 220 to 240 V IP54 outdoor outlet; or the Tungsten Freestanding Gas tower where there is no outlet. 4, dining table under a pergola centre beam: an Eclipse pendant from the fan or centre beam on the Affinity Eclipse Controller; Tungsten Select on the perimeter beams if the table is long. Debrief: did every answer include its controls?' });
     const SC = [
       ['coastal', 'The Beach House', 'A covered deck facing the ocean. White ceiling. They want slim heaters that last.'],
       ['restaurant', 'The Restaurant', 'A covered terrace with open sides and a gas line already in. Thirty seats.'],
@@ -425,12 +425,12 @@ async function main() {
   const ex3 = L.exercise({ section: 'Nine Spaces, The Right Heat', n: 3, minutes: 15, title: 'Build The Right Package',
     task: 'A 16 × 20 ft covered patio, white flush ceiling, 9 ft high, an 8 in cavity. They want it quiet and on their phone.',
     img: 'w-platinumelectricflushmountedw-lowclearancere',
-    notes: 'Fifteen minutes in pairs or threes. Work in order: heater, then mounting, then controller; the next slide shows the options. Model answer. 1, the heater: Platinum Electric 4500 W in white. 16 by 20 is 320 square feet; 320 divided by (143 times 0.85, 121.6) is 2.63, so three heaters. 2, the mounting: recessed flush with the low-clearance kit, which needs a 7.1 in cavity, so 8 inches works. Platinum 4500 W mounts at 8 to 10 ft, so 9 ft is right. 3, the controller: an Affinity 5-channel Dimmer with one heater a channel and the app, plus a wall switch; three dedicated circuits by a licensed electrician. An alternative: three Tungsten Select 6 kW in white (320 divided by 136 is 2.35, so three), recessed in the 7.5 in kit, on the same controller. Debrief: who forgot the wall switch or the circuits? App features need compatible Affinity controls, sold separately; it goes on the quote.' });
+    notes: 'Fifteen minutes in pairs or threes. Work in order: heater, then mounting, then controller; the next slide shows the options. Model answer. 1, the heater: Platinum Electric 4500 W in white. 16 by 20 is 320 square feet; 320 divided by (143 times 0.85, 121.6) is 2.63, so three heaters. 2, the mounting: recessed flush with the low-clearance kit, which needs a 7.1 in cavity, so 8 inches works. Platinum 4500 W mounts at 8 to 10 ft, so 9 ft is right. 3, the controller: an Affinity 5-channel Dimmer with one heater a channel and the app; three dedicated circuits by a licensed electrician. An alternative: three Tungsten Select 6 kW in white (320 divided by 136 is 2.35, so three), recessed in the 7.5 in kit, on the same controller. Debrief: who forgot the wall switch or the circuits? App features need compatible Affinity controls, sold separately; it goes on the quote.' });
   {
     // three choices, in order, on the wash action panel
     const STEPS = [['Pick The Heater', 'Series, output and finish. Size it: seating area ÷ (heat area × 0.85), rounded up.'],
       ['Pick The Mounting', 'Bracket, post, pole, adaptor or recess kit. Check the mounting height and the recess cavity.'],
-      ['Pick The Controller', 'Channels, the wall switch and the circuits.']];
+      ['Pick The Controller', 'Channels and the circuits.']];
     box(ex3, M, 3.35, 6.4, 3.4, HEX.WASH, 'steps-panel');
     STEPS.forEach(([h, d], i) => {
       const y = 3.55 + i * 1.07;
@@ -444,7 +444,7 @@ async function main() {
   // 26 · the three choices, with the real options under each
   {
     const s = L.content('Nine Spaces, The Right Heat', 'Exercise 03  ·  The Options', 'Pick The Heater, The Mounting, The Controller',
-      'Leave this up while the groups work: one choice from each row, in order. Model answer, heater to mounting to controller. 1, the heater: Platinum Electric 4500 W in white; 320 square feet divided by (143 times 0.85, 121.6) is 2.63, so three. 2, the mounting: the low-clearance recess kit, which needs a 7.1 in cavity, so the 8 in cavity works; 4500 W mounts at 8 to 10 ft, so 9 ft is right. 3, the controller: an Affinity 5-channel Dimmer, one heater a channel, with the app, plus a wall switch and three dedicated circuits by a licensed electrician. The alternative is three Tungsten Select 6 kW in white in the 7.5 in low-clearance kit, on the same controller.');
+      'Leave this up while the groups work: one choice from each row, in order. Model answer, heater to mounting to controller. 1, the heater: Platinum Electric 4500 W in white; 320 square feet divided by (143 times 0.85, 121.6) is 2.63, so three. 2, the mounting: the low-clearance recess kit, which needs a 7.1 in cavity, so the 8 in cavity works; 4500 W mounts at 8 to 10 ft, so 9 ft is right. 3, the controller: an Affinity 5-channel Dimmer, one heater a channel, with the app and three dedicated circuits by a licensed electrician. The alternative is three Tungsten Select 6 kW in white in the 7.5 in low-clearance kit, on the same controller.');
     const lx = M, ox = 3.55, ow = W - M - ox;
     const rows = [
       ['Pick The Heater', 1.85, [
@@ -476,7 +476,7 @@ async function main() {
 
   // 27 · closing
   L.closing({ title: 'One Family, The *Right* Heat',
-    points: ['Choose by fuel, mount and setting.', 'Show Select first; Classic for budget, Platinum for design.', 'Eclipse is the centre: heat and light over the table.', 'Coastal and Platinum Marine for homes by the water.', 'Every heater leaves with its controls and a wall switch.'],
+    points: ['Choose by fuel, mount and setting.', 'Show Select first; Classic for budget, Platinum for design.', 'Eclipse is the centre: heat and light over the table.', 'Coastal and Platinum Marine for homes by the water.', 'Every heater leaves with its controls and the Bromic Smart-Heat app.'],
     next: 'Keep the Portfolio By Application brochure on the counter.', img: 'w-slc-bromic-heater-1-cropped',
     notes: 'Close with the five rules. Ask each person to name the heater they would show first in their own showroom\'s most common space. Point them to the Portfolio By Application brochure and the take-home flyer as the tools to use on the floor.' });
 

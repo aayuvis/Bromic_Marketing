@@ -161,7 +161,7 @@ Per 10 m² opgegeven verwarmd oppervlak is dat in het VS-voorbeeld ongeveer $0,4
 |---|---|---|
 | Open terras, wisselende opstelling | Tungsten Smart-Heat Freestanding Gas | [[VERIFY: bedieningsopties voor Tungsten Freestanding Gas — productteam]] |
 | Gasleiding binnen bereik | Tungsten Freestanding Gas op aardgas | als hierboven |
-| Overdekt terras, overstek of wand | Platinum Smart-Heat Electric | Affinity Smart-Heat On/Off- of Dimmer-regelaar, wandschakelaar, app |
+| Overdekt terras, overstek of wand | Platinum Smart-Heat Electric | Affinity Smart-Heat On/Off- of Dimmer-regelaar, app |
 | Propaan beperkt | Elektrisch | Affinity-bediening als hierboven |
 
 Vaste elektrische warmte met Affinity-bediening kan per sectie in zones worden verdeeld en op je reserveringen worden ingepland, zodat een verwarmer die uit staat helemaal niets kost. Wifi- en app-functies vragen om compatibele Affinity Smart-Heat Controls, apart verkrijgbaar.[^s6] Ontdek [verwarming voor restaurants](https://www.bromic.com/restaurants/) en onze [vrijstaande verwarmers](https://www.bromic.com/outdoor-heaters/freestanding/) (Engelstalig), of kijk op [bromic.nl](https://www.bromic.nl/).

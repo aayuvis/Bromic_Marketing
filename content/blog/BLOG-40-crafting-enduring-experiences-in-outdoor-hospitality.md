@@ -93,7 +93,7 @@ Neuffer describes electric heaters replacing natural gas and propane units as ar
 | Gas, propane or electric? | Electric is easier to install and maintain than tank units |
 | Will heaters spoil the look? | Choose slim fixtures that double as lighting |
 
-For a terrace like the one above, the [Eclipse](https://www.bromic.com/eclipse-collection/) freestanding heater covers about 121 ft² and ships with the Eclipse Dimmer Controller and a remote[^s5]. Fixed Eclipse and Platinum Electric heaters run from an Affinity Smart-Heat controller (the Eclipse controller, or On/Off or Dimmer) with a wall switch. App scheduling needs compatible Affinity controls, sold separately. To weigh up fuel choices, explore [outdoor electric heaters](https://www.bromic.com/outdoor-heaters/outdoor-electric-heaters/) and [outdoor gas heaters](https://www.bromic.com/outdoor-heaters/outdoor-gas-heaters/).
+For a terrace like the one above, the [Eclipse](https://www.bromic.com/eclipse-collection/) freestanding heater covers about 121 ft² and ships with the Eclipse Dimmer Controller and a remote[^s5]. Fixed Eclipse and Platinum Electric heaters run from an Affinity Smart-Heat controller (the Eclipse controller, or On/Off or Dimmer). App scheduling needs compatible Affinity controls, sold separately. To weigh up fuel choices, explore [outdoor electric heaters](https://www.bromic.com/outdoor-heaters/outdoor-electric-heaters/) and [outdoor gas heaters](https://www.bromic.com/outdoor-heaters/outdoor-gas-heaters/).
 
 ## Frequently asked
 

@@ -165,7 +165,7 @@ Mit Strahlungswärme von oben wird aus einem Platz für die Mittagspause im Somm
 | Caféterrasse | Frühstück, Mittagessen, die Stunde nach Feierabend | Wärme über den Tischen, zeitgesteuert nach Öffnungszeiten |
 | Überdachte Loggia | Besprechungen und konzentriertes Arbeiten in den kühleren Monaten | Eingelassene Heizstrahler in der Untersicht, je nach Tag gedimmt |
 
-Jeder dieser Heizstrahler läuft mit seiner Steuerung: einem Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät (bei Eclipse dem Eclipse-Steuergerät), einem manuellen Wandschalter je Zone und der Bromic Smart-Heat App für Zeitpläne und Timer. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind[^s12].
+Jeder dieser Heizstrahler läuft mit seiner Steuerung: einem Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät (bei Eclipse dem Eclipse-Steuergerät) und der Bromic Smart-Heat App für Zeitpläne und Timer. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind[^s12].
 
 ![Eclipse Heizstrahler über einem Tisch auf einer Dachterrasse, dahinter die Lichter der Stadt](img:l-013-107)
 
@@ -188,7 +188,7 @@ Wärme dient einem Büro am besten, wenn sie von den ersten Zeichnungen an als S
 
 ![Lange überdachte Terrasse mit Deckenheizstrahlern und Blick aufs Meer](img:l-004-012)
 
-<div class="diagram">Diagramm: Grundriss einer Bürodachterrasse in vier Sitzzonen, jede mit ihren Heizstrahlern auf einem eigenen Affinity-Kanal, einem Wandschalter je Zone und einer Verbindung zur Gebäudeleittechnik, die die Wochentagszeiten vorgibt</div>
+<div class="diagram">Diagramm: Grundriss einer Bürodachterrasse in vier Sitzzonen, jede mit ihren Heizstrahlern auf einem eigenen Affinity-Kanal und einer Verbindung zur Gebäudeleittechnik, die die Wochentagszeiten vorgibt</div>
 
 Für Zeichnungen der Heizflächen und einen Heizplan nach Ihren Grundrissen nutzen Sie den Planungsservice auf [bromic.de](https://www.bromic.de/). Dort finden Sie auch Spezifikationsunterlagen für Architekten und Planer.
 
@@ -201,6 +201,6 @@ US-Mieter nennen Außenterrassen als wichtigstes Erlebnismerkmal in Mietverhandl
 Ja. Elektrische Strahlungsheizer brauchen nur Stromkreise und Steuerung und passen daher zu Gebäuden ohne Gasanschluss, wie die emissionsfreie Dachterrasse in Albany zeigt[^s11].
 
 ### Wie werden Heizstrahler auf Büroterrassen gesteuert?
-Nach Zone und Zeitplan, über Affinity Smart-Heat Steuergeräte, einen Wandschalter je Zone und die Bromic Smart-Heat App, oder über die Gebäudeleittechnik mit der Erweiterungsplatine[^s13]. WLAN- und App-Funktionen setzen kompatible Affinity-Steuerungen voraus, die separat erhältlich sind.
+Nach Zone und Zeitplan, über Affinity Smart-Heat Steuergeräte und die Bromic Smart-Heat App, oder über die Gebäudeleittechnik mit der Erweiterungsplatine[^s13]. WLAN- und App-Funktionen setzen kompatible Affinity-Steuerungen voraus, die separat erhältlich sind.
 
 Planen Sie die Wärme mit Ihrem Projektteam im Planungsleitfaden, Ausgabe für Fachplaner.

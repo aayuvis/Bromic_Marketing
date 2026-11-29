@@ -45,7 +45,7 @@ sources:
     title: "Tungsten Smart-Heat Electric product page"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "Coverage 65–160 ft² by wattage; IPX4; Intertek ETL/cETL; 2-year heater and 7-year element warranty; Affinity On/Off or Dimmer, wall switch"
+    supports: "Coverage 65–160 ft² by wattage; IPX4; Intertek ETL/cETL; 2-year heater and 7-year element warranty; Affinity On/Off or Dimmer"
     verified: false
   - id: s4
     publisher: Bromic Heating
@@ -59,7 +59,7 @@ sources:
     title: "Bromic Control System (Affinity range)"
     year: 2026
     url: https://www.bromic.com/controls/
-    supports: "On/Off, Dimmer (1% steps), Eclipse controllers, manual wall switch; app, Alexa and Google Home; expansion board for home automation"
+    supports: "On/Off, Dimmer (1% steps), Eclipse controllers; app, Alexa and Google Home; expansion board for home automation"
     verified: true
   - id: s6
     publisher: Bromic Heating
@@ -90,7 +90,7 @@ A top-rated outdoor heater keeps everyone comfortable right across the area wher
 | Independent certification | A recognised mark: ETL, cETL, UL or CSA | Intertek ETL/cETL on Tungsten and Platinum Electric[^s3][^s4] |
 | Warranty | Years, and what it covers | Tungsten: 2 years heater, 7 years elements; Platinum: 3 years[^s3][^s4] |
 | Mounting that fits | Wall, ceiling, recessed, pole or freestanding; minimum heights | Platinum recesses flush, with a low-clearance kit[^s4] |
-| Controls | Zoning, dimming, schedules, voice; what is sold separately | Affinity On/Off, Dimmer or Eclipse controller, or a wall switch[^s5] |
+| Controls | Zoning, dimming, schedules, voice; what is sold separately | Affinity On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app[^s5] |
 | Design | Glare, finish, profile, whether it adds light | Eclipse adds dimmable rim lighting[^s6] |
 
 ## Why Coverage Matters More Than Output
@@ -115,7 +115,7 @@ Coastal homes call for marine-grade stainless, and Tungsten Coastal adds a marin
 
 ## Why Controls Belong In Every Rating
 
-A heater you can tailor to the evening is a heater you keep using. Affinity Dimmer controllers set Platinum and Tungsten Electric output in 1% steps, On/Off controllers run gas and electric heaters at full power, the Eclipse controller sets heat and light together, and a manual wall switch covers the essentials.[^s5] Zones, schedules and Alexa or Google Home come through the Bromic app, which needs compatible Affinity controls, sold separately.[^s5][^s6] Explore [the Bromic controls range](https://www.bromic.com/controls/).
+A heater you can tailor to the evening is a heater you keep using. Affinity Dimmer controllers set Platinum and Tungsten Electric output in 1% steps, On/Off controllers run gas and electric heaters at full power, the Eclipse controller sets heat and light together covers the essentials.[^s5] Zones, schedules and Alexa or Google Home come through the Bromic app, which needs compatible Affinity controls, sold separately.[^s5][^s6] Explore [the Bromic controls range](https://www.bromic.com/controls/).
 
 ## Recognised By Those Who Review
 

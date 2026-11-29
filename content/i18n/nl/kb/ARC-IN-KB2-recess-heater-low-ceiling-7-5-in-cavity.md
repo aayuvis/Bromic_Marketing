@@ -94,7 +94,7 @@ Een verwarmer tot 6 kW kan worden ingebouwd in een plafondholte van slechts 190 
 - [ ] Voorzijde van de verwarmer minstens 2,39 m boven de afgewerkte vloer[^s1][^s4]; Platinum minstens 500 mm van een wand[^s4]
 - [ ] Plafondbekleding tussen 10 en 30 mm dik[^s5]
 - [ ] Een continue voeding voor de ventilatoren van de inbouwset, los van de geschakelde verwarmergroep[^s1][^s3]
-- [ ] Een eigen groep voor de verwarmer, een Affinity Smart-Heat On/Off- of Dimmer-regelaar en een wandschakelaar
+- [ ] Een eigen groep voor de verwarmer, een Affinity Smart-Heat On/Off- of Dimmer-regelaar en de Bromic Smart-Heat app
 
 Schrijf bij elke ingebouwde verwarmer de bediening voor: de Affinity Dimmer past bij de Tungsten-modellen met twee elementen (4 en 6 kW), en de Bromic app voegt zones, schema's en timers toe. Wifi- en appfuncties vereisen compatibele Affinity Smart-Heat Controls, apart verkrijgbaar.[^s6]
 

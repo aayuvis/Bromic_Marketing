@@ -101,9 +101,9 @@ Auch dem Heizstrahler hilft die Überdachung. Unter einem teilweise geschlossene
 
 | Konstruktion | Beste Wahl | Montage | Steuerung |
 |---|---|---|---|
-| Lamellendach oder geschlossenes Pergoladach | Platinum Electric, 2300–4500 W | Eingelassen mit dem Low-Clearance Recess Kit (Hohlraum ab ca. 180 mm) oder an einer Deckenstange | Affinity On/Off oder Dimmer oder ein Wandschalter |
-| Offene Pergola mit Balken | Tungsten Electric, 2000–6000 W | Halterung oder Stange am Balken, mindestens 2,44 m über dem Boden | Affinity On/Off oder Dimmer oder ein Wandschalter |
-| Wand einer Cabana oder eines Pavillons | Platinum oder Tungsten Electric | Wandmontage, mindestens 1,83 m über dem Boden | Affinity On/Off oder Dimmer oder ein Wandschalter |
+| Lamellendach oder geschlossenes Pergoladach | Platinum Electric, 2300–4500 W | Eingelassen mit dem Low-Clearance Recess Kit (Hohlraum ab ca. 180 mm) oder an einer Deckenstange | Affinity On/Off oder Dimmer und die Bromic Smart-Heat App |
+| Offene Pergola mit Balken | Tungsten Electric, 2000–6000 W | Halterung oder Stange am Balken, mindestens 2,44 m über dem Boden | Affinity On/Off oder Dimmer und die Bromic Smart-Heat App |
+| Wand einer Cabana oder eines Pavillons | Platinum oder Tungsten Electric | Wandmontage, mindestens 1,83 m über dem Boden | Affinity On/Off oder Dimmer und die Bromic Smart-Heat App |
 | Rasen oder Deck neben der Konstruktion | Eclipse Freestanding | Auf beschwertem Fuß, auf Rollen | Eclipse Dimmer Controller und Fernbedienung, im Lieferumfang |
 
 Diese Empfehlungen stützen sich auf unsere Produktseiten[^s2][^s3][^s5][^s7] und das Lookbook 2026.[^s4] Die Heizfläche beträgt ca. 6–13 m² bei Platinum Electric,[^s2] 6–15 m² bei Tungsten Electric[^s3] und 11 m² bei Eclipse Freestanding.[^s4]
@@ -125,7 +125,7 @@ Ihre Steuerung verdient von Anfang an einen Platz im Plan. Ein Affinity Smart-He
 - Positionen der Heizstrahler in den Zeichnungen der Konstruktion, abgeglichen mit der Heizfläche.
 - Hohlraumtiefe an jeder Einbauposition.
 - Ein Stromkreis je Heizstrahler, dazu die Versorgung des Lüfters im Einbausatz, vorverlegt, bevor die Decke geschlossen wird. Siehe [Vorverkabelung einer Terrasse](item:BLD-IN-01).
-- Standort von Steuergerät und Wandschalter.
+- Standort von Steuergerät und die Bromic Smart-Heat App.
 
 In den USA folgen elektrische Heizstrahler dem NEC (ANSI/NFPA 70);[^s1] in Deutschland werden sie nach DIN VDE 0100 angeschlossen. Klären Sie Stromkreise, Abstände und Höhen mit Ihrem Bauamt und einem eingetragenen Elektrofachbetrieb ab. [[VERIFY: aktuelle VDE- und DVGW-Regeln für Heizstrahler im Außenbereich — Partner Deutschland]] Unser [Planungsservice](https://www.bromic.com/design-your-space/) zeichnet Ihnen anhand Ihrer Pläne kostenlos einen Wärmeplan; in Deutschland erreichen Sie uns über [bromic.de](https://www.bromic.de/).
 

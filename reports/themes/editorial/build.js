@@ -187,10 +187,10 @@ const html = `<!doctype html><html lang="en-US"><head><meta charset="utf-8">
   <div class="col">
     <span class="label">Wiring The Controls</span>
     <h2 class="didot">Warmth Exactly Where, And When, They Want It</h2>
-    <p>Rough in Affinity Smart-Heat® Controls together with the heater circuits, and specify the matching control for every heater, plus a wall switch.</p>
+    <p>Rough in Affinity Smart-Heat® Controls together with the heater circuits, and specify the matching control for every heater.</p>
     <div class="controls">
-      <div><b>Platinum, Tungsten Electric</b><span>Affinity Smart-Heat® On/Off or Dimmer controller, with a wall switch.</span></div>
-      <div><b>Eclipse</b><span>Eclipse controller, with a wall switch.</span></div>
+      <div><b>Platinum, Tungsten Electric</b><span>Affinity Smart-Heat® On/Off or Dimmer controller and the Bromic Smart-Heat app.</span></div>
+      <div><b>Eclipse</b><span>Eclipse controller and the Bromic Smart-Heat app.</span></div>
       <div><b>Wi-Fi and app</b><span>Require compatible Affinity Smart-Heat Controls, sold separately.<sup>3</sup></span></div>
       <div><b>Tungsten Series II</b><span>Select and Coastal available now, with the Affinity Smart-Heat® Dimmer as standard; Classic from January 2027.</span></div>
     </div>

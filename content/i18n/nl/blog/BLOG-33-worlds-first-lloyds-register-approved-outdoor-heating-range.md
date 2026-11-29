@@ -107,11 +107,11 @@ Alle drie werken op 220–240 V of 208 V.[^s1] [[VERIFY: maritieme gegevens gele
 
 Platinum Electric Marine kan op een wand, aan een plafondstang of vlak ingebouwd in het dekplafond, waar hij bijna helemaal opgaat in de lijnen van het schip.[^s1][^s2] Beide Platinum-inbouwsets passen op de Marine-versie: de standaard [Recess Kit](https://www.bromic.com/product/platinum-electric-recess-kit/) en de [Low-Clearance Recess Kit](https://www.bromic.com/product/platinum-electric-low-clearance-recess-kit/) voor ondiepe plafondholtes (Engelstalig). Aan land zijn de minimale hoogtes 1,8 m op een wand en 2,4 m aan een plafond;[^s1] aan boord bepalen de klassevoorschriften van het schip en de werf wat geldt.
 
-<div class="diagram">Diagram: een doorsnede van een achterdek met Marine-verwarmers ingebouwd in het dekplafond boven de zitplekken, het verwarmde oppervlak op het dek, en de regelaar en wandschakelaar in het aangrenzende schot.</div>
+<div class="diagram">Diagram: een doorsnede van een achterdek met Marine-verwarmers ingebouwd in het dekplafond boven de zitplekken, het verwarmde oppervlak op het dek, en de regelaar en de Bromic Smart-Heat app in het aangrenzende schot.</div>
 
 ## Warmte precies waar de gasten samenkomen
 
-Elke installatie hoort bij Affinity Smart-Heat On/Off- of Dimmer-regelaars, of een handmatige wandschakelaar, elk apart verkrijgbaar.[^s1] De Dimmer schakelt het vermogen terug voor zachtere avonden, en met zones kan de bemanning de eettafel verwarmen terwijl een lege lounge uit blijft. Wifi- en app-functies vragen om compatibele Affinity-bediening, apart verkrijgbaar,[^s4] en voor een koppeling met het gebouwbeheersysteem is er de Affinity-uitbreidingsprint. Het artikel uit 2020 noemde een "draadloze dimmer"; de Affinity-reeks neemt nu die plaats in. Bekijk het [overzicht van de bediening](https://www.bromic.com/controls/) (Engelstalig) voor de hele reeks.
+Elke installatie hoort bij Affinity Smart-Heat On/Off- of Dimmer-regelaars, elk apart verkrijgbaar.[^s1] De Dimmer schakelt het vermogen terug voor zachtere avonden, en met zones kan de bemanning de eettafel verwarmen terwijl een lege lounge uit blijft. Wifi- en app-functies vragen om compatibele Affinity-bediening, apart verkrijgbaar,[^s4] en voor een koppeling met het gebouwbeheersysteem is er de Affinity-uitbreidingsprint. Het artikel uit 2020 noemde een "draadloze dimmer"; de Affinity-reeks neemt nu die plaats in. Bekijk het [overzicht van de bediening](https://www.bromic.com/controls/) (Engelstalig) voor de hele reeks.
 
 ## Nu al aan dek over de hele wereld
 
@@ -133,6 +133,6 @@ ENV5 is de milieucategorie van Lloyd's Register waarvoor de verwarmer is gecerti
 
 ### Is de bediening inbegrepen?
 
-Affinity-regelaars en de handmatige wandschakelaar worden apart verkocht,[^s1] en elke installatie heeft er een nodig.
+Affinity-regelaars en de Bromic Smart-Heat app worden apart verkocht,[^s1] en elke installatie heeft er een nodig.
 
 Ben je klaar om je dek te plannen, dan tekent ons team een indeling voor je. Plan een ontwerpgesprek om te beginnen.

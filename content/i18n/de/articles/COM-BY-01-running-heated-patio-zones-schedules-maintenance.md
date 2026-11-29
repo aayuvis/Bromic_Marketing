@@ -79,7 +79,7 @@ Legen Sie Ihre Zonen danach an, wie die Fläche bedient wird, und lassen Sie die
 | Lounge oder Wartebereich | Lounge-Möbel, Empfang | Kurze Verweildauer, geringere Leistung |
 | Veranstaltung oder privat | Bereich für geschlossene Gesellschaften | Läuft nach eigenem Zeitplan |
 
-Jede Zone hat ihr eigenes Steuergerät. Für Platinum und Tungsten Electric, Coastal und Select eingeschlossen, ist das ein Affinity Smart-Heat® On/Off- oder Dimmer-Steuergerät mit Wandschalter, für Eclipse das Eclipse-Steuergerät. Die Bromic Smart-Heat App ergänzt Zonen, Zeitpläne und Timer. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat® Controls voraus, die separat erhältlich sind.[^s1] Betriebe mit Gebäudeleittechnik binden die Heizung über die Affinity-Erweiterungsplatine mit Ethernet und 0–10 V ein; sie ist im 5-Kanal-Steuergerät eingebaut und wird beim 1- und 2-Kanal-Gerät ergänzt, und im GLT-Modus steuert das Gebäude die Wärme, die App ist dann aus.[^s4] Auch Control4, Crestron oder Lutron lassen sich einbinden; die Kompatibilität ist unterschiedlich und kann zusätzliche Hardware erfordern.[^s1]
+Jede Zone hat ihr eigenes Steuergerät. Für Platinum und Tungsten Electric, Coastal und Select eingeschlossen, ist das ein Affinity Smart-Heat® On/Off- oder Dimmer-Steuergerät, für Eclipse das Eclipse-Steuergerät. Die Bromic Smart-Heat App ergänzt Zonen, Zeitpläne und Timer. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat® Controls voraus, die separat erhältlich sind.[^s1] Betriebe mit Gebäudeleittechnik binden die Heizung über die Affinity-Erweiterungsplatine mit Ethernet und 0–10 V ein; sie ist im 5-Kanal-Steuergerät eingebaut und wird beim 1- und 2-Kanal-Gerät ergänzt, und im GLT-Modus steuert das Gebäude die Wärme, die App ist dann aus.[^s4] Auch Control4, Crestron oder Lutron lassen sich einbinden; die Kompatibilität ist unterschiedlich und kann zusätzliche Hardware erfordern.[^s1]
 
 ## Wärme im Takt Ihrer Gäste planen
 
@@ -120,7 +120,7 @@ Dies sind allgemeine Hinweise, und die Montage- und Bedienungsanleitung Ihres Mo
 | Gehäuse und Blende im abgekühlten Zustand abwischen | Personal | Wöchentlich in der Saison |
 | Gitter und Bereich des Heizelements auf Schmutz, Spinnweben, Nester prüfen | Personal | Wöchentlich in der Saison |
 | Halterungen, Masten und Befestigungen kontrollieren | Betriebsleitung | Monatlich |
-| Kabel, Wandschalter und Steuergeräte auf Schäden prüfen | Betriebsleitung | Monatlich |
+| Kabel und Steuergeräte auf Schäden prüfen | Betriebsleitung | Monatlich |
 | Gas: Schläuche, Druckregler und Anschlüsse prüfen | Eingetragener Gasinstallateur | Gemäß Anleitung und zu Saisonbeginn |
 | Elektro: Stromkreise und Anschlüsse prüfen | Elektrofachbetrieb | Gemäß Anleitung und zu Saisonbeginn |
 | Standorte an der Küste: Salzablagerungen abwischen und Edelstahlflächen reinigen | Personal | Alle zwei Wochen an der Küste[^s4] |

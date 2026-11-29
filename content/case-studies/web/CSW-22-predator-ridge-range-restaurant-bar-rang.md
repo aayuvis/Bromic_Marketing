@@ -57,7 +57,7 @@ sources:
 
 At the Predator Ridge golf resort, the Range restaurant and bar wanted its patio to welcome guests well beyond the summer. A retractable-roof pergola over a steel platform turned it into a three-season dining room, where fourteen 6000W Bromic electric heaters, LED lighting and screens keep it open in most weather. [^s1][^s2]
 
-**Controls.** Every complete Bromic installation is paired with its controls: an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, a wall switch and the Bromic Smart-Heat app, so the warmth is there exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+**Controls.** Every complete Bromic installation is paired with its controls: an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is there exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why This Story Travels
 

@@ -136,7 +136,7 @@ We begin every heat plan with a map of where people will gather, dine and linger
 
 Outdoor heat cannot be held by a thermostat, so the controls are how your client will enjoy it every evening.[^s2] Every heater is paired with its controller:
 
-- **Platinum and Tungsten Smart-Heat Electric:** an Affinity Smart-Heat On/Off or Dimmer controller and a manual wall switch.
+- **Platinum and Tungsten Smart-Heat Electric:** an Affinity Smart-Heat On/Off or Dimmer controller and the Bromic Smart-Heat app.
 - **Eclipse:** the Affinity Smart-Heat Eclipse controller, which steps output through 33, 66 and 100% and dims the rim lighting.[^s3]
 - **The app:** zones, schedules and timers through the Bromic Smart-Heat app. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately.[^s3]
 
@@ -168,7 +168,7 @@ That depends on the building, which is exactly why it is worth pricing early. La
 
 ### Do I need to specify controls separately?
 
-Yes. Platinum and Tungsten Electric need an Affinity On/Off or Dimmer controller and a wall switch, and Eclipse needs the Eclipse controller. App features need compatible Affinity controls, sold separately.
+Yes. Platinum and Tungsten Electric need an Affinity On/Off or Dimmer controller, and Eclipse needs the Eclipse controller. App features need compatible Affinity controls, sold separately.
 
 ### Can Bromic help with the layout?
 

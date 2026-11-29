@@ -76,6 +76,6 @@ Bron: Bromic-planningsadvies voor pergola's.[^s3]
 
 ![Tungsten Select Series II in wit met Diamond Pattern-front](img:t2-select-white)
 
-Bij Tungsten Select kun je het front later wisselen, en verandert de uitstraling zonder dat de verwarmer verandert.[^s1] Elke verwarmer krijgt zijn bediening: een Affinity Smart-Heat On/Off- of Dimmer-regelaar of de Eclipse-regelaar, en een wandschakelaar. Wifi- en appfuncties vereisen compatibele Affinity Smart-Heat Controls, apart verkrijgbaar.[^s2]
+Bij Tungsten Select kun je het front later wisselen, en verandert de uitstraling zonder dat de verwarmer verandert.[^s1] Elke verwarmer krijgt zijn bediening: een Affinity Smart-Heat On/Off- of Dimmer-regelaar of de Eclipse-regelaar en de Bromic Smart-Heat app. Wifi- en appfuncties vereisen compatibele Affinity Smart-Heat Controls, apart verkrijgbaar.[^s2]
 
 Twijfel je over de stijl? Zie [welke verwarmer past bij mijn stijl](item:RES-CO-KB6).

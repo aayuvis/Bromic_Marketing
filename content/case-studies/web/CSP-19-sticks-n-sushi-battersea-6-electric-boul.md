@@ -59,7 +59,7 @@ sources:
 
 Sticks'n'Sushi is a Japanese restaurant on the pedestrian Electric Boulevard at Battersea Power Station, opened in late 2024. LinkedIn posts by Bromic Heating staff, describing a London site visit with the UK business development contact, say Bromic Eclipse heaters are installed at the restaurant. [^s1][^s2][^s3]
 
-Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller with a wall switch and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why this story matters
 

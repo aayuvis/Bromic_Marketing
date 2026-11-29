@@ -38,7 +38,7 @@ Coverage figures come only from `data/product-facts.json` (Platinum 4500W 143 ft
 **Worked reference: 40 seats, partly covered, cool** → 800 ft² → Platinum 4500W: 800 ÷ (143 × 0.85) = 6.6 → **7**;
 Tungsten Freestanding Gas: 800 ÷ (215 × 0.85) = 4.4, but 40 ÷ 4 = **10**.
 
-Every heater count is followed by its controls (Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, wall switch, app).
+Every heater count is followed by its controls (Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, app).
 
 ## 3. Running cost
 

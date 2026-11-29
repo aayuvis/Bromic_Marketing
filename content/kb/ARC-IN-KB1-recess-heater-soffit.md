@@ -71,11 +71,11 @@ The Tungsten Series II 6 kW is the only 6 kW recessed outdoor heater with a dual
 - [ ] Framing, trimmers and blocking around the recess box
 - [ ] Mounting height in section: a recessed Tungsten Series II at least 94 in from floor to face[^s4]; ceiling mounts at least 96 in, varying with output[^s1]
 - [ ] Conduit route and junction box location
-- [ ] Controller and wall switch location
+- [ ] Controller and the Bromic Smart-Heat app location
 
 [[VERIFY: recess kit cut-out dimensions per model — Product team]]
 
-Specify the controls with each recessed heater: an Affinity Smart-Heat On/Off or Dimmer controller, a wall switch and the Bromic Smart-Heat app. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s2].
+Specify the controls with each recessed heater: an Affinity Smart-Heat On/Off or Dimmer controller and the Bromic Smart-Heat app. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s2].
 
 Gas heaters are never recessed; they use heat deflectors and ceiling poles instead[^s1][^s4]. For heights by model, see [heating comfort zones](item:ARC-CO-KB3).
 

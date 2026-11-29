@@ -120,7 +120,7 @@ Begin bij hoe je ruimte is gebouwd.
 - **Een open eetterras.** De Eclipse Smart-Heat® Electric pendel brengt warmte en dimbare randverlichting samen, verwarmt ca. 11 m² en heeft vermogensstappen van 33/66/100%.[^s5]
 - **Een vlonder of gazon dat je graag anders inricht.** Eclipse Smart-Heat® Freestanding Electric (ca. 11 m², wielen, verzwaarde voet) of Tungsten Smart-Heat® Freestanding Gas (ca. 20 m², ongeveer 11,1 kW, aardgas of propaan, kantelbare kop, ontwerp tegen omvallen).[^s5]
 
-Elk ingebouwd systeem is compleet met zijn bediening: een Affinity Smart-Heat® On/Off-, Dimmer- of Eclipse-regelaar, of een handmatige wandschakelaar. Schema's in de app, zones en spraakbediening via Amazon Alexa of Google Assistant vragen om compatibele Affinity Smart-Heat® Controls, die apart worden verkocht.[^s5] Vrijstaande verwarmers bedien je volgens de handleiding van het product [[VERIFY: bediening van Eclipse Freestanding en Tungsten Freestanding Gas — productteam]].
+Elk ingebouwd systeem is compleet met zijn bediening: een Affinity Smart-Heat® On/Off-, Dimmer- of Eclipse-regelaar. Schema's in de app, zones en spraakbediening via Amazon Alexa of Google Assistant vragen om compatibele Affinity Smart-Heat® Controls, die apart worden verkocht.[^s5] Vrijstaande verwarmers bedien je volgens de handleiding van het product [[VERIFY: bediening van Eclipse Freestanding en Tungsten Freestanding Gas — productteam]].
 
 ![Een vrijstaande Eclipse-verwarmer verwarmt het terras van een boshuisje](img:l-016-135)
 

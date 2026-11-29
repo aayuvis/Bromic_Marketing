@@ -92,7 +92,7 @@ De verwachtingen van bewoners zijn veranderd, en hetzelfde dek kan de ene ochten
 | Flexibel gazon of yogadek | Vrijstaande verwarmers die meeverhuizen met de opstelling |
 | Gedeelde eet- en barbecuezones | Verwarming in zones, zodat één bezette tafel niet het hele dek verwarmt |
 
-Geïntegreerde verwarming werkt het best als ze samen met de constructie wordt getekend. Ingebouwde Platinum Electric-verwarmers zitten vlak in het overstek van een cabana of overkapping en worden bediend met een Affinity Smart-Heat On/Off- of Dimmer-regelaar en een wandschakelaar. Voor open dekken verwarmt de vrijstaande Eclipse ongeveer 11,2 m², rijdt hij op geïntegreerde wielen en wordt hij geleverd met de Eclipse Dimmer Controller en afstandsbediening[^s4]. Schema's en zones via de Smart-Heat-app vereisen compatibele Affinity-bediening, die apart wordt verkocht. Bezoek de [pagina voor architecten en ontwerpers](https://www.bromic.nl/) voor ondersteuning bij je project.
+Geïntegreerde verwarming werkt het best als ze samen met de constructie wordt getekend. Ingebouwde Platinum Electric-verwarmers zitten vlak in het overstek van een cabana of overkapping en worden bediend met een Affinity Smart-Heat On/Off- of Dimmer-regelaar. Voor open dekken verwarmt de vrijstaande Eclipse ongeveer 11,2 m², rijdt hij op geïntegreerde wielen en wordt hij geleverd met de Eclipse Dimmer Controller en afstandsbediening[^s4]. Schema's en zones via de Smart-Heat-app vereisen compatibele Affinity-bediening, die apart wordt verkocht. Bezoek de [pagina voor architecten en ontwerpers](https://www.bromic.nl/) voor ondersteuning bij je project.
 
 ## Veelgestelde vragen
 

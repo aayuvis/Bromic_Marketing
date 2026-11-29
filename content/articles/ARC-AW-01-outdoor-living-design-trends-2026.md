@@ -156,7 +156,7 @@ The most refined installations treat the heater as a ceiling element, much as yo
 
 Let the style of the room pick the series. Modern, contemporary or minimal: Platinum, flush in the ceiling, and Eclipse, heat and light in one fixture over the table. Transitional or farmhouse: Tungsten Select, slim on a single post in black, white or graphite. Timber or traditional: Tungsten on the beam, or recessed so the ceiling stays the feature. By the water: Tungsten Coastal or Platinum Electric Marine[^s11].
 
-Every heater you specify is paired with its controls: an Affinity Smart-Heat® On/Off or Dimmer controller (the Eclipse controller for Eclipse), a wall switch, and the Bromic Smart-Heat app for zones, timers and scenes on a weekly schedule. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately. Integration with Control4, Crestron or Lutron is possible, though compatibility varies by system and may need extra integration hardware[^s8].
+Every heater you specify is paired with its controls: an Affinity Smart-Heat® On/Off or Dimmer controller (the Eclipse controller for Eclipse) and the Bromic Smart-Heat app for zones, timers and scenes on a weekly schedule. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately. Integration with Control4, Crestron or Lutron is possible, though compatibility varies by system and may need extra integration hardware[^s8].
 
 ![Urban roof terrace with a heater recessed into a warm timber soffit](img:t-006-016)
 

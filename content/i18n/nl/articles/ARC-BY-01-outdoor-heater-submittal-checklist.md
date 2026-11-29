@@ -129,7 +129,7 @@ Bij Control4, Crestron of Lutron verschilt de compatibiliteit per systeem en kan
 - [ ] Leidingroutes en dozen in het overstek vóór het dichtmaken
 - [ ] Inbouwopening, regelwerk en diepte van de plafondruimte op de constructietekeningen
 - [ ] Afstandszone op plafondplan en doorsneden
-- [ ] Affinity-regelaar, wandschakelaar, app; verantwoordelijkheid voor integratie toegewezen
+- [ ] Affinity-regelaar, app; verantwoordelijkheid voor integratie toegewezen
 - [ ] Keurmerken en garantie
 
 *Verwijzingen naar normen zijn alleen ter oriëntatie. Controleer de eisen bij de gemeente en een erkend elektrotechnisch installateur (NEN 1010); voor gastoestellen bij een erkend gasinstallateur, in Nederland volgens NEN 1078 en in de VS volgens NFPA 54[^s1].*

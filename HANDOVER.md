@@ -94,7 +94,7 @@ P2 and P3 assets are in `data/assets.json`. Do not start them until P1 drafts ar
 - Talk about people and moments, then prove it with numbers.
 
 **Commercial rules (non-negotiable)**
-- **Every heater recommendation includes the controls needed for a complete working solution** (Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, wall switch, app). No asset may present controls as optional. Wi-Fi and app features require compatible Affinity controls, sold separately; say so.
+- **Every heater recommendation includes the controls needed for a complete working solution** (Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, app). No asset may present controls as optional. Wi-Fi and app features require compatible Affinity controls, sold separately; say so.
 - Competitor references (Infratech, Heatscope, Heatstrip) must be factual, sourced, and approved by Shaughn Ritchie before publishing. No disparagement.
 - "Coming soon" products (new Tungsten Coastal and Select collections) may be featured, but always labelled "Coming soon" until Mike Clifford confirms launch.
 
@@ -114,7 +114,7 @@ Use only these facts. Anything not here is a `[[VERIFY: …]]` placeholder (see 
 | Eclipse Smart-Heat Electric | Approx. 121 ft²; heat output 33/66/100%; dimmable rim lighting; Black; single pole 8", 24" or 48", double pole, curved pole |
 | Eclipse Smart-Heat Freestanding Electric | Approx. 121 ft²; integrated wheels; weighted base; curved arm; heat and light in one |
 | Tungsten Smart-Heat Freestanding Gas | Approx. 215 ft²; 38,000 BTU; natural gas or propane; tilting head; wheels; anti-tilt design |
-| Affinity Smart-Heat Controls | On/Off, Dimmer, Eclipse controllers, manual wall switch, Bromic Smart-Heat app (zones, schedules, timers); works with Amazon Alexa, Google Assistant, Control4, Crestron, Lutron (compatibility varies; may need extra integration hardware) |
+| Affinity Smart-Heat Controls | On/Off, Dimmer, Eclipse controllers, Bromic Smart-Heat app (zones, schedules, timers); works with Amazon Alexa, Google Assistant, Control4, Crestron, Lutron (compatibility varies; may need extra integration hardware) |
 | Also on site, not in Lookbook | Platinum Gas, Tungsten Gas (built-in), Platinum Electric Marine, Cobalt Electric. Get facts from bromic.com product pages and mark them `[[VERIFY]]` |
 
 ### Technical principles (Planning Guide, still valid)

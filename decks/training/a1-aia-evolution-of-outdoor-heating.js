@@ -731,7 +731,7 @@ const CD = (n) => require('path').join(__dirname, 'img', 'commercial-deck', 'cd-
   // design style (owner, 28 Nov 2026): the style of the outdoor room picks the series; modern defaults to Platinum and Eclipse
   {
     const s = L.content('About Bromic', 'Specify By Style', 'Match The Heater To The Architecture',
-      'A quick way to choose: start from the design style of the outdoor room. Modern, contemporary or minimal: Platinum and Eclipse, by default. Platinum is a glass-ceramic panel 2.1 in deep, black or white, surface-mounted or flush in the ceiling with very little visible glow; Eclipse makes the heater a light fitting, with radiant heat and a dimmable 3000K LED ring over the table. Many modern rooms take both. Platinum is not only for modern rooms. Transitional or modern farmhouse: Tungsten Select, slim on a single post, in black, white or graphite to match the frames, or Platinum in white on a white ceiling. Timber or traditional, with exposed beams or boarded ceilings: Tungsten in black or graphite on the beam, or Platinum recessed flush in the boards with its kit, so the ceiling stays the feature. Coastal: Platinum Electric Marine, in 316 stainless, or Tungsten Coastal. Industrial or hospitality: Tungsten electric, or Tungsten Gas where the line runs, or Platinum on drop poles under a high ceiling. Every heater is specified with its Affinity controls and a wall switch.');
+      'A quick way to choose: start from the design style of the outdoor room. Modern, contemporary or minimal: Platinum and Eclipse, by default. Platinum is a glass-ceramic panel 2.1 in deep, black or white, surface-mounted or flush in the ceiling with very little visible glow; Eclipse makes the heater a light fitting, with radiant heat and a dimmable 3000K LED ring over the table. Many modern rooms take both. Platinum is not only for modern rooms. Transitional or modern farmhouse: Tungsten Select, slim on a single post, in black, white or graphite to match the frames, or Platinum in white on a white ceiling. Timber or traditional, with exposed beams or boarded ceilings: Tungsten in black or graphite on the beam, or Platinum recessed flush in the boards with its kit, so the ceiling stays the feature. Coastal: Platinum Electric Marine, in 316 stainless, or Tungsten Coastal. Industrial or hospitality: Tungsten electric, or Tungsten Gas where the line runs, or Platinum on drop poles under a high ceiling. Every heater is specified with its Affinity controls and the Bromic Smart-Heat app.');
     const cols = [
       ['l-010-071', 'MODERN · DEFAULT', 'Platinum And Eclipse', 'Flush glass panel, or heat and light as one fixture.', 1],
       ['w-bromic-patio-heater-platinum-electric', 'TRANSITIONAL · FARMHOUSE', 'Tungsten Select · Platinum In White', 'Select slim on one post, or white Platinum on a white ceiling.', 0],
@@ -750,7 +750,7 @@ const CD = (n) => require('path').join(__dirname, 'img', 'commercial-deck', 'cd-
       T(s, d, { x, y: 5.72, w: cw, h: 0.7, fontSize: 12.5 });
     });
     rect(s, M, 6.45, 12.1, 0.42, HEX.WASH, { name: 'controls-note' });
-    T(s, 'Every heater is specified with its controls: Affinity On/Off or Dimmer, the Eclipse controller for Eclipse, and a wall switch.', { x: M + 0.2, y: 6.45, w: 11.8, h: 0.42, fontSize: 12.5, bold: true, color: HEX.INK, valign: 'middle' });
+    T(s, 'Every heater is specified with its controls: Affinity On/Off or Dimmer, the Eclipse controller for Eclipse and the Bromic Smart-Heat app.', { x: M + 0.2, y: 6.45, w: 11.8, h: 0.42, fontSize: 12.5, bold: true, color: HEX.INK, valign: 'middle' });
   }
 
   {
@@ -771,7 +771,7 @@ const CD = (n) => require('path').join(__dirname, 'img', 'commercial-deck', 'cd-
 
   {
     const s = L.content('About Bromic', 'Design Service', 'Send Us Your Plan, We Send The Heat Map',
-      'Bromic\'s complimentary design service selects the heaters, places them and draws the coverage from your photos, plans or drawings, with Revit and CAD files for your set. For the terrace from the challenge, the same rule gives six Tungsten 6 kW heaters, which cover 160 square feet each, on Affinity Dimmer controls with a wall switch; or seven Platinum 4500 W, which cover 143 square feet each, for a slimmer look. Spec support, from the commercial presentation: Revit and CAD files, a three-part specification, a dedicated technical team and a local business development manager, with help on lead times, warranty and procurement, then installation support, commissioning and a local contact after handover. Contact: bromic.com/design-your-space, 1-800-301-1293, Monday to Friday, 9 to 4 Pacific.');
+      'Bromic\'s complimentary design service selects the heaters, places them and draws the coverage from your photos, plans or drawings, with Revit and CAD files for your set. For the terrace from the challenge, the same rule gives six Tungsten 6 kW heaters, which cover 160 square feet each, on Affinity Dimmer controls and the Bromic Smart-Heat app; or seven Platinum 4500 W, which cover 143 square feet each, for a slimmer look. Spec support, from the commercial presentation: Revit and CAD files, a three-part specification, a dedicated technical team and a local business development manager, with help on lead times, warranty and procurement, then installation support, commissioning and a local contact after handover. Contact: bromic.com/design-your-space, 1-800-301-1293, Monday to Friday, 9 to 4 Pacific.');
     H1(s, 'Heat plans from your photos or drawings. Revit and CAD files, a three-part specification, and a technical team with a local contact.', { x: M, y: 1.95, w: 6.4, h: 1.3, fontSize: 18 });
     // the white papers' action box: wash ground, flame caps, the two answers in Didot
     rect(s, M, 3.4, 6.4, 2.35, HEX.WASH, { name: 'action-box' });
@@ -779,7 +779,7 @@ const CD = (n) => require('path').join(__dirname, 'img', 'commercial-deck', 'cd-
     [['6 × Tungsten 6 kW', '160 ft² each, or'], ['7 × Platinum 4500 W', '143 ft² each, for a slimmer line']].forEach(([a, b], i) => {
       H1(s, a, { x: M + 0.35, y: 4.0 + i * 0.62, w: 3.1, h: 0.5, fontSize: 20 }); T(s, b, { x: M + 3.45, y: 4.08 + i * 0.62, w: 2.8, h: 0.4, fontSize: 13, color: HEX.INK });
     });
-    T(s, 'On Affinity Dimmer controls with a wall switch', { x: M + 0.35, y: 5.3, w: 5.8, h: 0.32, fontSize: 13, bold: true, color: HEX.INK });
+    T(s, 'On Affinity Dimmer controls and the Bromic Smart-Heat app', { x: M + 0.35, y: 5.3, w: 5.8, h: 0.32, fontSize: 13, bold: true, color: HEX.INK });
     rule(s, M, 6.1, 6.4, HEX.INK);
     T(s, 'bromic.com/design-your-space  ·  1-800-301-1293', { x: M, y: 6.2, w: 6.4, h: 0.4, fontSize: 15, bold: true, color: HEX.INK, valign: 'middle' });
     pic(s, 'l-022-201', 7.4, 1.95, W - M - 7.4, 4.75);

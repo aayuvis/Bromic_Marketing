@@ -264,7 +264,7 @@ const crow = (fam, ctl) => `<tr><td class="ser">${fam}</td><td>${ctl}</td><td>Ma
 const pCtl = sheet(8, 'Specifying the controls', {
   eyebrow: '07 · CONTROLS',
   title: 'Specifying The Controls',
-  lede: `Every heater is specified with its Affinity Smart-Heat controller and a manual wall switch. A heater without its controller is not a complete system.${sup(1)}`,
+  lede: `Every heater is specified with its Affinity Smart-Heat controller and the Bromic Smart-Heat app. A heater without its controller is not a complete system.${sup(1)}`,
 }, `<table class="eq kctlt">
     <thead><tr><th>Heater family</th><th>Controller to specify</th><th>Plus, each zone</th></tr></thead>
     <tbody>
@@ -287,7 +287,7 @@ const pCtl = sheet(8, 'Specifying the controls', {
     </ul>
   </div>
   <div class="kbox"><p class="eyebrow">PASTE INTO YOUR SPECIFICATION</p>
-    <p class="kpaste">Provide Affinity Smart-Heat® [On/Off] [Dimmer] [Eclipse] controller by Bromic Heating and a manual wall switch for each heater zone, as scheduled. Locate the wall switch where it is visible from the heated area. Wi-Fi and app features require compatible Affinity Smart-Heat Controls. Zone circuits as sized by the electrical engineer.</p></div>`);
+    <p class="kpaste">Provide Affinity Smart-Heat® [On/Off] [Dimmer] [Eclipse] controller by Bromic Heating for each heater zone, as scheduled. Locate the wall switch where it is visible from the heated area. Wi-Fi and app features require compatible Affinity Smart-Heat Controls. Zone circuits as sized by the electrical engineer.</p></div>`);
 
 // ------------------------------------------------------------------ 05 mounting and clearances
 const p5 = sheet(9, 'Mounting and clearances', {
@@ -337,7 +337,7 @@ const p7 = sheet(11, 'Guide specification', {
     </div>
     <div>
       ${cl('2.2', 'Heaters, outputs, finishes and mounting as the equipment schedule.')}
-      ${cl('2.3', 'Controls: an Affinity Smart-Heat controller for each zone, and a manual wall switch.')}
+      ${cl('2.3', 'Controls: an Affinity Smart-Heat controller for each zone and the Bromic Smart-Heat app.')}
       ${cl('2.4', 'Recess kits, suspension poles and brackets by the manufacturer.')}
       <h4>PART 3 · EXECUTION</h4>
       ${cl('3.1', 'Install to the current manual and the shop drawings; heights and clearances not less than its minimums.')}
@@ -378,7 +378,7 @@ const checks = [
   'Space is outdoor: at least 30% of the perimeter permanently open.',
   'Series chosen for each space: seated, standing, lounge; coastal exposure noted.',
   'Coverage plan drawn over the furniture and checked by Bromic’s design team.',
-  'A controller and a manual wall switch scheduled for every zone.',
+  'A controller and the Bromic Smart-Heat app scheduled for every zone.',
   'Mounting heights and clearances from the current manual for each model.',
   'Recess cavities and blocking shown on the sections.',
   'Circuits and voltage coordinated with the electrical engineer.',

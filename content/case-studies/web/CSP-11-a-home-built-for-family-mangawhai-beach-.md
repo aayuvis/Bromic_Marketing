@@ -61,7 +61,7 @@ sources:
 
 This family beach house in Mangawhai opens onto a Louvretec outdoor room, and the listing names each of its parts: a 220/35 slimline opening roof, built-in LED lighting, Bromic heaters and a 165 Hi-Span motorised panel. Louvretec, Bromic's New Zealand distributor, recommends the Platinum Smart-Heat Electric for use under its opening roofs, though the model used here is not stated. [^s1][^s2][^s3]
 
-Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller with a wall switch and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why this story matters
 

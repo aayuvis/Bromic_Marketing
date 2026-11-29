@@ -132,7 +132,7 @@ Vijf minuten met de bewoner bij de overdracht voorkomen later het telefoontje "h
 - Keurmerk aanwezig.
 - Beugel op achterhout, op de hoogte uit de handleiding; vrije afstanden gemeten en gefotografeerd.
 - Inbouwset geplaatst vóór de verwarmer; paalmontage op een geschikte constructie.
-- Aangesloten volgens het schema in de handleiding, via de Affinity-regelaar en de wandschakelaar.
+- Aangesloten volgens het schema in de handleiding, via de Affinity-regelaar en de Bromic Smart-Heat app.
 - Aardlekbeveiliging aanwezig waar vereist; getest.
 - Elke vermogensstand en elke zone getest; app en integraties gekoppeld als ze zijn verkocht.
 - Werkbon ingevuld; bewoner heeft de bediening gezien.
@@ -140,7 +140,7 @@ Vijf minuten met de bewoner bij de overdracht voorkomen later het telefoontje "h
 ## Veelgestelde vragen
 
 ### Hoe installeer je een elektrische terrasverwarmer?
-Controleer of de groep past bij het typeplaatje, bevestig de beugel op achterhout op de hoogte en met de vrije afstanden uit de handleiding, sluit spanningsloos aan via de Affinity-regelaar en de wandschakelaar, plaats de verwarmer, test daarna elke stand en draag over.
+Controleer of de groep past bij het typeplaatje, bevestig de beugel op achterhout op de hoogte en met de vrije afstanden uit de handleiding, sluit spanningsloos aan via de Affinity-regelaar en de Bromic Smart-Heat app, plaats de verwarmer, test daarna elke stand en draag over.
 
 ### Kan ik een terrasverwarmer zelf installeren?
 De montage is timmerwerk, maar de elektrische aansluiting hoort te worden gemaakt door een erkend elektrotechnisch installateur volgens NEN 1010.
@@ -149,7 +149,7 @@ De montage is timmerwerk, maar de elektrische aansluiting hoort te worden gemaak
 Volgens de richtlijn van Bromic minstens 1,83 m bij wandmontage en 2,44 m bij plafondmontage, met de exacte hoogte per model en vermogen in de bijbehorende installatiehandleiding.
 
 ### Heeft de verwarmer een regelaar nodig?
-Ja. Elke verwarmer van Bromic wordt geïnstalleerd met zijn bediening, een Affinity Smart-Heat On/Off-, Dimmer- of Eclipse-regelaar en een handmatige wandschakelaar.
+Ja. Elke verwarmer van Bromic wordt geïnstalleerd met zijn bediening, een Affinity Smart-Heat On/Off-, Dimmer- of Eclipse-regelaar en de Bromic Smart-Heat app.
 
 ### Waarom maakt de app geen verbinding?
 App- en wififuncties vragen om compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht, dus controleer of er een compatibele regelaar is geïnstalleerd voordat u het netwerk gaat onderzoeken.

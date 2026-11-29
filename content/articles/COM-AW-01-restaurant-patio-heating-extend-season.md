@@ -114,11 +114,11 @@ Choose by structure, the fuel on site and how often the layout changes. Each opt
 
 | Situation | Heater | Approx. coverage | Controls needed |
 |---|---|---|---|
-| Covered terrace, wall or soffit | Platinum Smart-Heat Electric (2300, 3400 or 4500W) | 65–143 ft² | Affinity Smart-Heat On/Off or Dimmer controller, wall switch, app |
-| Pergola or awning, heat plus light | Eclipse Smart-Heat Electric (pole mount) | about 121 ft² | Eclipse controller, wall switch, app |
+| Covered terrace, wall or soffit | Platinum Smart-Heat Electric (2300, 3400 or 4500W) | 65–143 ft² | Affinity Smart-Heat On/Off or Dimmer controller, app |
+| Pergola or awning, heat plus light | Eclipse Smart-Heat Electric (pole mount) | about 121 ft² | Eclipse controller, app |
 | Open layout that changes nightly | Eclipse Smart-Heat Freestanding Electric | about 121 ft², and no more than 4 seats a heater | Eclipse controller [[VERIFY: controller pairing for the freestanding Eclipse — Product team]] |
 | Large open area, gas on site | Tungsten Smart-Heat Freestanding Gas (38,000 BTU, natural gas or propane) | about 215 ft², and no more than 4 seats a heater | [[VERIFY: Affinity control options for Tungsten freestanding gas — Product team]] |
-| Architectural recessed install | Tungsten Smart-Heat Electric Series II, Select (2–6 kW) or Coastal (4 and 6 kW, by the water) | approx. 65, 100, 130 or 160 ft² at 2, 3, 4 or 6 kW[^s7] | Affinity Smart-Heat On/Off or Dimmer controller, wall switch, app |
+| Architectural recessed install | Tungsten Smart-Heat Electric Series II, Select (2–6 kW) or Coastal (4 and 6 kW, by the water) | approx. 65, 100, 130 or 160 ft² at 2, 3, 4 or 6 kW[^s7] | Affinity Smart-Heat On/Off or Dimmer controller, app |
 
 Coverage varies with model, size and mounting height, and cold, exposed sites need more units for the same area. A freestanding heater serves no more than four seats, whatever its coverage, because seated guests block its radiant heat, so 40 seats need at least ten. Wi-Fi and app features – zones, schedules and timers in the Bromic Smart-Heat app – require compatible Affinity Smart-Heat® Controls, sold separately.[^s4]
 
@@ -163,7 +163,7 @@ Electric suits covered, fixed installations and avoids fuel handling, while gas 
 
 ### How many heaters does a patio need?
 
-For overhead heaters, divide the seating area (about 20 ft² a seat) by each heater's coverage adjusted for cover and climate, and round up: 40 seats, partly covered on cool evenings, is 800 ÷ (143 × 0.85) = 6.6, so seven Platinum 4500W heaters with Affinity Smart-Heat On/Off or Dimmer controls and a wall switch. Freestanding heaters serve no more than four seats each, so the same 40 seats need ten. See [how many heaters for a 40-seat patio](item:COM-IN-KB1).
+For overhead heaters, divide the seating area (about 20 ft² a seat) by each heater's coverage adjusted for cover and climate, and round up: 40 seats, partly covered on cool evenings, is 800 ÷ (143 × 0.85) = 6.6, so seven Platinum 4500W heaters with Affinity Smart-Heat On/Off or Dimmer controls and the Bromic Smart-Heat app. Freestanding heaters serve no more than four seats each, so the same 40 seats need ten. See [how many heaters for a 40-seat patio](item:COM-IN-KB1).
 
 ### Do I need a permit for patio heaters?
 

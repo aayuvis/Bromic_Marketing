@@ -118,7 +118,7 @@ Ja, mit elektrischer Strahlungswärme. Ein elektrischer Infrarot-Heizstrahler ve
 - [ ] Die Montageanleitung des Modells lesen: Abstände, Montagehöhe und Schutzart[^s1]
 - [ ] Den Strahlungsbereich frei von Kraftstoff, Farbe, Lösungsmitteln und Lagergut halten
 - [ ] Ein eigener Stromkreis, ausgelegt und installiert von einem Elektrofachbetrieb nach DIN VDE 0100 (in den USA NFPA 70)[^s9]
-- [ ] Zu jedem Heizstrahler die Steuerung: ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und ein Wandschalter. App-Timer schalten die Wärme ab, wenn Sie gehen; WLAN- und App-Funktionen setzen kompatible Affinity Controls voraus, die separat erhältlich sind.[^s8]
+- [ ] Zu jedem Heizstrahler die Steuerung: ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät. App-Timer schalten die Wärme ab, wenn Sie gehen; WLAN- und App-Funktionen setzen kompatible Affinity Controls voraus, die separat erhältlich sind.[^s8]
 
 *Klären Sie die Installation mit dem zuständigen Bauamt und einem Elektrofachbetrieb.*
 

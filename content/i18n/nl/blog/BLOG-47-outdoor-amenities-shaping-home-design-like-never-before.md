@@ -126,7 +126,7 @@ Sauna's, koudwaterbaden en hottubs vinden hun weg naar buiten. Je geniet er juis
 - **Voor een overdekte lounge of eetkamer** een ingebouwde of aan het plafond gemonteerde elektrische verwarmer, zoals Platinum Smart-Heat Electric[^s7].
 - **Voor een pergola of open terras waar ook licht telt** Eclipse Smart-Heat Electric, die warmte combineert met dimbaar licht en ca. 11 m² verwarmt[^s7].
 
-Elke verwarmer hoort bij zijn bediening: een Affinity Smart-Heat On/Off-, Dimmer- of Eclipse-regelaar, een wandschakelaar en de Bromic Smart-Heat app voor zones en schema's. Wifi- en app-functies vragen om compatibele Affinity Smart-Heat Controls, apart verkrijgbaar[^s7].
+Elke verwarmer hoort bij zijn bediening: een Affinity Smart-Heat On/Off-, Dimmer- of Eclipse-regelaar en de Bromic Smart-Heat app voor zones en schema's. Wifi- en app-functies vragen om compatibele Affinity Smart-Heat Controls, apart verkrijgbaar[^s7].
 
 Ontdek het volledige assortiment op [bromic.nl](https://www.bromic.nl/), of vraag een gratis indeling aan via [Design Your Space](https://www.bromic.com/design-your-space/) (Engelstalig).
 

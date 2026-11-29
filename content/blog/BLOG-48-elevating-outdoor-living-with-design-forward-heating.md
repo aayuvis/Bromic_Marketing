@@ -112,13 +112,13 @@ Heat and light together shape the feel of an evening outdoors. Plan the heater p
 
 ## Controls That Belong To The Design
 
-The controls deserve the same care as the heaters, so there is never a stray remote on a side table or a switch in an awkward place. Specify an Affinity Smart-Heat On/Off or Dimmer controller (or the Eclipse controller for Eclipse), a wall switch placed with the light switches, and the Bromic Smart-Heat app for zones and schedules. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately. Affinity also connects with Control4, Crestron and Lutron, though compatibility varies by system[^s4].
+The controls deserve the same care as the heaters, so there is never a stray remote on a side table or a switch in an awkward place. Specify an Affinity Smart-Heat On/Off or Dimmer controller (or the Eclipse controller for Eclipse) and the Bromic Smart-Heat app for zones and schedules. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately. Affinity also connects with Control4, Crestron and Lutron, though compatibility varies by system[^s4].
 
 ## Celebrated In The Design Press
 
 Design press has followed the move from patio to outdoor room. Green Building & Design covered it in "Outdoor Living Rooms: The Evolution of Exterior Spaces", featuring Bromic[^s3]. In Australia, Australian House & Garden featured Bromic in an article on alfresco living[^s1]. The ideas translate to US homes unchanged, with wall, ceiling and recessed heaters in place of portable units, and warmth planned as part of the outdoor room[^s1].
 
-<div class="diagram">Diagram: section through a covered terrace showing the four mountings side by side (recessed, flush ceiling, wall, pole-hung), with the heat zone under each and the wall switch beside the light switches.</div>
+<div class="diagram">Diagram: section through a covered terrace showing the four mountings side by side (recessed, flush ceiling, wall, pole-hung), with the heat zone under each and the Bromic Smart-Heat app beside the light switches.</div>
 
 ## Frequently asked
 

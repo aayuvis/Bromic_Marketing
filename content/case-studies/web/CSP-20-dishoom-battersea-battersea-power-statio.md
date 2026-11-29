@@ -59,7 +59,7 @@ sources:
 
 Dishoom opened its 235-seat restaurant at Battersea Power Station in 2023. The same Bromic staff LinkedIn posts that name Sticks'n'Sushi say Bromic Eclipse heaters are installed here too. [^s1][^s2][^s3]
 
-Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller with a wall switch and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why this story matters
 

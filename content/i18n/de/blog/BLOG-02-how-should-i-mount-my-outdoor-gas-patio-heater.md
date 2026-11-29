@@ -99,7 +99,7 @@ translation_status: machine-draft
 native_reviewer: "[[VERIFY: native reviewer — Partner Deutschland]]"
 ---
 
-Ein Bromic Gasheizstrahler kann mit seiner Halterung oder an einer Abhängestange von der Decke hängen oder auf der mitgelieferten Wandhalterung sitzen. In beiden Positionen sitzt der Heizstrahler mindestens 2,44 m über dem Boden, mit mindestens 914 mm (ca. 0,9 m) Freiraum darüber (356 mm mit Hitzeschild) und 914 mm Abstand zu brennbaren Materialien[^s2][^s3]. Jeder Heizstrahler braucht außerdem einen Stromanschluss, ein Affinity Smart-Heat On/Off-Steuergerät und einen Wandschalter.
+Ein Bromic Gasheizstrahler kann mit seiner Halterung oder an einer Abhängestange von der Decke hängen oder auf der mitgelieferten Wandhalterung sitzen. In beiden Positionen sitzt der Heizstrahler mindestens 2,44 m über dem Boden, mit mindestens 914 mm (ca. 0,9 m) Freiraum darüber (356 mm mit Hitzeschild) und 914 mm Abstand zu brennbaren Materialien[^s2][^s3]. Jeder Heizstrahler braucht außerdem einen Stromanschluss, ein Affinity Smart-Heat On/Off-Steuergerät und die Bromic Smart-Heat App.
 
 *Gasarbeiten müssen von einem Gasinstallateur und Elektroarbeiten von einem Elektrofachbetrieb ausgeführt werden, nach der Installationsanleitung und den örtlich geltenden Regeln (DVGW-TRGI bzw. TRF, DIN VDE 0100). Klären Sie die Anforderungen mit dem örtlichen Bauamt.*
 
@@ -150,7 +150,7 @@ Auch Gasheizstrahler sind auf Strom angewiesen, und die US-Produktseiten nennen 
 - **Die Erweiterungsplatine** verbindet das System mit Gebäudeleittechnik oder Hausautomation[^s3].
 - **Die Bromic Smart-Heat App** ergänzt Zonen, Zeitpläne und Timer. WLAN- und App-Funktionen erfordern kompatible Affinity Smart-Heat Steuerungen, die separat erhältlich sind[^s7].
 
-<div class="diagram">Diagramm: Seitenschnitt eines an der Decke an einer Abhängestange montierten Gasheizstrahlers mit 2,44 m zum Boden, 914 mm Freiraum darüber ohne und 356 mm mit Hitzeschild, 914 mm zu brennbaren Materialien, der Gasleitung und der Stromversorgung zum Affinity On/Off-Steuergerät und Wandschalter</div>
+<div class="diagram">Diagramm: Seitenschnitt eines an der Decke an einer Abhängestange montierten Gasheizstrahlers mit 2,44 m zum Boden, 914 mm Freiraum darüber ohne und 356 mm mit Hitzeschild, 914 mm zu brennbaren Materialien, der Gasleitung und der Stromversorgung zum Affinity On/Off-Steuergerät und die Bromic Smart-Heat App</div>
 
 ## Die Vorschriften für eine sichere Installation
 
@@ -172,6 +172,6 @@ Ja, solange die Decke darüber mindestens 914 mm Abstand zum Heizstrahler hat, o
 
 ### Brauchen Gasheizstrahler Strom?
 
-Ja. Jeder braucht einen Stromanschluss (laut US-Produktseiten 110 V, 2 A), ein Affinity On/Off-Steuergerät und einen Wandschalter[^s3][^s6].
+Ja. Jeder braucht einen Stromanschluss (laut US-Produktseiten 110 V, 2 A), ein Affinity On/Off-Steuergerät und die Bromic Smart-Heat App[^s3][^s6].
 
 Für eine Planung, die Höhe, Stangen und Hitzeschilde klärt, bevor Sie bestellen, nutzen Sie [Design Your Space](https://www.bromic.de/) gemeinsam mit uns.

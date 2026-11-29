@@ -117,7 +117,7 @@ Nennen Sie ein Leitprodukt und die Eigenschaften, die ein Ersatzprodukt erfülle
 - Oberfläche und Ausführung, zum Beispiel Platinum Schwarz oder Weiß, Classic oder Marine[^s4], oder Tungsten Select in Schwarz, Weiß oder Graphit (Graphit bei 4 und 6 kW)[^s8].
 - Für Tungsten Series II: IPX5; die Montage an einem einzelnen Mast, wo gewünscht; die Neigung (jedes Modell bis 45°, Halterung mit Raststufen bei 15°, 30° und 45°); und an einer geneigten Decke der Adapter für Dachneigungen von 14° bis 45°[^s8].
 - Montage – Einbausatz, Decke, Wand oder Abhängestange – als Zubehör mit eigener Position[^s5].
-- Steuerung, als Pflichtbestandteil formuliert: Affinity Smart-Heat® On/Off-, Dimmer- oder Eclipse-Steuergerät, ein manueller Wandschalter und die Bromic Smart-Heat App für Zonen, Zeitpläne und Timer. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind[^s4].
+- Steuerung, als Pflichtbestandteil formuliert: Affinity Smart-Heat® On/Off-, Dimmer- oder Eclipse-Steuergerät und die Bromic Smart-Heat App für Zonen, Zeitpläne und Timer. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind[^s4].
 - Systemintegration, wo nötig. Die Heizstrahler sind mit Control4, Crestron und Lutron kompatibel, die Kompatibilität hängt jedoch vom System ab und kann zusätzliche Integrationshardware oder Konfiguration erfordern[^s4]. Benennen Sie in der Spezifikation, wer für die Integration verantwortlich ist.
 
 ## Welche Fläche jeder Heizstrahler beheizt
@@ -141,7 +141,7 @@ Quelle: Lookbook 2026[^s4]; Tungsten Series II: Einführungsunterlagen und Entsc
 - **Installation.** Nach der Installationsanleitung des Herstellers. Bromics Hinweise setzen Mindestmontagehöhen von wenigstens ca. 1,83 m über dem Boden für die Wandmontage und wenigstens ca. 2,44 m für die Deckenmontage, je nach Leistung abweichend[^s5]. Übernehmen Sie Abstände zu brennbaren Materialien aus der Anleitung selbst, nicht aus einer Schätzung in der Spezifikation.
 - **Elektrische Anschlüsse.** Durch das Gewerk Elektro, an Stromkreisen, die für die Last der Heizstrahler bemessen sind. Die US-Regeln des NEC für fest installierte elektrische Raumheizungen bemessen die Leiter von Endstromkreisen mit mindestens 125 % der Last[^s7]; in Deutschland bemisst der Elektroplaner Leitungen und Schutzorgane nach DIN VDE 0100 und bestätigt die geltenden Regeln. [[VERIFY: aktuelle VDE- und DVGW-Regeln für Heizstrahler im Außenbereich — Partner Deutschland]]
 - **Steuerung.** Steuergeräte an einem Ort montieren, der so geschützt ist, wie die Anleitung es verlangt, Zonen und Zeitpläne programmieren und dort, wo Energievorschriften gelten, eine automatische Abschaltung vorsehen. Im US-Bundesstaat Washington etwa verlangt die Energievorschrift für Gewerbebauten, dass Wärme im Außenbereich als Strahlung erzeugt und über Präsenzmelder oder Zeitschaltung gesteuert wird[^s6].
-- **Qualitätskontrolle vor Ort und Einweisung.** Jede Zone prüfen und dem Bauherrn anschließend App, Wandschalter und Zeitpläne zeigen.
+- **Qualitätskontrolle vor Ort und Einweisung.** Jede Zone prüfen und dem Bauherrn anschließend App und Zeitpläne zeigen.
 
 ## Ihre Entwurfsabsicht durch die Vergabe tragen
 
@@ -152,7 +152,7 @@ Schreiben Sie die Leistung in die Punkte, die ein Ersatzprodukt am wenigsten erf
 - [ ] Abschnitt 23 83 33 (Elektro) oder 23 83 26 (Gas), mit Verweis auf Division 26 (in Deutschland: LV-Positionen für Heizstrahler und Gewerk Elektro)
 - [ ] Leitprodukt mit Modell, Leistung, Spannung, Oberfläche, Ausführung
 - [ ] Montagezubehör (Einbausatz, Stange) als eigene Position
-- [ ] Affinity-Steuerung und Wandschalter spezifiziert; Verantwortung für App und Integration zugewiesen
+- [ ] Affinity-Steuerung spezifiziert; Verantwortung für App und Integration zugewiesen
 - [ ] Plan der Heizflächen beigefügt; Montagehöhen im Schnitt dargestellt
 - [ ] Abstände mit Verweis auf die Installationsanleitung
 - [ ] Steuerung nach Energievorschriften (Zeitschaltung oder Präsenzmelder), wo gefordert
@@ -168,7 +168,7 @@ Wir empfehlen 23 83 33 Electric Radiant Heaters für fest installierte Elektroge
 Nein. Unit Heaters sind Geräte mit Gebläse und Konvektion, und im Freien steigt die warme Luft, die sie erzeugen, auf und wird fortgeweht, während das Produkt, das Sie spezifizieren, ein Strahlungsheizer ist.
 
 ### Sollte die Steuerung im Abschnitt des Heizstrahlers spezifiziert werden?
-Ja. Spezifizieren Sie Affinity-Steuergerät, Wandschalter und App mit dem Heizstrahler und stimmen Sie die Verdrahtung mit dem Gewerk Elektro ab. Eine Steuerung, die „durch Dritte“ erfolgen soll, ist die häufigste Lücke bei der Übergabe.
+Ja. Spezifizieren Sie Affinity-Steuergerät und App mit dem Heizstrahler und stimmen Sie die Verdrahtung mit dem Gewerk Elektro ab. Eine Steuerung, die „durch Dritte“ erfolgen soll, ist die häufigste Lücke bei der Übergabe.
 
 ### Lassen sich Heizstrahler an Crestron, Control4 oder Lutron anbinden?
 Ja, über Affinity Smart-Heat Controls. Die Kompatibilität ist unterschiedlich und kann zusätzliche Integrationshardware oder Konfiguration erfordern[^s4]; weisen Sie die Integration daher einem benannten Gewerk zu.

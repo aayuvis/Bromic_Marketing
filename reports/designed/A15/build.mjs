@@ -129,7 +129,7 @@ const p5 = `<section class="page p5">
       ${row('Output and finish', `2300 W or 3400 W; Black or White${sup(5)}`, '3400 W or 4500 W; Black or White', 'Platinum 3400 W or 4500 W; Eclipse with dimmable rim lighting, Black')}
       ${row('Approx. coverage per heater', `65–143 ft² by model${sup(5)}`, '65–143 ft² by model', 'Platinum 65–143 ft²; Eclipse 121 ft²; Tungsten 64–144 ft²')}
       ${row('Mounting', 'Wall or ceiling bracket', `Recess kit${sup(6)}`, 'Recess kit; Eclipse on single, double or curved pole')}
-      ${row('Controls (required)', 'Affinity Smart-Heat On/Off controller + manual wall switch', 'Affinity Smart-Heat Dimmer controller + manual wall switch + Bromic Smart-Heat app (schedules, timers)', `Affinity Dimmer controller (Platinum) + Affinity Eclipse controller + wall switches + app with zones; integration with Control4, Crestron or Lutron where the home has it (compatibility varies; may need extra integration hardware)${sup(5)}`)}
+      ${row('Controls (required)', 'Affinity Smart-Heat On/Off controller', 'Affinity Smart-Heat Dimmer controller + Bromic Smart-Heat app (schedules, timers)', `Affinity Dimmer controller (Platinum) + Affinity Eclipse controller + app with zones; integration with Control4, Crestron or Lutron where the home has it (compatibility varies; may need extra integration hardware)${sup(5)}`)}
       ${row('Zones', 'One', 'One or two', 'Two or more (dining, lounge)')}
       ${row('Pre-wire scope', 'Dedicated circuit(s), box at heater, box at switch', 'Dedicated circuits, recess framing and blocking, controller location, Wi-Fi coverage', 'As Better, plus pendant structure, extra zone circuits, integrator coordination')}
       ${row('Price · cost · lead time', TC, TC, TC)}
@@ -152,7 +152,7 @@ const p6 = `<section class="page p6">
     <h2>Warmth Where Everyone Sits</h2>
     <p class="lede">A wall- or ceiling-mounted Platinum heater is aimed at the table and runs on one zone, with one switch and one controller. It is the simplest pre-wire and the easiest line to add to the options sheet, and Marine variants suit coastal lots.${sup(5)}</p>
     <div class="rows tierrows">
-      <div><b>Controls</b><span>Affinity Smart-Heat On/Off controller + manual wall switch</span></div>
+      <div><b>Controls</b><span>Affinity Smart-Heat On/Off controller and the Bromic Smart-Heat app</span></div>
       <div><b>Pre-wire</b><span>Dedicated circuit(s), box at heater, box at switch</span></div>
     </div>
   </div>
@@ -163,7 +163,7 @@ const p6 = `<section class="page p6">
     <h2>Heat You Can Feel, Not See</h2>
     <p>Platinum sits recessed flush into the soffit with Bromic's recess kit, so the ceiling stays clean and uncluttered.${sup(6)} The Affinity Dimmer controller lets owners soften the heat on mild nights, and the Smart-Heat app sets schedules and timers. This is the tier to show in your model home.</p>
     <div class="rows tierrows">
-      <div><b>Controls</b><span>Affinity Smart-Heat Dimmer controller + manual wall switch + Bromic Smart-Heat app</span></div>
+      <div><b>Controls</b><span>Affinity Smart-Heat Dimmer controller + Bromic Smart-Heat app</span></div>
       <div><b>Pre-wire</b><span>Dedicated circuits, recess framing and blocking, controller location, Wi-Fi coverage</span></div>
     </div>
   </div>
@@ -179,7 +179,7 @@ const p7 = `<section class="page p7">
     <h2>A Complete Outdoor Room</h2>
     <p>Recessed Platinum warms the lounge while Eclipse pendants bring heat and light together over the dining table, each on its own zone and tied into the home's automation where it has one. For buyers who want the newest design, offer Tungsten Select or Coastal as the recessed heater.</p>
     <div class="rows tierrows light">
-      <div><b>Controls</b><span>Affinity Dimmer controller (Platinum) + Affinity Eclipse controller + wall switches + app with zones; Control4, Crestron or Lutron where the home has it${sup(5)}</span></div>
+      <div><b>Controls</b><span>Affinity Dimmer controller (Platinum) + Affinity Eclipse controller + app with zones; Control4, Crestron or Lutron where the home has it${sup(5)}</span></div>
       <div><b>Pre-wire</b><span>As Better, plus pendant structure, extra zone circuits, integrator coordination</span></div>
     </div>
   </div>

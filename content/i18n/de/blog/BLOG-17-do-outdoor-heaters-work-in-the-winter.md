@@ -117,9 +117,9 @@ Mittelwellige Heizstrahler schneiden am besten ab. Die elektrischen Heizstrahler
 
 | Fläche | Heizstrahler | Heizfläche (ca.) | Steuerung |
 |---|---|---|---|
-| Überdachte Terrasse oder Veranda | Platinum Smart-Heat Electric | 6–13 m²[^s5] | Affinity On/Off- oder Dimmer-Steuergerät, manueller Wandschalter |
-| Überdachte Terrasse, Pergola oder Deck | Tungsten Smart-Heat Electric | 6–15 m²[^s6] | Affinity On/Off- oder Dimmer-Steuergerät, manueller Wandschalter |
-| Terrasse, die Wärme und Licht sucht | Eclipse Smart-Heat Electric | 11 m²[^s5] | Affinity Eclipse-Steuergerät oder Eclipse Dimmer, manueller Wandschalter |
+| Überdachte Terrasse oder Veranda | Platinum Smart-Heat Electric | 6–13 m²[^s5] | Affinity On/Off- oder Dimmer-Steuergerät |
+| Überdachte Terrasse, Pergola oder Deck | Tungsten Smart-Heat Electric | 6–15 m²[^s6] | Affinity On/Off- oder Dimmer-Steuergerät |
+| Terrasse, die Wärme und Licht sucht | Eclipse Smart-Heat Electric | 11 m²[^s5] | Affinity Eclipse-Steuergerät oder Eclipse Dimmer |
 | Offene Fläche, keine feste Installation | Tungsten Smart-Heat Freestanding Gas | 20 m², windbeständig[^s5] | [[VERIFY: Steuerungsmöglichkeiten — Produktteam]] |
 
 Im Winter zählt die Steuerung umso mehr. Mit dem Dimmer erhöhen Sie die Wärme, wenn der Abend kühler wird, und Zeitpläne und Timer der Smart-Heat-App sorgen dafür, dass der Bereich schon warm ist, wenn Sie hinaustreten[^s5]. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat-Steuerungen voraus, die separat erhältlich sind. Wenn Sie ein Steuergerät im Freien montieren möchten, prüfen Sie seine Einsatzgrenzen, denn das Affinity On/Off-Steuergerät ist für −20 °C bis 30 °C angegeben[^s6]. [[VERIFY: Werte der Produktseiten, einschließlich Betriebsbereich des Steuergeräts, mit den Datenblättern 2026 abgleichen — Produktteam]]

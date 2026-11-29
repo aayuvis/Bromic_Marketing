@@ -137,7 +137,7 @@ Elk warmteplan begint bij ons met een kaart van de plekken waar mensen samenkome
 
 Buitenwarmte is niet met een thermostaat op temperatuur te houden, dus de bediening bepaalt hoe je opdrachtgever er elke avond van geniet.[^s2] Elke verwarmer hoort bij zijn regelaar:
 
-- **Platinum en Tungsten Smart-Heat Electric:** een Affinity Smart-Heat On/Off- of Dimmer-regelaar en een handmatige wandschakelaar.
+- **Platinum en Tungsten Smart-Heat Electric:** een Affinity Smart-Heat On/Off- of Dimmer-regelaar en de Bromic Smart-Heat app.
 - **Eclipse:** de Affinity Smart-Heat Eclipse-regelaar, die het vermogen schakelt tussen 33, 66 en 100% en de randverlichting dimt.[^s3]
 - **De app:** zones, schema's en timers via de Bromic Smart-Heat app. Wifi- en app-functies vragen om compatibele Affinity Smart-Heat Controls, apart verkrijgbaar.[^s3]
 
@@ -169,7 +169,7 @@ Dat hangt af van het gebouw, en juist daarom loont het om het vroeg te begroten.
 
 ### Moet ik de bediening apart voorschrijven?
 
-Ja. Platinum en Tungsten Electric hebben een Affinity On/Off- of Dimmer-regelaar en een wandschakelaar nodig, en Eclipse heeft de Eclipse-regelaar nodig. App-functies vragen om compatibele Affinity-bediening, apart verkrijgbaar.
+Ja. Platinum en Tungsten Electric hebben een Affinity On/Off- of Dimmer-regelaar en de Bromic Smart-Heat app nodig, en Eclipse heeft de Eclipse-regelaar nodig. App-functies vragen om compatibele Affinity-bediening, apart verkrijgbaar.
 
 ### Kan Bromic helpen met de indeling?
 

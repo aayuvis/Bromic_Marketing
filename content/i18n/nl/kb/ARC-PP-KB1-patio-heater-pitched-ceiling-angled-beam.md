@@ -82,6 +82,6 @@ Bron: lanceringspresentatie Series II.[^s1]
 - [ ] Helling van het plafond of de balk, en het gat van de adapter dat erbij hoort
 - [ ] Massieve klossen tussen de spanten op elke positie
 - [ ] Montagehoogte tot de vloer en kanteling naar de zitplaatsen
-- [ ] Een eigen groep, een Affinity Smart-Heat On/Off- of Dimmer-regelaar en een wandschakelaar. Wifi- en appfuncties vereisen compatibele Affinity-bediening, apart verkrijgbaar.[^s3]
+- [ ] Een eigen groep, een Affinity Smart-Heat On/Off- of Dimmer-regelaar en de Bromic Smart-Heat app. Wifi- en appfuncties vereisen compatibele Affinity-bediening, apart verkrijgbaar.[^s3]
 
 *Stem de bevestiging af met de installatiehandleiding, uw gemeente en een erkende installateur; elektrisch werk volgens NEN 1010.*

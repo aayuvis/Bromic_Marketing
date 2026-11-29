@@ -77,7 +77,7 @@ translation_of: BLOG-31
 translation_status: machine-draft
 native_reviewer: "[[VERIFY: native reviewer — Partner Deutschland]]"
 ---
-Platinum Smart-Heat Electric ist ein flacher, geschlossener Strahlungsheizer, der Ihren Entwürfen eine feine, gezielte Wärme gibt, in drei Leistungen: 2300 W für ca. 6 m², 3400 W für ca. 10 m² und 4500 W für ca. 13 m².[^s2] Es gibt ihn in Schwarz oder Weiß, in der Classic-Ausführung oder in seewasserbeständigem Edelstahl, und er wird an der Wand, an einer Deckenstange oder mit einem von zwei Einbausätzen bündig eingelassen montiert.[^s1] Jede Installation wird mit einem Affinity-Steuergerät oder einem manuellen Wandschalter kombiniert, die separat erhältlich sind.[^s2]
+Platinum Smart-Heat Electric ist ein flacher, geschlossener Strahlungsheizer, der Ihren Entwürfen eine feine, gezielte Wärme gibt, in drei Leistungen: 2300 W für ca. 6 m², 3400 W für ca. 10 m² und 4500 W für ca. 13 m².[^s2] Es gibt ihn in Schwarz oder Weiß, in der Classic-Ausführung oder in seewasserbeständigem Edelstahl, und er wird an der Wand, an einer Deckenstange oder mit einem von zwei Einbausätzen bündig eingelassen montiert.[^s1] Jede Installation wird mit einem Affinity-Steuergerät und die Bromic Smart-Heat App kombiniert, die separat erhältlich sind.[^s2]
 
 ![Platinum Electric Heizstrahler, bündig in eine holzverkleidete Decke eingelassen, fast unsichtbar, bis er leuchtet](img:w-bromic-shoot-may-11-2023-54)
 
@@ -152,7 +152,7 @@ Ja, in der Marine-Ausführung, gefertigt aus Edelstahl AISI 316. Mehr dazu auf d
 
 ### Ist die Steuerung im Lieferumfang des Heizstrahlers enthalten?
 
-Nein. Affinity-Steuergeräte und der manuelle Wandschalter sind separat erhältlich, und jede Installation braucht eines davon.[^s2]
+Nein. Affinity-Steuergeräte und die Bromic Smart-Heat App sind separat erhältlich, und jede Installation braucht eines davon.[^s2]
 
 ### Mit welcher Spannung läuft Platinum Electric?
 

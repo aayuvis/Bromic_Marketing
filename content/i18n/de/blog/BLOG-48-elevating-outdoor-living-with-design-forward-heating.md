@@ -117,7 +117,7 @@ Die Steuerung verdient dieselbe Sorgfalt wie die Heizstrahler, damit nie eine ve
 
 Die Designpresse hat den Wandel von der Terrasse zum Außenraum begleitet. Green Building & Design berichtete darüber in „Outdoor Living Rooms: The Evolution of Exterior Spaces“ und stellte Bromic vor[^s3]. In Australien zeigte Australian House & Garden Bromic in einem Beitrag über das Leben im Freien[^s1]. Die Gedanken lassen sich unverändert übertragen: Wand-, Decken- und Einbauheizstrahler anstelle mobiler Geräte, und Wärme, die als Teil des Außenraums geplant wird[^s1].
 
-<div class="diagram">Diagramm: Schnitt durch eine überdachte Terrasse mit den vier Montagearten nebeneinander (eingelassen, bündig an der Decke, an der Wand, an der Stange abgehängt), der Wärmezone unter jedem Gerät und dem Wandschalter neben den Lichtschaltern.</div>
+<div class="diagram">Diagramm: Schnitt durch eine überdachte Terrasse mit den vier Montagearten nebeneinander (eingelassen, bündig an der Decke, an der Wand, an der Stange abgehängt), der Wärmezone unter jedem Gerät und die Bromic Smart-Heat App neben den Lichtschaltern.</div>
 
 ## Häufige Fragen
 

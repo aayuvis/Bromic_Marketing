@@ -109,7 +109,7 @@ Essen, Entspannen und Kochen verdienen jeweils eigene Wärme und eigenes Licht. 
 
 ## 6. Die Stimmung mit einem Handgriff
 
-Wahrer Luxus heißt, die Stimmung vom eigenen Platz aus zu setzen. Der Eclipse Freestanding wird mit dem Eclipse Dimmer Controller und einer Fernbedienung geliefert, die die Wärme in den Stufen 33, 66 und 100 % schalten und das Licht dimmen, ohne dass Sie aufstehen müssen.[^s1][^s2] Fest montierte Platinum- oder Tungsten-Electric-Heizstrahler laufen über ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und einen Wandschalter. Zonen, Zeitpläne und Sprachsteuerung kommen über die Bromic Smart-Heat App; WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind.[^s1] Für den Einstieg: [Smart-Heat-Steuerung](item:RES-BY-01).
+Wahrer Luxus heißt, die Stimmung vom eigenen Platz aus zu setzen. Der Eclipse Freestanding wird mit dem Eclipse Dimmer Controller und einer Fernbedienung geliefert, die die Wärme in den Stufen 33, 66 und 100 % schalten und das Licht dimmen, ohne dass Sie aufstehen müssen.[^s1][^s2] Fest montierte Platinum- oder Tungsten-Electric-Heizstrahler laufen über ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät. Zonen, Zeitpläne und Sprachsteuerung kommen über die Bromic Smart-Heat App; WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind.[^s1] Für den Einstieg: [Smart-Heat-Steuerung](item:RES-BY-01).
 
 ![Eclipse Heizstrahler mit Bogenarm über Loungesesseln auf einer Terrasse mit Blick über ein Tal bei Sonnenuntergang](img:w-bromiceclipseheater-scottsdalehome-10)
 

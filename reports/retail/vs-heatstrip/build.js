@@ -204,7 +204,7 @@ const PMATRIX = [
     ['Low-clearance recess', Y(`Worry-free: fan-cooled kit to 4500W, cavity from 180 mm ${TC}`), N('None published'), N('None published; 125 mm enclosure plus 150 mm clear'), 'bromic', ['cp', 'p7', 'hs']],
   ]],
   ['Controls', [
-    ['In the box', 'Affinity Smart-Heat' + R + ' On/Off or Dimmer, multi-zone, and a wall switch, sold separately', Y('Remote and app, 3 levels, timer'), 'Controller and remote available separately', 'heatstrip', ['cp', 'b3', 'hs']],
+    ['In the box', 'Affinity Smart-Heat' + R + ' On/Off or Dimmer, multi-zone, sold separately', Y('Remote and app, 3 levels, timer'), 'Controller and remote available separately', 'heatstrip', ['cp', 'b3', 'hs']],
   ]],
   ['Protection', [
     ['Water rating', `${v('IPX4')} ${TC}`, v('IPX5'), v('IP55'), 'heatstrip', ['cp', 'hs']],
@@ -256,7 +256,7 @@ const TMATRIX = [
     ['Low-clearance recess', Y('Worry-free, up to 6 kW: dual fan-ventilated kit, box supplied'), N('None published'), null, 'bromic', ['b2', 'd1', 'hs']],
   ]],
   ['Controls', [
-    ['In the box', `Affinity Smart-Heat${R} controls and a wall switch, sold separately`, Y('Enhance: remote and app included'), null, 'heatstrip', ['b3', 'hs']],
+    ['In the box', `Affinity Smart-Heat${R} controls, sold separately`, Y('Enhance: remote and app included'), null, 'heatstrip', ['b3', 'hs']],
   ]],
   ['Protection', [
     ['Water rating', v('IPX5'), `${v('IPX5')} Enhance · ${v('IP55')} Classic, dust-rated too`, null, 'heatstrip', ['b1', 'hs']],
@@ -271,10 +271,10 @@ const tTable = matrix(TMATRIX, ['Tungsten Series II', 'Heatstrip Classic, Enhanc
 const RECO = [
   { img: 'p-alfresco', pos: 'center 8%', name: `Platinum Smart-Heat${R} Electric`, when: 'Recommend it when',
     pts: ['The heater should all but disappear: a dark glass-ceramic face, recessed flush or slim on a wall.', 'The customer asks which heater warms more of the table: Platinum is the one measured against Heatstrip.', 'The ceiling cavity is shallow: the low-clearance kit is fan-cooled. By the sea, the 316 Marine model.'],
-    ctl: `Affinity Smart-Heat${R} Dimmer or On/Off, and a manual wall switch.`, cap: 'Platinum Electric recessed in an alfresco ceiling. Bromic photograph.', src: ['cp', 'p1', 'p2', 'p7', 'b3'] },
+    ctl: `Affinity Smart-Heat${R} Dimmer or On/Off and the Bromic Smart-Heat app.`, cap: 'Platinum Electric recessed in an alfresco ceiling. Bromic photograph.', src: ['cp', 'p1', 'p2', 'p7', 'b3'] },
   { img: 't-room', pos: 'center 45%', name: `Tungsten Smart-Heat${R} Electric Series II`, when: 'Recommend it when',
     pts: ['The heater is part of the look: black, white or graphite, front included, with three front patterns.', 'The ceiling is pitched, or the heat needs a single post or a tilt toward the seats.', 'The customer wants the longest cover: 3 years on the heater and 7 on the elements. By the sea, Coastal.'],
-    ctl: `Affinity Smart-Heat${R} Dimmer as standard, On/Off where dimming is not wanted, and a manual wall switch.`, cap: 'Tungsten Series II in a coastal outdoor room. Concept render, not a product photograph.', src: ['d1', 'b1', 'pf', 's4', 'b3'] },
+    ctl: `Affinity Smart-Heat${R} Dimmer as standard, On/Off where dimming is not wanted and the Bromic Smart-Heat app.`, cap: 'Tungsten Series II in a coastal outdoor room. Concept render, not a product photograph.', src: ['d1', 'b1', 'pf', 's4', 'b3'] },
 ];
 for (const r of RECO) cite(4, `${r.name}: ${r.pts.join(' ')} Controls: ${r.ctl}`, r.src);
 const WIFI = 'Wi-Fi and app features need compatible Affinity controls, sold separately.';
@@ -521,7 +521,7 @@ const html = `<!doctype html><html lang="en-AU"><head><meta charset="utf-8">
   if (/\bcolor|\bcenter\b|\bgray\b/i.test(words)) report.push('US spelling');
   if (/<sup|\bSOURCES\b|heatstrip\.com|cdn\.shopify|pim\.bromic/i.test(body)) report.push('a printed source or footnote marker');
   if (!/sold separately/i.test(words)) report.push('the Wi-Fi/app line is missing');
-  if (!/Affinity Smart-Heat® Dimmer or On\/Off, and a manual wall switch/.test(words) || !/Affinity Smart-Heat® Dimmer as standard/.test(words)) report.push('a range without its controls');
+  if (!/Affinity Smart-Heat® Dimmer or On\/Off and the Bromic Smart-Heat app/.test(words) || !/Affinity Smart-Heat® Dimmer as standard/.test(words)) report.push('a range without its controls');
   if (!/Classic follows in January 2027/.test(words)) report.push('Series II launch line missing');
   if (!/Wider\. Warmer\. Worry-Free Recessing\./.test(words)) report.push('platform line missing');
   if (/\bsafely\b/i.test(words)) report.push('"safely" in customer copy (owner: worry-free)');

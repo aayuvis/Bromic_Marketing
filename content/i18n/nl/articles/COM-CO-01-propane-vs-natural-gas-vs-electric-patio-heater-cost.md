@@ -169,7 +169,7 @@ Dit is een illustratie op basis van aannames voor een rekenvoorbeeld, geen offer
 
 **Aannames:** 40 zitplaatsen bij ca. 1,9 m² per zitplaats = ca. 74 m²,[^s8] deels overdekt, koele avonden (een gecombineerde factor van 0,85); 1.000 branduren per verwarmer per jaar (bijvoorbeeld 5 uur per avond, 200 avonden); de Amerikaanse tarieven hierboven, vijf jaar gelijk gehouden; propaan in flessen met ongeveer 17,8 liter bruikbare inhoud, 10 minuten per wissel, $25 per uur loonkosten inclusief lasten. Uw eigen rekening, zones en dimmen verlagen elk getal hieronder.
 
-- **Elektrisch:** 74 ÷ (13,3 × 0,85) = 6,6 → 7 × Platinum 4500W, met Affinity Smart-Heat® On/Off- of Dimmer-bediening en een wandschakelaar. 31,5 kW × 1.000 h = 31.500 kWh × $0,1407 = **$4.432 per jaar**.
+- **Elektrisch:** 74 ÷ (13,3 × 0,85) = 6,6 → 7 × Platinum 4500W, met Affinity Smart-Heat® On/Off- of Dimmer-bediening en de Bromic Smart-Heat app. 31,5 kW × 1.000 h = 31.500 kWh × $0,1407 = **$4.432 per jaar**.
 - **Aardgas:** 10 × Tungsten Freestanding Gas. Op oppervlak zou 74 ÷ (20 × 0,85) = 4,4 naar boven worden afgerond op 5, maar zittende gasten blokkeren de stralingswarmte van een vrijstaande verwarmer, dus elke verwarmer bedient niet meer dan 4 zitplaatsen: 40 ÷ 4 = 10. 10 × 11,1 kWh × 1.000 h = ca. 111.400 kWh gas (3.800 therm) × $1,01 per therm = **$3.838 per jaar**.
 - **Propaan:** dezelfde 10 verwarmers. 10 × 1,572 L × 1.000 h = ca. 15.720 L (4.153 gallon) × $2,46 per gallon = **$10.216 per jaar**, plus 15.720 ÷ 17,8 = 884 wissels × 10 min = 147 uur × $25 per uur = **$3.683 per jaar** aan arbeid.
 
@@ -189,10 +189,10 @@ Met deze aannames kost aardgas het minst in gebruik waar de leiding er al ligt, 
 
 | Locatie | Past meestal | Benodigde bediening |
 |---|---|---|
-| Overdekt terras, wand of overstek beschikbaar | Platinum Smart-Heat Electric | Affinity Smart-Heat On/Off- of Dimmer-regelaar, wandschakelaar, app |
+| Overdekt terras, wand of overstek beschikbaar | Platinum Smart-Heat Electric | Affinity Smart-Heat On/Off- of Dimmer-regelaar, app |
 | Groot open terras, gasleiding binnen bereik | Tungsten Smart-Heat Freestanding Gas op aardgas | [[VERIFY: Affinity-bedieningsopties — productteam]] |
 | Tijdelijke of seizoensopstelling, geen gas | Eclipse Smart-Heat Freestanding Electric | Eclipse-regelaar |
-| Drukke binnenstedelijke locatie met beperkingen voor propaan | Elektrisch | Affinity Smart-Heat On/Off- of Dimmer-regelaar, wandschakelaar, app |
+| Drukke binnenstedelijke locatie met beperkingen voor propaan | Elektrisch | Affinity Smart-Heat On/Off- of Dimmer-regelaar, app |
 
 Wifi- en app-functies – zones, schema's en timers – vragen om compatibele Affinity Smart-Heat® Controls, apart verkrijgbaar.[^s6] Zones zijn de sterkste hendel voor de gebruikskosten van allemaal, want een verwarmer die uit staat, kost niets.
 

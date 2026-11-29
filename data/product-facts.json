@@ -225,7 +225,7 @@
       798,
       1246
      ],
-     "controls": "Affinity On/Off or Dimmer, manual wall switch"
+     "controls": "Affinity On/Off or Dimmer"
     },
     "conflicts": [
      "Series I (2–6 kW, 65–160 ft², IPX4, 2-year heater warranty) sells through until Classic launches in January 2027. Series II Select and Coastal launched October 2026 (owner, 28 Nov 2026: 65 / 100 / 130 / 160 ft² for 2 / 3 / 4 / 6 kW)"
@@ -313,7 +313,7 @@
      "warranty": "3 years",
      "material": "304 stainless steel chassis",
      "mounting": "Wall, pole or recessed; 8 in stainless pole included; recess kits and longer poles sold separately",
-     "controls": "Not included, sold separately: Affinity On/Off or Dimmer, manual wall switch, expansion board",
+     "controls": "Not included, sold separately: Affinity On/Off or Dimmer, expansion board",
      "list_price_usd": [
       1527,
       2936
@@ -375,7 +375,7 @@
      "warranty": "3 years",
      "list_price_usd": 2849,
      "mounting": "24 in twin pole standard; 8 in, 24 in and 48 in straight, curved and wall-mount poles optional",
-     "controls": "Affinity Smart-Heat Eclipse Controller (sold separately; enables the app) or Eclipse Dimmer Controller with remote; manual wall switch"
+     "controls": "Affinity Smart-Heat Eclipse Controller (sold separately; enables the app) or Eclipse Dimmer Controller with remote"
     },
     "conflicts": [
      "Output 2900 W in the spec table vs 3000 W in the FAQ",
@@ -646,7 +646,7 @@
      "mounting": "Wall or ceiling; wall brackets included; poles optional",
      "deflector": "Recommended if clearance above is under 1,100 mm or the unit is exposed",
      "dimming": "On/off only",
-     "controls": "Affinity On/Off controller (+ expansion board for BMS), manual wall switch",
+     "controls": "Affinity On/Off controller (+ expansion board for BMS)",
      "list_price_usd": [
       2367,
       2657
@@ -703,7 +703,7 @@
      "warranty": "2 years excl. hoses and igniters",
      "mounting": "Wall or ceiling; pivot arm ±25°",
      "deflector": "Recommended if space above is under 42 in or exposed",
-     "controls": "Affinity On/Off controller (+ expansion board for BMS), manual wall switch",
+     "controls": "Affinity On/Off controller (+ expansion board for BMS)",
      "list_price_usd": [
       1828,
       2087
@@ -759,7 +759,7 @@
       3645,
       5873
      ],
-     "controls": "Affinity On/Off or Dimmer (sold separately), manual wall switch"
+     "controls": "Affinity On/Off or Dimmer (sold separately)"
     },
     "conflicts": [
      "FAQ says 314 stainless; the rest of the page says 316"
@@ -810,7 +810,7 @@
       585,
       756
      ],
-     "controls": "Affinity On/Off or Dimmer, manual wall switch, expansion board"
+     "controls": "Affinity On/Off or Dimmer, expansion board"
     },
     "conflicts": [
      "Features say up to 144 ft²; spec table says 130 / 160 ft²"

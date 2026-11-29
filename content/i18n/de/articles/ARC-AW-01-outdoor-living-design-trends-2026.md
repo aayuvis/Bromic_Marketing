@@ -158,7 +158,7 @@ Die feinsten Installationen behandeln den Heizstrahler als Deckenelement, ganz w
 
 Lassen Sie den Stil des Raums die Serie wählen. Modern, zeitgenössisch oder minimalistisch: Platinum, bündig in der Decke, und Eclipse, Wärme und Licht in einer Leuchte über dem Tisch. Übergangsstil oder Landhaus: Tungsten Select, schlank an einem einzelnen Mast in Schwarz, Weiß oder Graphit. Holz oder traditionell: Tungsten am Balken oder eingelassen, damit die Decke im Mittelpunkt bleibt. Am Wasser: Tungsten Coastal oder Platinum Electric Marine[^s11].
 
-Jeder Heizstrahler, den Sie spezifizieren, kommt mit seiner Steuerung: einem Affinity Smart-Heat® On/Off- oder Dimmer-Steuergerät (dem Eclipse-Steuergerät für Eclipse), einem Wandschalter und der Bromic Smart-Heat App für Zonen, Timer und Szenen nach Wochenplan. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind. Eine Einbindung in Control4, Crestron oder Lutron ist möglich, die Kompatibilität hängt jedoch vom System ab und kann zusätzliche Integrationshardware erfordern[^s8].
+Jeder Heizstrahler, den Sie spezifizieren, kommt mit seiner Steuerung: einem Affinity Smart-Heat® On/Off- oder Dimmer-Steuergerät (dem Eclipse-Steuergerät für Eclipse) und der Bromic Smart-Heat App für Zonen, Timer und Szenen nach Wochenplan. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind. Eine Einbindung in Control4, Crestron oder Lutron ist möglich, die Kompatibilität hängt jedoch vom System ab und kann zusätzliche Integrationshardware erfordern[^s8].
 
 ![Dachterrasse in der Stadt mit einem in eine warme Holzuntersicht eingelassenen Heizstrahler](img:t-006-016)
 

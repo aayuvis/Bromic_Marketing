@@ -137,7 +137,7 @@ Jeder Wärmeplan beginnt bei uns mit einer Karte der Orte, an denen Menschen zus
 
 Wärme im Freien lässt sich nicht über ein Thermostat halten, also ist die Steuerung die Art, wie Ihr Bauherr sie jeden Abend genießt.[^s2] Jeder Heizstrahler wird mit seinem Steuergerät kombiniert:
 
-- **Platinum und Tungsten Smart-Heat Electric:** ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und ein manueller Wandschalter.
+- **Platinum und Tungsten Smart-Heat Electric:** ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und die Bromic Smart-Heat App.
 - **Eclipse:** das Affinity Smart-Heat Eclipse-Steuergerät, das die Leistung in den Stufen 33, 66 und 100 % schaltet und den Lichtring dimmt.[^s3]
 - **Die App:** Zonen, Zeitpläne und Timer über die Bromic Smart-Heat App. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind.[^s3]
 
@@ -169,7 +169,7 @@ Das hängt vom Gebäude ab, und genau deshalb lohnt es sich, früh zu kalkuliere
 
 ### Muss ich die Steuerung separat spezifizieren?
 
-Ja. Platinum und Tungsten Electric brauchen ein Affinity On/Off- oder Dimmer-Steuergerät und einen Wandschalter, Eclipse braucht das Eclipse-Steuergerät. App-Funktionen setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind.
+Ja. Platinum und Tungsten Electric brauchen ein Affinity On/Off- oder Dimmer-Steuergerät, Eclipse braucht das Eclipse-Steuergerät. App-Funktionen setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind.
 
 ### Kann Bromic bei der Anordnung helfen?
 

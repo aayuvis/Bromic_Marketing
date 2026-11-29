@@ -65,7 +65,7 @@ In Livonia, a roof-mounted StruXure louvered pergola is attached to the house, w
 
 In both homes, Bromic heaters are built into the pergola structure, so the spaces stay inviting as temperatures drop. Neither project page gives the model or the count.
 
-[[VERIFY: which controls were installed, and how many zones — US field sales]] Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller with a wall switch and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+[[VERIFY: which controls were installed, and how many zones — US field sales]] Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why this story matters
 

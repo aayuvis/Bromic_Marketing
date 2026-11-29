@@ -73,6 +73,6 @@ Source: Bromic pergola planning guidance.[^s3]
 
 ![Tungsten Select Series II in white with the Diamond Pattern fascia](img:t2-select-white)
 
-On Tungsten Select, change the front later and the look changes without changing the heater.[^s1] Every heater comes with its controls: an Affinity Smart-Heat On/Off or Dimmer controller, or the Eclipse controller, and a wall switch. Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately.[^s2]
+On Tungsten Select, change the front later and the look changes without changing the heater.[^s1] Every heater comes with its controls: an Affinity Smart-Heat On/Off or Dimmer controller, or the Eclipse controller. Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately.[^s2]
 
 Not sure of the style? See [which heater suits my design style](item:RES-CO-KB6).

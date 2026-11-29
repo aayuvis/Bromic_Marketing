@@ -87,7 +87,7 @@ terugverdientijd rekent nog steeds met de avonden.
 opbrengt en wat u per jaar overhoudt na eten, drinken, personeel en stroom. Daaronder de terugverdientijd bij een rustig, gewoon of
 druk terras (een kwart, de helft of driekwart van de verwarmde plaatsen bezet). Als u uw gegevens deelt, voegt het volledige rapport
 de berekening regel voor regel toe, de maandtabel van de stad met de regel en de bron, waar elke extra euro naartoe gaat, de kaspositie over drie jaar, de verwarmers en de bediening
-die de installatiekosten moeten dekken (Affinity Smart-Heat-regelaar, wandschakelaar, app) en elke aanname met haar bron.
+die de installatiekosten moeten dekken (Affinity Smart-Heat-regelaar, app) en elke aanname met haar bron.
 
 ## Het denkwerk achter de getallen
 

@@ -66,6 +66,6 @@ Many modern rooms take both: Platinum over the lounge, Eclipse over the dining t
 
 ## Every Style Comes With Its Controls
 
-Whatever the look, every heater leaves with its controls: an Affinity Smart-Heat On/Off or Dimmer controller for Tungsten and Platinum, the Affinity Eclipse controller for Eclipse, and a wall switch.[^s1] Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately.[^s3]
+Whatever the look, every heater leaves with its controls: an Affinity Smart-Heat On/Off or Dimmer controller for Tungsten and Platinum, the Affinity Eclipse controller for Eclipse.[^s1] Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately.[^s3]
 
 For colours to match a frame, see [heater colours and finishes](item:RES-CO-KB7). Bromic's design service will place and draw the heaters for your space.[^s3]

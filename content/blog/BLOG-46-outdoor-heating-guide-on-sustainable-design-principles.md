@@ -45,7 +45,7 @@ sources:
     title: "Lookbook 2026"
     year: 2026
     url: sources/Bromic_Lookbook_2026.pdf
-    supports: "Affinity Smart-Heat Controls (On/Off, Dimmer, Eclipse controller, wall switch); Smart-Heat app zones, schedules, timers; Wi-Fi and app need compatible Affinity controls, sold separately; Platinum Smart-Heat Electric 2300/3400/4500 W, approx. 65–143 ft²"
+    supports: "Affinity Smart-Heat Controls (On/Off, Dimmer, Eclipse controller); Smart-Heat app zones, schedules, timers; Wi-Fi and app need compatible Affinity controls, sold separately; Platinum Smart-Heat Electric 2300/3400/4500 W, approx. 65–143 ft²"
     verified: true
   - id: s4
     publisher: Bromic Heating

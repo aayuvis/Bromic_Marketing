@@ -66,7 +66,7 @@ In het Amerikaanse voorbeeld komt die hoeveelheid propaan, in flessen met 17,8 l
 
 ## De juiste keuze voor uw terras
 
-- Op een overdekt terras met een muur of overstek om aan te monteren: Platinum Smart-Heat Electric met een Affinity Smart-Heat On/Off- of Dimmer-regelaar en een wandschakelaar.
+- Op een overdekt terras met een muur of overstek om aan te monteren: Platinum Smart-Heat Electric met een Affinity Smart-Heat On/Off- of Dimmer-regelaar en de Bromic Smart-Heat app.
 - Bij een open opstelling met stroom in de buurt: Eclipse Smart-Heat Freestanding Electric met de Eclipse-regelaar.
 - Waar geen stroom is, de opstelling flexibel is en propaan is toegestaan: Tungsten Smart-Heat Freestanding Gas. [[VERIFY: Affinity-bediening voor de vrijstaande Tungsten-gasverwarmer — productteam]]
 

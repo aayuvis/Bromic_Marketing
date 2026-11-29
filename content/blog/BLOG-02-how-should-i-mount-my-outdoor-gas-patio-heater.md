@@ -45,14 +45,14 @@ sources:
     title: "Platinum Smart-Heat Gas product page (data/product-facts.json site block)"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-gas/
-    supports: "23,600 BTU/h, 160 ft², 33 lb; 39,800 BTU/h, 215 ft², 44 lb; NG or LPG; 110 V, 2 A; at least 96 in; wall or ceiling, wall brackets included; on/off only; deflector recommended if clearance above is under 1,100 mm; Affinity On/Off controller (+ expansion board for BMS), manual wall switch"
+    supports: "23,600 BTU/h, 160 ft², 33 lb; 39,800 BTU/h, 215 ft², 44 lb; NG or LPG; 110 V, 2 A; at least 96 in; wall or ceiling, wall brackets included; on/off only; deflector recommended if clearance above is under 1,100 mm; Affinity On/Off controller (+ expansion board for BMS)"
     verified: false
   - id: s4
     publisher: Bromic Heating
     title: "Tungsten Smart-Heat Gas product page (data/product-facts.json site block)"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-gas/
-    supports: "160 and 215 ft² models, 33 and 44 lb; 110 V, 2 A; at least 96 in, optimum 8 ft; pivot arm ±25°; deflector recommended if space above is under 42 in; Affinity On/Off controller (+ expansion board for BMS), manual wall switch"
+    supports: "160 and 215 ft² models, 33 and 44 lb; 110 V, 2 A; at least 96 in, optimum 8 ft; pivot arm ±25°; deflector recommended if space above is under 42 in; Affinity On/Off controller (+ expansion board for BMS)"
     verified: false
   - id: s5
     publisher: Bromic Heating
@@ -63,7 +63,7 @@ sources:
     verified: false
   - id: s6
     publisher: Bromic Heating
-    title: "Affinity Smart-Heat On/Off controller and manual wall switch pages"
+    title: "Affinity Smart-Heat On/Off controller and the Bromic Smart-Heat app pages"
     year: 2026
     url: https://www.bromic.com/product/affinity-smart-heat-on-off-controllers/
     supports: "On/Off controller 1, 2 or 5 channels, up to 10 gas heaters per channel; manual wall switch 20 A, 120–277 V, compatible with Tungsten and Platinum gas and electric"
@@ -98,7 +98,7 @@ sources:
     verified: true
 ---
 
-A Bromic gas heater can hang from the ceiling on its bracket or a drop pole, or sit on the wall bracket supplied with it. In either position the heater sits at least 96 in above the floor, with at least 36 in clear above it (14 in with a heat deflector) and 36 in from combustibles[^s2][^s3]. Each heater also needs a 110 V supply, an Affinity Smart-Heat On/Off controller and a wall switch.
+A Bromic gas heater can hang from the ceiling on its bracket or a drop pole, or sit on the wall bracket supplied with it. In either position the heater sits at least 96 in above the floor, with at least 36 in clear above it (14 in with a heat deflector) and 36 in from combustibles[^s2][^s3]. Each heater also needs a 110 V supply, an Affinity Smart-Heat On/Off controller and the Bromic Smart-Heat app.
 
 *Gas work must be done by a licensed gas fitter and electrical work by a licensed electrician, to the installation manual and the codes adopted locally. Confirm requirements with the local building authority.*
 
@@ -149,7 +149,7 @@ Gas heaters still rely on electricity, and each takes a 110 V, 2 A supply for ig
 - **The expansion board** connects the system to a building management or home automation system[^s3].
 - **The Bromic Smart-Heat app** adds zones, schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s7].
 
-<div class="diagram">Diagram: side section of a ceiling-mounted gas heater on a drop pole, showing 96 in to floor, 36 in above without deflector and 14 in with, 36 in to combustibles, the gas line and the 110 V supply to the Affinity On/Off controller and wall switch</div>
+<div class="diagram">Diagram: side section of a ceiling-mounted gas heater on a drop pole, showing 96 in to floor, 36 in above without deflector and 14 in with, 36 in to combustibles, the gas line and the 110 V supply to the Affinity On/Off controller and the Bromic Smart-Heat app</div>
 
 ## The Codes Behind A Safe Installation
 
@@ -171,6 +171,6 @@ Yes, as long as the ceiling above is at least 36 in clear of the heater, or 14 i
 
 ### Do gas heaters need electricity?
 
-Yes. Each needs a 110 V, 2 A supply, an Affinity On/Off controller and a wall switch[^s3][^s6].
+Yes. Each needs a 110 V, 2 A supply, an Affinity On/Off controller and the Bromic Smart-Heat app[^s3][^s6].
 
 For a layout that settles the height, poles and deflectors before you order, [Design Your Space](https://www.bromic.com/design-your-space/) with us.

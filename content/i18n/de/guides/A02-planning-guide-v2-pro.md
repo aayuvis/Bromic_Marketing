@@ -260,7 +260,7 @@ Kommt die Wärme spät, kommt sie oft als Aufputz-Installation, als Decke, die n
 | 02 | Wie offen ist der Bereich? | Konfiguration, Wände und Öffnungen: entscheidet über Gas oder Strom |
 | 03 | Woran kann die Wärme hängen? | Montage je Fläche, Höhen über Fertigfußboden, Einbaudetails |
 | 04 | Wie kühl sind die Abende? | Überdachungs- und Klimafaktor angegeben; Montagehöhe je Nutzung |
-| 05 | Welcher Heizstrahler, wie viele, welche Steuerung? | Modell und Anzahl je Zone, Steuergerät und Kanäle, Wandschalter, App oder GLT |
+| 05 | Welcher Heizstrahler, wie viele, welche Steuerung? | Modell und Anzahl je Zone, Steuergerät und Kanäle, App oder GLT |
 | 06 | Liegt der Strom, bevor die Decke geschlossen wird? | Stromaufnahme je Heizstrahler, Stromkreise, Gasleistung, Rohinstallation, Vorschriften |
 
 ## Frage 01. Die Wärme kartieren, bevor die Decke voll ist
@@ -445,7 +445,7 @@ Immer mehr Städte beschränken neue Gasanschlüsse und mobile Flüssiggasgerät
 | Platinum 4500 W | 13,3[^s5] |
 | Freistehend, Gas | 20,0[^s12] |
 
-**Rechenbeispiel.** Eine überdachte Speiseterrasse von 7,3 × 4,9 m, zwei Seiten offen, kühle Abende: ca. 35,7 m², etwa 19 Sitzplätze. Tungsten Electric 6000 W: 14,9 × 1,1 × 0,85 = ca. 13,9 m² wirksam; 35,7 ÷ 13,9 = 2,6, also **drei Heizstrahler** in einer Reihe, jeder an einem eigenen Kanal eines Affinity Smart-Heat Dimmers (ein Steuergerät mit 5 Kanälen), mit Wandschalter und App.
+**Rechenbeispiel.** Eine überdachte Speiseterrasse von 7,3 × 4,9 m, zwei Seiten offen, kühle Abende: ca. 35,7 m², etwa 19 Sitzplätze. Tungsten Electric 6000 W: 14,9 × 1,1 × 0,85 = ca. 13,9 m² wirksam; 35,7 ÷ 13,9 = 2,6, also **drei Heizstrahler** in einer Reihe, jeder an einem eigenen Kanal eines Affinity Smart-Heat Dimmers (ein Steuergerät mit 5 Kanälen) und App.
 
 Rechnen Sie jede Zone mit dem kostenlosen [Rechner „Wie viele Heizstrahler?"](asset:A03) durch, und senden Sie den Plan dann an den Bromic Planungsservice für Zeichnungen der Heizflächen.
 
@@ -474,7 +474,7 @@ Alle Werte sind W ÷ 230 V. Die Produktseiten veröffentlichen Stromwerte nur f�
 
 ### Die Steuerung mit jedem Heizstrahler ausschreiben
 
-Zonierung ist die Effizienzstrategie: ein Kanal je Zone, die für sich öffnet, jede auf ihrer eigenen Stufe[^s25]. Jede Heizstrahlerliste erhält eine Zeile für die Steuerung: Steuergerät und Kanäle, Wandschalter, und App oder GLT.
+Zonierung ist die Effizienzstrategie: ein Kanal je Zone, die für sich öffnet, jede auf ihrer eigenen Stufe[^s25]. Jede Heizstrahlerliste erhält eine Zeile für die Steuerung: Steuergerät und Kanäle und App oder GLT.
 
 | Element | Kanäle | Leistung je Kanal (US-Angaben) | Ausschreiben mit |
 |---|---|---|---|
@@ -486,7 +486,7 @@ Zonierung ist die Effizienzstrategie: ein Kanal je Zone, die für sich öffnet, 
 
 **Heizstrahler an einem Kanal:** Tungsten 2000 W × 3, 3000 W × 2, 4000 oder 6000 W × 1; Platinum 2300 W × 2, 3400 oder 4500 W × 1; Cobalt × 1; Eclipse × 1 an einem Eclipse-Steuergerät; fest eingebautes Gas bis zu 10 an einem On/Off-Steuergerät[^s13]. Der Stromkreis kann eine noch niedrigere Grenze setzen.
 
-**Die Funktionsbeschreibung festlegen.** Weil der GLT-Modus die App deaktiviert[^s17], wählen Sie einen Weg und schreiben ihn fest. Bei Weg A steuern App und Wandschalter Zeitpläne und Handbedienung. Bei Weg B steuert die GLT jede Zone über die Ethernet- oder 0–10-V-Schnittstelle der Erweiterungsplatine, mit dem Wandschalter als örtlicher Bedienung. Zeichnen Sie das Steuergerät, seine Daten- und Stromleitungen und den Kanal jeder Zone in den Steuerungsplan.
+**Die Funktionsbeschreibung festlegen.** Weil der GLT-Modus die App deaktiviert[^s17], wählen Sie einen Weg und schreiben ihn fest. Bei Weg A steuern App Zeitpläne und Handbedienung. Bei Weg B steuert die GLT jede Zone über die Ethernet- oder 0–10-V-Schnittstelle der Erweiterungsplatine als örtlicher Bedienung. Zeichnen Sie das Steuergerät, seine Daten- und Stromleitungen und den Kanal jeder Zone in den Steuerungsplan.
 
 Die Steuergeräte sind nach IP54 geschützt, −20 bis 30 °C; WLAN 2,4 GHz, Bluetooth ca. 9 m, optional Ethernet; UL 60730-1[^s13]. WLAN- und App-Funktionen setzen eine kompatible Affinity Smart-Heat Steuerung voraus, separat erhältlich. Die Kompatibilität mit Control4, Crestron und Lutron ist unterschiedlich und kann zusätzliche Hardware erfordern[^s2][^s17]. [[VERIFY: Kanalleistung der Steuergeräte, Kompatibilität mit Cobalt und Gas (Datentabelle gegenüber FAQ), und Steuerung des Tungsten Freestanding Gas — Produktteam]]
 
@@ -509,7 +509,7 @@ Zone, Heizstrahler, Montage, Steuerung und Stromkreise für sechs Bereiche, jede
 | Zone | 7,3 × 4,9 m, ca. 35,7 m², etwa 19 Sitzplätze; überdacht, zwei Seiten offen | 6,1 × 4,3 m, ca. 26 m², etwa 14 Sitzplätze; überdacht, zwei Seiten mit Screens |
 | Heizstrahler | 3 × Tungsten Smart-Heat Electric 6000 W, eingelassen, in einer Reihe | 2 × Tungsten Smart-Heat Electric 6000 W |
 | Montage | Einbausätze zwischen den Balken, ca. 2,44 m oder höher über dem Fertigfußboden | Adapter für geneigte Decken an jeder Traufe; Stange senkrecht, Heizstrahler waagerecht |
-| Steuerung | Affinity Smart-Heat Dimmer, 5 Kanäle (ein Heizstrahler je Kanal), Wandschalter, App | Affinity Smart-Heat Dimmer, 2 Kanäle, Wandschalter, App |
+| Steuerung | Affinity Smart-Heat Dimmer, 5 Kanäle (ein Heizstrahler je Kanal), App | Affinity Smart-Heat Dimmer, 2 Kanäle, App |
 | Stromkreise | 3 × ca. 26,1 A bei 230 V | 2 × ca. 26,1 A bei 230 V |
 | Platzierung | Eine Reihe parallel zur offenen Kante, über Tisch und Lounge; die Zonen treffen sich und überlappen | Ein Heizstrahler an der Hauswand über dem Sofa, einer an der offenen Seite über dem Tisch, beide zu den Sitzplätzen gerichtet |
 
@@ -524,7 +524,7 @@ Zone, Heizstrahler, Montage, Steuerung und Stromkreise für sechs Bereiche, jede
 | Zone | 6,7 × 4,3 m, ca. 28,6 m², etwa 15 Sitzplätze; teilweise überdacht | 9,1 × 3,0 m, ca. 27,9 m², etwa 15 Sitzplätze; überdacht |
 | Heizstrahler | 3 × Tungsten Smart-Heat Electric 4000 W | 3 × Tungsten Smart-Heat Electric 4000 W, eingelassen |
 | Montage | Einzelne Stange an den Randbalken, höchstens 30° zu den Sitzplätzen geneigt | Einbausätze in einer Reihe parallel zur Hauswand, mindestens 500 mm davon entfernt |
-| Steuerung | Affinity Smart-Heat Dimmer, 5 Kanäle (drei belegt), Wandschalter, App | Affinity Smart-Heat Dimmer, 5 Kanäle (drei belegt), Wandschalter, App |
+| Steuerung | Affinity Smart-Heat Dimmer, 5 Kanäle (drei belegt), App | Affinity Smart-Heat Dimmer, 5 Kanäle (drei belegt), App |
 | Stromkreise | 3 × ca. 17,4 A bei 230 V | 3 × ca. 17,4 A bei 230 V |
 | Platzierung | Heizstrahler an der offenen Kante wärmen nach innen, über Barhocker und Lounge, nie über dem Grill | Gleichmäßig über jeder Sitzgruppe verteilt, damit die Reihe zur Decke gehört |
 
@@ -539,7 +539,7 @@ Zone, Heizstrahler, Montage, Steuerung und Stromkreise für sechs Bereiche, jede
 | Zone | 6,1 × 3,7 m, ca. 22 m², etwa 12 Sitzplätze; überdacht, eine Seite offen | 12 Sitzplätze, ca. 22 m²; offen zum Himmel |
 | Heizstrahler | 2 × Tungsten Smart-Heat Electric 6000 W | 2 × Platinum Smart-Heat Gas ca. 11,7 kW |
 | Montage | Schräge Wandhalterungen am Glasrahmen, ca. 1,83 m oder höher über dem Fertigfußboden | An der Hauswand, ca. 2,44 m oder höher, Hitzeschilde darüber |
-| Steuerung | Affinity Smart-Heat Dimmer, 2 Kanäle, Wandschalter, App | Affinity Smart-Heat On/Off, ein Kanal (bis zu 10 Gasheizstrahler), Wandschalter, App |
+| Steuerung | Affinity Smart-Heat Dimmer, 2 Kanäle, App | Affinity Smart-Heat On/Off, ein Kanal (bis zu 10 Gasheizstrahler), App |
 | Stromkreise oder Versorgung | 2 × ca. 26,1 A bei 230 V | Gas für ca. 23,3 kW nach DVGW-TRGI bemessen; Versorgung an jedem Gerät laut Anleitung |
 | Platzierung | Hoch am Rahmen montiert und schräg nach unten auf Lounge und Esstisch gerichtet | Fest eingebautes Gas für eine große, offene Terrasse; ein Gasinstallateur verlegt die Leitung |
 
@@ -556,7 +556,7 @@ Planen Sie die Rohinstallation, solange die Decke offen ist. Dann wird die Leitu
 | 1. Rohbau | Die Position jedes Heizstrahlers markieren und Verstärkungen setzen |
 | 2. Rohinstallation | Stromkreise, Anschlussdosen, Einbausätze, der Platz des Steuergeräts |
 | 3. Decke geschlossen | Die Leitung liegt unsichtbar, genau dort, wo die Heizstrahler hängen |
-| 4. Heizstrahler montiert | Heizstrahler, Steuergerät, Wandschalter und App eingerichtet |
+| 4. Heizstrahler montiert | Heizstrahler, Steuergerät und App eingerichtet |
 
 **Checkliste Rohinstallation**
 
@@ -605,7 +605,7 @@ Senden Sie Grundrisse, Schnitte oder Fotos an den Bromic Planungsservice, und un
 - [ ] Seiten der Anleitung: Montagehöhen und Abstände
 - [ ] Zulassung und Prüfzeichen
 - [ ] Schaltplan, Stromaufnahme und Stromkreisliste
-- [ ] Steuerungsliste: Steuergerät, Kanäle, Wandschalter, App oder GLT
+- [ ] Steuerungsliste: Steuergerät, Kanäle, App oder GLT
 - [ ] Details zu Einbau, Stange oder Hitzeschild
 - [ ] Heizflächenzeichnung des Planungsservice; Garantiebedingungen
 

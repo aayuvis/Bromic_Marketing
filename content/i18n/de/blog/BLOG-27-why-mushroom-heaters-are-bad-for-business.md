@@ -161,7 +161,7 @@ Für Ihren Betrieb multiplizieren Sie den Jahresverbrauch mit Ihrem Preis je Lit
 |---|---|---|
 | Offene Terrasse, wechselnde Anordnung | Tungsten Smart-Heat Freestanding Gas | [[VERIFY: Steuerungsmöglichkeiten für Tungsten Freestanding Gas — Produktteam]] |
 | Gasleitung in Reichweite | Tungsten Freestanding Gas mit Erdgas | wie oben |
-| Überdachte Terrasse, Untersicht oder Wand | Platinum Smart-Heat Electric | Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät, Wandschalter, App |
+| Überdachte Terrasse, Untersicht oder Wand | Platinum Smart-Heat Electric | Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät, App |
 | Flüssiggas eingeschränkt | Elektro | Affinity-Steuergeräte wie oben |
 
 Fest installierte elektrische Wärme mit Affinity-Steuerung lässt sich nach Bereichen in Zonen teilen und auf Ihre Reservierungen abstimmen, sodass ein ausgeschalteter Heizstrahler überhaupt nichts kostet. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind.[^s6] Entdecken Sie Heizstrahler für die Gastronomie und unsere freistehenden Heizstrahler auf [bromic.de](https://www.bromic.de/).

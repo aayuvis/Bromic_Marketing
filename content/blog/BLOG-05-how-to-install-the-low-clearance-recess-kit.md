@@ -52,7 +52,7 @@ sources:
     title: "Platinum Smart-Heat Electric product page (data/product-facts.json site block)"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-electric/
-    supports: "2300/3400/4500 W: 17/22/33 lb; 9.6/14.2/18.8 A at 240 V; 11.1/16.3/21.6 A at 208 V; ceiling at least 96 in; controls sold separately: Affinity On/Off or Dimmer, manual wall switch, expansion board"
+    supports: "2300/3400/4500 W: 17/22/33 lb; 9.6/14.2/18.8 A at 240 V; 11.1/16.3/21.6 A at 208 V; ceiling at least 96 in; controls sold separately: Affinity On/Off or Dimmer, expansion board"
     verified: false
   - id: s5
     publisher: Bromic Heating
@@ -84,7 +84,7 @@ sources:
     verified: true
 ---
 
-The Low Clearance Recess Kit sets a Platinum Electric heater flush into a ceiling cavity as shallow as 7.1 in, between standard joists. You cut the opening for the wattage, fix the recess box to the joists, fit the trim, connect the heater cable and the separate fan supply in the terminal box, then hook the heater into the box and tighten it flush. It is wired with an Affinity Smart-Heat controller and a wall switch.
+The Low Clearance Recess Kit sets a Platinum Electric heater flush into a ceiling cavity as shallow as 7.1 in, between standard joists. You cut the opening for the wattage, fix the recess box to the joists, fit the trim, connect the heater cable and the separate fan supply in the terminal box, then hook the heater into the box and tighten it flush. It is wired with an Affinity Smart-Heat controller.
 
 *This is a summary. The [installation manual](https://pim.bromic.com/wp-content/uploads/2021/08/Platinum-Electric-Low-Clearance-Ceiling-Recess-Instruction-Manual-REV3.pdf) governs every step[^s7]. A licensed electrician must do the electrical work to the code adopted locally, [NFPA 70](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70) in most of the US[^s8]; confirm requirements with the local building authority.*
 
@@ -160,7 +160,7 @@ Each kit is installed with two supplies and an Affinity Smart-Heat controller:
 | Heater circuit | Dedicated, sized for continuous load; see [breaker sizing](item:BLD-IN-KB1) and [GFCI](item:BLD-BY-KB1) |
 | Kit cooling fan | Its own dedicated supply, independent of the heater[^s3] |
 | Controller | [Affinity On/Off](https://www.bromic.com/product/affinity-smart-heat-on-off-controllers/) or [Affinity Dimmer](https://www.bromic.com/product/affinity-smart-heat-dimmer-controllers/): 1, 2 or 5 channels, 6 kW per channel at 208–277 V[^s5] |
-| Switch | [Manual wall switch](https://www.bromic.com/product/manual-wall-switch/), 20 A, 120–277 V[^s5] |
+| Switch | 20 A, 120–277 V[^s5] |
 
 The Bromic Smart-Heat app adds zones, schedules and timers; Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s6]. A wiring guide for the kit with Affinity is on the [kit's product page](https://www.bromic.com/product/platinum-electric-low-clearance-recess-kit/)[^s3], and [Bromic Technical Support](https://www.bromic.com/contact-technical-support/) is always glad to help.
 

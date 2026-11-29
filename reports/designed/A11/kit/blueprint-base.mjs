@@ -105,7 +105,7 @@ export const d1 = `<svg viewBox="-4 0 330 280" class="dwg" role="img" aria-label
   ${lead(108, 177, 40, 262, 'HEATER FACE FLUSH WITH FINISH')}
 </svg>`;
 
-// Controls: one controller per zone, wall switch per zone, app over Wi-Fi
+// Controls: one controller per zone, app over Wi-Fi
 export const zone = (x, name, ctrl, tags) => {
   const hs = tags.map((t, i) => `<rect x="${x + 6 + i * 44}" y="146" width="36" height="12" class="heat"/><text x="${x + 24 + i * 44}" y="170" class="callt" text-anchor="middle">${t}</text>
   <line x1="${x + 24 + i * 44}" y1="128" x2="${x + 24 + i * 44}" y2="146" class="obj"/>`).join('');
@@ -116,7 +116,7 @@ export const zone = (x, name, ctrl, tags) => {
   <line x1="${x + Math.max(tags.length * 44 + 4, 100) - 9}" y1="86" x2="${x + Math.max(tags.length * 44 + 4, 100) - 9}" y2="90" class="obj"/>
   <text x="${x}" y="194" class="zonet">${name}</text></g>`;
 };
-export const controls = `<svg viewBox="0 0 450 206" class="dwg" role="img" aria-label="Control zoning diagram: one Affinity controller and one manual wall switch per zone, the app over Wi-Fi">
+export const controls = `<svg viewBox="0 0 450 206" class="dwg" role="img" aria-label="Control zoning diagram: one Affinity controller, the app over Wi-Fi">
   <rect x="150" y="6" width="150" height="30" class="box"/>
   <text x="225" y="19" class="boxt" text-anchor="middle">BROMIC SMART-HEAT APP</text><text x="225" y="30" class="boxs" text-anchor="middle">ZONES · SCHEDULES · TIMERS</text>
   <path d="M225 36 V54 M62 54 H372 M62 54 V90 M212 54 V90 M372 54 V90" class="wifi"/>

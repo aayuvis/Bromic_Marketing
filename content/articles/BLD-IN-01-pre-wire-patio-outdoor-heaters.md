@@ -155,7 +155,7 @@ Recess kits let Platinum sit flush in the ceiling cavity[^s2], and Tungsten Sele
 
 ## Placing The Controls Where The Family Will Use Them
 
-Put the controller where the family stands when they want warmth, which is usually inside, by the patio door. Every Bromic heater is paired with its controls, an Affinity Smart-Heat® On/Off or Dimmer controller (the Eclipse controller for Eclipse heaters) and a manual wall switch[^s1].
+Put the controller where the family stands when they want warmth, which is usually inside, by the patio door. Every Bromic heater is paired with its controls, an Affinity Smart-Heat® On/Off or Dimmer controller (the Eclipse controller for Eclipse heaters) and the Bromic Smart-Heat app[^s1].
 
 At rough-in:
 

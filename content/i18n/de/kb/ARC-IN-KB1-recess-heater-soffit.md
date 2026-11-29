@@ -73,11 +73,11 @@ Der Tungsten Series II mit 6 kW ist der einzige Einbau-Heizstrahler für außen 
 - [ ] Unterkonstruktion, Wechsel und Hinterlegung rund um das Einbaugehäuse
 - [ ] Montagehöhe im Schnitt: ein eingebauter Tungsten Series II mindestens 2,4 m vom Boden bis zur Front[^s4]; Deckenmontage mindestens 2,4 m, je nach Leistung höher[^s1]
 - [ ] Leitungsführung im Leerrohr und Lage der Abzweigdose
-- [ ] Lage von Steuergerät und Wandschalter
+- [ ] Lage von Steuergerät und die Bromic Smart-Heat App
 
 [[VERIFY: Ausschnittmaße des Einbausatzes je Modell — Produktteam]]
 
-Planen Sie zu jedem eingebauten Heizstrahler die Steuerung mit ein: ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät, einen Wandschalter und die Bromic Smart-Heat App. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind[^s2].
+Planen Sie zu jedem eingebauten Heizstrahler die Steuerung mit ein: ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und die Bromic Smart-Heat App. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind[^s2].
 
 Gas-Heizstrahler werden nie eingebaut; für sie gibt es stattdessen Wärmeabweiser und Deckenabhängungen[^s1][^s4]. Montagehöhen je Modell finden Sie unter [Wärmezonen](item:ARC-CO-KB3).
 

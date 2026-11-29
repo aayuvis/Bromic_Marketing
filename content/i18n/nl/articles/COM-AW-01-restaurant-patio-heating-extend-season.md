@@ -117,11 +117,11 @@ Kies op basis van de constructie, de energie ter plaatse en hoe vaak de opstelli
 
 | Situatie | Verwarmer | Verwarmd oppervlak (ca.) | Benodigde bediening |
 |---|---|---|---|
-| Overdekt terras, wand of overstek | Platinum Smart-Heat Electric (2300, 3400 of 4500 W) | 6–13 m² | Affinity Smart-Heat On/Off- of Dimmer-regelaar, wandschakelaar, app |
-| Pergola of luifel, warmte plus licht | Eclipse Smart-Heat Electric (aan een stang) | ca. 11 m² | Eclipse-regelaar, wandschakelaar, app |
+| Overdekt terras, wand of overstek | Platinum Smart-Heat Electric (2300, 3400 of 4500 W) | 6–13 m² | Affinity Smart-Heat On/Off- of Dimmer-regelaar, app |
+| Pergola of luifel, warmte plus licht | Eclipse Smart-Heat Electric (aan een stang) | ca. 11 m² | Eclipse-regelaar, app |
 | Open opstelling die elke avond verandert | Eclipse Smart-Heat Freestanding Electric | ca. 11 m², en niet meer dan 4 stoelen per verwarmer | Eclipse-regelaar [[VERIFY: koppeling van de regelaar voor de vrijstaande Eclipse — productteam]] |
 | Groot open terrein, gas ter plaatse | Tungsten Smart-Heat Freestanding Gas (11,1 kW, aardgas of propaan) | ca. 20 m², en niet meer dan 4 stoelen per verwarmer | [[VERIFY: Affinity-bedieningsopties voor Tungsten Freestanding Gas — productteam]] |
-| Architectonische inbouw | Tungsten Smart-Heat Electric Series II, Select (2–6 kW) of Coastal (4 en 6 kW, aan het water) | ca. 6, 9, 12 of 15 m² bij 2, 3, 4 of 6 kW[^s7] | Affinity Smart-Heat On/Off- of Dimmer-regelaar, wandschakelaar, app |
+| Architectonische inbouw | Tungsten Smart-Heat Electric Series II, Select (2–6 kW) of Coastal (4 en 6 kW, aan het water) | ca. 6, 9, 12 of 15 m² bij 2, 3, 4 of 6 kW[^s7] | Affinity Smart-Heat On/Off- of Dimmer-regelaar, app |
 
 [[VERIFY: welke van deze modellen en uitvoeringen (gas, propaan) in Nederland leverbaar zijn — Bromic Benelux distributor]]
 
@@ -168,7 +168,7 @@ Elektrisch past bij overdekte, vaste installaties en voorkomt het werk met brand
 
 ### Hoeveel verwarmers heeft een terras nodig?
 
-Voor verwarmers boven de tafels deelt u het zitoppervlak (ongeveer 1,9 m² per stoel) door het verwarmd oppervlak van elke verwarmer, gecorrigeerd voor overkapping en klimaat, en rondt u naar boven af: 40 stoelen, deels overdekt, op koele avonden, is 74 ÷ (13,3 × 0,85) = 6,6, dus zeven Platinum-verwarmers van 4500 W met Affinity Smart-Heat On/Off- of Dimmer-bediening en een wandschakelaar. Vrijstaande verwarmers bedienen niet meer dan vier stoelen elk, dus dezelfde 40 stoelen vragen er tien. Zie [hoeveel verwarmers voor een terras met 40 stoelen](item:COM-IN-KB1).
+Voor verwarmers boven de tafels deelt u het zitoppervlak (ongeveer 1,9 m² per stoel) door het verwarmd oppervlak van elke verwarmer, gecorrigeerd voor overkapping en klimaat, en rondt u naar boven af: 40 stoelen, deels overdekt, op koele avonden, is 74 ÷ (13,3 × 0,85) = 6,6, dus zeven Platinum-verwarmers van 4500 W met Affinity Smart-Heat On/Off- of Dimmer-bediening en de Bromic Smart-Heat app. Vrijstaande verwarmers bedienen niet meer dan vier stoelen elk, dus dezelfde 40 stoelen vragen er tien. Zie [hoeveel verwarmers voor een terras met 40 stoelen](item:COM-IN-KB1).
 
 ### Heb ik een vergunning nodig voor terrasverwarmers?
 

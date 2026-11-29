@@ -76,6 +76,6 @@ Quelle: Bromic Pergola-Planungshinweise.[^s3]
 
 ![Tungsten Select Series II in Weiß mit Diamond-Pattern-Front](img:t2-select-white)
 
-Bei Tungsten Select lässt sich die Front später tauschen, und die Optik ändert sich, ohne dass der Heizstrahler wechselt.[^s1] Jeder Heizstrahler kommt mit seiner Steuerung: ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät oder das Eclipse-Steuergerät und ein Wandschalter. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind.[^s2]
+Bei Tungsten Select lässt sich die Front später tauschen, und die Optik ändert sich, ohne dass der Heizstrahler wechselt.[^s1] Jeder Heizstrahler kommt mit seiner Steuerung: ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät oder das Eclipse-Steuergerät. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind.[^s2]
 
 Noch unsicher beim Stil? Siehe [Welcher Heizstrahler passt zu meinem Stil?](item:RES-CO-KB6)

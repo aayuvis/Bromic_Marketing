@@ -72,7 +72,7 @@ Zoals de blog hem samenvat, ziet Smith de buitenruimte niet langer als bijzaak, 
 
 Bij Bromic beleef je dat met het Affinity Smart-Heat-assortiment:[^s2]
 
-- **Een On/Off-, Dimmer- of Eclipse-regelaar**, of een handmatige wandschakelaar, bij elke geïnstalleerde verwarmer.
+- **Een On/Off-, Dimmer- of Eclipse-regelaar** en de Bromic Smart-Heat app, bij elke geïnstalleerde verwarmer.
 - **De app van Bromic** voor zones, schema's en timers.
 - **Alexa en Google Assistant**, zonder extra hardware.[^s3]
 - **Control4, Crestron en Lutron** via de ethernet- en 0–10 V-aansluiting van de Affinity-uitbreidingskaart; de compatibiliteit verschilt per systeem.[^s2][^s3]

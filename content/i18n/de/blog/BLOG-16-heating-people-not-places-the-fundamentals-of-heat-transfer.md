@@ -124,9 +124,9 @@ Der Leitfaden ordnet die Bereiche nach Anwendung, und die Mittelwelle gehört zu
 
 | Heizstrahler | Heizfläche (ca.) | Montage | Zu spezifizierende Steuerung |
 |---|---|---|---|
-| Platinum Smart-Heat Electric | 6–13 m²[^s4] | Eingelassen, Decke, Wand | Affinity On/Off- oder Dimmer-Steuergerät, manueller Wandschalter |
-| Tungsten Smart-Heat Electric | 6–15 m²[^s6] | Wand, Decke, Stange, eingelassen | Affinity On/Off- oder Dimmer-Steuergerät, manueller Wandschalter; zwei Heizelemente bei 4000 und 6000 W[^s6] |
-| Eclipse Smart-Heat Electric | 11 m²[^s4] | Einzel-, Doppel- oder gebogene Stange | Affinity Eclipse-Steuergerät oder Eclipse Dimmer, manueller Wandschalter |
+| Platinum Smart-Heat Electric | 6–13 m²[^s4] | Eingelassen, Decke, Wand | Affinity On/Off- oder Dimmer-Steuergerät |
+| Tungsten Smart-Heat Electric | 6–15 m²[^s6] | Wand, Decke, Stange, eingelassen | Affinity On/Off- oder Dimmer-Steuergerät; zwei Heizelemente bei 4000 und 6000 W[^s6] |
+| Eclipse Smart-Heat Electric | 11 m²[^s4] | Einzel-, Doppel- oder gebogene Stange | Affinity Eclipse-Steuergerät oder Eclipse Dimmer |
 
 WLAN, Zeitpläne in der App und Zonen setzen kompatible Affinity Smart-Heat-Steuerungen voraus, die separat erhältlich sind[^s4]. [[VERIFY: Werte der Produktseiten von bromic.com übernommen; mit den Datenblättern 2026 abgleichen — Produktteam]] Vergleichen Sie die [elektrischen Heizstrahler](https://www.bromic.de/) und die [Gasheizstrahler](https://www.bromic.de/), oder senden Sie Ihre Pläne an unser Team von [Design Your Space](https://www.bromic.de/) für Zeichnungen der Heizflächen.
 

@@ -88,7 +88,7 @@ for src, out, yp in json.loads(sys.argv[1]):
 
 // ---------- shared pieces ----------
 const WIFI = 'Wi-Fi and app features need compatible Affinity Smart-Heat® Controls, sold separately.';
-const QUOTE = 'Quote every heater with its Affinity Smart-Heat® Controls and a manual wall switch.';
+const QUOTE = 'Quote every heater with its Affinity Smart-Heat® Controls and the Bromic Smart-Heat app.';
 const INSTALL = 'Installation by a licensed electrician / gas fitter to local code; check every install with the local building authority.';
 const DS = 'bromic.com/design-your-space · 1-800-301-1293 · Mon–Fri 9–4 PT';
 const N = 7;
@@ -320,7 +320,7 @@ const sizing = () => {
     ${dwg}
   </figure>
   <div class="two w2">
-    <div class="note"><b>CONTROLS FOR EXAMPLE A</b><p>Affinity Dimmers at one 4500 W heater a channel – seven channels, for example a 5-channel and a 2-channel Dimmer – and a manual wall switch. Controller capacities: ${TC}</p></div>
+    <div class="note"><b>CONTROLS FOR EXAMPLE A</b><p>Affinity Dimmers at one 4500 W heater a channel – seven channels, for example a 5-channel and a 2-channel Dimmer – and the Bromic Smart-Heat app. Controller capacities: ${TC}</p></div>
     <div class="note"><b>CONTROLS FOR EXAMPLE B</b><p>Each Tungsten Smart-Heat® Freestanding Gas tower is set at its own knob. A freestanding heater serves 4 seats at most, so 40 ÷ 4 = 10 towers.</p></div>
   </div>
   ${ctaRow('REQUEST YOUR DESIGN PLAN', DS, `${s[3].h}: send the customer's photos or plans to the complimentary design service for a full plan. ${WIFI}`)}
@@ -442,7 +442,7 @@ const selling = () => {
 const merchandising = () => {
   const s = PG['merchandising'].sections;
   const F = 196, SC = 1.35, y = (inch) => +(F - inch * SC).toFixed(1);
-  const bay = `<svg viewBox="0 0 678 222" class="dwg" role="img" aria-label="A suggested display bay: a live heater at its listed height on an Affinity Dimmer with the wall switch and one shelf label, the app on a tablet, Tungsten Classic, Select and Coastal side by side, and an Eclipse pendant over a set table">
+  const bay = `<svg viewBox="0 0 678 222" class="dwg" role="img" aria-label="A suggested display bay: a live heater at its listed height on an Affinity Dimmer and one shelf label, the app on a tablet, Tungsten Classic, Select and Coastal side by side, and an Eclipse pendant over a set table">
     <rect x="0" y="${F}" width="678" height="7" style="fill:url(#hatch)" class="cut"/>
     <line x1="0" y1="${y(140)}" x2="440" y2="${y(140)}" class="obj"/>
     <!-- 1 live heater, controller, switch, label -->
@@ -480,7 +480,7 @@ const merchandising = () => {
   </svg>`;
   const legend = [
     ['Live heater', 'At its listed height, on an Affinity Dimmer'],
-    ['Controls beside it', 'Controller and wall switch, one shelf label'],
+    ['Controls beside it', 'Controller and the Bromic Smart-Heat app, one shelf label'],
     ['The app', 'Zones and schedules on a store tablet'],
     ['Show the choice', 'Classic, Select, Coastal; finishes and fronts'],
     ['Heat and light', 'Eclipse pendant over a set table'],
@@ -524,7 +524,7 @@ const ordering = () => {
       <rect x="${tx[i]}" y="100" width="159" height="60" class="box"/><text x="${tx[i] + 9}" y="115" class="boxt">${n}</text>
       ${items.map((it, k) => `<text x="${tx[i] + 9}" y="${130 + k * 11}" class="boxs">${it.toUpperCase()}</text>`).join('')}`).join('')}
   </svg>`;
-  const line = `<svg viewBox="0 0 330 64" class="dwg" role="img" aria-label="One order line: the heater, its Affinity Smart-Heat Controls and a wall switch">
+  const line = `<svg viewBox="0 0 330 64" class="dwg" role="img" aria-label="One order line: the heater, its Affinity Smart-Heat Controls and the Bromic Smart-Heat app">
     <rect x="2" y="10" width="92" height="40" class="box"/>${heater(10, 22, 76, 10)}<text x="48" y="44" class="tiny" text-anchor="middle">HEATER</text>
     <text x="108" y="35" class="flamet" text-anchor="middle">+</text>
     <rect x="122" y="10" width="92" height="40" class="box"/><rect x="156" y="16" width="22" height="20" rx="2" class="box"/>${[0, 1, 2].map((k) => `<line x1="${161 + k * 6}" y1="19" x2="${161 + k * 6}" y2="33" class="thin"/>`).join('')}<text x="168" y="44" class="tiny" text-anchor="middle">AFFINITY CONTROLS</text>
@@ -545,7 +545,7 @@ const ordering = () => {
     ${s[1].table.rows.map((r) => `<tr><td class="ser">${r[0]}</td><td class="mono2">${r[1]}</td></tr>`).join('')}</tbody></table></div>
   <div class="two w4">
     <div class="sec">${hdr('03 · ' + s[2].h.toUpperCase())}${line}</div>
-    <ul class="bl gk"><li>${t('Every order line for a heater carries its Affinity Smart-Heat® Controls and wall switch.')}</li><li>${t(WIFI)}</li><li>Prices stay off customer-facing material.</li><li>Series II SKUs: ${TC}</li></ul>
+    <ul class="bl gk"><li>${t('Every order line for a heater carries its Affinity Smart-Heat® Controls and the Bromic Smart-Heat app.')}</li><li>${t(WIFI)}</li><li>Prices stay off customer-facing material.</li><li>Series II SKUs: ${TC}</li></ul>
   </div>
   ${ctaRow('MEET YOUR BROMIC REP', '', 'Ask your Bromic rep for the price list, SKUs and lead times for your region; they come from Sales operations.')}
   </div>

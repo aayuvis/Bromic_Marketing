@@ -80,6 +80,6 @@ Toon de vrije afstanden van elke verwarmer op de tekeningen, zodat elke vakman z
 - [ ] De montagehoogte, gemaatvoerd vanaf de afgewerkte vloer
 - [ ] Ingebouwde verwarmers: de holte (190 mm Tungsten, 180 mm Platinum) en de ventilatie van de inbouwset, volgens de handleiding van de set[^s4]; zie [inbouwen in een overstek](item:ARC-IN-KB1)
 
-Schrijf elke verwarmer voor met zijn bediening: een Affinity Smart-Heat On/Off- of Dimmer-regelaar, een wandschakelaar en de Bromic Smart-Heat app. Wifi- en appfuncties vragen om compatibele Affinity Smart-Heat Controls, die apart worden verkocht[^s2].
+Schrijf elke verwarmer voor met zijn bediening: een Affinity Smart-Heat On/Off- of Dimmer-regelaar en de Bromic Smart-Heat app. Wifi- en appfuncties vragen om compatibele Affinity Smart-Heat Controls, die apart worden verkocht[^s2].
 
 *Voorschriften regelen waar verwarmers mogen worden geïnstalleerd en hun afstand tot brandbare materialen[^s1]. Stem af met de installatiehandleiding, uw gemeente en een erkend elektrotechnisch installateur (NEN 1010) of gasinstallateur (NEN 1078). [[VERIFY: huidige edities van NEN 1010 en NEN 1078 — Bromic Benelux distributor]]*

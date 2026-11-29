@@ -120,7 +120,7 @@ Beginnen Sie damit, wie Ihr Außenbereich gebaut ist.
 - **Eine offene Essterrasse.** Die Pendelleuchte Eclipse Smart-Heat® Electric vereint Wärme und dimmbares Ringlicht, beheizt ca. 11 m² und hat Leistungsstufen von 33/66/100 %.[^s5]
 - **Ein Deck oder Rasen, den Sie gern umstellen.** Eclipse Smart-Heat® Freestanding Electric (ca. 11 m², Rollen, beschwerter Fuß) oder Tungsten Smart-Heat® Freestanding Gas (ca. 20 m², ca. 11,1 kW, Erdgas oder Flüssiggas, neigbarer Kopf, Kippschutz).[^s5]
 
-Jedes eingebaute System ist mit seiner Steuerung komplett: einem Affinity Smart-Heat® On/Off-, Dimmer- oder Eclipse-Steuergerät oder einem manuellen Wandschalter. Zeitpläne in der App, Zonen und Sprachsteuerung über Amazon Alexa oder Google Assistant setzen kompatible Affinity Smart-Heat® Controls voraus, die separat erhältlich sind.[^s5] Freistehende Heizstrahler werden nach der Anleitung des Produkts bedient [[VERIFY: Steuerung für Eclipse Freestanding und Tungsten Freestanding Gas — Produktteam]].
+Jedes eingebaute System ist mit seiner Steuerung komplett: einem Affinity Smart-Heat® On/Off-, Dimmer- oder Eclipse-Steuergerät. Zeitpläne in der App, Zonen und Sprachsteuerung über Amazon Alexa oder Google Assistant setzen kompatible Affinity Smart-Heat® Controls voraus, die separat erhältlich sind.[^s5] Freistehende Heizstrahler werden nach der Anleitung des Produkts bedient [[VERIFY: Steuerung für Eclipse Freestanding und Tungsten Freestanding Gas — Produktteam]].
 
 ![Ein freistehender Eclipse-Heizstrahler wärmt die Terrasse einer Waldhütte](img:l-016-135)
 

@@ -125,7 +125,7 @@ Saunas, cold plunges and hot tubs are finding their way outside. They are enjoye
 - **For a covered lounge or dining room,** a recessed or ceiling-mounted electric heater such as Platinum Smart-Heat Electric[^s7].
 - **For a pergola or open terrace where light matters too,** Eclipse Smart-Heat Electric, which pairs warmth with dimmable light and covers approx. 121 ft²[^s7].
 
-Every heater is paired with its controls: an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, a wall switch, and the Bromic Smart-Heat app for zones and schedules. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s7].
+Every heater is paired with its controls: an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app for zones and schedules. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s7].
 
 Explore the full [outdoor heaters](https://www.bromic.com/outdoor-heaters/) range, or ask for a free layout through [Design Your Space](https://www.bromic.com/design-your-space/).
 

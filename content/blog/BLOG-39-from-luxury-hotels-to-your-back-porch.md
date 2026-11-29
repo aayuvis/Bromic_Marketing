@@ -91,7 +91,7 @@ Bromic's aim, he said, is for heaters to blend gracefully into the space while t
 | [Platinum](https://www.bromic.com/platinum-collection/) | Electric and gas models, plus a marine-grade electric version | Recessed flush in a finished ceiling, or coastal sites |
 | [Tungsten](https://www.bromic.com/tungsten-collection/) | Higher-output electric and gas heaters with flexible mounting | Larger decks and porches, vaulted ceilings |
 
-Every electric heater is paired with Affinity Smart-Heat controls: an On/Off or Dimmer controller for Platinum and Tungsten, the Eclipse controller for Eclipse, along with a wall switch. Scheduling and zones through the Smart-Heat app need compatible Affinity controls, sold separately. Builders should price and rough in the controls together with the heaters.
+Every electric heater is paired with Affinity Smart-Heat controls: an On/Off or Dimmer controller for Platinum and Tungsten, the Eclipse controller for Eclipse. Scheduling and zones through the Smart-Heat app need compatible Affinity controls, sold separately. Builders should price and rough in the controls together with the heaters.
 
 ## Sized And Placed For Even Comfort
 

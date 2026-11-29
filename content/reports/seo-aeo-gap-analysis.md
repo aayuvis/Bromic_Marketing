@@ -226,12 +226,12 @@ Specs below come from the `site` blocks of `data/product-facts.json`, read from 
 
 | Collection | Fuel | Output | Coverage (approx.) | Mounting | Controls |
 |---|---|---|---|---|---|
-| Tungsten Smart-Heat Electric | Electric | 2000–6000 W | 65–160 ft² | Wall, ceiling, pole, recessed | Affinity On/Off or Dimmer controller, manual wall switch |
+| Tungsten Smart-Heat Electric | Electric | 2000–6000 W | 65–160 ft² | Wall, ceiling, pole, recessed | Affinity On/Off or Dimmer controller |
 | Platinum Smart-Heat Electric | Electric | 2300–4500 W | 65–143 ft² | Wall, pole, recessed | Affinity On/Off or Dimmer controller, manual wall switch (sold separately) |
-| Eclipse Smart-Heat Electric | Electric | 2900 W | 121 ft² | Pole (twin standard; straight, curved, wall-mount poles) | Affinity Eclipse controller (enables the app) or Eclipse Dimmer Controller with remote; manual wall switch |
-| Cobalt Smart-Heat Electric | Electric | 4000 / 6000 W | 130 / 160 ft² | [[VERIFY: Cobalt mounting options — Product team]] | Affinity On/Off or Dimmer controller, manual wall switch |
+| Eclipse Smart-Heat Electric | Electric | 2900 W | 121 ft² | Pole (twin standard; straight, curved, wall-mount poles) | Affinity Eclipse controller (enables the app) or Eclipse Dimmer Controller with remote |
+| Cobalt Smart-Heat Electric | Electric | 4000 / 6000 W | 130 / 160 ft² | [[VERIFY: Cobalt mounting options — Product team]] | Affinity On/Off or Dimmer controller |
 | Platinum Smart-Heat Gas | LPG or natural gas | 23,600 / 39,800 BTU | 160 / 215 ft² | Wall or ceiling | Affinity On/Off controller, manual wall switch (on/off only) |
-| Tungsten Smart-Heat Gas | LPG or natural gas | Not published until confirmed | 160 / 215 ft² | Wall or ceiling, pivot arm | Affinity On/Off controller, manual wall switch |
+| Tungsten Smart-Heat Gas | LPG or natural gas | Not published until confirmed | 160 / 215 ft² | Wall or ceiling, pivot arm | Affinity On/Off controller |
 | Eclipse Smart-Heat Freestanding | Electric | 2900 W | 121 ft² | Freestanding | Eclipse Dimmer Controller and remote included; app via the Bromic Heating app |
 | Tungsten Smart-Heat Freestanding | LPG or natural gas | 38,000 BTU (Lookbook 2026; the site says 38,500) | 215 ft² | Freestanding | [[VERIFY: freestanding gas controls — Product team]] |
 
@@ -247,7 +247,7 @@ Tungsten Coastal and Select launched in October 2026 (owner, 22 Nov 2026) and ap
 
 **Classification.** Electric infrared outdoor heaters: hard-wired, wall, ceiling, pole or recessed, plus Eclipse Freestanding; for covered and semi-open spaces at home and in hospitality.
 
-**Specs to add.** The electric rows above, plus Platinum Smart-Heat Electric Marine (2300–4500 W, 65–143 ft², AISI 316 stainless, IPX5, Lloyd's Register approval; Affinity On/Off or Dimmer controller, manual wall switch). Voltage: Tungsten 220–240 V, 208 V, and 277 V on the 4000/6000 W models; Platinum 220–240 V and 208 V. Minimum mounting height: 72 in on a wall, 96 in on a ceiling (Tungsten, Platinum). IP: Tungsten IPX4, Cobalt IPX4, Marine IPX5; Platinum Electric as a number [[VERIFY: Platinum Electric IP rating — Product team]]. Add Cobalt, which the page omits. Fix the FAQ that gives Platinum as 2300 and 3400 W only (the range includes 4500 W) and state Eclipse's mounting count once.
+**Specs to add.** The electric rows above, plus Platinum Smart-Heat Electric Marine (2300–4500 W, 65–143 ft², AISI 316 stainless, IPX5, Lloyd's Register approval; Affinity On/Off or Dimmer controller). Voltage: Tungsten 220–240 V, 208 V, and 277 V on the 4000/6000 W models; Platinum 220–240 V and 208 V. Minimum mounting height: 72 in on a wall, 96 in on a ceiling (Tungsten, Platinum). IP: Tungsten IPX4, Cobalt IPX4, Marine IPX5; Platinum Electric as a number [[VERIFY: Platinum Electric IP rating — Product team]]. Add Cobalt, which the page omits. Fix the FAQ that gives Platinum as 2300 and 3400 W only (the range includes 4500 W) and state Eclipse's mounting count once.
 
 **FAQs.** 208 V or 240 V? What breaker does a 4500 W heater need (from BLD-IN-KB1)? How many heaters per circuit (BLD-IN-KB2)? Do electric infrared heaters work in wind (RES-CO-KB1)? What does one cost to run per hour (RES-IN-01)? Are gas heaters allowed under all-electric codes (ARC-PP-01)? Every electrical answer ends with the line to confirm with a licensed electrician and the local authority.
 
@@ -259,7 +259,7 @@ Tungsten Coastal and Select launched in October 2026 (owner, 22 Nov 2026) and ap
 
 **Classification.** Gas infrared outdoor heaters for open-air spaces: wall- or ceiling-mounted (Platinum Gas, Tungsten Gas) and freestanding (Tungsten Freestanding), on natural gas or LPG.
 
-**Specs to add.** Platinum Gas: 23,600 and 39,800 BTU models, 160 and 215 ft², minimum mounting height 96 in, 110 V 2 A supply, black or stainless; heat deflector recommended where clearance above is under 1,100 mm or the unit is exposed [[VERIFY: deflector clearance in inches for a US page — Product team]]; Affinity On/Off controller (with the expansion board for building management), manual wall switch. Tungsten Gas: 160 and 215 ft², minimum 96 in, optimum 8 ft, pivot arm, deflector where the space above is under 42 in; Affinity On/Off controller, manual wall switch; its BTU stays off the page until Product team confirms it. Tungsten Freestanding: 38,000 BTU (Lookbook 2026; the site says 38,500 [[VERIFY: freestanding output — Product team]]), 215 ft², 20 lb LPG cylinder or natural gas by a 10 ft quick-connect line. Name gas models by output, never by the retired series numbers the site still uses.
+**Specs to add.** Platinum Gas: 23,600 and 39,800 BTU models, 160 and 215 ft², minimum mounting height 96 in, 110 V 2 A supply, black or stainless; heat deflector recommended where clearance above is under 1,100 mm or the unit is exposed [[VERIFY: deflector clearance in inches for a US page — Product team]]; Affinity On/Off controller (with the expansion board for building management). Tungsten Gas: 160 and 215 ft², minimum 96 in, optimum 8 ft, pivot arm, deflector where the space above is under 42 in; Affinity On/Off controller; its BTU stays off the page until Product team confirms it. Tungsten Freestanding: 38,000 BTU (Lookbook 2026; the site says 38,500 [[VERIFY: freestanding output — Product team]]), 215 ft², 20 lb LPG cylinder or natural gas by a 10 ft quick-connect line. Name gas models by output, never by the retired series numbers the site still uses.
 
 **FAQs.** Natural gas or propane? Can a gas heater go under a cover (link the clearance post)? How long does a propane cylinder last (link the propane post) [[VERIFY: run time per cylinder — Product team]]? Are gas heaters allowed in all-electric buildings (ARC-PP-01)? Every installation answer says to confirm with the local authority and a licensed gas fitter (US gas appliances follow ANSI Z223.1/NFPA 54).
 
@@ -280,7 +280,7 @@ Tungsten Coastal and Select launched in October 2026 (owner, 22 Nov 2026) and ap
 | 4000 W | 130 ft² | 20 lb | 16.6 / 19.23 / 14.44 A |
 | 6000 W | 160 ft² | 22 lb | 25 / 28.85 / 21.66 A |
 
-Also: IPX4; minimum mounting height 72 in on a wall, 96 in on a ceiling; the 4000 and 6000 W models have two separately controllable elements; warranty 2 years on the heater, 7 on the elements; Intertek ETL/cETL. Heat blooms, dimensions and clearances as text, with BTU equivalents from the cut sheet [[VERIFY: BTU equivalents and clearances as text — Product team]]. **Controls:** Affinity Smart-Heat On/Off or Dimmer controller, or a manual wall switch; the expansion board for building management; app and voice need compatible Affinity controls, sold separately. Fix the visible SKU (N/A) and the typos the inventory lists. Keep this range distinct from Tungsten Coastal and Select, the Series II collections launched in October 2026.
+Also: IPX4; minimum mounting height 72 in on a wall, 96 in on a ceiling; the 4000 and 6000 W models have two separately controllable elements; warranty 2 years on the heater, 7 on the elements; Intertek ETL/cETL. Heat blooms, dimensions and clearances as text, with BTU equivalents from the cut sheet [[VERIFY: BTU equivalents and clearances as text — Product team]]. **Controls:** Affinity Smart-Heat On/Off or Dimmer controller; the expansion board for building management; app and voice need compatible Affinity controls, sold separately. Fix the visible SKU (N/A) and the typos the inventory lists. Keep this range distinct from Tungsten Coastal and Select, the Series II collections launched in October 2026.
 
 **Resources from /technical-resources/ and /revit-bim-files/:** Tungsten Smart-Heat Electric Spec Sheet (2025); Instruction Manual (2021) [[VERIFY: current manual edition — Product team]]; Revit BIM ceiling and wall files and CAD (2023); covering guidance. Serve the spec sheet from www rather than pim.bromic.com.
 
@@ -302,7 +302,7 @@ Also: IPX4; minimum mounting height 72 in on a wall, 96 in on a ceiling; the 400
 | 3400 W | 108 ft² | 22 lb | 14.2 / 16.3 A |
 | 4500 W | 143 ft² | 33 lb | 18.8 / 21.6 A |
 
-Also: 220–240 V and 208 V; minimum mounting height 72 in on a wall, 96 in on a ceiling; 304 stainless chassis; 8 in pole included, recess kits and longer poles sold separately; 3-year warranty; Intertek ETL/cETL. **Controls (not included, sold separately):** Affinity Smart-Heat On/Off or Dimmer controller, or a manual wall switch; expansion board for building management; app features need compatible Affinity controls. State which recess kit fits which output [[VERIFY: Low Clearance Recess Kit compatibility with 4500 W — Product team]] and give the IP rating as a number.
+Also: 220–240 V and 208 V; minimum mounting height 72 in on a wall, 96 in on a ceiling; 304 stainless chassis; 8 in pole included, recess kits and longer poles sold separately; 3-year warranty; Intertek ETL/cETL. **Controls (not included, sold separately):** Affinity Smart-Heat On/Off or Dimmer controller; expansion board for building management; app features need compatible Affinity controls. State which recess kit fits which output [[VERIFY: Low Clearance Recess Kit compatibility with 4500 W — Product team]] and give the IP rating as a number.
 
 **Resources:** replace the English spec sheet link (it opens the Marine cut sheet) with the Platinum Smart-Heat Electric Spec Sheet (2025); relabel "Instruction Manual 4.5W" as 4500 W; add the Low Clearance Recess manual and the Affinity wiring guide (2025) and the Revit BIM ceiling and wall files and CAD (2023).
 

@@ -113,7 +113,7 @@ const d1 = `<svg viewBox="-4 0 330 280" class="dwg" role="img" aria-label="Reces
   ${lead(108, 177, 40, 262, 'HEATER FACE FLUSH WITH FINISH')}
 </svg>`;
 
-// Controls: one controller per zone, wall switch per zone, app over Wi-Fi
+// Controls: one controller per zone, app over Wi-Fi
 const zone = (x, name, ctrl, tags) => {
   const hs = tags.map((t, i) => `<rect x="${x + 6 + i * 44}" y="146" width="36" height="12" class="heat"/><text x="${x + 24 + i * 44}" y="170" class="callt" text-anchor="middle">${t}</text>
   <line x1="${x + 24 + i * 44}" y1="128" x2="${x + 24 + i * 44}" y2="146" class="obj"/>`).join('');
@@ -124,7 +124,7 @@ const zone = (x, name, ctrl, tags) => {
   <line x1="${x + Math.max(tags.length * 44 + 4, 100) - 9}" y1="86" x2="${x + Math.max(tags.length * 44 + 4, 100) - 9}" y2="90" class="obj"/>
   <text x="${x}" y="194" class="zonet">${name}</text></g>`;
 };
-const controls = `<svg viewBox="0 0 450 206" class="dwg" role="img" aria-label="Control zoning diagram: one Affinity controller and one manual wall switch per zone, the app over Wi-Fi">
+const controls = `<svg viewBox="0 0 450 206" class="dwg" role="img" aria-label="Control zoning diagram: one Affinity controller, the app over Wi-Fi">
   <rect x="150" y="6" width="150" height="30" class="box"/>
   <text x="225" y="19" class="boxt" text-anchor="middle">BROMIC SMART-HEAT APP</text><text x="225" y="30" class="boxs" text-anchor="middle">ZONES · SCHEDULES · TIMERS</text>
   <path d="M225 36 V54 M62 54 H372 M62 54 V90 M212 54 V90 M372 54 V90" class="wifi"/>
@@ -259,8 +259,8 @@ const p2 = `<section class="page light">
     <table class="eq"><colgroup><col style="width:32px"><col style="width:118px"><col style="width:54px"><col style="width:74px"><col style="width:62px"><col><col style="width:150px"></colgroup>
       <thead><tr><th>TAG</th><th>SERIES</th><th>STATUS</th><th>OUTPUT</th><th>APPROX. COVERAGE</th><th>MOUNTING</th><th>CONTROLS (REQUIRED)</th></tr></thead>
       <tbody>
-      ${row('H1', 'Platinum Smart-Heat<sup>®</sup> Electric', 'Current', '2300, 3400,<br>4500 W', '65–143 ft²', 'Recessed, ceiling, wall · Classic and Marine', 'Affinity On/Off or Dimmer controller + manual wall switch')}
-      ${row('H2', 'Eclipse Smart-Heat<sup>®</sup> Electric', 'Current', '33 · 66 · 100 %', '121 ft²', 'Single pole 8", 24" or 48"; double pole; curved pole', 'Affinity Eclipse controller + manual wall switch')}
+      ${row('H1', 'Platinum Smart-Heat<sup>®</sup> Electric', 'Current', '2300, 3400,<br>4500 W', '65–143 ft²', 'Recessed, ceiling, wall · Classic and Marine', 'Affinity On/Off or Dimmer controller and the Bromic Smart-Heat app')}
+      ${row('H2', 'Eclipse Smart-Heat<sup>®</sup> Electric', 'Current', '33 · 66 · 100 %', '121 ft²', 'Single pole 8", 24" or 48"; double pole; curved pole', 'Affinity Eclipse controller and the Bromic Smart-Heat app')}
       ${row('H3', 'Eclipse Smart-Heat<sup>®</sup> Freestanding Electric', 'Current', '33 · 66 · 100 %', '121 ft²', 'Freestanding: wheels, weighted base, curved arm', 'Affinity Eclipse controller · <i class="tc">method to confirm</i>')}
       ${row('H4', 'Tungsten Smart-Heat<sup>®</sup> Electric, Coastal', 'Current', '<i class="tc">To confirm</i>', '64–144 ft²', 'Recessed (marine-grade low-clearance), ceiling, wall, single-post', 'Affinity controls as for Platinum · <i class="tc">to confirm</i>')}
       ${row('H5', 'Tungsten Smart-Heat<sup>®</sup> Electric, Select', 'Current', '<i class="tc">To confirm</i>', '64–144 ft²', 'Recessed (low-clearance), ceiling, wall, single-post', 'Affinity controls as for Platinum · <i class="tc">to confirm</i>')}
@@ -302,7 +302,7 @@ const check = [
   'Space confirmed as outdoor (at least 30% of the perimeter permanently open).',
   'Heater series chosen by use: seated, standing, lounge; coastal exposure noted.',
   "Coverage plan (D4) drawn over the furniture layout and checked by Bromic's design team.",
-  'Controls scheduled for every zone: controller type, wall switch, app, any integration.',
+  'Controls scheduled for every zone: controller type, app, any integration.',
   'Mounting heights and clearances taken from the current installation manual for each model.',
   'Recess cavities and blocking shown on the architectural sections (D1).',
   'Circuits, voltage and disconnects coordinated with the electrical engineer.',

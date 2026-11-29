@@ -165,7 +165,7 @@ Met stralingswarmte boven het hoofd wordt een zomerse lunchplek een plek voor de
 | Caféterras | Ontbijt, lunch, het uur na werktijd | Warmte boven de tafels, geschakeld op openingstijden |
 | Overdekte loggia | Overleg en geconcentreerd werk in de koelere maanden | Inbouwverwarmers in het plafond, gedimd naar de dag |
 
-Elk van deze verwarmers werkt met zijn bediening: een Affinity Smart-Heat On/Off- of Dimmer-regelaar (bij Eclipse de Eclipse-regelaar), een handmatige wandschakelaar per zone en de Bromic Smart-Heat app voor schema's en timers. Wifi- en appfuncties vereisen compatibele Affinity Smart-Heat Controls, apart verkrijgbaar[^s12].
+Elk van deze verwarmers werkt met zijn bediening: een Affinity Smart-Heat On/Off- of Dimmer-regelaar (bij Eclipse de Eclipse-regelaar) en de Bromic Smart-Heat app voor schema's en timers. Wifi- en appfuncties vereisen compatibele Affinity Smart-Heat Controls, apart verkrijgbaar[^s12].
 
 ![Eclipse-verwarmer boven een tafel op een dakterras met de lichten van de stad op de achtergrond](img:l-013-107)
 
@@ -188,7 +188,7 @@ Warmte werkt het best voor een kantoor als ze vanaf de eerste tekeningen is meeg
 
 ![Lang overdekt terras aan zee met plafondverwarmers](img:l-004-012)
 
-<div class="diagram">Diagram: plattegrond van een kantoordakterras verdeeld in vier zitzones, elk met zijn verwarmers op een eigen Affinity-kanaal, een wandschakelaar per zone en een verbinding met het gebouwbeheersysteem dat de tijden op werkdagen bepaalt</div>
+<div class="diagram">Diagram: plattegrond van een kantoordakterras verdeeld in vier zitzones, elk met zijn verwarmers op een eigen Affinity-kanaal en een verbinding met het gebouwbeheersysteem dat de tijden op werkdagen bepaalt</div>
 
 Voor tekeningen van het verwarmde oppervlak en een warmteplan op basis van uw plattegronden kunt u terecht bij de ontwerpservice op [bromic.nl](https://www.bromic.nl/). Daar vindt u ook specificatiebestanden voor architecten en ontwerpers.
 
@@ -201,6 +201,6 @@ Amerikaanse huurders noemen buitenterrassen als belangrijkste belevingskenmerk b
 Ja. Elektrische stralingsverwarmers hebben alleen groepen en bediening nodig en passen daardoor bij gebouwen zonder gasaansluiting, zoals het emissievrije dakterras in Albany laat zien[^s11].
 
 ### Hoe worden verwarmers op kantoorterrassen bediend?
-Per zone en op schema, via Affinity Smart-Heat-regelaars, een wandschakelaar per zone en de Bromic Smart-Heat app, of via het gebouwbeheersysteem met de uitbreidingskaart[^s13]. Wifi- en appfuncties vereisen compatibele Affinity-bediening, apart verkrijgbaar.
+Per zone en op schema, via Affinity Smart-Heat-regelaars en de Bromic Smart-Heat app, of via het gebouwbeheersysteem met de uitbreidingskaart[^s13]. Wifi- en appfuncties vereisen compatibele Affinity-bediening, apart verkrijgbaar.
 
 Plan de warmte met uw projectteam in de planningsgids, editie voor professionals.

@@ -37,7 +37,7 @@ async function main() {
     const s = L.content('Welcome', 'In This Workshop', 'What You Will Take Away',
       'Four things (1 min). Why heat goes on the drawing, not the punch list. The pre-wire: what goes in at framing, and in what order. A builder package in three tiers, each with its controls. And how to carry heat in the base budget or as a standard option, with our design service and the Partner Program behind you.');
     [['Why Heat Goes On The Drawing', 'Most new homes get a patio. Few plan the warmth to use it.'],
-     ['The Pre-Wire At Framing', 'Circuits, blocking, recess cavities, the controller and the wall switch.'],
+     ['The Pre-Wire At Framing', 'Circuits, blocking, recess cavities, the controller.'],
      ['A Builder Package', 'Good, Better, Best, with controls in every tier.'],
      ['Heat In The Budget', 'In the base package or as a standard option, with our design service and the Partner Program.']].forEach(([h, d], i) => {
       const y = 1.95 + i * 1.2;
@@ -91,7 +91,7 @@ async function main() {
   }
 
   // 7 · divider
-  L.divider({ n: '02', title: 'The Pre-Wire At *Framing*', line: 'Circuits, blocking, recess cavities, the controller and the wall switch.', img: 'd-installers-recessing', section: 'The Pre-Wire',
+  L.divider({ n: '02', title: 'The Pre-Wire At *Framing*', line: 'Circuits, blocking, recess cavities, the controller.', img: 'd-installers-recessing', section: 'The Pre-Wire',
     notes: 'Part two (9 min with the exercise). What goes in at framing, who does it, and in what order.' });
 
   // 8 · every trade in the right order
@@ -206,7 +206,7 @@ async function main() {
   // 12 · the controls belong on the drawing
   {
     const s = L.content('The Pre-Wire', 'Controls', 'The Controller And The Wall Switch Go On The Drawing',
-      'Controls left to the end become a surface-mounted afterthought or a callback (1.5 min). Every heater comes with its controls: an Affinity Smart-Heat On/Off or Dimmer controller for Tungsten and Platinum, the Affinity Eclipse controller for Eclipse, and a wall switch. Controllers come in 1, 2 or 5 channels, each up to 6 kW at 208–277 V. Put the controller somewhere dry and reachable, inside Wi-Fi range if the app will be used, and check the signal there before close-in. Run a box for the wall switch at the door. If the home will have Control4, Crestron or Lutron, leave a pathway to the AV location; compatibility varies and may need extra hardware. Wi-Fi and app features need compatible Affinity controls, sold separately. The controller\'s wiring topology and indoor or outdoor mounting are still to confirm with the Product team. Sources: A16, A25, product pages.');
+      'Controls left to the end become a surface-mounted afterthought or a callback (1.5 min). Every heater comes with its controls: an Affinity Smart-Heat On/Off or Dimmer controller for Tungsten and Platinum, the Affinity Eclipse controller for Eclipse. Controllers come in 1, 2 or 5 channels, each up to 6 kW at 208–277 V. Put the controller somewhere dry and reachable, inside Wi-Fi range if the app will be used, and check the signal there before close-in. Run a box for the wall switch at the door. If the home will have Control4, Crestron or Lutron, leave a pathway to the AV location; compatibility varies and may need extra hardware. Wi-Fi and app features need compatible Affinity controls, sold separately. The controller\'s wiring topology and indoor or outdoor mounting are still to confirm with the Product team. Sources: A16, A25, product pages.');
     pic(s, 'w-affinity-dimmer-5ch', M, 1.85, 4.9, 4.4, 'contain', 'controller');
     T(s, 'Affinity Smart-Heat Dimmer, 5 channels.', { x: M, y: 6.3, w: 4.9, h: 0.3, fontSize: 10, color: HEX.STEEL });
     const P = [['controller-dimmer', 'The Controller', 'Dry, reachable, inside Wi-Fi range. On/Off or Dimmer for Tungsten and Platinum; the Eclipse controller for Eclipse.'],
@@ -227,7 +227,7 @@ async function main() {
   {
     const s = L.exercise({ section: 'The Pre-Wire', n: 1, minutes: 8, title: 'Mark Up A Plan For The Pre-Wire',
       task: 'A 16 × 20 ft covered patio, solid roof, 9 ft ceiling: a table for eight and a lounge. Mark everything the electrician needs at framing.',
-      steps: ['Mark the two seating zones: dining and lounge.', 'Size the heaters: seating area ÷ (heat area × 0.85), rounded up.', 'Place each heater with its junction box, blocking or recess opening.', 'Draw the home runs to the controller, and the wall switch at the door.'],
+      steps: ['Mark the two seating zones: dining and lounge.', 'Size the heaters: seating area ÷ (heat area × 0.85), rounded up.', 'Place each heater with its junction box, blocking or recess opening.', 'Draw the home runs to the controller.'],
       img: WHITE,
       notes: 'Eight minutes in pairs (1 to set up, 5 to draw, 2 to compare). Hand out the plan or draw it on the board. Model answer. Area: 16 × 20 is 320 square feet, all seating. Using the default factor for an unknown site (partly covered, cool: 0.85): Tungsten Select 6 kW covers up to 160, so 320 ÷ (160 × 0.85) = 2.35, round up to three; Platinum 4500 W covers 143, so 320 ÷ (143 × 0.85) = 2.63, also three. 9 ft suits Tungsten 6 kW (8–12 ft) and Platinum 4500 W (8–10 ft). Zones: two heaters over the dining table, one over the lounge. Pre-wire: three dedicated circuits, one per heater; a junction box and solid blocking at each position, or a recess opening framed for a 7.5 in cavity (Select) or 7.1 in (Platinum); home runs to the controller location inside by the patio door, with Wi-Fi checked there; an Affinity Dimmer with three channels used (a 5-channel controller leaves two spare for later); a wall-switch box at the door; spare conduit to the controller. Debrief: did anyone forget the wall switch, or put a heater over the middle of the floor instead of over the seats? Our design service would confirm the count and positions on a real plan (calculation-model.md; A16).' });
     const F = { x: 7.35, y: 1.85, w: 5.38, h: 4.9 };
@@ -269,10 +269,10 @@ async function main() {
   // 16 · good, better, best: the moments, photo-led
   {
     const s = L.content('The Builder Package', 'Good, Better, Best', 'Three Ways To Sell The Evening',
-      'Lead with the moment, then the tier (1.5 min). Good is warm where you sit: one zone, a wall- or ceiling-mounted heater aimed at the table, on an Affinity On/Off controller and a wall switch. Better is warm at the level you want: two zones, dining and lounge, on an Affinity Dimmer with the Bromic app for schedules and timers. Best is heat you feel, not see: heaters recessed with the low-clearance kit, an Eclipse pendant bringing heat and light over the dining table, every zone on its own controller, and the home system where it has one. For a modern home, show Platinum and Eclipse first. Source: A15 builder program and BLD-CO-01. Prices are not shown; builder pricing comes from Trade sales.');
-    const TIERS = [['Good', 'Warm Where You Sit', 'l-010-070', 'One zone. Platinum or Tungsten Select on the wall or ceiling.', 'Affinity On/Off and a wall switch'],
-      ['Better', 'Warmth, Zone By Zone', 'l-010-071', 'Two zones, dining and lounge, each set to its own warmth.', 'Affinity Dimmer, wall switch and the app'],
-      ['Best', 'Heat You Feel, Not See', 'rv-pr-c-graphite-recessed-pair-cedar-garden-dining-dusk', 'Recessed, with an Eclipse pendant over the dining table.', 'Affinity Dimmer and Eclipse controller, wall switches, app, home system']];
+      'Lead with the moment, then the tier (1.5 min). Good is warm where you sit: one zone, a wall- or ceiling-mounted heater aimed at the table, on an Affinity On/Off controller. Better is warm at the level you want: two zones, dining and lounge, on an Affinity Dimmer with the Bromic app for schedules and timers. Best is heat you feel, not see: heaters recessed with the low-clearance kit, an Eclipse pendant bringing heat and light over the dining table, every zone on its own controller, and the home system where it has one. For a modern home, show Platinum and Eclipse first. Source: A15 builder program and BLD-CO-01. Prices are not shown; builder pricing comes from Trade sales.');
+    const TIERS = [['Good', 'Warm Where You Sit', 'l-010-070', 'One zone. Platinum or Tungsten Select on the wall or ceiling.', 'Affinity On/Off and the Bromic Smart-Heat app'],
+      ['Better', 'Warmth, Zone By Zone', 'l-010-071', 'Two zones, dining and lounge, each set to its own warmth.', 'Affinity Dimmer and the app'],
+      ['Best', 'Heat You Feel, Not See', 'rv-pr-c-graphite-recessed-pair-cedar-garden-dining-dusk', 'Recessed, with an Eclipse pendant over the dining table.', 'Affinity Dimmer and Eclipse controller, app, home system']];
     const cw = (W - 2 * M - 2 * 0.35) / 3;
     TIERS.forEach(([t, h, im, d, c], i) => {
       const x = M + i * (cw + 0.35);
@@ -294,7 +294,7 @@ async function main() {
     const best = (t) => ({ text: t, options: { fill: { color: HEX.WASH }, color: HEX.INK } });
     const rows = [[hd(''), hd('Good'), hd('Better'), hd('Best')],
       [c0('Heaters'), 'Tungsten Classic or Select, wall or ceiling', 'The same, in two zones', best('Recessed, low-clearance kit; Eclipse pendant over dining')],
-      [c0('Controls'), 'Affinity On/Off + wall switch', 'Affinity Dimmer + wall switch + app', best('Dimmer per zone + Eclipse controller + wall switches + app; Control4, Crestron or Lutron where compatible')],
+      [c0('Controls'), 'Affinity On/Off', 'Affinity Dimmer + app', best('Dimmer per zone + Eclipse controller + app; Control4, Crestron or Lutron where compatible')],
       [c0('Zones'), 'One', 'Two: dining, lounge', best('Two or more')],
       [c0('Pre-wire'), 'Dedicated circuit, box at heater, box at switch', 'As Good, by zone; controller location; Wi-Fi checked', best('As Better; recess framing; blocking for the pendant; pathway to AV')]]
       .map((r, i) => i === 0 ? r : r.map((c) => typeof c === 'string' ? { text: c, options: {} } : c));
@@ -309,14 +309,14 @@ async function main() {
   // 18 · exercise 2: build a builder package
   L.exercise({ section: 'The Builder Package', n: 2, minutes: 10, title: 'Build A Builder Package',
     task: 'Write Good, Better and Best for the covered patio on your lead plan, or use the 16 × 20 ft patio from Exercise 1.',
-    steps: ['One line each: the moment the buyer is paying for.', 'Heaters and zones for each tier, sized with the one-line rule.', 'The controls for each tier, and the wall switch.', 'The pre-wire scope, designed for Best. Then: base package, option or pre-wire only?'],
+    steps: ['One line each: the moment the buyer is paying for.', 'Heaters and zones for each tier, sized with the one-line rule.', 'The controls for each tier.', 'The pre-wire scope, designed for Best. Then: base package, option or pre-wire only?'],
     img: 'l-010-069',
-    notes: 'Ten minutes in threes, ideally sales, purchasing and site together. Model answer for the 16 × 20 ft patio (three heater positions from Exercise 1). Good, "Dinner outside on a cool evening": three Tungsten Classic or Select 6 kW (same heat, two price points), surface-mounted, one zone, an Affinity On/Off controller and a wall switch. Better, "The patio as an everyday room": the same three heaters in two zones (two over dining, one over the lounge) on an Affinity Dimmer with two of its channels, plus the wall switch and the Bromic app for schedules and timers. Best, "Heat you feel, not see": three heaters recessed with the low-clearance kit, or two recessed over the lounge and an Eclipse pendant over the dining table on the Affinity Eclipse controller; Dimmer on the recessed zone, wall switches, the app, and Control4, Crestron or Lutron where the home has it. Pre-wire for all three: three dedicated circuits, boxes and blocking, recess openings framed, controller location with Wi-Fi checked, switch box at the door, spare conduit and a pathway to the AV location. Placement: carry Better in the base package on the lead plan, with Best as an upgrade and a pre-wire-only option for buyers who decide later. Debrief: did every tier carry its controls? No prices: they come from your purchasing team and Bromic builder pricing. App features need compatible Affinity controls, sold separately.' });
+    notes: 'Ten minutes in threes, ideally sales, purchasing and site together. Model answer for the 16 × 20 ft patio (three heater positions from Exercise 1). Good, "Dinner outside on a cool evening": three Tungsten Classic or Select 6 kW (same heat, two price points), surface-mounted, one zone, an Affinity On/Off controller. Better, "The patio as an everyday room": the same three heaters in two zones (two over dining, one over the lounge) on an Affinity Dimmer with two of its channels and the Bromic app for schedules and timers. Best, "Heat you feel, not see": three heaters recessed with the low-clearance kit, or two recessed over the lounge and an Eclipse pendant over the dining table on the Affinity Eclipse controller; Dimmer on the recessed zone, the app, and Control4, Crestron or Lutron where the home has it. Pre-wire for all three: three dedicated circuits, boxes and blocking, recess openings framed, controller location with Wi-Fi checked, switch box at the door, spare conduit and a pathway to the AV location. Placement: carry Better in the base package on the lead plan, with Best as an upgrade and a pre-wire-only option for buyers who decide later. Debrief: did every tier carry its controls? No prices: they come from your purchasing team and Bromic builder pricing. App features need compatible Affinity controls, sold separately.' });
 
   // 19 · check 2
   L.quiz({ section: 'The Builder Package', n: 2, q: 'Which Tier Can Leave Out Its Controls To Save Money?',
-    options: ['Good, because it has only one zone.', 'Better, if the buyer has the app.', 'None: every tier includes its controls and a wall switch.', 'Best, because the home system runs it.'],
-    answer: 2, why: 'Every Bromic heater comes with its controls. At minimum an Affinity On/Off controller and a wall switch; Dimmer and app in Better; the Eclipse controller for Eclipse. Pricing controls into every tier also keeps the comparison fair for the buyer. Source: BLD-CO-01. Allow 1 minute.' });
+    options: ['Good, because it has only one zone.', 'Better, if the buyer has the app.', 'None: every tier includes its controls.', 'Best, because the home system runs it.'],
+    answer: 2, why: 'Every Bromic heater comes with its controls. At minimum an Affinity On/Off controller; Dimmer and app in Better; the Eclipse controller for Eclipse. Pricing controls into every tier also keeps the comparison fair for the buyer. Source: BLD-CO-01. Allow 1 minute.' });
 
   // 20 · divider
   L.divider({ n: '04', title: 'Heat In The *Budget*', line: 'In the base package or as a standard option, and we help you plan it.', img: 'w-bromic-patio-heater-platinum-electric', section: 'Heat In The Budget',

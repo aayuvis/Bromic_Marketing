@@ -20,19 +20,19 @@ const R = '®';
 const PICKS = [
   { img: 'pick-platinum', pos: '62% 40%', space: 'Covered Patio, Ceiling Or Wall', name: `Platinum Smart-Heat${R} Electric`,
     d: 'A tinted glass-ceramic face in a body just 2.1 in deep, mounted or set flush into a 7.1 in ceiling cavity.',
-    c: `Affinity Smart-Heat${R} Dimmer or On/Off, plus a wall switch` },
+    c: `Affinity Smart-Heat${R} Dimmer or On/Off and the Bromic Smart-Heat app` },
   { img: 'pick-eclipse', pos: '50% 30%', space: 'Over The Dining Table', name: `Eclipse Smart-Heat${R} Electric Pendant`,
     d: 'Radiant heat and a warm, dimmable 3000K LED ring in one fixture, in three heat settings.',
-    c: `Affinity Smart-Heat${R} Eclipse Controller, or Eclipse Dimmer Controller with remote, plus a wall switch` },
+    c: `Affinity Smart-Heat${R} Eclipse Controller, or Eclipse Dimmer Controller with remote and the Bromic Smart-Heat app` },
   { img: 'pick-freestanding', pos: '40% 50%', space: 'Open Seating, No Roof', name: `Eclipse Smart-Heat${R} Freestanding`,
     d: 'An arched arm on a weighted base with two wheels that plugs into an outdoor outlet.',
     c: 'Eclipse Dimmer Controller and remote, included' },
   { img: 'pick-gas', pos: '30% 40%', space: 'Heat On Gas', name: `Platinum Gas · Tungsten Freestanding Gas`,
     d: 'Platinum Gas mounts under cover; the Tungsten tower rolls to wherever tonight’s seating is, on propane or natural gas.',
-    c: `Platinum Gas: Affinity Smart-Heat${R} On/Off or a wall switch. The tower: its own knob` },
+    c: `Platinum Gas: Affinity Smart-Heat${R} On/Off and the Bromic Smart-Heat app. The tower: its own knob` },
   { img: 'pick-tungsten', pos: '50% 30%', space: 'Pitched Porch Or Coastal Home', name: `Tungsten Smart-Heat${R} Electric Series II`,
     d: 'Mounts on pitched ceilings from 3/12 to 12/12 with its adaptor; the Coastal tier is built for life by the water.',
-    c: `Affinity Smart-Heat${R} Dimmer, plus a wall switch` },
+    c: `Affinity Smart-Heat${R} Dimmer and the Bromic Smart-Heat app` },
 ];
 
 const QUESTIONS = [
@@ -215,10 +215,10 @@ const html = (fmt) => `<!doctype html><html lang="en-US"><head><meta charset="ut
       <ul>
         <li>A hard-wired circuit at 208 V or 220–240 V, sized by your electrician – or an outdoor outlet for Eclipse Freestanding.</li>
         <li>A junction box at each heater: wall mounts at least 72 in above the floor, ceiling mounts at least 96 in (varies with output).</li>
-        <li>A place for the Affinity controller and a wall switch, with Wi-Fi there for the app.</li>
+        <li>A place for the Affinity controller, with Wi-Fi there for the app.</li>
         <li class="long">For a flush ceiling, room for the recess kit – a 7.1 in cavity for Platinum Electric.</li>
       </ul>
-      <p class="short">A circuit at 208 V or 220–240 V (an outdoor outlet for Eclipse Freestanding), a junction box at each heater, and a place for the Affinity controller and a wall switch.</p>
+      <p class="short">A circuit at 208 V or 220–240 V (an outdoor outlet for Eclipse Freestanding), a junction box at each heater, and a place for the Affinity controller.</p>
       <span class="k">Gas</span>
       <ul>
         <li>A natural gas or propane line with an accessible shut-off.</li>

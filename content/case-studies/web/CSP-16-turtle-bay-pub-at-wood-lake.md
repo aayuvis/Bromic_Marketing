@@ -50,7 +50,7 @@ sources:
 
 On the shore of Wood Lake, the Turtle Bay Pub added a 13 ft high, 1,240 sq ft freestanding louvred pergola with motorised privacy screens over its patio, adding about 50 seats for three seasons. Bromic gas heaters were part of the package. [^s1]
 
-Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller with a wall switch and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why this story matters
 

@@ -135,7 +135,7 @@ Flüssiggas bringt Wärme an Orte, die keine Gasleitung und kein leistungsstarke
 1. **Die Fläche bemessen.** Tungsten Freestanding beheizt ca. 20 m², Platinum Gas ca. 15 oder 20 m².[^s4][^s6]
 2. **Die Montage wählen.** Ein freistehendes Gerät passt dorthin, wo Sie nicht montieren können oder die Wärme gern umstellen; ein Wand- oder Deckengerät hält unter einer Überdachung den Boden frei.[^s7]
 3. **Den Wind bedenken.** Tungsten Freestanding ist für Wind bis ca. 13 km/h ausgelegt.[^s5] Platinum Gas wird an einer Stelle mit 20 km/h, an anderer mit ca. 19 km/h angegeben. [[VERIFY: Windfestigkeit des Platinum Gas — Produktteam]]
-4. **Die Steuerung planen.** Platinum Gas und Tungsten Gas werden über ein Affinity Smart-Heat On/Off-Steuergerät oder einen manuellen Wandschalter betrieben, mit einer Erweiterungsplatine für die Gebäudeleittechnik.[^s6] WLAN- und App-Funktionen setzen kompatible Affinity-Steuerungen voraus, die separat erhältlich sind.[^s4]
+4. **Die Steuerung planen.** Platinum Gas und Tungsten Gas werden über ein Affinity Smart-Heat On/Off-Steuergerät betrieben, mit einer Erweiterungsplatine für die Gebäudeleittechnik.[^s6] WLAN- und App-Funktionen setzen kompatible Affinity-Steuerungen voraus, die separat erhältlich sind.[^s4]
 
 ## Die frische Luft, die ein Flüssiggas-Heizstrahler braucht
 

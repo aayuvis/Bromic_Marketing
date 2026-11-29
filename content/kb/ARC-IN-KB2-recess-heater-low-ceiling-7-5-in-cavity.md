@@ -91,7 +91,7 @@ A heater can recess into a ceiling cavity as shallow as 7.5 in at up to 6 kW: Tu
 - [ ] Face of the heater at least 94 in above the finished floor[^s1][^s4]; Platinum at least 19.7 in from a wall[^s4]
 - [ ] Ceiling lining between 0.39 and 1.2 in thick[^s5]
 - [ ] An always-on supply for the kit's fans, separate from the switched heater circuit[^s1][^s3]
-- [ ] A dedicated heater circuit, an Affinity Smart-Heat On/Off or Dimmer controller and a wall switch
+- [ ] A dedicated heater circuit, an Affinity Smart-Heat On/Off or Dimmer controller
 
 Specify the controls with every recessed heater: the Affinity Dimmer suits the dual-element 4 and 6 kW Tungsten, and the Bromic app adds zones, schedules and timers. Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately.[^s6]
 

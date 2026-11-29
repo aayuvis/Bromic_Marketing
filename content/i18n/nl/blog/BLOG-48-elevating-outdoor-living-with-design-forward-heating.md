@@ -117,7 +117,7 @@ De bediening verdient dezelfde zorg als de verwarmers, zodat er nooit een verdwa
 
 De designpers heeft de verschuiving van terras naar buitenkamer gevolgd. Green Building & Design schreef erover in "Outdoor Living Rooms: The Evolution of Exterior Spaces", met Bromic erin[^s3]. In Australië bracht Australian House & Garden Bromic in een artikel over leven in de buitenlucht[^s1]. De ideeën zijn ongewijzigd over te nemen: verwarmers aan wand of plafond en ingebouwde verwarmers in plaats van verplaatsbare toestellen, en warmte die als deel van de buitenkamer wordt gepland[^s1].
 
-<div class="diagram">Schema: doorsnede van een overdekt terras met de vier montagevormen naast elkaar (ingebouwd, vlak tegen het plafond, aan de wand, aan een paal), met de warmtezone onder elke verwarmer en de wandschakelaar naast de lichtschakelaars.</div>
+<div class="diagram">Schema: doorsnede van een overdekt terras met de vier montagevormen naast elkaar (ingebouwd, vlak tegen het plafond, aan de wand, aan een paal), met de warmtezone onder elke verwarmer en de Bromic Smart-Heat app naast de lichtschakelaars.</div>
 
 ## Veelgestelde vragen
 

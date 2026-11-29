@@ -46,7 +46,7 @@ sources:
 
 A search summary reports that a gallery caption on Bromic's US hotels page names a Tungsten Electric heater at the Four Seasons Chicago. We have not yet found a third-party page confirming the installation, and the bromic.com page itself was not opened, as it sits behind Cloudflare. [^s1]
 
-Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller with a wall switch and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why this story matters
 

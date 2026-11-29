@@ -81,13 +81,13 @@ Die folgenden Produkte bilden die Bromic Stufen für Bauträger; Tungsten Classi
 | Typischer Bereich | Überdachte Terrasse, ein Sitz- oder Essbereich | Terrasse mit Ess- und Loungebereich oder Außenküche | Außenzimmer, Pergola oder Untersicht, auf die der Käufer schaut |
 | Heizstrahler | Tungsten Classic, Montage an Wand, Decke oder Balken | Tungsten Select in zwei oder mehr Zonen, am einzelnen Mast, an Wand oder Decke oder mit dem Einbausatz für geringe Einbautiefe eingelassen | Platinum Smart-Heat Electric, mit Einbaurahmen bündig eingelassen |
 | Daten der Heizstrahler | 2, 3, 4 oder 6 kW; je ca. 6, 9, 12 oder 15 m²; Schwarz; 2 Jahre Garantie[^s5] | Dieselbe Wärme wie Classic; IPX5; Schwarz, Weiß oder Graphit; 3 Jahre auf das Gerät, 7 Jahre auf die Heizelemente[^s5] | 2300, 3400 oder 4500 W; je ca. 6–13 m²; Schwarz oder Weiß; Classic oder Marine[^s1] |
-| Steuerung (enthalten) | Affinity Smart-Heat On/Off-Steuergerät + manueller Wandschalter | Affinity Smart-Heat Dimmer-Steuergerät je Zone + Wandschalter | Affinity Smart-Heat Steuergeräte je Zone + Wandschalter + Bromic Smart-Heat App; Integration in Alexa, Google Assistant, Control4, Crestron oder Lutron |
+| Steuerung (enthalten) | Affinity Smart-Heat On/Off-Steuergerät | Affinity Smart-Heat Dimmer-Steuergerät je Zone | Affinity Smart-Heat Steuergeräte je Zone + Bromic Smart-Heat App; Integration in Alexa, Google Assistant, Control4, Crestron oder Lutron |
 | Elektro | Ein eigener Stromkreis je Heizstrahler | Ein eigener Stromkreis je Heizstrahler, nach Zonen gruppiert | Wie Besser, dazu Unterkonstruktion für die Einbaurahmen und Leerrohr für Kleinspannung zum Standort von Medien- oder Haustechnik |
 | Preis | [[VERIFY: Preise der Stufen — Fachhandelsvertrieb]] | [[VERIFY: Preise der Stufen — Fachhandelsvertrieb]] | [[VERIFY: Preise der Stufen — Fachhandelsvertrieb]] |
 
 App, Zeitpläne und Sprachsteuerung in der Stufe Premium erfordern kompatible Affinity Smart-Heat Steuerungen, die separat erhältlich sind, und die Smart-Home-Integration hängt vom System ab und kann zusätzliche Hardware oder Konfiguration erfordern[^s1]. Schreiben Sie das auf das Optionsblatt, damit jeder Käufer weiß, dass die App-Steuerung zur Stufe Premium gehört.
 
-Ergänzen Sie in jeder Stufe Eclipse über dem Esstisch: ca. 11 m², Leistung 33/66/100 % und dimmbare Ringbeleuchtung, mit eigenem Eclipse Steuergerät und Wandschalter[^s1]. Classic und Select geben dieselbe Wärme; bemessen Sie also zuerst die Terrasse und lassen Sie den Käufer danach den Look wählen[^s5].
+Ergänzen Sie in jeder Stufe Eclipse über dem Esstisch: ca. 11 m², Leistung 33/66/100 % und dimmbare Ringbeleuchtung, mit eigenem Eclipse Steuergerät und die Bromic Smart-Heat App[^s1]. Classic und Select geben dieselbe Wärme; bemessen Sie also zuerst die Terrasse und lassen Sie den Käufer danach den Look wählen[^s5].
 
 ## Die Steuerung gehört in jede Stufe
 
@@ -144,7 +144,7 @@ Drei genügen. Gut, Besser und Premium entsprechen Tungsten Classic in einer Zon
 Ja, wenn die Rohinstallation für Premium geplant wurde. Mit Stromkreisen und Dosen an jeder Position wird eine spätere Aufrüstung zu einer einfachen Endmontage statt zu einer Renovierung.
 
 ### Kann die Stufe Gut ohne Steuerung verkauft werden?
-Nein. Jede Stufe enthält ihre Steuerung, mindestens ein Affinity Smart-Heat On/Off-Steuergerät und einen manuellen Wandschalter.
+Nein. Jede Stufe enthält ihre Steuerung, mindestens ein Affinity Smart-Heat On/Off-Steuergerät und die Bromic Smart-Heat App.
 
 ### Enthalten alle Stufen eine App-Steuerung?
 Nein. App, Zeitpläne und Sprachsteuerung erfordern kompatible Affinity Smart-Heat Steuerungen, die separat erhältlich sind. Nehmen Sie sie in Premium auf oder bieten Sie sie als benannte Aufrüstung an.

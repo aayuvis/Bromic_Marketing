@@ -85,7 +85,7 @@ translation_status: machine-draft
 native_reviewer: "[[VERIFY: native reviewer — Bromic Benelux distributor]]"
 ---
 
-De Low Clearance Recess Kit plaatst een Platinum Electric-verwarmer vlak in een plafondholte van slechts 180 mm diep, tussen standaard balken. U zaagt de opening op maat voor het vermogen, bevestigt de inbouwkast aan de balken, monteert de afdekrand, sluit de kabel van de verwarmer en de aparte voeding van de ventilator aan in de aansluitkast, en haakt daarna de verwarmer in de kast en draait hem vlak aan. Hij wordt aangesloten met een Affinity Smart-Heat-regelaar en een wandschakelaar.
+De Low Clearance Recess Kit plaatst een Platinum Electric-verwarmer vlak in een plafondholte van slechts 180 mm diep, tussen standaard balken. U zaagt de opening op maat voor het vermogen, bevestigt de inbouwkast aan de balken, monteert de afdekrand, sluit de kabel van de verwarmer en de aparte voeding van de ventilator aan in de aansluitkast, en haakt daarna de verwarmer in de kast en draait hem vlak aan. Hij wordt aangesloten met een Affinity Smart-Heat-regelaar en de Bromic Smart-Heat app.
 
 *Dit is een samenvatting. De [installatiehandleiding](https://pim.bromic.com/wp-content/uploads/2021/08/Platinum-Electric-Low-Clearance-Ceiling-Recess-Instruction-Manual-REV3.pdf) is voor elke stap leidend[^s7]. Het elektrische werk moet worden uitgevoerd door een vakbekwaam elektrotechnisch installateur volgens de geldende voorschriften: in Nederland NEN 1010, in de VS doorgaans [NFPA 70](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70)[^s8]. Stem de eisen af met uw gemeente.*
 

@@ -120,7 +120,7 @@ Die [Checkliste zur Rohinstallation](item:BLD-IN-01) und [Heizstrahler je Stromk
 
 Wärme im Freien lässt sich nicht über einen Thermostat regeln[^s2], deshalb wird sie im Lauf des Abends von Hand eingestellt. Fehlt das Steuergerät im Plan, landet der Heizstrahler leicht an einer nackten Sicherung oder an einem Schalter an ungünstiger Stelle.
 
-Jeder Heizstrahler wird mit seiner Steuerung kombiniert: einem Affinity Smart-Heat® On/Off- oder Dimmer-Steuergerät (dem Eclipse Steuergerät für Eclipse) und einem manuellen Wandschalter[^s1]. Setzen Sie das Steuergerät an die Terrassentür, wo es ganz natürlich zur Hand ist. Erwartet der Hausbesitzer App-Steuerung, Zeitpläne oder Sprachsteuerung, braucht er kompatible Affinity Smart-Heat® Steuerungen, die separat erhältlich sind, und eine Smart-Home-Integration kann zusätzliche Hardware oder Konfiguration erfordern[^s1]. Versprechen Sie nur, was im Paket enthalten ist, dann entspricht der erste Abend dem Gespräch bei der Übergabe.
+Jeder Heizstrahler wird mit seiner Steuerung kombiniert: einem Affinity Smart-Heat® On/Off- oder Dimmer-Steuergerät (dem Eclipse Steuergerät für Eclipse)[^s1]. Setzen Sie das Steuergerät an die Terrassentür, wo es ganz natürlich zur Hand ist. Erwartet der Hausbesitzer App-Steuerung, Zeitpläne oder Sprachsteuerung, braucht er kompatible Affinity Smart-Heat® Steuerungen, die separat erhältlich sind, und eine Smart-Home-Integration kann zusätzliche Hardware oder Konfiguration erfordern[^s1]. Versprechen Sie nur, was im Paket enthalten ist, dann entspricht der erste Abend dem Gespräch bei der Übergabe.
 
 ## Drei weitere an der Pergola
 
@@ -140,7 +140,7 @@ Bestellen Sie Heizstrahler, Einbaurahmen und Steuerung zusammen, abgestimmt auf 
 - Anzahl der Heizstrahler nach Offenheit, Wind und kältestem Nutzungsabend ausgelegt; Zeichnung des Planungsservice liegt vor.
 - Netzspannung (230 V) bestätigt; passend ausgelegte Geräte bestellt.
 - Ein eigener Stromkreis je Heizstrahler, vom Elektrofachbetrieb für Dauerlast nach DIN VDE 0100 bemessen, innerhalb des Höchstwerts auf dem Typenschild.
-- Steuergerät und Wandschalter im Elektroplan an der Terrassentür.
+- Steuergerät und die Bromic Smart-Heat App im Elektroplan an der Terrassentür.
 - App- und Smart-Home-Funktionen nur mit kompatiblen Affinity-Steuerungen verkauft.
 - Heizstrahler, Einbaurahmen und Steuerung auf den Termin der Rohinstallation bestellt.
 
@@ -159,7 +159,7 @@ Leichter Wind beeinflusst Strahlungswärme weniger als Warmluft, doch ein offene
 Meist ist der Stromkreis für eine Dauerlast zu knapp bemessen oder mit anderen Heizstrahlern geteilt. Lassen Sie jeden Stromkreis vom Elektrofachbetrieb für die Dauerlast des Geräts bemessen.
 
 ### Brauche ich für jeden Heizstrahler ein Steuergerät?
-Jeder Heizstrahler braucht eine Steuerung, ein Affinity Smart-Heat Steuergerät und einen Wandschalter. Wie viele Heizstrahler ein Steuergerät betreiben kann, hängt vom Steuergerät und seiner Belastbarkeit ab [[VERIFY: heaters and maximum load per Affinity controller — Produktteam]].
+Jeder Heizstrahler braucht eine Steuerung, ein Affinity Smart-Heat Steuergerät und die Bromic Smart-Heat App. Wie viele Heizstrahler ein Steuergerät betreiben kann, hängt vom Steuergerät und seiner Belastbarkeit ab [[VERIFY: heaters and maximum load per Affinity controller — Produktteam]].
 
 Planen Sie Ihre nächste Bestellung nach dem Termin der Rohinstallation. Fragen Sie Preise und Lieferzeiten für Bauunternehmen an.
 

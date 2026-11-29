@@ -158,7 +158,7 @@ De meest verfijnde installaties behandelen de verwarmer als een plafondelement, 
 
 Laat de stijl van de ruimte de serie kiezen. Modern, eigentijds of minimalistisch: Platinum, vlak in het plafond, en Eclipse, warmte en licht in één armatuur boven de tafel. Overgangsstijl of landelijk: Tungsten Select, slank op één paal in zwart, wit of grafiet. Hout of traditioneel: Tungsten op de balk, of ingebouwd zodat het plafond de blikvanger blijft. Aan het water: Tungsten Coastal of Platinum Electric Marine[^s11].
 
-Elke verwarmer die u voorschrijft, komt met zijn bediening: een Affinity Smart-Heat® On/Off- of Dimmer-regelaar (de Eclipse-regelaar voor Eclipse), een wandschakelaar en de Bromic Smart-Heat app voor zones, timers en scènes op een weekschema. Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht. Integratie met Control4, Crestron of Lutron is mogelijk, al verschilt de compatibiliteit per systeem en kan extra integratiehardware nodig zijn[^s8].
+Elke verwarmer die u voorschrijft, komt met zijn bediening: een Affinity Smart-Heat® On/Off- of Dimmer-regelaar (de Eclipse-regelaar voor Eclipse) en de Bromic Smart-Heat app voor zones, timers en scènes op een weekschema. Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht. Integratie met Control4, Crestron of Lutron is mogelijk, al verschilt de compatibiliteit per systeem en kan extra integratiehardware nodig zijn[^s8].
 
 De elektrische installatie volgt in Nederland NEN 1010; stem haar af met de gemeente en een gekwalificeerde elektrotechnisch installateur. [[VERIFY: huidige Nederlandse normen voor de installatie van buitenverwarmers — Bromic Benelux distributor]]
 

@@ -57,7 +57,7 @@ sources:
 
 Howard Park is a city park in South Bend with a year-round bar and restaurant beside its skating rink. Bromic Tungsten gas heaters set around the building's perimeter warm the restaurant patio and the skate-rental area, so skaters and diners stay comfortable outside through the colder months. [^s1][^s2]
 
-**Controls.** Every complete Bromic installation is paired with its controls: an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, a wall switch and the Bromic Smart-Heat app, so the warmth is there exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+**Controls.** Every complete Bromic installation is paired with its controls: an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is there exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why This Story Travels
 

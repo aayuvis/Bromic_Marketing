@@ -460,7 +460,7 @@
    },
    "controls": {
     "w": 2,
-    "claim": "Affinity On/Off or Dimmer, a manual wall switch, or the vessel's own system through the expansion board."
+    "claim": "Affinity On/Off or Dimmer, or the vessel's own system through the expansion board."
    },
    "safety": {
     "w": 2,
@@ -526,7 +526,7 @@
   {
    "benefit": "controls",
    "change": "same",
-   "s1": "Affinity Smart-Heat® On/Off and Dimmer, manual wall switch, app schedules and timers, Alexa and Google Assistant.",
+   "s1": "Affinity Smart-Heat® On/Off and Dimmer, app schedules and timers, Alexa and Google Assistant.",
    "s2": "The same Affinity Smart-Heat® Controls; the Dimmer lists Platinum Electric as compatible; 0–100% output in 1% steps.",
    "so_what": "One app and one controller family across both, so mixing them on a project is simple."
   },

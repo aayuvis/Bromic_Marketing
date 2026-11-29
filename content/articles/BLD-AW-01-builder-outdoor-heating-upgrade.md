@@ -142,7 +142,7 @@ The most successful packages ask the buyer for one decision and add one line to 
 | Package element | What it means on site | Notes |
 |---|---|---|
 | Heaters | Tungsten Smart-Heat Electric Classic or Select, 2, 3, 4 or 6 kW, on the beam, wall, ceiling or single post; or Platinum Smart-Heat Electric, 2300 W, 3400 W or 4500 W, recessed, ceiling or wall mount | Tungsten approx. 65, 100, 130 or 160 ft² by output[^s11]; Platinum approx. 65–143 ft² per heater, depending on model and size[^s9] |
-| Controls | Affinity Smart-Heat On/Off or Dimmer controller, plus a manual wall switch | Controls are part of the package, not an add-on |
+| Controls | Affinity Smart-Heat On/Off or Dimmer controller and the Bromic Smart-Heat app | Controls are part of the package, not an add-on |
 | App and smart home | Bromic Smart-Heat app for zones, schedules and timers; works with Alexa, Google Assistant, Control4, Crestron and Lutron | Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately; integration may need extra hardware[^s9] |
 | Electrical | Dedicated circuit per heater or zone, roughed in before drywall or soffit | See the [rough-in checklist](item:BLD-IN-01) |
 | Mounting | Recess kits: Platinum sits flush, Tungsten Select recesses with the dual fan-ventilated low-clearance kit in a 7.5 in cavity[^s11]; wall mounts at least 72" above the floor, ceiling mounts at least 96" (varies with output) | Confirm with the product manual and the local building authority |
@@ -185,7 +185,7 @@ In most new homes it is still an upgrade. Builders who pre-wire every covered pa
 Electric is the simpler package for most covered patios, with no venting and no gas line, just a dedicated circuit and a wall controller. Gas suits larger, more open spaces where a gas supply already exists, and Bromic's design service can size either.
 
 ### What controls does a heated patio need?
-At minimum an Affinity Smart-Heat On/Off or Dimmer controller and a wall switch. App control, schedules and voice control need compatible Affinity controls, sold separately.
+At minimum an Affinity Smart-Heat On/Off or Dimmer controller. App control, schedules and voice control need compatible Affinity controls, sold separately.
 
 ### Does heating add resale value?
 No study isolates patio heating. Realtors estimate high cost recovery and satisfaction for new patios[^s5], and heat is what lets the space be enjoyed in more months of the year.

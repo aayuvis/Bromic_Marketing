@@ -174,7 +174,7 @@ Elektrische Strahlungswärme beseitigt diese Abhängigkeit. Sie läuft über die
 - **Architektonischer Einbau und Küstenlagen.** Tungsten Smart-Heat® Electric Series II, Select und Coastal, ca. 6, 9, 12 oder 15 m² bei 2, 3, 4 oder 6 kW (Coastal 4 und 6 kW), IPX5, mit dem doppelt lüftergekühlten Einbausatz für geringe Einbautiefe in einen Hohlraum von 190 mm eingelassen[^s13].
 - **Offene Terrassen und Pergolen.** Eclipse Smart-Heat® Electric, ca. 11 m², an der Stange montiert, mit dimmbarem Ringlicht, und Eclipse Freestanding, wo sich nichts befestigen lässt[^s12].
 
-Jeder kommt mit seiner Affinity Smart-Heat® Steuerung: einem On/Off-, Dimmer- oder Eclipse-Steuergerät, einem Wandschalter und der Bromic Smart-Heat App für Zeitpläne und Timer. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind[^s12].
+Jeder kommt mit seiner Affinity Smart-Heat® Steuerung: einem On/Off-, Dimmer- oder Eclipse-Steuergerät und der Bromic Smart-Heat App für Zeitpläne und Timer. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind[^s12].
 
 Wo eine Vorschrift einen Timer verlangt, wie C403.11.1 in Washington, gibt die App jedem Heizstrahler einen eigenen Timer, führt Szenen nach einem Wochenplan mit Ein- und Ausschaltzeiten aus und schaltet jeden Heizstrahler von überall aus[^s14]. Zeigen Sie den Timer im Steuerungsschema und stimmen Sie ihn mit der zuständigen Behörde ab. Nennen Sie nie eine voreingestellte Timerdauer. [[VERIFY: Timerverhalten und Voreinstellung des Steuergeräts — Produktteam]]
 

@@ -78,13 +78,13 @@ The products below are the Bromic builder ladder; Tungsten Classic follows in Ja
 | Typical space | Covered patio, one seating or dining area | Patio with dining and lounge, or outdoor kitchen | Outdoor room, pergola or soffit the buyer will look at |
 | Heaters | Tungsten Classic, wall, ceiling or beam mount | Tungsten Select in two or more zones, on a single post, wall or ceiling, or recessed with the low-clearance kit | Platinum Smart-Heat Electric recessed flush with recess kits |
 | Heater facts | 2, 3, 4 or 6 kW; approx. 65, 100, 130 or 160 ft² each; black; 2-year warranty[^s5] | The same heat as Classic; IPX5; black, white or graphite; 3 years heater, 7 years elements[^s5] | 2300, 3400 or 4500 W; approx. 65–143 ft² each; Black or White; Classic or Marine[^s1] |
-| Controls (included) | Affinity Smart-Heat On/Off controller + manual wall switch | Affinity Smart-Heat Dimmer controller per zone + wall switch | Affinity Smart-Heat controllers per zone + wall switch + Bromic Smart-Heat app; Alexa, Google Assistant, Control4, Crestron or Lutron integration |
+| Controls (included) | Affinity Smart-Heat On/Off controller | Affinity Smart-Heat Dimmer controller per zone | Affinity Smart-Heat controllers per zone + Bromic Smart-Heat app; Alexa, Google Assistant, Control4, Crestron or Lutron integration |
 | Electrical | One dedicated circuit per heater | One dedicated circuit per heater, grouped by zone | As Better, plus recess-kit framing and low-voltage pathway to the AV/automation location |
 | Price | [[VERIFY: tier pricing — Trade sales]] | [[VERIFY: tier pricing — Trade sales]] | [[VERIFY: tier pricing — Trade sales]] |
 
 App, schedules and voice control in Best need compatible Affinity Smart-Heat Controls, sold separately, and smart-home integration varies by system and may need extra hardware or configuration[^s1]. Say so on the option sheet, so every buyer knows app control belongs to the Best tier.
 
-Add Eclipse over the dining table in any tier: approx. 121 ft², 33/66/100% output and dimmable rim lighting, on its own Eclipse controller with a wall switch[^s1]. Classic and Select give the same heat, so size the patio first and let the buyer choose the look second[^s5].
+Add Eclipse over the dining table in any tier: approx. 121 ft², 33/66/100% output and dimmable rim lighting, on its own Eclipse controller and the Bromic Smart-Heat app[^s1]. Classic and Select give the same heat, so size the patio first and let the buyer choose the look second[^s5].
 
 ## Controls Belong In Every Tier
 
@@ -141,7 +141,7 @@ Three is enough. Good, Better and Best map to Tungsten Classic in one zone, Tung
 Yes, if the rough-in was designed for Best. With circuits and boxes at every position, a later upgrade becomes a simple fit-off rather than a renovation.
 
 ### Are controls optional in the Good tier?
-No. Every tier includes its controls, at minimum an Affinity Smart-Heat On/Off controller and a manual wall switch.
+No. Every tier includes its controls, at minimum an Affinity Smart-Heat On/Off controller and the Bromic Smart-Heat app.
 
 ### Do all tiers include app control?
 No. App, schedules and voice control need compatible Affinity Smart-Heat Controls, sold separately. Include them in Best, or offer them as a named step up.

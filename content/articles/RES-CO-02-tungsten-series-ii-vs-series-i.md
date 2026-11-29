@@ -42,7 +42,7 @@ sources:
     title: "Tungsten Smart-Heat Electric product page, Series I (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "2000/3000/4000/6000 W covering about 65/100/130/160 ft²; 2000/3000 W black, 4000/6000 W black or white; 220–240 V, 208 V, 277 V on 4000/6000; IPX4; wall at least 72 in, ceiling at least 96 in; 2 years heater, 7 years elements; controls Affinity On/Off or Dimmer, manual wall switch"
+    supports: "2000/3000/4000/6000 W covering about 65/100/130/160 ft²; 2000/3000 W black, 4000/6000 W black or white; 220–240 V, 208 V, 277 V on 4000/6000; IPX4; wall at least 72 in, ceiling at least 96 in; 2 years heater, 7 years elements; controls Affinity On/Off or Dimmer"
     verified: false
   - id: s4
     publisher: Bromic Heating
@@ -87,11 +87,11 @@ Tungsten Series II gives the same warmth as Series I in a heater about 14% narro
 | Colours | Black; white on 4000 and 6000 W[^s3] | Select black, white, graphite (graphite on 4 and 6 kW); Coastal black, white; Classic black[^s1] |
 | Fronts | One honeycomb mesh fascia[^s1] | Select: Diamond Pattern, with oval and triangle fronts sold separately[^s1] |
 | Warranty | 2 years heater, 7 years elements[^s3] | Select and Coastal 3 years heater, 7 years elements; Classic 2 years[^s2] |
-| Controls | Affinity On/Off or Dimmer, wall switch[^s3] | The same Affinity controls and app[^s1] |
+| Controls | Affinity On/Off or Dimmer[^s3] | The same Affinity controls and app[^s1] |
 
 ## What Stays The Same
 
-The heat. Both series run on medium-wave infrared elements at the same four outputs and cover the same areas, so a patio sized for Series I is sized for Series II.[^s2][^s3] The controls do not change either: Affinity Smart-Heat On/Off or Dimmer, a manual wall switch and the Bromic app, with the Dimmer recommended for the dual-element 4 and 6 kW models.[^s1] Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately.[^s6]
+The heat. Both series run on medium-wave infrared elements at the same four outputs and cover the same areas, so a patio sized for Series I is sized for Series II.[^s2][^s3] The controls do not change either: Affinity Smart-Heat On/Off or Dimmer and the Bromic app, with the Dimmer recommended for the dual-element 4 and 6 kW models.[^s1] Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately.[^s6]
 
 ## What Series II Changes
 
@@ -127,7 +127,7 @@ Series I remains on sale until stock runs out, then Tungsten Classic replaces it
 - The same heat at the same four outputs; nothing to re-size.
 - Slimmer, lighter, IPX5 and on a single post.
 - Recessing in 7.5 in on Select and Coastal.
-- Every heater with its controls: Affinity On/Off or Dimmer, a wall switch and the app.
+- Every heater with its controls: Affinity On/Off or Dimmer and the app.
 
 ## FAQ
 
@@ -141,7 +141,7 @@ Select and Coastal recess with the low-clearance kit in a 7.5 in cavity, the rec
 
 ### Do I need new controls for Series II?
 
-No. It uses the same Affinity Smart-Heat On/Off and Dimmer controllers, the wall switch and the Bromic app.[^s1]
+No. It uses the same Affinity Smart-Heat On/Off and Dimmer controllers and the Bromic app.[^s1]
 
 ### What warranty does Tungsten Series II carry?
 

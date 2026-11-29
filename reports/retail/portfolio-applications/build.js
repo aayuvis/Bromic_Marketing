@@ -230,12 +230,12 @@ const FOOT = [
   ['Heat area', ['About 64–144 ft²', '65–143 ft²', 'Up to 121 ft²', 'Up to 121 ft²', '160 or 215 ft²', '160 or 215 ft²', 'About 215 ft²']],
   ['Power', ['2–6 kW; 208, 240 or 277 V', '2300–4500 W; 208 or 220–240 V', '2,900 W; 208 or 220–240 V', '2,900 W; 220–240 V, plugs in', 'Natural gas or propane', 'Natural gas or propane', 'Propane or natural gas']],
   ['Controls to quote', [
-    'Affinity Dimmer or On/Off, and a wall switch',
-    'Affinity Dimmer or On/Off, and a wall switch',
-    'Affinity Eclipse Controller or Eclipse Dimmer Controller, and a wall switch',
+    'Affinity Dimmer or On/Off and the Bromic Smart-Heat app',
+    'Affinity Dimmer or On/Off and the Bromic Smart-Heat app',
+    'Affinity Eclipse Controller or Eclipse Dimmer Controller and the Bromic Smart-Heat app',
     'Eclipse Dimmer Controller and remote, included',
-    'Affinity On/Off or a manual wall switch',
-    'Affinity On/Off <span class="tc">To confirm</span> or a manual wall switch',
+    'Affinity On/Off and the Bromic Smart-Heat app',
+    'Affinity On/Off <span class="tc">To confirm</span> and the Bromic Smart-Heat app',
     'Set at its own knob; not on the app']],
 ];
 const matrix = `
@@ -269,34 +269,34 @@ const P3 = [
   { no: '01', img: 'p3a', pos: '50% 35%', tcap: 'Tungsten Smart-Heat® Electric, porch ceiling', title: 'Covered Patio Or Porch',
     series: 'Tungsten Select (Series II)<br>Tungsten Classic from January 2027',
     why: 'About 14% narrower and a third lighter than Series I, in black, white or graphite, with the Diamond front as standard; oval and triangle fronts are sold separately.',
-    rows: [['Mounting', 'Wall or ceiling, on a wall bracket or the single post'], ['With gas', 'Tungsten Gas, mounted: 160 or 215 ft², natural gas or propane'], ['Controls', 'Affinity Smart-Heat® Dimmer, or On/Off where dimming is not wanted, and a manual wall switch']],
+    rows: [['Mounting', 'Wall or ceiling, on a wall bracket or the single post'], ['With gas', 'Tungsten Gas, mounted: 160 or 215 ft², natural gas or propane'], ['Controls', 'Affinity Smart-Heat® Dimmer, or On/Off where dimming is not wanted and the Bromic Smart-Heat app']],
     sell: 'Homeowners finishing a covered patio or porch, and the builders who bring them in – at outdoor-living stores and patio dealers.' },
   { no: '02', img: 'p3b', pos: '50% 30%', tcap: 'Tungsten Smart-Heat® Electric, vaulted porch', title: 'Pergola Or Pitched Ceiling',
     series: 'Tungsten Series II with the Pitched-Ceiling Adaptor',
     why: 'Mounts on a vaulted porch or gable from 3/12 to 12/12, and drops from a pergola beam on its single post, with no visible junction box.',
-    rows: [['Mounting', 'Pitched-Ceiling Adaptor (3/12 to 12/12); single post; Mounting Bracket'], ['With gas', 'Tungsten Gas on a ceiling pole, for covered areas'], ['Controls', 'Affinity Smart-Heat® Dimmer or On/Off, and a manual wall switch']],
+    rows: [['Mounting', 'Pitched-Ceiling Adaptor (3/12 to 12/12); single post; Mounting Bracket'], ['With gas', 'Tungsten Gas on a ceiling pole, for covered areas'], ['Controls', 'Affinity Smart-Heat® Dimmer or On/Off and the Bromic Smart-Heat app']],
     sell: 'Homeowners with a vaulted porch or a new pergola, and the installers who fit them – at pergola and patio-cover dealers.' },
   { no: '03', img: 'p3c', pos: '50% 40%', tcap: 'Platinum Smart-Heat® Electric, low-clearance recess', title: 'Shallow Ceiling, Flush Look',
     series: 'Tungsten Select or Coastal, Low-Clearance Recess Kit<br>Platinum Electric, Low-Clearance Recess Kit',
     why: 'Tungsten recesses 6 kW into a 7.5 in cavity, fan-ventilated, with the recess box supplied. Platinum sits flush in 7.1 in, with a cooling fan built in.',
-    rows: [['Mounting', 'Recessed flush; recess box supplied with each kit'], ['With gas', 'Gas heaters are not recessed'], ['Controls', 'Affinity Smart-Heat® Dimmer and a manual wall switch']],
+    rows: [['Mounting', 'Recessed flush; recess box supplied with each kit'], ['With gas', 'Gas heaters are not recessed'], ['Controls', 'Affinity Smart-Heat® Dimmer']],
     sell: 'Homeowners who want the heater to disappear into the ceiling, with their builders and electricians – at showrooms and outdoor-living stores.' },
 ];
 const P4 = [
   { no: '04', img: 'p4a', pos: '50% 30%', title: 'Design-Led Outdoor Room',
     series: 'Platinum Smart-Heat® Electric<br>Platinum Smart-Heat® Gas, where there is a gas line',
     why: 'A tinted glass-ceramic face in a 304 stainless body just 2.1 in deep, black or white, over 65, 108 or 143 ft² a heater. Platinum Gas sits behind a ceramic-glass screen, in black or stainless. For 6 kW or 277 V, move to Tungsten Series II.',
-    rows: [['Mounting', 'Standard or low-clearance recess kit; 8 in pole and wall bracket included'], ['Controls', 'Affinity Smart-Heat® Dimmer (1% steps) or On/Off, and a manual wall switch; gas on Affinity On/Off or a wall switch']],
+    rows: [['Mounting', 'Standard or low-clearance recess kit; 8 in pole and wall bracket included'], ['Controls', 'Affinity Smart-Heat® Dimmer (1% steps) or On/Off and the Bromic Smart-Heat app; gas on Affinity On/Off and the Bromic Smart-Heat app']],
     sell: 'Homeowners building a California room or outdoor kitchen, with their architects and interior designers – at design showrooms.' },
   { no: '05', img: 'p4b', pos: '40% 50%', title: 'Over The Dining Table',
     series: 'Eclipse Smart-Heat® Electric, pendant',
     why: 'Radiant heat and a warm, dimmable 3000K LED ring in one fixture, so the table stays warm and softly lit from sunset to the last glass: 2,900 W in three settings, over up to 121 ft².',
-    rows: [['Mounting', '24 in twin pole included, or a straight, curved or wall pole; head at least 8 ft up, under cover where possible'], ['Controls', 'Affinity Smart-Heat® Eclipse Controller or the Eclipse Dimmer Controller with remote, and a manual wall switch']],
+    rows: [['Mounting', '24 in twin pole included, or a straight, curved or wall pole; head at least 8 ft up, under cover where possible'], ['Controls', 'Affinity Smart-Heat® Eclipse Controller or the Eclipse Dimmer Controller with remote and the Bromic Smart-Heat app']],
     sell: 'Homeowners who entertain at the table, and the designers who light their terraces – at lighting and design showrooms.' },
   { no: '06', img: 'p4c', pos: '50% 40%', title: 'Coastal Home',
     series: 'Tungsten Coastal (Series II)<br>Platinum Smart-Heat® Electric Marine',
     why: 'Tungsten Coastal adds a corrosion-resistant coating over 316 marine-grade stainless, in black or white, with a marine-grade low-clearance recess kit. Platinum Electric Marine is AISI 316 stainless, IPX5. Coastal is for homes by the water, never for boats.',
-    rows: [['Mounting', 'Recessed, ceiling, wall or single post'], ['Controls', 'Affinity Smart-Heat® Dimmer and a manual wall switch']],
+    rows: [['Mounting', 'Recessed, ceiling, wall or single post'], ['Controls', 'Affinity Smart-Heat® Dimmer and the Bromic Smart-Heat app']],
     sell: 'Homeowners by the ocean, a lake or a bay, and their builders – at coastal outdoor-living and patio stores.' },
 ];
 const P5 = [
@@ -308,12 +308,12 @@ const P5 = [
   { no: '08', img: 'p5b', pos: '50% 50%', tcap: 'Tungsten Smart-Heat® Gas, pub terrace', title: 'Restaurant Dining And Bar',
     series: 'Tungsten Gas or Platinum Gas, mounted<br>Eclipse Smart-Heat® Electric over the tables',
     why: 'Under a roof with a gas line, compact Tungsten Gas heads go on beams or drop poles and switch by zone; Platinum Gas brings its ceramic-glass screen to the front of house. Eclipse reaches out from the façade on its wall pole.',
-    rows: [['Mounting', 'Mounted gas under cover, at least 8 ft above the floor; ceiling poles hold two heaters back to back'], ['Controls', 'Affinity On/Off, up to 10 gas heaters a channel, or a manual wall switch; Eclipse on the Affinity Eclipse Controller. Tungsten Gas on Affinity <span class="tc">To confirm</span>']],
+    rows: [['Mounting', 'Mounted gas under cover, at least 8 ft above the floor; ceiling poles hold two heaters back to back'], ['Controls', 'Affinity On/Off, up to 10 gas heaters a channel and the Bromic Smart-Heat app; Eclipse on the Affinity Eclipse Controller. Tungsten Gas on Affinity <span class="tc">To confirm</span>']],
     sell: 'Restaurant, bar and hotel owners, and the contractors who fit out their terraces – through commercial and hospitality dealers.' },
   { no: '09', img: 'p5c', pos: '50% 40%', tcap: 'Platinum Smart-Heat® Electric, drop poles', title: 'Rooftop Or Commercial Terrace',
     series: 'Tungsten Select on 208, 240 or 277 V<br>Platinum Electric on drop poles',
     why: 'Tungsten Select is engineered for the supply in commercial buildings, up to 6 kW at 208, 240 or 277 V (2 kW is 240 V only). Platinum Electric hangs on drop poles to the right height under a high ceiling.',
-    rows: [['With gas', 'Platinum Gas for a rooftop bar, on beams, walls or pole pairs'], ['Controls', 'Affinity Smart-Heat® Dimmer or On/Off and a manual wall switch; the expansion board links to building systems']],
+    rows: [['With gas', 'Platinum Gas for a rooftop bar, on beams, walls or pole pairs'], ['Controls', 'Affinity Smart-Heat® Dimmer or On/Off and the Bromic Smart-Heat app; the expansion board links to building systems']],
     sell: 'Hotel, restaurant and property owners, with their architects and electrical contractors – through commercial dealers.' },
 ];
 
@@ -410,7 +410,7 @@ const html = `<!doctype html><html lang="en-US"><head><meta charset="utf-8">
   </div>
   <div class="then">
     <div><h4 class="didot">Then Size It</h4><p>Allow 20 ft² a seat, aisles included, and divide by what one heater covers. A freestanding heater serves 4 seats at most. For anything beyond a simple patio, the design service draws the plan.</p></div>
-    <div><h4 class="didot">And Close With The Controls</h4><p>Every Bromic heater is quoted with its Affinity Smart-Heat® Controls and a manual wall switch, on the same quote. Wi-Fi and app features need compatible Affinity Smart-Heat® Controls, sold separately.</p></div>
+    <div><h4 class="didot">And Close With The Controls</h4><p>Every Bromic heater is quoted with its Affinity Smart-Heat® Controls, on the same quote. Wi-Fi and app features need compatible Affinity Smart-Heat® Controls, sold separately.</p></div>
   </div>
   <div class="fine">
     <p>Installation by a licensed electrician to NFPA 70 (NEC) or a licensed gas fitter to ANSI Z223.1/NFPA 54, and to the manufacturer's instructions; check every install with the local building authority. Tungsten Select and Coastal: available now. Tungsten Classic: January 2027. Specifications are Bromic's published figures and may change; ask your Bromic rep for the current cut sheet.</p>

@@ -44,14 +44,14 @@ sources:
     title: "Tungsten Smart-Heat Electric product page"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "2000/3000/4000/6000 W at 65/100/130/160 ft²; Affinity On/Off or Dimmer, manual wall switch"
+    supports: "2000/3000/4000/6000 W at 65/100/130/160 ft²; Affinity On/Off or Dimmer"
     verified: false
   - id: s4
     publisher: Bromic Heating
     title: "Platinum Smart-Heat Electric product page"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-electric/
-    supports: "2300/3400/4500 W at 65/108/143 ft²; controls sold separately: Affinity On/Off or Dimmer, manual wall switch"
+    supports: "2300/3400/4500 W at 65/108/143 ft²; controls sold separately: Affinity On/Off or Dimmer"
     verified: false
   - id: s5
     publisher: Bromic Heating
@@ -113,7 +113,7 @@ Rather than heating one large deck evenly, the plan gave each activity its own z
 - **Match the heater to the zone.** Tungsten Electric runs 2000–6000 W for about 65–160 ft²;[^s3] Platinum Electric runs 2300–4500 W for about 65–143 ft² and sits slim or recessed overhead.[^s4]
 - **Keep heaters gracefully out of the way.** Mounting them on walls, beams or ceilings lets furniture move freely and keeps every view open.[^s1]
 - **Radiant warmth suits the cold.** It warms people and surfaces rather than the air, so it keeps working in a light wind.[^s6]
-- **Give every zone its own control.** An Affinity Smart-Heat On/Off or Dimmer controller, or a manual wall switch, lets a family warm the dining table while an empty lounge stays off.[^s3][^s4] Zones, schedules and timers run in the Bromic Smart-Heat app; Wi-Fi and app features need compatible Affinity controls, sold separately.[^s5]
+- **Give every zone its own control.** An Affinity Smart-Heat On/Off or Dimmer controller, lets a family warm the dining table while an empty lounge stays off.[^s3][^s4] Zones, schedules and timers run in the Bromic Smart-Heat app; Wi-Fi and app features need compatible Affinity controls, sold separately.[^s5]
 
 To plan warmth into a patio you can enjoy all year, see [how to use your patio year-round](item:RES-AW-01) and [where to place patio heaters](item:RES-PP-01). Browse the [Tungsten collection](https://www.bromic.com/tungsten-collection/) and the [Platinum collection](https://www.bromic.com/platinum-collection/), or ask our [design service](https://www.bromic.com/design-your-space/) for a free heat layout.
 

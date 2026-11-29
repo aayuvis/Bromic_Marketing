@@ -121,7 +121,7 @@ const p3 = sheet(DOC, 3, {
 
 // ------------------------------------------------------------------ sheet 04: connecting, controls
 const ctl = [
-  ['Affinity Smart-Heat On/Off controller', 'Switches heaters on and off by zone, by app or wall switch.', '6 kW per channel at 208–277 V; IP54 enclosure.', 6],
+  ['Affinity Smart-Heat On/Off controller', 'Switches heaters on and off by zone, by app.', '6 kW per channel at 208–277 V; IP54 enclosure.', 6],
   ['Affinity Smart-Heat Dimmer controller', 'Sets heat output by zone, so owners turn it down on mild nights.', '6 kW per channel at 208–277 V.', 6],
   ['Affinity Eclipse controller', 'Runs Eclipse heat and rim lighting.', 'One Eclipse heater per channel.', 6],
   ['Manual wall switch', 'Local on and off, single or dual.', '20 A, 120–277 V; indoor or outdoor kit.', 6],
@@ -203,7 +203,7 @@ const p5 = sheet(DOC, 5, {
 // ------------------------------------------------------------------ sheet 06: the quote
 const quote = [
   ['Send a heating plan with the quote.', `A Bromic design plan shows where each heater goes and the space it warms, turning a line item into a picture of the evening ahead.${sup(10)}`],
-  ['Quote the complete system.', 'Heaters, controllers, wall switch and app set-up belong in one price, because a heater is a finished job once its controls are in, and the client feels the difference on the first cold night.'],
+  ['Quote the complete system.', 'Heaters, controllers and app set-up belong in one price, because a heater is a finished job once its controls are in, and the client feels the difference on the first cold night.'],
   ['Offer the pre-wire on every patio.', 'Rough-in at framing costs far less than opening a finished soffit later, and it lets the owner add heat after they move in.'],
   ['Talk about safety plainly.', 'Dedicated circuits, the right mounting height and outdoor-rated controls build confidence, and clients trust the contractor who explains why.'],
   ['Show it working.', 'A heated patio at dusk sells the next one. Ask to photograph the finished job; as a Bromic partner you can have projects featured.'],
@@ -263,7 +263,7 @@ const SOURCES = [
   'Bromic Heating / Atomik Research. <i>Outdoor Living Trends 2026 (US Homeowner Survey)</i>. 2026.',
   'Bromic Heating. <i>The Official Outdoor Heating Planning Guide, US v1.2</i>. 2021.',
   'Bromic Heating. <i>Tungsten Smart-Heat Electric product page</i>. 2026. <span class="u">bromic.com</span>',
-  'Bromic Heating. <i>Affinity Smart-Heat controllers, manual wall switch and expansion board product pages</i>. 2026. <span class="u">bromic.com</span>',
+  'Bromic Heating. <i>Affinity Smart-Heat controllers and expansion board product pages</i>. 2026. <span class="u">bromic.com</span>',
   'Bromic Heating. <i>Lookbook 2026</i>. 2026.',
   'Bromic Heating. <i>Platinum Smart-Heat Electric Marine product page</i>. 2026. <span class="u">bromic.com</span>',
   'Bromic Heating. <i>Warranty</i>. 2026. <span class="u">bromic.com/warranty</span>',

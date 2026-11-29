@@ -110,7 +110,7 @@ Salz, das mit Gischt und auflandigem Wind herangetragen wird, setzt sich auf Met
 - **Maritime Zulassung:** Bromic bezeichnet sie als erste Heizstrahlerserie für draußen, die von Lloyd's Register für den maritimen Einsatz zugelassen ist, zertifiziert nach ENV5.[^s1][^s5] [[VERIFY: Zertifikatsnummer von Lloyd's Register und die Aussage „erste“ — Produktteam]]
 - **Ausführung:** Schwarz oder Weiß. Montage an Wand oder Decke oder eingelassen mit dem [Low Clearance Recess Kit](https://www.bromic.de/).
 
-**Steuerung.** Jeder Heizstrahler wird mit seinem eigenen Steuergerät kombiniert, das separat erhältlich und nicht im Lieferumfang enthalten ist.[^s1] Wählen Sie ein [Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät](https://www.bromic.de/) oder einen manuellen Wandschalter. WLAN- und Smart-Heat-App-Funktionen erfordern kompatible Affinity-Steuerungen, die separat erhältlich sind.[^s6] Montieren Sie das Steuergerät an einem trockenen Ort.
+**Steuerung.** Jeder Heizstrahler wird mit seinem eigenen Steuergerät kombiniert, das separat erhältlich und nicht im Lieferumfang enthalten ist.[^s1] Wählen Sie ein [Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät](https://www.bromic.de/). WLAN- und Smart-Heat-App-Funktionen erfordern kompatible Affinity-Steuerungen, die separat erhältlich sind.[^s6] Montieren Sie das Steuergerät an einem trockenen Ort.
 
 ## Garantie an Land und auf See
 
@@ -118,7 +118,7 @@ Die [Garantieseite](https://www.bromic.de/) und die Spezifikationstabelle der Pr
 
 ## Tungsten Coastal, in Edelstahl 316
 
-Die Kollektion Tungsten Smart-Heat Electric Coastal, im Oktober 2026 eingeführt, ist gefertigt aus seewasserbeständigem Edelstahl 316, in Schwarz oder Weiß, mit dem Signature-Diamond-Pattern-Gitter. Sie bietet seewasserbeständigen Einbau mit geringem Abstand sowie Decken-, Wand- und Einzelmastmontage, mit einer Heizfläche von ca. 6–13 m² je nach Modell.[^s6] Wie jeder elektrische Heizstrahler von Bromic arbeitet sie mit Affinity Smart-Heat Steuergeräten und einem Wandschalter; WLAN- und App-Funktionen setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind. Wie die gesamte Tungsten Series II hat sie 3 Jahre Garantie auf den Heizstrahler und 7 Jahre auf die Heizelemente. [[VERIFY: Schutzart und Leistungen von Tungsten Coastal — Produktteam]]
+Die Kollektion Tungsten Smart-Heat Electric Coastal, im Oktober 2026 eingeführt, ist gefertigt aus seewasserbeständigem Edelstahl 316, in Schwarz oder Weiß, mit dem Signature-Diamond-Pattern-Gitter. Sie bietet seewasserbeständigen Einbau mit geringem Abstand sowie Decken-, Wand- und Einzelmastmontage, mit einer Heizfläche von ca. 6–13 m² je nach Modell.[^s6] Wie jeder elektrische Heizstrahler von Bromic arbeitet sie mit Affinity Smart-Heat Steuergeräten; WLAN- und App-Funktionen setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind. Wie die gesamte Tungsten Series II hat sie 3 Jahre Garantie auf den Heizstrahler und 7 Jahre auf die Heizelemente. [[VERIFY: Schutzart und Leistungen von Tungsten Coastal — Produktteam]]
 
 ## Pflege für einen Heizstrahler am Meer
 

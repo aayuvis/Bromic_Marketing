@@ -68,7 +68,7 @@ Yes. Most patio heaters can be used on a wood or composite deck, provided the he
 
 | Deck | Heater | Why it works | Controls |
 |---|---|---|---|
-| Against the house, with a wall or eave | Tungsten or Platinum Smart-Heat® Electric, wall-mounted at least 72 in above the deck[^s2] | No flame, nothing on the boards | Affinity On/Off or Dimmer controller, or manual wall switch |
+| Against the house, with a wall or eave | Tungsten or Platinum Smart-Heat® Electric, wall-mounted at least 72 in above the deck[^s2] | No flame, nothing on the boards | Affinity On/Off or Dimmer controller and the Bromic Smart-Heat app |
 | Under a pergola or roof | The same heaters, ceiling-mounted at least 96 in up[^s2] | Warmth from above, floor kept clear | As above |
 | Open deck, nothing to mount on | Eclipse Smart-Heat® Freestanding (electric, weighted base, wheels)[^s4] | Moves with the furniture | Eclipse Dimmer Controller and remote included[^s5] |
 | Open deck with a gas supply | Tungsten Smart-Heat® Freestanding Gas (anti-tilt design)[^s4] | Open air only; rated to 8 mph wind[^s3] | [[VERIFY: freestanding gas controls — Product team]] |

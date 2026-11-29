@@ -71,7 +71,7 @@ export default {
   },
   "running": {
     "model": "Platinum Smart-Heat Electric 4500W",
-    "controls": "Affinity Smart-Heat Dimmer or On/Off controller and a wall switch per zone; Bromic Smart-Heat app (zones, schedules, timers)",
+    "controls": "Affinity Smart-Heat Dimmer or On/Off controller; Bromic Smart-Heat app (zones, schedules, timers)",
     "heaters": {
       "value": 7,
       "unit": "heaters",

@@ -83,12 +83,12 @@ Die Sicherheitszertifizierung ist ein eigenes Thema. Die elektrischen Bromic-Hei
 
 | Heizstrahler | Wasserschutz | Hinweise | Steuerung |
 |---|---|---|---|
-| Tungsten Smart-Heat Electric | IPX4[^s3] | Intertek ETL/cETL | Affinity On/Off- oder Dimmer-Steuergerät, manueller Wandschalter |
-| Platinum Smart-Heat Electric Marine | IPX5[^s3] | Edelstahl 316 in Marinequalität; Zulassung von Lloyd's Register für den maritimen Einsatz | Affinity On/Off- oder Dimmer-Steuergerät, manueller Wandschalter |
-| Platinum Smart-Heat Electric (Classic) | [[VERIFY: IP-Schutzart — Produktteam]] | Gehäuse aus Edelstahl 304 | Affinity On/Off- oder Dimmer-Steuergerät, manueller Wandschalter |
-| Cobalt Electric | IPX4[^s3] | | Affinity On/Off- oder Dimmer-Steuergerät, manueller Wandschalter |
-| Eclipse Smart-Heat Electric und Freestanding | [[VERIFY: IP-Schutzart — Produktteam]] | | Affinity Eclipse-Steuergerät oder Eclipse Dimmer, manueller Wandschalter |
-| Platinum Smart-Heat Gas | Nicht als Zahl veröffentlicht[^s3] | Hitzeschild empfohlen, wo exponiert | Affinity On/Off-Steuergerät, manueller Wandschalter |
+| Tungsten Smart-Heat Electric | IPX4[^s3] | Intertek ETL/cETL | Affinity On/Off- oder Dimmer-Steuergerät |
+| Platinum Smart-Heat Electric Marine | IPX5[^s3] | Edelstahl 316 in Marinequalität; Zulassung von Lloyd's Register für den maritimen Einsatz | Affinity On/Off- oder Dimmer-Steuergerät |
+| Platinum Smart-Heat Electric (Classic) | [[VERIFY: IP-Schutzart — Produktteam]] | Gehäuse aus Edelstahl 304 | Affinity On/Off- oder Dimmer-Steuergerät |
+| Cobalt Electric | IPX4[^s3] | | Affinity On/Off- oder Dimmer-Steuergerät |
+| Eclipse Smart-Heat Electric und Freestanding | [[VERIFY: IP-Schutzart — Produktteam]] | | Affinity Eclipse-Steuergerät oder Eclipse Dimmer |
+| Platinum Smart-Heat Gas | Nicht als Zahl veröffentlicht[^s3] | Hitzeschild empfohlen, wo exponiert | Affinity On/Off-Steuergerät |
 | Affinity On/Off-Steuergerät | IP54[^s3] | | |
 
 Der bisherige Beitrag gab für jeden Bromic-Heizstrahler „bis IPX5“ an. Nach den aktuell veröffentlichten Werten gilt das nur für das Marine-Modell, deshalb nennt diese Seite die Schutzart Modell für Modell. WLAN- und App-Funktionen erfordern kompatible Affinity Smart-Heat Controls, die separat erhältlich sind[^s4]. [[VERIFY: Werte von den Produktseiten auf bromic.com; mit den Datenblättern 2026 abgleichen — Produktteam]]

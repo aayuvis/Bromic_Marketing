@@ -34,7 +34,7 @@ Notes:
 - "Eclipse 2900" and "Eclipse Pendant" are the same heater (BH0920001-2): the pendant is the Eclipse Electric on a ceiling pole (8, 24 or 48 in, straight or curved). One image set covers both.
 - Tungsten Series II (Select, Coastal, Classic) uses the same four outputs. The product page publishes 65, 100, 130 and 160 ft², but the Series II manual says up to 64, 100, 120 and 144 ft². [[VERIFY: which figures Series II images use — Product team]]
 - Site conflicts already logged: Eclipse output 2900 W in the spec table and 3000 W in the FAQ; Eclipse Freestanding weight printed as 383 lb.
-- Controls with every heater: Tungsten and Platinum with an Affinity Smart-Heat On/Off or Dimmer controller and a wall switch; Eclipse with the Affinity Eclipse controller or the Eclipse Dimmer Controller and remote. App features need compatible Affinity controls, sold separately.
+- Controls with every heater: Tungsten and Platinum with an Affinity Smart-Heat On/Off or Dimmer controller; Eclipse with the Affinity Eclipse controller or the Eclipse Dimmer Controller and remote. App features need compatible Affinity controls, sold separately.
 
 ## 2. The bloom, redrawn
 

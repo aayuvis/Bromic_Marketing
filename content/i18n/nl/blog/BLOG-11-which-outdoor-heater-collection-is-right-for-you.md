@@ -109,13 +109,13 @@ Stralingsverwarmers (infrarood) wel, omdat ze de mensen en oppervlakken om zich 
 
 | Je ruimte | Energiebron | Montage | Families om te bekijken | Bediening |
 |---|---|---|---|---|
-| Overdekt terras, veranda of pergola | Elektrisch | Verzonken of plafond | Platinum Electric, Tungsten Electric | Affinity On/Off of Dimmer; wandschakelaar[^s2][^s3] |
-| Laag plafond, strakke uitstraling | Elektrisch | Verzonken (Low-Clearance-inbouwset) | Platinum Electric | Affinity On/Off of Dimmer; wandschakelaar[^s3] |
-| Wand boven een zithoek | Elektrisch | Wand | Tungsten, Platinum of Cobalt Electric | Affinity On/Off of Dimmer; wandschakelaar[^s5] |
-| Aan de kust of op het water | Elektrisch | Verzonken, plafond of wand | Platinum Electric Marine; Tungsten Coastal | Affinity On/Off of Dimmer; wandschakelaar[^s4] |
+| Overdekt terras, veranda of pergola | Elektrisch | Verzonken of plafond | Platinum Electric, Tungsten Electric | Affinity On/Off of Dimmer[^s2][^s3] |
+| Laag plafond, strakke uitstraling | Elektrisch | Verzonken (Low-Clearance-inbouwset) | Platinum Electric | Affinity On/Off of Dimmer[^s3] |
+| Wand boven een zithoek | Elektrisch | Wand | Tungsten, Platinum of Cobalt Electric | Affinity On/Off of Dimmer[^s5] |
+| Aan de kust of op het water | Elektrisch | Verzonken, plafond of wand | Platinum Electric Marine; Tungsten Coastal | Affinity On/Off of Dimmer[^s4] |
 | Warmte en licht boven een tafel of lounge | Elektrisch | Stang, pendel of wand | Eclipse Electric | Affinity Eclipse-regelaar[^s6] |
 | Open terras, geen constructie, wel een stopcontact | Elektrisch | Vrijstaand | Eclipse Freestanding | Eclipse Dimmer Controller en afstandsbediening, meegeleverd[^s6] |
-| Grote, goed geventileerde ruimte met een gasleiding | Aardgas of propaan | Wand of plafond | Platinum Gas, Tungsten Gas | Affinity On/Off-regelaar; wandschakelaar[^s7] |
+| Grote, goed geventileerde ruimte met een gasleiding | Aardgas of propaan | Wand of plafond | Platinum Gas, Tungsten Gas | Affinity On/Off-regelaar[^s7] |
 | Open terrein, geen stroom of gasleiding | Propaan of aardgas | Vrijstaand | Tungsten Freestanding Gas | [[VERIFY: bedieningsopties voor Tungsten Freestanding Gas — productteam]] |
 
 [[VERIFY: welke van deze families en uitvoeringen (gas, propaan, Marine) in Nederland leverbaar zijn — Bromic Benelux distributor]]

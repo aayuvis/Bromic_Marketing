@@ -132,7 +132,7 @@ Fünf Minuten mit dem Hausbesitzer bei der Übergabe ersparen später den Anruf 
 - Prüfzeichen vorhanden.
 - Halterung an der Hinterfütterung, in der Höhe laut Anleitung; Abstände gemessen und fotografiert.
 - Einbaurahmen vor dem Heizstrahler eingesetzt; Stangen an einer dafür ausgelegten Konstruktion.
-- Nach dem Plan der Anleitung über Affinity-Steuergerät und Wandschalter angeschlossen.
+- Nach dem Plan der Anleitung über Affinity-Steuergerät und die Bromic Smart-Heat App angeschlossen.
 - Fehlerstromschutz vorgesehen, wo gefordert, und getestet.
 - Jede Leistungsstufe und jede Zone getestet; App und Integrationen gekoppelt, wenn verkauft.
 - Montagebericht ausgefüllt; Steuerung dem Hausbesitzer gezeigt.
@@ -140,7 +140,7 @@ Fünf Minuten mit dem Hausbesitzer bei der Übergabe ersparen später den Anruf 
 ## FAQ
 
 ### Wie installiert man einen elektrischen Terrassenheizstrahler?
-Prüfen Sie, ob der Stromkreis zum Typenschild passt, befestigen Sie die Halterung an der Hinterfütterung in Höhe und Abstand laut Anleitung, schließen Sie im spannungsfreien Zustand über Affinity-Steuergerät und Wandschalter an, setzen Sie den Heizstrahler ein, testen Sie dann jede Einstellung und übergeben Sie.
+Prüfen Sie, ob der Stromkreis zum Typenschild passt, befestigen Sie die Halterung an der Hinterfütterung in Höhe und Abstand laut Anleitung, schließen Sie im spannungsfreien Zustand über Affinity-Steuergerät an, setzen Sie den Heizstrahler ein, testen Sie dann jede Einstellung und übergeben Sie.
 
 ### Kann ich einen Terrassenheizstrahler selbst installieren?
 Die Montage ist Handwerk, aber den elektrischen Anschluss sollte ein eingetragener Elektrofachbetrieb nach DIN VDE 0100 herstellen, oft in Abstimmung mit dem Netzbetreiber.
@@ -149,7 +149,7 @@ Die Montage ist Handwerk, aber den elektrischen Anschluss sollte ein eingetragen
 Nach den Bromic-Hinweisen mindestens 1,83 m bei Wandmontage und 2,44 m bei Deckenmontage; die genaue Höhe für jedes Modell und jede Leistung steht in der jeweiligen Installationsanleitung.
 
 ### Braucht der Heizstrahler ein Steuergerät?
-Ja. Jeder Bromic-Heizstrahler wird mit seiner Steuerung installiert, einem Affinity Smart-Heat On/Off-, Dimmer- oder Eclipse-Steuergerät und einem manuellen Wandschalter.
+Ja. Jeder Bromic-Heizstrahler wird mit seiner Steuerung installiert, einem Affinity Smart-Heat On/Off-, Dimmer- oder Eclipse-Steuergerät und die Bromic Smart-Heat App.
 
 ### Warum verbindet sich die App nicht?
 App- und WLAN-Funktionen setzen kompatible Affinity Smart-Heat Steuerungen voraus, die separat erhältlich sind; prüfen Sie daher, ob ein kompatibles Steuergerät installiert ist, bevor Sie das Netzwerk untersuchen.

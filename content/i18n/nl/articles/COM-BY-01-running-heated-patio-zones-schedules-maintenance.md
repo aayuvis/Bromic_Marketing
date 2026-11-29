@@ -79,7 +79,7 @@ Teken uw zones rond de manier waarop de vloer wordt bediend, en laat de bekabeli
 | Lounge of wachtruimte | Loungemeubels, ontvangst | Kort verblijf, lager vermogen |
 | Evenement of besloten | Ruimte voor besloten gezelschappen | Draait op een eigen schema |
 
-Elke zone heeft een eigen regelaar. Voor Platinum en Tungsten Electric, Coastal en Select inbegrepen, is dat een Affinity Smart-Heat® On/Off- of Dimmer-regelaar met een wandschakelaar, en voor Eclipse de Eclipse-regelaar. De Bromic Smart-Heat app voegt zones, schema's en timers toe. Wifi- en app-functies vragen om compatibele Affinity Smart-Heat® Controls, apart verkrijgbaar.[^s1] Vestigingen met een gebouwbeheersysteem koppelen via de Affinity-uitbreidingskaart, die Ethernet en 0–10 V toevoegt; hij zit ingebouwd in de 5-kanaalsregelaar en wordt bij de 1- en 2-kanaalsregelaar toegevoegd, en in GBS-modus regelt het gebouw de warmte en staat de app uit.[^s4] Ook Control4, Crestron of Lutron kunnen koppelen; de compatibiliteit verschilt en er kan extra hardware nodig zijn.[^s1]
+Elke zone heeft een eigen regelaar. Voor Platinum en Tungsten Electric, Coastal en Select inbegrepen, is dat een Affinity Smart-Heat® On/Off- of Dimmer-regelaar, en voor Eclipse de Eclipse-regelaar. De Bromic Smart-Heat app voegt zones, schema's en timers toe. Wifi- en app-functies vragen om compatibele Affinity Smart-Heat® Controls, apart verkrijgbaar.[^s1] Vestigingen met een gebouwbeheersysteem koppelen via de Affinity-uitbreidingskaart, die Ethernet en 0–10 V toevoegt; hij zit ingebouwd in de 5-kanaalsregelaar en wordt bij de 1- en 2-kanaalsregelaar toegevoegd, en in GBS-modus regelt het gebouw de warmte en staat de app uit.[^s4] Ook Control4, Crestron of Lutron kunnen koppelen; de compatibiliteit verschilt en er kan extra hardware nodig zijn.[^s1]
 
 ## Warmte inplannen op het ritme van uw gasten
 
@@ -120,7 +120,7 @@ Dit is een algemene richtlijn, en de installatie- en gebruikshandleiding van uw 
 | Behuizing en front afnemen als ze koud zijn | Personeel | Wekelijks in het seizoen |
 | Rooster en elementzone controleren op vuil, spinnenwebben, nesten | Personeel | Wekelijks in het seizoen |
 | Beugels, palen en bevestigingsmiddelen inspecteren | Leidinggevende | Maandelijks |
-| Snoeren, wandschakelaars en regelaars op schade controleren | Leidinggevende | Maandelijks |
+| Snoeren en regelaars op schade controleren | Leidinggevende | Maandelijks |
 | Gas: slangen, drukregelaar en aansluitingen controleren | Erkende gasinstallateur | Volgens handleiding, en aan het begin van het seizoen |
 | Elektra: groepen en aansluitingen controleren | Erkende installateur | Volgens handleiding, en aan het begin van het seizoen |
 | Locaties aan de kust: zoutaanslag afvegen en roestvrijstalen oppervlakken reinigen | Personeel | Om de twee weken aan de kust[^s4] |

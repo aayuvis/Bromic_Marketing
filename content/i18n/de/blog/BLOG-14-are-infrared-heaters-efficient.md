@@ -103,10 +103,10 @@ Bei Erdgas multiplizieren Sie die Nennwärmebelastung des Heizstrahlers in kW mi
 
 | Heizstrahler | Leistung | Heizfläche (ca.) | Wasserschutz | Steuerung |
 |---|---|---|---|---|
-| Platinum Smart-Heat Electric | 2300 / 3400 / 4500 W | 6 / 10 / 13 m²[^s4][^s5] | [[VERIFY: IP-Schutzart — Produktteam]] | Affinity On/Off oder Dimmer, manueller Wandschalter |
-| Platinum Smart-Heat Electric Marine | 2300 / 3400 / 4500 W | 6 / 10 / 13 m²[^s5] | IPX5[^s5] | Affinity On/Off oder Dimmer, manueller Wandschalter |
-| Tungsten Smart-Heat Electric | 2000–6000 W | 6–15 m²[^s5] | IPX4[^s5] | Affinity On/Off oder Dimmer, manueller Wandschalter |
-| Eclipse Smart-Heat Electric | Stufen 33 / 66 / 100 % | 11 m²[^s4] | [[VERIFY: IP-Schutzart — Produktteam]] | Affinity Eclipse-Steuergerät oder Eclipse Dimmer, manueller Wandschalter |
+| Platinum Smart-Heat Electric | 2300 / 3400 / 4500 W | 6 / 10 / 13 m²[^s4][^s5] | [[VERIFY: IP-Schutzart — Produktteam]] | Affinity On/Off oder Dimmer |
+| Platinum Smart-Heat Electric Marine | 2300 / 3400 / 4500 W | 6 / 10 / 13 m²[^s5] | IPX5[^s5] | Affinity On/Off oder Dimmer |
+| Tungsten Smart-Heat Electric | 2000–6000 W | 6–15 m²[^s5] | IPX4[^s5] | Affinity On/Off oder Dimmer |
+| Eclipse Smart-Heat Electric | Stufen 33 / 66 / 100 % | 11 m²[^s4] | [[VERIFY: IP-Schutzart — Produktteam]] | Affinity Eclipse-Steuergerät oder Eclipse Dimmer |
 
 Die Steuerung gehört zu jeder Installation, und WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat-Steuerungen voraus, die separat erhältlich sind[^s4]. Was IP-Schutzarten bei nassem Wetter bedeuten, lesen Sie im Beitrag [Heizstrahler bei Regen (auf Englisch)](https://www.bromic.com/blog/patio-heaters-in-the-rain-what-you-need-to-know/). [[VERIFY: Werte von den Produktseiten auf bromic.com; mit den Datenblättern 2026 abgleichen — Produktteam]]
 

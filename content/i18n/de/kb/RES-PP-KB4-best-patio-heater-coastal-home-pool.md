@@ -89,6 +89,6 @@ Edelstahl ist nicht fleckenfrei.[^s3] Wischen Sie Salzablagerungen ab, reinigen 
 - [ ] Coastal oder Marine für ein Haus am Meer oder eine Poolterrasse wählen
 - [ ] In den Höhen und mit den Abständen aus der Anleitung montieren
 - [ ] Nach dem Pflegeplan für die Küste abwischen und reinigen
-- [ ] Steuerung: ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und ein Wandschalter. WLAN- und App-Funktionen setzen kompatible Affinity Controls voraus, die separat erhältlich sind.[^s5]
+- [ ] Steuerung: ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät. WLAN- und App-Funktionen setzen kompatible Affinity Controls voraus, die separat erhältlich sind.[^s5]
 
 Mehr zur Gestaltung an der Küste: [stilvolle, widerstandsfähige Heizstrahler für die Küste](item:BLOG-20).

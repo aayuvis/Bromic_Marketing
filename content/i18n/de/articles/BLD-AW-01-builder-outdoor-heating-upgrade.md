@@ -145,7 +145,7 @@ Die erfolgreichsten Pakete verlangen vom Käufer eine einzige Entscheidung und f
 | Paketbestandteil | Was es auf der Baustelle bedeutet | Hinweise |
 |---|---|---|
 | Heizstrahler | Tungsten Smart-Heat Electric Classic oder Select, 2, 3, 4 oder 6 kW, am Balken, an Wand oder Decke oder am einzelnen Mast; oder Platinum Smart-Heat Electric, 2300 W, 3400 W oder 4500 W, eingelassen, an Decke oder Wand montiert | Tungsten ca. 6, 9, 12 oder 15 m² je nach Leistung[^s11]; Platinum je Heizstrahler ca. 6–13 m², je nach Modell und Größe[^s9] |
-| Steuerung | Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät plus manueller Wandschalter | Die Steuerung ist Teil des Pakets, kein Zubehör |
+| Steuerung | Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und die Bromic Smart-Heat App | Die Steuerung ist Teil des Pakets, kein Zubehör |
 | App und Smart Home | Bromic Smart-Heat App für Zonen, Zeitpläne und Timer; funktioniert mit Alexa, Google Assistant, Control4, Crestron und Lutron | WLAN- und App-Funktionen erfordern kompatible Affinity Smart-Heat Steuerungen, die separat erhältlich sind; die Integration kann zusätzliche Hardware erfordern[^s9] |
 | Elektro | Eigener Stromkreis je Heizstrahler oder Zone, in der Rohinstallation vor dem Trockenbau oder dem Schließen der Untersicht vorbereitet | Siehe die [Checkliste zur Rohinstallation](item:BLD-IN-01) |
 | Montage | Einbausätze: Platinum sitzt bündig, Tungsten Select wird mit dem doppelt lüftergekühlten Einbausatz für geringe Einbautiefe in einen Hohlraum von 190 mm eingelassen[^s11]; Wandmontage mindestens 1,83 m über dem Boden, Deckenmontage mindestens 2,44 m (je nach Leistung) | Mit der Produktanleitung und dem örtlichen Bauamt abstimmen |
@@ -190,7 +190,7 @@ In den meisten Neubauten ist sie noch ein Sonderwunsch. Bauträger, die jede üb
 Elektro ist für die meisten überdachten Terrassen das einfachere Paket, ohne Abgasführung und ohne Gasleitung, nur mit einem eigenen Stromkreis und einem Steuergerät an der Wand. Gas passt zu größeren, offeneren Flächen, an denen bereits ein Gasanschluss liegt, und Bromics Planungsservice kann beides bemessen.
 
 ### Welche Steuerung braucht eine beheizte Terrasse?
-Mindestens ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und einen Wandschalter. App-Steuerung, Zeitpläne und Sprachsteuerung erfordern kompatible Affinity-Steuerungen, die separat erhältlich sind.
+Mindestens ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät. App-Steuerung, Zeitpläne und Sprachsteuerung erfordern kompatible Affinity-Steuerungen, die separat erhältlich sind.
 
 ### Steigert eine Heizung den Wiederverkaufswert?
 Keine Studie betrachtet die Terrassenheizung für sich. US-Makler schätzen Kostendeckung und Zufriedenheit bei neuen Terrassen hoch ein[^s5], und die Wärme ist es, die den Raum in mehr Monaten des Jahres genießen lässt.

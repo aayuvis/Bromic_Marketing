@@ -122,10 +122,10 @@ Infrarood beschrijft de warmte die een verwarmer geeft, op welke brandstof hij o
 
 | Verwarmer | Brandstof | Verwarmd oppervlak (ca.) | Bediening die je mee plant |
 |---|---|---|---|
-| Platinum Smart-Heat Electric | Elektrisch | 6–13 m²[^s5] | Affinity On/Off- of Dimmer-regelaar, handmatige wandschakelaar |
-| Tungsten Smart-Heat Electric | Elektrisch | 6–15 m²[^s6] | Affinity On/Off- of Dimmer-regelaar, handmatige wandschakelaar |
-| Eclipse Smart-Heat Electric | Elektrisch | 11 m²[^s5] | Affinity Eclipse-regelaar of Eclipse Dimmer, handmatige wandschakelaar |
-| Platinum Smart-Heat Gas | Aardgas of propaan | 15–20 m², afhankelijk van het model[^s6] | Affinity On/Off-regelaar, handmatige wandschakelaar |
+| Platinum Smart-Heat Electric | Elektrisch | 6–13 m²[^s5] | Affinity On/Off- of Dimmer-regelaar |
+| Tungsten Smart-Heat Electric | Elektrisch | 6–15 m²[^s6] | Affinity On/Off- of Dimmer-regelaar |
+| Eclipse Smart-Heat Electric | Elektrisch | 11 m²[^s5] | Affinity Eclipse-regelaar of Eclipse Dimmer |
+| Platinum Smart-Heat Gas | Aardgas of propaan | 15–20 m², afhankelijk van het model[^s6] | Affinity On/Off-regelaar |
 
 Elke verwarmer wordt gecombineerd met zijn bediening. De Smart-Heat-app voegt zones, schema's en timers toe, en wifi- en appfuncties vragen om compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht[^s5]. De waarden van de productpagina's wachten nog op goedkeuring. [[VERIFY: waarden gelezen op bromic.com; controleren aan de productbladen van 2026 — productteam]]
 

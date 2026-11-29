@@ -26,7 +26,7 @@ sources:
     title: "Lookbook 2026"
     year: 2026
     url: sources/Bromic_Lookbook_2026.pdf
-    supports: "Platinum 2300/3400/4500 W; recessed/ceiling/wall; Eclipse 33/66/100% output, pole mounts; Affinity On/Off, Dimmer, Eclipse controller, manual wall switch; Smart-Heat app zones/schedules/timers; integrations; Wi-Fi/app need compatible Affinity controls, sold separately; refer to current product documentation when planning an installation"
+    supports: "Platinum 2300/3400/4500 W; recessed/ceiling/wall; Eclipse 33/66/100% output, pole mounts; Affinity On/Off, Dimmer, Eclipse controller; Smart-Heat app zones/schedules/timers; integrations; Wi-Fi/app need compatible Affinity controls, sold separately; refer to current product documentation when planning an installation"
     verified: true
   - id: s2
     publisher: Bromic Heating
@@ -129,7 +129,7 @@ Five minutes with the homeowner at handover saves the "how do I turn it on" call
 - Certification mark present.
 - Bracket on blocking, at the manual's height; clearances measured and photographed.
 - Recess kit fitted before the heater; pole mounts on rated structure.
-- Wired to the manual's diagram through the Affinity controller and wall switch.
+- Wired to the manual's diagram through the Affinity controller.
 - GFCI provided where required; tested.
 - Every output level and every zone tested; app and integrations paired if sold.
 - Job sheet completed; homeowner shown the controls.
@@ -137,7 +137,7 @@ Five minutes with the homeowner at handover saves the "how do I turn it on" call
 ## FAQ
 
 ### How do you install an electric patio heater?
-Confirm the circuit matches the nameplate, fix the bracket to blocking at the manual's height and clearances, wire through the Affinity controller and wall switch with the power isolated, fit the heater, then test every setting and hand over.
+Confirm the circuit matches the nameplate, fix the bracket to blocking at the manual's height and clearances, wire through the Affinity controller with the power isolated, fit the heater, then test every setting and hand over.
 
 ### Can I install a patio heater myself?
 Mounting is carpentry, but the electrical connection should be made by a licensed electrician to the code adopted locally, often with a permit and inspection.
@@ -146,7 +146,7 @@ Mounting is carpentry, but the electrical connection should be made by a license
 At least 72 in. for wall mounts and 96 in. for ceiling mounts per Bromic's guidance, with the exact height for each model and wattage given in its installation manual.
 
 ### Does the heater need a controller?
-Yes. Every Bromic heater is installed with its controls, an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller and a manual wall switch.
+Yes. Every Bromic heater is installed with its controls, an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app.
 
 ### Why won't the app connect?
 App and Wi-Fi features need compatible Affinity Smart-Heat Controls, sold separately, so check that a compatible controller is installed before troubleshooting the network.

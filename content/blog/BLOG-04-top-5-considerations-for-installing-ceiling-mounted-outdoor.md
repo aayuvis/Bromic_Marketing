@@ -38,14 +38,14 @@ sources:
     title: "Platinum Smart-Heat Electric, Tungsten Smart-Heat Electric, Cobalt and Eclipse Electric product pages (data/product-facts.json)"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-electric/
-    supports: "Platinum 17/22/33 lb; Cobalt 19.8/22 lb, ceiling 8 ft; Eclipse 30 lb; ceiling mounts at least 96 in; Eclipse 24 in twin pole standard, 8, 24, 48 in straight, curved and wall-mount poles available; controls: Affinity On/Off or Dimmer (Eclipse controller or Eclipse Dimmer for Eclipse), manual wall switch"
+    supports: "Platinum 17/22/33 lb; Cobalt 19.8/22 lb, ceiling 8 ft; Eclipse 30 lb; ceiling mounts at least 96 in; Eclipse 24 in twin pole standard, 8, 24, 48 in straight, curved and wall-mount poles available; controls: Affinity On/Off or Dimmer (Eclipse controller or Eclipse Dimmer for Eclipse)"
     verified: false
   - id: s3
     publisher: Bromic Heating
     title: "Platinum Smart-Heat Gas and Tungsten Smart-Heat Gas product pages (data/product-facts.json)"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-gas/
-    supports: "Gas heaters 33 and 44 lb; at least 96 in; 110 V, 2 A; Affinity On/Off controller, manual wall switch"
+    supports: "Gas heaters 33 and 44 lb; at least 96 in; 110 V, 2 A; Affinity On/Off controller"
     verified: false
   - id: s4
     publisher: Bromic Heating
@@ -91,7 +91,7 @@ sources:
     verified: true
 ---
 
-A ceiling heater gives its best warmth 8–9 ft above the floor, never below 96 in, with a pole wherever the ceiling rises above about 9 ft. Leave the top clearance the manual sets (14 in for gas with a heat deflector, 36 in without), fix to structure rated for the heater's weight and keep 36 in from combustibles. Each heater is then wired with an Affinity Smart-Heat controller and a wall switch.
+A ceiling heater gives its best warmth 8–9 ft above the floor, never below 96 in, with a pole wherever the ceiling rises above about 9 ft. Leave the top clearance the manual sets (14 in for gas with a heat deflector, 36 in without), fix to structure rated for the heater's weight and keep 36 in from combustibles. Each heater is then wired with an Affinity Smart-Heat controller.
 
 *Follow the installation manual for the exact model. Electrical work must be done by a licensed electrician and gas work by a licensed gas fitter, to the codes adopted locally; confirm requirements with the local building authority.*
 
@@ -150,13 +150,13 @@ Keep every heater at least 36 in from curtains, awnings, umbrellas, lights and f
 
 Every ceiling heater is paired with a controller and a switch, roughed in alongside its circuit:
 
-- **For electric heaters**, run a dedicated circuit per heater or controller channel, sized for continuous load, with an [Affinity On/Off](https://www.bromic.com/product/affinity-smart-heat-on-off-controllers/) or [Dimmer](https://www.bromic.com/product/affinity-smart-heat-dimmer-controllers/) controller (6 kW per channel at 208–277 V) and a [manual wall switch](https://www.bromic.com/product/manual-wall-switch/)[^s5]. Eclipse Electric uses the [Affinity Eclipse controller](https://www.bromic.com/product/affinity-smart-heat-eclipse-controllers/), one heater per channel[^s5].
-- **For gas heaters**, provide a 110 V, 2 A supply for each heater, an Affinity On/Off controller (up to 10 gas heaters per channel) and a wall switch[^s3][^s5].
+- **For electric heaters**, run a dedicated circuit per heater or controller channel, sized for continuous load, with an [Affinity On/Off](https://www.bromic.com/product/affinity-smart-heat-on-off-controllers/) or [Dimmer](https://www.bromic.com/product/affinity-smart-heat-dimmer-controllers/) controller (6 kW per channel at 208–277 V)[^s5]. Eclipse Electric uses the [Affinity Eclipse controller](https://www.bromic.com/product/affinity-smart-heat-eclipse-controllers/), one heater per channel[^s5].
+- **For gas heaters**, provide a 110 V, 2 A supply for each heater, an Affinity On/Off controller (up to 10 gas heaters per channel) and the Bromic Smart-Heat app[^s3][^s5].
 - **With the app**, the Bromic Smart-Heat app sets zones, schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s6].
 
 Leave the junction box accessible. The pre-wire detail is in [our rough-in guide](item:BLD-IN-01).
 
-<div class="diagram">Diagram: section of a covered patio with a pole-mounted heater at 8–9 ft, top clearance above the head, 36 in combustibles radius, the junction box at the pole top and the circuit to an Affinity controller and wall switch</div>
+<div class="diagram">Diagram: section of a covered patio with a pole-mounted heater at 8–9 ft, top clearance above the head, 36 in combustibles radius, the junction box at the pole top and the circuit to an Affinity controller</div>
 
 ## The Codes Behind A Safe Installation
 

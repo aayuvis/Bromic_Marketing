@@ -50,7 +50,7 @@ sources:
     verified: true
 ---
 
-Overhead heaters are counted by area, and each freestanding heater warms no more than four seats. At 20 ft² a seat, 40 seats take about 800 ft².[^s3] Divide that by each overhead heater's coverage, adjusted for cover and climate, and round up: on a partly covered patio on cool evenings, seven Platinum 4500W (with Affinity On/Off or Dimmer controls and a wall switch) or eight Eclipse (with the Eclipse controller). Freestanding heaters need at least ten.
+Overhead heaters are counted by area, and each freestanding heater warms no more than four seats. At 20 ft² a seat, 40 seats take about 800 ft².[^s3] Divide that by each overhead heater's coverage, adjusted for cover and climate, and round up: on a partly covered patio on cool evenings, seven Platinum 4500W (with Affinity On/Off or Dimmer controls and the Bromic Smart-Heat app) or eight Eclipse (with the Eclipse controller). Freestanding heaters need at least ten.
 
 ## Counting heaters for your seating
 
@@ -72,9 +72,9 @@ The factors are planning assumptions rather than published ratings. [[VERIFY: co
 
 | Heater | Coverage | Count | Heaters | Controls needed |
 |---|---|---|---|---|
-| Platinum Smart-Heat Electric 4500W | 143 ft² | 800 ÷ (143 × 0.85) = 6.6 | 7 | Affinity On/Off or Dimmer controller, wall switch |
-| Eclipse Smart-Heat Electric | about 121 ft² | 800 ÷ (121 × 0.85) = 800 ÷ 102.85 = 7.8 | 8 | Eclipse controller, wall switch |
-| Tungsten Smart-Heat Electric 6 kW | 160 ft²[^s4] | 800 ÷ (160 × 0.85) = 800 ÷ 136 = 5.9 | 6 | Affinity On/Off or Dimmer controller (one channel each), wall switch |
+| Platinum Smart-Heat Electric 4500W | 143 ft² | 800 ÷ (143 × 0.85) = 6.6 | 7 | Affinity On/Off or Dimmer controller |
+| Eclipse Smart-Heat Electric | about 121 ft² | 800 ÷ (121 × 0.85) = 800 ÷ 102.85 = 7.8 | 8 | Eclipse controller |
+| Tungsten Smart-Heat Electric 6 kW | 160 ft²[^s4] | 800 ÷ (160 × 0.85) = 800 ÷ 136 = 5.9 | 6 | Affinity On/Off or Dimmer controller (one channel each) |
 | Tungsten Smart-Heat Freestanding Gas | about 215 ft² | 800 ÷ (215 × 0.85) = 4.4, but 40 seats ÷ 4 = 10 | 10 | [[VERIFY: control options — Product team]] |
 
 An open patio or colder evenings lower the factor and raise the overhead count; a solid roof raises it and lowers the count. The freestanding count stays at ten for 40 seats either way. Tungsten Classic and Select heat the same areas, so the six hold for either; choose the look second.[^s4] Smaller Platinum models cover less (3400W 108 ft², 2300W 65 ft²) and need more units.[^s1] [[VERIFY: coverage per Platinum wattage and mounting height — Product team]] Wi-Fi and app features – zones, schedules, timers – require compatible Affinity Smart-Heat Controls, sold separately.[^s1]

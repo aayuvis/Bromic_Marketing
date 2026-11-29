@@ -108,9 +108,9 @@ Ein elektrischer Widerstandsheizer wandelt den gesamten Strom, den er aufnimmt, 
 
 | Ihr Außenbereich | Passt meist | Bromic-Heizstrahler | Steuerung |
 |---|---|---|---|
-| Überdachte Terrasse, Veranda oder Pergola mit Stromanschluss | Fest installiert, elektrisch | Platinum Smart-Heat Electric (ca. 6–13 m²)[^s4], Tungsten Smart-Heat Electric (ca. 6–15 m²)[^s5] | Affinity On/Off- oder Dimmer-Steuergerät, manueller Wandschalter |
-| Gestaltungsorientierte Terrasse, die Wärme und Licht sucht | Elektrisch mit integriertem Licht | Eclipse Smart-Heat Electric (ca. 11 m²)[^s4] | Affinity Eclipse-Steuergerät oder Eclipse Dimmer, manueller Wandschalter |
-| Größere offene Fläche mit Gasanschluss | Gas | Siehe das [Gas-Sortiment](https://www.bromic.de/) | Affinity On/Off-Steuergerät, manueller Wandschalter |
+| Überdachte Terrasse, Veranda oder Pergola mit Stromanschluss | Fest installiert, elektrisch | Platinum Smart-Heat Electric (ca. 6–13 m²)[^s4], Tungsten Smart-Heat Electric (ca. 6–15 m²)[^s5] | Affinity On/Off- oder Dimmer-Steuergerät |
+| Gestaltungsorientierte Terrasse, die Wärme und Licht sucht | Elektrisch mit integriertem Licht | Eclipse Smart-Heat Electric (ca. 11 m²)[^s4] | Affinity Eclipse-Steuergerät oder Eclipse Dimmer |
+| Größere offene Fläche mit Gasanschluss | Gas | Siehe das [Gas-Sortiment](https://www.bromic.de/) | Affinity On/Off-Steuergerät |
 | Keine feste Installation oder ein Bereich, der sich verändert | Freistehend | Eclipse Smart-Heat Freestanding (ca. 11 m²)[^s5]; Tungsten Smart-Heat Freestanding Gas (ca. 20 m², windbeständig)[^s4] | Eclipse: Dimmer-Steuergerät und Fernbedienung im Lieferumfang[^s5]. Tungsten Freestanding Gas: [[VERIFY: Steuerungsoptionen — Produktteam]] |
 
 Jeder installierte Heizstrahler wird zusammen mit seiner Steuerung geplant. Die Smart-Heat-App ergänzt Zonen, Zeitpläne und Timer, und WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat-Steuerungen voraus, die separat erhältlich sind[^s4]. Die beheizte Fläche hängt von Modell, Montagehöhe, Umgebung und Installation ab[^s4]. [[VERIFY: Werte von den Produktseiten auf bromic.com; mit den Datenblättern 2026 abgleichen — Produktteam]]

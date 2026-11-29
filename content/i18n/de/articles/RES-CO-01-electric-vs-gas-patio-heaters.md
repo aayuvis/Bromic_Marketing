@@ -97,7 +97,7 @@ Aufheizzeit und Wind: Bromic Planning Guide v1.2[^s1]. Heizfläche, Temperaturan
 | Abgas und Umschließung | Keine Verbrennung, also kein Abgas | Verbrennt Brennstoff: braucht freie Luft; wer einen gasbeheizten Bereich umschließt, erhöht das Kohlenmonoxid-Risiko[^s4] |
 | Abstände | Wandmontage mindestens ca. 1,83 m, Decke mindestens ca. 2,44 m, je nach Leistung (Bromic-Richtwert; maßgeblich ist die Anleitung)[^s1] | Abstand zu brennbaren Materialien laut Installationsanleitung [[VERIFY: Abstände Tungsten Freestanding Gas — Produktteam]] |
 | Wirkung | Dezent; Eclipse ergänzt eine dimmbare Randbeleuchtung[^s2] | Ein sichtbares Glühen und eine freistehende Präsenz |
-| Steuerung | Affinity On/Off-, Dimmer- oder Eclipse-Steuergerät oder Wandschalter; App und Sprachsteuerung setzen kompatible Affinity-Steuergeräte voraus, separat erhältlich[^s2] | [[VERIFY: Steuerungsoptionen für Tungsten Freestanding Gas — Produktteam]] |
+| Steuerung | Affinity On/Off-, Dimmer- oder Eclipse-Steuergerät; App und Sprachsteuerung setzen kompatible Affinity-Steuergeräte voraus, separat erhältlich[^s2] | [[VERIFY: Steuerungsoptionen für Tungsten Freestanding Gas — Produktteam]] |
 | Betriebskosten | Kilowatt × Ihr Strompreis je kWh | Kilowatt × Ihr Gas- oder Flüssiggaspreis – siehe [was der Betrieb kostet](item:RES-IN-01) |
 
 In Deutschland gelten für Elektroarbeiten DIN VDE 0100 und für Gasarbeiten DVGW-TRGI (Erdgas) und TRF (Flüssiggas). [[VERIFY: aktuelle VDE- und DVGW-Regeln für Heizstrahler im Außenbereich — Partner Deutschland]]
@@ -131,7 +131,7 @@ Diese schnelle Abschätzung gilt für die Fläche, die warm sein soll – meist 
 | Terrasse 6,1 m × 4,9 m (29,7 m², etwa der Durchschnitt bei US-Neubauten[^s3]; 16 Plätze) | 3–6 (29,7 ÷ 11,3 = 2,6; 29,7 ÷ 5,1 = 5,8) | 4 (16 Plätze ÷ 4) |
 | Terrasse 9,1 m × 6,1 m (55,7 m², 30 Plätze) | 5–11 (55,7 ÷ 11,3 = 4,9; 55,7 ÷ 5,1 = 10,9) | 8 (30 Plätze ÷ 4) |
 
-Jeder fest montierte Heizstrahler wird über ein Affinity Smart-Heat® On/Off- oder Dimmer-Steuergerät und einen Wandschalter betrieben. [[VERIFY: Steuerungsoptionen für Tungsten Freestanding Gas — Produktteam]] In jeder Zeile bestimmt die Vier-Plätze-Grenze die Zahl der Gasgeräte vor der Heizfläche (55,7 ÷ (20 × 0,85) = 3,3 würde nur auf 4 aufrunden). Die Spanne bei Elektro ist groß, weil sie mehrere Leistungsstufen umfasst, und die Heizfläche ändert sich außerdem mit Montagehöhe und Installation.[^s2] Ein offener Standort oder kalte Abende senken den Faktor und erhöhen die Zahl, während ein festes Dach den Faktor erhöht, weil eine Überdachung eine „Wärmewolke“ hält.[^s1] Betrachten Sie das als Ihren Ausgangspunkt. Der [Flächenrechner](asset:A03) grenzt es in einer Minute ein, und die [Platzierung](item:RES-PP-01) sorgt dafür, dass die Wärme dort ankommt, wo Menschen sitzen.
+Jeder fest montierte Heizstrahler wird über ein Affinity Smart-Heat® On/Off- oder Dimmer-Steuergerät und die Bromic Smart-Heat App betrieben. [[VERIFY: Steuerungsoptionen für Tungsten Freestanding Gas — Produktteam]] In jeder Zeile bestimmt die Vier-Plätze-Grenze die Zahl der Gasgeräte vor der Heizfläche (55,7 ÷ (20 × 0,85) = 3,3 würde nur auf 4 aufrunden). Die Spanne bei Elektro ist groß, weil sie mehrere Leistungsstufen umfasst, und die Heizfläche ändert sich außerdem mit Montagehöhe und Installation.[^s2] Ein offener Standort oder kalte Abende senken den Faktor und erhöhen die Zahl, während ein festes Dach den Faktor erhöht, weil eine Überdachung eine „Wärmewolke“ hält.[^s1] Betrachten Sie das als Ihren Ausgangspunkt. Der [Flächenrechner](asset:A03) grenzt es in einer Minute ein, und die [Platzierung](item:RES-PP-01) sorgt dafür, dass die Wärme dort ankommt, wo Menschen sitzen.
 
 ## Was Sie mitnehmen sollten
 
@@ -139,7 +139,7 @@ Jeder fest montierte Heizstrahler wird über ein Affinity Smart-Heat® On/Off- o
 - Wählen Sie Elektro für überdachte, eingebaute oder teilweise umschlossene Bereiche und Gas für offene, größere oder veränderliche Aufteilungen.
 - Planen Sie für den Sitzbereich: fest montierte Heizstrahler nach Fläche, angepasst an Überdachung und Klima, und freistehende Heizstrahler mit höchstens vier Plätzen je Gerät.
 - Elektroarbeiten gehören in die Hände eines Elektrofachbetriebs, Gasarbeiten in die eines Gasinstallateurs. Klären Sie die Anforderungen mit Ihrem Bauamt.[^s1]
-- Jeder Heizstrahler gehört zu seiner Steuerung, einem Affinity On/Off-, Dimmer- oder Eclipse-Steuergerät oder einem Wandschalter, und App- und Sprachfunktionen setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind.
+- Jeder Heizstrahler gehört zu seiner Steuerung, einem Affinity On/Off-, Dimmer- oder Eclipse-Steuergerät, und App- und Sprachfunktionen setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind.
 
 ## FAQ
 

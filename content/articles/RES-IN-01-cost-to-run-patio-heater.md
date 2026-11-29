@@ -134,7 +134,7 @@ On day one, running cost is the smallest line in the budget. Bromic's planning g
 | Line | What drives it | Typical figure |
 |---|---|---|
 | Heaters | Model, wattage, finish, count | [[VERIFY: 2026 US MSRP per model — Digital marketing]] |
-| Controls (required) | Affinity On/Off, Dimmer or Eclipse controller, or wall switch; app and voice need compatible Affinity controls, sold separately[^s6] | [[VERIFY: controls MSRP — Digital marketing]] |
+| Controls (required) | Affinity On/Off, Dimmer or Eclipse controller; app and voice need compatible Affinity controls, sold separately[^s6] | [[VERIFY: controls MSRP — Digital marketing]] |
 | Mounting accessories | Recess kits, suspension poles (electric); heat deflectors, ceiling poles (gas)[^s7] | [[VERIFY: accessory MSRP — Digital marketing]] |
 | Electrical work | New circuits, distance to panel, panel capacity, open or finished ceilings | Quote from a licensed electrician |
 | Gas work | Line run, fittings, or propane supply | Quote from a licensed gas fitter |

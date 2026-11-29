@@ -45,25 +45,25 @@ sources:
     title: "Platinum Smart-Heat Electric product page (data/product-facts.json site block)"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-electric/
-    supports: "2300/3400/4500 W: 17/22/33 lb; 9.6/14.2/18.8 A at 240 V; 11.1/16.3/21.6 A at 208 V; wall at least 72 in, ceiling at least 96 in; 8 in pole included; controls sold separately: Affinity On/Off or Dimmer, manual wall switch"
+    supports: "2300/3400/4500 W: 17/22/33 lb; 9.6/14.2/18.8 A at 240 V; 11.1/16.3/21.6 A at 208 V; wall at least 72 in, ceiling at least 96 in; 8 in pole included; controls sold separately: Affinity On/Off or Dimmer"
     verified: false
   - id: s4
     publisher: Bromic Heating
     title: "Tungsten Smart-Heat Electric product page (data/product-facts.json)"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "2000–6000 W; 220–240 V, 208 V, 277 V on 4000/6000; wall at least 72 in, ceiling at least 96 in; 4000 and 6000 W have two separately controllable elements; Affinity On/Off or Dimmer, manual wall switch"
+    supports: "2000–6000 W; 220–240 V, 208 V, 277 V on 4000/6000; wall at least 72 in, ceiling at least 96 in; 4000 and 6000 W have two separately controllable elements; Affinity On/Off or Dimmer"
     verified: false
   - id: s5
     publisher: Bromic Heating
     title: "Cobalt Smart-Heat Electric and Eclipse Smart-Heat Electric product pages (data/product-facts.json)"
     year: 2026
     url: https://www.bromic.com/product/cobalt-smart-heat-electric/
-    supports: "Cobalt 4000/6000 W: 19.8/22 lb, 16.6/25 A at 240 V, 18.75/28.4 A at 208 V, wall 6 ft, ceiling 8 ft; Eclipse Electric 2900 W, 30 lb, 12.1 A at 240 V, 13.9 A at 208 V, at least 96 in, Affinity Eclipse controller or Eclipse Dimmer controller, manual wall switch"
+    supports: "Cobalt 4000/6000 W: 19.8/22 lb, 16.6/25 A at 240 V, 18.75/28.4 A at 208 V, wall 6 ft, ceiling 8 ft; Eclipse Electric 2900 W, 30 lb, 12.1 A at 240 V, 13.9 A at 208 V, at least 96 in, Affinity Eclipse controller or Eclipse Dimmer controller"
     verified: false
   - id: s6
     publisher: Bromic Heating
-    title: "Affinity Smart-Heat controller pages (On/Off, Dimmer, Eclipse, manual wall switch, expansion board)"
+    title: "Affinity Smart-Heat controller pages (On/Off, Dimmer, Eclipse, expansion board)"
     year: 2026
     url: https://www.bromic.com/product/affinity-smart-heat-on-off-controllers/
     supports: "1, 2 or 5 channels; 6 kW per channel at 208–277 V; Dimmer in 1% steps for Platinum and Tungsten Electric; Eclipse controller one heater per channel; wall switch 20 A, 120–277 V; expansion board for BMS; 2.4 GHz Wi-Fi, Bluetooth about 30 ft"
@@ -73,7 +73,7 @@ sources:
     title: "Lookbook 2026"
     year: 2026
     url: sources/Bromic_Lookbook_2026.pdf
-    supports: "Affinity On/Off, Dimmer, Eclipse controller, manual wall switch; Smart-Heat app zones, schedules, timers; Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately"
+    supports: "Affinity On/Off, Dimmer, Eclipse controller; Smart-Heat app zones, schedules, timers; Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately"
     verified: true
   - id: s8
     publisher: Bromic Heating
@@ -91,7 +91,7 @@ sources:
     verified: true
 ---
 
-A Bromic electric heater can hang from the ceiling on a bracket or pole, be recessed into the ceiling with a recess kit (Platinum sits flush; Tungsten recesses with its low-clearance kit), or angle toward your seating from a wall bracket. Platinum and Tungsten Electric sit at least 72 in above the floor on a wall and 96 in on a ceiling[^s3][^s4]. Every heater runs on a dedicated circuit with Affinity Smart-Heat controls and a wall switch, installed by a licensed electrician.
+A Bromic electric heater can hang from the ceiling on a bracket or pole, be recessed into the ceiling with a recess kit (Platinum sits flush; Tungsten recesses with its low-clearance kit), or angle toward your seating from a wall bracket. Platinum and Tungsten Electric sit at least 72 in above the floor on a wall and 96 in on a ceiling[^s3][^s4]. Every heater runs on a dedicated circuit with Affinity Smart-Heat controls, installed by a licensed electrician.
 
 *Follow the installation manual for the exact model. Electrical work must be done by a licensed electrician to the code adopted locally; confirm requirements with the local building authority.*
 
@@ -150,7 +150,7 @@ Wall brackets are available for [Platinum](https://www.bromic.com/product/platin
 
 ## The Controls Wired With Every Heater
 
-Every Bromic heater is installed with its controls, so the warmth is always exactly where, and when, you want it. Each heater needs an Affinity Smart-Heat controller and a manual wall switch[^s3][^s7].
+Every Bromic heater is installed with its controls, so the warmth is always exactly where, and when, you want it. Each heater needs an Affinity Smart-Heat controller and the Bromic Smart-Heat app[^s3][^s7].
 
 | Control | What it runs | Wiring notes |
 |---|---|---|
@@ -189,6 +189,6 @@ Yes. A wedge lets the heater hang perpendicular to the floor, or you can mount i
 
 ### Do I need a controller for every heater?
 
-Every heater needs an Affinity Smart-Heat controller and a manual wall switch, and one controller channel can run several heaters up to its rated load[^s6].
+Every heater needs an Affinity Smart-Heat controller and the Bromic Smart-Heat app, and one controller channel can run several heaters up to its rated load[^s6].
 
 Not sure which mounting suits your outdoor space? [Design Your Space](https://www.bromic.com/design-your-space/) and we will plan it with you.

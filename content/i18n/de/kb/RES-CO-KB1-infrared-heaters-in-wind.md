@@ -67,7 +67,7 @@ Mittelwelle ist nur begrenzt windempfindlich, Langwelle wird am leichtesten verw
 - Beginnen Sie damit, den Wind zu kartieren. Die Nähe zum Wasser und die vorherrschende Windrichtung gehören zu Bromics Planungscheckliste.[^s1]
 - Ein Paravent, eine Wand oder eine Bepflanzung auf der Windseite lässt Ihre Heizstrahler deutlich mehr für Sie leisten.[^s1] Bei Gas bleiben die Wände so offen, wie die Anleitung es vorgibt;[^s3] Elektro-Heizstrahler verbrennen nichts und kennen keine Offenheitsregel.
 - Planen Sie an exponierten Stellen etwas mehr Wärme ein. Die beheizte Fläche hängt von Umgebung und Installation ab; an der Küste und an exponierten Standorten braucht es oft mehr Heizstrahler oder mehr Leistung als in einem geschützten Innenhof.[^s2]
-- Lassen Sie die Steuerung auf den Abend reagieren. Mit einem Dimmer oder dem Eclipse Steuergerät erhöhen Sie die Leistung, wenn der Wind auffrischt. Jede Installation braucht ihre Steuerung – Affinity On/Off, Dimmer oder Eclipse Steuergerät oder einen Wandschalter; App-Funktionen erfordern kompatible Affinity-Steuerungen, die separat erhältlich sind.[^s2]
+- Lassen Sie die Steuerung auf den Abend reagieren. Mit einem Dimmer oder dem Eclipse Steuergerät erhöhen Sie die Leistung, wenn der Wind auffrischt. Jede Installation braucht ihre Steuerung – Affinity On/Off, Dimmer oder Eclipse Steuergerät; App-Funktionen erfordern kompatible Affinity-Steuerungen, die separat erhältlich sind.[^s2]
 
 ## Das Wichtigste in Kürze
 

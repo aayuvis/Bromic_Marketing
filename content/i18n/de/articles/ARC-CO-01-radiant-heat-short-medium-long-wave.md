@@ -139,10 +139,10 @@ Empfohlene Höhen: Tungsten 2 und 3 kW 2,4–2,7 m, 4 kW 2,4–3,0 m und 6 kW 2,
 
 | Heizstrahler | Heizfläche (ca.) | Montage | Zu spezifizierende Steuerung |
 |---|---|---|---|
-| Platinum Smart-Heat Electric, 2300/3400/4500W | 6–13 m² | Eingebaut, Decke, Wand | Affinity On/Off oder Dimmer, Wandschalter, Smart-Heat App |
-| Tungsten Smart-Heat Electric Series II, Select (Classic ab Januar 2027), 2/3/4/6 kW | ca. 6 / 9 / 12 / 15 m² | Select: eingelassen (doppelt lüftergekühlter Einbausatz für geringe Einbautiefe), Decke, Wand, einzelner Mast; Classic: Decke, Wand, Standard-Einbausatz | Affinity On/Off oder Dimmer, Wandschalter, Smart-Heat App |
-| Tungsten Smart-Heat Electric Series II, Coastal, 4/6 kW | ca. 12 / 15 m² | Eingelassen (meerwasserfester Einbausatz für geringe Einbautiefe), Decke, Wand, einzelner Mast | Affinity On/Off oder Dimmer, Wandschalter, Smart-Heat App |
-| Eclipse Smart-Heat Electric | 11 m² | Einfacher, doppelter oder gebogener Mast | Eclipse-Steuergerät, Wandschalter, Smart-Heat App |
+| Platinum Smart-Heat Electric, 2300/3400/4500W | 6–13 m² | Eingebaut, Decke, Wand | Affinity On/Off oder Dimmer, Smart-Heat App |
+| Tungsten Smart-Heat Electric Series II, Select (Classic ab Januar 2027), 2/3/4/6 kW | ca. 6 / 9 / 12 / 15 m² | Select: eingelassen (doppelt lüftergekühlter Einbausatz für geringe Einbautiefe), Decke, Wand, einzelner Mast; Classic: Decke, Wand, Standard-Einbausatz | Affinity On/Off oder Dimmer, Smart-Heat App |
+| Tungsten Smart-Heat Electric Series II, Coastal, 4/6 kW | ca. 12 / 15 m² | Eingelassen (meerwasserfester Einbausatz für geringe Einbautiefe), Decke, Wand, einzelner Mast | Affinity On/Off oder Dimmer, Smart-Heat App |
+| Eclipse Smart-Heat Electric | 11 m² | Einfacher, doppelter oder gebogener Mast | Eclipse-Steuergerät, Smart-Heat App |
 | Tungsten Smart-Heat Freestanding Gas | 20 m² | Freistehend | [[VERIFY: Steuerungsmöglichkeiten für Tungsten Freestanding Gas — Produktteam]] |
 
 Quelle: Lookbook 2026[^s3]; Heizflächen und Modelle von Tungsten Series II: Einführungsunterlagen und Entscheidung des Herstellers vom 28. Nov. 2026[^s7]. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind.

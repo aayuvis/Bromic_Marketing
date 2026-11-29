@@ -120,10 +120,10 @@ Een gedeeltelijk dak geeft een welkome bonus, zoals onze Planning Guide beschrij
 
 | Verwarmer | Vermogen en verwarmd oppervlak | Spanning / energiebron | Minimale hoogte | Bediening |
 |---|---|---|---|---|
-| Tungsten Smart-Heat Electric | 2000–6000 W; ca. 6–15 m² | 220–240 V | 1,83 m wand, 2,44 m plafond | Affinity On/Off of Dimmer, of wandschakelaar[^s2] |
-| Platinum Smart-Heat Electric | 2300–4500 W; ca. 6–13 m² | 220–240 V | 1,83 m wand, 2,44 m plafond | Affinity On/Off of Dimmer, of wandschakelaar[^s3] |
+| Tungsten Smart-Heat Electric | 2000–6000 W; ca. 6–15 m² | 220–240 V | 1,83 m wand, 2,44 m plafond | Affinity On/Off of Dimmer en de Bromic Smart-Heat app[^s2] |
+| Platinum Smart-Heat Electric | 2300–4500 W; ca. 6–13 m² | 220–240 V | 1,83 m wand, 2,44 m plafond | Affinity On/Off of Dimmer en de Bromic Smart-Heat app[^s3] |
 | Eclipse Smart-Heat Electric | 2900 W; ca. 11 m² | 208–240 V | 2,44 m | Affinity Eclipse Controller of Eclipse Dimmer Controller[^s4] |
-| Platinum Gas | 6,9 of 11,7 kW; ca. 15 of 20 m² | Aardgas of propaan | 2,44 m; hittescherm als er minder dan ca. 1.100 mm ruimte boven is | Affinity On/Off, of wandschakelaar[^s5] |
+| Platinum Gas | 6,9 of 11,7 kW; ca. 15 of 20 m² | Aardgas of propaan | 2,44 m; hittescherm als er minder dan ca. 1.100 mm ruimte boven is | Affinity On/Off en de Bromic Smart-Heat app[^s5] |
 | Eclipse Smart-Heat Freestanding | 2900 W; ca. 11 m² | 220–240 V | 2,0 m vrije hoogte | Eclipse Dimmer Controller en afstandsbediening meegeleverd[^s4] |
 | Tungsten Smart-Heat Freestanding | Ca. 20 m² | Propaan of aardgas | Alleen bij open zijden | Handbediening op het toestel [[VERIFY: bedieningswijze van de Tungsten Freestanding — productteam]] |
 

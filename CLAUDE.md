@@ -20,7 +20,7 @@ moves heating earlier — into the drawing, the pre-wire, the first budget.
    Unverifiable stats are cut, not softened.
 3. **Product facts come only from `data/product-facts.json`.** Lookbook 2026 beats Planning Guide 2021 on conflicts. Never use
    legacy "500 series" naming. Tungsten gas BTU is unpublished until verified.
-4. **Every heater recommendation includes its controls** (Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, wall switch, app).
+4. **Every heater recommendation includes its controls** (Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, app).
    Wi-Fi/app features need compatible Affinity controls, sold separately — say so. Controls are never "optional".
 5. **One CTA per asset**, mapped to the next-stage asset.
 6. **Competitors** (Infratech, Heatscope, Heatstrip): factual, sourced, `needs_approval: Specification and compliance`. No disparagement.

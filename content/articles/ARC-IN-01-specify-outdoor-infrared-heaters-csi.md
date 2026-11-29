@@ -113,7 +113,7 @@ Name a basis-of-design product and the attributes a substitute must match. Gener
 - Finish and variant, for example Platinum Black or White, Classic or Marine[^s4], or Tungsten Select in Black, White or Graphite (graphite on 4 and 6 kW)[^s8].
 - For Tungsten Series II: IPX5; the single-post mount where wanted; the tilt (every model up to 45°, with bracket stops at 15°, 30° and 45°); and, on a sloped ceiling, the pitched-ceiling adaptor for 3/12 to 12/12[^s8].
 - Mounting – recess kit, ceiling, wall or suspension pole – as an accessory with its own line[^s5].
-- Controls, written as a required component: Affinity Smart-Heat® On/Off, Dimmer or Eclipse controller, a manual wall switch, and the Bromic Smart-Heat app for zones, schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s4].
+- Controls, written as a required component: Affinity Smart-Heat® On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app for zones, schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s4].
 - Integration, where needed. The heaters are compatible with Control4, Crestron and Lutron, though compatibility varies by system and may need additional integration hardware or configuration[^s4]. Name the integrator's responsibility in the spec.
 
 ## How Much Each Heater Covers
@@ -137,7 +137,7 @@ Source: Lookbook 2026[^s4]; Tungsten Series II: launch material and owner decisi
 - **Installation.** Follow the manufacturer's installation manual. Bromic's guidance sets minimum mounting heights of at least 72 in above floor for wall mounts and at least 96 in for ceiling mounts, varying with output[^s5]. Take clearances to combustibles from the manual itself rather than from an estimate in the spec.
 - **Electrical connections.** By Division 26, on circuits sized for the heater load. NEC fixed electric space-heating rules size branch-circuit conductors at not less than 125% of the load[^s7]; confirm the article and edition in force with the electrical engineer.
 - **Controls.** Mount controllers in a location protected as the manual requires, program zones and schedules, and provide automatic shut-off where the energy code applies. Washington's commercial code, for example, requires exterior heat to be radiant and controlled by occupancy sensor or timer[^s6].
-- **Field quality control and demonstration.** Test each zone, then walk the owner through the app, the wall switch and the schedules.
+- **Field quality control and demonstration.** Test each zone, then walk the owner through the app and the schedules.
 
 ## Keeping Your Design Intent Through Bid
 
@@ -148,7 +148,7 @@ Write performance into the clauses a substitute is least likely to meet: recesse
 - [ ] Section 23 83 33 (electric) or 23 83 26 (gas), cross-referenced to Division 26
 - [ ] Basis-of-design model, wattage, voltage, finish, variant
 - [ ] Mounting accessory (recess kit, pole) as its own line
-- [ ] Affinity controls and wall switch specified; app and integration responsibilities assigned
+- [ ] Affinity controls specified; app and integration responsibilities assigned
 - [ ] Coverage layout attached; mounting heights shown in section
 - [ ] Clearances referenced to the installation manual
 - [ ] Energy-code controls (timer or occupancy) where required
@@ -164,7 +164,7 @@ We recommend 23 83 33 Electric Radiant Heaters for fixed electric units and 23 8
 It is not. Unit heaters are fan-forced convective equipment, and outdoors the warm air they produce rises and blows away, whereas the product you are specifying is radiant.
 
 ### Should controls be specified in the heater section?
-Yes. Specify the Affinity controller, wall switch and app with the heater, and coordinate the wiring in Division 26. Controls left to "by others" are the most common gap at handover.
+Yes. Specify the Affinity controller and app with the heater, and coordinate the wiring in Division 26. Controls left to "by others" are the most common gap at handover.
 
 ### Can outdoor heaters connect to Crestron, Control4 or Lutron?
 Yes, through Affinity Smart-Heat Controls. Compatibility varies and may need extra integration hardware or configuration[^s4], so assign the integration to a named trade.

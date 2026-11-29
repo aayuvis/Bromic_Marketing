@@ -10,11 +10,11 @@ audience: [RES, BLD]
 stage: [PP]
 cell: RES-PP
 asset: A24
-summary: "How you control Bromic heaters from anywhere today, with Affinity Smart-Heat On/Off, Dimmer and Eclipse controllers run from the app, a manual wall switch and an expansion board, and the earlier controllers they replace."
+summary: "How you control Bromic heaters from anywhere today, with Affinity Smart-Heat On/Off, Dimmer and Eclipse controllers run from the app and an expansion board, and the earlier controllers they replace."
 primary_keyword: patio heater remote control
 secondary_keywords: [bromic controller, outdoor heater dimmer, patio heater app, affinity smart-heat]
 ai_prompt: "Can I control my Bromic patio heater with a remote?"
-meta_description: "Patio heater remote control, Bromic style: Affinity Smart-Heat controllers run from your phone, voice or a wall switch. Which controller fits each heater."
+meta_description: "Patio heater remote control, Bromic style: Affinity Smart-Heat controllers run from your phone, voice and the Bromic Smart-Heat app. Which controller fits each heater."
 cta: {label: "Book a design consult", asset: A07}
 hero: w-affinity-onoff
 images: [w-render-3]
@@ -91,7 +91,7 @@ sources:
     verified: true
 ---
 
-Today your phone is the remote. Bromic's current controls are the Affinity Smart-Heat range of On/Off, Dimmer and Eclipse controllers, which you run from the Bromic app, by voice through Alexa or Google Home, or from a manual wall switch.[^s1] Affinity controllers ship without a handheld remote, since the app takes its place.[^s1] Every installed heater is paired with one of these controls, sold separately and chosen by heater type and load.
+Today your phone is the remote. Bromic's current controls are the Affinity Smart-Heat range of On/Off, Dimmer and Eclipse controllers, which you run from the Bromic app, by voice through Alexa or Google Home.[^s1] Affinity controllers ship without a handheld remote, since the app takes its place.[^s1] Every installed heater is paired with one of these controls, sold separately and chosen by heater type and load.
 
 ![The Affinity On/Off controller alongside the Bromic app](img:w-affinity-onoff)
 
@@ -150,13 +150,13 @@ Affinity controllers are rated IP54 and operate from −4 to 86 °F, so they can
 ## Frequently asked
 
 ### Can I still buy a handheld remote?
-Affinity controls are app-based and have no physical remote.[^s1] You can use the app, a voice assistant or a wall switch instead.
+Affinity controls are app-based and have no physical remote.[^s1] You can use the app, a voice assistant instead.
 
 ### Do I need Wi-Fi?
 Setup runs over Bluetooth within 30 ft, while remote control, schedules and voice need 2.4 GHz Wi-Fi or Ethernet.[^s2] Our guide on [how to use the Bromic heating app](https://www.bromic.com/blog/how-to-use-the-new-bromic-heating-app/) walks you through it.
 
 ### Can gas heaters be dimmed?
-No. Gas heaters run on the On/Off controller or a wall switch, at full heat or off.[^s2][^s3]
+No. Gas heaters run on the On/Off controller and the Bromic Smart-Heat app, at full heat or off.[^s2][^s3]
 
 ### Can one app run every controller I own?
 Yes. Bromic sets no limit on heaters per site or sites per account.[^s9]

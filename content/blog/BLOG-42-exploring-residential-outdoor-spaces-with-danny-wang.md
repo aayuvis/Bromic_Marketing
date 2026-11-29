@@ -92,7 +92,7 @@ Wang sees better materials making integration easier, porcelain tile above all, 
 | Fewer, better fixtures | Eclipse: heat and dimmable LED light from one disc, about 121 ft²[^s4] |
 | Adapt to the climate | Plan heat in cold regions from the first drawings |
 
-Each is paired with Affinity Smart-Heat controls, with an On/Off or Dimmer controller for Platinum Electric and the Eclipse controller for Eclipse, along with a wall switch. Scheduling through the Smart-Heat app needs compatible Affinity controls, sold separately. Explore [residential outdoor heating](https://www.bromic.com/residential/) or request a free layout through [Design Your Space](https://www.bromic.com/design-your-space/).
+Each is paired with Affinity Smart-Heat controls, with an On/Off or Dimmer controller for Platinum Electric and the Eclipse controller for Eclipse. Scheduling through the Smart-Heat app needs compatible Affinity controls, sold separately. Explore [residential outdoor heating](https://www.bromic.com/residential/) or request a free layout through [Design Your Space](https://www.bromic.com/design-your-space/).
 
 ## Frequently asked
 

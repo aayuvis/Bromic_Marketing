@@ -93,7 +93,7 @@ Eén cijfer laat een architect zien waar verwarming staat. Van de loungehoeken h
 
 Verwarming hoort naast de verlichting op de tekeningen. In een van Habers woningen hangt een Tungsten Smart-Heat Electric-verwarmer op het terras[^s1]. De huidige Tungsten Electric-serie loopt van 2000 tot 6000 W en verwarmt ongeveer 6–15 m², afhankelijk van model en installatie[^s4].
 
-Schrijf de bediening samen met de verwarmer voor: een Affinity Smart-Heat On/Off- of Dimmer-regelaar, een wandschakelaar en de Bromic Smart-Heat app voor zones en schema's. Voor wifi- en app-functies zijn compatibele Affinity Smart-Heat Controls nodig, die apart worden verkocht[^s5]. Leg de groep en de plaats van de schakelaar in de ontwerpfase vast, zodat elke kabel netjes verborgen blijft. De installatie volgt NEN 1010 en wordt uitgevoerd door een vakbekwaam elektrotechnisch installateur.
+Schrijf de bediening samen met de verwarmer voor: een Affinity Smart-Heat On/Off- of Dimmer-regelaar en de Bromic Smart-Heat app voor zones en schema's. Voor wifi- en app-functies zijn compatibele Affinity Smart-Heat Controls nodig, die apart worden verkocht[^s5]. Leg de groep en de plaats van de schakelaar in de ontwerpfase vast, zodat elke kabel netjes verborgen blijft. De installatie volgt NEN 1010 en wordt uitgevoerd door een vakbekwaam elektrotechnisch installateur.
 
 Voor indelingen en tekeningen van het verwarmd oppervlak werkt onze ontwerpservice vanuit je tekeningen of foto's, en het volledige assortiment ontdek je op [bromic.nl](https://www.bromic.nl/).
 

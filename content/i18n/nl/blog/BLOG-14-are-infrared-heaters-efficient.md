@@ -103,10 +103,10 @@ Voor gas reken je met hetzelfde vermogen in kW: deel het verbruik in kWh per uur
 
 | Verwarmer | Vermogen | Verwarmd oppervlak (ca.) | Waterdichtheid | Bediening |
 |---|---|---|---|---|
-| Platinum Smart-Heat Electric | 2.300 / 3.400 / 4.500 W | 6 / 10 / 13 m²[^s4][^s5] | [[VERIFY: IP-klasse — productteam]] | Affinity On/Off of Dimmer, handmatige wandschakelaar |
-| Platinum Smart-Heat Electric Marine | 2.300 / 3.400 / 4.500 W | 6 / 10 / 13 m²[^s5] | IPX5[^s5] | Affinity On/Off of Dimmer, handmatige wandschakelaar |
-| Tungsten Smart-Heat Electric | 2.000–6.000 W | 6–15 m²[^s5] | IPX4[^s5] | Affinity On/Off of Dimmer, handmatige wandschakelaar |
-| Eclipse Smart-Heat Electric | Stappen van 33 / 66 / 100% | 11 m²[^s4] | [[VERIFY: IP-klasse — productteam]] | Affinity Eclipse-regelaar of Eclipse Dimmer, handmatige wandschakelaar |
+| Platinum Smart-Heat Electric | 2.300 / 3.400 / 4.500 W | 6 / 10 / 13 m²[^s4][^s5] | [[VERIFY: IP-klasse — productteam]] | Affinity On/Off of Dimmer |
+| Platinum Smart-Heat Electric Marine | 2.300 / 3.400 / 4.500 W | 6 / 10 / 13 m²[^s5] | IPX5[^s5] | Affinity On/Off of Dimmer |
+| Tungsten Smart-Heat Electric | 2.000–6.000 W | 6–15 m²[^s5] | IPX4[^s5] | Affinity On/Off of Dimmer |
+| Eclipse Smart-Heat Electric | Stappen van 33 / 66 / 100% | 11 m²[^s4] | [[VERIFY: IP-klasse — productteam]] | Affinity Eclipse-regelaar of Eclipse Dimmer |
 
 Bediening hoort bij elke installatie, en wifi- en appfuncties vragen om compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht[^s4]. Wat IP-klassen betekenen bij nat weer, lees je in [terrasverwarmers in de regen](https://www.bromic.com/blog/patio-heaters-in-the-rain-what-you-need-to-know/). [[VERIFY: waarden gelezen op de productpagina's van bromic.com; controleren aan de productbladen van 2026 — productteam]]
 

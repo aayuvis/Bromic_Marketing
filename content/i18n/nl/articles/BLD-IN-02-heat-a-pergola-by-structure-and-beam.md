@@ -174,7 +174,7 @@ Zitoppervlak ÷ (verwarmd oppervlak van de verwarmer × 0,85), naar boven afgero
 | 4,3 × 6,1 m | 26 m² | 3 | 3 | 3 | 3 |
 | 6,1 × 6,1 m | 37,2 m² | 4 | 3 | 4 | 4 |
 
-Voorbeeld: een pergola van 4,3 × 6,1 m is 26 m². 26 ÷ (14,9 × 0,85) = 2,05, dus drie Tungsten 6 kW op één Affinity Smart-Heat Dimmer met 5 kanalen en een wandschakelaar.[^s8][^s9]
+Voorbeeld: een pergola van 4,3 × 6,1 m is 26 m². 26 ÷ (14,9 × 0,85) = 2,05, dus drie Tungsten 6 kW op één Affinity Smart-Heat Dimmer met 5 kanalen en de Bromic Smart-Heat app.[^s8][^s9]
 
 ![Lange tafel in een tuinpaviljoen met cederhouten dak, zwarte verwarmers op beugels langs beide dakranden](img:w-p1020710-hdr-2-denoiseai-clear)
 
@@ -193,7 +193,7 @@ Tungsten Coastal is er in zwart of wit, Classic in zwart.[^s1] Aan zee of bij ee
 
 ## Bediening en voorbekabeling
 
-- **Bediening in elke offerte.** Affinity Smart-Heat On/Off of Dimmer met 1, 2 of 5 kanalen, tot 6 kW per kanaal, dus één Tungsten 6 kW per kanaal; de Affinity Eclipse-regelaar voor Eclipse; een wandschakelaar.[^s9][^s6]
+- **Bediening in elke offerte.** Affinity Smart-Heat On/Off of Dimmer met 1, 2 of 5 kanalen, tot 6 kW per kanaal, dus één Tungsten 6 kW per kanaal; de Affinity Eclipse-regelaar voor Eclipse.[^s9][^s6]
 - **De app hoort bij het dak.** Zones voor tafel, lounge en bar, schema's en timers, en op afstand uitschakelen in de Bromic app. Wifi- en appfuncties vereisen compatibele Affinity Smart-Heat Controls, apart verkrijgbaar.[^s10]
 - **Spanning.** In Nederland is de netspanning 230 V, 50 Hz. Select is ontworpen voor de Amerikaanse spanningen 208, 240 of 277 V (2 kW alleen 240 V), Coastal voor 208 of 240 V.[^s1] Controleer de modelspanning met uw Bromic-partner.
 - **Bekabeling.** Een eigen groep naar elke verwarmerpositie, door de holle staander en balk gevoerd, met bekabeling voor natte ruimtes waar de staander ook regenpijp is, aangelegd door een erkend installateur volgens NEN 1010.[^s3]
@@ -208,13 +208,13 @@ Hoe een huiseigenaar naar een verwarmde pergola kijkt, leest u in [warmte voor u
 - [ ] Goedgekeurde bevestigingen en framegarantie van de pergolafabrikant bevestigd
 - [ ] Uitvoering van de verwarmer afgestemd op het frame; Coastal of Marine aan zee of bij een zwembad
 - [ ] Een eigen groep door staander en balk naar elke positie voorbekabeld
-- [ ] Affinity-regelaar en wandschakelaar geplaatst; app ingesteld bij de oplevering
+- [ ] Affinity-regelaar geplaatst; app ingesteld bij de oplevering
 
 ## FAQ
 
 ### Kan een verwarmer op een lamellenpergola worden gemonteerd?
 
-Ja, op de dragende constructie: de randbalk, een dwarsbalk of een hulpbalk, nooit op een draaiende lamel.[^s3] Gebruikelijk is Tungsten Select op zijn enkele paal, gekanteld naar de zitplaatsen, met een Affinity-regelaar en wandschakelaar.
+Ja, op de dragende constructie: de randbalk, een dwarsbalk of een hulpbalk, nooit op een draaiende lamel.[^s3] Gebruikelijk is Tungsten Select op zijn enkele paal, gekanteld naar de zitplaatsen, met een Affinity-regelaar en de Bromic Smart-Heat app.
 
 ### Hoe hoog hangt een verwarmer op een pergola?
 

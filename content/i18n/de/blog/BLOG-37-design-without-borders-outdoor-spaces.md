@@ -92,7 +92,7 @@ Der Beitrag leitet einige Lehren für Projekte an Land ab: begrenzten Raum bestm
 | Wenig Platz an Deck | Balkone, kleine Terrassen | Eingelassene oder deckenmontierte Heizstrahler halten den Boden frei |
 | Nutzung ändert sich im Tagesverlauf | Hotel- und Resortterrassen | Heizstrahler in Zonen aufteilen und die Leistung je Zone einstellen |
 
-Für Orte am Meer ist [Platinum Electric Marine](https://www.bromic.com/super-yacht-cruise-ships/) (auf Englisch) der Heizstrahler der Wahl, betrieben über ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät mit Wandschalter. Zeitpläne und Zonen über die Smart-Heat App setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind. Planen Sie die Steuerung von der ersten Zeichnung an zusammen mit den Heizstrahlern, denn sie ist ein wesentlicher Teil des Entwurfs.
+Für Orte am Meer ist [Platinum Electric Marine](https://www.bromic.com/super-yacht-cruise-ships/) (auf Englisch) der Heizstrahler der Wahl, betrieben über ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät. Zeitpläne und Zonen über die Smart-Heat App setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind. Planen Sie die Steuerung von der ersten Zeichnung an zusammen mit den Heizstrahlern, denn sie ist ein wesentlicher Teil des Entwurfs.
 
 <div class="diagram">Diagramm: Schnitt durch eine überdachte Terrasse mit Windrichtung, der Strahlungsfläche eines eingelassenen Heizstrahlers über den Sitzplätzen und dem Windschutz, der sie schützt.</div>
 

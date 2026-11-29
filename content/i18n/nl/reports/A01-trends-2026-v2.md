@@ -175,7 +175,7 @@ Onder een pergola krijgt de tuin een plafond, en daarmee een kamer voor eten, mu
 
 **Bromic-inzicht** Een pergola is een ideaal bevestigingspunt voor geïntegreerde stralingswarmte.
 
-**Ontwerpstap** Bekabel elke pergola voor zijn verwarmers, Affinity-bediening en wandschakelaar.
+**Ontwerpstap** Bekabel elke pergola voor zijn verwarmers, Affinity-bediening en de Bromic Smart-Heat app.
 
 ## 07 Slim buitenleven wordt vanzelfsprekend
 
@@ -189,7 +189,7 @@ Eén tik zet de avond klaar, en de warmte is er voordat iemand aan een jas denkt
 
 **Bromic-inzicht** Affinity-bediening verbindt je verwarmers met de Smart-Heat app en spraakassistenten. Wifi- en app-functies vragen om compatibele Affinity-bediening, apart verkrijgbaar.
 
-**Ontwerpstap** Schrijf elke verwarmer voor met zijn regelaar, wandschakelaar en app.
+**Ontwerpstap** Schrijf elke verwarmer voor met zijn regelaar en app.
 
 ## 08 Ontwerp geeft de toon aan
 
@@ -203,7 +203,7 @@ De mooiste buitenkamers laten je het comfort voelen zonder dat je ooit ziet waar
 
 **Bromic-inzicht** Ingebouwde verwarmers verdwijnen in de architectuur. Warmte die je voelt, maar niet ziet.
 
-**Ontwerpstap** Detailleer inbouwsets, regelaar en wandschakelaar vroeg in de tekeningen.
+**Ontwerpstap** Detailleer inbouwsets, regelaar en de Bromic Smart-Heat app vroeg in de tekeningen.
 
 ## 09 Kleine ruimtes, mooi benut
 
@@ -237,7 +237,7 @@ De warmte die op de eerste avond zo moeiteloos voelt, werd beslist op de eerste 
 
 Het hele jaar buiten leven begint in de architectuurfase, wanneer de warmte precies boven de tafel kan worden gepland, in het plafond verzonken en op een eigen schakelaar aangesloten. Komt de verwarming later, dan worden stroom, montage en bediening beperkingen waar je omheen moet werken.
 
-Elke Bromic-verwarmer wordt gecombineerd met een Affinity On/Off-, Dimmer- of Eclipse-regelaar, een wandschakelaar en de Smart-Heat app. Wifi- en app-functies vragen om compatibele Affinity-bediening, apart verkrijgbaar.
+Elke Bromic-verwarmer wordt gecombineerd met een Affinity On/Off-, Dimmer- of Eclipse-regelaar en de Smart-Heat app. Wifi- en app-functies vragen om compatibele Affinity-bediening, apart verkrijgbaar.
 
 > Verleng het moment.
 

@@ -96,7 +96,7 @@ Außenräume können so behaglich sein wie Innenräume, wenn sie rund um ihren Z
 | Langlebige Materialien | Heizstrahler wählen, die für die jeweilige Exposition ausgelegt sind, und sie in die Planung einzeichnen, damit sie nicht durch Behelfsgeräte ersetzt werden |
 | Flexible, mehrfach genutzte Räume | Heizstrahler in Zonen aufteilen und nach Belegung zeitlich steuern |
 
-Wärme im Freien lässt sich nicht über ein Thermostat regeln[^s4], deshalb ist eine durchdachte Steuerung der Schlüssel zum Energiesparen. Elektro-Heizstrahler wie Platinum Electric und Tungsten Electric werden mit einem Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und einem Wandschalter kombiniert, und die Smart-Heat App ergänzt Zonen, Zeitpläne und Timer[^s5]. Diese Funktionen erfordern kompatible Affinity-Steuerungen, die separat erhältlich sind. Unser [Leitfaden zu nachhaltigen Gestaltungsprinzipien (auf Englisch)](https://www.bromic.com/sustainable-design-principles/) vertieft das Thema.
+Wärme im Freien lässt sich nicht über ein Thermostat regeln[^s4], deshalb ist eine durchdachte Steuerung der Schlüssel zum Energiesparen. Elektro-Heizstrahler wie Platinum Electric und Tungsten Electric werden mit einem Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät kombiniert, und die Smart-Heat App ergänzt Zonen, Zeitpläne und Timer[^s5]. Diese Funktionen erfordern kompatible Affinity-Steuerungen, die separat erhältlich sind. Unser [Leitfaden zu nachhaltigen Gestaltungsprinzipien (auf Englisch)](https://www.bromic.com/sustainable-design-principles/) vertieft das Thema.
 
 ## Häufige Fragen
 

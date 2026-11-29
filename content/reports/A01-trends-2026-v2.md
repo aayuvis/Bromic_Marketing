@@ -172,7 +172,7 @@ Under a pergola the garden gains a ceiling, and with it a room for dinner, music
 
 **Bromic insight** A pergola makes an ideal mount for integrated radiant heat.
 
-**Design move** Wire each pergola for its heaters, Affinity controls and wall switch.
+**Design move** Wire each pergola for its heaters, Affinity controls.
 
 ## 07 Smart Outdoor Living Becomes Second Nature
 
@@ -186,7 +186,7 @@ One tap sets the evening, and the warmth arrives before anyone thinks to reach f
 
 **Bromic insight** Affinity controls link your heaters to the Smart-Heat app and voice assistants. Wi-Fi and app features need compatible Affinity controls, sold separately.
 
-**Design move** Specify each heater with its controller, wall switch and app.
+**Design move** Specify each heater with its controller and app.
 
 ## 08 Design Leads The Way
 
@@ -200,7 +200,7 @@ The most beautiful outdoor rooms let you feel the comfort without ever noticing 
 
 **Bromic insight** Recessed heaters disappear into the architecture. Heat You Can Feel, Not See.
 
-**Design move** Detail recess kits, controller and wall switch early in the drawings.
+**Design move** Detail recess kits, controller and the Bromic Smart-Heat app early in the drawings.
 
 ## 09 Small Spaces, Beautifully Used
 
@@ -234,7 +234,7 @@ The warmth that feels effortless on the first evening was decided on the first d
 
 Year-round outdoor living begins at the architectural stage, when the warmth can be placed exactly over the table, recessed into the ceiling and wired to its own switch. When heating arrives later, power, mounting and controls become constraints to work around.
 
-Every Bromic heater is paired with an Affinity On/Off, Dimmer or Eclipse controller, a wall switch and the Smart-Heat app. Wi-Fi and app features need compatible Affinity controls, sold separately.
+Every Bromic heater is paired with an Affinity On/Off, Dimmer or Eclipse controller and the Smart-Heat app. Wi-Fi and app features need compatible Affinity controls, sold separately.
 
 > Extend The Moment.
 

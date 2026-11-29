@@ -38,14 +38,14 @@ sources:
     title: "Platinum Smart-Heat Electric product page"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-electric/
-    supports: "2300/3400/4500 W at 65/108/143 ft²; wall, pole or recessed; 72 in wall and 96 in ceiling minimum heights; controls sold separately: Affinity On/Off or Dimmer, manual wall switch"
+    supports: "2300/3400/4500 W at 65/108/143 ft²; wall, pole or recessed; 72 in wall and 96 in ceiling minimum heights; controls sold separately: Affinity On/Off or Dimmer"
     verified: false
   - id: s3
     publisher: Bromic Heating
     title: "Tungsten Smart-Heat Electric product page"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "2000/3000/4000/6000 W at 65/100/130/160 ft²; 72 in wall and 96 in ceiling minimum heights; Affinity On/Off or Dimmer, manual wall switch"
+    supports: "2000/3000/4000/6000 W at 65/100/130/160 ft²; 72 in wall and 96 in ceiling minimum heights; Affinity On/Off or Dimmer"
     verified: false
   - id: s4
     publisher: Bromic Heating
@@ -100,9 +100,9 @@ The cover helps the heater as well. Beneath a partial roof, some of the warmth g
 
 | Structure | Best fit | Mounting | Controls |
 |---|---|---|---|
-| Louvered roof or solid pergola roof | Platinum Electric, 2300–4500 W | Recessed with the Low-Clearance Recess Kit (cavity from 7.1 in) or on a ceiling pole | Affinity On/Off or Dimmer, or a wall switch |
-| Open pergola with beams | Tungsten Electric, 2000–6000 W | Bracket or pole on a beam, at least 96 in above the floor | Affinity On/Off or Dimmer, or a wall switch |
-| Cabana or pavilion wall | Platinum or Tungsten Electric | Wall mount, at least 72 in above the floor | Affinity On/Off or Dimmer, or a wall switch |
+| Louvered roof or solid pergola roof | Platinum Electric, 2300–4500 W | Recessed with the Low-Clearance Recess Kit (cavity from 7.1 in) or on a ceiling pole | Affinity On/Off or Dimmer and the Bromic Smart-Heat app |
+| Open pergola with beams | Tungsten Electric, 2000–6000 W | Bracket or pole on a beam, at least 96 in above the floor | Affinity On/Off or Dimmer and the Bromic Smart-Heat app |
+| Cabana or pavilion wall | Platinum or Tungsten Electric | Wall mount, at least 72 in above the floor | Affinity On/Off or Dimmer and the Bromic Smart-Heat app |
 | Lawn or deck beside the structure | Eclipse Freestanding | On its weighted base, on wheels | Eclipse Dimmer Controller and remote, included |
 
 These recommendations draw on our product pages[^s2][^s3][^s5][^s7] and the Lookbook 2026.[^s4] Coverage is about 65–143 ft² for Platinum Electric,[^s2] 65–160 ft² for Tungsten Electric[^s3] and 121 ft² for Eclipse Freestanding.[^s4]
@@ -124,7 +124,7 @@ Your controls deserve a place in the plan from the beginning. An Affinity Smart-
 - Heater positions on the structure's drawings, checked against coverage.
 - Cavity depth at each recessed position.
 - A circuit for each heater, plus the recess kit's fan supply, roughed in before the ceiling closes. See [pre-wiring a patio](item:BLD-IN-01).
-- The controller and the wall switch location.
+- The controller and the Bromic Smart-Heat app location.
 
 US electric heaters follow the NEC (ANSI/NFPA 70);[^s1] confirm circuits, clearances and heights with the local building authority and a licensed electrician. Our [design service](https://www.bromic.com/design-your-space/) will draw a free heat layout from your plans.
 

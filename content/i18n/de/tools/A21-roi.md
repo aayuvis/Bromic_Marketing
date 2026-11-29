@@ -90,8 +90,7 @@ vor allem von Dezember bis März. Die Stunden erklären die Saison; die Amortisa
 Ihnen nach Speisen, Getränken, Personal und Strom pro Jahr bleibt. Darunter die Amortisation bei ruhigem, typischem und vollem
 Betrieb (ein Viertel, die Hälfte oder drei Viertel der beheizten Plätze belegt). Wenn Sie Ihre Kontaktdaten teilen, ergänzt der
 vollständige Bericht die Rechnung Zeile für Zeile, die Monatstabelle der Stadt mit Regel und Quelle, wohin jeder zusätzlich eingenommene Betrag fließt, den Kassenstand über drei
-Jahre, die Heizstrahler und die Steuerung, die die Installationskosten abdecken sollten (Affinity Smart-Heat Steuergerät,
-Wandschalter, App), und jede Annahme mit ihrer Quelle.
+Jahre, die Heizstrahler und die Steuerung, die die Installationskosten abdecken sollten (Affinity Smart-Heat Steuergerät, App), und jede Annahme mit ihrer Quelle.
 
 ## Die Überlegungen hinter den Zahlen
 

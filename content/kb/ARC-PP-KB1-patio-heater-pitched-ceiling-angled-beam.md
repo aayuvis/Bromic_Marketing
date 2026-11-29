@@ -79,6 +79,6 @@ Source: Series II launch deck.[^s1]
 - [ ] Pitch of the ceiling or beam, and the adaptor hole it needs
 - [ ] Solid blocking in the rafters at each position
 - [ ] Mounting height to the floor and tilt to the seats
-- [ ] A dedicated circuit, an Affinity Smart-Heat On/Off or Dimmer controller and a wall switch. Wi-Fi and app features need compatible Affinity controls, sold separately.[^s3]
+- [ ] A dedicated circuit, an Affinity Smart-Heat On/Off or Dimmer controller. Wi-Fi and app features need compatible Affinity controls, sold separately.[^s3]
 
 *Confirm fixings with the installation manual, the authority having jurisdiction and a licensed electrician.*

@@ -91,7 +91,7 @@ The post draws a few lessons for projects on land: make the most of limited spac
 | Tight deck space | Balconies, small terraces | Recessed or ceiling-mounted heaters keep the floor clear |
 | Use changes through the day | Hotel and resort terraces | Zone the heaters and set output by zone |
 
-For settings by the sea, [Platinum Electric Marine](https://www.bromic.com/super-yacht-cruise-ships/) is the heater to specify, run from an Affinity Smart-Heat On/Off or Dimmer controller with a wall switch. Scheduling and zones through the Smart-Heat app need compatible Affinity controls, sold separately. Plan the controls alongside the heaters from the first drawing, because they are an essential part of the design.
+For settings by the sea, [Platinum Electric Marine](https://www.bromic.com/super-yacht-cruise-ships/) is the heater to specify, run from an Affinity Smart-Heat On/Off or Dimmer controller. Scheduling and zones through the Smart-Heat app need compatible Affinity controls, sold separately. Plan the controls alongside the heaters from the first drawing, because they are an essential part of the design.
 
 <div class="diagram">Diagram: cross-section of a covered terrace showing wind direction, a recessed heater's radiant footprint over seating, and the screen that protects it.</div>
 

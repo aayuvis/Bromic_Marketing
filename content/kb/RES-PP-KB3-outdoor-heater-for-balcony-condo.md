@@ -41,7 +41,7 @@ sources:
     title: "Tungsten Smart-Heat Electric product page (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "2000 W covers about 65 ft²; 220–240 V, 208 V; minimum 72 in on a wall, 96 in on a ceiling; Affinity On/Off or Dimmer, manual wall switch"
+    supports: "2000 W covers about 65 ft²; 220–240 V, 208 V; minimum 72 in on a wall, 96 in on a ceiling; Affinity On/Off or Dimmer"
     verified: false
   - id: s4
     publisher: Bromic Heating
@@ -83,7 +83,7 @@ That rule is written for grills, and cities adopt their own editions, so ask you
 
 A balcony table for four needs about 80 ft² of warmth at 20 ft² a seat, and one heater often covers it. Tungsten Smart-Heat® Electric 2000 W covers about 65 ft² and Platinum Smart-Heat® Electric 3400 W about 108 ft².[^s2][^s3] Wall mounts sit at least 72 in above the floor and ceiling mounts at least 96 in.[^s2][^s3] On a city terrace like the one pictured, heaters set into the soffit keep the view clear. Tungsten Series II is slimmer too: about 14% narrower and a third lighter than Series I, and Tungsten Select floats on a single post with no visible junction box, so it sits neatly on a small wall.[^s6] In a seaside tower, choose Tungsten Coastal, with a corrosion-resistant coating over 316 marine-grade stainless steel, in 4 or 6 kW.[^s6]
 
-Pair the heater with Affinity Smart-Heat® Controls: an On/Off or Dimmer controller, or a manual wall switch. App schedules and voice control need compatible Affinity controls, sold separately.[^s4]
+Pair the heater with Affinity Smart-Heat® Controls: an On/Off or Dimmer controller. App schedules and voice control need compatible Affinity controls, sold separately.[^s4]
 
 Some multifamily buildings plan this for residents: an all-electric building in Albany, New York, warms its shared roof deck with Eclipse freestanding heaters on a dedicated outlet built into the deck, because gas was never an option.[^s5]
 

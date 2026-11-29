@@ -31,7 +31,7 @@ sources:
     title: "Platinum Smart-Heat Electric Marine product page (spec table, FAQ)"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-electric-marine/
-    supports: "2300/3400/4500 W at 65/108/143 ft²; 17/22/33 lb; 220–240 V or 208 V; IPX5; AISI 316 stainless (FAQ says 314); Lloyd's Register approval for marine applications; 5-year warranty land-based, 3 years on vessels; 72 in wall and 96 in ceiling minimum heights; Affinity On/Off or Dimmer sold separately, manual wall switch"
+    supports: "2300/3400/4500 W at 65/108/143 ft²; 17/22/33 lb; 220–240 V or 208 V; IPX5; AISI 316 stainless (FAQ says 314); Lloyd's Register approval for marine applications; 5-year warranty land-based, 3 years on vessels; 72 in wall and 96 in ceiling minimum heights; Affinity On/Off or Dimmer sold separately"
     verified: false
   - id: s2
     publisher: Bromic Heating
@@ -106,11 +106,11 @@ All three run on 220–240 V or 208 V.[^s1] [[VERIFY: marine figures read from b
 
 Platinum Electric Marine can sit on a wall, hang from a ceiling pole or recess flush into the deckhead, where it all but vanishes into the lines of the vessel.[^s1][^s2] Both Platinum recess kits accept the Marine version: the standard [Recess Kit](https://www.bromic.com/product/platinum-electric-recess-kit/) and the [Low-Clearance Recess Kit](https://www.bromic.com/product/platinum-electric-low-clearance-recess-kit/) for shallow ceiling voids. On land, the minimum heights are 72 in on a wall and 96 in on a ceiling;[^s1] on board, the vessel's class rules and the yard decide what applies.
 
-<div class="diagram">Diagram: a section through an aft deck showing Marine heaters recessed in the deckhead over seating, the heat footprint on the deck, and the controller and wall switch in the adjacent bulkhead.</div>
+<div class="diagram">Diagram: a section through an aft deck showing Marine heaters recessed in the deckhead over seating, the heat footprint on the deck, and the controller in the adjacent bulkhead.</div>
 
 ## Warmth Exactly Where The Guests Gather
 
-Every installation is paired with Affinity Smart-Heat On/Off or Dimmer controllers, or a manual wall switch, each sold separately.[^s1] The Dimmer steps the output down for milder evenings, and zones let the crew warm the dining table while an empty lounge stays off. Wi-Fi and app features need compatible Affinity controls, sold separately,[^s4] and a connection to the building-management system uses the Affinity expansion board. The 2020 post mentioned a "wireless dimmer"; the Affinity range now takes its place. Explore the [controls overview](https://www.bromic.com/controls/) to see the full range.
+Every installation is paired with Affinity Smart-Heat On/Off or Dimmer controllers, each sold separately.[^s1] The Dimmer steps the output down for milder evenings, and zones let the crew warm the dining table while an empty lounge stays off. Wi-Fi and app features need compatible Affinity controls, sold separately,[^s4] and a connection to the building-management system uses the Affinity expansion board. The 2020 post mentioned a "wireless dimmer"; the Affinity range now takes its place. Explore the [controls overview](https://www.bromic.com/controls/) to see the full range.
 
 ## Already Warming Decks Around The World
 
@@ -132,6 +132,6 @@ ENV5 is the Lloyd's Register environmental category the heater is certified to.[
 
 ### Are controls included?
 
-Affinity controllers and the manual wall switch are sold separately,[^s1] and every installation needs one of them.
+Affinity controllers and the Bromic Smart-Heat app are sold separately,[^s1] and every installation needs one of them.
 
 When you are ready to plan your deck, our team will draw a layout for you. Book a design consult to get started.

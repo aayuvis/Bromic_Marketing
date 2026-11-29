@@ -56,7 +56,7 @@
     "Electronic spark ignition with flame ionisation monitoring and safety lockout (manual)",
     "Plug-in power: 36 in cord with a grounded three-prong plug, 110 V under 2 A; factory-fitted manual isolating valve and supplied CSA-approved flexible gas connector (manual)",
     "Wall bracket included; ceiling mounting pole carries two heaters back to back with gas and power run inside the pole; tilt 0°, 10° or 20° (manual)",
-    "Affinity Smart-Heat® On/Off Controller, up to 10 gas heaters a channel, or a manual wall switch; expansion board for BMS (bromic.com)",
+    "Affinity Smart-Heat® On/Off Controller, up to 10 gas heaters a channel and the Bromic Smart-Heat app; expansion board for BMS (bromic.com)",
     "Two-year warranty, excluding hoses and igniters (bromic.com)"
   ],
   "price_verify": "[[VERIFY: list price by model, fuel and finish, and by region — Sales operations]]",
@@ -112,7 +112,7 @@
     {
       "id": "controls",
       "name": "Ease of controls",
-      "what": "Affinity Smart-Heat® On/Off Controller by zone, manual wall switch, BMS through the expansion board",
+      "what": "Affinity Smart-Heat® On/Off Controller by zone, BMS through the expansion board",
       "proposed": false
     },
     {
@@ -231,7 +231,7 @@
       },
       "controls": {
         "w": 3,
-        "claim": "Affinity Smart-Heat® On/Off Controller in 1, 2 or 5 channels, up to 10 gas heaters a channel, or a manual wall switch; expansion board for BMS. The heater has no switch of its own."
+        "claim": "Affinity Smart-Heat® On/Off Controller in 1, 2 or 5 channels, up to 10 gas heaters a channel and the Bromic Smart-Heat app; expansion board for BMS. The heater has no switch of its own."
       },
       "fuel": {
         "w": 3,
@@ -281,7 +281,7 @@
       },
       "controls": {
         "w": 2,
-        "claim": "Zone control by Affinity Smart-Heat® On/Off Controller or manual wall switch, with BMS integration through the Affinity expansion board."
+        "claim": "Zone control by Affinity Smart-Heat® On/Off Controller and the Bromic Smart-Heat app, with BMS integration through the Affinity expansion board."
       },
       "fuel": {
         "w": 2,
@@ -448,8 +448,8 @@
     {
       "benefit": "controls",
       "change": "same",
-      "s1": "Affinity Smart-Heat® On/Off Controller, expansion board for BMS, manual wall switch; on/off only.",
-      "s2": "Affinity Smart-Heat® On/Off Controller, expansion board for BMS, manual wall switch; on/off only.",
+      "s1": "Affinity Smart-Heat® On/Off Controller, expansion board for BMS; on/off only.",
+      "s2": "Affinity Smart-Heat® On/Off Controller, expansion board for BMS; on/off only.",
       "so_what": "One controller and one wiring approach across a mixed Platinum and Tungsten site."
     },
     {
@@ -652,9 +652,9 @@
       {
         "benefit": "controls",
         "edge": "mixed",
-        "bromic": "On/off only (no dimming, FAQ b1); Affinity Smart-Heat® On/Off Controller in 1, 2 or 5 channels, up to 10 gas heaters a channel, expansion board for BMS, or manual wall switch (b1, b6). [[VERIFY: app, schedules and voice control for gas heaters through the On/Off Controller — Product team]]",
+        "bromic": "On/off only (no dimming, FAQ b1); Affinity Smart-Heat® On/Off Controller in 1, 2 or 5 channels, up to 10 gas heaters a channel, expansion board for BMS (b1, b6). [[VERIFY: app, schedules and voice control for gas heaters through the On/Off Controller — Product team]]",
         "vs": {
-          "sunpak": "S25/S34 on a standard wall switch; TSR two-stage with wireless remote and wall switch; TSH two-stage hardwired with a duplex switch (c1, c2).",
+          "sunpak": "S25/S34 on a standard wall switch; TSR two-stage with wireless remote; TSH two-stage hardwired with a duplex switch (c1, c2).",
           "schwank": "Single, double or triple switch, patio panel and remote; 2-stage option (c5); Patio Control Panel for zones (c6).",
           "lynx": "Wireless on-off-hi-low wall switch and touch-screen remote; 6 heat levels on NG, 3 on LP (c7)."
         },
@@ -947,7 +947,7 @@
       "year": 2026,
       "url": "https://www.bromic.com/product/platinum-smart-heat-gas/",
       "verified": false,
-      "supports": "Outputs 23,600 and 39,800 BTU, 160 and 215 ft², Black or Stainless, 110 V 2 A, 96 in minimum, Intertek 4009079, 2-year warranty excl. hoses and igniters, on/off only, Affinity On/Off controller and expansion board, wall switch, deflector under 1,100 mm, list $2,367–$2,657"
+      "supports": "Outputs 23,600 and 39,800 BTU, 160 and 215 ft², Black or Stainless, 110 V 2 A, 96 in minimum, Intertek 4009079, 2-year warranty excl. hoses and igniters, on/off only, Affinity On/Off controller and expansion board, deflector under 1,100 mm, list $2,367–$2,657"
     },
     {
       "id": "b2",
@@ -1220,7 +1220,7 @@
       "space": "Covered residential courtyard or outdoor kitchen with a gas line",
       "product": "Platinum Smart-Heat® Gas",
       "image": "w-bromic-pg-residential-hr",
-      "why": "Radiant gas warmth that looks at home on a timber-clad eave, with a wall switch or Affinity Smart-Heat® Controls."
+      "why": "Radiant gas warmth that looks at home on a timber-clad eave and the Bromic Smart-Heat app or Affinity Smart-Heat® Controls."
     },
     {
       "space": "Open seating away from walls and ceilings",
@@ -1325,7 +1325,7 @@
       "checked": "2026-11-19",
       "why": "The product page names the Affinity On/Off Controller and expansion board; the On/Off spec table lists only electric heaters while its intro and FAQ add gas; the page also mentions an RS232 port and Smart-Heat Link plugin for smart-home integration.",
       "use_instead": "Switch heaters by zone with the Affinity Smart-Heat® On/Off Controller, up to 10 gas heaters a channel.",
-      "safest": "Affinity Smart-Heat® On/Off Controller or manual wall switch.",
+      "safest": "Affinity Smart-Heat® On/Off Controller and the Bromic Smart-Heat app.",
       "avoid": [
         "dimmable",
         "Alexa",
@@ -1392,7 +1392,7 @@
       ],
       "mandatory": [
         "Installation by a licensed gas fitter, to local code. For covered outdoor areas only.",
-        "Pair with the Affinity Smart-Heat® On/Off Controller or a manual wall switch.",
+        "Pair with the Affinity Smart-Heat® On/Off Controller and the Bromic Smart-Heat app.",
         "No prices."
       ],
       "kpi": "3-second view rate, landing page views"
@@ -1449,7 +1449,7 @@
       ],
       "mandatory": [
         "Installation by a licensed gas fitter, to local code. For covered outdoor areas only.",
-        "Pair with the Affinity Smart-Heat® On/Off Controller or a manual wall switch.",
+        "Pair with the Affinity Smart-Heat® On/Off Controller and the Bromic Smart-Heat app.",
         "No prices."
       ],
       "kpi": "Manual downloads, clicks"
@@ -1501,7 +1501,7 @@
       ],
       "mandatory": [
         "Installation by a licensed gas fitter, to local code. For covered outdoor areas only.",
-        "Pair with the Affinity Smart-Heat® On/Off Controller or a manual wall switch.",
+        "Pair with the Affinity Smart-Heat® On/Off Controller and the Bromic Smart-Heat app.",
         "No prices."
       ],
       "kpi": "Landing page views, partner program enquiries"

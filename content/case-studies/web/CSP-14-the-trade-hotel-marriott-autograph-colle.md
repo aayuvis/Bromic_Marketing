@@ -50,7 +50,7 @@ sources:
 
 The Trade is an Autograph Collection hotel beside Fiserv Forum and the Deer District. Its outdoor spaces, from the lounge and the suite patios to il cervo, the ninth-floor rooftop restaurant, were heated with Bromic electric patio heaters, laid out by NCG with Bromic's design team to give an even temperature across every space. The contractor used several mounting methods, some of them custom, to suit each area. [^s1]
 
-Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller with a wall switch and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
+Every Bromic installation is completed by Affinity Smart-Heat® Controls, an On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app, so the warmth is always exactly where, and when, it is wanted. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.
 
 ## Why this story matters
 

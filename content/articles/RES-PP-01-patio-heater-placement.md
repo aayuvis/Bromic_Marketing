@@ -107,7 +107,7 @@ Space your heaters so their coverage areas meet and slightly overlap over the se
 | Eclipse Smart-Heat Electric / Freestanding Electric | 121 ft² |
 | Tungsten Smart-Heat Freestanding Gas | 215 ft² |
 
-Take a 24' × 10' dining terrace of 240 ft² as a worked example. Count heaters as area ÷ (coverage × cover factor × climate factor), rounded up; for a partly covered terrace on cool evenings the two factors come to 1.0 × 0.85 = 0.85 (an open site is 0.85 for cover, a solid roof 1.1; mild evenings 1.0, cold 0.7). [[VERIFY: cover and climate factors — Product team]] With Platinum 4500W, 240 ÷ (143 × 0.85) = 2.0, so you would plan two; with Platinum 3400W, 240 ÷ (108 × 0.85) = 2.6, so three. Run them along the long side, each centred over its own section of the table with the edges overlapping, and give each its Affinity Smart-Heat On/Off or Dimmer controller and a wall switch. A freestanding heater serves at most four seats, because guests block its radiant heat. At 20 ft² a seat, 240 ft² seats 12, which calls for three Tungsten Freestanding Gas heaters. [[VERIFY: recommended centre-to-centre spacing by model and mounting height — Product team]] [[DIAGRAM: plan view of a 24' × 10' terrace with two and three wall heaters, overlapping coverage over the table]]
+Take a 24' × 10' dining terrace of 240 ft² as a worked example. Count heaters as area ÷ (coverage × cover factor × climate factor), rounded up; for a partly covered terrace on cool evenings the two factors come to 1.0 × 0.85 = 0.85 (an open site is 0.85 for cover, a solid roof 1.1; mild evenings 1.0, cold 0.7). [[VERIFY: cover and climate factors — Product team]] With Platinum 4500W, 240 ÷ (143 × 0.85) = 2.0, so you would plan two; with Platinum 3400W, 240 ÷ (108 × 0.85) = 2.6, so three. Run them along the long side, each centred over its own section of the table with the edges overlapping, and give each its Affinity Smart-Heat On/Off or Dimmer controller and the Bromic Smart-Heat app. A freestanding heater serves at most four seats, because guests block its radiant heat. At 20 ft² a seat, 240 ft² seats 12, which calls for three Tungsten Freestanding Gas heaters. [[VERIFY: recommended centre-to-centre spacing by model and mounting height — Product team]] [[DIAGRAM: plan view of a 24' × 10' terrace with two and three wall heaters, overlapping coverage over the table]]
 
 For an exact count, our guide to [electric vs gas](item:RES-CO-01) offers a quick sizing method, and the Bromic sizing calculator refines it for your space.
 
@@ -134,7 +134,7 @@ A partial cover works in your favor, holding a "heat cloud" over the seating tha
 - Check the minimum heights of 72" on a wall and 96" on a ceiling (Bromic guidance), then the model's manual.[^s1]
 - Check the clearances to ceilings, beams, awnings and fabrics in the manual.
 - Space the heaters so their coverage overlaps over the seating.
-- Plan the controls alongside the wiring, with an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, or a wall switch; app zones and schedules need compatible Affinity controls, sold separately.[^s2] Our guide to [setting up Smart-Heat controls](item:RES-BY-01) walks you through it.
+- Plan the controls alongside the wiring, with an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller; app zones and schedules need compatible Affinity controls, sold separately.[^s2] Our guide to [setting up Smart-Heat controls](item:RES-BY-01) walks you through it.
 - Confirm requirements with your local building authority and a licensed electrician or gas fitter.
 
 ## FAQ
@@ -149,7 +149,7 @@ At least 96" (8 ft) above the floor, with a clearance from the ceiling that vari
 Often you can, provided the heater meets its clearance to combustibles. Recess kits, suspension poles and, for gas, heat deflectors all help, and the manual always governs.[^s1]
 
 ### How many heaters for a 20 × 12 patio?
-For 240 ft², partly covered and used on cool evenings, you would plan two Platinum 4500W heaters (240 ÷ (143 × 0.85) = 2.0) or three 3400W (240 ÷ (108 × 0.85) = 2.6), each with Affinity Smart-Heat On/Off or Dimmer controls and a wall switch.[^s2] Freestanding gas is sized by seats rather than area. At 20 ft² a seat the patio holds 12 seats, and at no more than four seats a heater, that means three Tungsten Freestanding Gas heaters. An open, windy or colder site may need one more overhead heater.
+For 240 ft², partly covered and used on cool evenings, you would plan two Platinum 4500W heaters (240 ÷ (143 × 0.85) = 2.0) or three 3400W (240 ÷ (108 × 0.85) = 2.6), each with Affinity Smart-Heat On/Off or Dimmer controls and the Bromic Smart-Heat app.[^s2] Freestanding gas is sized by seats rather than area. At 20 ft² a seat the patio holds 12 seats, and at no more than four seats a heater, that means three Tungsten Freestanding Gas heaters. An open, windy or colder site may need one more overhead heater.
 
 ### Should heaters face each other?
 On wide spaces, warming from two sides keeps everyone comfortable. Let the coverage overlap across the seating, rather than doubling it up in one spot.

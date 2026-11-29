@@ -43,28 +43,28 @@ sources:
     title: "Tungsten Smart-Heat Electric product page"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "2000/3000/4000/6000 W; 65/100/130/160 ft²; IPX4; 2-year heater and 7-year element warranty; controls Affinity On/Off or Dimmer, manual wall switch"
+    supports: "2000/3000/4000/6000 W; 65/100/130/160 ft²; IPX4; 2-year heater and 7-year element warranty; controls Affinity On/Off or Dimmer"
     verified: false
   - id: s3
     publisher: Bromic Heating
     title: "Platinum Smart-Heat Electric product page"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-electric/
-    supports: "65/108/143 ft²; wall, pole or recessed; 3-year warranty; controls sold separately: Affinity On/Off or Dimmer, manual wall switch"
+    supports: "65/108/143 ft²; wall, pole or recessed; 3-year warranty; controls sold separately: Affinity On/Off or Dimmer"
     verified: false
   - id: s4
     publisher: Bromic Heating
     title: "Platinum Smart-Heat Electric Marine product page"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-electric-marine/
-    supports: "AISI 316 stainless; IPX5; Lloyd's Register approval; 5 years land-based, 3 years on vessels; controls Affinity On/Off or Dimmer, wall switch"
+    supports: "AISI 316 stainless; IPX5; Lloyd's Register approval; 5 years land-based, 3 years on vessels; controls Affinity On/Off or Dimmer"
     verified: false
   - id: s5
     publisher: Bromic Heating
     title: "Cobalt Smart-Heat Electric product page"
     year: 2026
     url: https://www.bromic.com/product/cobalt-smart-heat-electric/
-    supports: "4000 and 6000 W; 130 and 160 ft²; controls Affinity On/Off or Dimmer, wall switch"
+    supports: "4000 and 6000 W; 130 and 160 ft²; controls Affinity On/Off or Dimmer"
     verified: false
   - id: s6
     publisher: Bromic Heating
@@ -78,7 +78,7 @@ sources:
     title: "Platinum Smart-Heat Gas and Tungsten Smart-Heat Gas product pages"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-gas/
-    supports: "Platinum Gas 23,600 and 39,800 BTU, 160 and 215 ft², natural gas or LPG, wall or ceiling, on/off only; Tungsten Gas two sizes, wall or ceiling, pivot arm; both: Affinity On/Off controller, manual wall switch"
+    supports: "Platinum Gas 23,600 and 39,800 BTU, 160 and 215 ft², natural gas or LPG, wall or ceiling, on/off only; Tungsten Gas two sizes, wall or ceiling, pivot arm; both: Affinity On/Off controller"
     verified: false
   - id: s8
     publisher: Bromic Heating
@@ -92,7 +92,7 @@ sources:
     title: "Bromic Control System (Affinity range)"
     year: 2026
     url: https://www.bromic.com/controls/
-    supports: "Dimmer for Platinum, Tungsten and Cobalt electric, 1% steps; On/Off full power; Eclipse series heat and light; wall switch"
+    supports: "Dimmer for Platinum, Tungsten and Cobalt electric, 1% steps; On/Off full power; Eclipse series heat and light"
     verified: true
   - id: s10
     publisher: Bromic Heating
@@ -103,7 +103,7 @@ sources:
     verified: false
 ---
 
-The right Bromic heater begins with three questions about your outdoor space: how open it is (open, covered or semi-enclosed), which fuel you have (electric or gas) and how you would like the heat to sit (recessed, ceiling, wall or freestanding). Electric is at home on covered and semi-enclosed patios, gas in large, well-ventilated spaces, and freestanding on open ground with no structure overhead. Every installed heater is paired with its controls – an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller, or a manual wall switch.[^s1]
+The right Bromic heater begins with three questions about your outdoor space: how open it is (open, covered or semi-enclosed), which fuel you have (electric or gas) and how you would like the heat to sit (recessed, ceiling, wall or freestanding). Electric is at home on covered and semi-enclosed patios, gas in large, well-ventilated spaces, and freestanding on open ground with no structure overhead. Every installed heater is paired with its controls – an Affinity Smart-Heat On/Off, Dimmer or Eclipse controller and the Bromic Smart-Heat app.[^s1]
 
 ## Do Patio Heaters Really Work Outdoors?
 
@@ -113,13 +113,13 @@ Radiant (infrared) heaters do, because they warm the people and surfaces around 
 
 | Your space | Fuel | Mounting | Families to look at | Controls |
 |---|---|---|---|---|
-| Covered patio, porch or pergola | Electric | Recessed or ceiling | Platinum Electric, Tungsten Electric | Affinity On/Off or Dimmer; wall switch[^s2][^s3] |
-| Low ceiling, clean look | Electric | Recessed (low-clearance kit) | Platinum Electric | Affinity On/Off or Dimmer; wall switch[^s3] |
-| Wall above a seating area | Electric | Wall | Tungsten, Platinum or Cobalt Electric | Affinity On/Off or Dimmer; wall switch[^s5] |
-| Coastal or on the water | Electric | Recessed, ceiling or wall | Platinum Electric Marine; Tungsten Coastal | Affinity On/Off or Dimmer; wall switch[^s4] |
+| Covered patio, porch or pergola | Electric | Recessed or ceiling | Platinum Electric, Tungsten Electric | Affinity On/Off or Dimmer[^s2][^s3] |
+| Low ceiling, clean look | Electric | Recessed (low-clearance kit) | Platinum Electric | Affinity On/Off or Dimmer[^s3] |
+| Wall above a seating area | Electric | Wall | Tungsten, Platinum or Cobalt Electric | Affinity On/Off or Dimmer[^s5] |
+| Coastal or on the water | Electric | Recessed, ceiling or wall | Platinum Electric Marine; Tungsten Coastal | Affinity On/Off or Dimmer[^s4] |
 | Heat and light over a table or lounge | Electric | Pole, pendant or wall | Eclipse Electric | Affinity Eclipse controller[^s6] |
 | Open terrace, no structure, power outlet | Electric | Freestanding | Eclipse Freestanding | Eclipse Dimmer Controller and remote, included[^s6] |
-| Large, well-ventilated space with a gas line | Natural gas or propane | Wall or ceiling | Platinum Gas, Tungsten Gas | Affinity On/Off controller; wall switch[^s7] |
+| Large, well-ventilated space with a gas line | Natural gas or propane | Wall or ceiling | Platinum Gas, Tungsten Gas | Affinity On/Off controller[^s7] |
 | Open ground, no power or gas line | Propane or natural gas | Freestanding | Tungsten Freestanding Gas | [[VERIFY: control options for Tungsten Freestanding Gas — Product team]] |
 
 Still weighing electric against gas? Read [electric vs gas patio heaters](item:RES-CO-01).
@@ -138,7 +138,7 @@ Still weighing electric against gas? Read [electric vs gas patio heaters](item:R
 
 **Tungsten Coastal and Select**, launched in October 2026, are new Tungsten collections covering about 64 to 144 ft², with Coastal crafted in 316 marine-grade stainless steel and Select offering extra finishes.[^s1]
 
-For the electric collections, Platinum, Tungsten and Cobalt run on an Affinity On/Off (full heat) or Dimmer (heat in 1% steps) controller, or a manual wall switch.[^s9] Eclipse Electric runs on the Affinity Eclipse controller, which sets heat and light together.[^s6] [[VERIFY: whether Eclipse Electric still ships with the Eclipse Dimmer Controller and remote as an alternative to the Affinity Eclipse controller — Product team]]
+For the electric collections, Platinum, Tungsten and Cobalt run on an Affinity On/Off (full heat) or Dimmer (heat in 1% steps) controller and the Bromic Smart-Heat app.[^s9] Eclipse Electric runs on the Affinity Eclipse controller, which sets heat and light together.[^s6] [[VERIFY: whether Eclipse Electric still ships with the Eclipse Dimmer Controller and remote as an alternative to the Affinity Eclipse controller — Product team]]
 
 ![Recessed Tungsten Electric heaters set into a porch ceiling](img:w-connecticut-privateresidence-tungstenelectri)
 
@@ -150,7 +150,7 @@ For the electric collections, Platinum, Tungsten and Cobalt run on an Affinity O
 
 **Tungsten Freestanding Gas** delivers about 38,000 BTU across 215 ft² on propane or natural gas, with a tilting head, wheels and an anti-tilt design.[^s1] [[VERIFY: 38,000 BTU (Lookbook) vs 38,500 BTU (product page) — Product team]]
 
-Gas heaters need open air around them: their manual allows them only in outdoor areas, under a roof with no more than two walls, or, with more walls, at least 25% of the total wall area fully open plus 30% of the rest.[^s10] [[VERIFY: the ventilation rule in each gas heater's current manual – Product team]] Electric heaters burn nothing and carry no such rule. Gas heaters switch on and off and do not dim, so they run from an Affinity On/Off controller, with up to 10 heaters per channel, or a manual wall switch.[^s7] A licensed gas fitter installs fixed gas heaters; confirm clearances and ventilation with your local authority.
+Gas heaters need open air around them: their manual allows them only in outdoor areas, under a roof with no more than two walls, or, with more walls, at least 25% of the total wall area fully open plus 30% of the rest.[^s10] [[VERIFY: the ventilation rule in each gas heater's current manual – Product team]] Electric heaters burn nothing and carry no such rule. Gas heaters switch on and off and do not dim, so they run from an Affinity On/Off controller, with up to 10 heaters per channel and the Bromic Smart-Heat app.[^s7] A licensed gas fitter installs fixed gas heaters; confirm clearances and ventilation with your local authority.
 
 ## How Many Heaters Will Your Space Need?
 
@@ -167,7 +167,7 @@ Radiant (infrared) heat, which warms people directly and holds up well in a ligh
 Yes. Many projects pair recessed electric heaters over the dining table with an Eclipse over the lounge, each on its own zone and controller.
 
 ### Do I need controls?
-Yes. Every fixed heater needs an Affinity controller or a manual wall switch, and the app, schedules and voice control need compatible Affinity Smart-Heat controls, sold separately.[^s1] See [the Bromic controls range](https://www.bromic.com/controls/).
+Yes. Every fixed heater needs an Affinity controller, and the app, schedules and voice control need compatible Affinity Smart-Heat controls, sold separately.[^s1] See [the Bromic controls range](https://www.bromic.com/controls/).
 
 ### Where can I see the whole range?
 On [Bromic outdoor heaters](https://www.bromic.com/outdoor-heaters/), or by fuel: [electric](https://www.bromic.com/outdoor-heaters/outdoor-electric-heaters/) and [gas](https://www.bromic.com/outdoor-heaters/outdoor-gas-heaters/).

@@ -101,9 +101,9 @@ De overkapping helpt ook de verwarmer. Onder een gedeeltelijk dak verzamelt een 
 
 | Constructie | Beste keuze | Montage | Bediening |
 |---|---|---|---|
-| Lamellendak of dicht pergoladak | Platinum Electric, 2300–4500 W | Ingebouwd met de Low-Clearance Recess Kit (inbouwdiepte vanaf 180 mm) of aan een plafondstang | Affinity On/Off of Dimmer, of een wandschakelaar |
-| Open pergola met balken | Tungsten Electric, 2000–6000 W | Beugel of stang op een balk, minstens 2,44 m boven de vloer | Affinity On/Off of Dimmer, of een wandschakelaar |
-| Wand van een cabana of paviljoen | Platinum of Tungsten Electric | Wandmontage, minstens 1,83 m boven de vloer | Affinity On/Off of Dimmer, of een wandschakelaar |
+| Lamellendak of dicht pergoladak | Platinum Electric, 2300–4500 W | Ingebouwd met de Low-Clearance Recess Kit (inbouwdiepte vanaf 180 mm) of aan een plafondstang | Affinity On/Off of Dimmer en de Bromic Smart-Heat app |
+| Open pergola met balken | Tungsten Electric, 2000–6000 W | Beugel of stang op een balk, minstens 2,44 m boven de vloer | Affinity On/Off of Dimmer en de Bromic Smart-Heat app |
+| Wand van een cabana of paviljoen | Platinum of Tungsten Electric | Wandmontage, minstens 1,83 m boven de vloer | Affinity On/Off of Dimmer en de Bromic Smart-Heat app |
 | Gazon of vlonder naast de constructie | Eclipse Freestanding | Op de verzwaarde voet, op wieltjes | Eclipse Dimmer Controller en afstandsbediening, meegeleverd |
 
 Deze aanbevelingen zijn gebaseerd op onze productpagina's[^s2][^s3][^s5][^s7] en het Lookbook 2026.[^s4] Het verwarmde oppervlak is ongeveer 6–13 m² voor Platinum Electric,[^s2] 6–15 m² voor Tungsten Electric[^s3] en 11 m² voor Eclipse Freestanding.[^s4]
@@ -125,7 +125,7 @@ Je bediening verdient vanaf het begin een plek in het plan. Een Affinity Smart-H
 - De plaats van de verwarmers op de tekeningen van de constructie, getoetst aan het verwarmde oppervlak.
 - De inbouwdiepte op elke inbouwpositie.
 - Een groep voor elke verwarmer, plus de voeding voor de ventilator van de inbouwset, aangelegd voordat het plafond dichtgaat. Zie [voorbekabeling voor een terras](item:BLD-IN-01).
-- De plaats van de regelaar en de wandschakelaar.
+- De plaats van de regelaar en de Bromic Smart-Heat app.
 
 In de VS volgen elektrische verwarmers de NEC (ANSI/NFPA 70);[^s1] in Nederland sluit een erkend elektrotechnisch installateur ze aan volgens NEN 1010. Stem groepen, vrije afstanden en hoogtes af met je installateur en, waar nodig, je gemeente. [[VERIFY: huidige editie van NEN 1010 — Bromic Benelux distributor]] Onze [ontwerpservice](https://www.bromic.com/design-your-space/) tekent op basis van je plannen gratis een warmte-indeling; in Nederland bereik je ons via [bromic.nl](https://www.bromic.nl/).
 

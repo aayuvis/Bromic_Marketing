@@ -393,7 +393,7 @@ Bereken je aantal in een minuut met de gratis [calculator Hoeveel verwarmers?](a
 |---|---|---|
 | Geschikt voor | Overdekte terrassen, pergola's, loggia's | Grotere, opener ruimten |
 | Montage | Plafonds, muren, stangen | Ingebouwd op een muur of plafond, of vrijstaand |
-| Bediening | Aan/uit of dimmen, zones, schema's, app | Aan/uit, wandschakelaar, schema's |
+| Bediening | Aan/uit of dimmen, zones, schema's, app | Aan/uit, schema's |
 | Installatie | Vast aangesloten door een erkend elektrotechnisch installateur | Een erkend gasinstallateur, plus volgens de Amerikaanse gegevens een 110 V-voeding voor ingebouwd gas[^s10][^s11] |
 | Verwarmd oppervlak per verwarmer | 6–15 m² | 15–20 m² |
 
@@ -418,7 +418,7 @@ De dollarbedragen gelden voor de VS, tegen gemiddelde prijzen voor huishoudens: 
 
 ### Moeiteloze warmte met één aanraking
 
-Elke verwarmer komt met zijn bediening. Laat de warmte zachter branden op een milde avond, of laat haar klaarstaan als je naar buiten stapt. Een compleet systeem loopt van de verwarmer naar een Affinity-regelaar, een wandschakelaar en de Bromic Smart-Heat-app.
+Elke verwarmer komt met zijn bediening. Laat de warmte zachter branden op een milde avond, of laat haar klaarstaan als je naar buiten stapt. Een compleet systeem loopt van de verwarmer naar een Affinity-regelaar en de Bromic Smart-Heat-app.
 
 | Onderdeel | Wat het doet |
 |---|---|
@@ -445,8 +445,8 @@ Zitplaatsen, overkapping, montage, verwarmer en bediening voor acht ruimten, elk
 
 | Indeling | Zitplaatsen | Overkapping | Montage | Verwarmers | Bediening |
 |---|---|---|---|---|---|
-| Overdekt terras: eten en lounge | 14 | Overdekt (dicht dak) | Ingebouwd in het plafond | 3 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 5 kanalen (één kanaal per verwarmer), een wandschakelaar en de app |
-| Pergola boven de eettafel | 8 | Deels overdekt (pergola) | Hangend aan de balken | 2 × Eclipse Smart-Heat Electric | Affinity Smart-Heat Eclipse-regelaar (één kanaal per stuk), een wandschakelaar en de app |
+| Overdekt terras: eten en lounge | 14 | Overdekt (dicht dak) | Ingebouwd in het plafond | 3 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 5 kanalen (één kanaal per verwarmer) en de app |
+| Pergola boven de eettafel | 8 | Deels overdekt (pergola) | Hangend aan de balken | 2 × Eclipse Smart-Heat Electric | Affinity Smart-Heat Eclipse-regelaar (één kanaal per stuk) en de app |
 
 **Overdekt terras.** Twee verwarmers langs de tafel verwarmen beide kanten; een derde hangt boven de loungehoek. De zones raken elkaar en overlappen, zonder koude naden.
 **Pergola.** Twee hangers langs de tafel, zodat elke stoel in een warme zone zit, voor en achter.
@@ -457,8 +457,8 @@ Zitplaatsen, overkapping, montage, verwarmer en bediening voor acht ruimten, elk
 
 | Indeling | Zitplaatsen | Overkapping | Montage | Verwarmers | Bediening |
 |---|---|---|---|---|---|
-| Overdekte veranda met open haard | 10 | Overdekt, twee zijden open | Ingebouwd in het plafond | 2 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 2 kanalen, een wandschakelaar en de app |
-| Balkon of dakterras | 4 | Deels overdekt (overstek erboven) | Aan de muur | 1 × Tungsten Smart-Heat Electric 3000 W | Affinity Smart-Heat Dimmer, 1 kanaal, een wandschakelaar en de app |
+| Overdekte veranda met open haard | 10 | Overdekt, twee zijden open | Ingebouwd in het plafond | 2 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 2 kanalen en de app |
+| Balkon of dakterras | 4 | Deels overdekt (overstek erboven) | Aan de muur | 1 × Tungsten Smart-Heat Electric 3000 W | Affinity Smart-Heat Dimmer, 1 kanaal en de app |
 
 **Veranda.** De open haard is het middelpunt; de verwarmers houden de hele veranda warm, van de bank tot de tafel.
 **Balkon.** Aan de muur op 1,83 m of hoger[^s4], schuin omlaag gericht op de tafel, zodat de vloer vrij blijft.
@@ -472,7 +472,7 @@ Zitplaatsen, overkapping, montage, verwarmer en bediening voor acht ruimten, elk
 | Indeling | Zitplaatsen | Overkapping | Montage | Verwarmers | Bediening |
 |---|---|---|---|---|---|
 | Open binnenplaats rond een vuurtafel | 8 | Open naar de hemel | Vrijstaand, niets erboven | 2 × Eclipse Smart-Heat Freestanding | Elk met een eigen Eclipse Dimmer Controller en afstandsbediening[^s8] |
-| Cabana bij het zwembad | 6 | Overdekt (dak van de cabana) | Ingebouwd in het plafond | 1 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 1 kanaal, een wandschakelaar en de app |
+| Cabana bij het zwembad | 6 | Overdekt (dak van de cabana) | Ingebouwd in het plafond | 1 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 1 kanaal en de app |
 
 **Binnenplaats.** Vrijstaande verwarmers verwarmen tot vier zitplaatsen per stuk, omdat gasten een deel van de warmte tegenhouden. De vuurtafel is het middelpunt, de verwarmers doen het verwarmen.
 **Cabana.** Eén verwarmer boven de zitplekken van de cabana, voor warmte na het zwemmen.
@@ -483,8 +483,8 @@ Zitplaatsen, overkapping, montage, verwarmer en bediening voor acht ruimten, elk
 
 | Indeling | Zitplaatsen | Overkapping | Montage | Verwarmers | Bediening |
 |---|---|---|---|---|---|
-| Overdekte buitenkeuken | 8 | Overdekt (dicht dak) | Op het plafond | 2 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 2 kanalen, een wandschakelaar en de app |
-| Open terras, lange tafel, op gas | 12 | Open naar de hemel | Aan de gevel | 2 × Platinum Smart-Heat Gas 11,7 kW | Affinity Smart-Heat On/Off-regelaar (gas schakelt aan en uit), een wandschakelaar en de app |
+| Overdekte buitenkeuken | 8 | Overdekt (dicht dak) | Op het plafond | 2 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 2 kanalen en de app |
+| Open terras, lange tafel, op gas | 12 | Open naar de hemel | Aan de gevel | 2 × Platinum Smart-Heat Gas 11,7 kW | Affinity Smart-Heat On/Off-regelaar (gas schakelt aan en uit) en de app |
 
 **Keuken.** Verwarm de gasten en laat de grill met rust: één verwarmer boven de barkrukken, één boven de loungehoek.
 **Terras.** Ingebouwd gas aan de gevel voor een groot, open terras, op 2,44 m of hoger[^s10]; een erkend gasinstallateur legt de leiding aan.
@@ -502,7 +502,7 @@ Plan de stroom terwijl het plafond nog open is, dan gaat de bekabeling er één 
 | 1. Skelet | Markeer de plek van elke verwarmer en breng versterkingen aan |
 | 2. Ruwbouw | Groepen, aansluitdozen, inbouwsets en de plek van de regelaar |
 | 3. Plafond dicht | De bekabeling zit weggewerkt, precies waar de verwarmers hangen |
-| 4. Verwarmers gemonteerd | Verwarmers, regelaar, wandschakelaar en app ingesteld |
+| 4. Verwarmers gemonteerd | Verwarmers, regelaar en app ingesteld |
 
 - **Elektrisch.** Vast aangesloten door een erkend elektrotechnisch installateur, die elke groep bepaalt op basis van de stroom die de verwarmer opneemt, te vinden in de [editie voor professionals](item:A02-pro) en de productbladen.
 - **Gas.** Ingebouwd gas vraagt een gasleiding van een erkend gasinstallateur en volgens de Amerikaanse gegevens een voeding van 110 V, 2 A[^s10][^s11]. De Tungsten Freestanding Gas werkt op een propaanfles (in de VS 20 lb, ca. 9 kg) of een snelkoppeling voor aardgas van ca. 3 m[^s12].
