@@ -50,7 +50,7 @@ const p2 = `<section class="page p2">
   </div>
   <div class="x glance blk">
     <span class="label">At A Glance</span>
-    <p>Run a dedicated branch circuit for each electric heater (or heater group, per the controller), sized from I = W ÷ V with conductors at 125% of the load.${sup(5)} Add a junction box and solid blocking at every heater, pole or recess location, a home run from each heater to the controller location, a box at the wall switch and, for built-in gas, a stubbed and capped line with an accessible shut-off.</p>
+    <p>Run a dedicated branch circuit for each electric heater (or heater group, per the controller), sized from I = W ÷ V with conductors at 125% of the load.${sup(5)} Add a junction box and solid blocking at every heater, pole or recess location, a home run from each heater to the controller location, the local disconnecting means your electrician provides where the electrical code requires it and, for built-in gas, a stubbed and capped line with an accessible shut-off.</p>
     <p class="settle didot">Settle all of it before framing.</p>
   </div>
   <div class="x cap2 caption blk"><b>Flush in the ceiling</b> – a covered outdoor kitchen and bar warmed by heaters set flush into the ceiling.</div>
