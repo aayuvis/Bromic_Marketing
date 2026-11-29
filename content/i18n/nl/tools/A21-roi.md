@@ -30,6 +30,20 @@ sources:
     url: content/articles/COM-IN-01-patio-heater-roi-restaurant-payback.md
     supports: "Worked example and its assumptions: 40 seats × 1.5 turns × $45 × 60 nights × 50% capture = $81,000"
     verified: true
+  - id: s2
+    publisher: NOAA National Centers for Environmental Information (US); Environment and Climate Change Canada; Bureau of Meteorology; NIWA; Met Office; KNMI; Deutscher Wetterdienst; Météo-France; AEMET and the other national services named per city
+    title: "Monthly climate normals, average daily low and high, 54 cities (1991–2020 where published), in tools/A21-roi/climate.json"
+    year: 2021
+    url: "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    supports: "The monthly lows and highs behind each city's estimate of extra nights with heat; each city's station, period and link are in climate.json"
+    verified: true
+  - id: s3
+    publisher: National Restaurant Association, as reported by Restaurant Dive
+    title: "2021 State of the Restaurant Industry report (Restaurant Dive, 2 Feb 2021)"
+    year: 2021
+    url: "https://www.restaurantdive.com/news/nearly-60-of-casual-operators-have-added-outdoor-dining-since-march-repor/594325"
+    supports: "Diners said, on average, the lowest temperature they will tolerate to eat outside is 60.5 °F"
+    verified: false
 ---
 
 ## Meer avonden met volle tafels
@@ -39,8 +53,8 @@ calculator geeft een horecaondernemer één antwoord: in hoeveel maanden de verw
 
 ## Wat u ons vertelt
 
-Vier dingen: terraszitplaatsen · gemiddelde besteding per gast · extra avonden per jaar met verwarming (tik één tot vier maanden
-aan, of typ het aantal avonden) · projectkosten, optioneel. Laat u de kosten leeg, dan bepalen wij de verwarmers op basis van uw
+Vier dingen: terraszitplaatsen · gemiddelde besteding per gast · waar het terras ligt (land en stad, of typ de extra avonden per
+jaar met verwarming) · projectkosten, optioneel. Laat u de kosten leeg, dan bepalen wij de verwarmers op basis van uw
 zitplaatsen (templates/calculation-model.md) tegen voorlopige installatiekosten per verwarmer, die geen Bromic-prijs zijn.
 
 Al het andere is een vermelde standaardwaarde, op de pagina in één regel "Aannames": 30% dekkingsbijdrage, de helft van de
@@ -48,12 +62,23 @@ verwarmde plaatsen bezet, 1,5 tafelrondes per avond, verwarmers bepaald op basis
 een elektriciteitsprijs voor zakelijke afnemers (in de VS het gemiddelde volgens de EIA; voor Nederland een Eurostat-gemiddelde).
 [[VERIFY: Nederlandse elektriciteitsprijs in data/regional-prices.json — financiën]] Onder "Aannames aanpassen" kunt u ze wijzigen.
 
+## Avonden uit uw weer
+
+Kies een stad en wij schatten de extra avonden uit haar maandelijkse klimaatnormalen[^s2]: als avondtemperatuur geldt de
+dagminimumtemperatuur plus 0,35 van het verschil met de dagmaximumtemperatuur, en elke maand krijgt een kleur op een strook van
+twaalf maanden. Vanaf 18 °C 's avonds zit u zonder verwarming comfortabel (15% van de avonden telt toch mee, vanaf 24 °C geen);
+onverwarmd noemen gasten gemiddeld zo'n 16 °C als laagste temperatuur waarbij ze buiten eten[^s3]. Tussen 7 en 18 °C verlengt
+verwarming het seizoen en telt elke avond; tussen 2 en 7 °C helpt ze op de mildere avonden, 40% ervan; onder 2 °C geen. Het totaal
+wordt afgerond op vijf: Chicago komt op zo'n 135 avonden (vooral april, mei en oktober), San Diego op zo'n 235, Miami op zo'n 25. De
+drempels en aandelen zijn onze werkaannames, gemarkeerd als [[VERIFY: comfortdrempels — Product team / Hospitality sales]].
+Weet u het niet? De pagina houdt de 60 avonden van het rekenvoorbeeld aan, en een getal dat u typt gaat altijd voor.
+
 ## Wat u ontdekt
 
 "Terugverdiend in ongeveer 18,3 maanden" in het rekenvoorbeeld, met één regel eronder: wat een verwarmde plaats per seizoen
 opbrengt en wat u per jaar overhoudt na eten, drinken, personeel en stroom. Daaronder de terugverdientijd bij een rustig, gewoon of
 druk terras (een kwart, de helft of driekwart van de verwarmde plaatsen bezet). Als u uw gegevens deelt, voegt het volledige rapport
-de berekening regel voor regel toe, waar elke extra euro naartoe gaat, de kaspositie over drie jaar, de verwarmers en de bediening
+de berekening regel voor regel toe, de maandtabel van de stad met de regel en de bron, waar elke extra euro naartoe gaat, de kaspositie over drie jaar, de verwarmers en de bediening
 die de installatiekosten moeten dekken (Affinity Smart-Heat-regelaar, wandschakelaar, app) en elke aanname met haar bron.
 
 ## Het denkwerk achter de getallen

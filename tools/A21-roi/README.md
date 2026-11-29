@@ -10,7 +10,9 @@ The owner (29 Nov 2026): "way way simpler … keep it simple yet make it beautif
 
 1. **Patio seats** (number and slider).
 2. **Average spend a guest** (number and slider).
-3. **Extra nights a year with heat**: tap 1, 2, 3 or 4 months (30 nights a month) or type the nights.
+3. **Where is the patio?** A country, then a city: the extra nights a year with heat fill in from the city's weather (below). The first
+   choice, **Not sure – use 60 nights**, keeps the worked example's 60 nights, so the page still opens on 18.3 months. A number typed
+   under "Or enter the extra nights a year with heat" always wins.
 4. **Project cost**, optional. Blank = heaters sized from the seats × the installed cost a heater, a placeholder, not a Bromic price
    (the field says so). A typed quote replaces it.
 
@@ -29,15 +31,63 @@ payback, why margin after running cost, the controls for a complete working syst
 US English and imperial by default (`tools/_shared/region.js`). Electricity is the config default, the US commercial average (EIA);
 `?region=`/`?lang=` still select a region's published price from `data/regional-prices.json`, and `?units=metric` converts areas.
 
+## Extra nights from the weather (owner, 29 Nov 2026)
+
+"Self-estimate extra nights a year with heat by picking the country and city … show what you have assumed, looking at the weather chart."
+
+**Data** — `climate.json`: 54 cities in 18 countries (22 US metros across the climate zones; Vancouver, Toronto, Calgary, Montreal;
+Sydney, Melbourne, Brisbane, Perth, Adelaide, Canberra; Auckland, Wellington, Christchurch; London, Manchester, Edinburgh; Amsterdam,
+Brussels, Berlin, Munich, Hamburg, Paris, Zurich, Vienna, Milan, Rome, Madrid; Dubai, Tokyo, Mexico City, Santiago, Delhi). Each holds the
+12 monthly average daily lows and highs in °F (°C is derived on the page), its station, publisher, normals period and a link.
+US values are read straight from **NOAA NCEI U.S. Climate Normals 1991–2020** (the NCEI normals service, one station per metro). The others
+are the Wikipedia climate tables' figures, which cite the national service (Environment and Climate Change Canada, Bureau of Meteorology,
+NIWA, Met Office, KNMI, RMI, DWD, Météo-France, MeteoSwiss, GeoSphere Austria, ISPRA, AEMET, Dubai Met Office, JMA, SMN, DMC, IMD); stored
+as `source_unit: °C` and converted at one decimal. Zurich was checked against the WMO 1991–2020 file in NCEI's archive and matches. Periods
+other than 1991–2020: Brisbane 1999–2024, Perth 1993–2023, Canberra 1991–2010, Dubai 1977–2015. Vienna and Delhi carry a
+`[[VERIFY]]` note: the table online that Wikipedia links is an older period.
+
+**Rule** (`logic.js` `climateNights`, every number in `config.json` → `climate`, each `[[VERIFY: comfort thresholds — Product team /
+Hospitality sales]]`):
+
+```
+Evening       ≈ low + 0.35 × (high − low)            (dinner hours sit between the high and the overnight low, nearer the low)
+≥ 65 °F (18 °C)   Comfortable without heat           15% of nights; none once the evening reaches 75 °F (24 °C)
+45–65 °F (7–18)   Heat extends the season            every night
+35–45 °F (2–7)    Cold: heat helps on milder nights  40% of nights
+< 35 °F (2 °C)    Too cold for outdoor dining        none
+Extra nights  = Σ days in the month × its share, rounded to the nearest 5
+```
+
+The 65 °F line is informed by the National Restaurant Association's 2021 State of the Restaurant Industry report: unheated, diners put
+the lowest temperature they will eat outside at 60.5 °F on average (Restaurant Dive, 2 Feb 2021). The 45 and 35 °F lines follow the
+sizing model's cool (about 40–50 °F) and cold (below about 40 °F) bands. All are Bromic's working assumptions.
+
+**Changed from the brief's first rule:** a comfortable month counted 15% of its nights however warm, which gave Miami about 55 and
+Dubai about 80 nights from summer months at 80–94 °F. A comfortable month now counts nothing once its evening reaches 75 °F: Miami 25,
+Dubai 45. The 15% stays for 65–75 °F months (cooler nights, late hours).
+
+**Results** (nights): Miami 25 · Dubai 45 · Delhi 100 · Minneapolis 120 · Toronto 130 · Chicago 135 (April, May, October) · New York
+160 · Phoenix 160 · Dallas 170 · Washington DC 180 · Atlanta 185 · Brisbane 175 · Los Angeles 235 · San Diego 235 · Sydney 235 · Berlin
+240 · Seattle 275 · London 290 · Melbourne 315 · San Francisco 365 · Wellington 365. A city where every month's evening sits between 45
+and 65 °F counts every night of the year; the line then says "all year". No city reproduces exactly 60, so the default stays
+"Not sure – use 60 nights".
+
+**On the page**: under the two selects, a twelve-month strip (the weather chart) shaded by class — white for comfortable, flame for heat
+extends, light flame for cold-but-milder, grey for too cold — with each month's evening temperature on hover or tap; a key; one line
+("Chicago: heat adds about 135 evenings a year – mostly April, May and October. Based on NOAA NCEI U.S. Climate Normals, 1991–2020;
+evening ≈ low + 0.35 × (high − low).") and "Show the table and source" for the month-by-month table, the rule and the link.
+`?units=metric` shows °C. The report adds the same table, the rule, the thresholds and the source; the lead form carries the city id.
+
 ## Files
 
 | File | Role |
 |---|---|
-| `config.json` | Every default, each with unit, source, owner and verify status. **Edit this, not the page.** |
-| `logic.js` | Pure functions (`FIELDS`, `defaults`, `normalise`, `seasonNights`, `autoHeaters`, `addedRevenue`, `runningCost`, `kwhPerYear`, `paybackMonths`, `evaluate`, `roi`). No DOM, no imports. |
+| `config.json` | Every default, each with unit, source, owner and verify status, and the climate rule (`climate`). **Edit this, not the page.** |
+| `climate.json` | Monthly normals for 54 cities, each with station, source, period and link. Inlined into the page as `climate`. |
+| `logic.js` | Pure functions (`FIELDS`, `defaults`, `normalise`, `seasonNights`, `autoHeaters`, `addedRevenue`, `runningCost`, `kwhPerYear`, `paybackMonths`, `evaluate`, `roi`, `eveningF`, `monthClass`, `climateNights`). No DOM, no imports. |
 | `index.html` | The page; `node tools/build-config.mjs` inlines brand.css, config.json, logic.js, the region helpers and lead.js between the `@inline` markers. |
 | `config.js` | Generated from config.json. Do not edit. |
-| `test.mjs` | `node tools/A21-roi/test.mjs` (7 cases; also run by `node app/test/tools.mjs`). |
+| `test.mjs` | `node tools/A21-roi/test.mjs` (10 cases: the worked example, the climate table, the rule on Miami, Dubai, Chicago, San Diego and Sydney, the override and the 60-night default; also run by `node app/test/tools.mjs`). |
 
 ## The maths (COM-IN-01)
 
@@ -106,3 +156,12 @@ Wi-Fi and app note.
 | `sizing.ft2_per_seat` | 20 | ft² of heated patio a seat, aisles and breathing room included | NAFEM space-planning chart as published in the Restaurant Furniture seating capacity guide (https://www.restaurant-furniture.com/resources/guides/restaurant-seating-capacity-guide): full-service dining 12–15 ft² a seat, fine dining 18–20. The top of the range is used so tables are not crammed (owner, 30 Oct 2026) | Digital marketing | [[VERIFY: open the NAFEM chart itself and confirm the 18–20 ft² fine-dining figure — Digital marketing]] |
 | `sizing.coverage_ft2` | 143 | ft² per heater | Lookbook 2026 p.21 (top of the 65–143 ft² range mapped to the 4500W Platinum); same basis as A20 | Product team | [[VERIFY: coverage of the 4500W model — Product team]] |
 | `sizing.derate` | 0.85 | × coverage (partly covered, cool evenings) | templates/calculation-model.md: the A03 factors for the default site, partly covered (1.0) × cool (0.85) | Product team | [[VERIFY: A03 cover and climate factors — Product team]] |
+| `climate.evening_weight` | 0.35 | × (high − low), added to the monthly low | Bromic working assumption: dinner hours (about 7–10 pm) fall between the afternoon high and the overnight low, nearer the low. A straight line from the monthly normals; no hourly data is used | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
+| `climate.comfortable_f` | 65 | °F evening: at or above, comfortable without heat (18 °C) | Bromic working assumption, informed by the National Restaurant Association 2021 State of the Restaurant Industry report: unheated, diners said on average the lowest temperature they will tolerate to eat outside is 60.5 °F (as reported by Restaurant Dive, 2 Feb 2021, https://www.restaurantdive.com/news/nearly-60-of-casual-operators-have-added-outdoor-dining-since-march-repor/594325). An evening at 65 °F (18 °C) or warmer is taken as comfortable without heat | Hospitality sales | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
+| `climate.hot_f` | 75 | °F evening: at or above, warm enough that heat adds no nights (24 °C) | Bromic working assumption: added (29 Nov 2026) so a hot month (Miami or Dubai in summer) counts no heated nights, while a merely comfortable month keeps a small share | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
+| `climate.heat_f` | 45 | °F evening: from here up to comfortable, heat extends the season (7 °C) | Bromic working assumption, in line with the sizing model's climate bands (templates/calculation-model.md: cool evenings about 40–50 °F are heated at full count, with a 0.85 coverage factor) | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
+| `climate.cold_f` | 35 | °F evening: from here up to 45 °F, heat helps on milder nights only (2 °C); below, too cold for outdoor dining | Bromic working assumption, in line with the sizing model's cold band (often below about 40 °F, 0.7 coverage factor) | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
+| `climate.share_comfortable_pct` | 15 | % of nights counted in a comfortable month (65–75 °F) | Bromic working assumption: a comfortable month still has cooler nights and late hours when heat keeps guests seated | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
+| `climate.share_heat_pct` | 100 | % of nights counted in a month where heat extends the season (45–65 °F) | Bromic working assumption: these are the nights a patio closes unheated and fills heated | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
+| `climate.share_cold_pct` | 40 | % of nights counted in a cold month (35–45 °F) | Bromic working assumption: on the milder of these nights heat makes the patio usable; on the coldest it does not | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
+| `climate.round_to` | 5 | nights | Bromic working assumption: an estimate, rounded so it does not read as precise | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |

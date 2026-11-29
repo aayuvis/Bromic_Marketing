@@ -26,6 +26,20 @@ sources:
     url: content/articles/COM-IN-01-patio-heater-roi-restaurant-payback.md
     supports: "Worked example and its assumptions: 40 seats × 1.5 turns × $45 × 60 nights × 50% capture = $81,000"
     verified: true
+  - id: s2
+    publisher: NOAA National Centers for Environmental Information (US); Environment and Climate Change Canada; Bureau of Meteorology; NIWA; Met Office; KNMI; Deutscher Wetterdienst; Météo-France; AEMET and the other national services named per city
+    title: "Monthly climate normals, average daily low and high, 54 cities (1991–2020 where published), in tools/A21-roi/climate.json"
+    year: 2021
+    url: "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    supports: "The monthly lows and highs behind each city's estimate of extra nights with heat; each city's station, period and link are in climate.json"
+    verified: true
+  - id: s3
+    publisher: National Restaurant Association, as reported by Restaurant Dive
+    title: "2021 State of the Restaurant Industry report (Restaurant Dive, 2 Feb 2021)"
+    year: 2021
+    url: "https://www.restaurantdive.com/news/nearly-60-of-casual-operators-have-added-outdoor-dining-since-march-repor/594325"
+    supports: "Diners said, on average, the lowest temperature they will tolerate to eat outside is 60.5 °F"
+    verified: false
 lang: de
 translation_of: A21
 translation_status: machine-draft
@@ -40,8 +54,8 @@ amortisieren.
 
 ## Was Sie uns sagen
 
-Vier Angaben: Terrassenplätze · durchschnittlicher Bon pro Gast · zusätzliche Abende pro Jahr mit Heizung (ein bis vier Monate
-antippen oder die Abende eintragen) · Projektkosten, optional. Lassen Sie die Kosten leer, bemessen wir die Heizstrahler aus Ihren
+Vier Angaben: Terrassenplätze · durchschnittlicher Bon pro Gast · wo die Terrasse liegt (Land und Stadt, oder die zusätzlichen
+Abende pro Jahr mit Heizung eintragen) · Projektkosten, optional. Lassen Sie die Kosten leer, bemessen wir die Heizstrahler aus Ihren
 Plätzen (templates/calculation-model.md) zu Platzhalter-Installationskosten je Heizstrahler, die kein Bromic-Preis sind.
 
 Alles andere ist ein ausgewiesener Standardwert, auf der Seite in einer Zeile „Annahmen“ aufgeführt: 30 % Deckungsbeitrag, die
@@ -49,12 +63,24 @@ Hälfte der beheizten Plätze belegt, 1,5 Belegungen pro Abend, Heizstrahler aus
 ein Strompreis für Gewerbekunden (im US-Rechner der US-Durchschnitt laut EIA; für Deutschland der Eurostat-Durchschnitt aus
 `data/regional-prices.json`). Unter „Annahmen anpassen“ lassen sie sich ändern.
 
+## Abende aus Ihrem Wetter
+
+Wählen Sie eine Stadt, und wir schätzen die zusätzlichen Abende aus ihren monatlichen Klimanormalwerten[^s2]: Als Abendtemperatur
+gilt das Tagesminimum plus 0,35 des Abstands zum Tagesmaximum, und jeder Monat wird auf einem Zwölf-Monats-Streifen eingefärbt.
+Ab 18 °C am Abend sitzt man ohne Heizung angenehm (15 % der Abende zählen trotzdem, ab 24 °C keine); unbeheizt nennen Gäste im
+Schnitt rund 16 °C als niedrigste Temperatur, bei der sie draußen essen[^s3]. Zwischen 7 und 18 °C verlängert die Heizung die
+Saison, und jeder Abend zählt; zwischen 2 und 7 °C hilft sie an den milderen Abenden, 40 % davon; unter 2 °C keiner. Die Summe wird
+auf fünf gerundet: Chicago kommt auf etwa 135 Abende (vor allem April, Mai und Oktober), San Diego auf etwa 235, Miami auf etwa 25.
+Die Schwellen und Anteile sind unsere Arbeitsannahmen, gekennzeichnet mit
+[[VERIFY: Komfortschwellen — Product team / Hospitality sales]]. Unsicher? Die Seite behält die 60 Abende des Rechenbeispiels, und
+eine eingetragene Zahl hat immer Vorrang.
+
 ## Was Sie erfahren
 
 „Amortisiert in etwa 18,3 Monaten“ im Rechenbeispiel, darunter eine Zeile: was ein beheizter Platz in der Saison einbringt und was
 Ihnen nach Speisen, Getränken, Personal und Strom pro Jahr bleibt. Darunter die Amortisation bei ruhigem, typischem und vollem
 Betrieb (ein Viertel, die Hälfte oder drei Viertel der beheizten Plätze belegt). Wenn Sie Ihre Kontaktdaten teilen, ergänzt der
-vollständige Bericht die Rechnung Zeile für Zeile, wohin jeder zusätzlich eingenommene Betrag fließt, den Kassenstand über drei
+vollständige Bericht die Rechnung Zeile für Zeile, die Monatstabelle der Stadt mit Regel und Quelle, wohin jeder zusätzlich eingenommene Betrag fließt, den Kassenstand über drei
 Jahre, die Heizstrahler und die Steuerung, die die Installationskosten abdecken sollten (Affinity Smart-Heat Steuergerät,
 Wandschalter, App), und jede Annahme mit ihrer Quelle.
 

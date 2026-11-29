@@ -217,12 +217,15 @@ details.adjust[open] > summary::after { content: '−'; }
 .wx-key .c-partial { background: #F8B4A6; } .wx-key .c-cold { background: #A9AEB3; }
 .wx a, .wx button.linkish { font-size: .76rem; color: var(--ink); text-decoration-color: var(--flame); }
 button.linkish { background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; font: inherit; }
-.wx-table { display: none; }
+.wx, .wx > *, .q > * { min-width: 0; }
+.wx-table { display: none; overflow-x: auto; }
 .wx-table.open { display: block; }
 .wx-table table { font-size: .74rem; }
 .wx-table td, .wx-table th { padding: 4px 6px; }
 td.cls { white-space: nowrap; }
 td.cls i { display: inline-block; width: 9px; height: 9px; margin-right: 5px; vertical-align: -1px; border: 1px solid transparent; }
+td.cls .c-comfortable i { border-color: var(--steel); }
+.wx-table th { white-space: nowrap; }
 
 .below { margin-top: 28px; }
 .report-chart { background: var(--ink); padding: 16px; margin: 0 0 16px; }
@@ -248,6 +251,7 @@ td.total { font-weight: 600; }
   .row.wrap { flex-wrap: wrap; }
   .row.wrap .chips { flex-basis: 100%; }
   .adj { grid-template-columns: minmax(0, 1fr); }
+  .wx-table .lbl { display: none; }
   .stage { padding: 22px 16px; }
   .scen { gap: 10px; }
   .sc .n { font-size: 1.5rem; }
@@ -722,11 +726,43 @@ function roi(rawInput, cfg) {
   };
 }
 
-return { FIELDS, MONTH_DAYS, seasonNights, autoHeaters, defaults, normalise, addedRevenue, runningCost, kwhPerYear, paybackMonths, evaluate, roi };
+// ---- Extra nights from the weather (climate.json + cfg.climate) -------------------------------------
+// Evening ≈ low + weight × (high − low), from the month's average daily low and high (°F).
+// Each month is classed by that evening and counts a share of its nights:
+//   comfortable (≥ comfortable_f): share_comfortable_pct, or none once the evening reaches hot_f
+//   heat        (heat_f to comfortable_f): share_heat_pct — heat extends the season
+//   partial     (cold_f to heat_f): share_cold_pct — heat helps on the milder nights only
+//   cold        (below cold_f): none — too cold for outdoor dining
+// Extra nights = the sum over the months, rounded to round_to.
+const CLASSES = ['comfortable', 'heat', 'partial', 'cold'];
+
+const eveningF = (lowF, highF, weight) => lowF + weight * (highF - lowF);
+const toC = (f) => (f - 32) * 5 / 9;
+
+function monthClass(evF, cfg) {
+  const c = cfg.climate;
+  if (evF >= val(c.comfortable_f)) return { cls: 'comfortable', share: evF >= val(c.hot_f) ? 0 : val(c.share_comfortable_pct), hot: evF >= val(c.hot_f) };
+  if (evF >= val(c.heat_f)) return { cls: 'heat', share: val(c.share_heat_pct) };
+  if (evF >= val(c.cold_f)) return { cls: 'partial', share: val(c.share_cold_pct) };
+  return { cls: 'cold', share: 0 };
+}
+
+function climateNights(city, cfg) {
+  const w = val(cfg.climate.evening_weight), step = val(cfg.climate.round_to) || 1;
+  const months = city.min_f.map((lo, i) => {
+    const hi = city.max_f[i], ev = eveningF(lo, hi, w), m = monthClass(ev, cfg);
+    return { month: i, low_f: lo, high_f: hi, evening_f: ev, ...m, days: MONTH_DAYS[i], nights: MONTH_DAYS[i] * m.share / 100 };
+  });
+  const total = months.reduce((n, m) => n + m.nights, 0);
+  return { months, total, nights: Math.round(total / step) * step };
+}
+
+return { FIELDS, MONTH_DAYS, seasonNights, autoHeaters, defaults, normalise, addedRevenue, runningCost, kwhPerYear, paybackMonths, evaluate, roi, CLASSES, eveningF, toC, monthClass, climateNights };
 })();
 /* @inline:end logic.js */
 
 /* @inline:begin climate.json */
+const climate = {"_readme":"Monthly climate normals for the A21 payback calculator: the average daily low (min) and high (max) for each month, in °F (°C on the page is derived: (°F − 32) × 5 ÷ 9). US values are read straight from NOAA NCEI 1991–2020 normals; the rest from the national weather service each Wikipedia climate table cites (source_unit °C: converted to °F at one decimal). The rule that turns these into extra nights with heat lives in config.json (climate). Never type a value from memory: add a city only with its source, station, period and url.","countries":[{"id":"US","name":"United States"},{"id":"CA","name":"Canada"},{"id":"AU","name":"Australia"},{"id":"NZ","name":"New Zealand"},{"id":"UK","name":"United Kingdom"},{"id":"NL","name":"Netherlands"},{"id":"BE","name":"Belgium"},{"id":"DE","name":"Germany"},{"id":"FR","name":"France"},{"id":"CH","name":"Switzerland"},{"id":"AT","name":"Austria"},{"id":"IT","name":"Italy"},{"id":"ES","name":"Spain"},{"id":"AE","name":"United Arab Emirates"},{"id":"JP","name":"Japan"},{"id":"MX","name":"Mexico"},{"id":"CL","name":"Chile"},{"id":"IN","name":"India"}],"cities":[{"id":"los-angeles","name":"Los Angeles","country":"US","station":"LOS ANGELES DWTN USC CAMPUS (USW00093134)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00093134&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[48.9,50,52.4,54.8,58.1,61.4,64.7,65.4,64.2,59.9,53.1,48.2],"max_f":[68,68,69.9,72.4,73.7,77.2,82,84,83,78.6,72.9,67.4]},{"id":"san-diego","name":"San Diego","country":"US","station":"SAN DIEGO LINDBERGH FLD (USW00023188)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00023188&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[50.3,51.8,54.5,57.1,60,62.6,66.1,67.5,66.2,61.5,54.8,49.8],"max_f":[66.4,66.2,67,68.8,69.5,71.7,75.3,77.3,77.2,74.6,70.7,66]},{"id":"san-francisco","name":"San Francisco","country":"US","station":"SAN FRANCISCO DWTN (USW00023272)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00023272&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[46.6,47.9,48.9,49.7,51.4,53,54.4,55.5,55.6,54.4,50.7,47],"max_f":[57.8,60.4,62.1,63,64.1,66.5,66.3,67.9,70.2,69.8,63.7,57.9]},{"id":"phoenix","name":"Phoenix","country":"US","station":"PHOENIX SKY HARBOR INTL AP (USW00023183)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00023183&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[46,49,54.5,60.8,69.5,78.6,84.5,83.6,78.1,65.6,53.7,45.3],"max_f":[67.6,70.8,78.1,85.5,94.5,104.2,106.5,105.1,100.4,89.2,76.5,66.2]},{"id":"scottsdale","name":"Scottsdale","country":"US","station":"SCOTTSDALE MUNI AP (USW00003192)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00003192&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[43.4,46,51.7,58.3,66.7,76.2,82.6,81.8,75.3,62.7,50.6,42.5],"max_f":[66.5,68.7,75.7,82.8,91.8,102,104.1,102.9,98.2,87.3,74.8,64.6]},{"id":"las-vegas","name":"Las Vegas","country":"US","station":"LAS VEGAS MCCARRAN AP (USW00023169)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00023169&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[40.5,44.1,50.5,56.9,66.1,75.8,82,80.6,72.4,59.6,47.3,39.6],"max_f":[58.5,62.9,71.1,78.5,88.5,99.4,104.5,102.8,94.9,81.2,67.1,56.9]},{"id":"dallas","name":"Dallas","country":"US","station":"DALLAS LOVE FLD (USW00013960)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00013960&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[37.9,41.9,49.4,56.8,66,73.8,77.7,77.4,70.1,58.7,47.8,39.8],"max_f":[57.7,62,69.9,77.4,84.9,92.7,96.9,97.1,90,79.5,67.8,59.2]},{"id":"houston","name":"Houston","country":"US","station":"HOUSTON HOBBY AP (USW00012918)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00012918&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[46.1,50.1,55.9,61.8,69.3,74.9,76.6,76.7,72.9,63.9,54,48],"max_f":[63.8,67.6,73.4,79.3,85.9,91,92.9,93.5,89.3,82.1,72.6,65.7]},{"id":"austin","name":"Austin","country":"US","station":"AUSTIN-CAMP MABRY (USW00013958)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00013958&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[41.8,45.8,52.2,58.9,66.8,72.9,75,75.1,70.1,60.8,50.5,43.4],"max_f":[62.5,66.5,73.3,80.3,86.9,93.2,96.6,97.8,91.4,82.5,71.5,63.9]},{"id":"miami","name":"Miami","country":"US","station":"MIAMI INTL AP (USW00012839)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00012839&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[61,63.2,65.6,69.8,73.4,76.3,77.5,77.7,76.9,74.2,68.3,64.3],"max_f":[76.2,78.2,80.6,83.6,86.7,89.3,90.6,90.7,89,85.9,81.3,78.2]},{"id":"atlanta","name":"Atlanta","country":"US","station":"ATLANTA HARTSFIELD INTL AP (USW00013874)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00013874&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[35.6,38.9,45.3,52.5,61.3,68.6,71.8,71.3,65.9,54.9,44.2,38.4],"max_f":[54,58.2,65.9,73.8,81.1,87.1,90.1,89,83.9,74.4,64.1,56.2]},{"id":"nashville","name":"Nashville","country":"US","station":"NASHVILLE INTL AP (USW00013897)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00013897&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[30.1,33,40.2,48.9,58.3,66.4,70.5,69,61.8,49.9,39.2,33.3],"max_f":[49.1,53.8,62.7,72.6,80.4,87.7,90.9,90.4,84.4,73.5,61.4,52.2]},{"id":"charlotte","name":"Charlotte","country":"US","station":"CHARLOTTE DOUGLAS AP (USW00013881)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00013881&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[31.8,34.9,41.2,49.1,58,66.2,69.9,68.7,62.6,50.4,39.8,34.5],"max_f":[52.3,56.6,64.2,73.2,80.1,86.9,90.3,88.6,82.8,73.3,62.9,54.9]},{"id":"washington-dc","name":"Washington DC","country":"US","station":"WASHINGTON REAGAN AP (USW00013743)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00013743&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[30.1,31.8,38.6,48.4,58,67.5,72.4,71,64.1,52.2,41.6,34.5],"max_f":[44.8,48.3,56.5,68,76.5,85.1,89.6,87.8,80.7,69.4,58.2,48.8]},{"id":"new-york","name":"New York","country":"US","station":"NEW YORK CNTRL PK TWR (USW00094728)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00094728&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[27.9,29.5,35.8,45.5,55,64.4,70.1,68.9,62.3,51.4,42,33.8],"max_f":[39.5,42.2,49.9,61.8,71.4,79.7,84.9,83.3,76.2,64.5,54,44.3]},{"id":"boston","name":"Boston","country":"US","station":"BOSTON LOGAN INTL AP (USW00014739)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00014739&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[23.1,24.6,31.1,40.8,50.3,59.7,66,65.1,58.2,47.5,37.9,29.2],"max_f":[36.8,39,45.5,56.4,66.5,76.2,82.1,80.4,73.1,62.1,51.6,42.2]},{"id":"chicago","name":"Chicago","country":"US","station":"CHICAGO MIDWAY AP 3SW (USC00111577)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00111577&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[19.5,22.9,32,41.7,52.4,62.7,68.1,66.9,59.2,46.8,35.2,25.3],"max_f":[32.8,36.8,47.9,60,71.5,81.2,85.2,83.1,76.5,63.7,49.6,37.7]},{"id":"denver","name":"Denver","country":"US","station":"DENVER INTL AP (USW00003017)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00003017&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[18.7,19.7,27.5,33.9,43.6,53,60.2,58.3,50,37,26,18.4],"max_f":[44.6,45.7,55.7,61.7,71.2,83.4,89.9,87.5,79.6,65.3,52.9,44]},{"id":"seattle","name":"Seattle","country":"US","station":"SEATTLE TACOMA INTL AP (USW00024233)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00024233&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[37.7,37.7,39.9,43.3,48.7,53,56.8,57.2,53.6,47,40.9,37.1],"max_f":[48,50.3,54.2,59.3,66.3,71.1,77.4,77.6,71.6,60.5,52.1,47]},{"id":"portland","name":"Portland, OR","country":"US","station":"PORTLAND INTL AP (USW00024229)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00024229&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[36.2,36.8,39.7,43.7,49.4,54.1,58.5,58.9,54.1,46.7,40.6,36.2],"max_f":[47.5,51.5,56.8,62,69.3,74.3,81.9,82.3,76.7,64.4,53.5,46.9]},{"id":"minneapolis","name":"Minneapolis","country":"US","station":"MINNEAPOLIS/ST PAUL AP (USW00014922)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00014922&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[8.8,12.7,24.9,37.5,49.9,60.4,65.3,62.8,54.2,40.9,27.7,15.2],"max_f":[23.6,28.5,41.7,56.6,69.2,79,83.4,80.7,72.9,58.1,41.9,28.8]},{"id":"salt-lake-city","name":"Salt Lake City","country":"US","station":"SALT LAKE CITY INTL AP (USW00024127)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00024127&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[24.2,28.6,36.3,41.8,50.4,59.1,68.2,66.6,56.3,43.6,32.8,25.3],"max_f":[38.6,44.7,55.3,61.9,72.6,84.1,94,91.7,80.6,65.5,50.7,39]},{"id":"vancouver","name":"Vancouver","country":"CA","station":"Vancouver International Airport","source":"Environment and Climate Change Canada","period":"1991–2020","url":"https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=BC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&stnID=360000000&dispBack=0","via":"Wikipedia climate table (Vancouver), citing Environment and Climate Change Canada; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Vancouver","source_unit":"°C","min_f":[34.5,34.7,37.9,42.3,48.2,53.4,57,57.2,52.2,44.6,38.5,34.2],"max_f":[44.2,46.2,50.2,55.6,62.4,67.3,72.3,72.3,66.4,56.3,48.7,43.9]},{"id":"toronto","name":"Toronto","country":"CA","station":"Toronto (The Annex)","source":"Environment and Climate Change Canada","period":"1991–2020","url":"https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6158350&dispBack=0","via":"Wikipedia climate table (Toronto), citing Environment and Climate Change Canada; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Toronto","source_unit":"°C","min_f":[19.9,21.2,28.8,39,50,59.5,64.6,63.9,56.8,45.9,36.1,27.1],"max_f":[31.5,33.1,41.2,53.1,65.8,75.6,80.6,79,71.6,58.3,46.6,36.7]},{"id":"calgary","name":"Calgary","country":"CA","station":"Calgary International Airport","source":"Environment and Climate Change Canada","period":"1991–2020","url":"https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=AB&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&stnID=273000000&dispBack=0","via":"Wikipedia climate table (Calgary), citing Environment and Climate Change Canada; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Calgary","source_unit":"°C","min_f":[7.7,10.8,17.4,28.6,38.1,45.9,50.4,48.6,40.5,29.7,18.5,10.2],"max_f":[29.3,32.2,38.8,51.4,61.5,67.5,74.3,73.6,64.9,52,39.4,31.3]},{"id":"montreal","name":"Montreal","country":"CA","station":"Montréal–Trudeau International Airport","source":"Environment and Climate Change Canada","period":"1991–2020","url":"https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=QC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&stnID=123000000&dispBack=0","via":"Wikipedia climate table (Montreal), citing Environment and Climate Change Canada; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Montreal","source_unit":"°C","min_f":[7.7,9.7,20.3,34,46.9,56.8,62.1,60.1,51.6,40.1,28.9,16.3],"max_f":[23,25.9,36.3,52.3,66.9,75.6,80.1,78.3,70,55.8,43,29.8]},{"id":"sydney","name":"Sydney","country":"AU","station":"Sydney (Observatory Hill)","source":"Bureau of Meteorology","period":"1991–2020","url":"http://www.bom.gov.au/jsp/ncc/cdio/cvg/av?p_stn_num=066062&p_prim_element_index=0&p_comp_element_index=0&redraw=null&p_display_type=full_statistics_table&normals_years=1991-2020&tablesizebutt=normal","via":"Wikipedia climate table (Sydney), citing Bureau of Meteorology; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Sydney","source_unit":"°C","min_f":[68,67.8,65.1,59.5,54.1,50,48,49.5,54.1,58.3,61.9,65.1],"max_f":[80.6,80.2,78.3,74.5,69.6,64.9,64.2,66.7,70.9,73.8,75.6,78.3]},{"id":"melbourne","name":"Melbourne","country":"AU","station":"Melbourne Airport","source":"Bureau of Meteorology","period":"1991–2020","url":"http://www.bom.gov.au/climate/averages/tables/cw_086282_All.shtml","via":"Wikipedia climate table (Melbourne), citing Bureau of Meteorology; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Melbourne","source_unit":"°C","min_f":[57.6,57.9,55,50.2,46.9,43.5,42.4,42.8,45,47.7,51.1,54.1],"max_f":[80.6,80.1,75.9,69.1,62.1,57.2,56.1,58.5,62.8,68,72.7,76.6]},{"id":"brisbane","name":"Brisbane","country":"AU","station":"Brisbane","source":"Bureau of Meteorology","period":"1999–2024","url":"http://www.bom.gov.au/climate/averages/tables/cw_040913_All.shtml","via":"Wikipedia climate table (Brisbane), citing Bureau of Meteorology; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Brisbane","source_unit":"°C","min_f":[71.1,70.7,68.5,63.3,57,53.2,50.9,52,57,61.7,65.8,69.1],"max_f":[86.7,86.4,84.6,81,76.1,71.8,71.6,74.3,78.3,80.8,82.9,85.3]},{"id":"perth","name":"Perth","country":"AU","station":"Perth Metro","source":"Bureau of Meteorology","period":"1993–2023","url":"http://www.bom.gov.au/climate/averages/tables/cw_009225_All.shtml","via":"Wikipedia climate table (Perth), citing Bureau of Meteorology; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Perth","source_unit":"°C","min_f":[64.6,65.1,62.4,56.8,50.9,47.7,46.6,47.3,49.5,53.1,57.9,61.9],"max_f":[88.5,89.1,85.5,78.8,72.3,67.1,65.3,66.6,69.1,74.3,80.2,85.3]},{"id":"adelaide","name":"Adelaide","country":"AU","station":"Adelaide Airport","source":"Bureau of Meteorology","period":"1991–2020","url":"https://www.bom.gov.au/climate/averages/tables/cw_023034_All.shtml","via":"Wikipedia climate table (Adelaide), citing Bureau of Meteorology; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Adelaide","source_unit":"°C","min_f":[62.2,62.2,58.6,53.8,49.8,46.4,45.3,45.9,48.9,52,56.5,59.4],"max_f":[83.5,83.1,78.1,72.5,65.7,60.8,59.4,61,65.7,71.1,76.1,79.5]},{"id":"canberra","name":"Canberra","country":"AU","station":"Canberra Airport","source":"Bureau of Meteorology","period":"1991–2010","url":"http://www.bom.gov.au/jsp/ncc/cdio/cvg/av?p_stn_num=070014&p_prim_element_index=0&p_comp_element_index=0&redraw=null&p_display_type=full_statistics_table&normals_years=1991-2020&tablesizebutt=normal","via":"Wikipedia climate table (Canberra), citing Bureau of Meteorology; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Canberra","source_unit":"°C","min_f":[57.2,56.8,51.6,43.9,38.1,34.9,32.5,34.2,39.2,44.1,49.3,53.8],"max_f":[83.8,82,76.8,69.3,61.9,55.2,53.8,56.8,62.2,68.2,74.1,79.7]},{"id":"auckland","name":"Auckland","country":"NZ","station":"Auckland Airport","source":"NIWA","period":"1991–2020","url":"https://niwa.co.nz/climate-and-weather/climate-data-and-activities","via":"Wikipedia climate table (Auckland), citing NIWA; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Auckland","source_unit":"°C","min_f":[61,61.9,58.8,55,51.4,47.7,45.9,46.9,49.5,52.3,55,59],"max_f":[75,75.9,73.2,68.7,63.9,59.9,58.3,59.4,61.7,64.2,67.3,71.6]},{"id":"wellington","name":"Wellington","country":"NZ","station":"Wellington (Kelburn)","source":"NIWA","period":"1991–2020","url":"https://niwa.co.nz/climate-and-weather/climate-data-and-activities","via":"Wikipedia climate table (Wellington), citing NIWA; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Wellington","source_unit":"°C","min_f":[56.7,57,54.9,51.8,48.9,45.1,44.1,44.6,46.6,48.6,50.5,54.3],"max_f":[68.5,69.1,66.4,62.1,58.3,54.3,53.1,54.3,56.5,59.2,61.9,65.7]},{"id":"christchurch","name":"Christchurch","country":"NZ","station":"Christchurch Airport","source":"NIWA","period":"1991–2020","url":"https://niwa.co.nz/climate-and-weather/climate-data-and-activities","via":"Wikipedia climate table (Christchurch), citing NIWA; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Christchurch","source_unit":"°C","min_f":[53.2,52.7,49.1,43.9,39,34.2,33.3,35.6,39,42.4,45.7,50.7],"max_f":[72.5,72,68.5,63,58.5,53.1,52.2,54.5,58.6,62.4,65.8,70]},{"id":"london","name":"London","country":"UK","station":"London Heathrow","source":"Met Office","period":"1991–2020","url":"https://www.metoffice.gov.uk/research/climate/maps-and-data/uk-climate-averages/gcpsvg3nc","via":"Wikipedia climate table (London), citing Met Office; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/London","source_unit":"°C","min_f":[36.9,36.9,39.4,42.8,48.4,53.6,57.6,57.4,52.9,47.8,41.5,37.6],"max_f":[47.1,48.2,53.1,59,65.1,70.9,75,74.1,68.4,60.4,52.7,47.8]},{"id":"manchester","name":"Manchester","country":"UK","station":"Manchester Airport","source":"Met Office station data via Roost Weather","period":"1991–2020","url":"https://www.roostweather.com/ukclimate/map.php?climate=9120&code=Ring69","via":"Wikipedia climate table (Manchester), citing Met Office station data via Roost Weather; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Manchester","source_unit":"°C","min_f":[35.1,35.6,38.5,41,46,50.7,54.5,54.7,50.5,44.8,39.9,35.1],"max_f":[45.1,46.8,50.7,54.9,61.3,65.3,69.1,69.4,64,56.7,50.4,45.3]},{"id":"edinburgh","name":"Edinburgh","country":"UK","station":"Edinburgh (Royal Botanic Garden)","source":"Met Office","period":"1991–2020","url":"https://www.metoffice.gov.uk/research/climate/maps-and-data/uk-climate-averages/gcvwqum6h","via":"Wikipedia climate table (Edinburgh), citing Met Office; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Edinburgh","source_unit":"°C","min_f":[35.1,35.1,37.2,40.5,44.8,49.8,52.9,52.7,49.5,44.1,38.8,34.9],"max_f":[45.1,46.4,49.5,54,58.8,63.3,66.7,66.4,62.4,56.1,49.8,45.1]},{"id":"amsterdam","name":"Amsterdam","country":"NL","station":"Amsterdam Schiphol","source":"KNMI","period":"1991–2020","url":"https://www.knmi.nl/klimaat-viewer/grafieken-tabellen/klimaattabellen-per-station/schiphol/klimaattabel_schiphol_1991-2020","via":"Wikipedia climate table (Amsterdam), citing KNMI; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Amsterdam","source_unit":"°C","min_f":[34.2,33.8,37,41.4,47.5,52.3,56.3,56.1,51.8,45.9,40.1,34.7],"max_f":[43.2,44.4,50.2,57.7,64,68.5,72.5,72.3,66.6,58.5,50,44.4]},{"id":"brussels","name":"Brussels","country":"BE","station":"Uccle","source":"Royal Meteorological Institute of Belgium","period":"1991–2020","url":"https://www.meteo.be/fr/climat/climatologie-generale/normales-climatiques-a-uccle/temperature/temperature-moyenne","via":"Wikipedia climate table (Brussels), citing Royal Meteorological Institute of Belgium; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Brussels","source_unit":"°C","min_f":[34.5,34.7,38.3,42.8,48.6,53.6,57.4,57,52.3,46.6,40.3,35.8],"max_f":[43,44.8,51.6,59,65.1,70.2,73.8,73.4,67.1,58.8,49.8,43.9]},{"id":"berlin","name":"Berlin","country":"DE","station":"Berlin (Brandenburg)","source":"Deutscher Wetterdienst","period":"1991–2020","url":"https://www.dwd.de/DE/klimaumwelt/cdc/cdc_node.html","via":"Wikipedia climate table (Berlin), citing Deutscher Wetterdienst; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Berlin","source_unit":"°C","min_f":[28,28.8,32.7,39.2,46.8,53.1,57.2,56.3,49.6,42.1,35.4,30.4],"max_f":[37.8,40.8,48.2,59.2,67.3,73.2,77,76.6,67.6,57,45.9,39.4]},{"id":"munich","name":"Munich","country":"DE","station":"München-Stadt","source":"DWD, as WMO normals (NOAA NCEI archive)","period":"1991–2020","url":"https://www.nodc.noaa.gov/archive/arc0216/0253808/1.1/data/0-data/Region-6-WMO-Normals-9120/Germany/CSV/Muenchen-Stadt_10865.csv","via":"Wikipedia climate table (Munich), citing DWD, as WMO normals (NOAA NCEI archive); read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Munich","source_unit":"°C","min_f":[28.8,29.5,35.1,41.5,48.7,55.2,58.5,58.1,50.7,43.7,35.8,30.6],"max_f":[39.2,42.1,50.2,59.4,66.9,73.2,76.8,76.5,67.3,58.1,46.8,40.6]},{"id":"hamburg","name":"Hamburg","country":"DE","station":"Hamburg-Fuhlsbüttel","source":"DWD, as WMO normals (NOAA NCEI archive)","period":"1991–2020","url":"https://www.nodc.noaa.gov/archive/arc0216/0253808/1.1/data/0-data/Region-6-WMO-Normals-9120/Germany/CSV/Hamburg-Fuhlsbuettel_10147.csv","via":"Wikipedia climate table (Hamburg), citing DWD, as WMO normals (NOAA NCEI archive); read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Hamburg","source_unit":"°C","min_f":[31.1,31.1,34,39.2,45.7,51.4,55.9,55.6,50.2,43.3,37.2,32.7],"max_f":[39.6,41.4,47.7,57,64.4,69.6,73.8,73.4,65.8,56.5,46.8,41]},{"id":"milan","name":"Milan","country":"IT","station":"Milano Linate","source":"WMO normals (NOAA NCEI archive)","period":"1991–2020","url":"https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Italy/CSV/Milano_Linate_16080.csv","via":"Wikipedia climate table (Milan), citing WMO normals (NOAA NCEI archive); read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Milan","source_unit":"°C","min_f":[31.3,33.1,39.9,47.1,55,63,66.7,65.8,58.8,50.4,41.5,33.1],"max_f":[45.1,50,59.9,66.7,75,82.6,87.3,85.8,77.9,66.2,54.3,45.3]},{"id":"rome","name":"Rome","country":"IT","station":"Rome Urbe","source":"ISPRA SCIA","period":"1991–2020","url":"https://scia.isprambiente.it/","via":"Wikipedia climate table (Rome), citing ISPRA SCIA; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Rome","source_unit":"°C","min_f":[37.8,38.1,42.1,46.9,54.5,62.1,66.7,67.1,60.6,53.8,45.9,39.6],"max_f":[54.7,56.8,62.2,68,76.6,85.1,90.7,90.9,82.2,73,62.8,55.8]},{"id":"madrid","name":"Madrid","country":"ES","station":"Madrid (Retiro)","source":"AEMET","period":"1991–2020","url":"https://opendata.aemet.es/centrodedescargas/productosAEMET?","via":"Wikipedia climate table (Madrid), citing AEMET; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Madrid","source_unit":"°C","min_f":[37.4,38.7,43.3,46.8,53.4,61.7,67.1,66.7,59.9,52,43.5,38.7],"max_f":[50,54,61.2,66,73.8,84,91,89.6,79.7,67.5,56.3,50.5]},{"id":"paris","name":"Paris","country":"FR","station":"Paris–Montsouris","source":"Météo-France","period":"1991–2020","url":"https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_75114001.pdf","via":"Wikipedia climate table (Paris), citing Météo-France; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Paris","source_unit":"°C","min_f":[37.8,37.9,42.1,46.2,52,57.6,61.2,60.8,55.4,49.8,43.2,38.8],"max_f":[45.7,47.8,55,61.9,68.4,74.1,78.3,78.1,70.7,61.7,52,46.4]},{"id":"zurich","name":"Zurich","country":"CH","station":"Zürich Fluntern","source":"MeteoSwiss, as WMO normals (NOAA NCEI archive)","period":"1991–2020","url":"https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/5.5/data/0-data/Region-6-WMO-Normals-9120/Switzerland/CSV/ZuerichFluntern_06660.csv","via":"Wikipedia climate table (Zurich), citing MeteoSwiss, as WMO normals (NOAA NCEI archive); read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Zurich","source_unit":"°C","min_f":[29.5,29.8,35.4,41.2,48.2,54.7,57.9,57.7,51.3,44.8,36.5,31.1],"max_f":[38.3,41.4,50.4,58.6,65.8,72.3,75.7,75,66.4,56.8,45.7,39.2]},{"id":"vienna","name":"Vienna","country":"AT","station":"Wien Innere Stadt","source":"GeoSphere Austria (ZAMG)","period":"1991–2020","url":"https://en.wikipedia.org/wiki/Vienna","via":"Wikipedia climate table (Vienna), citing GeoSphere Austria (ZAMG); read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Vienna","source_unit":"°C","min_f":[31.8,34,39.2,47.5,54.1,61.5,63.9,63.5,56.8,48,41,33.3],"max_f":[39.6,44.6,51.8,63.3,70,78.3,80.4,79.9,70.9,59,49.1,40.5],"note":"The cited table online is an older period; the 1991–2020 values are as the Wikipedia table gives them. [[VERIFY: 1991–2020 table on the publisher site — Digital marketing]]"},{"id":"dubai","name":"Dubai","country":"AE","station":"Dubai International Airport","source":"Dubai Meteorological Office","period":"1977–2015","url":"https://services.dubaiairports.ae/dubaimet/MET/Climate.aspx","via":"Wikipedia climate table (Climate of Dubai), citing Dubai Meteorological Office; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Climate_of_Dubai","source_unit":"°C","min_f":[57.7,59.9,64.9,71.1,77.2,80.4,86,86.7,81.9,75.4,68.2,61.3],"max_f":[75.2,77,86,93.2,99.5,103.8,107.1,107.8,103.1,97.7,87.8,78.8]},{"id":"tokyo","name":"Tokyo","country":"JP","station":"Tokyo (Kitanomaru Park)","source":"Japan Meteorological Agency","period":"1991–2020","url":"http://www.data.jma.go.jp/obd/stats/etrn/view/nml_sfc_ym.php?prec_no=44&prec_ch=%93%8C%8B%9E%93s&block_no=47662&block_ch=%93%8C%8B%9E&year=&month=&day=&elm=normal&view=","via":"Wikipedia climate table (Tokyo), citing Japan Meteorological Agency; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Tokyo","source_unit":"°C","min_f":[34.2,35.8,41,49.6,58.3,65.3,72.3,74.3,68.5,58.6,47.8,38.8],"max_f":[49.6,51.6,57.6,66.9,74.5,79,85.8,88.3,81.5,71.6,62.1,53.6]},{"id":"mexico-city","name":"Mexico City","country":"MX","station":"Tacubaya","source":"Servicio Meteorológico Nacional","period":"1991–2020","url":"https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/df/nor9120_09048.TXT","via":"Wikipedia climate table (Mexico City), citing Servicio Meteorológico Nacional; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Mexico_City","source_unit":"°C","min_f":[47.3,49.1,52,55.6,56.7,56.8,55.4,55.8,55.6,53.2,49.8,47.3],"max_f":[72.3,75.7,79,81.5,81,78.4,76.5,76.3,74.7,74.3,73,72.3]},{"id":"santiago","name":"Santiago","country":"CL","station":"Quinta Normal","source":"Dirección Meteorológica de Chile","period":"1991–2020","url":"https://climatologia.meteochile.gob.cl/application/historico/datosNormales/330020","via":"Wikipedia climate table (Santiago), citing Dirección Meteorológica de Chile; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Santiago","source_unit":"°C","min_f":[56.5,55.4,52.7,47.8,43.9,40.5,38.8,40.8,44.2,47.3,50.7,54],"max_f":[86.7,85.5,82.2,73.9,66.6,60.8,60.3,63.7,68.2,73.6,79.9,84.2]},{"id":"delhi","name":"Delhi","country":"IN","station":"New Delhi (Safdarjung)","source":"India Meteorological Department","period":"1991–2020","url":"https://en.wikipedia.org/wiki/Delhi","via":"Wikipedia climate table (Delhi), citing India Meteorological Department; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Delhi","source_unit":"°C","min_f":[45.5,51.1,60.1,70.3,78.4,81.9,81.5,80.1,77,67.1,55.4,47.1],"max_f":[68.2,75.6,85.8,97.7,103.8,102.2,96.1,93.6,93.4,91.4,83.1,73],"note":"The cited table online is an older period; the 1991–2020 values are as the Wikipedia table gives them. [[VERIFY: 1991–2020 table on the publisher site — Digital marketing]]"}]};
 /* @inline:end climate.json */
 
 /* @inline:begin ../../data/regions.json */
@@ -1039,14 +1075,28 @@ const TPL = {
 };
 function tr(k, vars = {}) { const s = (TPL[RC.lang] && TPL[RC.lang][k]) || TPL.en[k] || k; return s.replace(/\{(\w+)\}/g, (m, x) => vars[x] ?? m); }
 const months = (m) => (m == null ? tr('never') : tr('months', { n: num(m, 1) }));
-const SEASON = [[1, 30], [2, 60], [3, 90], [4, 120]];   // months of heated evenings → nights, a month taken as 30 nights
+// Where is the patio: a city's climate normals (climate.json) estimate the extra nights; a typed number overrides it.
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const MONTH = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const CLS = { comfortable: 'Comfortable without heat', heat: 'Heat extends the season', partial: 'Cold: heat helps on milder nights', cold: 'Too cold for outdoor dining' };
+const deg = (f) => (RC.metric ? `${num(Logic.toC(f), 0)} °C` : `${num(f, 0)} °F`);
+const degN = (f) => num(RC.metric ? Logic.toC(f) : f, 0);
+const U = () => (RC.metric ? '°C' : '°F');
+const place = { city: null, est: null, typed: false, table: false };
+const and = (xs) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
 const SCEN = ['Quiet', 'Typical', 'Busy'];   // labels for CONFIG.sensitivity.capture_pcts (25, 50, 75)
 const form = $('#inputs');
 let unlocked = false;
 
 function init() {
-  $('#season').innerHTML = SEASON.map(([m, n]) => `<label class="chip"><input type="radio" name="season" value="${n}">${m} ${m === 1 ? 'month' : 'months'}</label>`).join('');
   const d = Logic.defaults(CONFIG);
+  $('#country').innerHTML = `<option value="">Not sure – use ${num(d.extra_nights)} nights</option>`
+    + climate.countries.map((c) => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('');
+  $('#city').disabled = true;
+  $('#country').addEventListener('change', onCountry);
+  $('#city').addEventListener('change', () => setCity($('#city').value));
+  $('#wx').addEventListener('click', onWx);
+  ['mouseover', 'focusin'].forEach((ev) => $('#wx').addEventListener(ev, (e) => { const m = e.target.closest('.mo'); if (m) tip(+m.dataset.m); }));
   for (const k of ['heated_seats', 'extra_nights', 'margin_pct', 'capture_pct', 'turns_per_night', 'hours_per_night', 'kw_per_heater']) form.elements[k].value = d[k];
   form.elements.average_check.value = Math.round(d.average_check * FX);
   form.elements.installed_per_heater.value = Math.round(v(CONFIG.investment.installed_per_heater) * FX / 50) * 50;
@@ -1062,7 +1112,7 @@ function init() {
   form.addEventListener('change', onInput);
   Lead.mountLeadGate({
     el: $('#lead'), assetId: CONFIG.tool.asset_id, matrixCell: CONFIG.tool.matrix_cell,
-    getInputs: () => readInputs(), defaultSizeUnit: 'seats',
+    getInputs: () => ({ ...readInputs(), city: place.city ? place.city.id : '' }), defaultSizeUnit: 'seats',
     onUnlock: () => { unlocked = true; $('#gate').classList.add('hidden'); update(); $('#report').focus(); },
   });
   if ('IntersectionObserver' in window) new IntersectionObserver(([e]) => $('#peek').classList.toggle('on', !e.isIntersecting && e.boundingClientRect.top > 0)).observe($('#stage'));
@@ -1076,13 +1126,98 @@ function syncAll() {
     const n = Number(form.elements[r.dataset.for].value);
     if (Number.isFinite(n)) r.value = Math.min(Number(r.max), Math.max(Number(r.min), n));
   });
-  const nights = Number(form.elements.extra_nights.value);
-  form.querySelectorAll('input[name=season]').forEach((r) => (r.checked = Number(r.value) === nights));
+}
+
+function onCountry() {
+  const id = $('#country').value, list = climate.cities.filter((c) => c.country === id);
+  $('#city').innerHTML = list.map((c) => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('');
+  $('#city').disabled = !list.length;
+  setCity(list.length ? list[0].id : '');
+}
+
+// A city fills the nights from its weather; no city falls back to the worked example's nights.
+function setCity(id) {
+  place.city = climate.cities.find((c) => c.id === id) || null;
+  place.est = place.city ? Logic.climateNights(place.city, CONFIG) : null;
+  place.typed = false;
+  form.elements.extra_nights.value = place.est ? Math.max(1, place.est.nights) : Logic.defaults(CONFIG).extra_nights;
+  renderWx();
+  update();
+}
+
+function onWx(e) {
+  const m = e.target.closest('.mo');
+  if (m) { tip(+m.dataset.m); return; }
+  if (e.target.closest('[data-act=table]')) { place.table = !place.table; renderWx(); }
+}
+
+function tip(i) {
+  const m = place.est && place.est.months[i]; if (!m) return;
+  $('#wx-tip').textContent = `${MONTH[i]}: evenings about ${deg(m.evening_f)} · ${CLS[m.cls]}${m.hot ? ' (warm: heat adds none)' : ''} · ${num(m.nights, 0)} of ${m.days} nights`;
+  $('#wx').querySelectorAll('.mo').forEach((el) => el.classList.toggle('on', +el.dataset.m === i));
+}
+
+// The months heat matters most: those where it extends the season, else the cold months it helps.
+// Runs of three or more months read as a range ("April to October", "November to March").
+function peakMonths(est) {
+  const by = (c) => est.months.filter((m) => m.cls === c).map((m) => m.month);
+  const ms = by('heat').length ? by('heat') : by('partial');
+  if (!ms.length) return [];
+  if (ms.length === 12) return ['ALL'];
+  const on = new Set(ms), runs = [];
+  let start = ms.find((m) => !on.has((m + 11) % 12));
+  for (let k = 0, m = start; k < 12; k++, m = (m + 1) % 12) {
+    if (on.has(m) && !on.has((m + 11) % 12)) runs.push([m, m]);
+    else if (on.has(m)) runs[runs.length - 1][1] = m;
+  }
+  return runs.flatMap(([a, z]) => { const n = (z - a + 12) % 12 + 1; return n >= 3 ? [`${MONTH[a]} to ${MONTH[z]}`] : n === 2 ? [MONTH[a], MONTH[z]] : [MONTH[a]]; });
+}
+
+const peakPhrase = (est, lead = ' – ') => { const p = peakMonths(est); return !p.length ? '' : p[0] === 'ALL' ? `${lead}all year` : `${lead}mostly ${and(p)}`; };
+
+function sourceLine(c) {
+  return `${c.source}, ${c.period}`;
+}
+
+function wxTable(c, est) {
+  return `<div class="table-wrap"><table>
+    <thead><tr><th>Month</th><th class="num">Low</th><th class="num">High</th><th class="num">Eve</th><th><span class="lbl">With heat</span></th><th class="num">Nights</th></tr></thead>
+    <tbody>${est.months.map((m) => `<tr><td>${MON[m.month]}</td><td class="num">${degN(m.low_f)}</td><td class="num">${degN(m.high_f)}</td><td class="num">${degN(m.evening_f)}</td>
+      <td class="cls"><span class="c-${m.cls}" title="${esc(CLS[m.cls])}"><i></i></span><span class="lbl">${esc(CLS[m.cls])}${m.hot ? ', warm' : ''}</span></td><td class="num">${num(m.nights, 1)}</td></tr>`).join('')}
+      <tr><td colspan="5">Total, rounded to ${num(v(CONFIG.climate.round_to))}. Temperatures in ${U()}: the average daily low and high, and the evening estimate.</td><td class="num total">${num(est.nights)}</td></tr></tbody>
+  </table></div>`;
+}
+
+function ruleText() {
+  const c = CONFIG.climate;
+  return `Evening ≈ low + ${num(v(c.evening_weight), 2)} × (high − low). ${CLS.comfortable}: ${deg(v(c.comfortable_f))} and up, ${v(c.share_comfortable_pct)}% of nights (none from ${deg(v(c.hot_f))}).
+    ${CLS.heat}: ${deg(v(c.heat_f))} to ${deg(v(c.comfortable_f))}, every night. ${CLS.partial}: ${deg(v(c.cold_f))} to ${deg(v(c.heat_f))}, ${v(c.share_cold_pct)}% of nights.
+    ${CLS.cold}: below ${deg(v(c.cold_f))}, none.`;
+}
+
+function renderWx() {
+  const c = place.city, est = place.est;
+  if (!c) { $('#wx').innerHTML = ''; return; }
+  const typed = place.typed && Number(form.elements.extra_nights.value) !== est.nights;
+  const key = Object.entries(CLS).map(([k, l]) => `<span><i class="c-${k}"></i>${esc(l)}</span>`).join('');
+  $('#wx').innerHTML = `
+    <div class="strip" role="list" aria-label="${esc(c.name)}: the months heat adds evenings">${est.months.map((m) =>
+      `<button type="button" class="mo c-${m.cls}" data-m="${m.month}" role="listitem" aria-label="${MONTH[m.month]}: evenings about ${deg(m.evening_f)}, ${CLS[m.cls]}"><i></i><b>${MON[m.month][0]}</b></button>`).join('')}</div>
+    <div class="wx-key">${key}</div>
+    <div class="wx-tip" id="wx-tip" aria-live="polite"></div>
+    <p class="wx-line"><b>${esc(c.name)}: heat adds about ${num(est.nights)} evenings a year${peakPhrase(est)}.</b>
+      ${typed ? `You entered ${num(form.elements.extra_nights.value)} nights; we use yours.` : ''}
+      Based on ${esc(sourceLine(c))}; evening ≈ low + ${num(v(CONFIG.climate.evening_weight), 2)} × (high − low).
+      <button type="button" class="linkish" data-act="table" aria-expanded="${place.table}">${place.table ? 'Hide the table' : 'Show the table and source'}</button></p>
+    <div class="wx-table${place.table ? ' open' : ''}">${wxTable(c, est)}
+      <p class="wx-line">${ruleText()} The thresholds and shares are Bromic's working assumptions. Monthly averages hide cold snaps and warm spells: use your own nights if you know them.</p>
+      <p class="wx-line">Source: <a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.source)}</a>, ${esc(c.station)}, ${esc(c.period)}${c.wiki ? ` (read via <a href="${esc(c.wiki)}" target="_blank" rel="noopener">Wikipedia's climate table</a>)` : ''}.</p></div>`;
 }
 
 function onInput(e) {
   const t = e.target;
-  if (t.name === 'season') { form.elements.extra_nights.value = t.value; }
+  if (t.id === 'country' || t.id === 'city') return;   // handled by onCountry / setCity
+  if (t.name === 'extra_nights' && place.city) { place.typed = true; renderWx(); }
   else if (t.type === 'range' && t.dataset.for) form.elements[t.dataset.for].value = t.value;
   syncAll();
   update();
@@ -1151,6 +1286,18 @@ function renderTeaser(r) {
   peek(pb == null ? '—' : tr('mo', { n: num(pb, 1) }), pb == null ? tr('peekNo') : tr('peekPay', { v: usd(r.net) }));
 }
 
+// The extra nights: from the city's weather, the visitor's own figure, or the worked example's.
+function reportNights(i) {
+  const c = place.city, est = place.est, typed = c && place.typed && i.extra_nights !== est.nights;
+  if (!c) return `<h3>Extra nights</h3><p class="note">${num(i.extra_nights)} nights a year${i.extra_nights === Logic.defaults(CONFIG).extra_nights ? ', the worked example (no city chosen)' : ', your figure'}. Choose a city to estimate them from its weather.</p>`;
+  return `<h3>Extra nights from ${esc(c.name)}'s weather</h3>
+    <p class="note">Estimate: about ${num(est.nights)} evenings a year${peakPhrase(est, ', ')}.${typed ? ` You entered ${num(i.extra_nights)} nights, and the payback uses yours.` : ''}</p>
+    <div data-noloc>${wxTable(c, est)}</div>
+    <p class="note" data-noloc>${ruleText()}</p>
+    <p class="note">The thresholds and shares are Bromic's working assumptions, ${esc(v(CONFIG.climate.comfortable_f.verify))}. The 65 °F comfort line is informed by the National Restaurant Association's 2021 State of the Restaurant Industry report: unheated, diners put the lowest temperature they will eat outside at 60.5 °F on average.</p>
+    <p class="note">Source: <a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.source)}</a>, ${esc(c.station)}, ${esc(c.period)} monthly normals${c.wiki ? ` (read via <a href="${esc(c.wiki)}" target="_blank" rel="noopener">Wikipedia's climate table</a>, which cites it)` : ''}${c.note ? `. ${esc(c.note)}` : ''}.</p>`;
+}
+
 // Where each added dollar goes: revenue, less food, drink and labour, less energy, leaves the net gain.
 function waterfall(r) {
   const W = 600, H = 210, L = 4, T = 26, B = 40, bw = 104, gap = (W - L * 2 - bw * 4) / 3;
@@ -1207,12 +1354,18 @@ function renderReport(r) {
     ['Installed cost a heater', CONFIG.investment.installed_per_heater, i.installed_per_heater ?? v(CONFIG.investment.installed_per_heater)],
     ['Electricity', CONFIG.running.price_kwh, i.price_kwh],
     ['Average spend a guest (default)', CONFIG.revenue.average_check, i.average_check], ['Extra nights (default)', CONFIG.revenue.extra_nights, i.extra_nights],
+    ['Evening = low + this × (high − low)', CONFIG.climate.evening_weight, v(CONFIG.climate.evening_weight)],
+    ['Comfortable without heat from (°F evening)', CONFIG.climate.comfortable_f, v(CONFIG.climate.comfortable_f)], ['Heat adds no nights from (°F)', CONFIG.climate.hot_f, v(CONFIG.climate.hot_f)],
+    ['Heat extends the season from (°F)', CONFIG.climate.heat_f, v(CONFIG.climate.heat_f)], ['Heat helps on milder nights from (°F)', CONFIG.climate.cold_f, v(CONFIG.climate.cold_f)],
+    ['Nights counted, comfortable month', CONFIG.climate.share_comfortable_pct, v(CONFIG.climate.share_comfortable_pct)], ['Nights counted, heat extends', CONFIG.climate.share_heat_pct, v(CONFIG.climate.share_heat_pct)],
+    ['Nights counted, cold month', CONFIG.climate.share_cold_pct, v(CONFIG.climate.share_cold_pct)],
   ];
   el.innerHTML = `
     <h2 id="report-h">Your Patio Heating Payback Report</h2>
     <p>${num(i.heated_seats)} heated seats, ${usd(i.average_check)} average spend, ${num(i.extra_nights)} extra nights a year; assumed ${num(i.margin_pct, 1)}% contribution margin,
       ${num(i.capture_pct, 1)}% of heated seats filled and ${num(i.turns_per_night, 2)} turns a night; ${num(i.heaters)} heaters at ${num(i.hours_per_night, 1)} hours a night,
       electricity at ${kwh}/kWh; ${usd(i.installed_cost)} installed${own ? ' (your figure)' : ' (placeholder)'}.</p>
+    ${reportNights(i)}
     <h3>Where each added dollar goes</h3>
     <div class="report-chart">${waterfall(r)}</div>
     <div class="table-wrap"><table>

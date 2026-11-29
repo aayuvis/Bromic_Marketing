@@ -27,6 +27,20 @@ sources:
     url: content/articles/COM-IN-01-patio-heater-roi-restaurant-payback.md
     supports: "Worked example and its assumptions: 40 seats × 1.5 turns × $45 × 60 nights × 50% capture = $81,000"
     verified: true
+  - id: s2
+    publisher: NOAA National Centers for Environmental Information (US); Environment and Climate Change Canada; Bureau of Meteorology; NIWA; Met Office; KNMI; Deutscher Wetterdienst; Météo-France; AEMET and the other national services named per city
+    title: "Monthly climate normals, average daily low and high, 54 cities (1991–2020 where published), in tools/A21-roi/climate.json"
+    year: 2021
+    url: "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    supports: "The monthly lows and highs behind each city's estimate of extra nights with heat; each city's station, period and link are in climate.json"
+    verified: true
+  - id: s3
+    publisher: National Restaurant Association, as reported by Restaurant Dive
+    title: "2021 State of the Restaurant Industry report (Restaurant Dive, 2 Feb 2021)"
+    year: 2021
+    url: "https://www.restaurantdive.com/news/nearly-60-of-casual-operators-have-added-outdoor-dining-since-march-repor/594325"
+    supports: "Diners said, on average, the lowest temperature they will tolerate to eat outside is 60.5 °F"
+    verified: false
 ---
 
 ## More Nights Of Full Tables
@@ -36,8 +50,8 @@ an operator one answer: how many months the heaters take to pay back.
 
 ## What You Tell Us
 
-Four things: patio seats · average spend a guest · extra nights a year with heat (tap one to four months, or type the nights) ·
-project cost, optional. Leave the cost blank and we size the heaters from your seats (templates/calculation-model.md) at a
+Four things: patio seats · average spend a guest · where the patio is (a country and a city, or type the extra nights a year with
+heat) · project cost, optional. Leave the cost blank and we size the heaters from your seats (templates/calculation-model.md) at a
 placeholder installed cost a heater, which is not a Bromic price.
 
 Everything else is a stated default, listed on the page in one Assumptions line: 30% contribution margin, half the heated seats
@@ -45,12 +59,23 @@ filled, 1.5 turns a night, heaters sized from the seats, 5 heated hours a night 
 worked example's inputs[^s1].
 "Adjust assumptions" opens them for anyone who wants to change them.
 
+## Nights From Your Weather
+
+Choose a city and we estimate the extra nights from its monthly climate normals[^s2]: the evening is taken as the low plus 0.35 of
+the gap to the high, and each month is shaded on a twelve-month strip. An evening of 65°F or warmer is comfortable without heat
+(15% of nights still count, none once evenings reach 75°F); diners put the lowest temperature they will eat outside unheated at
+60.5°F on average[^s3]. From 45 to 65°F heat extends the season and every night counts; from 35 to 45°F heat helps on the milder
+nights, 40% of them; below 35°F, none. The sum is rounded to five: Chicago comes to about 135 evenings (April, May and October
+most of all), San Diego about 235, Miami about 25. The thresholds and shares are our working assumptions, flagged
+[[VERIFY: comfort thresholds — Product team / Hospitality sales]]. Not sure where? The page keeps the worked example's 60 nights,
+and a number you type always wins.
+
 ## What You Discover
 
 "Pays back in about 18.3 months" on the worked example, with one line under it: what a heated seat brings in over the season and
 what you keep a year after food, drink, labour and electricity. Below it, payback when the patio is quiet, typical or busy (a
 quarter, half or three quarters of the heated seats filled). When you share your details, the full report adds the working line by
-line, where each added dollar goes, cash over three years, the heaters and the controls the installed cost should cover (Affinity
+line, the city's month-by-month table with the rule and its source, where each added dollar goes, cash over three years, the heaters and the controls the installed cost should cover (Affinity
 Smart-Heat controller, wall switch, app) and every assumption with its source.
 
 ## The Thinking Behind The Numbers
