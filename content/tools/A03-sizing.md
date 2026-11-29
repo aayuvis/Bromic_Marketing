@@ -59,7 +59,8 @@ takes your space as covered, with a roof or pergola over it.
 
 In return you see your space drawn to scale, with each heater's reach shown as a soft glow, the heater count, the model that fits
 best and what it takes to run it: the Affinity Smart-Heat controllers, counted for you (Dimmer for electric, On/Off for gas, the
-Eclipse controller for Eclipse), the Bromic Smart-Heat app, and the poles that bring a heater down from a high ceiling. Wi-Fi and app
+Eclipse controller for Eclipse), the Bromic Smart-Heat app, the poles that bring a heater down from a high ceiling and, for a
+recessed heater, its Bromic recess kit, one a heater, with the ceiling cavity it needs. Wi-Fi and app
 features need compatible Affinity controls, sold separately.
 
 ## What You Tell Us

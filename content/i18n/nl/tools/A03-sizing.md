@@ -62,8 +62,9 @@ onderweg direct zijn eigen aantal bij. De planner gaat uit van een overdekte rui
 
 Daarvoor zie je je ruimte op schaal getekend, met het bereik van elke verwarmer als een zachte gloed, het aantal verwarmers, het
 model dat het best past en wat er nodig is om het te bedienen: de Affinity Smart-Heat regelaars, voor je geteld (Dimmer voor
-elektrisch, On/Off voor gas, de Eclipse-regelaar voor Eclipse), de Bromic Smart-Heat app en de ophangstangen die een verwarmer
-onder een hoog plafond omlaag brengen. Wifi- en app-functies werken alleen met compatibele Affinity-bediening, die apart wordt verkocht.
+elektrisch, On/Off voor gas, de Eclipse-regelaar voor Eclipse), de Bromic Smart-Heat app, de ophangstangen die een verwarmer
+onder een hoog plafond omlaag brengen en, voor een ingebouwde verwarmer, zijn Bromic-inbouwset, één per verwarmer, met de diepte van
+de plafondholte die hij nodig heeft. Wifi- en app-functies werken alleen met compatibele Affinity-bediening, die apart wordt verkocht.
 
 ## Wat je ons vertelt
 

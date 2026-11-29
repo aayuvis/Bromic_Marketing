@@ -15,7 +15,7 @@ pavers, furniture from the seat count (20 ft² a seat), each heater drawn to its
 by 183 mm, Platinum Electric 840 / 1275 / 1351 mm by 182 mm, Eclipse 27.6 in across, Platinum Gas 22.1 / 29.8 in, Tungsten Gas 19.3 /
 25.4 in) with its reach as a warm glow, dimension lines, a scale bar and a north mark. Under the stage: the count, the model and its
 controls; below the inputs, the specification (output, coverage here, mounting, heater height, load, finish, warranty) and the
-bill of materials (controllers, the app, poles) with quantities.
+bill of materials (controllers, the app, poles, recess kits) with quantities.
 
 **What it no longer asks, and why** (owner review, 29 Nov 2026): the cover question is gone, because the planner always assumes a
 covered space ("assume covered and move on"); zones are gone, because zones are set in the app and the hardware follows from the
@@ -45,6 +45,18 @@ its range hangs on a pole instead; a wall heater sits at the top of its range. W
 offered and the result says why in one line. Caps on the ceiling height: Tungsten Select and Coastal 9 / 9 / 10 / 12 ft (2 / 3 / 4 /
 6 kW); Classic 12 / 12 / 13 / 15 ft; Platinum 2300 and 3400 W 13 ft, 4500 W 14 ft; Eclipse 16 ft. Gas heaters have no range here and
 keep the note to ask about a mounting pole above 14 ft.
+
+**Recess kits** (`recess_kits`; owner, 29 Nov 2026: "No recess kits in BOM when mounting is recessed"): every recessed heater
+adds one recess kit to the bill of materials, with its picture, its name exactly as the product data gives it and the cavity it
+needs, in the specification's kit list, the line under the plan, the report's list and every row of the comparison table.
+Tungsten Select: Low-Clearance Recess Kit, 7.5 in (190.5 mm), dual fan-ventilated, recess box supplied (Series II framework
+`accessories`, product facts). Tungsten Coastal: Marine-grade low-clearance recess kit (powder-coated 316 stainless), 7.5 in
+(190.5 mm). Tungsten Classic: the Tungsten recess kit, as Classic keeps Series I mounting (product facts); its cavity is the Series I
+guidance of at least 20 in (508 mm) with an installer-built box (`[[VERIFY]]`: kit name, part numbers and cavity for Classic).
+Platinum Electric: Platinum Electric Low-Clearance Recess Kit, 7.1 in (180 mm), sized to the heater. The planner asks no cavity depth,
+so Platinum defaults to the low-clearance kit and names the standard kit (10 in above the heater, 13.8 in for 4500 W) as the
+alternative. No part numbers are published in the product data (`[[VERIFY]]`). Eclipse and gas never recess: their `mounts` list no
+`recessed`, and a recessed heater above its range hangs on a pole and takes no kit.
 
 **Controls** (owner, 29 Nov 2026: count controllers, not channels; never recommend manual switches): each Affinity channel carries
 up to 6 kW at 208–277 V, so heaters share a channel up to 6 kW (bromic.com: two 2300 W Platinum on one channel; deck B3: two 3 kW

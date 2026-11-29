@@ -1204,7 +1204,7 @@
     "_readme": "How a built-in heater is mounted (owner, 16 Nov 2026: recessed by default unless wall or ceiling is chosen). Which models recess: data/product-facts.json (Platinum Electric: recessed, ceiling, wall; Tungsten Select and Coastal: low-clearance recess kit; Classic: the existing Tungsten recess kit). A model that cannot recess is shown on the ceiling.",
     "recessed": {
       "label": "Recessed",
-      "note": "Flush in the ceiling with the Bromic recess kit, sold separately."
+      "note": "Recessed in the ceiling with its Bromic recess kit, one kit per heater, sold separately."
     },
     "ceiling": {
       "label": "Ceiling mount",
@@ -1222,7 +1222,76 @@
       "label": "Freestanding",
       "note": "Placed among the seating; moves with the furniture."
     },
-    "verify": "[[VERIFY: recess kit per model; Classic uses the existing Tungsten recess kit — Product team]]"
+    "verify": "[[VERIFY: recess kit per model (recess_kits); Classic uses the existing Tungsten recess kit — Product team]]"
+  },
+  "recess_kits": {
+    "_readme": "One recess kit per recessed heater, added to the bill of materials whenever a heater is recessed (owner, 29 Nov 2026: \"No recess kits in BOM when mounting is recessed\"). Names exactly as the product data gives them; no part numbers are published in the product data. The planner asks no cavity depth, so each kit shows the cavity it needs. Eclipse and gas never recess (their `mounts` have no `recessed`). A family with `recessed` in its products' mounts must have a kit here (test.mjs).",
+    "tungsten-select": {
+      "name": "Low-Clearance Recess Kit",
+      "image": "t2-low-clearance-recess",
+      "cavity_in": {
+        "value": 7.5,
+        "unit": "in",
+        "source": "data/product-facts.json tungsten-select recess_kit.cavity_min_in; data/product-marketing/tungsten-electric-series-ii.json m2 recess (7.5 in / 190.5 mm)",
+        "owner": "Product team",
+        "verified": false,
+        "verify": "[[VERIFY: low-clearance kit listing and that 7.5 in is the cavity depth — Product team]]"
+      },
+      "cavity_mm": 190.5,
+      "note": "Dual fan-ventilated; recess box supplied, so no site-built fire-rated box. One kit for Select and Coastal.",
+      "source": "data/product-marketing/tungsten-electric-series-ii.json accessories lc-recess-kit; data/product-facts.json tungsten-select recess_kit",
+      "verify": "[[VERIFY: recess kit part numbers by heater size — Product team]]"
+    },
+    "tungsten-coastal": {
+      "name": "Marine-grade low-clearance recess kit (powder-coated 316 stainless)",
+      "image": "t2-low-clearance-recess",
+      "cavity_in": {
+        "value": 7.5,
+        "unit": "in",
+        "source": "data/product-facts.json tungsten-coastal recess_kit.cavity_min_in",
+        "owner": "Product team",
+        "verified": false,
+        "verify": "[[VERIFY: low-clearance kit listing and that 7.5 in is the cavity depth — Product team]]"
+      },
+      "cavity_mm": 190.5,
+      "note": "Dual fan-ventilated; recess box supplied, so no site-built fire-rated box.",
+      "source": "data/product-facts.json tungsten-coastal recess_kit; data/product-marketing/tungsten-electric-series-ii.json tiers coastal",
+      "verify": "[[VERIFY: recess kit part numbers by heater size — Product team]]"
+    },
+    "tungsten-classic": {
+      "name": "Tungsten recess kit",
+      "image": "w-tungsten-electric-recess-kit-black",
+      "cavity_in": {
+        "value": 20,
+        "unit": "in",
+        "source": "data/product-marketing/tungsten-electric-series-ii.json m2 recess s1: Series I standard recess kit, Bromic guidance at least 20 in with two layers of 5/8 in fireproof insulation",
+        "owner": "Product team",
+        "verified": false,
+        "verify": "[[VERIFY: that Classic takes the Series I recess kit and its 20 in cavity — Product team]]"
+      },
+      "cavity_mm": 508,
+      "note": "Classic keeps Series I mounting and the existing Tungsten recess kit, not the low-clearance kit; the cavity takes two layers of 5/8 in fireproof insulation and an installer-built ceiling box.",
+      "source": "data/product-facts.json tungsten-classic mounting (\"existing Tungsten recess kit (not the low-clearance kit)\"); data/product-marketing/tungsten-electric-series-ii.json tiers classic, m2 recess and installation s1",
+      "verify": "[[VERIFY: Classic recess kit name, part numbers and cavity depth — Product team]]"
+    },
+    "platinum-electric": {
+      "name": "Platinum Electric Low-Clearance Recess Kit",
+      "image": "w-lcrecesskit-c24102ba-d2d9-4eef-b8a7-0b2a05fa",
+      "cavity_in": {
+        "value": 7.1,
+        "unit": "in",
+        "source": "data/product-marketing/platinum-electric.json tiers lcrk (180 mm / 7.1 in minimum cavity); Low Clearance Ceiling Recess instructions REV3",
+        "owner": "Product team",
+        "verified": false,
+        "verify": "[[VERIFY: whether 7.1 in applies to 4500 W as well as 2300 and 3400 W — Product team]]"
+      },
+      "cavity_mm": 180,
+      "per_size": true,
+      "note": "Sized to the heater; recess box supplied; integrated cooling fan on its own always-on supply under 1 A; thermal cut-offs. Joists at least 9.4 in apart (12.5 in for 4500 W).",
+      "alt": "Where the ceiling has 10 in above the heater (13.8 in for 4500 W), the standard Platinum Electric recess kit fits instead.",
+      "source": "data/product-marketing/platinum-electric.json tiers lcrk and classic recessing, m1 installers recess",
+      "verify": "[[VERIFY: recess kit part numbers by heater size — Product team]]"
+    }
   },
   "heights": {
     "_readme": "Recommended mounting height of the heater itself (floor to heater), by model. When the ceiling is above the top of the range, the planner hangs the heater on a pole that brings it into the range (`poles`); when no pole Bromic offers can, the model is not offered at that height.",

@@ -278,3 +278,67 @@ test('12. A chosen family sizes only that family, and the result carries the pla
   assert.ok(r.radius_ft > 0);
   assert.equal(size({ ...base, shape: 'u', arm_w_ft: 11 }, cfg).ok, false);
 });
+
+test('13. Recessed heaters carry one recess kit each, named as the product data names it, with the cavity it needs', () => {
+  // Tungsten Select, recessed (the default) at 9 ft: one Low-Clearance Recess Kit a heater, 7.5 in (190.5 mm)
+  const sel = size({ ...base, family: 'tungsten-select', variant: 'tungsten-select-4000', mount: 'recessed' }, cfg).recommended;
+  assert.equal(sel.mount, 'recessed');
+  assert.ok(sel.count >= 1);
+  assert.equal(sel.recess_item.name, 'Low-Clearance Recess Kit');
+  assert.equal(sel.recess_item.qty, sel.count);
+  assert.equal(sel.recess_item.cavity_in, 7.5);
+  assert.equal(sel.recess_item.cavity, 'Needs a 7.5 in (190.5 mm) ceiling cavity');
+  assert.equal(sel.recess_item.image, 't2-low-clearance-recess');
+  // the names match data/product-facts.json and the Series II framework exactly
+  const facts = JSON.parse(readFileSync(new URL('../../data/product-facts.json', import.meta.url), 'utf8')).products;
+  const fw = JSON.parse(readFileSync(new URL('../../data/product-marketing/tungsten-electric-series-ii.json', import.meta.url), 'utf8'));
+  const pe = JSON.parse(readFileSync(new URL('../../data/product-marketing/platinum-electric.json', import.meta.url), 'utf8'));
+  const fact = (id) => facts.find((p) => p.id === id).facts;
+  assert.equal(cfg.recess_kits['tungsten-select'].name, fw.accessories.find((a) => a.id === 'lc-recess-kit').name);
+  assert.equal(cfg.recess_kits['tungsten-select'].cavity_in.value, fact('tungsten-select').recess_kit.cavity_min_in);
+  assert.equal(cfg.recess_kits['tungsten-coastal'].name, fact('tungsten-coastal').recess_kit.name);
+  assert.equal(cfg.recess_kits['tungsten-coastal'].cavity_in.value, fact('tungsten-coastal').recess_kit.cavity_min_in);
+  assert.equal(cfg.recess_kits['platinum-electric'].name, pe.tiers.find((t) => t.id === 'lcrk').name);
+  assert.match(fact('tungsten-classic').mounting, /existing Tungsten recess kit/);
+  // Coastal: the marine-grade kit
+  const co = size({ ...base, family: 'tungsten-coastal', mount: 'recessed' }, cfg).recommended;
+  assert.equal(co.recess_item.name, 'Marine-grade low-clearance recess kit (powder-coated 316 stainless)');
+  assert.equal(co.recess_item.qty, co.count);
+  // Platinum Electric: the low-clearance kit by default (the planner asks no cavity), sized to the heater, 7.1 in (180 mm)
+  const pl = size({ ...base, family: 'platinum-electric', mount: 'recessed' }, cfg).recommended;
+  assert.equal(pl.recess_item.name, 'Platinum Electric Low-Clearance Recess Kit');
+  assert.equal(pl.recess_item.qty, pl.count);
+  assert.equal(pl.recess_item.cavity, 'Needs a 7.1 in (180 mm) ceiling cavity');
+  assert.equal(pl.recess_item.size, `for the ${pl.watts} W heater`);
+  // Classic: the existing Tungsten recess kit, flagged for the Product team
+  const cl = size({ ...base, family: 'tungsten-classic', mount: 'recessed' }, cfg).recommended;
+  assert.equal(cl.recess_item.name, 'Tungsten recess kit');
+  assert.ok(cl.recess_item.verify.some((v) => /Classic/.test(v)));
+  // every recessed option in a full run carries its kit
+  for (const o of size({ ...base, mount: 'recessed' }, cfg).options) {
+    if (o.mount === 'recessed' && o.count) assert.equal(o.recess_item && o.recess_item.qty, o.count, o.id);
+    else assert.ok(!o.recess_item, `${o.id} is not recessed, so no kit`);
+  }
+  // not recessed → no kit: wall or ceiling mount, or a recessed heater above its range that hangs on a pole
+  assert.ok(!size({ ...base, family: 'tungsten-select', mount: 'wall' }, cfg).recommended.recess_item);
+  assert.ok(!size({ ...base, family: 'platinum-electric', mount: 'ceiling' }, cfg).recommended.recess_item);
+  const high = size({ ...base, family: 'platinum-electric', variant: 'platinum-electric-4500', mount: 'recessed', mount_height_ft: 12 }, cfg).recommended;
+  if (high) assert.ok(high.mount !== 'recessed' && !high.recess_item);
+  // every family that can recess has a kit; the page shows it in the kit, the teaser, the table and the report list
+  for (const p of cfg.products) if ((p.mounts || []).includes('recessed')) assert.ok(cfg.recess_kits[p.family], p.family);
+  assert.match(own, /recessHtml\(rec\)/);
+  assert.match(own, /rec\.recess_item \? ` · \$\{esc\(recessLine/);
+  assert.match(own, /o\.recess_item \? `<br>/);
+});
+
+test('14. Eclipse and gas never recess and never carry a recess kit', () => {
+  for (const p of cfg.products.filter((x) => x.fuel === 'gas' || /^eclipse/.test(x.family))) {
+    assert.ok(!(p.mounts || []).includes('recessed'), `${p.id} offers no recess`);
+    assert.ok(!cfg.recess_kits[p.family], `${p.family} has no recess kit`);
+  }
+  for (const family of ['eclipse-electric', 'eclipse-freestanding', 'platinum-gas', 'tungsten-gas-builtin', 'tungsten-freestanding-gas']) {
+    const r = size({ ...base, family, mount: 'recessed' }, cfg);
+    for (const o of r.options) { assert.notEqual(o.mount, 'recessed', o.id); assert.ok(!o.recess_item, o.id); }
+  }
+  for (const o of size({ ...base, fuel: 'gas', mount: 'recessed' }, cfg).options) assert.ok(!o.recess_item, o.id);
+});

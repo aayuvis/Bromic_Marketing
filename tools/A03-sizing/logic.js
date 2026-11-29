@@ -291,6 +291,23 @@ export function mountPlan(p, input, cfg) {
   return out;
 }
 
+// The recess kit a recessed heater needs, one per heater (owner, 29 Nov 2026: "No recess kits in BOM when mounting is recessed").
+// From cfg.recess_kits by family; a heater that is not recessed (wall, ceiling, pole, gas, Eclipse) gets none.
+export function recessKit(p, mount, count, cfg) {
+  if (mount !== 'recessed' || !(count > 0)) return null;
+  const k = (cfg.recess_kits || {})[p.family];
+  if (!k) return null;
+  const inches = val(k.cavity_in), w = val(p.watts);
+  return {
+    name: k.name, qty: count, per: 'recess', image: k.image || null,
+    size: k.per_size && w ? `for the ${w} W heater` : null,
+    cavity_in: inches, cavity_mm: k.cavity_mm,
+    cavity: `Needs a ${inches} in (${k.cavity_mm} mm) ceiling cavity`,
+    note: k.note || null, alt: k.alt || null,
+    verify: [k.cavity_in && k.cavity_in.verify, k.verify].filter(Boolean),
+  };
+}
+
 function matches(p, input) {
   if (input.family && input.family !== 'any') return p.family === input.family && (input.variant === 'auto' || p.id === input.variant);
   return (input.fuel === 'any' || p.fuel === input.fuel) && (input.style === 'any' || p.style === input.style);
@@ -368,6 +385,7 @@ export function size(rawInput, cfg) {
     }
     const n = opt.count ?? 1;
     opt.controls = controlsBundle(p.controls, n, cfg, val(p.watts) ?? null, input.three_phase);
+    if (opt.count && !opt.excluded) opt.recess_item = recessKit(p, opt.mount, opt.count, cfg);
     if (opt.pole && opt.count) opt.pole_item = { name: opt.pole.name + (opt.pole.included ? ' (in the box)' : ''), qty: opt.count, verify: opt.pole.verify };
     if (!range(p, cfg) && p.style === 'built-in' && input.mount_height_ft > val(cfg.mounting.max_recommended_ft)) {
       opt.mount_note = `At ${input.mount_height_ft} ft, ask about a suspension pole to bring heaters down to an effective height.`;

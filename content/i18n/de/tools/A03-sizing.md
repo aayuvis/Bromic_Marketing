@@ -62,8 +62,9 @@ Heizstrahler-Karte zeigt dabei laufend ihre eigene Anzahl. Der Planer geht von e
 
 Im Gegenzug sehen Sie Ihre Fläche maßstäblich gezeichnet, die Reichweite jedes Heizstrahlers als sanften Lichtschein, die Anzahl der
 Heizstrahler, das am besten passende Modell und alles, was es zum Betrieb braucht: die Affinity Smart-Heat Steuergeräte, für Sie
-gezählt (Dimmer für Strom, On/Off für Gas, das Eclipse-Steuergerät für Eclipse), die Bromic Smart-Heat App und die Abhängestangen,
-die einen Heizstrahler von einer hohen Decke herunterholen. WLAN- und App-Funktionen setzen kompatible Affinity-Steuerungen voraus,
+gezählt (Dimmer für Strom, On/Off für Gas, das Eclipse-Steuergerät für Eclipse), die Bromic Smart-Heat App, die Abhängestangen,
+die einen Heizstrahler von einer hohen Decke herunterholen, und für einen eingebauten Heizstrahler sein Bromic-Einbauset, eines je
+Heizstrahler, mit der Tiefe des Deckenhohlraums, die es braucht. WLAN- und App-Funktionen setzen kompatible Affinity-Steuerungen voraus,
 die separat erhältlich sind.
 
 ## Was Sie uns sagen
