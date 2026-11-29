@@ -10,7 +10,7 @@ SHOTS = [('01-photo-bookend', S[0] + 0.6, 'The real installation (approved image
          ('02-cad-ceiling-heater-off', S[0] + 2.25, 'Dissolved into the matching CAD ceiling: timber boards, heater off'),
          ('03-heater-glowing', S[0] + 5.6, 'Heater on: deep orange elements under quartz glass, soft bloom, faint shimmer'),
          ('04-recessed-in-timber-ceiling', S[1] + 0.92 * C.T['dur'][1], 'The kit in the 7.5 in cavity: timber boards, joists, plywood deck, brushed steel box'),
-         ('05-exploded-on-white', S[2] + 0.5 * C.T['dur'][2], 'Exploded view on studio white: brushed stainless box, powder-coated trim and heater'),
+         ('05-exploded-on-white', S[2] + 0.66 * C.T['dur'][2], 'Exploded view on studio white: brushed stainless box, powder-coated trim and heater'),
          ('06-app-beat', S[3] + 4.0, 'Shut-off time in the Bromic app (Bromic\'s own app image)'),
          ('07-airflow-without-kit', S[4] + 0.78 * C.T['dur'][4], 'Without a ventilated kit: warm wisps rise and pool under the deck'),
          ('08-airflow-with-kit', S[5] + 8.0, 'With the kit: soft streamlines in at one end, behind the heater, out at the other, cool to warm'),

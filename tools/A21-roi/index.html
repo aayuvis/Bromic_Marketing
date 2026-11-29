@@ -260,6 +260,16 @@ td.total { font-weight: 600; }
 .peek span { font-size: .82rem; flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .peek a { color: var(--paper); font: 600 .72rem/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; white-space: nowrap; text-decoration-color: var(--flame); }
 
+/* a laptop's first screen holds the four questions and the payback: the inputs keep tight, and the strip's key
+   is the result card's heatmap key beside it (same scale, same order), so the strip shows its own key only on a phone */
+@media (min-width: 901px) {
+  .page { padding-top: 12px; }
+  .inputs { gap: 14px; padding: 20px 26px 14px; }
+  .strip + .wx-key { display: none; }
+  .masthead { margin-bottom: 14px; padding-bottom: 10px; }
+  .q { gap: 5px; }
+  .wx { gap: 6px; }
+}
 @media (max-width: 900px) {
   .layout { grid-template-columns: minmax(0, 1fr); }
   .stage { position: static; }
