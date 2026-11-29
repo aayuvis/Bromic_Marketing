@@ -16,7 +16,9 @@ SHOTS = [('01-photo-bookend', S[0] + 0.6, 'The real installation (approved image
          ('08-airflow-with-kit', S[5] + 8.0, 'With the kit: soft streamlines in at one end, behind the heater, out at the other, cool to warm'),
          ('09-end-card', S[7] + 13.0, 'Hero end at dusk with the end card and logo')]
 os.makedirs(OUT, exist_ok=True); os.makedirs(os.path.join(OUT, 'before-v4'), exist_ok=True)
+ONLY = os.environ.get('ONLY', '').split(',') if os.environ.get('ONLY') else None
 for name, t, note in SHOTS:
+    if ONLY and name[:2] not in ONLY: continue
     f = int(round(t * C.FPS)); C.frame_h(f).save(os.path.join(OUT, name + '.jpg'), quality=95, subsampling=0)
     if V4: subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-ss', '%.3f' % (f / C.FPS), '-i', V4, '-frames:v', '1', '-q:v', '2', os.path.join(OUT, 'before-v4', name + '.jpg')])
     print('%s  t=%.2f s  %s' % (name, f / C.FPS, note), flush=True)

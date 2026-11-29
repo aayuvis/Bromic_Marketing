@@ -71,6 +71,7 @@ def tint_plate(a, name, t):
     w = f(m['x'])[..., None]; b = shots.beat_at(T, t)[0]
     col = WARM * w + COOL * (1 - w)
     strength = (0.50 * w + 0.42 * (1 - w)) if b == KIT else 0.50 * w
+    if os.environ.get('LOOK', '5') == '5': strength = strength * (0.45 if b == KIT else 0.35)      # subtle: the haze and wisps carry it
     al = (cav[..., None] * strength)
     lum = a.mean(axis=2, keepdims=True) / 255
     return a * (1 - al) + (col * (0.55 + 0.6 * lum)) * al
@@ -87,7 +88,11 @@ def on_white(rgba):
     al = rgba[..., 3:4] / 255.0; H, W = al.shape[:2]
     sh = cv2.GaussianBlur(al[..., 0], (0, 0), W / 220.0); sh = np.roll(sh, int(H * 0.018), axis=0)[..., None]
     bg = np.ones_like(rgba[..., :3]) * np.array(STUDIO_WHITE, np.float32)
-    bg = bg * (1 - 0.22 * sh)
+    if os.environ.get('LOOK', '5') == '5':             # studio ground shadows under each part: a tight contact shadow and a soft wide one
+        s1 = np.roll(cv2.GaussianBlur(al[..., 0], (0, 0), W / 700.0), int(H * 0.012), axis=0)
+        s2 = np.roll(cv2.GaussianBlur(al[..., 0], (0, 0), W / 90.0), int(H * 0.035), axis=0)
+        bg = bg * (1 - (0.20 * s1 + 0.16 * s2))[..., None]
+    else: bg = bg * (1 - 0.22 * sh)
     return rgba[..., :3] * al + bg * (1 - al)
 
 def heater_on(t):
@@ -380,11 +385,15 @@ def app_page(L, d, bt, D, W=1920, H=1080, vertical=False):
     src = APP_IMG; cw, ch = src.size; w, h = cw / z, ch / z
     ph = src.resize((iw, int(iw * ch / cw)), Image.LANCZOS, box=((cw - w) / 2, (ch - h) / 2, (cw + w) / 2, (ch + h) / 2)).convert('RGBA')
     m = Image.new('L', ph.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, ph.size[0], ph.size[1]), 22 * SS, fill=int(255 * a)); ph.putalpha(m)
-    sh = Image.new('RGBA', (ph.size[0] + 120 * SS, ph.size[1] + 120 * SS), (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rounded_rectangle((60 * SS, 74 * SS, 60 * SS + ph.size[0], 74 * SS + ph.size[1]), 22 * SS, fill=(0, 0, 0, int(60 * a)))
-    sh = sh.filter(ImageFilter.GaussianBlur(22 * SS))
+    M_ = 160; sh = Image.new('RGBA', (ph.size[0] + 2 * M_ * SS, ph.size[1] + 2 * M_ * SS), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((M_ * SS, (M_ + 14) * SS, M_ * SS + ph.size[0], (M_ + 14) * SS + ph.size[1]), 22 * SS, fill=(0, 0, 0, int((95 if LOOK5 else 60) * a)))
+    sh = sh.filter(ImageFilter.GaussianBlur((34 if LOOK5 else 22) * SS))
+    if LOOK5:                                          # a tighter contact shadow under the card: it sits on the page
+        s2 = Image.new('RGBA', sh.size, (0, 0, 0, 0))
+        ImageDraw.Draw(s2).rounded_rectangle(((M_ + 2) * SS, (M_ + 6) * SS, (M_ - 2) * SS + ph.size[0], (M_ + 6) * SS + ph.size[1]), 22 * SS, fill=(0, 0, 0, int(70 * a)))
+        sh = Image.alpha_composite(sh, s2.filter(ImageFilter.GaussianBlur(6 * SS)))
     yy = y0 + 18 * (1 - E(a))
-    L.alpha_composite(sh, (int((x0 - 60) * SS), int((yy - 60) * SS))); L.alpha_composite(ph, (int(x0 * SS), int(yy * SS)))
+    L.alpha_composite(sh, (int((x0 - M_) * SS), int((yy - M_) * SS))); L.alpha_composite(ph, (int(x0 * SS), int(yy * SS)))
     if vertical:
         kicker(d, 'Affinity Smart-Heat Controls', clamp(bt / 0.5), 64, 150)
         text(d, (64, 250), 'Set A Shut-Off Time', DD(84), INK, alpha=clamp((bt - 0.3) / 0.6))
@@ -466,7 +475,7 @@ def shimmer(im, t, strength):
     dy = np.sin(xx / 11.0 + t * 6.3) * np.cos(yy / 17.0 + t * 2.7)
     m = np.zeros((h, w), np.float32); poly = np.array([[p[0] - x0, p[1] - y0] for p in q], np.int32)
     cv2.fillConvexPoly(m, poly, 1.0); m = cv2.GaussianBlur(m, (0, 0), 28) * strength
-    out = cv2.remap(sub, xx + dx * 1.6 * m, yy + dy * 1.1 * m, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    out = cv2.remap(sub, xx + dx * 2.6 * m, yy + dy * 1.8 * m, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
     a[y0:y1, x0:x1] = out; return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
 
 def bloom(im, amt=0.22):
@@ -497,6 +506,7 @@ def filmic(im, vignette=0.10, grain=0.0035, white_clean=False):
         _lut.append(np.clip(y, 0, 1).astype(np.float32))
     a = np.asarray(im).astype(np.float32) / 255
     if not white_clean: a = np.interp(a, np.linspace(0, 1, 256), _lut[0]).astype(np.float32)
+    mid = 4 * a * (1 - a); a = a * (1 + mid * (np.array([1.022, 1.0, 0.968], np.float32) - 1))   # warm evening, midtones only
     H, W = a.shape[:2]
     if vignette:
         yy, xx = np.ogrid[0:H, 0:W]; r = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
@@ -527,8 +537,9 @@ def wisps_kit(t, spin_in=1.0, crop=None, scale=1.0):
         for s_ in ss:
             x, z = along(s_); z += dz * 0.9 + 0.005 * math.sin(8 * s_ + 2.1 * t + ph); y_ = y + 0.004 * math.sin(5 * s_ + ph)
             w = clamp((x + 0.45) / 1.0) if x > -0.6 else 0.0
-            pk = (0.5 + 0.5 * math.sin(2 * math.pi * (s_ / 0.42 - 0.55 * sp * t) + ph)) ** 2.2
-            a = (0.10 + 0.55 * pk) * clamp(s_ / 0.15) * clamp((PL - s_) / 0.2) * spin_in
+            ph_ = (s_ / 0.42 - 0.55 * sp * t + ph / 6.283) % 1.0
+            pk = ph_ ** 3                                   # a streak: bright head, long soft tail behind it
+            a = (0.06 + 0.50 * pk) * clamp(s_ / 0.15) * clamp((PL - s_) / 0.2) * spin_in
             pts.append((x, y_, z)); cols.append(AIRC + (WARMC - AIRC) * 0.6 * w); al.append(a * 0.75)
         lines += _seg_lines(pts, cols, al, 4, crop, t, scale)
     return lines
@@ -559,8 +570,36 @@ def radiant(t, strength, size=(1920, 1080), crop=None):
         a = strength * 0.10 * (1 - k0) ** 2.0 * (0.92 + 0.08 * math.sin(t * 3 + i))
         if all(q): d.polygon([(p[0], p[1]) for p in q], fill=(255, 120, 50, int(255 * a)))
     return reduce(L, size).filter(ImageFilter.GaussianBlur(18))
+_hz = {}
+def haze(t, u, size=(1920, 1080), crop=None):
+    """Volumetric warm haze in the cavity: soft, slowly turning noise, densest against the deck and the joists at the top of the
+    cavity, building over the beat (NOKIT)."""
+    W, H = size
+    if 'n' not in _hz:
+        r = np.random.default_rng(11); _hz['n'] = [cv2.GaussianBlur(r.random((H // 8, W // 4)).astype(np.float32), (0, 0), s_) for s_ in (6, 2.5)]
+    q = [proj(t, p, W, H, crop) for p in ((-1.6, 0.03, B), (1.6, 0.03, B), (1.6, 0.03, TOP), (-1.6, 0.03, TOP))]
+    if not all(q): return Image.new('RGBA', size, (0, 0, 0, 0))
+    m = np.zeros((H, W), np.float32); cv2.fillConvexPoly(m, np.array([[p[0], p[1]] for p in q], np.int32), 1.0)
+    yb, yt = (q[0][1] + q[1][1]) / 2, (q[2][1] + q[3][1]) / 2; yy = np.arange(H, dtype=np.float32)[:, None]
+    g = np.clip((yb - yy) / max(1, yb - yt), 0, 1) ** 1.6                       # densest at the top of the cavity
+    sh = int(t * 6) % _hz['n'][0].shape[1]
+    n = 0.65 * np.roll(_hz['n'][0], sh, 1) + 0.35 * np.roll(_hz['n'][1], -2 * sh, 1)
+    n = cv2.resize(n, (W, H)); n = (n - n.min()) / (n.max() - n.min() + 1e-6)
+    a = m * (0.15 + 0.85 * g) * (0.55 + 0.45 * n) * 0.55 * E(clamp((u - 0.15) / 0.6))
+    a = cv2.GaussianBlur(a, (0, 0), 6)
+    out = np.zeros((H, W, 4), np.uint8); out[..., 0], out[..., 1], out[..., 2] = 255, 132, 60; out[..., 3] = np.clip(a * 255, 0, 255)
+    return Image.fromarray(out, 'RGBA')
+
 def legend5(d, a, x, y, dark=False):
+    a *= 0.7
     if a <= 0: return
+    x, y = x + 90, y + 40
+    col = (90, 90, 90)
+    d.rounded_rectangle((x - 12, y - 14, x + 220, y + 70), 8, fill=(255, 255, 255, int(120 * a)))
+    for i, (c, s_) in enumerate(((tuple(int(v) for v in AIRC), 'Air flow'), (tuple(int(v) for v in WARMC), 'Convective heat'), ((255, 120, 50), 'Radiant heat'))):
+        yy = y + 4 + i * 22; pts = [(x + j * 1.6, yy + 2 * math.sin(j / 2.2)) for j in range(9)]
+        d.line(pts, fill=(*c, int(220 * a)), width=3); text(d, (x + 20, yy), s_, LS(16), col, 'lm', a)
+    return
     col = WHITE if dark else INK
     d.rounded_rectangle((x - 16, y - 18, x + 330, y + 96), 10, fill=((20, 20, 22, int(170 * a)) if dark else (255, 255, 255, int(205 * a))))
     for i, (c, s_) in enumerate(((tuple(int(v) for v in AIRC), 'Air flow'), (tuple(int(v) for v in WARMC), 'Convective heat'), ((255, 120, 50), 'Radiant heat'))):
@@ -571,11 +610,12 @@ def legend5(d, a, x, y, dark=False):
 def frame_h(f):
     t = f / FPS; b, u = shots.beat_at(T, t); bt = t - T['start'][b]; D = T['dur'][b]
     im = base(f)
-    ca = cavity_air(t)
+    ca = None if LOOK5 else cavity_air(t)
     if ca is not None: im = over(im, ca)
     dots, lines = [], []
     rl = []
     if LOOK5 and b in (NOKIT, KIT):
+        if b == NOKIT: im = over(im, haze(t, u))
         im = add_light(im, radiant(t, 1.0), 1.0)
         wl = wisps_nokit(t, u) if b == NOKIT else wisps_kit(t, clamp(bt / shots.SPINUP))
         halo, core = glow_layer((1920, 1080), [], wl, 7)
@@ -645,7 +685,8 @@ def frame_h(f):
             d.line((x + 18 - r * 0.7, y + r * 0.7, x + 18 + r * 0.7, y - r * 0.7), fill=(*FLAME, int(255 * a)), width=5)
             text(d, (x + 56, y - 10), 'Not how to install', LS(28, True), FLAME, 'lm', a)
             text(d, (x + 56, y + 20), 'Always use the kit for your model', LS(20), INK, 'lm', a)
-        (legend5 if LOOK5 else legend)(d, clamp((bt - 1.0) / 0.6), 1500, 930); colour_key(d, clamp((bt - 1.6) / 0.6), 1500, 862)
+        (legend5 if LOOK5 else legend)(d, clamp((bt - 1.0) / 0.6), 1500, 930)
+        if not LOOK5: colour_key(d, clamp((bt - 1.6) / 0.6), 1500, 862)
     if b == KIT:
         kicker(d, 'With the low-clearance recess kit', clamp(bt / 0.6)); title(d, 'Dual Fan-Ventilated. The Cavity Stays Cool.', 0.3, bt, size=52)
         s2, s3 = vo_t(KIT, 0.43), vo_t(KIT, 0.70)    # the radiant-barrier sentence, then "the cavity stays cool"
@@ -656,7 +697,8 @@ def frame_h(f):
         a = clamp((bt - 1.6) / 1.0) * clamp((s2 - 0.3 - bt) / 0.5)
         if a > 0: text(d, (960, 200), 'The cavity cools as the air flows', LS(30, True), (40, 100, 170), 'mm', a)
         callout(d, t, (0.45, -0.02, -0.05), 'Radiant heat, down to the seats', (-300, 175), clamp((bt - s3 - 0.2) / 1.0) * clamp((D - bt) / 0.4))
-        (legend5 if LOOK5 else legend)(d, clamp((bt - 1.0) / 0.6), 1500, 930); colour_key(d, clamp((bt - 1.6) / 0.6), 1500, 862)
+        (legend5 if LOOK5 else legend)(d, clamp((bt - 1.0) / 0.6), 1500, 930)
+        if not LOOK5: colour_key(d, clamp((bt - 1.6) / 0.6), 1500, 862)
     if b == PROT:
         kicker(d, 'Built-in protection', clamp(bt / 0.6)); title(d, 'Over-Temperature Cut-Out', 0.3, bt)
         text(d, (72, 168), 'In the terminal box · manual reset', LS(26), INK, alpha=clamp((bt - 0.8) / 0.6))
@@ -668,8 +710,8 @@ def frame_h(f):
             k = heater_on(t) if b == OPEN else 1.0
             if b != OPEN or t - T['start'][OPEN] >= PH_END: im = shimmer(im, t, k)
         if b not in (APP,) and not (b == OPEN and t - T['start'][OPEN] < PH_XF0): im = bloom(im, 0.22 if b != EXPL else 0.12)
-        im = over(im, reduce(L, (1920, 1080)))
-        return filmic(im, 0.0 if b in (EXPL, APP) else 0.10, 0.0030 if b in (EXPL, APP) else 0.0038, white_clean=b in (EXPL, APP))
+        im = filmic(im, 0.0 if b in (EXPL, APP) else 0.10, 0.0030 if b in (EXPL, APP) else 0.0038, white_clean=b in (EXPL, APP))
+        return over(im, reduce(L, (1920, 1080)))              # type and logo laid on after the grain: crisp
     im = over(im, reduce(L, (1920, 1080)))
     return grade_v(im, b)
 

@@ -73,7 +73,7 @@ FANOBJ = {o.name for F in FANS for o in F['parts'] + F['imp']}
 print('fans', [(round(F['cen'].x, 3), len(F['imp']), len(F['parts'])) for F in FANS], flush=True)
 LOOK5 = os.environ.get('LOOK', '5') == '5'            # v5 (29 Nov 2026): physically based materials and a sky (look5.py); LOOK=4 = v4
 if LOOK5:
-    import look5; M = look5.apply(sc, M, meshes)
+    import look5; M = look5.apply(sc, M, meshes); look5.build_section(sc, scene)
 
 co = scene.camera(); clip = bpy.data.node_groups['Clip'].nodes['ycut'].outputs[0]
 sc.objects['glow'].data.energy = 0
@@ -127,7 +127,8 @@ def setup_frame(b, e=0.0, spin=None, on=True, ycut=None, camb=None, blur=False):
     elif b == shots.END: bg.inputs[0].default_value = (0.42, 0.40, 0.55, 1); bg.inputs[1].default_value = float(os.environ.get('W7', '0.45'))
     elif studio2: bg.inputs[0].default_value = (1.0, 1.0, 1.0, 1); bg.inputs[1].default_value = 0.35
     else: scene.set_world(False)
-    if LOOK5: look5.sky('day' if b == shots.OPEN else ('dusk' if b == shots.END else 'none'))
+    SECT = b in (shots.CEIL, shots.NOKIT, shots.KIT, shots.PROT)
+    if LOOK5: look5.sky('day' if b == shots.OPEN else ('dusk' if b == shots.END else ('evening' if SECT else 'none')), 0.55 if SECT else None)
     sc.render.film_transparent = studio2; sc.render.image_settings.color_mode = 'RGBA' if studio2 else 'RGB'                # studio white is laid in 2D behind the parts (clean #FFF, no grey cast)
     for l in studio: l.hide_render = bright; l.data.energy = l.data['e0'] * (0.8 if studio2 else 1.0)
     under.energy = (float(os.environ.get('U0', '160')) if b == shots.OPEN else float(os.environ.get('U7', '90'))) if bright else 0
@@ -169,6 +170,12 @@ def setup_frame(b, e=0.0, spin=None, on=True, ycut=None, camb=None, blur=False):
     sc.frame_set(FR[0])
     for o in infill: o.hide_render = (b != shots.NOKIT)
     for n in STUDIO_OFF: sc.objects[n].hide_render = studio2
+    if LOOK5:                                             # round 2: a real architectural section (solid cut faces), a warm soft key, no white block
+        look5.section(sc, clip.default_value, SECT)
+        for n in look5.ROOM: sc.objects[n].hide_render = studio2 or bool(sc.objects[n].get('cut', 0))
+        sc.objects['backwall'].hide_render = studio2 or SECT
+        k_ = sc.objects['key'].data; k_.color = (1.0, 0.86, 0.72) if SECT else (1, 1, 1); k_.size = 3.2 if SECT else 2.0
+        co.data.dof.aperture_fstop = 4.0 if SECT else (6.0 if studio2 else co.data.dof.aperture_fstop)
     for o in sc.objects:
         if o.name.startswith('leg'): o.hide_render = studio2
     sc.render.use_motion_blur = blur
