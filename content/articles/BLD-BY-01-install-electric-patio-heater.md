@@ -97,7 +97,7 @@ A licensed electrician wires each heater to the installation manual's wiring dia
 
 - Bringing the dedicated circuit into the heater's connection point using weather-rated fittings.
 - Routing the circuit through the Affinity controller as the diagram shows [[VERIFY: Affinity controller wiring topology and terminal layout — Product team]].
-- Fitting the manual wall switch where the plan places it.
+- Providing the local disconnecting means where the electrical code requires it.
 - Providing GFCI protection where the adopted code or the inspector requires it. The 2023 NEC requires it for dwelling outdoor outlets of 150 V or less to ground and 50 A or less[^s3], and whether a hard-wired heater counts as an "outlet" is a local reading. See [the GFCI answer](item:BLD-BY-KB1).
 
 ![Urban roof terrace with a heater recessed into a warm timber soffit](img:t-006-016)
@@ -106,7 +106,7 @@ A licensed electrician wires each heater to the installation manual's wiring dia
 
 Commissioning is where you confirm the system delivers everything the homeowner was promised.
 
-1. **Energise and test** each heater on its wall switch. Compare its warm-up with what the manual describes for that model, since a heater slow to warm usually points back to voltage.
+1. **Energise and test** each heater from its Affinity controller. Compare its warm-up with what the manual describes for that model, since a heater slow to warm usually points back to voltage.
 2. **Check every level.** On a Dimmer controller, step through each setting, and on Eclipse, check 33, 66 and 100% output along with the dimmable rim lighting[^s1].
 3. **Pair the app** if the homeowner chose it. The Bromic Smart-Heat app runs zones, schedules and timers, and needs compatible Affinity Smart-Heat Controls, sold separately[^s1]. Name each zone the way the family talks about the space, such as "Dining" or "Lounge".
 4. **Connect integrations** if they were sold – Amazon Alexa, Google Assistant, Control4, Crestron or Lutron. Compatibility varies and may need extra integration hardware or configuration[^s1], so coordinate with the AV contractor.
@@ -117,7 +117,7 @@ Commissioning is where you confirm the system delivers everything the homeowner 
 
 Five minutes with the homeowner at handover saves the "how do I turn it on" call later.
 
-- Show them the wall switch, the controller and, if fitted, the app.
+- Show them the controller and the Bromic Smart-Heat app.
 - Explain that outdoor heat is controlled by hand or by schedule, since a thermostat has no meaningful role outdoors[^s2].
 - Point out the clearance zone, and suggest keeping hanging plants and decorations well away from the heater.
 - Leave the manual, the job sheet and the care instructions [[VERIFY: cleaning and care guidance per finish — Product team]].

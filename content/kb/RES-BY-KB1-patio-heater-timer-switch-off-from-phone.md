@@ -69,7 +69,7 @@ Yes, when the heater runs on an Affinity Smart-Heat controller. The Bromic app g
 - [ ] Bluetooth on, within 30 ft of the controller, for setup[^s1]
 - [ ] The controller on 2.4 GHz Wi-Fi or Ethernet for control away from home[^s1][^s2]
 
-The app works with Affinity controllers only, not with Bromic's older remote controllers.[^s1] A manual wall switch stays beside it as the simple local control.
+The app works with Affinity controllers only, not with Bromic's older remote controllers.[^s1]
 
 ![Affinity Smart-Heat 5-channel dimmer controller with a phone showing the Bromic app](img:w-affinity-dimmer-5ch)
 

@@ -111,7 +111,7 @@ Wärme und Licht prägen gemeinsam, wie sich ein Abend draußen anfühlt. Planen
 
 ## Eine Steuerung, die zur Gestaltung gehört
 
-Die Steuerung verdient dieselbe Sorgfalt wie die Heizstrahler, damit nie eine verirrte Fernbedienung auf dem Beistelltisch liegt oder ein Schalter an einer ungünstigen Stelle sitzt. Planen Sie ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät (bei Eclipse das Eclipse-Steuergerät), einen Wandschalter neben den Lichtschaltern und die Bromic Smart-Heat App für Zonen und Zeitpläne. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind. Affinity lässt sich außerdem mit Control4, Crestron und Lutron verbinden, wobei die Kompatibilität vom jeweiligen System abhängt[^s4].
+Die Steuerung verdient dieselbe Sorgfalt wie die Heizstrahler, damit nie eine verirrte Fernbedienung auf dem Beistelltisch liegt oder ein Schalter an einer ungünstigen Stelle sitzt. Planen Sie ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät (bei Eclipse das Eclipse-Steuergerät) und die Bromic Smart-Heat App für Zonen und Zeitpläne. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind. Affinity lässt sich außerdem mit Control4, Crestron und Lutron verbinden, wobei die Kompatibilität vom jeweiligen System abhängt[^s4].
 
 ## Gewürdigt von der Designpresse
 

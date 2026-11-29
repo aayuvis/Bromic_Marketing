@@ -102,7 +102,6 @@ By a pool, chlorine tests every metal on the structure, as salt air does by the 
 
 - **Circuits.** One dedicated 208 V or 240 V circuit per heater group, sized by a licensed electrician to the heater's amps (NFPA 70).[^s1][^s2]
 - **Controller location.** A dry, reachable spot for the Affinity Smart-Heat® On/Off or Dimmer controller, within Bluetooth range of where people stand; each channel carries up to 6 kW at 208–277 V.[^s3]
-- **Wall switch.** A manual wall switch box by the kitchen entry if the homeowner wants one.
 - **Ceiling framing.** Blocking at each heater position, or a recess opening: a 7.5 in cavity for Tungsten Select or Coastal in the dual fan-ventilated low-clearance kit.[^s1][^s7] See [recessing into a soffit](item:ARC-IN-KB1).
 - **Clearances.** Hold the manual's distances to combustible ceilings and to the hood. [[VERIFY: clearance between a heater and an outdoor kitchen vent hood — Product team]]
 - **App.** Schedules, zones and voice need compatible Affinity Smart-Heat Controls, sold separately.[^s5]

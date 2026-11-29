@@ -108,7 +108,7 @@ Prices are bromic.com list prices read on 29 October 2026 and confirmed with the
 
 ## The Controls Every Heater Needs
 
-Controls are part of every working system. Affinity Smart-Heat On/Off controllers list from $370 and Dimmer controllers from $785, each in 1, 2 and 5 channels carrying up to 6 kW a channel at 208–277 V; a manual wall switch lists from $108.[^s5] App schedules, zones and voice need compatible Affinity Smart-Heat Controls, sold separately.[^s8]
+Controls are part of every working system. Affinity Smart-Heat On/Off controllers list from $370 and Dimmer controllers from $785, each in 1, 2 and 5 channels carrying up to 6 kW a channel at 208–277 V.[^s5] App schedules, zones and voice need compatible Affinity Smart-Heat Controls, sold separately.[^s8]
 
 ## The Installation
 

@@ -123,7 +123,6 @@ Once a heater is recessed, it is part of the architecture for good, so the contr
 |---|---|---|
 | Circuit | Dedicated, sized for continuous load | Platinum draws 9.6–18.8 A at 240 V, 11.1–21.6 A at 208 V[^s4]; breaker maths in [this answer](item:BLD-IN-KB1) |
 | Controller | [Affinity On/Off](https://www.bromic.com/product/affinity-smart-heat-on-off-controllers/) or [Affinity Dimmer](https://www.bromic.com/product/affinity-smart-heat-dimmer-controllers/) | 1, 2 or 5 channels, 6 kW per channel at 208–277 V; Dimmer in 1% steps[^s6] |
-| Wall switch | [Manual wall switch](https://www.bromic.com/product/manual-wall-switch/) | 20 A, 120–277 V[^s6] |
 | Low Clearance kit fan | Its own supply | The kit's cooling fan needs a dedicated supply separate from the heater[^s3] |
 | BMS or home automation | [Expansion board](https://www.bromic.com/product/affinity-smart-heat-expansion-board/) | [^s6] |
 

@@ -107,7 +107,6 @@ Every Eclipse is paired with a controller, planned into the installation alongsi
 
 - **Affinity Smart-Heat Eclipse Controller.** Sets the heat at 0, 33, 66 or 100% and dims the light, by zone, and connects to the Bromic Smart-Heat app for schedules and timers.[^s2][^s4]
 - **Eclipse Dimmer Controller with remote.** Heat steps and light dimming from a handheld remote, included with Eclipse Freestanding.[^s3]
-- **Manual wall switch.** Simple on and off at the wall, for Eclipse Electric.[^s2]
 
 Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.[^s4] The 2023 post named an Eclipse Master Remote, a role the Affinity range now fills. [[VERIFY: whether Eclipse Freestanding's included controller gives app control without an Affinity controller — Product team]] For setup, see our [controls guide](item:RES-BY-01) and the [controls overview](https://www.bromic.com/controls/).
 

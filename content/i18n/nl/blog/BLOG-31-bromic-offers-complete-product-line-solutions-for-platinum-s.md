@@ -77,7 +77,7 @@ sources:
     supports: "US electric heaters follow ANSI/NFPA 70 (NEC); check with the local building authority"
     verified: true
 ---
-Platinum Smart-Heat Electric is een slanke, afgesloten stralingsverwarmer die verfijnde warmte brengt in de ruimtes die je ontwerpt, in drie vermogens: 2300 W voor ongeveer 6 m², 3400 W voor ongeveer 10 m² en 4500 W voor ongeveer 13 m².[^s2] Hij is er in zwart of wit, in Classic of in zeewaterbestendig rvs, en je monteert hem aan de wand, aan een plafondstang of vlak verzonken met een van de twee inbouwsets.[^s1] Elke installatie hoort bij een Affinity-regelaar of een handbediende wandschakelaar, die apart worden verkocht.[^s2]
+Platinum Smart-Heat Electric is een slanke, afgesloten stralingsverwarmer die verfijnde warmte brengt in de ruimtes die je ontwerpt, in drie vermogens: 2300 W voor ongeveer 6 m², 3400 W voor ongeveer 10 m² en 4500 W voor ongeveer 13 m².[^s2] Hij is er in zwart of wit, in Classic of in zeewaterbestendig rvs, en je monteert hem aan de wand, aan een plafondstang of vlak verzonken met een van de twee inbouwsets.[^s1] Elke installatie hoort bij een Affinity-regelaar en de Bromic Smart-Heat app, die apart worden verkocht.[^s2]
 
 ![Platinum Electric-verwarmer vlak verzonken in een met hout bekleed plafond, bijna onzichtbaar tot hij gloeit](img:w-bromic-shoot-may-11-2023-54)
 
@@ -150,7 +150,7 @@ Ja, in de Marine-uitvoering, vervaardigd uit rvs AISI 316. Ontdek meer op de pag
 
 ### Wordt de bediening bij de verwarmer meegeleverd?
 
-Nee. Affinity-regelaars en de handbediende wandschakelaar worden apart verkocht, en elke installatie heeft er een nodig.[^s2]
+Nee. Affinity-regelaars en de Bromic Smart-Heat app worden apart verkocht, en elke installatie heeft er een nodig.[^s2]
 
 ### Op welke spanning werkt Platinum Electric?
 

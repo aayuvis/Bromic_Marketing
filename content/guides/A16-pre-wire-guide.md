@@ -71,7 +71,7 @@ sources:
 
 Picture your buyers on their first evening at home, stepping outside after dinner to a patio that is already warm. That evening starts at rough-in, with a few circuits, boxes and blocking that cost little while the ceiling is open and save a callback later.
 
-Run a dedicated branch circuit for each electric heater (or heater group, per the controller), sized from I = W ÷ V with conductors at 125% of the load[^s5]. Add a junction box and solid blocking at every heater, pole or recess location, a home run from each heater to the controller location, a box at the wall switch and, for built-in gas, a stubbed and capped line with an accessible shut-off. Settle all of it before framing.
+Run a dedicated branch circuit for each electric heater (or heater group, per the controller), sized from I = W ÷ V with conductors at 125% of the load[^s5]. Add a junction box and solid blocking at every heater, pole or recess location, a home run from each heater to the controller location, the local disconnecting means your electrician provides where the electrical code requires it and, for built-in gas, a stubbed and capped line with an accessible shut-off. Settle all of it before framing.
 
 ![Covered outdoor kitchen and bar warmed by heaters set flush into the ceiling](img:l-010-067)
 
@@ -137,7 +137,7 @@ A heater rated at 240 V draws less on 208 V, so use the rating of the model spec
 
 [[VERIFY: (1) whether Bromic electric heaters are classified under NEC Art. 424 or Art. 422 by most AHJs; (2) the breaker size and maximum heaters per circuit stated in each installation manual; (3) the Affinity controller's maximum load per channel and whether it sits between breaker and heaters — Trade sales + licensed electrician]]
 
-[[DIAGRAM: Single-line diagram: panel → dedicated breakers → Affinity controller (one channel per zone) → junction boxes at heaters; wall switch and Wi-Fi shown; conductor sizes left blank for the electrician.]]
+[[DIAGRAM: Single-line diagram: panel → dedicated breakers → Affinity controller (one channel per zone) → junction boxes at heaters; Wi-Fi shown; conductor sizes left blank for the electrician.]]
 
 ## Boxes And Blocking In The Right Place
 
@@ -177,7 +177,6 @@ On site:
 Affinity Smart-Heat® Controls let your buyers enjoy warmth exactly where, and when, they want it, so rough them in together with the heater circuits. Specify the matching control for every heater: an Affinity Smart-Heat On/Off or Dimmer controller (Platinum, Tungsten electric) or Eclipse controller (Eclipse). Wi-Fi and Bromic Smart-Heat app features require compatible Affinity Smart-Heat Controls, sold separately[^s2].
 
 - **Line voltage:** panel → Affinity controller → heaters, one controller channel per zone. [[VERIFY: controller wiring topology — Product team]]
-- **Wall switch:** controller → switch box at the threshold. [[VERIFY: line-voltage or low-voltage switch leg; box size — Product team]]
 - **Controller location:** accessible, protected, within Wi-Fi range; check the signal there before close-in. [[VERIFY: indoor/outdoor rating and mounting — Product team]]
 - **Integration:** controller → home-automation panel for Control4, Crestron or Lutron; compatibility varies and may need extra hardware[^s2].
 - **Spare conduit:** heater zone → controller location, so later zones or integration need no opened finishes.
@@ -223,7 +222,6 @@ A clean rough inspection keeps the schedule moving and the buyer's handover on t
 - [ ] Panel capacity checked; load added to Art. 220 calculation
 - [ ] Junction box at every heater; heights ≥ 72" wall, ≥ 96" ceiling
 - [ ] Home runs to the Affinity controller location
-- [ ] Wall-switch box at the threshold
 - [ ] Spare conduit to controller location
 - [ ] Wi-Fi coverage confirmed at controller
 
@@ -256,7 +254,6 @@ A clean rough inspection keeps the schedule moving and the buyer's handover on t
 |---|---|
 | Affinity controller(s) and channels | |
 | Controller location | |
-| Wall-switch location | |
 | Integration platform (Control4 / Crestron / Lutron / none) | |
 | Wi-Fi confirmed at controller | Y / N |
 

@@ -117,7 +117,7 @@ Louvered roofs and pergola frames tend to have shallow cavities. The [Low-Cleara
 
 ## Controls Planned Alongside The Roof
 
-Your controls deserve a place in the plan from the beginning. An Affinity Smart-Heat On/Off or Dimmer controller runs electric heaters by zone, with schedules and timers in the Bromic Smart-Heat app, while a manual wall switch is the simplest choice.[^s2][^s3] Wi-Fi and app features need compatible Affinity controls, sold separately.[^s4] Where the structure's lights and louvers already run on a home automation system, the Affinity expansion board connects the heaters to it as well. Explore the [controls overview](https://www.bromic.com/controls/) for the full range.
+Your controls deserve a place in the plan from the beginning. An Affinity Smart-Heat On/Off or Dimmer controller runs electric heaters by zone, with schedules and timers in the Bromic Smart-Heat app.[^s2][^s3] Wi-Fi and app features need compatible Affinity controls, sold separately.[^s4] Where the structure's lights and louvers already run on a home automation system, the Affinity expansion board connects the heaters to it as well. Explore the [controls overview](https://www.bromic.com/controls/) for the full range.
 
 ## Before The Structure Goes Up
 

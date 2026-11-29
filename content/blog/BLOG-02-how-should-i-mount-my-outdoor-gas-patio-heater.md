@@ -145,7 +145,6 @@ Sources: product pages[^s3][^s4]. Fix brackets and poles to structure rated for 
 Gas heaters still rely on electricity, and each takes a 110 V, 2 A supply for ignition and control[^s3][^s4]. Run that circuit alongside the gas line.
 
 - **The Affinity Smart-Heat On/Off controller** offers 1, 2 or 5 channels, with up to 10 gas heaters per channel[^s6]. Gas heaters are on/off only and do not dim[^s3].
-- **The manual wall switch** is rated 20 A, 120–277 V, with an indoor or outdoor kit[^s6].
 - **The expansion board** connects the system to a building management or home automation system[^s3].
 - **The Bromic Smart-Heat app** adds zones, schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s7].
 

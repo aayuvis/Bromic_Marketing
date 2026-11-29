@@ -227,10 +227,10 @@ Specs below come from the `site` blocks of `data/product-facts.json`, read from 
 | Collection | Fuel | Output | Coverage (approx.) | Mounting | Controls |
 |---|---|---|---|---|---|
 | Tungsten Smart-Heat Electric | Electric | 2000–6000 W | 65–160 ft² | Wall, ceiling, pole, recessed | Affinity On/Off or Dimmer controller |
-| Platinum Smart-Heat Electric | Electric | 2300–4500 W | 65–143 ft² | Wall, pole, recessed | Affinity On/Off or Dimmer controller, manual wall switch (sold separately) |
+| Platinum Smart-Heat Electric | Electric | 2300–4500 W | 65–143 ft² | Wall, pole, recessed | Affinity On/Off or Dimmer controller (sold separately) |
 | Eclipse Smart-Heat Electric | Electric | 2900 W | 121 ft² | Pole (twin standard; straight, curved, wall-mount poles) | Affinity Eclipse controller (enables the app) or Eclipse Dimmer Controller with remote |
 | Cobalt Smart-Heat Electric | Electric | 4000 / 6000 W | 130 / 160 ft² | [[VERIFY: Cobalt mounting options — Product team]] | Affinity On/Off or Dimmer controller |
-| Platinum Smart-Heat Gas | LPG or natural gas | 23,600 / 39,800 BTU | 160 / 215 ft² | Wall or ceiling | Affinity On/Off controller, manual wall switch (on/off only) |
+| Platinum Smart-Heat Gas | LPG or natural gas | 23,600 / 39,800 BTU | 160 / 215 ft² | Wall or ceiling | Affinity On/Off controller (on/off only) |
 | Tungsten Smart-Heat Gas | LPG or natural gas | Not published until confirmed | 160 / 215 ft² | Wall or ceiling, pivot arm | Affinity On/Off controller |
 | Eclipse Smart-Heat Freestanding | Electric | 2900 W | 121 ft² | Freestanding | Eclipse Dimmer Controller and remote included; app via the Bromic Heating app |
 | Tungsten Smart-Heat Freestanding | LPG or natural gas | 38,000 BTU (Lookbook 2026; the site says 38,500) | 215 ft² | Freestanding | [[VERIFY: freestanding gas controls — Product team]] |

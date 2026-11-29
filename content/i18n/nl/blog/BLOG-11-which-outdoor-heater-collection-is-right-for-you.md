@@ -99,7 +99,7 @@ sources:
     verified: false
 ---
 
-De juiste Bromic-verwarmer begint met drie vragen over je buitenruimte: hoe open die is (open, overdekt of half besloten), welke energiebron je hebt (elektrisch of gas) en hoe je de warmte wilt laten hangen of staan (verzonken, aan het plafond, aan de wand of vrijstaand). Elektrisch is op zijn plek op overdekte en half besloten terrassen, gas in grote, goed geventileerde ruimtes, en vrijstaand op open terrein zonder constructie erboven. Elke geïnstalleerde verwarmer krijgt zijn bediening – een Affinity Smart-Heat On/Off-, Dimmer- of Eclipse-regelaar, of een handbediende wandschakelaar.[^s1]
+De juiste Bromic-verwarmer begint met drie vragen over je buitenruimte: hoe open die is (open, overdekt of half besloten), welke energiebron je hebt (elektrisch of gas) en hoe je de warmte wilt laten hangen of staan (verzonken, aan het plafond, aan de wand of vrijstaand). Elektrisch is op zijn plek op overdekte en half besloten terrassen, gas in grote, goed geventileerde ruimtes, en vrijstaand op open terrein zonder constructie erboven. Elke geïnstalleerde verwarmer krijgt zijn bediening – een Affinity Smart-Heat On/Off-, Dimmer- of Eclipse-regelaar en de Bromic Smart-Heat app.[^s1]
 
 ## Werken terrasverwarmers buiten echt?
 
@@ -136,7 +136,7 @@ Twijfel je nog tussen elektrisch en gas? Lees [elektrische of gasterrasverwarmer
 
 **Tungsten Coastal en Select**, gelanceerd in oktober 2026, zijn nieuwe Tungsten-collecties voor ongeveer 6 tot 13 m², met Coastal vervaardigd uit zeewaterbestendig rvs 316 en Select met extra afwerkingen.[^s1]
 
-Bij de elektrische collecties werken Platinum, Tungsten en Cobalt met een Affinity On/Off-regelaar (volle warmte) of Dimmer-regelaar (warmte in stappen van 1%), of met een handbediende wandschakelaar.[^s9] Eclipse Electric werkt met de Affinity Eclipse-regelaar, die warmte en licht samen instelt.[^s6] [[VERIFY: of Eclipse Electric nog wordt geleverd met de Eclipse Dimmer Controller en afstandsbediening als alternatief voor de Affinity Eclipse-regelaar — productteam]]
+Bij de elektrische collecties werken Platinum, Tungsten en Cobalt met een Affinity On/Off-regelaar (volle warmte) of Dimmer-regelaar (warmte in stappen van 1%) en de Bromic Smart-Heat app.[^s9] Eclipse Electric werkt met de Affinity Eclipse-regelaar, die warmte en licht samen instelt.[^s6] [[VERIFY: of Eclipse Electric nog wordt geleverd met de Eclipse Dimmer Controller en afstandsbediening als alternatief voor de Affinity Eclipse-regelaar — productteam]]
 
 ![Verzonken Tungsten Electric-verwarmers in een verandaplafond](img:w-connecticut-privateresidence-tungstenelectri)
 
@@ -148,7 +148,7 @@ Bij de elektrische collecties werken Platinum, Tungsten en Cobalt met een Affini
 
 **Tungsten Freestanding Gas** levert ongeveer 11,1 kW over 20 m², op propaan of aardgas, met een kantelbare kop, wieltjes en een ontwerp dat omvallen tegengaat.[^s1] [[VERIFY: 11,1 kW (Lookbook) of 11,3 kW (productpagina) — productteam]]
 
-Gasverwarmers hebben open lucht om zich heen nodig: hun handleiding staat ze alleen toe in buitenruimtes, onder een dak met hoogstens twee wanden of, bij meer wanden, met minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest.[^s10] [[VERIFY: de ventilatieregel in de huidige handleiding van elke gasverwarmer – productteam]] Elektrische verwarmers verbranden niets en kennen zo'n regel niet. Gasverwarmers gaan aan en uit en dimmen niet, dus ze werken met een Affinity On/Off-regelaar, tot 10 verwarmers per kanaal, of met een handbediende wandschakelaar.[^s7] Een gekwalificeerde gasinstallateur sluit vaste gasverwarmers aan volgens NEN 1078; laat vrije afstanden en ventilatie controleren door je gemeente. [[VERIFY: actuele Nederlandse normen voor de installatie van buitenverwarmers — Bromic Benelux distributor]]
+Gasverwarmers hebben open lucht om zich heen nodig: hun handleiding staat ze alleen toe in buitenruimtes, onder een dak met hoogstens twee wanden of, bij meer wanden, met minstens 25% van het totale wandoppervlak volledig open en daarbovenop 30% van de rest.[^s10] [[VERIFY: de ventilatieregel in de huidige handleiding van elke gasverwarmer – productteam]] Elektrische verwarmers verbranden niets en kennen zo'n regel niet. Gasverwarmers gaan aan en uit en dimmen niet, dus ze werken met een Affinity On/Off-regelaar, tot 10 verwarmers per kanaal en de Bromic Smart-Heat app.[^s7] Een gekwalificeerde gasinstallateur sluit vaste gasverwarmers aan volgens NEN 1078; laat vrije afstanden en ventilatie controleren door je gemeente. [[VERIFY: actuele Nederlandse normen voor de installatie van buitenverwarmers — Bromic Benelux distributor]]
 
 ## Hoeveel verwarmers heeft je ruimte nodig?
 
@@ -165,7 +165,7 @@ Stralingswarmte (infrarood), die mensen direct verwarmt en goed standhoudt bij e
 Ja. Veel projecten combineren verzonken elektrische verwarmers boven de eettafel met een Eclipse boven de lounge, elk met een eigen zone en regelaar.
 
 ### Heb ik bediening nodig?
-Ja. Elke vaste verwarmer heeft een Affinity-regelaar of een handbediende wandschakelaar nodig, en de app, schema's en spraakbesturing vragen om compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht.[^s1] Bekijk het assortiment bediening op [bromic.nl](https://www.bromic.nl/).
+Ja. Elke vaste verwarmer heeft een Affinity-regelaar nodig, en de app, schema's en spraakbesturing vragen om compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht.[^s1] Bekijk het assortiment bediening op [bromic.nl](https://www.bromic.nl/).
 
 ### Waar zie ik het hele assortiment?
 Op [bromic.nl](https://www.bromic.nl/), waar je ook op energiebron kunt filteren: elektrisch en gas.

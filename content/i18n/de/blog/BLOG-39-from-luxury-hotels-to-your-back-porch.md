@@ -92,7 +92,7 @@ Das Ziel von Bromic sei es, so unser Gast, dass sich die Heizstrahler elegant in
 | [Platinum](https://www.bromic.com/platinum-collection/) | Elektro- und Gasmodelle, dazu eine seewasserbeständige Elektroversion | Bündig in eine fertige Decke eingelassen, oder an der Küste |
 | [Tungsten](https://www.bromic.com/tungsten-collection/) | Elektro- und Gasheizstrahler mit höherer Leistung und flexibler Montage | Größere Terrassen und Veranden, hohe Gewölbedecken |
 
-Jeder elektrische Heizstrahler wird mit einer Affinity Smart-Heat Steuerung kombiniert: einem On/Off- oder Dimmer-Steuergerät für Platinum und Tungsten, dem Eclipse-Steuergerät für Eclipse, dazu einem Wandschalter. Zeitpläne und Zonen über die Smart-Heat App setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind. Bauunternehmer sollten die Steuerung deshalb zusammen mit den Heizstrahlern kalkulieren und vorverkabeln.
+Jeder elektrische Heizstrahler wird mit einer Affinity Smart-Heat Steuerung kombiniert: einem On/Off- oder Dimmer-Steuergerät für Platinum und Tungsten, dem Eclipse-Steuergerät für Eclipse. Zeitpläne und Zonen über die Smart-Heat App setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind. Bauunternehmer sollten die Steuerung deshalb zusammen mit den Heizstrahlern kalkulieren und vorverkabeln.
 
 ## Dimensioniert und platziert für gleichmäßige Behaglichkeit
 

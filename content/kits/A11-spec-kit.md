@@ -250,7 +250,6 @@ B. Controllers, as scheduled on the drawings:
 1. [Affinity Smart-Heat On/Off controller] – on/off control of one or more heaters per zone.
 2. [Affinity Smart-Heat Dimmer controller] – variable output for Platinum and Tungsten heaters. [[VERIFY: dimmer compatibility per series and wattage — Product team]]
 3. [Affinity Smart-Heat Eclipse controller] – heat steps and rim lighting for Eclipse heaters.
-4. Manual wall switch at each zone, mounted at [__] in AFF, in a location visible from the heated area.
 
 C. App: Bromic Smart-Heat app for zones, schedules and timers. Wi-Fi connectivity and app features require compatible Affinity Smart-Heat Controls, sold separately.[^s1] Provide Wi-Fi coverage at controller locations. [[VERIFY: network requirements (band, signal strength) — Product team]]
 
@@ -297,10 +296,9 @@ E. Run control wiring and network per the controller manufacturer's requirements
 **3.5 COMMISSIONING**
 
 A. Energise each zone; confirm every heater reaches operating output and every controller step (on/off, dimmer levels, Eclipse heat steps and rim lighting) responds.
-B. Confirm the wall switch overrides as intended.
-C. Set up the Smart-Heat app: zones named to match the drawings, schedules and timers per the Owner's operating hours.
-D. Test any third-party integration end to end.
-E. Record measured voltage and current per circuit in the commissioning report.
+B. Set up the Smart-Heat app: zones named to match the drawings, schedules and timers per the Owner's operating hours.
+C. Test any third-party integration end to end.
+D. Record measured voltage and current per circuit in the commissioning report.
 
 **3.6 DEMONSTRATION**
 
@@ -323,7 +321,7 @@ A few clear details on the drawings are what let a recessed heater sit perfectly
 
 [[DIAGRAM: section through a timber or plaster soffit showing a recessed Platinum heater in its recess kit, blocking, cavity depth tag, ceiling finish line, junction box, clearance dimensions as tags]]
 
-**D2 Wall-mount elevation.** Bracket, mounting height above finished floor, tilt, clearance to ceiling and openings, conduit entry, wall switch location.
+**D2 Wall-mount elevation.** Bracket, mounting height above finished floor, tilt, clearance to ceiling and openings, conduit entry.
 
 [[DIAGRAM: elevation of a wall-mounted heater with mounting height tag (min. per manual), tilt angle, ceiling clearance tag, conduit entry and controller location]]
 
@@ -333,7 +331,7 @@ A few clear details on the drawings are what let a recessed heater sit perfectly
 
 **D4 Coverage plan.** Heater positions with approximate coverage footprints over the furniture plan, zones, circuits, controller and switch locations.
 
-[[DIAGRAM: plan of a dining terrace with furniture, heater symbols, approximate coverage footprints, zone boundaries, circuit tags and Affinity controller / wall switch locations]]
+[[DIAGRAM: plan of a dining terrace with furniture, heater symbols, approximate coverage footprints, zone boundaries, circuit tags and Affinity controller locations]]
 
 ![A heater recessed into a white coastal ceiling](img:l-005-022)
 

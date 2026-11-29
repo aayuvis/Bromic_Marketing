@@ -178,7 +178,7 @@ Auf der Baustelle:
 
 ## Die Steuerung verkabeln
 
-Mit den Affinity Smart-Heat® Controls genießen Ihre Käufer die Wärme genau dort und dann, wann sie sie möchten; bereiten Sie sie deshalb zusammen mit den Stromkreisen der Heizstrahler vor. Legen Sie für jeden Heizstrahler die passende Steuerung fest: ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät (Platinum, Tungsten Elektro) oder das Eclipse Steuergerät (Eclipse), dazu einen Wandschalter. WLAN- und Bromic-Smart-Heat-App-Funktionen erfordern kompatible Affinity Smart-Heat Steuerungen, die separat erhältlich sind[^s2]. Prüfen Sie das WLAN-Signal am Ort des Steuergeräts, bevor geschlossen wird.
+Mit den Affinity Smart-Heat® Controls genießen Ihre Käufer die Wärme genau dort und dann, wann sie sie möchten; bereiten Sie sie deshalb zusammen mit den Stromkreisen der Heizstrahler vor. Legen Sie für jeden Heizstrahler die passende Steuerung fest: ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät (Platinum, Tungsten Elektro) oder das Eclipse Steuergerät (Eclipse). WLAN- und Bromic-Smart-Heat-App-Funktionen erfordern kompatible Affinity Smart-Heat Steuerungen, die separat erhältlich sind[^s2]. Prüfen Sie das WLAN-Signal am Ort des Steuergeräts, bevor geschlossen wird.
 
 - **Netzspannung:** Verteilung → Affinity Steuergerät → Heizstrahler. Ein Kanal des Steuergeräts je Zone. [[VERIFY: Verdrahtungsschema des Steuergeräts — Produktteam]]
 - **Wandschalter:** Steuergerät → Schalterdose an der Tür. [[VERIFY: Schaltleitung in Netz- oder Kleinspannung; Dosengröße — Produktteam]]

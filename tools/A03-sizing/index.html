@@ -222,7 +222,7 @@ input[type=range]:focus-visible { outline: 2px solid var(--flame); outline-offse
 .fam .pic { aspect-ratio: 4 / 3; background: #fff; display: flex; align-items: center; justify-content: center; overflow: hidden; outline: 1px solid var(--hair); outline-offset: -1px; transition: outline-color .2s; }
 .fam:hover .pic { outline-color: #C9C5BF; }
 .fam:has(input:checked) .pic { outline: 1px solid var(--ink); }
-.fam .pic > img { max-width: 84%; max-height: 84%; object-fit: contain; transition: transform .4s ease; }
+.fam .pic > img { max-width: 84%; max-height: 84%; object-fit: contain; mix-blend-mode: multiply; transition: transform .4s ease; }
 .fam:hover .pic > img { transform: scale(1.04); }
 .fam .mosaic { display: grid; grid-template-rows: 1fr 1fr; grid-template-columns: 1fr 1fr; width: 100%; height: 100%; }
 .fam .mosaic img { width: 100%; height: 100%; min-height: 0; object-fit: contain; padding: 8px; }
@@ -234,6 +234,15 @@ input[type=range]:focus-visible { outline: 2px solid var(--flame); outline-offse
 .prefs { margin-top: 24px; display: grid; gap: 18px; grid-template-columns: repeat(2, max-content); }
 .mount-field { display: grid; gap: 10px; margin: 0 0 26px; }
 .mount-field .hint { font-size: .84rem; font-weight: 300; color: var(--steel-ink); }
+.sub-q.sub-first { margin-top: 0; }
+.variant-field { display: grid; gap: 8px; margin-top: 22px; max-width: 320px; }
+.variant-field select { font: 400 1.05rem/1.2 var(--serif); color: var(--ink); background: var(--white); border: 0; border-bottom: 1px solid var(--ink);
+  padding: 8px 28px 8px 0; min-height: 42px; border-radius: 0; -webkit-appearance: none; appearance: none; cursor: pointer;
+  background-image: linear-gradient(45deg, transparent 50%, var(--ink) 50%), linear-gradient(135deg, var(--ink) 50%, transparent 50%);
+  background-position: calc(100% - 12px) 55%, calc(100% - 7px) 55%; background-size: 5px 5px; background-repeat: no-repeat; }
+.variant-field select:focus-visible { outline: 0; border-bottom: 2px solid var(--flame); }
+.kit-alt { margin: 18px 0 4px; font: 500 .62rem/1.3 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--steel-ink); }
+.fam .count.off b { color: var(--steel-ink); }
 
 /* ---- the stage: view bar, the plan or 3D, the result ---- */
 .vbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
@@ -284,7 +293,7 @@ input[type=range]:focus-visible { outline: 2px solid var(--flame); outline-offse
 .big small { display: block; font: 500 .64rem/1 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--steel-ink); margin-top: 12px; }
 .pick { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 18px; align-items: center; border-left: 1px solid var(--hair); padding-left: 24px; }
 .pick .ph { aspect-ratio: 1; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #fff; }
-.pick .ph img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.pick .ph img { max-width: 100%; max-height: 100%; object-fit: contain; mix-blend-mode: multiply; }
 .pick .nm { font: 400 1.22rem/1.25 var(--serif); color: var(--ink); }
 .pick .meta { font-size: .8rem; font-weight: 300; color: var(--steel-ink); margin-top: 6px; line-height: 1.5; }
 .ctl-line { margin: 0; padding-top: 12px; border-top: 1px solid var(--hair); font-size: .82rem; font-weight: 300; color: var(--ink2); line-height: 1.55; }
@@ -301,7 +310,7 @@ input[type=range]:focus-visible { outline: 2px solid var(--flame); outline-offse
 .spec-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 0 56px; }
 .spec-hero { display: grid; gap: 18px; align-content: start; }
 .spec-hero .ph { aspect-ratio: 16 / 9; background: #fff; display: flex; align-items: center; justify-content: center; outline: 1px solid var(--hair); outline-offset: -1px; }
-.spec-hero .ph img { max-width: 80%; max-height: 80%; object-fit: contain; }
+.spec-hero .ph img { max-width: 80%; max-height: 80%; object-fit: contain; mix-blend-mode: multiply; }
 .spec-hero .nm { font: 400 1.4rem/1.25 var(--serif); margin: 0; }
 .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; margin: 0; }
 .facts div { border-top: 1px solid var(--hair); padding: 10px 0 12px; }
@@ -313,7 +322,7 @@ input[type=range]:focus-visible { outline: 2px solid var(--flame); outline-offse
 .kit-item { display: grid; grid-template-columns: 72px 64px minmax(0, 1fr); align-items: center; gap: 18px; padding: 14px 0; border-top: 1px solid var(--hair); }
 .kit-item:last-child { border-bottom: 1px solid var(--hair); }
 .kit-item .ph { width: 72px; height: 72px; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #fff; }
-.kit-item .ph img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.kit-item .ph img { max-width: 100%; max-height: 100%; object-fit: contain; mix-blend-mode: multiply; }
 .kit-item .ph.icon svg { width: 34px; height: 42px; }
 .kit-item .q { font: 400 2rem/1 var(--serif); color: var(--ink); white-space: nowrap; }
 .kit-item .d { font-size: .9rem; font-weight: 300; line-height: 1.4; color: var(--ink); }
@@ -395,7 +404,6 @@ input[type=range]:focus-visible { outline: 2px solid var(--flame); outline-offse
   <header class="masthead">
     <span class="eyebrow">Sizing calculator</span>
     <h1>How many heaters does your space need?</h1>
-    <p class="lede">Shape your outdoor space below and we will show you how many heaters it needs, where they belong and the Affinity Smart-Heat® Controls that bring them to life.</p>
   </header>
 
   <div class="layout">
@@ -433,18 +441,9 @@ input[type=range]:focus-visible { outline: 2px solid var(--flame); outline-offse
       </section>
 
       <section class="step" aria-labelledby="s3">
-        <div class="step-h"><span class="n">03</span><h2 id="s3">Cover and climate</h2></div>
+        <div class="step-h"><span class="n">03</span><h2 id="s3">Your evenings</h2></div>
         <div class="step-body">
-          <div class="tiles enclosures" id="enclosure-tiles" role="radiogroup" aria-label="Overhead cover"></div>
-          <p class="hint-line" id="enclosure-hint"></p>
-          <fieldset class="sub-q" id="walls-field">
-            <legend class="k">For gas: how many walls are around it?</legend>
-            <div class="chips" id="walls-chips"></div>
-            <p class="hint-line" id="walls-hint"></p>
-            <p class="hint-line" id="gas-note"></p>
-          </fieldset>
-          <p class="hint-line" id="electric-note" hidden></p>
-          <fieldset class="sub-q">
+          <fieldset class="sub-q sub-first">
             <legend class="k">How cold are the evenings you heat?</legend>
             <div class="chips" id="climate-chips"></div>
             <p class="hint-line" id="climate-hint"></p>
@@ -456,6 +455,15 @@ input[type=range]:focus-visible { outline: 2px solid var(--flame); outline-offse
         <div class="step-h"><span class="n">04</span><h2 id="s4">The heater</h2></div>
         <div class="step-body">
           <div class="tiles families" id="family-tiles" role="radiogroup" aria-labelledby="s4"></div>
+          <div class="variant-field" id="variant-field" hidden>
+            <label class="k" for="variant">Output</label>
+            <select id="variant" name="variant"></select>
+          </div>
+          <fieldset class="sub-q" id="walls-field" hidden>
+            <legend class="k">For gas: how many walls are around it?</legend>
+            <div class="chips" id="walls-chips"></div>
+            <p class="hint-line" id="walls-hint"></p>
+          </fieldset>
           <div class="prefs" id="prefs">
             <fieldset><legend class="k">Fuel</legend>
               <div class="chips">
@@ -473,8 +481,8 @@ input[type=range]:focus-visible { outline: 2px solid var(--flame); outline-offse
         </div>
       </section>
 
-      <section class="step" aria-labelledby="s5">
-        <div class="step-h"><span class="n">05</span><h2 id="s5">Mounting, height and zones</h2></div>
+      <section class="step" aria-labelledby="s5" id="step5">
+        <div class="step-h"><span class="n">05</span><h2 id="s5">Mounting and height</h2></div>
         <div class="step-body">
           <div class="mount-field" id="mount-field">
             <span class="k">How the heaters are mounted</span>
@@ -483,19 +491,17 @@ input[type=range]:focus-visible { outline: 2px solid var(--flame); outline-offse
           </div>
           <div class="dims">
             <div class="dim" data-field="mount_height_ft" id="height-field">
-              <label class="k" for="mount_height_ft">Mount height</label>
+              <label class="k" for="mount_height_ft" id="height-label">Ceiling height</label>
               <div class="row"><span class="num"><input id="mount_height_ft" name="mount_height_ft" type="number" inputmode="decimal" min="5" max="30" step="0.5" aria-describedby="mount_height_ft-err"></span>
-                <input type="range" min="5" max="20" step="0.5" data-for="mount_height_ft" aria-label="Mount height slider"></div>
-              <span class="hint">Where built-in heaters would go, on the wall or ceiling.</span>
+                <input type="range" min="7" max="24" step="0.5" data-for="mount_height_ft" aria-label="Height slider"></div>
               <span class="err" id="mount_height_ft-err"></span>
             </div>
-            <div class="dim" data-field="zones">
-              <label class="k" for="zones">Zones</label>
-              <div class="row"><span class="num nu"><input id="zones" name="zones" type="number" inputmode="numeric" min="1" max="20" step="1"></span>
-                <input type="range" min="1" max="8" step="1" data-for="zones" aria-label="Zones slider"></div>
-              <span class="hint">Areas you switch or dim on their own, such as dining and lounge.</span>
-            </div>
           </div>
+          <fieldset class="sub-q" id="phase-field" hidden>
+            <legend class="k" id="phase-legend"></legend>
+            <div class="chips" id="phase-chips"></div>
+            <p class="hint-line" id="phase-hint"></p>
+          </fieldset>
         </div>
       </section>
     </form>
@@ -2112,16 +2118,17 @@ function init() {
   const d = Logic.defaults(CONFIG);
   $('#shape-tiles').innerHTML = CONFIG.shapes.map((s) => tile('shape', s.id, s.id === d.shape,
     `<svg viewBox="0 0 72 50" aria-hidden="true">${SHAPE_ICON[s.id]}</svg><span class="t">${esc(s.name)}</span><span class="s">${esc(SHAPE_SUB[s.id] || '')}</span>`)).join('');
-  $('#enclosure-tiles').innerHTML = Object.entries(CONFIG.enclosure).map(([k, e]) => tile('enclosure', k, k === d.enclosure,
-    `<svg viewBox="0 0 72 48" aria-hidden="true">${ENC_ICON[k] || ''}</svg><span class="t">${esc(e.label)}</span>`)).join('');
   $('#mount-chips').innerHTML = Logic.MOUNTS.map((k) =>
     `<label class="chip" data-c="${k}"><input type="radio" name="mount" value="${k}"${k === d.mount ? ' checked' : ''}><span class="dot" aria-hidden="true"></span>${esc(CONFIG.mounts[k].label)}</label>`).join('');
   $('#climate-chips').innerHTML = Object.entries(CONFIG.climate).map(([k, c]) =>
     `<label class="chip" data-c="${k}"><input type="radio" name="climate" value="${k}"${k === d.climate ? ' checked' : ''}><span class="dot" aria-hidden="true"></span>${esc(c.label)}</label>`).join('');
   $('#walls-chips').innerHTML = Logic.WALLS.map((k) =>
     `<label class="chip"><input type="radio" name="walls" value="${k}"${k === d.walls ? ' checked' : ''}>${esc(CONFIG.outdoor_rule.walls[k].label)}</label>`).join('');
-  $('#gas-note').textContent = CONFIG.outdoor_rule.gas_note;
-  $('#electric-note').textContent = CONFIG.outdoor_rule.electric_note;
+  const TP = CONFIG.controls.three_phase;
+  $('#phase-legend').textContent = TP.label;
+  $('#phase-hint').textContent = TP.hint;
+  $('#phase-chips').innerHTML = Logic.THREE_PHASE.map((k) =>
+    `<label class="chip"><input type="radio" name="three_phase" value="${k}"${k === d.three_phase ? ' checked' : ''}>${esc(TP.choices[k])}</label>`).join('');
   const mosaic = CONFIG.families.filter((f) => f.image).slice(0, 4).map((f) => `<img src="${img(f.image)}" alt="">`).join('');
   $('#family-tiles').innerHTML = CONFIG.families.map((f) => tile('family', f.id, f.id === d.family,
     `<span class="pic">${f.image ? `<img src="${img(f.image)}" alt="${esc(f.name)} heater" loading="lazy">` : `<span class="mosaic" aria-hidden="true">${mosaic}</span>`}</span>
@@ -2133,7 +2140,7 @@ function init() {
         <input type="range" min="4" max="${k === 'arm_w_ft' ? 30 : 80}" step="1" data-for="${k}" aria-label="slider"></div>
       <span class="err" id="${k}-err"></span>
     </div>`).join('');
-  for (const k of ['length_ft', 'width_ft', 'arm_l_ft', 'arm_w_ft', 'diameter_ft', 'mount_height_ft', 'zones']) form.elements[k].value = LEN_KEYS.includes(k) ? toShow(d[k]) : d[k];
+  for (const k of ['length_ft', 'width_ft', 'arm_l_ft', 'arm_w_ft', 'diameter_ft', 'mount_height_ft']) form.elements[k].value = LEN_KEYS.includes(k) ? toShow(d[k]) : d[k];
   form.querySelectorAll('.dim .num:not(.nu)').forEach((n) => (n.dataset.u = Region.uLen(RC)));
   if (RC.metric) form.querySelectorAll('input[type=range][data-for]').forEach((r) => {
     if (!LEN_KEYS.includes(r.dataset.for)) return;
@@ -2150,12 +2157,13 @@ function init() {
     if (t.type === 'range') { form.elements[t.dataset.for].value = t.value; }
     else if (t.type === 'number') syncRanges();
     if (t.name === 'shape') applyPreset(t.value);
+    if (t.name === 'family') form.elements.variant.value = 'auto';
     update();
   });
-  form.addEventListener('change', (e) => { if (e.target.name === 'shape') { applyPreset(e.target.value); update(); } });
+  form.addEventListener('change', (e) => { if (e.target.name === 'shape') { applyPreset(e.target.value); update(); } if (e.target.name === 'variant') update(); });
   $('#spec').addEventListener('click', (e) => {
     const b = e.target.closest('[data-pick]'); if (!b) return;
-    const r = form.querySelector(`input[name=family][value="${b.dataset.pick}"]`); if (r) { r.checked = true; update(); }
+    const r = form.querySelector(`input[name=family][value="${b.dataset.pick}"]`); if (r) { r.checked = true; form.elements.variant.value = 'auto'; update(); }
   });
   $('#stage').addEventListener('click', (e) => {
     const vb = e.target.closest('[data-view]'), lb = e.target.closest('[data-light]');
@@ -2225,7 +2233,7 @@ function syncRanges() {
 function readInputs() {
   const f = form.elements;
   const o = {};
-  for (const k of ['shape', 'family', 'length_ft', 'width_ft', 'arm_l_ft', 'arm_w_ft', 'diameter_ft', 'enclosure', 'walls', 'climate', 'mount', 'mount_height_ft', 'fuel', 'style', 'zones']) o[k] = LEN_KEYS.includes(k) && f[k].value !== '' ? toFeet(f[k].value) : f[k].value;
+  for (const k of ['shape', 'family', 'variant', 'length_ft', 'width_ft', 'arm_l_ft', 'arm_w_ft', 'diameter_ft', 'walls', 'climate', 'mount', 'mount_height_ft', 'fuel', 'style', 'three_phase']) o[k] = LEN_KEYS.includes(k) && f[k].value !== '' ? toFeet(f[k].value) : f[k] ? f[k].value : undefined;
   return o;
 }
 
@@ -2241,7 +2249,7 @@ function showErrors(errors) {
 
 const plural = (n, w) => `${n} ${RC.lang === 'en' ? w + (n === 1 ? '' : 's') : T(n === 1 ? w : w + 's')}`;
 const controlsText = (c) => c.items.map((i) => `${i.qty} × ${i.name}`).join('; ');
-const shortName = (n) => n.replace(/\s*\[\[VERIFY[^\]]*\]\]/g, '').replace(/\s*\((controllers come|dimming is not|zones, schedules)[^)]*\)/i, '');
+const shortName = (n) => n.replace(/\s*\[\[VERIFY[^\]]*\]\]/g, '').replace(/\s*\((zones, schedules)[^)]*\)/i, '');
 
 let frame = 0;
 function update() {
@@ -2254,18 +2262,28 @@ function update() {
   });
   const fam = FAM[raw.family] || FAM.any;
   $('#prefs').hidden = raw.family !== 'any';
-  // The openness rule is a gas rule (owner, 28 Nov 2026): under a roof, gas asks about the walls; electric shows a note instead.
+  // The planner assumes a covered space (owner, 29 Nov 2026). The openness rule is a gas rule: the walls question shows only
+  // when gas is the chosen fuel.
   const fuel = raw.family !== 'any' ? fam.fuel : raw.fuel;
-  const roofed = raw.enclosure !== 'open';
-  $('#walls-field').hidden = !roofed || fuel === 'electric';
-  $('#electric-note').hidden = !roofed || fuel !== 'electric';
+  $('#walls-field').hidden = fuel !== 'gas';
   $('#walls-hint').textContent = (CONFIG.outdoor_rule.walls[raw.walls] || CONFIG.outdoor_rule.walls.two).hint;
   const style = raw.family !== 'any' ? fam.style : raw.style;
-  $('#height-field').hidden = style === 'freestanding';
-  $('#mount-field').hidden = style === 'freestanding';
-  { const mk = (form.elements.mount && form.elements.mount.value) || 'recessed'; $('#mount-hint').textContent = CONFIG.mounts[mk] ? CONFIG.mounts[mk].note : ''; }
-  $('#enclosure-hint').textContent = CONFIG.enclosure[raw.enclosure].hint;
+  $('#step5').hidden = style === 'freestanding';
+  { const mk = (form.elements.mount && form.elements.mount.value) || 'recessed'; $('#mount-hint').textContent = CONFIG.mounts[mk] ? CONFIG.mounts[mk].note : '';
+    $('#height-label').textContent = mk === 'wall' ? 'Height on the wall' : 'Ceiling height'; }
   $('#climate-hint').textContent = CONFIG.climate[raw.climate].hint;
+  // the output (wattage) dropdown: only the outputs the chosen model is made in
+  const models = CONFIG.products.filter((p) => p.family === raw.family);
+  $('#variant-field').hidden = models.length < 2;
+  if (models.length > 1) {
+    const sel = form.elements.variant, keep = models.some((p) => p.id === raw.variant) ? raw.variant : 'auto';
+    const best = Logic.size({ ...raw, variant: 'auto' }, CONFIG);
+    const cnt = (id) => { const rr = Logic.size({ ...raw, variant: id }, CONFIG); const o = rr.ok && rr.options[0]; return !o ? '' : o.excluded ? ' – not at this height' : o.count != null ? ` – ${o.count} ${o.count === 1 ? 'heater' : 'heaters'}` : ''; };
+    $('#variant-field label').textContent = models[0].fuel === 'gas' ? 'Model' : 'Output';
+    sel.innerHTML = `<option value="auto">Best fit${best.ok && best.recommended ? ` (${best.recommended.size_label || ''})` : ''}</option>` +
+      models.map((p) => `<option value="${p.id}">${esc(p.size_label || p.name)}${esc(cnt(p.id))}</option>`).join('');
+    sel.value = keep; raw.variant = keep;
+  } else raw.variant = 'auto';
 
   // live count on every heater card
   for (const f of CONFIG.families) {
@@ -2275,9 +2293,9 @@ function update() {
     if (!rr.ok) { el.textContent = ''; continue; }
     if (rr.blocked) { el.textContent = 'Outdoor areas only'; continue; }
     const rec = rr.recommended;
-    const soon = rr.options.find((o) => o.count_range);
-    el.innerHTML = rec ? `<b>${rec.count}</b> ${rec.count === 1 ? 'heater' : 'heaters'}`
-      : soon ? 'Coming soon' : 'Design team sizes';
+    el.classList.toggle('off', !rec);
+    el.innerHTML = rec ? `<b>${rec.count}</b> ${rec.count === 1 ? 'heater' : 'heaters'}${rec.status === 'coming-soon' && rec.launch ? ` · ${esc(rec.launch)}` : ''}`
+      : rr.options.length && rr.options.every((o) => o.excluded) ? 'Ceiling too high' : 'Design team sizes';
   }
 
   const r = Logic.size(raw, CONFIG);
@@ -2291,6 +2309,7 @@ function update() {
     peek('', 'Enter the size of your space');
     return;
   }
+  $('#phase-field').hidden = !(r.recommended && r.recommended.controls.asks_three_phase);
   r.furniture = furnish(r);
   r.fuelShown = fuel;
   VIEW.last = r;
@@ -2298,6 +2317,7 @@ function update() {
   $('#area-aside').textContent = Region.fmtArea(r.area, RC);
   // the glows ease in only when the heaters change, never on every keystroke of the same plan
   const key = [r.recommended && r.recommended.id, (r.placement || []).length, r.radius_ft, r.input.shape].join('|');
+  if (!r.recommended) $('#phase-field').hidden = true;
   $('#plan').innerHTML = planSvg(r, { evening: VIEW.evening, fresh: key !== VIEW.lastKey && !REDUCED });
   VIEW.lastKey = key;
   $('#legend').innerHTML = r.recommended ? `<i></i><span>${esc(T('legend', { a: Region.fmtArea(r.recommended.coverage_effective, RC) }))}</span>` : '';

@@ -144,7 +144,7 @@ Een elektrische verwarmer heeft spanningvoerende delen achter het front, en het 
 
 ## Ook je bediening heeft een classificatie
 
-Elke verwarmer wordt aangestuurd door zijn regelaar – een Affinity Smart-Heat On/Off- of Dimmer-regelaar, de Eclipse-regelaar voor Eclipse, of een handbediende wandschakelaar.[^s7] Wifi- en Smart-Heat app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht.[^s8] Plan de plek van de regelaar net zo zorgvuldig als die van de verwarmer zelf. De On/Off-regelaar heeft IP54,[^s7] dus monteer hem waar de handleiding dat toestaat, en ver weg van elke plek waar hij doorweekt kan raken.
+Elke verwarmer wordt aangestuurd door zijn regelaar – een Affinity Smart-Heat On/Off- of Dimmer-regelaar, de Eclipse-regelaar voor Eclipse.[^s7] Wifi- en Smart-Heat app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht.[^s8] Plan de plek van de regelaar net zo zorgvuldig als die van de verwarmer zelf. De On/Off-regelaar heeft IP54,[^s7] dus monteer hem waar de handleiding dat toestaat, en ver weg van elke plek waar hij doorweekt kan raken.
 
 De classificatie is het vertrekpunt, en de installatiehandleiding van elk model regelt de rest. Volg die en laat de installatie controleren door je gemeente en een erkend elektrotechnisch installateur, volgens NEN 1010. [[VERIFY: geldende Nederlandse voorschriften voor de installatie van buitenverwarmers — Bromic Benelux distributor]]
 

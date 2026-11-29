@@ -70,7 +70,7 @@ Caring for an outdoor heater is simple when you do it with the heater switched o
 
 Our own guidance, in order:[^s1]
 
-1. **Switch off and let it cool.** Isolate an electric heater at its wall switch or breaker, and close the gas supply on a gas heater.
+1. **Switch off and let it cool.** Switch an electric heater off at its controller and isolate it at the breaker, and close the gas supply on a gas heater.
 2. **Clear the area.** Remove anything flammable and any debris, nests or fallen leaves around and above the heater.
 3. **Ventilate.** Gas heaters need open air to disperse exhaust.
 4. **Check gas connections for leaks** by brushing a soapy water solution over them. Bubbles mean a leak, so shut off the gas and call a professional straight away.

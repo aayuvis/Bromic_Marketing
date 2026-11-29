@@ -157,7 +157,7 @@ Today the courtyard hosts meetings and brainstorming sessions, quiet individual 
 Heat serves an office best when it is treated as a building system, planned with zones and schedules from the first drawing.
 
 - **Heaters.** Platinum Smart-Heat Electric (2300, 3400 or 4500 W, approx. 65–143 ft² each) can be recessed, surface-mounted or hung from poles[^s6], and runs on 208 V or 220–240 V supplies[^s9].
-- **Controls.** Affinity Smart-Heat On/Off or Dimmer controllers come in 1, 2 or 5 channels at up to 6 kW per channel[^s7], so each seating group becomes its own zone. A manual wall switch per zone and the Bromic Smart-Heat app complete the system, with schedules that follow building hours. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately. Integration with a building's control system is possible; compatibility varies by system[^s6].
+- **Controls.** Affinity Smart-Heat On/Off or Dimmer controllers come in 1, 2 or 5 channels at up to 6 kW per channel[^s7], so each seating group becomes its own zone. The Bromic Smart-Heat app completes the system, with schedules that follow building hours. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately. Integration with a building's control system is possible; compatibility varies by system[^s6].
 - **Code.** US electric heater circuits are installed to NFPA 70, the National Electrical Code[^s8]. Confirm circuits, mounting heights and permits with the local building authority and a licensed electrician.
 
 For a layout and coverage drawings, start with [Design Your Space](https://www.bromic.com/design-your-space/). Specification files are on the [architects and designers](https://www.bromic.com/architects-designers/) page.

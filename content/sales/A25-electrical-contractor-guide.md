@@ -63,7 +63,7 @@ sources:
     title: "Affinity Smart-Heat controllers and expansion board product pages"
     year: 2026
     url: https://www.bromic.com/product/affinity-smart-heat-on-off-controllers/
-    supports: "On/Off and Dimmer controllers 6 kW per channel at 208–277 V; On/Off IP54; Eclipse controller one heater per channel; wall switch 20 A, 120–277 V; expansion board adds Ethernet and 0–10 V for BMS and home automation; UL 60730-1 and CAN/CSA E60730-1"
+    supports: "On/Off and Dimmer controllers 6 kW per channel at 208–277 V; On/Off IP54; Eclipse controller one heater per channel; expansion board adds Ethernet and 0–10 V for BMS and home automation; UL 60730-1 and CAN/CSA E60730-1"
     verified: false
   - id: s7
     publisher: Bromic Heating
@@ -156,7 +156,6 @@ Every Bromic heater is paired with Affinity Smart-Heat® Controls, so the warmth
 - **Affinity Smart-Heat On/Off controller.** Switches heaters on and off by zone, by app. Plan for 6 kW per channel at 208–277 V; IP54 enclosure.[^s6]
 - **Affinity Smart-Heat Dimmer controller.** Sets heat output by zone, so owners turn it down on mild nights. Plan for 6 kW per channel at 208–277 V.[^s6]
 - **Affinity Eclipse controller.** Runs Eclipse heat and rim lighting. Plan for one Eclipse heater per channel.[^s6]
-- **Manual wall switch.** Local on and off, single or dual. Plan for 20 A, 120–277 V; indoor or outdoor kit.[^s6]
 - **Bromic Smart-Heat app.** Zones, schedules and timers from a phone. Plan for Wi-Fi coverage at the controller.[^s7]
 - **Affinity expansion board.** Ethernet and 0–10 V for a building management or home automation system. Built into the 5-channel controller; BMS mode turns off the app.[^s6]
 
@@ -173,7 +172,7 @@ The 4000 W and 6000 W Tungsten heaters have two elements that can be controlled 
 - [ ] Supply voltage confirmed for every heater (208, 240 or 277 V).
 - [ ] One dedicated circuit per heater or per controller channel, sized from the installation manual and the code.
 - [ ] Controller location chosen: dry, reachable, inside Wi-Fi range if the app is used.
-- [ ] Box and cable run to every wall switch.
+- [ ] The local disconnecting means your electrician provides where the electrical code requires it, located on the plan.
 - [ ] Recess framing or suspension pole fixing agreed with the builder.[^s4]
 - [ ] Integration with the home or building system confirmed with the integrator.
 

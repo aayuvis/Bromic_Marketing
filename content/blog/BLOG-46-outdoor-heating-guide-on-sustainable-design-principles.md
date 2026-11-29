@@ -110,7 +110,7 @@ Controls turn a heater into a carefully managed load, which is why they belong i
 - **Warmth on a schedule.** The Bromic Smart-Heat app sets schedules and timers by zone[^s3], so warmth follows opening hours or the household's evenings and is never left running by a forgotten switch.
 - **Seamless integration.** Affinity controls connect with Control4, Crestron and Lutron, among others. Compatibility varies by system and may need additional integration hardware[^s3].
 
-Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s3]. A manual wall switch belongs in every zone as well.
+Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s3].
 
 ## Electric Or Gas In A Low-Carbon Building
 

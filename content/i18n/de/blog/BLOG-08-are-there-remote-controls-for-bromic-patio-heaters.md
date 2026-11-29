@@ -92,7 +92,7 @@ sources:
     verified: true
 ---
 
-Heute ist Ihr Smartphone die Fernbedienung. Bromics aktuelle Steuerung ist die Affinity Smart-Heat Serie mit On/Off-, Dimmer- und Eclipse-Steuergeräten, die Sie über die Bromic App, per Sprache über Alexa oder Google Home oder über einen manuellen Wandschalter bedienen.[^s1] Affinity-Steuergeräte werden ohne Handfernbedienung geliefert, denn die App tritt an ihre Stelle.[^s1] Jeder installierte Heizstrahler wird mit einer dieser Steuerungen kombiniert, die separat erhältlich sind und nach Heizstrahlertyp und Last ausgewählt werden.
+Heute ist Ihr Smartphone die Fernbedienung. Bromics aktuelle Steuerung ist die Affinity Smart-Heat Serie mit On/Off-, Dimmer- und Eclipse-Steuergeräten, die Sie über die Bromic App, per Sprache über Alexa oder Google Home bedienen.[^s1] Affinity-Steuergeräte werden ohne Handfernbedienung geliefert, denn die App tritt an ihre Stelle.[^s1] Jeder installierte Heizstrahler wird mit einer dieser Steuerungen kombiniert, die separat erhältlich sind und nach Heizstrahlertyp und Last ausgewählt werden.
 
 ![Das Affinity On/Off-Steuergerät neben der Bromic App](img:w-affinity-onoff)
 

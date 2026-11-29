@@ -78,8 +78,6 @@ The Bromic heating app, listed in the stores as Bromic Smart-Heat, lets you run 
 | A 2.4 GHz Wi-Fi network, or Ethernet | Remote control, schedules and voice need a network connection[^s2][^s4] |
 | One email address for the site owner | The account and the Admin role sit on it[^s1] |
 
-A manual wall switch is a complete control in its own right, though it does not connect to the app.[^s2]
-
 ## Setting Up The App
 
 1. **Install the app** from the App Store or Google Play and create an account with the owner's email.[^s1][^s5]
@@ -116,7 +114,7 @@ Through compatible Affinity controls, you can link the app from the Alexa or Goo
 
 ## When The Wi-Fi Drops
 
-The controller moves to another available connection, or to Bluetooth, and returns to Wi-Fi or Ethernet as soon as it is back.[^s2] If the controller loses power, the app shows its heaters as offline.[^s2] [[VERIFY: heater state after a power cut and whether a wall switch can override an Affinity controller — Product team]]
+The controller moves to another available connection, or to Bluetooth, and returns to Wi-Fi or Ethernet as soon as it is back.[^s2] If the controller loses power, the app shows its heaters as offline.[^s2] [[VERIFY: heater state after a power cut — Product team]]
 
 ## Frequently asked
 

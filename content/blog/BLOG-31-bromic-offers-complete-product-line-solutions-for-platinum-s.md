@@ -123,7 +123,6 @@ Controls are not included with the heater, and every installation needs one, bec
 |---|---|---|
 | Affinity Smart-Heat On/Off | Switches heaters on and off by zone | App, schedules and timers through the Bromic Smart-Heat app |
 | Affinity Smart-Heat Dimmer | Sets output in steps by zone | The usual choice where the space needs gentler heat on mild nights |
-| Manual wall switch | Simple on/off at the wall | No app or scheduling |
 | Affinity expansion board | Connects to a building management or home automation system | Used with an Affinity controller |
 
 Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.[^s5] The live post named older controllers (a wireless dimmer, a master remote and a home-automation plug-in), which the Affinity range now replaces. Our [controls setup guide](item:RES-BY-01) covers zones and schedules, and the [controls overview](https://www.bromic.com/controls/) has the compatibility chart.
@@ -133,7 +132,7 @@ Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separa
 - Model and output for each zone, with coverage checked against the plan.
 - Mounting method and, for recessed units, which kit and the cavity depth.
 - A dedicated circuit sized for each heater's current, plus the fan supply for a Low-Clearance kit. See [breaker size for a 4500 W heater](item:BLD-IN-KB1).
-- The controller, and where the wall switch or keypad sits.
+- The controller, and where it sits.
 
 US electric heaters are installed to ANSI/NFPA 70 (the NEC).[^s7] Confirm circuits, mounting heights and clearances with the local building authority and a licensed electrician.
 

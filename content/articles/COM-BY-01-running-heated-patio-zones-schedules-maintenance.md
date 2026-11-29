@@ -104,7 +104,7 @@ Keep it to one page, at the host stand and in the app.
 6. Report any odour, flicker, tripped breaker or damage to the manager, and switch off that unit.
 
 **Closing**
-7. Confirm all zones off in the app or at the wall switch.
+7. Confirm all zones off in the app or at the controller.
 8. Portable gas: close the cylinder valve and store per your site plan.
 9. Log faults for the maintenance contractor.
 

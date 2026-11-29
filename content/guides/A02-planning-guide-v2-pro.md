@@ -479,7 +479,6 @@ Zoning is the efficiency strategy: one channel per zone that opens on its own, e
 | Affinity Smart-Heat On/Off | 1, 2, 5 | 6 kW at 208–277 V; up to 10 gas heaters | Electric and built-in gas[^s13] |
 | Affinity Smart-Heat Dimmer | 1, 2, 5 | 6 kW at 208–277 V; 1% steps | Tungsten and Platinum Electric[^s14] |
 | Affinity Smart-Heat Eclipse | 1, 5 | One Eclipse heater | Eclipse[^s15] |
-| Manual wall switch | Single or dual | 20 A, 120–277 V | All[^s16] |
 | Expansion board | – | Ethernet and 0–10 V to a BMS; BMS mode disables the app | Integrated projects[^s17] |
 
 **Heaters on one channel:** Tungsten 2000 W × 3, 3000 W × 2, 4000 or 6000 W × 1; Platinum 2300 W × 2, 3400 or 4500 W × 1; Cobalt × 1; Eclipse × 1 on an Eclipse controller; built-in gas up to 10 on an On/Off controller[^s13]. The circuit rating can set a lower limit still.
@@ -562,7 +561,7 @@ Plan the rough-in while the ceiling is open and the wiring goes in once, hidden,
 - [ ] Blocking and recess framing, cavity depth checked
 - [ ] Circuit per heater or group at 125%[^s24]; panel capacity
 - [ ] Junction boxes dimensioned, with access
-- [ ] Controller location, power and data runs; wall-switch boxes at the thresholds
+- [ ] Controller location, power and data runs
 - [ ] Gas line, shut-offs and 110 V at each built-in gas heater
 
 ![An Affinity controller enclosure, wired in](img:w-connecticut-private-res-tungsten-electric-1)

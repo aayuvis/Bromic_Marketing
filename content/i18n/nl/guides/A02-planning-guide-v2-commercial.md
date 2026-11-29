@@ -513,7 +513,7 @@ Zitplaatsen, overkapping, montage, verwarmer en bediening voor acht locaties, el
 
 | Indeling | Zitplaatsen | Overkapping | Montage | Verwarmers | Bediening |
 |---|---|---|---|---|---|
-| Overdekt restaurantterras | 24 | Overdekt (luifel) | Aan de randen van de luifel, schuin naar binnen boven de tafels | 4 × Tungsten Smart-Heat Electric 6000 W | Affinity Smart-Heat Dimmer, 5 kanalen (één kanaal per verwarmer), een wandschakelaar bij de ontvangst en de app |
+| Overdekt restaurantterras | 24 | Overdekt (luifel) | Aan de randen van de luifel, schuin naar binnen boven de tafels | 4 × Tungsten Smart-Heat Electric 6000 W | Affinity Smart-Heat Dimmer, 5 kanalen (één kanaal per verwarmer) en de app |
 | Omsloten stoepterras | 16 | Overdekt, stoepzijde open | Op het plafond, een rij langs de tafels | 3 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 5 kanalen en de app |
 
 **Overdekt terras.** Twee rijen tafels, twee verwarmers langs elke lange rand: elke tafel zit in een warme zone, en elke helft van het terras kan apart open.
@@ -527,7 +527,7 @@ Zitplaatsen, overkapping, montage, verwarmer en bediening voor acht locaties, el
 
 | Indeling | Zitplaatsen | Overkapping | Montage | Verwarmers | Bediening |
 |---|---|---|---|---|---|
-| Dakbar | 16 | Deels overdekt (pergola) | Hangend aan de balken van de pergola | 4 × Eclipse Smart-Heat Electric | Affinity Smart-Heat Eclipse-regelaar, 5 kanalen (één Eclipse per kanaal), een wandschakelaar achter de bar en de app |
+| Dakbar | 16 | Deels overdekt (pergola) | Hangend aan de balken van de pergola | 4 × Eclipse Smart-Heat Electric | Affinity Smart-Heat Eclipse-regelaar, 5 kanalen (één Eclipse per kanaal) en de app |
 | Cabana's bij het hotelzwembad | 12 | Overdekt (daken van de cabana's) | Hanger, één in elke cabana | 3 × Eclipse Smart-Heat Electric | Affinity Smart-Heat Eclipse-regelaar, 5 kanalen (een kanaal per cabana), schema's in de app |
 
 **Dakbar.** Twee hangers boven de bar, ongeveer 3,0 m hoog voor de statafels, en twee boven de loungehoek: warmte en een dimbare lichtrand in één armatuur.
@@ -542,7 +542,7 @@ Zitplaatsen, overkapping, montage, verwarmer en bediening voor acht locaties, el
 | Indeling | Zitplaatsen | Overkapping | Montage | Verwarmers | Bediening |
 |---|---|---|---|---|---|
 | Pergolatuin, lange tafels | 32 | Deels overdekt (pergola) | Aan de randbalken, naar binnen gericht | 6 × Platinum Smart-Heat Electric 4500 W | Affinity Smart-Heat Dimmer, 5 kanalen en 1 kanaal (één kanaal per verwarmer) en de app |
-| Caféfront onder een zonnescherm | 12 | Deels overdekt (zonnescherm) | Aan de gevel, 1,83 m of hoger | 3 × Tungsten Smart-Heat Electric 3000 W | Affinity Smart-Heat Dimmer, 2 kanalen (twee verwarmers van 3000 W op één kanaal), een wandschakelaar binnen en de app |
+| Caféfront onder een zonnescherm | 12 | Deels overdekt (zonnescherm) | Aan de gevel, 1,83 m of hoger | 3 × Tungsten Smart-Heat Electric 3000 W | Affinity Smart-Heat Dimmer, 2 kanalen (twee verwarmers van 3000 W op één kanaal) en de app |
 
 **Pergolatuin.** Verwarmers aan de balken rondom, schuin naar binnen boven de lange tafels, zodat gasten aan beide kanten warm blijven.
 **Caféfront.** Muurverwarmers schuin omlaag boven de terrastafels; de looproute blijft vrij, en de terrasvergunning bepaalt de lijn van de tafels.
@@ -555,7 +555,7 @@ Zitplaatsen, overkapping, montage, verwarmer en bediening voor acht locaties, el
 
 | Indeling | Zitplaatsen | Overkapping | Montage | Verwarmers | Bediening |
 |---|---|---|---|---|---|
-| Hotelentree en valet | Staan en wachten, ca. 19 m² | Overdekt (luifel bij de entree) | Aan de entreemuur, ca. 3,7 m hoog voor staande gasten | 2 × Tungsten Smart-Heat Electric 6000 W | Affinity Smart-Heat On/Off of Dimmer, 2 kanalen, op een schema, een wandschakelaar bij de conciërge en de app |
+| Hotelentree en valet | Staan en wachten, ca. 19 m² | Overdekt (luifel bij de entree) | Aan de entreemuur, ca. 3,7 m hoog voor staande gasten | 2 × Tungsten Smart-Heat Electric 6000 W | Affinity Smart-Heat On/Off of Dimmer, 2 kanalen, op een schema en de app |
 | Open terras op aardgas | 24 | Open naar de hemel | Ingebouwd gas aan de gevel, 2,44 m of hoger | 4 × Platinum Smart-Heat Gas 11,7 kW | Affinity Smart-Heat On/Off-regelaar (gas schakelt aan en uit; tot 10 gasverwarmers per kanaal) en de app |
 
 **Entree.** Ongeveer 19 m² wachtruimte onder de luifel: warmte voor aankomende gasten en de valetrij, een ruimte waar gasten vroeger doorheen haastten.

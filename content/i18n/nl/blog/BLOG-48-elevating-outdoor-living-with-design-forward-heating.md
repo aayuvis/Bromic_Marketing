@@ -111,7 +111,7 @@ Warmte en licht bepalen samen hoe een avond buiten voelt. Plan de plaats van de 
 
 ## Bediening die bij het ontwerp hoort
 
-De bediening verdient dezelfde zorg als de verwarmers, zodat er nooit een verdwaalde afstandsbediening op een bijzettafel ligt of een schakelaar op een onhandige plek zit. Kies een Affinity Smart-Heat On/Off- of Dimmer-regelaar (of de Eclipse-regelaar voor Eclipse), een wandschakelaar naast de lichtschakelaars, en de Bromic Smart-Heat app voor zones en schema's. Wifi- en appfuncties vragen om compatibele Affinity Smart-Heat Controls, die apart worden verkocht. Affinity koppelt ook met Control4, Crestron en Lutron, al verschilt de compatibiliteit per systeem[^s4].
+De bediening verdient dezelfde zorg als de verwarmers, zodat er nooit een verdwaalde afstandsbediening op een bijzettafel ligt of een schakelaar op een onhandige plek zit. Kies een Affinity Smart-Heat On/Off- of Dimmer-regelaar (of de Eclipse-regelaar voor Eclipse) en de Bromic Smart-Heat app voor zones en schema's. Wifi- en appfuncties vragen om compatibele Affinity Smart-Heat Controls, die apart worden verkocht. Affinity koppelt ook met Control4, Crestron en Lutron, al verschilt de compatibiliteit per systeem[^s4].
 
 ## Gewaardeerd door de designpers
 

@@ -513,7 +513,7 @@ Plätze, Überdachung, Montage, Heizstrahler und Steuerung für acht Betriebe, j
 
 | Grundriss | Plätze | Überdachung | Montage | Heizstrahler | Steuerung |
 |---|---|---|---|---|---|
-| Überdachte Restaurantterrasse | 24 | Überdacht (Vordach) | An den Kanten des Vordachs, schräg nach innen über den Tischen | 4 × Tungsten Smart-Heat Electric 6000 W | Affinity Smart-Heat Dimmer, 5 Kanäle (ein Kanal je Heizstrahler), ein Wandschalter am Empfang und die App |
+| Überdachte Restaurantterrasse | 24 | Überdacht (Vordach) | An den Kanten des Vordachs, schräg nach innen über den Tischen | 4 × Tungsten Smart-Heat Electric 6000 W | Affinity Smart-Heat Dimmer, 5 Kanäle (ein Kanal je Heizstrahler) und die App |
 | Eingehauster Gehwegbereich | 16 | Überdacht, zur Straße offen | An der Decke, eine Reihe entlang der Tische | 3 × Tungsten Smart-Heat Electric 4000 W | Affinity Smart-Heat Dimmer, 5 Kanäle und die App |
 
 **Überdachte Terrasse.** Zwei Tischreihen, zwei Heizstrahler an jeder Längskante: Jeder Tisch sitzt in einer warmen Zone, und jede Hälfte der Terrasse kann für sich öffnen.
@@ -527,7 +527,7 @@ Plätze, Überdachung, Montage, Heizstrahler und Steuerung für acht Betriebe, j
 
 | Grundriss | Plätze | Überdachung | Montage | Heizstrahler | Steuerung |
 |---|---|---|---|---|---|
-| Dachbar | 16 | Teilweise überdacht (Pergola) | Pendel an den Pergolabalken | 4 × Eclipse Smart-Heat Electric | Affinity Smart-Heat Eclipse-Steuergerät, 5 Kanäle (ein Eclipse je Kanal), ein Wandschalter hinter der Bar und die App |
+| Dachbar | 16 | Teilweise überdacht (Pergola) | Pendel an den Pergolabalken | 4 × Eclipse Smart-Heat Electric | Affinity Smart-Heat Eclipse-Steuergerät, 5 Kanäle (ein Eclipse je Kanal) und die App |
 | Poolcabanas im Hotel | 12 | Überdacht (Dächer der Cabanas) | Pendel, eines in jeder Cabana | 3 × Eclipse Smart-Heat Electric | Affinity Smart-Heat Eclipse-Steuergerät, 5 Kanäle (ein Kanal je Cabana), Zeitpläne in der App |
 
 **Dachbar.** Zwei Pendel über der Bartheke, etwa 3,0 m hoch für Stehtische, und zwei über der Lounge: Wärme und ein dimmbarer Lichtring in einer Leuchte.
@@ -542,7 +542,7 @@ Plätze, Überdachung, Montage, Heizstrahler und Steuerung für acht Betriebe, j
 | Grundriss | Plätze | Überdachung | Montage | Heizstrahler | Steuerung |
 |---|---|---|---|---|---|
 | Pergolagarten, lange Tische | 32 | Teilweise überdacht (Pergola) | An den Randbalken, nach innen gerichtet | 6 × Platinum Smart-Heat Electric 4500 W | Affinity Smart-Heat Dimmer, 5 Kanäle und 1 Kanal (ein Kanal je Heizstrahler) und die App |
-| Cafévorbereich unter einer Markise | 12 | Teilweise überdacht (Markise) | An der Ladenfassade, ca. 1,83 m oder höher | 3 × Tungsten Smart-Heat Electric 3000 W | Affinity Smart-Heat Dimmer, 2 Kanäle (zwei 3000-W-Geräte an einem Kanal), ein Wandschalter innen und die App |
+| Cafévorbereich unter einer Markise | 12 | Teilweise überdacht (Markise) | An der Ladenfassade, ca. 1,83 m oder höher | 3 × Tungsten Smart-Heat Electric 3000 W | Affinity Smart-Heat Dimmer, 2 Kanäle (zwei 3000-W-Geräte an einem Kanal) und die App |
 
 **Pergolagarten.** Heizstrahler an den Balken rundum, schräg nach innen über den langen Tischen, damit Gäste auf beiden Seiten warm bleiben.
 **Cafévorbereich.** Wandheizstrahler schräg nach unten über den Außentischen; der Gehweg bleibt frei, und die Sondernutzungserlaubnis bestimmt die Tischlinie.
@@ -555,7 +555,7 @@ Plätze, Überdachung, Montage, Heizstrahler und Steuerung für acht Betriebe, j
 
 | Grundriss | Plätze | Überdachung | Montage | Heizstrahler | Steuerung |
 |---|---|---|---|---|---|
-| Hoteleingang und Vorfahrt | Stehen und Warten, ca. 19 m² | Überdacht (Eingangsvordach) | An der Eingangswand, ca. 3,7 m hoch für stehende Gäste | 2 × Tungsten Smart-Heat Electric 6000 W | Affinity Smart-Heat On/Off oder Dimmer, 2 Kanäle, nach Zeitplan, ein Wandschalter am Concierge und die App |
+| Hoteleingang und Vorfahrt | Stehen und Warten, ca. 19 m² | Überdacht (Eingangsvordach) | An der Eingangswand, ca. 3,7 m hoch für stehende Gäste | 2 × Tungsten Smart-Heat Electric 6000 W | Affinity Smart-Heat On/Off oder Dimmer, 2 Kanäle, nach Zeitplan und die App |
 | Offene Terrasse mit Erdgas | 24 | Offen zum Himmel | Fest eingebautes Gas an der Gebäudewand, ca. 2,44 m oder höher | 4 × Platinum Smart-Heat Gas ca. 11,7 kW | Affinity Smart-Heat On/Off-Steuergerät (Gas schaltet ein und aus; bis zu 10 Gasheizstrahler je Kanal) und die App |
 
 **Eingang.** Etwa 19 m² Wartefläche unter dem Vordach: Wärme für Ankommende und die Schlange an der Vorfahrt, ein Bereich, durch den Gäste früher hindurcheilten.

@@ -113,7 +113,6 @@ Bromic's guidance sets minimum mounting heights of 72 in above floor for wall mo
 Every Bromic heater is paired with Affinity Smart-Heat® Controls, and the controls belong in the submittal as part of the heater itself. Each heater on the drawings needs:
 
 - An Affinity Smart-Heat® controller (On/Off, Dimmer, or the Eclipse controller for Eclipse heaters).
-- A manual wall switch.
 - The Bromic Smart-Heat app for zones, schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s2].
 
 For Control4, Crestron or Lutron, compatibility varies by system and may need additional integration hardware or configuration[^s2]. Name who supplies the interface, who writes the programming and who provides the network drop at the controller. Show the controller location on the electrical plan, sheltered as the manual requires, along with the circuit-to-zone mapping on the schedule.

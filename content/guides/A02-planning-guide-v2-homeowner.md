@@ -421,7 +421,6 @@ Every heater comes with its controls. Soften the warmth on a mild night, or have
 |---|---|
 | Heater | Tungsten, Platinum, Eclipse or gas |
 | Affinity Smart-Heat controller | On/Off, Dimmer or Eclipse |
-| Wall switch | On and off at the door, rated 20 A, 120–277 V[^s16] |
 | Bromic Smart-Heat app | Zones, schedules and timers, through a compatible Affinity controller |
 
 - **On/Off controller:** switches electric or gas heaters, with 1, 2 or 5 channels[^s13].

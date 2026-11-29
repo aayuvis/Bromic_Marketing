@@ -115,7 +115,7 @@ Noem een referentieproduct en de eigenschappen waaraan een alternatief moet vold
 - Afwerking en uitvoering, bijvoorbeeld Platinum zwart of wit, Classic of Marine[^s4], of Tungsten Select in zwart, wit of grafiet (grafiet bij 4 en 6 kW)[^s8].
 - Voor Tungsten Series II: IPX5; de montage op één paal waar gewenst; de kanteling (elk model tot 45°, beugel met standen op 15°, 30° en 45°); en bij een schuin plafond de adapter voor dakhellingen van 14° tot 45°[^s8].
 - Montage – inbouwset, plafond, wand of pendelstang – als toebehoren met een eigen bestekspost[^s5].
-- Bediening, geschreven als verplicht onderdeel: een Affinity Smart-Heat® On/Off-, Dimmer- of Eclipse-regelaar, een handbediende wandschakelaar en de Bromic Smart-Heat app voor zones, tijdschema's en timers. Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht[^s4].
+- Bediening, geschreven als verplicht onderdeel: een Affinity Smart-Heat® On/Off-, Dimmer- of Eclipse-regelaar en de Bromic Smart-Heat app voor zones, tijdschema's en timers. Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht[^s4].
 - Integratie, waar nodig. De verwarmers zijn compatibel met Control4, Crestron en Lutron, al verschilt de compatibiliteit per systeem en kan extra integratiehardware of configuratie nodig zijn[^s4]. Leg in het bestek vast wie verantwoordelijk is voor de integratie.
 
 ## Hoeveel oppervlak elke verwarmer verwarmt

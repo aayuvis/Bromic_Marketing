@@ -60,11 +60,11 @@ Your system builds up in layers, from the wall upwards.
 | Layer | What it is | What it gives you |
 |---|---|---|
 | Heater | Platinum, Tungsten Electric (Coastal and Select) or Eclipse | The heat |
-| Controller | Affinity Smart-Heat On/Off, Dimmer or Eclipse controller (On/Off and Dimmer in 1, 2 or 5 channels, each up to 6 kW[^s4]); and the Bromic Smart-Heat app[^s1] | On/off; Dimmer adds output levels; Eclipse controller runs Eclipse heat and light |
+| Controller | Affinity Smart-Heat On/Off, Dimmer or Eclipse controller (On/Off and Dimmer in 1, 2 or 5 channels, each up to 6 kW[^s4])[^s1] | On/off; Dimmer adds output levels; Eclipse controller runs Eclipse heat and light |
 | Bromic Smart-Heat app | Phone app, with compatible Affinity controls[^s1] | Adjust heat, set a timer on each heater, run scenes on a seven-day schedule, manage zones, switch off from anywhere; Admin and User roles for the household[^s1][^s3] |
 | Voice and smart home | Amazon Alexa, Google Assistant, Control4, Crestron, Lutron[^s1] | Hands-free and whole-home control; compatibility varies and may need extra integration hardware or configuration[^s1] |
 
-A manual wall switch is a complete, working control on its own, though it does not connect to the app or to voice assistants. [[VERIFY: which Affinity controllers are Wi-Fi enabled, and which heaters each controller supports — Product team]]
+[[VERIFY: which Affinity controllers are Wi-Fi enabled, and which heaters each controller supports — Product team]]
 
 ## Creating Zones Around The Way You Live Outdoors
 
@@ -149,7 +149,7 @@ Yes. The Bromic Smart-Heat app sets timers and schedules, with compatible Affini
 ### Can I control heaters when I'm not home?
 Yes. Once the controller is on Wi-Fi or Ethernet, the app adjusts heat, manages zones and switches heaters off from anywhere.[^s1][^s3]
 
-### Will a wall switch still work if the Wi-Fi goes down?
+### Will the heaters still work if the Wi-Fi goes down?
 [[VERIFY: manual override behaviour of Affinity controllers without network — Product team]]
 
 ### Can I add app control to heaters I already have?

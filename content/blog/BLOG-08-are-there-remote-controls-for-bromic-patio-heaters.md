@@ -104,7 +104,6 @@ Your choice comes down to the fuel, whether you would like to dim the warmth, an
 | Affinity On/Off | Platinum and Tungsten, gas or electric; Cobalt Electric[^s2] | 1, 2 or 5 | 6 kW at 208–277 V (1 kW at 100–127 V); up to 10 gas heaters[^s2] | Full heat or off, from the app, voice or schedules |
 | Affinity Dimmer | Platinum and Tungsten Electric; Cobalt per Bromic's FAQ[^s3] | 1, 2 or 5 | 6 kW[^s3] | Heat in 1% steps, plus app, voice and schedules[^s1] |
 | Affinity Eclipse controller | Eclipse Electric[^s4] | 1 or 5 | One Eclipse heater; 4 kW at 220–240 V on the 1-channel[^s4] | Heat and rim lighting from one control |
-| Manual wall switch | Tungsten and Platinum, gas or electric[^s5] | Single or dual | 20 A, 120–277 V[^s5] | On and off at the wall; no app |
 | Affinity expansion board | 1- and 2-channel On/Off and Dimmer; built into 5-channel[^s6] | – | – | Ethernet and 0–10 V for home automation or a building management system |
 
 [[VERIFY: controller capacities and heater compatibility, including Cobalt and gas on the On/Off spec table — Product team]]
@@ -125,7 +124,7 @@ Bromic's compatibility chart gives these per-channel counts for On/Off and Dimme
 
 Two 2300 W Platinum heaters can therefore share one channel, while two 6000 W Tungsten heaters need a 2-channel controller.[^s2] On a 2-channel On/Off, the two elements of a 4500 W Platinum or 4000/6000 W Tungsten can be switched separately.[^s2] [[VERIFY: per-channel counts at 208 V and 277 V — Product team]]
 
-<div class="diagram">Diagram: one 2-channel Affinity Dimmer, channel 1 feeding two 2300 W Platinum heaters over the table, channel 2 feeding one 4000 W Tungsten over the lounge; wall switch and phone shown as the two ways in.</div>
+<div class="diagram">Diagram: one 2-channel Affinity Dimmer, channel 1 feeding two 2300 W Platinum heaters over the table, channel 2 feeding one 4000 W Tungsten over the lounge; the controller and the Bromic Smart-Heat app on a phone shown as the ways in.</div>
 
 ## The Earlier Controllers Affinity Replaces
 

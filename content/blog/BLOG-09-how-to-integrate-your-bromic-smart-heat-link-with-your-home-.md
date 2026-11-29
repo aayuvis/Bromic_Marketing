@@ -95,7 +95,6 @@ Bromic heaters join a smart home through Affinity Smart-Heat controllers, sold s
 | App and voice (Alexa, Google Home) | Affinity On/Off, Dimmer or Eclipse controller on Wi-Fi | No expansion board needed[^s1]. Apple Home is not supported[^s4] |
 | Whole-home system (Control4, Crestron, Lutron and others) | Affinity controller plus expansion board | 0–10 V and Ethernet; compatibility varies by system and may need extra integration hardware or configuration[^s3] |
 | Building management system (BMS) | Affinity controller plus expansion board, BMS mode | The BMS takes over and the app is disabled[^s1][^s4] |
-| No automation | Manual wall switch | On and off at the wall; no app or voice |
 
 Bromic also lists Domotica and Josh.ai as compatible platforms.[^s2] [[VERIFY: tested integrations, drivers or modules for Control4, Crestron, Lutron, Domotica and Josh.ai, and whether 0–10 V is the only interface — Product team]]
 

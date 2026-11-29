@@ -1386,7 +1386,7 @@
         "unit": "in (8 in in the box, 2 ft and 4 ft sold separately)",
         "source": "bromic.com Platinum Electric Mounting Poles (read 29 Oct 2026, data/site-inventory.json): 8 in included, 2 ft and 4 ft; heater suspended between 8 and 9 ft; data/product-marketing/platinum-electric.json; owner, 29 Nov 2026",
         "verified": false,
-        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "verify": "[[VERIFY: pole lengths and the heater height each gives — Product team]]",
         "owner": "Product team"
       }
     },
@@ -1404,7 +1404,7 @@
         "unit": "in (24 in twin pole in the box; 8 in and 48 in straight poles sold separately)",
         "source": "data/product-facts.json eclipse-electric (single pole 8, 24 or 48 in; 24 in twin pole standard); bromic.com Eclipse poles (the 48 in pole lowers the head to about 8 ft)",
         "verified": false,
-        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "verify": "[[VERIFY: pole lengths and the heater height each gives — Product team]]",
         "owner": "Product team"
       }
     },

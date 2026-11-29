@@ -124,9 +124,9 @@ Het handboek groepeert de banden naar toepassing, en middengolf hoort bij beide 
 
 | Verwarmer | Verwarmd oppervlak (ca.) | Montage | Voor te schrijven bediening |
 |---|---|---|---|
-| Platinum Smart-Heat Electric | 6–13 m²[^s4] | Verzonken, plafond, wand | Affinity On/Off- of Dimmer-regelaar, handbediende wandschakelaar |
-| Tungsten Smart-Heat Electric | 6–15 m²[^s6] | Wand, plafond, stang, verzonken | Affinity On/Off- of Dimmer-regelaar, handbediende wandschakelaar; twee elementen bij 4000 en 6000 W[^s6] |
-| Eclipse Smart-Heat Electric | 11 m²[^s4] | Enkele, dubbele of gebogen stang | Affinity Eclipse-regelaar of Eclipse Dimmer, handbediende wandschakelaar |
+| Platinum Smart-Heat Electric | 6–13 m²[^s4] | Verzonken, plafond, wand | Affinity On/Off- of Dimmer-regelaar |
+| Tungsten Smart-Heat Electric | 6–15 m²[^s6] | Wand, plafond, stang, verzonken | Affinity On/Off- of Dimmer-regelaar; twee elementen bij 4000 en 6000 W[^s6] |
+| Eclipse Smart-Heat Electric | 11 m²[^s4] | Enkele, dubbele of gebogen stang | Affinity Eclipse-regelaar of Eclipse Dimmer |
 
 Wifi, tijdschema's in de app en zones vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht[^s4]. [[VERIFY: waarden van de productpagina's op bromic.com; controleren aan de productbladen van 2026 — productteam]] Vergelijk de elektrische en gasverwarmers op [bromic.nl](https://www.bromic.nl/), of stuur je plannen naar ons team van [Design Your Space](https://www.bromic.nl/) voor tekeningen met het verwarmd oppervlak.
 

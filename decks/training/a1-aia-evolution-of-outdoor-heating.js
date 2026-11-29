@@ -180,7 +180,7 @@ const CD = (n) => require('path').join(__dirname, 'img', 'commercial-deck', 'cd-
       : hi - (hi - lo) * (1 - Math.cos(Math.PI * ((h > 15 ? h : h + 24) - 15) / 15)) / 2;
     const band = (t) => t >= CF.hot_f.value ? 'warm' : t >= CF.comfortable_f.value ? 'ok' : t >= CF.heat_f.value ? 'heat' : t >= CF.cold_f.value ? 'chilly' : 'cold';
     // the comfort scale, cool to warm, each step a different lightness: flame is where heaters make the difference
-    const FILL = { warm: 'C4A882', ok: 'EEE8E0', heat: HEX.FLAME, chilly: 'F7B8A4', cold: '3E5566' };
+    const FILL = { warm: 'F2CC8F', ok: 'D6D0C8', heat: HEX.FLAME, chilly: 'F5A58E', cold: '6F8BA6' };
     const DAYS = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31], MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
     const HOURS = [...Array(16)].map((_, k) => 8 + k); // 8 am to 11 pm, each cell the hour that starts there
     const EVE = [17, 18, 19, 20, 21, 22]; // dining hours, 5 to 11 pm
@@ -214,7 +214,7 @@ const CD = (n) => require('path').join(__dirname, 'img', 'commercial-deck', 'cd-
     stat(s, String(ADDED), `Evening hours a year heat adds between 5 and 11 pm, mostly ${SEASON}.`, rx, 1.9, rw, { size: 60, h: 0.95, lh: 0.75, ls: 13 });
     [['warm', '75 °F and up: warm'], ['ok', '65–75 °F: comfortable without heat'], ['heat', '50–65 °F: comfortable with heaters'], ['chilly', '45–50 °F: chilly, heaters help'], ['cold', 'Below 45 °F: too cold even with heat']].forEach(([b, t], i) => {
       const y = 4.0 + i * 0.36;
-      rect(s, rx, y + 0.03, 0.3, 0.2, FILL[b], { line: b === 'ok' ? 'CFC6BA' : FILL[b], lw: 0.5, name: 'key-' + b });
+      rect(s, rx, y + 0.03, 0.3, 0.2, FILL[b], { line: FILL[b], lw: 0.5, name: 'key-' + b });
       T(s, t, { x: rx + 0.42, y, w: rw - 0.42, h: 0.26, fontSize: 11, color: HEX.INK, valign: 'middle' });
     });
     cap(s, `San Diego, NOAA NCEI U.S. Climate Normals 1991–2020. Each hour estimated from the month's average low and high: low at 6 am, high at 3 pm, a sine curve between. Comfort bands: working assumptions.`, gx - 0.95, 6.55, W - M - gx + 0.95, { fontSize: 9.5, h: 0.3 });

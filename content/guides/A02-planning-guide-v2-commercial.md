@@ -489,7 +489,6 @@ Affinity Smart-Heat Controls warm each section only when it is open and only as 
 |---|---|
 | Heaters | Grouped by section |
 | Affinity controller | One channel a zone: 1, 2 or 5 channels, 6 kW a channel at 208–277 V[^s13][^s14] |
-| Wall switch | Staff override at the station, 20 A, 120–277 V[^s16] |
 | App or BMS | Schedules, timers and venue-wide control |
 
 - **On before service, off at close:** schedules and timers in the Bromic Smart-Heat app, tied to service hours.

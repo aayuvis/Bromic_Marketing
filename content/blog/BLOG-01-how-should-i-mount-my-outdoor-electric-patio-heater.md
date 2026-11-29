@@ -157,7 +157,6 @@ Every Bromic heater is installed with its controls, so the warmth is always exac
 | [Affinity On/Off](https://www.bromic.com/product/affinity-smart-heat-on-off-controllers/) | Platinum, Tungsten, Cobalt | 1, 2 or 5 channels; up to 6 kW per channel at 208–277 V[^s6] |
 | [Affinity Dimmer](https://www.bromic.com/product/affinity-smart-heat-dimmer-controllers/) | Platinum, Tungsten | Same channels and load; dims in 1% steps[^s6] |
 | [Affinity Eclipse controller](https://www.bromic.com/product/affinity-smart-heat-eclipse-controllers/) | Eclipse Electric | One heater per channel[^s6] |
-| [Manual wall switch](https://www.bromic.com/product/manual-wall-switch/) | All of the above | 20 A, 120–277 V; indoor or outdoor kit[^s6] |
 | [Expansion board](https://www.bromic.com/product/affinity-smart-heat-expansion-board/) | BMS or home automation | Ethernet and 0–10 V; BMS mode disables the app[^s6] |
 
 Plan the circuit and the controller together:
@@ -167,7 +166,7 @@ Plan the circuit and the controller together:
 - Place the controller where it reaches 2.4 GHz Wi-Fi, and within about 30 ft for Bluetooth setup[^s6].
 - The Bromic Smart-Heat app adds zones, schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s7].
 
-<div class="diagram">Diagram: one-line wiring from panel breaker to manual wall switch to Affinity controller channel to heater, with the 72 in wall and 96 in ceiling mounting heights shown in section</div>
+<div class="diagram">Diagram: one-line wiring from panel breaker to Affinity controller channel to heater, with the 72 in wall and 96 in ceiling mounting heights shown in section</div>
 
 ## The Codes Behind A Safe Installation
 
