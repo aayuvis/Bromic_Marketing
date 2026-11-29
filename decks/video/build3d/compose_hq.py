@@ -593,7 +593,7 @@ def frame_h(f):
         halo, core = glow_layer((1920, 1080), dots, lines, 9)
         im = add_light(im, halo, 2.2); im = over(im, core)
     if LOOK5 and b in (OPEN, END):                    # white type on the timber ceiling: a soft scrim where the words sit
-        im = scrim(im, (0.78, 0.74) if b == OPEN else (0.22, 0.24), 0.42 * (clamp((t - T['start'][OPEN] - PH_END + 0.4) / 0.6) if b == OPEN else clamp((bt - 0.3) / 0.8)))
+        im = scrim(im, (0.78, 0.74) if b == OPEN else (0.22, 0.24), 0.55 * (clamp((t - T['start'][OPEN] - PH_END + 0.4) / 0.6) if b == OPEN else clamp((bt - 0.3) / 0.8)))
     L, d = new_layer((1920, 1080))
     if b == OPEN:                                     # three lines land with the voice; the heater switches on with the first
         for i, (w, fr) in enumerate((('2, 3, 4 and 6 kW.', 0.0), ('7.5 In.', 0.47), ('Worry-Free Recessing.', 0.74))):

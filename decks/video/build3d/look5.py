@@ -90,11 +90,11 @@ def timber(name, dark, light, board=0.0889, groove=0.0035, rough=0.55, coat=0.12
     wv = nt.nodes.new('ShaderNodeTexWave'); wv.wave_type = 'BANDS'; wv.bands_direction = 'Y'; wv.inputs['Scale'].default_value = 3.0
     wv.inputs['Distortion'].default_value = 6.0 * figure; wv.inputs['Detail'].default_value = 3.0
     nt.links.new(_combine(nt, _math(nt, 'MULTIPLY', X, 0.9), _math(nt, 'ADD', _math(nt, 'MULTIPLY', A, 9.0), off), 0.0), wv.inputs['Vector'])
-    grain = _math(nt, 'ADD', _math(nt, 'MULTIPLY', g1.outputs['Fac'], 0.55), _math(nt, 'MULTIPLY', wv.outputs['Fac'], 0.45 * figure))
-    gcol = _ramp(nt, grain, [(0.05, dark), (0.95, light)])
+    grain = _math(nt, 'ADD', _math(nt, 'MULTIPLY', g1.outputs['Fac'], 1.0 - 0.45 * figure), _math(nt, 'MULTIPLY', wv.outputs['Fac'], 0.45 * figure))
+    gcol = _ramp(nt, grain, [(0.25, dark), (0.80, light)])
     # board tone: lighten/darken whole boards a little
-    hsv = nt.nodes.new('ShaderNodeHueSaturation'); nt.links.new(gcol, hsv.inputs['Color'])
-    nt.links.new(_math(nt, 'ADD', 0.84, _math(nt, 'MULTIPLY', tone, 0.32)), hsv.inputs['Value'])
+    hsv = nt.nodes.new('ShaderNodeHueSaturation'); nt.links.new(gcol, hsv.inputs['Color']); hsv.inputs['Saturation'].default_value = 0.85
+    nt.links.new(_math(nt, 'ADD', 0.75, _math(nt, 'MULTIPLY', tone, 0.5)), hsv.inputs['Value'])
     nt.links.new(_math(nt, 'ADD', 0.485, _math(nt, 'MULTIPLY', tone, 0.03)), hsv.inputs['Hue'])
     col = hsv.outputs[0]
     if not plain:                                     # V-groove: dark and recessed within `groove` of a board edge
@@ -133,7 +133,7 @@ def apply(sc, M, meshes):
         'fanbr': brushed('fanbr5', (0.55, 0.56, 0.58), (0.28, 0.42)),
         'barrier': brushed('barrier5', (0.88, 0.89, 0.90), (0.10, 0.18)),
         'term': powder('term5', (0.20, 0.20, 0.21), 0.5, 0.05),
-        'board': timber('board5', (0.36, 0.19, 0.09), (0.56, 0.33, 0.17), groove=0.005),                       # clear-finished hardwood soffit boards
+        'board': timber('board5', (0.17, 0.065, 0.025), (0.34, 0.15, 0.065), groove=0.004, figure=0.35),                       # clear-finished hardwood soffit boards
         'timber': timber('timber5', (0.56, 0.40, 0.24), (0.80, 0.64, 0.44), rough=0.75, coat=0.0, axis='Z', plain=True),
         'deck': timber('deck5', (0.50, 0.38, 0.25), (0.70, 0.56, 0.38), board=1.22, rough=0.8, coat=0.0, figure=1.6),
         'beam': timber('beam5', (0.22, 0.12, 0.06), (0.42, 0.25, 0.13), board=0.3, axis='Z', plain=True),
