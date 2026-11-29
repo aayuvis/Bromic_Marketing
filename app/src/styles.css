@@ -1437,3 +1437,29 @@ main:has(.home-glow) { position: relative; isolation: isolate; }
 .pc { min-height: 250px; }
 @media (max-width: 1100px) { .ws-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 700px) { .ws-grid .pc:first-child { grid-column: auto; } .ws-grid .pc:first-child .pc-k { font-size: 18px; } .pc { min-height: 180px; } }
+
+/* ---------- Reviewed vs not reviewed (owner, 29 Nov 2026): one small badge, the same everywhere ---------- */
+.rvb { display: inline-flex; align-items: center; gap: 5px; flex: none; align-self: flex-start; width: max-content; max-width: 100%; vertical-align: middle;
+  font: 600 9px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; padding: 3px 6px; border: 1px solid; background: transparent; white-space: nowrap; }
+.rvb-no { color: var(--flame-ink); border-color: var(--flame); }
+.rvb-ok { color: var(--steel); border-color: var(--line-2); }
+.rvb-ok::before { content: ""; width: 7px; height: 3.5px; border-left: 1px solid currentColor; border-bottom: 1px solid currentColor; transform: translateY(-1.5px) rotate(-45deg); }
+.rvb-lt.rvb-no { color: #fff; border-color: var(--flame); background: rgba(20,18,19,.35); }
+.rvb-head { display: flex; margin: 8px 0 10px; }
+.label + .rvb, .label + .rvb-head { margin-left: 0; }
+.status .rvb, .arow-main .rvb, .nw .rvb, .ck-t .rvb, .mg-l .rvb, .kh-st .rvb, .cs-tile-b .rvb, .tile .cap .rvb { margin-left: 0; }
+.status .rvb { margin-left: 8px; }
+.kh-st .rvb { margin-left: 6px; }
+.arow-main .rvb { margin: 3px 0 2px; }
+.nw a .rvb { margin-left: 8px; }
+.ck-t .rvb { margin-left: 8px; }
+.mg-l .rvb { margin-top: 6px; }
+.tile .cap .rvb { margin-top: 6px; }
+.cs-tile-b .rvb { margin-top: auto; }
+.dv-top .rvb { flex: none; }
+.ap-rv { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; } .ap-rv small { color: var(--steel); font-size: 11px; }
+.pc-b .rvb { margin-top: 6px; }
+.rv-line { display: inline-flex; align-items: center; gap: 10px; margin-top: 14px; font-size: 13px; color: var(--ink-2); text-decoration: none; }
+.rv-line b { font-weight: 500; color: var(--ink); } .rv-line:hover span:last-child { text-decoration: underline; }
+.kh-rl { margin-left: 18px; }
+@media (max-width: 640px) { .kh-rl { margin-left: 0; flex-basis: 100%; margin-top: 6px; } }
