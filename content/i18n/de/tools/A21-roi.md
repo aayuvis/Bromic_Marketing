@@ -78,6 +78,12 @@ Die Schwellen und Anteile sind unsere Arbeitsannahmen, gekennzeichnet mit
 [[VERIFY: Komfortschwellen — Product team / Hospitality sales]]. Unsicher? Die Seite rechnet mit 4 Monaten, 120 Abenden, dem Wert des Rechenbeispiels, und
 eine eingetragene Zahl hat immer Vorrang.
 
+Unter dem Streifen dieselbe Stadt Stunde für Stunde: eine Heatmap eines durchschnittlichen Tages in jedem Monat, von 8 bis 24 Uhr.
+Jede Stunde wird aus Tiefst- und Höchstwert des Monats geschätzt, am tiefsten um 6 Uhr und am höchsten um 15 Uhr auf einer
+gleichmäßigen Kurve, und nach denselben Schwellen eingefärbt. Fahren Sie über ein Feld oder tippen Sie darauf, um seine Temperatur
+zu sehen. Eine Zeile zählt die Abendstunden von 17 bis 23 Uhr, die Heizstrahler angenehm machen: in San Diego etwa 660 im Jahr,
+vor allem von Dezember bis März. Die Stunden erklären die Saison; die Amortisation rechnet weiter mit den Abenden.
+
 ## Was Sie erfahren
 
 „Amortisiert in etwa 9,1 Monaten“ im Rechenbeispiel, darunter eine Zeile: was ein beheizter Platz in der Saison einbringt und was

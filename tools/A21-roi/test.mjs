@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { roi, defaults, paybackMonths, seasonNights, autoHeaters, climateNights, monthClass, eveningF } from './logic.js';
+import { roi, defaults, paybackMonths, seasonNights, autoHeaters, climateNights, monthClass, eveningF, hourF, heatmap, MAP_HOURS, DINING_HOURS } from './logic.js';
 
 const cfg = JSON.parse(readFileSync(new URL('./config.json', import.meta.url), 'utf8'));
 const climate = JSON.parse(readFileSync(new URL('./climate.json', import.meta.url), 'utf8'));
@@ -146,4 +146,18 @@ test('10. A city fills the nights; a typed number overrides it; not sure is 4 mo
   assert.equal(roi({ ...base, extra_nights: 90 }, cfg).input.extra_nights, 90, 'typed override');
   assert.equal(defaults(cfg).extra_nights, 120, 'not sure: 4 months, the worked example');
   near(roi({ ...base, extra_nights: defaults(cfg).extra_nights }, cfg).payback_months, 9.1, 0.05, 'default payback');
+});
+
+test('11. The heatmap: a diurnal sine curve, and the evening hours heat adds in San Diego', () => {
+  // the curve: the low at 6 am, the high at 3 pm, halfway at 10:30 am, back to the low at the next 6 am
+  near(hourF(50, 70, 6), 50, 1e-9, '6 am is the low'); near(hourF(50, 70, 15), 70, 1e-9, '3 pm is the high');
+  near(hourF(50, 70, 10.5), 60, 1e-9, 'halfway up'); near(hourF(50, 70, 22.5), 60, 1e-9, 'halfway down at 10:30 pm');
+  near(hourF(50, 70, 2), hourF(50, 70, 26), 1e-9, 'past midnight continues the fall');
+  assert.equal(MAP_HOURS.length, 16); assert.deepEqual(DINING_HOURS, [17, 18, 19, 20, 21, 22]);
+  const sd = heatmap(city('san-diego'), cfg);
+  // January: low 50.3, high 66.4 → 5 pm 65.7 °F (comfortable), 6 to 10 pm 64.9 down to 59.2 °F (heaters): five dining hours with heat
+  assert.deepEqual(sd.months.map((m) => m.heat_hours), [5, 5, 4, 2, 0, 0, 0, 0, 0, 0, 1, 5]);
+  assert.equal(sd.raw, 664); assert.equal(sd.hours, 660);
+  assert.deepEqual(sd.peak, [0, 1, 2, 11], 'mostly December to March');
+  assert.ok(sd.months.every((m) => m.hours.length === 16 && m.hours.every((x) => ['warm', 'comfortable', 'heat', 'partial', 'cold'].includes(x.cls))));
 });

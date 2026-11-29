@@ -71,6 +71,11 @@ in full, half of April, a share of June to September), San Diego about 260, Miam
 [[VERIFY: comfort thresholds — Product team / Hospitality sales]]. Not sure where? The page assumes 4 months, 120 nights, the worked example's figure,
 and a number you type always wins.
 
+Under the strip, the same city hour by hour: a heatmap of an average day in each month, 8 am to midnight. Each hour is estimated
+from the month's low and high, lowest at 6 am and highest at 3 pm on a smooth curve, and shaded by the same thresholds. Hover or
+tap a cell for its temperature. One line counts the evening hours, 5 to 11 pm, that heaters make comfortable: about 660 a year in
+San Diego, mostly December to March. The hours explain the season; the payback still uses the nights.
+
 ## What You Discover
 
 "Pays back in about 9.1 months" on the worked example, with one line under it: what a heated seat brings in over the season and

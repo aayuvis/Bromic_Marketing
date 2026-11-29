@@ -83,6 +83,14 @@ September) · Toronto 120 · Washington DC 125 · Denver 125 · New York 135 · 
 without heat, flame for comfortable with heaters, light flame for chilly, grey for too cold — with each month's evening temperature on hover or tap; a key; one line
 ("Chicago: heaters add about 115 comfortable evenings a year – mostly May and October. Based on NOAA NCEI U.S. Climate Normals, 1991–2020;
 evening ≈ low + 0.35 × (high − low).") and "Show the table and source" for the month-by-month table, the rule and the link.
+Under the line, **hour by hour, an average day**: a month × hour heatmap (8 am to midnight, months across), each hour estimated
+from the month's average low and high with a standard diurnal curve (`logic.js` `hourF`: the low at 6 am, a half cosine up to the
+high at 3 pm, a half cosine back down to the next 6 am) and shaded by the same thresholds (`monthClass`): pale steel warm, off-white
+comfortable without heat, flame comfortable with heaters, light flame chilly, grey too cold. Hover, tap or the arrow keys read a cell
+("January, 7 pm: about 64 °F · Comfortable with heaters"); a flame bar marks the dining hours, 5 to 11 pm; one line counts them
+(`heatmap`: dining-hour cells in the heater comfort zone × the days in the month, rounded to 10): "Heaters add about 660 comfortable
+evening hours a year, mostly December to March" for San Diego. It is explanatory only: the nights and the payback are unchanged.
+The AIA CE deck's Southern California slide uses the same rule and the same San Diego normals. On a phone the grid shrinks to fit.
 `?units=metric` shows °C. The report adds the same table, the rule, the thresholds and the source; the lead form carries the city id.
 
 ## Files
@@ -91,10 +99,10 @@ evening ≈ low + 0.35 × (high − low).") and "Show the table and source" for 
 |---|---|
 | `config.json` | Every default, each with unit, source, owner and verify status, and the climate rule (`climate`). **Edit this, not the page.** |
 | `climate.json` | Monthly normals for 54 cities, each with station, source, period and link. Inlined into the page as `climate`. |
-| `logic.js` | Pure functions (`FIELDS`, `defaults`, `normalise`, `seasonNights`, `autoHeaters`, `addedRevenue`, `runningCost`, `kwhPerYear`, `paybackMonths`, `evaluate`, `roi`, `eveningF`, `monthClass`, `climateNights`). No DOM, no imports. |
+| `logic.js` | Pure functions (`FIELDS`, `defaults`, `normalise`, `seasonNights`, `autoHeaters`, `addedRevenue`, `runningCost`, `kwhPerYear`, `paybackMonths`, `evaluate`, `roi`, `eveningF`, `monthClass`, `climateNights`, `hourF`, `heatmap`). No DOM, no imports. |
 | `index.html` | The page; `node tools/build-config.mjs` inlines brand.css, config.json, logic.js, the region helpers and lead.js between the `@inline` markers. |
 | `config.js` | Generated from config.json. Do not edit. |
-| `test.mjs` | `node tools/A21-roi/test.mjs` (10 cases: the worked example, the climate table, the rule on Miami, Dubai, Chicago, San Diego and Sydney, the override and the 120-night (4-month) default; also run by `node app/test/tools.mjs`). |
+| `test.mjs` | `node tools/A21-roi/test.mjs` (11 cases: the worked example, the climate table, the rule on Miami, Dubai, Chicago, San Diego and Sydney, the override and the 120-night (4-month) default, the diurnal curve and San Diego's 664 evening hours; also run by `node app/test/tools.mjs`). |
 
 ## The maths (COM-IN-01)
 

@@ -75,6 +75,12 @@ helemaal, de helft van april, een deel van juni tot september), San Diego op zo'
 drempels en aandelen zijn onze werkaannames, gemarkeerd als [[VERIFY: comfortdrempels — Product team / Hospitality sales]].
 Weet u het niet? De pagina gaat uit van 4 maanden, 120 avonden, het getal van het rekenvoorbeeld, en een getal dat u typt gaat altijd voor.
 
+Onder de strook dezelfde stad uur voor uur: een heatmap van een gemiddelde dag in elke maand, van 8 tot 24 uur. Elk uur wordt
+geschat uit het minimum en maximum van de maand, het laagst om 6 uur en het hoogst om 15 uur op een gelijkmatige curve, en gekleurd
+volgens dezelfde drempels. Beweeg over een vakje of tik erop voor de temperatuur. Eén regel telt de avonduren van 17 tot 23 uur
+die heaters comfortabel maken: in San Diego zo'n 660 per jaar, vooral van december tot maart. De uren verklaren het seizoen; de
+terugverdientijd rekent nog steeds met de avonden.
+
 ## Wat u ontdekt
 
 "Terugverdiend in ongeveer 9,1 maanden" in het rekenvoorbeeld, met één regel eronder: wat een verwarmde plaats per seizoen

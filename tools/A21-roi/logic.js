@@ -147,3 +147,31 @@ export function climateNights(city, cfg) {
   const total = months.reduce((n, m) => n + m.nights, 0);
   return { months, total, nights: Math.round(total / step) * step };
 }
+
+// ---- The heatmap: month × hour of an average day (explanatory only; the payback uses climateNights) ---
+// Each hour is estimated from the month's average low and high with a standard diurnal curve: the low near
+// sunrise (6 am), a half cosine up to the high at 3 pm, then a half cosine back down to the next 6 am.
+// Each hour is classed by the same thresholds as the strip (monthClass). The evening hours heat adds are the
+// dining-hour cells in the heater comfort zone (heat_f to comfortable_f) × the days in the month, rounded to 10.
+export const MAP_HOURS = Array.from({ length: 16 }, (_, k) => 8 + k);   // 8 am to 11 pm, each the hour starting there
+export const DINING_HOURS = [17, 18, 19, 20, 21, 22];                    // 5 to 11 pm
+export const LOW_HOUR = 6, HIGH_HOUR = 15;
+
+export function hourF(lowF, highF, h) {
+  if (h >= LOW_HOUR && h <= HIGH_HOUR) return lowF + (highF - lowF) * (1 - Math.cos(Math.PI * (h - LOW_HOUR) / (HIGH_HOUR - LOW_HOUR))) / 2;
+  const t = (h > HIGH_HOUR ? h : h + 24) - HIGH_HOUR, fall = 24 - (HIGH_HOUR - LOW_HOUR);
+  return highF - (highF - lowF) * (1 - Math.cos(Math.PI * t / fall)) / 2;
+}
+
+export function heatmap(city, cfg) {
+  const months = city.min_f.map((lo, m) => {
+    const hi = city.max_f[m];
+    const hours = MAP_HOURS.map((h) => { const f = hourF(lo, hi, h); return { h, f, cls: monthClass(f, cfg).cls }; });
+    const heat = hours.filter((x) => DINING_HOURS.includes(x.h) && x.cls === 'heat').length;
+    return { month: m, hours, heat_hours: heat, added: heat * MONTH_DAYS[m] };
+  });
+  const raw = months.reduce((n, m) => n + m.added, 0);
+  // the months where heat adds at least half the dining hours
+  const peak = months.filter((m) => m.heat_hours * 2 >= DINING_HOURS.length).map((m) => m.month);
+  return { months, raw, hours: Math.round(raw / 10) * 10, peak };
+}

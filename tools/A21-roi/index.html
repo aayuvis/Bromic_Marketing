@@ -213,6 +213,20 @@ details.adjust[open] > summary::after { content: '−'; }
 .wx-line b { color: var(--ink); font-weight: 600; }
 .wx-key { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: .7rem; color: var(--steel-ink); }
 .wx-key span { display: inline-flex; align-items: center; gap: 5px; }
+/* the heatmap: months across, hours of an average day up (8 am at the foot) */
+.hm { display: grid; gap: 6px; margin-top: 6px; }
+.hm-wrap { overflow-x: auto; max-width: 100%; }
+.hm-grid { display: grid; grid-template-columns: 3.4em repeat(12, minmax(14px, 1fr)); gap: 1px; outline: none; min-width: 0; }
+.hm-grid:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.hm-grid i { display: block; height: 12px; cursor: crosshair; }
+.hm-grid i.on { outline: 2px solid var(--ink); outline-offset: -1px; position: relative; z-index: 1; }
+.hm-grid span { font: 500 .6rem/12px var(--sans); color: var(--steel-ink); text-align: right; padding-right: 6px; white-space: nowrap; }
+.hm-grid span.dine { box-shadow: inset -2px 0 0 var(--flame); }
+.hm-grid b { font: 600 .6rem/1.4 var(--sans); letter-spacing: .04em; color: var(--steel-ink); text-align: center; }
+.h-warm { background: #D5D9DD; } .h-comfortable { background: #F1F1EF; } .h-heat { background: var(--flame); }
+.h-partial { background: #F8B4A6; } .h-cold { background: #8F9499; }
+.wx-key .h-warm { background: #D5D9DD; } .wx-key .h-comfortable { background: #F1F1EF; border-color: var(--mist); } .wx-key .h-heat { background: var(--flame); }
+.wx-key .h-partial { background: #F8B4A6; } .wx-key .h-cold { background: #8F9499; }
 .wx-key i { width: 10px; height: 10px; display: inline-block; border: 1px solid transparent; }
 .wx-key .c-warm { background: var(--white); border-color: var(--mist); } .wx-key .c-comfortable { background: #FCE1D9; } .wx-key .c-heat { background: var(--flame); }
 .wx-key .c-partial { background: #F8B4A6; } .wx-key .c-cold { background: #A9AEB3; }
@@ -760,7 +774,35 @@ function climateNights(city, cfg) {
   return { months, total, nights: Math.round(total / step) * step };
 }
 
-return { FIELDS, MONTH_DAYS, seasonNights, autoHeaters, defaults, normalise, addedRevenue, runningCost, kwhPerYear, paybackMonths, evaluate, roi, CLASSES, eveningF, toC, monthClass, climateNights };
+// ---- The heatmap: month × hour of an average day (explanatory only; the payback uses climateNights) ---
+// Each hour is estimated from the month's average low and high with a standard diurnal curve: the low near
+// sunrise (6 am), a half cosine up to the high at 3 pm, then a half cosine back down to the next 6 am.
+// Each hour is classed by the same thresholds as the strip (monthClass). The evening hours heat adds are the
+// dining-hour cells in the heater comfort zone (heat_f to comfortable_f) × the days in the month, rounded to 10.
+const MAP_HOURS = Array.from({ length: 16 }, (_, k) => 8 + k);   // 8 am to 11 pm, each the hour starting there
+const DINING_HOURS = [17, 18, 19, 20, 21, 22];                    // 5 to 11 pm
+const LOW_HOUR = 6, HIGH_HOUR = 15;
+
+function hourF(lowF, highF, h) {
+  if (h >= LOW_HOUR && h <= HIGH_HOUR) return lowF + (highF - lowF) * (1 - Math.cos(Math.PI * (h - LOW_HOUR) / (HIGH_HOUR - LOW_HOUR))) / 2;
+  const t = (h > HIGH_HOUR ? h : h + 24) - HIGH_HOUR, fall = 24 - (HIGH_HOUR - LOW_HOUR);
+  return highF - (highF - lowF) * (1 - Math.cos(Math.PI * t / fall)) / 2;
+}
+
+function heatmap(city, cfg) {
+  const months = city.min_f.map((lo, m) => {
+    const hi = city.max_f[m];
+    const hours = MAP_HOURS.map((h) => { const f = hourF(lo, hi, h); return { h, f, cls: monthClass(f, cfg).cls }; });
+    const heat = hours.filter((x) => DINING_HOURS.includes(x.h) && x.cls === 'heat').length;
+    return { month: m, hours, heat_hours: heat, added: heat * MONTH_DAYS[m] };
+  });
+  const raw = months.reduce((n, m) => n + m.added, 0);
+  // the months where heat adds at least half the dining hours
+  const peak = months.filter((m) => m.heat_hours * 2 >= DINING_HOURS.length).map((m) => m.month);
+  return { months, raw, hours: Math.round(raw / 10) * 10, peak };
+}
+
+return { FIELDS, MONTH_DAYS, seasonNights, autoHeaters, defaults, normalise, addedRevenue, runningCost, kwhPerYear, paybackMonths, evaluate, roi, CLASSES, eveningF, toC, monthClass, climateNights, MAP_HOURS, DINING_HOURS, LOW_HOUR, hourF, heatmap };
 })();
 /* @inline:end logic.js */
 
@@ -1085,7 +1127,7 @@ const CLS = { warm: 'Warm, no heat needed', comfortable: 'Comfortable without he
 const deg = (f) => (RC.metric ? `${num(Logic.toC(f), 0)} °C` : `${num(f, 0)} °F`);
 const degN = (f) => num(RC.metric ? Logic.toC(f) : f, 0);
 const U = () => (RC.metric ? '°C' : '°F');
-const place = { city: null, est: null, typed: false, table: false };
+const place = { city: null, est: null, map: null, typed: false, table: false, cell: null };
 const and = (xs) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
 const SCEN = ['Quiet', 'Typical', 'Busy'];   // labels for CONFIG.sensitivity.capture_pcts (25, 50, 75)
 const form = $('#inputs');
@@ -1099,7 +1141,9 @@ function init() {
   $('#country').addEventListener('change', onCountry);
   $('#city').addEventListener('change', () => setCity($('#city').value));
   $('#wx').addEventListener('click', onWx);
-  ['mouseover', 'focusin'].forEach((ev) => $('#wx').addEventListener(ev, (e) => { const m = e.target.closest('.mo'); if (m) tip(+m.dataset.m); }));
+  ['mouseover', 'focusin'].forEach((ev) => $('#wx').addEventListener(ev, (e) => { const m = e.target.closest('.mo'); if (m) tip(+m.dataset.m);
+    const hc = e.target.closest('[data-hm]'); if (hc) { const [a, b] = hc.dataset.hm.split(',').map(Number); hmTip(a, b); } }));
+  $('#wx').addEventListener('keydown', hmKey);
   for (const k of ['heated_seats', 'extra_nights', 'margin_pct', 'capture_pct', 'turns_per_night', 'hours_per_night', 'kw_per_heater']) form.elements[k].value = d[k];
   form.elements.average_check.value = Math.round(d.average_check * FX);
   form.elements.installed_per_heater.value = Math.round(v(CONFIG.investment.installed_per_heater) * FX / 50) * 50;
@@ -1142,13 +1186,46 @@ function onCountry() {
 function setCity(id) {
   place.city = climate.cities.find((c) => c.id === id) || null;
   place.est = place.city ? Logic.climateNights(place.city, CONFIG) : null;
+  place.map = place.city ? Logic.heatmap(place.city, CONFIG) : null; place.cell = null;
   place.typed = false;
   form.elements.extra_nights.value = place.est ? Math.max(1, place.est.nights) : Logic.defaults(CONFIG).extra_nights;
   renderWx();
   update();
 }
 
+// The heatmap: the same thresholds, an average day hour by hour (Logic.heatmap). Explanatory only.
+const HCLS = { warm: 'Warm, no heat needed', comfortable: 'Comfortable without heat', heat: 'Comfortable with heaters', partial: 'Chilly: heaters help on milder nights', cold: 'Too cold, even with heaters' };
+const hourLabel = (h) => (h === 12 ? 'noon' : h === 24 || h === 0 ? 'midnight' : `${h % 12 || 12} ${h < 12 ? 'am' : 'pm'}`);
+function hmView(c, map) {
+  if (!map) return '';
+  const rows = [...Logic.MAP_HOURS].reverse().map((h) => {
+    const k = Logic.MAP_HOURS.indexOf(h), label = [8, 12, 16, 20, 23].includes(h) ? hourLabel(h) : '';
+    return `<span class="${Logic.DINING_HOURS.includes(h) ? 'dine' : ''}">${label}</span>` + map.months.map((m) => `<i class="h-${m.hours[k].cls}" data-hm="${m.month},${k}"></i>`).join('');
+  }).join('');
+  const peak = monthRuns(map.peak), key = Object.entries(HCLS).map(([k, l]) => `<span><i class="h-${k}"></i>${esc(l)}</span>`).join('');
+  return `<div class="hm"><p class="wx-line"><b>Hour by hour, an average day</b> (8 am to midnight; the flame bar marks 5 to 11 pm)</p>
+    <div class="hm-wrap"><div class="hm-grid" tabindex="0" role="img" aria-label="${esc(c.name)}: estimated temperature by month and hour. Use the arrow keys to read a cell.">${rows}
+      <span></span>${MON.map((n) => `<b>${n[0]}</b>`).join('')}</div></div>
+    <div class="wx-key">${key}</div>
+    <div class="wx-tip" id="hm-tip" aria-live="polite"></div>
+    <p class="wx-line"><b>Heaters add about ${num(map.hours)} comfortable evening hours a year${!peak.length ? '' : peak[0] === 'ALL' ? ', all year' : `, mostly ${and(peak)}`}.</b></p></div>`;
+}
+function hmTip(m, k) {
+  const map = place.map; if (!map) return;
+  m = (m + 12) % 12; k = Math.max(0, Math.min(Logic.MAP_HOURS.length - 1, k)); place.cell = [m, k];
+  const x = map.months[m].hours[k];
+  $('#hm-tip').textContent = `${MONTH[m]}, ${hourLabel(x.h)}: about ${deg(x.f)} · ${HCLS[x.cls]}`;
+  $('#wx').querySelectorAll('.hm-grid i').forEach((el) => el.classList.toggle('on', el.dataset.hm === `${m},${k}`));
+}
+function hmKey(e) {
+  if (!e.target.closest('.hm-grid') || !place.map) return;
+  const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1] }[e.key]; if (!d) return;
+  e.preventDefault(); const [m, k] = place.cell || [0, Logic.MAP_HOURS.indexOf(19)]; hmTip(m + (place.cell ? d[0] : 0), k + (place.cell ? d[1] : 0));
+}
+
 function onWx(e) {
+  const hc = e.target.closest('[data-hm]');
+  if (hc) { const [m, k] = hc.dataset.hm.split(',').map(Number); hmTip(m, k); return; }
   const m = e.target.closest('.mo');
   if (m) { tip(+m.dataset.m); return; }
   if (e.target.closest('[data-act=table]')) { place.table = !place.table; renderWx(); }
@@ -1164,7 +1241,9 @@ function tip(i) {
 // Runs of three or more months read as a range ("April to October", "November to March").
 function peakMonths(est) {
   const by = (c) => est.months.filter((m) => m.cls === c).map((m) => m.month);
-  const ms = by('heat').length ? by('heat') : by('partial');
+  return monthRuns(by('heat').length ? by('heat') : by('partial'));
+}
+function monthRuns(ms) {
   if (!ms.length) return [];
   if (ms.length === 12) return ['ALL'];
   const on = new Set(ms), runs = [];
@@ -1213,7 +1292,9 @@ function renderWx() {
       ${typed ? `You entered ${num(form.elements.extra_nights.value)} nights; we use yours.` : ''}
       Based on ${esc(sourceLine(c))}; evening ≈ low + ${num(v(CONFIG.climate.evening_weight), 2)} × (high − low).
       <button type="button" class="linkish" data-act="table" aria-expanded="${place.table}">${place.table ? 'Hide the table' : 'Show the table and source'}</button></p>
+    ${hmView(c, place.map)}
     <div class="wx-table${place.table ? ' open' : ''}">${wxTable(c, est)}
+      <p class="wx-line">Hour by hour: each hour of an average day is estimated from the month's average low and high, lowest at 6 am and highest at 3 pm, on a smooth (sine) curve between. Evening hours are 5 to 11 pm; an hour counts when heaters make it comfortable (${deg(v(CONFIG.climate.heat_f))} to ${deg(v(CONFIG.climate.comfortable_f))}). The hours are explanatory: the payback uses the nights above.</p>
       <p class="wx-line">${ruleText()} The thresholds and shares are Bromic's working assumptions. Monthly averages hide cold snaps and warm spells: use your own nights if you know them.</p>
       <p class="wx-line">Source: <a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.source)}</a>, ${esc(c.station)}, ${esc(c.period)}${c.wiki ? ` (read via <a href="${esc(c.wiki)}" target="_blank" rel="noopener">Wikipedia's climate table</a>)` : ''}.</p></div>`;
 }
