@@ -309,12 +309,17 @@ const CD = (n) => require('path').join(__dirname, 'img', 'commercial-deck', 'cd-
 
   {
     const s = L.content('Heat And Fuel', 'Infrared Wavelengths', 'Not All Infrared Is The Same',
-      'Infrared heaters differ by the wavelength they emit. Long wave runs at low temperature with almost no glow, but takes about five minutes to warm up and is the least efficient. Medium wave shows a dull red glow and warms in about 30 seconds. Short wave runs hottest with a sharp red glow, is instant, and is the most efficient. Direct heat mixes short and medium wave for the highest efficiency; indirect heat mixes medium and long wave. Open flames lose much of their heat to the air by convection, so fire features feel warm close up and fade fast. Efficiency figures are the comparative values used in this course; individual heaters vary.');
+      'Infrared heaters differ by the wavelength they emit. Long wave runs at low temperature with almost no glow, but takes about five minutes to warm up and is the least efficient. Medium wave shows a dull red glow and warms in about 30 seconds. Short wave runs hottest with a sharp red glow, is instant, and is the most efficient at turning power into radiant heat. Direct heat mixes short and medium wave for the highest efficiency; indirect heat mixes medium and long wave. Open flames lose much of their heat to the air by convection, so fire features feel warm close up and fade fast. Efficiency figures are the comparative values used in this course; individual heaters vary, and some manufacturer guides quote short wave as high as 90% radiant. How far the heat carries: over patio distances, a few metres, the air absorbs almost none of any of the three bands, and near infrared in particular passes through air well. What sets the reach is the inverse-square fall-off with distance, the temperature of the emitter and the shape of the reflector. Short wave is strong but concentrated: intense close to the heater and in a narrow beam, which is where its glare and its harshness up close come from. Long wave is gentle and fades quickly from the heater. Medium wave gives the most even warmth across a seating area at a useful distance. That medium wave leads on coverage, temperature rise and the distance its heat carries is one manufacturer\'s test finding (Bromic\'s); the data is still to be confirmed by its Product team, so present it as the balance of the three, not as a measured fact. The takeaway for the drawing: medium wave is the best balance outdoors, the widest comfortable coverage, warmth that carries, and little glare.');
     const TB = [['', 'Long Wave', 'Medium Wave', 'Short Wave'], ['Temperature', 'Low', 'Medium', 'High'], ['Visible light', 'Minimal', 'Dull red', 'Sharp red'],
-      ['Warm-up time', 'About 5 minutes', 'About 30 seconds', 'Instant'], ['Efficiency', '40%', '60%', '80%']];
-    ftable(s, TB, { x: M, y: 1.95, w: 7.7, colW: [1.85, 1.95, 1.95, 1.95], rowH: 0.6, size: 15, head: [HEX.INK, HEX.INK, HEX.INK, HEX.FLAME], steelFirst: true, boldFirst: true });
-    fbar(s, M, 5.3, 1.0);
-    T(s, 'Direct heat mixes short and medium wave. Indirect heat mixes medium and long wave, and loses more to the air.', { x: M + 0.25, y: 5.3, w: 7.3, h: 1.0, fontSize: 18, fontFace: 'Bodoni MT', color: HEX.INK, valign: 'middle' });
+      ['Warm-up time', '5 minutes', '30 seconds', 'Instant'], ['How far the heat carries', 'Short reach, gentle', 'Furthest useful reach, even warmth', 'Strong but narrow, harsh up close'], ['Efficiency', '40%', '60%', '80%']];
+    const tx = M, ty = 2.25, colW = [1.85, 1.95, 1.95, 1.95];
+    ftable(s, TB, { x: tx, y: ty, w: 7.7, colW, rowH: [0.5, 0.48, 0.48, 0.48, 0.7, 0.48], size: 14, head: [HEX.INK, HEX.STEEL, HEX.FLAME, HEX.STEEL], steelFirst: true, boldFirst: true });
+    // the medium wave column: a flame frame down the column and its tag above it
+    const mx = tx + colW[0] + colW[1];
+    rect(s, mx, ty, colW[2], 0.5 + 0.48 * 4 + 0.7, HEX.WHITE, { t: 100, line: HEX.FLAME, lw: 1.5, name: 'best-column' });
+    T(s, 'BEST BALANCE OUTDOORS', { x: mx, y: ty - 0.32, w: colW[2], h: 0.26, fontSize: 9, bold: true, color: HEX.FLAME, charSpacing: 2.5, align: 'center', valign: 'middle' });
+    fbar(s, M, 5.55, 0.95);
+    T(s, 'Medium wave: the widest comfortable coverage, warmth that carries, and little glare.', { x: M + 0.25, y: 5.55, w: 7.3, h: 0.95, fontSize: 19, fontFace: 'Bodoni MT', color: HEX.INK, valign: 'middle' });
     bleed(s, 'w-bromic-eclipse-pendant-light', 8.95);
   }
 
