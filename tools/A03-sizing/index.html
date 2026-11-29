@@ -1666,19 +1666,20 @@ const STRINGS = {"_readme":"UI strings for the tools (English key → German, Du
 const Region = (() => {
 // Region and language for the Bromic tools (data/regions.json, templates/regionalisation.md). Inlined into each tool by
 // tools/build-config.mjs, after REGIONS and STRINGS. No DOM work until a function is called.
-//   ?region=uk&lang=en on the tool's URL (the Hub passes both), else the Hub's choice saved in this browser, else the US.
+//   ?region=uk&lang=en&units=metric on the tool's URL, else the US in English and imperial.
 // The tools keep their maths in US units; this module converts what the visitor types in and what the page shows.
 
 function current() {
   let q = null; try { q = new URLSearchParams(location.search); } catch {}
-  const saved = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
   const byId = Object.fromEntries(REGIONS.regions.map((r) => [r.id, r]));
-  const id = byId[q && q.get('region')] ? q.get('region') : byId[saved('bromic-hub-region')] ? saved('bromic-hub-region') : REGIONS.default;
+  // The Hub no longer keeps a region (owner, 29 Nov 2026): US English unless the URL asks; ?units=metric converts lengths only.
+  const id = byId[q && q.get('region')] ? q.get('region') : REGIONS.default;
   const r = byId[id];
-  let lang = (q && q.get('lang')) || saved('bromic-hub-lang') || r.langs[0];
+  let lang = (q && q.get('lang')) || r.langs[0];
   if (!r.langs.includes(lang)) lang = r.langs[0];
+  const units = q && q.get('units');
   const locale = lang === 'de' ? 'de-DE' : lang === 'nl' ? 'nl-NL' : id === 'us' ? 'en-US' : id === 'ca' ? 'en-CA' : id === 'au' ? 'en-AU' : id === 'nz' ? 'en-NZ' : 'en-GB';
-  return { id, r, lang, locale, metric: r.units === 'metric', dual: !!r.dual, currency: r.currency, symbol: r.symbol };
+  return { id, r, lang, locale, metric: units ? units === 'metric' : r.units === 'metric', dual: !!r.dual, currency: r.currency, symbol: r.symbol };
 }
 
 const C = () => REGIONS.conversions;

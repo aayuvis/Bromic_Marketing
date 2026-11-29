@@ -322,6 +322,9 @@ HUB.approvedZips = ZIP_PARTS.map((p, i) => ({ href: `review/approved-${i + 1}.zi
 // Bromic icon library (decks/icons: icons.json, svg/, png/), published under dist/icons with one zip of everything.
 const ICJ = path.join(ROOT, 'decks', 'icons', 'icons.json');
 HUB.icons = fs.existsSync(ICJ) ? JSON.parse(fs.readFileSync(ICJ, 'utf8')).filter((i) => fs.existsSync(path.join(ROOT, 'decks', 'icons', 'svg', i.name + '.svg'))) : [];
+// The same icons inline for the Hub's own chrome (tabs, cards, the Outdoor Room): the ink stroke follows the theme, the flame stays.
+HUB.iconSvg = Object.fromEntries(HUB.icons.map((i) => [i.name, fs.readFileSync(path.join(ROOT, 'decks', 'icons', 'svg', i.name + '.svg'), 'utf8')
+  .replace(/<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '').replace(/#231F20/gi, 'currentColor').trim()]));
 fs.writeFileSync(path.join(DIST, 'data.js'), 'window.HUB=' + JSON.stringify(HUB) + ';');
 for (const [lang, m] of Object.entries(tr)) fs.writeFileSync(path.join(DIST, `data-${lang}.js`), `(window.HUB_TR=window.HUB_TR||{})[${JSON.stringify(lang)}]=` + JSON.stringify(m) + ';');
 fs.cpSync(path.join(ROOT, 'images', 'library'), path.join(DIST, 'images', 'library'), { recursive: true });

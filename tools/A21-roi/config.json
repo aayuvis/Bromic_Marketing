@@ -1,10 +1,10 @@
 {
-  "_readme": "Every assumption the A21 patio revenue ROI calculator uses. An assumption is any object with a `value`: it carries unit, source, verified and owner, and a [[VERIFY]] note while verified is false. Revenue defaults are the COM-IN-01 worked example's illustrative inputs, NOT benchmarks: every one waits on [[VERIFY: benchmarks — Hospitality sales]]. Payback is on contribution (gross) margin after running cost, the article's basis: 30% margin less $1,140 of electricity gives the article's 15.5 months. Edit this file, then run `node tools/build-config.mjs`.",
+  "_readme": "Every assumption the A21 patio heating payback calculator uses. An assumption is any object with a `value`: it carries unit, source, verified and owner, and a [[VERIFY]] note while verified is false. The page asks four things (seats, average spend, extra nights, optional project cost); every other value here is a stated default, shown in the Assumptions line and the report and changeable under \"Adjust assumptions\". Revenue defaults are the COM-IN-01 worked example's illustrative inputs, NOT benchmarks: every one waits on [[VERIFY: benchmarks — Hospitality sales]]. Payback is on contribution (gross) margin after running cost, the article's basis: 30% margin less $1,330 of electricity gives the article's 18.3 months. Edit this file, then run `node tools/build-config.mjs`.",
   "tool": {
     "asset_id": "A21",
     "matrix_cell": "COM-IN",
     "title": "Patio heating payback",
-    "version": "0.1.0-draft"
+    "version": "0.2.0-draft"
   },
   "cta": {
     "label": "Get the permit and fire-code checklist",
@@ -143,195 +143,6 @@
     "code": "Code and permit requirements vary by city and change over time. Confirm with your local building and fire authority, and use a licensed electrician or gas fitter (US: NFPA 70 for electric, NFPA 54 for gas).",
     "code_source_url": "https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70"
   },
-  "venues": [
-    {
-      "id": "restaurant",
-      "label": "Restaurant patio",
-      "image": "p-004-007",
-      "profile": {
-        "value": {
-          "heated_seats": 40,
-          "months": [
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            0
-          ],
-          "days_per_week": 7,
-          "hours_per_night": 5
-        },
-        "unit": "starting profile: heated seats, months heat keeps the patio open, days a week, heated hours a night",
-        "source": "Starting point only, not a survey: heat adds March and November, close to the COM-IN-01 example of 60 extra nights. The visitor changes every part of it.",
-        "verified": false,
-        "verify": "[[VERIFY: typical heated seats and shoulder season for this venue type — Digital marketing]]",
-        "owner": "Digital marketing"
-      }
-    },
-    {
-      "id": "rooftop",
-      "label": "Rooftop bar",
-      "image": "w-aba-restaurant",
-      "profile": {
-        "value": {
-          "heated_seats": 60,
-          "months": [
-            0,
-            0,
-            1,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            1,
-            0
-          ],
-          "days_per_week": 7,
-          "hours_per_night": 5
-        },
-        "unit": "starting profile: heated seats, months heat keeps the patio open, days a week, heated hours a night",
-        "source": "Starting point only, not a survey: heat adds spring and autumn evenings. The visitor changes every part of it.",
-        "verified": false,
-        "verify": "[[VERIFY: typical heated seats and shoulder season for this venue type — Digital marketing]]",
-        "owner": "Digital marketing"
-      }
-    },
-    {
-      "id": "hotel",
-      "label": "Hotel terrace",
-      "image": "w-bromic-ambiente-sedona-10",
-      "profile": {
-        "value": {
-          "heated_seats": 30,
-          "months": [
-            0,
-            0,
-            1,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            1,
-            0
-          ],
-          "days_per_week": 7,
-          "hours_per_night": 4
-        },
-        "unit": "starting profile: heated seats, months heat keeps the patio open, days a week, heated hours a night",
-        "source": "Starting point only, not a survey: heat adds spring and autumn evenings. The visitor changes every part of it.",
-        "verified": false,
-        "verify": "[[VERIFY: typical heated seats and shoulder season for this venue type — Digital marketing]]",
-        "owner": "Digital marketing"
-      }
-    },
-    {
-      "id": "pub",
-      "label": "Pub or beer garden",
-      "image": "w-1",
-      "profile": {
-        "value": {
-          "heated_seats": 80,
-          "months": [
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            1,
-            0
-          ],
-          "days_per_week": 7,
-          "hours_per_night": 5
-        },
-        "unit": "starting profile: heated seats, months heat keeps the patio open, days a week, heated hours a night",
-        "source": "Starting point only, not a survey: heat adds March, October and November. The visitor changes every part of it.",
-        "verified": false,
-        "verify": "[[VERIFY: typical heated seats and shoulder season for this venue type — Digital marketing]]",
-        "owner": "Digital marketing"
-      }
-    },
-    {
-      "id": "casual",
-      "label": "Café or food hall",
-      "image": "w-commercial-australia-sydney-manly-wharf-15",
-      "profile": {
-        "value": {
-          "heated_seats": 50,
-          "months": [
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            0
-          ],
-          "days_per_week": 7,
-          "hours_per_night": 6
-        },
-        "unit": "starting profile: heated seats, months heat keeps the patio open, days a week, heated hours a night",
-        "source": "Starting point only, not a survey: heat adds March and November, longer hours. The visitor changes every part of it.",
-        "verified": false,
-        "verify": "[[VERIFY: typical heated seats and shoulder season for this venue type — Digital marketing]]",
-        "owner": "Digital marketing"
-      }
-    },
-    {
-      "id": "cafe",
-      "label": "Sidewalk café",
-      "image": "w-eclipse-electric-wall-mount-commercial-scene",
-      "profile": {
-        "value": {
-          "heated_seats": 20,
-          "months": [
-            0,
-            0,
-            1,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            0
-          ],
-          "days_per_week": 7,
-          "hours_per_night": 4
-        },
-        "unit": "starting profile: heated seats, months heat keeps the patio open, days a week, heated hours a night",
-        "source": "Starting point only, not a survey: heat adds cool spring and autumn days. The visitor changes every part of it.",
-        "verified": false,
-        "verify": "[[VERIFY: typical heated seats and shoulder season for this venue type — Digital marketing]]",
-        "owner": "Digital marketing"
-      }
-    }
-  ],
-  "default_venue": "restaurant",
   "sizing": {
     "ft2_per_seat": {
       "value": 20,
@@ -357,6 +168,5 @@
       "verify": "[[VERIFY: A03 cover and climate factors — Product team]]",
       "owner": "Product team"
     }
-  },
-  "product_image": "w-platinum-black"
+  }
 }

@@ -238,15 +238,16 @@ Commits titled "Hub edit: …" come from reviewers: pull before working (`git pu
 
 ## Regions and languages
 
-The Hub's top bar switches region: US · Canada · AUS · NZ · UK · Benelux (Dutch, English) · Germany (German, English)
-(`data/regions.json`; rules in [templates/regionalisation.md](templates/regionalisation.md)). French and Belgian context are on
-hold (owner, 30 Oct 2026). English (US) is the master. Outside the US, English pages convert units on the page (m², m, mm, °C,
-kW, L, kg; Canada keeps imperial in brackets) and every item shows a regional panel (codes, mains, installer, local Bromic site,
-"figures are US data"). Dutch and German are full translations in `content/i18n/<lang>/<same path>`, regionalised (metric, local
-codes, no dollar→euro conversion), `translation_status: machine-draft` until a native reviewer signs off; `node app/test/i18n.mjs`
-holds each to its master (citations, images, links, VERIFY notes, metric only). **When an English item changes, its translations
-are stale: update them in the same commit.** The tools read the region (`tools/_shared/region.js`, strings in
-`tools/_shared/strings.json`): lengths, areas and labels convert; A20/A21 use regional prices (`data/regional-prices.json`).
+The Hub is US English, imperial, everywhere (owner, 29 Nov 2026: no country tabs; "translation capability to select a piece of
+content and translate into a language or into metric units"). Each item page carries its own control beside Edit: **Language**
+(English and each translation it has) and, for English, **Units** (Imperial · Metric, converted on the page). The choice lives in
+the item's URL only (`#/item/<id>?lang=de`, `#/item/<id>?units=metric`), so a version can be shared; nothing is remembered.
+Dutch and German are full translations in `content/i18n/<lang>/<same path>`, regionalised (metric, local codes, no dollar→euro
+conversion), `translation_status: machine-draft` until a native reviewer signs off (the page says so); beside a translation the
+regional panel shows its codes, mains, installer and Bromic site (`data/regions.json`). `node app/test/i18n.mjs` holds each to its
+master (citations, images, links, VERIFY notes, metric only). **When an English item changes, its translations are stale: update
+them in the same commit.** The tools default to US (`tools/_shared/region.js`); `?units=metric` (the Hub's Units control on
+`#/tool/<id>`) converts lengths, and `?region=`/`?lang=` still select A20/A21's regional prices (`data/regional-prices.json`).
 
 ## Publish the Hub
 

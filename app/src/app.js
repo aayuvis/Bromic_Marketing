@@ -56,39 +56,42 @@
   const REGION = Object.fromEntries(RG.regions.map((r) => [r.id, r]));
   const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
   const qp = new URLSearchParams(location.search);
-  let region = REGION[qp.get('region')] ? qp.get('region') : REGION[store.get('bromic-hub-region')] ? store.get('bromic-hub-region') : RG.default;
-  let lang = qp.get('lang') || store.get('bromic-hub-lang') || 'en';
-  if (!REGION[region].langs.includes(lang)) lang = REGION[region].langs[0];
-  const R = () => REGION[region];
+  // The Hub is US English, imperial, everywhere (owner, 29 Nov 2026: "we just need translation capability to select a piece of
+  // content and translate into a language or into metric units"). The interface never changes language; one piece of content
+  // can be read in Dutch or German (content/i18n, already metric) or in metric English, from its own control and its own URL
+  // (#/item/<id>?lang=de, #/item/<id>?units=metric). Nothing is remembered between pages.
+  const region = 'us', lang = 'en';
+  let cLang = 'en', cMetric = false;          // the content shown on this page only
+  const LANG_REGION = { de: 'de', nl: 'benelux' };
+  const R = () => REGION[LANG_REGION[cLang] || region];
   // Keep each item's English, then lay a translation over it in place so every view shows the chosen language.
   const EN_KEYS = ['title', 'summary', 'dek', 'meta_description', 'cta', 'html', 'blocks', 'markdown', 'file', 'verifies', 'faq', 'words'];
   for (const it of H.items) { it._en = Object.fromEntries(EN_KEYS.map((k) => [k, it[k]])); it.lang = 'en'; }
-  function applyLang() {
-    const T = (window.HUB_TR || {})[lang] || {};
+  // Lay one item's translation over its English; every other item stays English.
+  function applyLang(id, l) {
+    const T = (window.HUB_TR || {})[l] || {};
     for (const it of H.items) {
-      Object.assign(it, it._en); it.lang = 'en'; it.tr = null;
-      const t = lang !== 'en' && T[it.id];
-      if (t) { for (const k of EN_KEYS) if (t[k] != null && t[k] !== '') it[k] = t[k]; it.lang = lang; it.tr = { status: t.status, reviewer: t.native_reviewer }; }
+      if (it.lang !== 'en' || it.tr) { Object.assign(it, it._en); it.lang = 'en'; it.tr = null; }
+      const t = l !== 'en' && it.id === id && T[it.id];
+      if (t) { for (const k of EN_KEYS) if (t[k] != null && t[k] !== '') it[k] = t[k]; it.lang = l; it.tr = { status: t.status, reviewer: t.native_reviewer }; }
     }
-    document.documentElement.lang = lang;
   }
   function loadLang(l) {
     if (l === 'en' || (window.HUB_TR || {})[l]) return Promise.resolve();
     return new Promise((res) => { const sc = document.createElement('script'); sc.src = `data-${l}.js?v=${encodeURIComponent((H.commit || 'dev') + '-' + Date.parse(H.built).toString(36))}`; sc.onload = res; sc.onerror = res; document.head.appendChild(sc); });
   }
-  function setRegion(r, l) {
-    region = r; lang = l && REGION[r].langs.includes(l) ? l : REGION[r].langs[0];   // a region opens in its own language
-    store.set('bromic-hub-region', region); store.set('bromic-hub-lang', lang);
-    return loadLang(lang).then(() => { applyLang(); regionBar(); chromeText(); route.keepScroll = true; route(); });
-  }
-  function regionBar() {
-    const el = $('#regions'); if (!el) return;
-    el.innerHTML = RG.regions.map((r) => `<button type="button" class="rg${r.id === region ? ' on' : ''}" data-region="${r.id}" aria-pressed="${r.id === region}" title="${esc(r.name)}">${esc(r.label)}</button>`).join('')
-      + (R().langs.length > 1 ? `<span class="rg-langs" role="group" aria-label="Language">${R().langs.map((l) => `<button type="button" class="rl${l === lang ? ' on' : ''}" data-lang="${l}" aria-pressed="${l === lang}" title="${esc(RG.languages[l] || l)}">${l.toUpperCase()}</button>`).join('')}</span>` : '');
+  // The content's own control: Language (English and each translation it has) and, for English, Units.
+  const LANG_NAME = { en: 'English', nl: 'Nederlands', de: 'Deutsch' };
+  const hasUnits = (it) => { const t = (it._en.html || '').replace(/<[^>]+>/g, ' '); return UNIT_RULES.some(([re]) => { re.lastIndex = 0; const m = re.test(t); re.lastIndex = 0; return m; }); };
+  function contentBar(base, langs, units) {
+    const q = (l, u) => base + (l !== 'en' ? '?lang=' + l : u ? '?units=metric' : '');
+    const seg = (label, opts) => `<span class="cx-g" role="group" aria-label="${label}"><span class="cx-l">${label}</span>${opts.map(([t, h, on]) => `<a href="${h}" class="cx-o" aria-current="${on ? 'true' : 'false'}" ${on ? '' : 'rel="alternate"'}>${esc(t)}</a>`).join('')}</span>`;
+    return `<div class="cx" data-noconv>${langs.length > 1 ? seg('Language', langs.map((l) => [LANG_NAME[l] || l.toUpperCase(), q(l, cLang === 'en' && cMetric), cLang === l])) : ''}
+      ${cLang === 'en' && units ? seg('Units', [['Imperial', q('en', false), !cMetric], ['Metric', q('en', true), cMetric]]) : cLang !== 'en' ? `<span class="cx-g"><span class="cx-l">Units</span><span class="cx-o" aria-current="true">Metric</span></span>` : ''}</div>`;
   }
   // English pages outside the US: units converted on the page (US imperial master). Canada shows both.
   const CV = RG.conversions || {};
-  const nf = (x, d) => Number(x).toLocaleString(lang === 'de' ? 'de-DE' : lang === 'nl' ? 'nl-NL' : 'en-GB', { maximumFractionDigits: d, minimumFractionDigits: 0 });
+  const nf = (x, d) => Number(x).toLocaleString(cLang === 'de' ? 'de-DE' : cLang === 'nl' ? 'nl-NL' : 'en-US', { maximumFractionDigits: d, minimumFractionDigits: 0 });
   const rnd = (x) => (Math.abs(x) >= 10 ? nf(Math.round(x), 0) : nf(Math.round(x * 10) / 10, 1));
   const N = (t) => Number(String(t).replace(/,/g, ''));
   const UNIT_RULES = [
@@ -110,15 +113,15 @@
     return out.replace(/\u0000(\d+)\u0000/g, (m, i) => parked[+i]);
   }
   function regionalise(root) {
-    if (!root || R().units !== 'metric') return;
+    if (!root || !cMetric) return;
     const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: (n) => n.parentElement.closest('script,style,textarea,input,code,.ed-ta,[data-noconv]') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
     const nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
     for (const n of nodes) { const v = convertText(n.nodeValue); if (v !== n.nodeValue) n.nodeValue = v; }
   }
   function regionPanel(it) {
     const r = R(), site = (r.sites && r.sites[lang]) || r.site;
-    if (region === 'us' && lang === 'en') return '';
-    const tr = it.lang !== 'en';
+    if (cLang === 'en') return '';   // only beside a translation: its local codes, mains, installer and Bromic site
+    const tr = it.lang !== 'en', lang = cLang;
     return `<div class="panel region-panel"><h4>${esc(STR('For'))} ${esc(STR(r.name))}</h4>
       ${tr ? `<p class="rp-note">${esc(STR('Machine translation, native review pending.'))}</p>` : lang !== 'en' ? `<p class="rp-note">${esc(STR('Not translated yet: shown in English.'))}</p>` : ''}
       <dl class="kv">
@@ -290,6 +293,173 @@
   const rankFront = (i) => (i.type === 'tool' ? 0 : isGated(i) ? 1 : i.type === 'article' ? 2 : i.type === 'kb' ? 3 : 4);
   const shortTitle = (t) => t.split(/[:—]/)[0].trim();
 
+  // ---------- home: the command centre (owner, 29 Nov 2026: "make the UI cool as the Bizzing apps … for adults") ----------
+  // A bento of live modules, each with one job: today and the next thing to do, the review pipeline, the workspaces,
+  // what changed this week, a fact of the day with its source, and the Outdoor Room explorer. Every number is counted here.
+  const icon = (name, cls = 'bi') => (HUB.iconSvg && HUB.iconSvg[name] ? `<svg class="${cls}" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke-linecap="square" stroke-linejoin="miter">${HUB.iconSvg[name]}</svg>` : '');
+  function tabIcons() { document.querySelectorAll('.tab-ic[data-ic]').forEach((el) => { el.innerHTML = icon(el.dataset.ic, 'ti'); }); }
+  const dayOfYear = (d = new Date()) => Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 864e5);
+  const FACTS = () => (H.facts && H.facts.principles || []).filter((p) => p.fact && p.source && !/^Owner/i.test(p.source));
+  let factN = null;
+  function factCard() {
+    const F = FACTS(); if (!F.length) return '';
+    if (factN == null) factN = dayOfYear() % F.length;
+    const f = F[((factN % F.length) + F.length) % F.length];
+    return `<span class="bx-k">Fact Of The Day</span>
+      <p class="fact-t">${esc(f.fact)}</p>
+      <p class="fact-s"><span class="label">Source</span> ${esc(f.source)}</p>
+      <div class="fact-nav"><span class="muted">${(((factN % F.length) + F.length) % F.length) + 1} / ${F.length}</span><button type="button" class="lnk" data-fact="-1" aria-label="Previous fact">Previous</button><button type="button" class="lnk" data-fact="1" aria-label="Next fact">Next</button></div>`;
+  }
+  // The Outdoor Room: Bromic's portfolio-by-space (data/product-marketing/*.json `portfolio`) on one real Bromic installation.
+  const ROOM_IMG = 'w-240619-yorba-linda-ca-dc-64';
+  const SPACES = [
+    { id: 'pergola', name: 'Pergola', ic: 'pergola', x: 60, y: 13, pf: [['tungsten-electric-series-ii', 'Pergola'], ['eclipse', 'Pergola or large covered patio needing more output']], re: /pergola|louv/i },
+    { id: 'porch', name: 'Porch And Soffit', ic: 'mount-ceiling', x: 21, y: 27, pf: [['platinum-electric', 'Porch or soffit with a shallow ceiling'], ['platinum-gas', 'Shallow ceiling where the heater should disappear']], re: /recess|soffit|flush|porch|clearance|ceiling/i },
+    { id: 'kitchen', name: 'Outdoor Kitchen', ic: 'gas', x: 56, y: 50, pf: [['platinum-gas', 'Covered residential courtyard or outdoor kitchen with a gas line'], ['tungsten-gas', 'Residential covered patio with a gas line']], re: /kitchen|gas|covered patio/i },
+    { id: 'bar', name: 'Bar', ic: 'restaurant', x: 68, y: 64, pf: [['tungsten-gas', 'Covered restaurant terrace or bar'], ['platinum-gas', 'Front-of-house restaurant terrace or rooftop bar']], re: /\bbar\b|restaurant|hospitality|roi|revenue/i },
+    { id: 'lounge', name: 'Lounge', ic: 'lounge', x: 47, y: 81, pf: [['eclipse', 'Lounge with no roof'], ['tungsten-electric-series-ii', 'Lounging']], re: /lounge|freestanding|fire/i },
+    { id: 'lawn', name: 'Pool Deck And Lawn', ic: 'pool', x: 88, y: 83, pf: [['tungsten-gas', 'Pool deck, lawn and open-air lounge'], ['platinum-electric', 'Open seating away from walls']], re: /pool|open|propane|freestanding|wind/i },
+    { id: 'dining', name: 'Dining', ic: 'dining', pf: [['eclipse', 'Dining under a covered terrace'], ['platinum-electric', 'Design-forward covered terrace']], re: /dining|table|seat|restaurant/i },
+    { id: 'rooftop', name: 'Rooftop And Café', ic: 'rooftop', pf: [['platinum-gas', 'Front-of-house restaurant terrace or rooftop bar'], ['eclipse', 'Sidewalk café under an awning']], re: /rooftop|café|cafe|wind|commercial/i },
+  ];
+  const PF = () => Object.fromEntries((H.pm || []).map((x) => [x.id, x.portfolio || []]));
+  // Every heater is shown with its controls (hard rule 4); words as the articles have them.
+  const ctrlFor = (p) => /Freestanding \(|Freestanding Gas/.test(p) && /Tungsten/.test(p) ? 'Controlled at the heater.'
+    : /Eclipse/.test(p) ? 'Affinity Smart-Heat® Eclipse controller, a wall switch and the Bromic Smart-Heat app.'
+    : /Gas/.test(p) ? 'Affinity Smart-Heat® On/Off controller or a manual wall switch, and the Bromic Smart-Heat app.'
+    : 'Affinity Smart-Heat® On/Off or Dimmer controller, a wall switch and the Bromic Smart-Heat app.';
+  let roomSel = 'pergola';
+  function roomPanel(id) {
+    const s = SPACES.find((x) => x.id === id) || SPACES[0], pf = PF();
+    const recs = s.pf.map(([pm, sp]) => (pf[pm] || []).find((e) => e.space === sp)).filter(Boolean)
+      .filter((e, i, a) => a.findIndex((x) => x.product === e.product) === i);
+    const clean = (t) => String(t || '').replace(/\s*\[\[VERIFY:[^\]]*\]\]/g, '');
+    const prod = (t) => clean(t).split(/, Affinity/)[0];   // the controls get their own line
+    const arts = H.items.filter((i) => ['article', 'kb'].includes(i.type) && s.re.test(i.title)).slice(0, 3);
+    const papers = [...pdfList().filter((i) => s.re.test(i.title)).map((i) => [shortTitle(i.title), `#/item/${i.id}`]),
+      ...(HUB.wpapers || []).filter((w) => s.re.test(w.title)).map((w) => [w.title, `${w.dir}/letter.html`])].slice(0, 2);
+    const courses = ((HUB.training || {}).tracks || []).flatMap((t) => t.courses).filter((c) => c.ready && s.re.test(c.title + ' ' + (c.objectives || []).join(' '))).slice(0, 2);
+    const cases = (CS.records || []).filter((r) => s.re.test((r.title || '') + ' ' + (r.summary || ''))).slice(0, 2);
+    const li = (t, h, attrs = '') => `<li><a href="${h}"${attrs}>${esc(t)}</a></li>`;
+    const group = (k, rows) => rows.length ? `<div class="rm-g"><span class="label">${k}</span><ul>${rows.join('')}</ul></div>` : '';
+    return `<div class="rm-p-h">${icon(s.ic, 'bi lg')}<div><span class="bx-k">Space</span><h3 id="rm-h">${esc(s.name)}</h3></div></div>
+      ${recs.map((e, n) => `<div class="rm-rec">${IMG[e.image] ? `<span class="rm-rec-pic">${img(e.image)}</span>` : ''}<div><span class="label">${n ? 'Also consider' : 'Recommended'}</span><b>${esc(prod(e.product))}</b><p>${esc(clean(e.why))}</p>
+        <p class="rm-ctrl">${icon('controller-dimmer', 'bi sm')}<span><b>Controls</b> ${esc(ctrlFor(e.product))}</span></p></div></div>`).join('')}
+      <p class="rm-note">Wi-Fi and app control need compatible Affinity Smart-Heat® controls, sold separately.</p>
+      <div class="rm-gs">${group('Read', arts.map((i) => li(shortTitle(i.title), `#/item/${i.id}`)))}
+      ${group('White papers', papers.map(([t, h]) => li(t, h)))}
+      ${group('Training', courses.map((c) => c.slides ? `<li><a href="#/training" data-deck="${esc(c.file)}" data-n="${c.slides}" data-title="${esc(c.title)}">${esc(c.title)}</a></li>` : li(c.title, '#/training')))}
+      ${group('Case studies', cases.map((r) => li(String(r.title).replace(/\s*[-–|]\s*Bromic.*$/i, ''), `#/cases/${encodeURIComponent(r.id)}`)))}</div>`;
+  }
+  function outdoorRoom() {
+    const im = IMG[ROOM_IMG]; if (!im) return '';
+    const pins = SPACES.filter((s) => s.x != null), more = SPACES.filter((s) => s.x == null);  // the index below is a mouse shortcut; the tabs carry the keyboard
+    const tab = (s) => `id="rm-t-${s.id}" role="tab" aria-selected="${roomSel === s.id}" aria-controls="rm-panel" data-room="${s.id}" tabindex="${roomSel === s.id ? 0 : -1}"`;
+    return `<section class="fp-sec rm" aria-labelledby="rm-title">
+      <div class="fp-h"><span class="fp-k">Explore</span><h2 id="rm-title">The Outdoor Room</h2>
+        <p>Choose a space to see the heater Bromic recommends for it, its controls, and everything in the Hub that helps you sell it.</p></div>
+      <div class="rm-grid">
+        <div class="rm-stage"><div class="rm-pic"><img src="${im.file}" alt="${esc(im.alt)}" loading="lazy" width="${im.w}" height="${im.h}">
+          <div class="rm-pins" role="tablist" aria-label="Spaces">${pins.map((s) => `<button type="button" class="rm-pin" style="left:${s.x}%;top:${s.y}%" ${tab(s)}><span class="rm-dot" aria-hidden="true"></span><span class="rm-lab">${esc(s.name)}</span></button>`).join('')}</div></div>
+          <div class="rm-more" role="tablist" aria-label="More spaces"><span class="label">More spaces</span>${more.map((s) => `<button type="button" class="rm-chip" ${tab(s)}>${icon(s.ic, 'bi sm')}${esc(s.name)}</button>`).join('')}</div>
+          <ul class="rm-idx" aria-hidden="true">${SPACES.map((s) => `<li><span data-room="${s.id}" class="${roomSel === s.id ? 'on' : ''}">${icon(s.ic, 'bi')}<b>${esc(s.name)}</b><small>${esc(((PF()[s.pf[0][0]] || []).find((e) => e.space === s.pf[0][1]) || {}).product || '').split(/, Affinity/)[0]}</small></span></li>`).join('')}</ul>
+          <p class="rm-cap">Photo: a Bromic installation, Yorba Linda, California.</p></div>
+        <div class="rm-p" id="rm-panel" role="tabpanel" aria-labelledby="rm-t-${roomSel}" aria-live="polite">${roomPanel(roomSel)}</div>
+      </div></section>`;
+  }
+  function roomPick(id, focus) {
+    roomSel = id;
+    document.querySelectorAll('.rm-idx [data-room]').forEach((b) => b.classList.toggle('on', b.dataset.room === id));
+    document.querySelectorAll('[role=tab][data-room]').forEach((b) => { const on = b.dataset.room === id; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; if (on && focus) b.focus(); });
+    const p = $('#rm-panel'); if (p) { p.setAttribute('aria-labelledby', 'rm-t-' + id); p.innerHTML = roomPanel(id); p.classList.remove('in'); void p.offsetWidth; p.classList.add('in'); }
+  }
+  document.addEventListener('click', (e) => {
+    const r = e.target.closest('[data-room]'); if (r) { roomPick(r.dataset.room); return; }
+    const f = e.target.closest('[data-fact]'); if (f) { factN = (factN || 0) + +f.dataset.fact; const c = $('#bx-fact'); if (c) c.innerHTML = factCard(); }
+  });
+  document.addEventListener('keydown', (e) => {
+    const b = e.target.closest && e.target.closest('[data-room]'); if (!b || !['ArrowRight', 'ArrowLeft', 'ArrowDown', 'ArrowUp', 'Home', 'End'].includes(e.key)) return;
+    e.preventDefault(); const ids = SPACES.map((s) => s.id), i = ids.indexOf(b.dataset.room);
+    const n = e.key === 'Home' ? 0 : e.key === 'End' ? ids.length - 1 : (i + (['ArrowRight', 'ArrowDown'].includes(e.key) ? 1 : -1) + ids.length) % ids.length;
+    roomPick(ids[n], true);
+  });
+
+  function bento() {
+    const live = H.items.filter((i) => shelfOf(i) !== 'internal');
+    const ready = live.filter((i) => nextStep(i).k === 'approve' && i.status === 'draft');
+    const chase = live.filter((i) => nextStep(i).k === 'chase');
+    const go = live.filter((i) => nextStep(i).k === 'go');
+    const imgPending = (HUB.review || []).filter((r) => r.status === 'pending');
+    const now = new Date(), hr = now.getHours();
+    const hello = hr < 12 ? 'Good Morning' : hr < 18 ? 'Good Afternoon' : 'Good Evening';
+    const next = go.length ? { n: go.length, t: go.length === 1 ? 'Approved Piece Ready For 454 Creative' : 'Approved Pieces Ready For 454 Creative', h: '#/todo#go', b: 'Send To 454 Creative' }
+      : ready.length ? { n: ready.length, t: ready.length === 1 ? 'Piece Ready To Read And Approve' : 'Pieces Ready To Read And Approve', h: '#/todo#approve', b: 'Start Reviewing' }
+      : imgPending.length ? { n: imgPending.length, t: 'Images Waiting For Sign-Off', h: '#/approvals', b: 'Review Images' }
+      : { n: chase.length, t: 'Pieces Waiting On A Fact', h: '#/todo#chase', b: 'See Open Facts' };
+    const steps = [['Draft', live.filter((i) => i.status === 'draft').length, '#/todo'], ['Facts answered', ready.length, '#/todo#approve'], ['Approved', live.filter((i) => i.status === 'approved').length, '#/todo#go'], ['454 Creative', 0, '#/todo#go'], ['Live', live.filter((i) => i.status === 'published').length, '#/library?status=published']];
+    const maxS = Math.max(1, ...steps.map((s) => s[1]));
+    const done = live.filter((i) => ['approved', 'published'].includes(i.status)).length, pct = live.length ? done / live.length : 0;
+    const C = 2 * Math.PI * 34;
+    // workspaces: a photo, a count, a progress line and one way in
+    const arts = H.items.filter((i) => ['article', 'kb'].includes(i.type));
+    const ok = (its) => its.filter((i) => ['approved', 'published'].includes(i.status)).length;
+    const csItems = H.items.filter((i) => i.type === 'case-study');
+    const courses = ((HUB.training || {}).tracks || []).flatMap((t) => t.courses), cReady = courses.filter((c) => c.ready);
+    const papersN = pdfList().length + (HUB.wpapers || []).length + ((HUB.trends || {}).reports || []).length + (HUB.vguides || []).length;
+    const rv = HUB.review || [];
+    const ws = [
+      { t: 'Knowledge', ic: 'idea', h: '#/knowledge', pic: img('l-010-070'), n: arts.length, u: 'articles and answers', p: [ok(arts), arts.length, 'approved'] },
+      { t: 'White Papers', ic: 'plan', h: '#/whitepapers', pic: img('t-001-000'), n: papersN, u: 'finished PDFs', p: null },
+      { t: 'Case Studies', ic: 'covered-patio', h: '#/cases', pic: img('l-016-131'), n: (CS.records || []).length, u: 'projects', p: [ok(csItems), csItems.length, 'drafts approved'] },
+      { t: 'Retail', ic: 'dealer', h: '#/retail', pic: img('l-001-000'), n: ((HUB.retail || {}).pages || []).length, u: 'one-pagers', p: null, extra: (HUB.retailKit || []).length ? `${HUB.retailKit.length} print-ready PDFs` : '' },
+      { t: 'Training', ic: 'exercise', h: '#/training', pic: img('l-010-075'), n: cReady.length, u: 'courses ready', p: [cReady.length, courses.length, 'courses built'] },
+      { t: 'Image Approvals', ic: 'check', h: '#/approvals', pic: rv[0] && rv.find((r) => r.status === 'approved' && r.thumb) ? `<img src="${esc(rv.find((r) => r.status === 'approved' && r.thumb).thumb)}" alt="" loading="lazy">` : img('t2-select-black'), n: imgPending.length, u: 'waiting', p: [rv.length - imgPending.length, rv.length, 'decided'] },
+      { t: 'Design Tools', ic: 'measure', h: '#/tools', pic: img('t-009-025'), n: H.items.filter((i) => i.type === 'tool').length, u: 'calculators', p: null, extra: 'Sizing, running cost and return' },
+      { t: 'Product Marketing', ic: 'radiant-heat', h: '#/pm', pic: img('l-006-028'), n: (H.pm || []).length, u: 'launch frameworks', p: null },
+    ];
+    const bar = (a, b) => `<span class="pbar" aria-hidden="true"><i style="--w:${b ? Math.round(100 * a / b) : 0}%"></i></span>`;
+    const wsCard = (w) => `<a class="pc ws" href="${w.h}"><span class="pc-pic">${w.pic}</span>
+      <span class="pc-b"><span class="pc-k">${icon(w.ic, 'bi sm')}${esc(w.t)}</span>
+        <span class="pc-n"><b data-count="${w.n}">${w.n}</b> ${esc(w.u)}</span>
+        ${w.p ? `${bar(w.p[0], w.p[1])}<span class="pc-s">${w.p[0]} of ${w.p[1]} ${esc(w.p[2])}</span>` : `<span class="pc-s">${esc(w.extra || '')}</span>`}
+        <span class="pc-go">Continue ${ic.arrow}</span></span></a>`;
+    // new this week: the newest dates the content itself carries
+    const dOf = (i) => [i.updated, i.last_reviewed].filter(Boolean).sort().pop() || '';
+    const newest = live.map((i) => [dOf(i), i]).filter(([d]) => d).sort((a, b) => b[0].localeCompare(a[0]) || (FLAGSHIP.includes(b[1].id) - FLAGSHIP.includes(a[1].id)));
+    const top = newest[0] ? newest[0][0] : '';
+    const wk = top ? new Date(Date.parse(top) - 6 * 864e5).toISOString().slice(0, 10) : '';
+    const thisWeek = newest.filter(([d]) => d >= wk);
+    const fmtD = (d) => new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+    return `<section class="bento" aria-label="Today">
+      <div class="bx bx-hello"><span class="bx-k">${esc(now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }))}</span>
+        <h2>${hello}</h2>
+        <a class="nx-big" href="${next.h}"><b data-count="${next.n}">${next.n}</b><span>${esc(next.t)}</span></a>
+        <div class="bx-mini"><a href="#/whitepapers"><b data-count="${pdfList().length}">${pdfList().length}</b><span>PDFs ready to share</span></a><a href="#/sources"><b>${(() => { const ss = H.items.flatMap((i) => i.sources); return ss.length ? Math.round(100 * ss.filter((x) => x.verified).length / ss.length) : 0; })()}%</b><span>sources checked</span></a><a href="#/images"><b data-count="${H.images.length}">${H.images.length}</b><span>Bromic images</span></a></div>
+        <div class="bx-row"><a class="btn primary flame" href="${next.h}">${esc(next.b)} ${ic.arrow}</a>
+          <span class="bx-sub"><a href="#/todo#chase">${chase.length} waiting on a fact</a><a href="#/approvals">${imgPending.length} images to sign off</a></span></div></div>
+      <div class="bx bx-pipe"><div class="bx-pipe-h"><div><span class="bx-k">Review Pipeline</span><h3>From Draft To bromic.com</h3></div>
+        <svg class="ring" viewBox="0 0 80 80" role="img" aria-label="${Math.round(pct * 100)}% approved or live"><circle cx="40" cy="40" r="34" class="ring-bg"/><circle cx="40" cy="40" r="34" class="ring-fg" style="--c:${C.toFixed(1)};--o:${(C * (1 - pct)).toFixed(1)}"/><text x="40" y="45" text-anchor="middle">${Math.round(pct * 100)}%</text></svg></div>
+        <ol class="pipe">${steps.map(([t, n, h]) => `<li><a href="${h}"><span class="pipe-t">${esc(t)}</span><span class="pbar" aria-hidden="true"><i style="--w:${Math.max(n ? 3 : 0, Math.round(100 * n / maxS))}%"></i></span><b data-count="${n}">${n}</b></a></li>`).join('')}</ol>
+        <p class="bx-foot">${done} of ${live.length} pieces approved or live</p></div>
+      <div class="bx bx-fact" id="bx-fact">${factCard()}</div>
+      <div class="bx bx-new"><span class="bx-k">New This Week</span><h3><span data-count="${thisWeek.length}">${thisWeek.length}</span> Pieces Updated</h3>
+        <ul class="nw">${thisWeek.slice(0, 5).map(([d, i]) => `<li><a href="#/item/${esc(i.id)}"><span class="nw-t">${esc(shortTitle(i.title))}</span><span class="nw-m">${esc(TYPES[i.type] || i.type)} · ${esc(fmtD(d))}</span></a></li>`).join('')}</ul>
+        ${thisWeek.length > 5 ? `<a class="fp-more" href="#/library?shelf=all">See everything ${ic.arrow}</a>` : ''}</div>
+      </section>
+      <section class="fp-sec ws-sec" aria-labelledby="ws-h"><div class="fp-h"><span class="fp-k">Workspaces</span><h2 id="ws-h">Pick Up Where You Left Off</h2></div>
+        <div class="ws-grid">${ws.map(wsCard).join('')}</div></section>`;
+  }
+  // Counters rise once, cards ease in as they arrive; nothing moves under reduced motion.
+  function homeLife() {
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (still || homeLife.done) return; homeLife.done = true;
+    view.querySelectorAll('[data-count]').forEach((el) => {
+      const to = +el.dataset.count; if (!(to > 1)) return; const t0 = performance.now(), dur = 900;
+      const tick = (t) => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = Math.round(to * e); if (k < 1) requestAnimationFrame(tick); };
+      el.textContent = '0'; requestAnimationFrame(tick);
+    });
+  }
+
   function home() {
     const gated = H.items.filter(isGated).length;
     const srcs = H.items.flatMap((i) => i.sources);
@@ -344,10 +514,11 @@
     const flag = FLAGSHIP.map((id) => ITEM[id]).filter(Boolean);
 
     return `
+    <div class="home-glow" aria-hidden="true"></div>
     <section class="hero fp-hero">${img('l-022-201', '', false)}
-      <div class="hero-in"><span class="flame-rule"></span><span class="label">Bromic Content Hub · ${esc(STR(R().name))}</span>
+      <div class="hero-in"><span class="flame-rule"></span><span class="label">Bromic Content Hub</span>
         <h1>${esc(STR('Extend The Moment'))}</h1>
-        <p>${lang === 'en' ? 'Every Bromic article, guide, calculator and case study in one place. Find what you need, see what it needs next, and share it with confidence.' : esc(STR('HERO'))}</p>
+        <p>Every Bromic article, guide, calculator and case study in one place, with a clear next step for each.</p>
         <nav class="fp-ways" aria-label="What do you want to do?">
           <a href="#/library"><span>01</span>${esc(STR('Find something to share'))}</a>
           <a href="#/todo"><span>02</span>${esc(STR('Approve and chase'))}</a>
@@ -355,14 +526,9 @@
           <a href="#/images"><span>04</span>${esc(STR('Find an image'))}</a>
         </nav></div>
     </section>
+    ${bento()}
+    ${outdoorRoom()}
 
-    <section class="fp-sec fp-todo"><div class="fp-h"><span class="fp-k">${esc(STR('This week'))}</span><h2>${esc(STR('Ready For Your Review'))}</h2></div>
-      <div class="todo-glance">
-        <a href="#/todo#approve"><b>${H.items.filter((i) => nextStep(i).k === 'approve' && i.status === 'draft').length}</b><span>${esc(STR('ready to read and approve'))}</span></a>
-        <a href="#/todo#chase"><b>${H.items.filter((i) => nextStep(i).k === 'chase').length}</b><span>${esc(STR('waiting on a fact or a call'))}</span></a>
-        <a href="#/todo#go"><b>${H.items.filter((i) => nextStep(i).k === 'go').length}</b><span>${esc(STR('approved, ready for 454 Creative'))}</span></a>
-        <a href="#/whitepapers"><b>${pdfList().length}</b><span>${esc(STR('PDFs ready to share'))}</span></a>
-      </div></section>
     <section id="fp-who" class="fp-sec">
       <div class="fp-h"><span class="fp-k">${esc(STR('01 · Who it is for'))}</span><h2>${esc(STR('Made For Everyone Who Shapes The Outdoors'))}</h2>
         <p>${esc(STR('Homeowners, architects, builders and hospitality operators each find stories and guides written for the way they work.'))}</p></div>
@@ -374,11 +540,6 @@
         <p>${esc(STR('Inspiration when the space is still an idea, and precise guidance as it comes to life.'))}</p></div>
       <div class="fp-journey">${stages}</div>
       <p class="fp-note"><a href="#/journey">${esc(STR('See the full map: every audience at every stage, with the question each piece answers'))} ${ic.arrow}</a></p>
-    </section>
-
-    <section id="fp-what" class="fp-sec">
-      <div class="fp-h"><span class="fp-k">${esc(STR('03 · What you need'))}</span><h2>${esc(STR('Everything You Need To Tell The Story'))}</h2></div>
-      <div class="fp-needs">${needCards}</div>
     </section>
 
     <section class="fp-sec">
@@ -573,7 +734,7 @@
     ${!VG[it.id] && DZ[it.id] ? `<div class="vg-band">${DZ[it.id].thumbHref ? `<img src="${esc(DZ[it.id].thumbHref)}" alt="Cover of the designed edition" loading="lazy">` : ''}<div><span class="label">The designed edition${DZ[it.id].theme ? ' · ' + esc(DZ[it.id].theme) : ''}</span><h3>${esc(DZ[it.id].title || it.title)}</h3><p>${DZ[it.id].pages ? DZ[it.id].pages + ' pages, ' : ''}laid out for print and screen, from this page's own copy and sources.</p><div class="btns"><a class="btn primary" href="${esc(DZ[it.id].href)}" download>${ic.down}PDF · ${DZ[it.id].mb} MB</a><a class="btn" href="${esc(DZ[it.id].href)}" target="_blank" rel="noopener">${ic.ext}View</a></div></div></div>` : ''}
     ${VG[it.id] ? `<div class="vg-band"><img src="${esc(VG[it.id].dir)}/${esc(VG[it.id].cover)}" alt="Cover of ${esc(VG[it.id].title)}" loading="lazy"><div><span class="label">The designed guide · 2027</span><h3>${esc(VG[it.id].title)}</h3><p>The visual edition of this guide: first principles, outdoor layouts and real Bromic installations, in landscape for screens and US Letter for print.</p><div class="btns"><a class="btn primary" href="${esc(VG[it.id].dir)}/${esc(VG[it.id].file)}.pdf" download>${ic.down}Landscape PDF</a><a class="btn" href="${esc(VG[it.id].dir)}/${esc(VG[it.id].file)}-Letter.pdf" download>${ic.down}Letter PDF</a><a class="btn" href="${esc(VG[it.id].dir)}/index.html" target="_blank" rel="noopener">${ic.ext}View</a><a class="btn" href="${esc(VG[it.id].dir)}/letter.html" target="_blank" rel="noopener">${ic.ext}View Letter</a></div></div></div>` : ''}
     ${SUPERSEDED.has(it.id) ? `<p class="notice" style="background:var(--flame-wash);padding:12px 16px;margin:12px 0"><b>Replaced by Outdoor Living Trends 2027.</b> <a href="#/trends">See the 2027 reports ${ic.arrow}</a></p>` : ''}
-    <div class="ed-start"><button type="button" class="btn" data-edit-page>${ic.pen}${esc(STR('Edit this page'))}</button></div>
+    <div class="ed-start">${(it.langs || []).length || hasUnits(it) ? contentBar('#/item/' + encodeURIComponent(it.id), ['en', ...(it.langs || [])], hasUnits(it)) : ''}${it.tr ? `<span class="cx-draft">${it.tr.status === 'machine-draft' ? 'Machine draft · native review pending' : esc(String(it.tr.status).replace(/-/g, ' '))}</span>` : ''}<button type="button" class="btn" data-edit-page>${ic.pen}${esc(STR('Edit this page'))}</button></div>
     ${hero ? `<div class="reader-hero">${img(hero, '', false)}${ED ? ED.heroButton(it) : ''}${it.hero_caption && hero === it.hero ? `<p class="hero-cap">${esc(it.hero_caption)}</p>` : ''}</div>` : ED && ED.active(it.id) ? `<div class="reader-hero ed-nohero">${ED.heroButton(it)}</div>` : ''}
     <div class="reader"><article>
       <span class="label">${esc(TYPES[it.type] || it.type)} · ${esc(it.id)}${isGated(it) ? ' · Gated' : ''}</span>
@@ -687,8 +848,9 @@
     const c = H.items.find((i) => i.type === 'tool' && t.startsWith(i.asset || '#'));
     return `<nav class="crumbs"><a href="#/tools">Tools</a><span>/</span><span>${esc(t)}</span></nav>
       <div class="ph"><div><h1>${esc(c?.title || t)}</h1>${c?.summary ? `<p>${esc(c.summary)}</p>` : ''}</div>
-      <div class="btns"><a class="btn" href="tools/${esc(t)}/index.html?region=${region}&lang=${lang}${FRAMED ? '&framed=1' : ''}" target="_blank" rel="noopener">${ic.ext}Open full page</a>${c ? `<a class="btn" href="#/item/${esc(c.id)}">About this tool</a>` : ''}</div></div>
-      <iframe class="tool-frame" src="tools/${esc(t)}/index.html?embed=1&region=${region}&lang=${lang}${FRAMED ? '&framed=1' : ''}" title="${esc(c?.title || t)}"></iframe>`;
+      <div class="btns"><a class="btn" href="tools/${esc(t)}/index.html?region=us&lang=en${cMetric ? '&units=metric' : ''}${FRAMED ? '&framed=1' : ''}" target="_blank" rel="noopener">${ic.ext}Open full page</a>${c ? `<a class="btn" href="#/item/${esc(c.id)}">About this tool</a>` : ''}</div></div>
+      <div class="ed-start">${contentBar('#/tool/' + encodeURIComponent(t), ['en'], true)}</div>
+      <iframe class="tool-frame" src="tools/${esc(t)}/index.html?embed=1&region=us&lang=en${cMetric ? '&units=metric' : ''}${FRAMED ? '&framed=1' : ''}" title="${esc(c?.title || t)}"></iframe>`;
   }
 
   let imgFilter = { product: '', aud: '', src: '' };
@@ -1569,6 +1731,12 @@
   function route() {
     const raw = location.hash.replace(/^#\/?/, ''), h = raw.split(/[?#]/)[0], anc = raw.split('#')[1];
     const [p0, a] = h.split('/');
+    // This piece of content only: ?lang=de|nl (a translation it has) or ?units=metric (English, converted on the page).
+    { const cq = new URLSearchParams((raw.split('?')[1] || '').split('#')[0]), it0 = p0 === 'item' && ITEM[decodeURIComponent(a || '')];
+      const want = it0 && (it0.langs || []).includes(cq.get('lang')) ? cq.get('lang') : 'en';
+      if (want !== 'en' && !(window.HUB_TR || {})[want]) { loadLang(want).then(route); return; }
+      cLang = want; cMetric = want !== 'en' || ((p0 === 'item' || p0 === 'tool') && cq.get('units') === 'metric');
+      applyLang(it0 ? it0.id : '', cLang); }
     // Old white-paper routes land on the one White Papers page.
     if (['downloads', 'white-papers', 'papers', 'pdfs'].includes(p0)) { location.replace('#/whitepapers'); return; }
     const p = p0 === 'home' ? '' : p0;
@@ -1591,7 +1759,9 @@
     route.keepScroll = false;
     setTimeout(fbDecorate, 0);
     if (window.HubEditor) window.HubEditor.bar(it || null);
-    regionalise(view);
+    const art = view.querySelector('.reader article'); if (art) art.lang = cLang;
+    regionalise(art);
+    if (p === '') homeLife();
   }
 
   // ---------- reviewer editor (editor.js, loaded on demand) ----------
@@ -1713,10 +1883,52 @@
   });
   $('#built').textContent = 'Built ' + new Date(H.built).toLocaleString() + (H.commit ? ' from commit ' + H.commit : '');
   window.addEventListener('hashchange', route);
-  document.addEventListener('click', (e) => {
-    const r = e.target.closest('[data-region]'); if (r) { setRegion(r.dataset.region); return; }
-    const l = e.target.closest('[data-lang]'); if (l) { setRegion(region, l.dataset.lang); return; }
+  // ---------- quick find (⌘K / Ctrl+K): items, case studies, white papers, training, tools and pages ----------
+  let CMDK = null, cmdkSel = 0, cmdkRows = [], cmdkBack = null;
+  function cmdkIndex() {
+    if (CMDK) return CMDK;
+    const r = (kind, t, h, sub, extra = '') => ({ kind, t, h, sub, s: (t + ' ' + sub + ' ' + extra).toLowerCase() });
+    const pages = [['Home', '#/home'], ['Knowledge', '#/knowledge'], ['White Papers', '#/whitepapers'], ['Case Studies', '#/cases'], ['Retail Hub', '#/retail'], ['Training', '#/training'], ['Review', '#/todo'], ['Image Approvals', '#/approvals'], ['Image Library', '#/images'], ['Icon Library', '#/icons'], ['Campaigns', '#/campaigns'], ['The Bromic Blog', '#/blog'], ['Design Tools', '#/tools'], ['Outdoor Living Trends 2027', '#/trends'], ['All Assets', '#/library']]
+      .map(([t, h]) => r('Page', t, h, ''));
+    const items = H.items.filter((i) => shelfOf(i) !== 'internal').map((i) => r(i.type === 'tool' ? 'Tool' : TYPES[i.type] || i.type, i.title, `#/item/${encodeURIComponent(i.id)}`, i.id, (i.primary_keyword || '') + ' ' + (i.summary || '')));
+    const tools = (H.tools || []).map((t) => { const c = H.items.find((i) => i.type === 'tool' && t.startsWith(i.asset || '#')); return r('Tool', (c ? shortTitle(c.title) : t) + ' · open', `#/tool/${t}`, t); });
+    const cases = (CS.records || []).map((c) => r('Case study', String(c.title || c.customer || c.id).replace(/\s*[-–|]\s*Bromic.*$/i, ''), `#/cases/${encodeURIComponent(c.id)}`, [c.location, c.year].filter(Boolean).join(' · '), c.customer || ''));
+    const papers = [...(HUB.wpapers || []).map((w) => r('White paper', w.title, `${w.dir}/letter.html`, w.label || '')),
+      ...((HUB.trends || {}).reports || []).map((t) => r('Trend report', t.title + ' · ' + t.region, '#/trends', t.region || '')),
+      ...(HUB.vguides || []).map((g) => r('Planning guide', g.title, '#/guides', ''))];
+    const courses = ((HUB.training || {}).tracks || []).flatMap((t) => t.courses.map((c) => r('Training', c.title, '#/training', `${c.id} · ${t.name}`, (c.objectives || []).join(' '))));
+    const pm = (H.pm || []).map((x) => r('Product marketing', x.name, `#/pm/${x.id}`, x.short || ''));
+    return (CMDK = [...pages, ...papers, ...courses, ...tools, ...pm, ...items, ...cases]);
+  }
+  function cmdkFind(q) {
+    const words = q.toLowerCase().split(/\s+/).filter(Boolean), all = cmdkIndex();
+    if (!words.length) return all.filter((x) => x.kind === 'Page').slice(0, 9).concat(all.filter((x) => x.kind === 'White paper' || x.kind === 'Trend report').slice(0, 3));
+    const score = (x) => words.every((w) => x.s.includes(w)) ? words.reduce((n, w) => n + (x.t.toLowerCase().includes(w) ? 3 : 1) + (x.t.toLowerCase().startsWith(w) ? 2 : 0), 0) : 0;
+    return all.map((x) => [score(x), x]).filter(([n]) => n).sort((a, b) => b[0] - a[0]).slice(0, 14).map(([, x]) => x);
+  }
+  function cmdkDraw() {
+    const q = $('#cmdk-q').value; cmdkRows = cmdkFind(q); cmdkSel = Math.min(cmdkSel, Math.max(0, cmdkRows.length - 1));
+    $('#cmdk-list').innerHTML = cmdkRows.length ? cmdkRows.map((x, n) => `<li role="option" id="cmdk-o${n}" aria-selected="${n === cmdkSel}"><a href="${esc(x.h)}" tabindex="-1"${/\.html$/.test(x.h) ? ' target="_blank" rel="noopener"' : ''}><span class="ck-k">${esc(x.kind)}</span><span class="ck-t">${esc(x.t)}</span>${x.sub ? `<span class="ck-s">${esc(x.sub)}</span>` : ''}</a></li>`).join('')
+      : `<li class="ck-none">Nothing found for “${esc(q)}”. Try fewer words.</li>`;
+    $('#cmdk-q').setAttribute('aria-activedescendant', cmdkRows.length ? 'cmdk-o' + cmdkSel : '');
+    document.getElementById('cmdk-o' + cmdkSel)?.scrollIntoView({ block: 'nearest' });
+  }
+  function cmdkOpen() { const d = $('#cmdk'); if (!d) return; cmdkBack = document.activeElement; d.hidden = false; document.body.classList.add('cmdk-on'); const q = $('#cmdk-q'); q.value = ''; cmdkSel = 0; cmdkDraw(); q.focus(); }
+  function cmdkClose() { const d = $('#cmdk'); if (!d || d.hidden) return; d.hidden = true; document.body.classList.remove('cmdk-on'); if (cmdkBack && cmdkBack.focus) cmdkBack.focus(); }
+  function cmdkGo(x) { if (!x) return; cmdkClose(); if (/\.html$/.test(x.h)) window.open(x.h, '_blank', 'noopener'); else location.hash = x.h; }
+  $('#cmdk-q')?.addEventListener('input', () => { cmdkSel = 0; cmdkDraw(); });
+  $('#cmdk-q')?.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowDown') { e.preventDefault(); cmdkSel = Math.min(cmdkRows.length - 1, cmdkSel + 1); cmdkDraw(); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); cmdkSel = Math.max(0, cmdkSel - 1); cmdkDraw(); }
+    else if (e.key === 'Enter') { e.preventDefault(); cmdkGo(cmdkRows[cmdkSel]); }
+    else if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); cmdkClose(); }
+    else if (e.key === 'Tab') e.preventDefault();   // the dialog keeps focus in its one field
   });
-  regionBar(); chromeText(); megaMenus();
-  loadLang(lang).then(() => { applyLang(); route(); });
+  $('#cmdk-list')?.addEventListener('click', (e) => { const a = e.target.closest('li[role=option]'); if (!a) return; e.preventDefault(); cmdkGo(cmdkRows[+a.id.slice(6)]); });
+  $('#cmdk')?.addEventListener('click', (e) => { if (e.target.closest('[data-cmdk-close]')) cmdkClose(); });
+  $('#cmdk-open')?.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); cmdkOpen(); });
+  document.addEventListener('keydown', (e) => { if ((e.metaKey || e.ctrlKey) && (e.key === 'k' || e.key === 'K')) { e.preventDefault(); if ($('#cmdk').hidden) cmdkOpen(); else cmdkClose(); } });
+  if (!/Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent)) { const k = $('#cmdk-open kbd'); if (k) k.textContent = 'Ctrl K'; }
+
+  megaMenus(); tabIcons(); route();
 })();

@@ -37,11 +37,6 @@ export function autoHeaters(seats, cfg) {
   return area > 0 && cov > 0 ? Math.max(1, Math.ceil(area / cov - 1e-9)) : 0;
 }
 
-export function venueProfile(id, cfg) {
-  const v = (cfg.venues || []).find((x) => x.id === id) || (cfg.venues || [])[0];
-  return v ? { id: v.id, label: v.label, ...val(v.profile) } : null;
-}
-
 export function defaults(cfg) {
   const d = {};
   for (const [k, [group]] of Object.entries(FIELDS)) d[k] = val(cfg[group][k]);
@@ -97,6 +92,8 @@ export function evaluate(i) {
     payback_on_margin_only: paybackMonths(i.installed_cost, margin),
     payback_on_revenue: paybackMonths(i.installed_cost, revenue),
     covers: i.heated_seats * i.turns_per_night * i.extra_nights * (i.capture_pct / 100),
+    // What one heated seat brings in over the extra nights (revenue, before cost of sales).
+    per_seat: i.heated_seats > 0 ? revenue / i.heated_seats : 0,
   };
 }
 

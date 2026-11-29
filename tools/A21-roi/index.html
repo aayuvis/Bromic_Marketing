@@ -419,12 +419,12 @@ td.total { font-weight: 600; }
 <script type="module">
 /* @inline:begin config.json */
 const CONFIG = {
-  "_readme": "Every assumption the A21 patio revenue ROI calculator uses. An assumption is any object with a `value`: it carries unit, source, verified and owner, and a [[VERIFY]] note while verified is false. Revenue defaults are the COM-IN-01 worked example's illustrative inputs, NOT benchmarks: every one waits on [[VERIFY: benchmarks — Hospitality sales]]. Payback is on contribution (gross) margin after running cost, the article's basis: 30% margin less $1,140 of electricity gives the article's 15.5 months. Edit this file, then run `node tools/build-config.mjs`.",
+  "_readme": "Every assumption the A21 patio heating payback calculator uses. An assumption is any object with a `value`: it carries unit, source, verified and owner, and a [[VERIFY]] note while verified is false. The page asks four things (seats, average spend, extra nights, optional project cost); every other value here is a stated default, shown in the Assumptions line and the report and changeable under \"Adjust assumptions\". Revenue defaults are the COM-IN-01 worked example's illustrative inputs, NOT benchmarks: every one waits on [[VERIFY: benchmarks — Hospitality sales]]. Payback is on contribution (gross) margin after running cost, the article's basis: 30% margin less $1,330 of electricity gives the article's 18.3 months. Edit this file, then run `node tools/build-config.mjs`.",
   "tool": {
     "asset_id": "A21",
     "matrix_cell": "COM-IN",
     "title": "Patio heating payback",
-    "version": "0.1.0-draft"
+    "version": "0.2.0-draft"
   },
   "cta": {
     "label": "Get the permit and fire-code checklist",
@@ -563,195 +563,6 @@ const CONFIG = {
     "code": "Code and permit requirements vary by city and change over time. Confirm with your local building and fire authority, and use a licensed electrician or gas fitter (US: NFPA 70 for electric, NFPA 54 for gas).",
     "code_source_url": "https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70"
   },
-  "venues": [
-    {
-      "id": "restaurant",
-      "label": "Restaurant patio",
-      "image": "p-004-007",
-      "profile": {
-        "value": {
-          "heated_seats": 40,
-          "months": [
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            0
-          ],
-          "days_per_week": 7,
-          "hours_per_night": 5
-        },
-        "unit": "starting profile: heated seats, months heat keeps the patio open, days a week, heated hours a night",
-        "source": "Starting point only, not a survey: heat adds March and November, close to the COM-IN-01 example of 60 extra nights. The visitor changes every part of it.",
-        "verified": false,
-        "verify": "[[VERIFY: typical heated seats and shoulder season for this venue type — Digital marketing]]",
-        "owner": "Digital marketing"
-      }
-    },
-    {
-      "id": "rooftop",
-      "label": "Rooftop bar",
-      "image": "w-aba-restaurant",
-      "profile": {
-        "value": {
-          "heated_seats": 60,
-          "months": [
-            0,
-            0,
-            1,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            1,
-            0
-          ],
-          "days_per_week": 7,
-          "hours_per_night": 5
-        },
-        "unit": "starting profile: heated seats, months heat keeps the patio open, days a week, heated hours a night",
-        "source": "Starting point only, not a survey: heat adds spring and autumn evenings. The visitor changes every part of it.",
-        "verified": false,
-        "verify": "[[VERIFY: typical heated seats and shoulder season for this venue type — Digital marketing]]",
-        "owner": "Digital marketing"
-      }
-    },
-    {
-      "id": "hotel",
-      "label": "Hotel terrace",
-      "image": "w-bromic-ambiente-sedona-10",
-      "profile": {
-        "value": {
-          "heated_seats": 30,
-          "months": [
-            0,
-            0,
-            1,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            1,
-            0
-          ],
-          "days_per_week": 7,
-          "hours_per_night": 4
-        },
-        "unit": "starting profile: heated seats, months heat keeps the patio open, days a week, heated hours a night",
-        "source": "Starting point only, not a survey: heat adds spring and autumn evenings. The visitor changes every part of it.",
-        "verified": false,
-        "verify": "[[VERIFY: typical heated seats and shoulder season for this venue type — Digital marketing]]",
-        "owner": "Digital marketing"
-      }
-    },
-    {
-      "id": "pub",
-      "label": "Pub or beer garden",
-      "image": "w-1",
-      "profile": {
-        "value": {
-          "heated_seats": 80,
-          "months": [
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            1,
-            0
-          ],
-          "days_per_week": 7,
-          "hours_per_night": 5
-        },
-        "unit": "starting profile: heated seats, months heat keeps the patio open, days a week, heated hours a night",
-        "source": "Starting point only, not a survey: heat adds March, October and November. The visitor changes every part of it.",
-        "verified": false,
-        "verify": "[[VERIFY: typical heated seats and shoulder season for this venue type — Digital marketing]]",
-        "owner": "Digital marketing"
-      }
-    },
-    {
-      "id": "casual",
-      "label": "Café or food hall",
-      "image": "w-commercial-australia-sydney-manly-wharf-15",
-      "profile": {
-        "value": {
-          "heated_seats": 50,
-          "months": [
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            0
-          ],
-          "days_per_week": 7,
-          "hours_per_night": 6
-        },
-        "unit": "starting profile: heated seats, months heat keeps the patio open, days a week, heated hours a night",
-        "source": "Starting point only, not a survey: heat adds March and November, longer hours. The visitor changes every part of it.",
-        "verified": false,
-        "verify": "[[VERIFY: typical heated seats and shoulder season for this venue type — Digital marketing]]",
-        "owner": "Digital marketing"
-      }
-    },
-    {
-      "id": "cafe",
-      "label": "Sidewalk café",
-      "image": "w-eclipse-electric-wall-mount-commercial-scene",
-      "profile": {
-        "value": {
-          "heated_seats": 20,
-          "months": [
-            0,
-            0,
-            1,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            0
-          ],
-          "days_per_week": 7,
-          "hours_per_night": 4
-        },
-        "unit": "starting profile: heated seats, months heat keeps the patio open, days a week, heated hours a night",
-        "source": "Starting point only, not a survey: heat adds cool spring and autumn days. The visitor changes every part of it.",
-        "verified": false,
-        "verify": "[[VERIFY: typical heated seats and shoulder season for this venue type — Digital marketing]]",
-        "owner": "Digital marketing"
-      }
-    }
-  ],
-  "default_venue": "restaurant",
   "sizing": {
     "ft2_per_seat": {
       "value": 20,
@@ -777,8 +588,7 @@ const CONFIG = {
       "verify": "[[VERIFY: A03 cover and climate factors — Product team]]",
       "owner": "Product team"
     }
-  },
-  "product_image": "w-platinum-black"
+  }
 };
 /* @inline:end config.json */
 
@@ -821,11 +631,6 @@ function seasonNights(months, daysPerWeek) {
 function autoHeaters(seats, cfg) {
   const area = seats * val(cfg.sizing.ft2_per_seat), cov = val(cfg.sizing.coverage_ft2) * (cfg.sizing.derate ? val(cfg.sizing.derate) : 1);
   return area > 0 && cov > 0 ? Math.max(1, Math.ceil(area / cov - 1e-9)) : 0;
-}
-
-function venueProfile(id, cfg) {
-  const v = (cfg.venues || []).find((x) => x.id === id) || (cfg.venues || [])[0];
-  return v ? { id: v.id, label: v.label, ...val(v.profile) } : null;
 }
 
 function defaults(cfg) {
@@ -883,6 +688,8 @@ function evaluate(i) {
     payback_on_margin_only: paybackMonths(i.installed_cost, margin),
     payback_on_revenue: paybackMonths(i.installed_cost, revenue),
     covers: i.heated_seats * i.turns_per_night * i.extra_nights * (i.capture_pct / 100),
+    // What one heated seat brings in over the extra nights (revenue, before cost of sales).
+    per_seat: i.heated_seats > 0 ? revenue / i.heated_seats : 0,
   };
 }
 
@@ -904,7 +711,7 @@ function roi(rawInput, cfg) {
   };
 }
 
-return { FIELDS, MONTH_DAYS, seasonNights, autoHeaters, venueProfile, defaults, normalise, addedRevenue, runningCost, kwhPerYear, paybackMonths, evaluate, roi };
+return { FIELDS, MONTH_DAYS, seasonNights, autoHeaters, defaults, normalise, addedRevenue, runningCost, kwhPerYear, paybackMonths, evaluate, roi };
 })();
 /* @inline:end logic.js */
 
@@ -928,19 +735,20 @@ const STRINGS = {"_readme":"UI strings for the tools (English key → German, Du
 const Region = (() => {
 // Region and language for the Bromic tools (data/regions.json, templates/regionalisation.md). Inlined into each tool by
 // tools/build-config.mjs, after REGIONS and STRINGS. No DOM work until a function is called.
-//   ?region=uk&lang=en on the tool's URL (the Hub passes both), else the Hub's choice saved in this browser, else the US.
+//   ?region=uk&lang=en&units=metric on the tool's URL, else the US in English and imperial.
 // The tools keep their maths in US units; this module converts what the visitor types in and what the page shows.
 
 function current() {
   let q = null; try { q = new URLSearchParams(location.search); } catch {}
-  const saved = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
   const byId = Object.fromEntries(REGIONS.regions.map((r) => [r.id, r]));
-  const id = byId[q && q.get('region')] ? q.get('region') : byId[saved('bromic-hub-region')] ? saved('bromic-hub-region') : REGIONS.default;
+  // The Hub no longer keeps a region (owner, 29 Nov 2026): US English unless the URL asks; ?units=metric converts lengths only.
+  const id = byId[q && q.get('region')] ? q.get('region') : REGIONS.default;
   const r = byId[id];
-  let lang = (q && q.get('lang')) || saved('bromic-hub-lang') || r.langs[0];
+  let lang = (q && q.get('lang')) || r.langs[0];
   if (!r.langs.includes(lang)) lang = r.langs[0];
+  const units = q && q.get('units');
   const locale = lang === 'de' ? 'de-DE' : lang === 'nl' ? 'nl-NL' : id === 'us' ? 'en-US' : id === 'ca' ? 'en-CA' : id === 'au' ? 'en-AU' : id === 'nz' ? 'en-NZ' : 'en-GB';
-  return { id, r, lang, locale, metric: r.units === 'metric', dual: !!r.dual, currency: r.currency, symbol: r.symbol };
+  return { id, r, lang, locale, metric: units ? units === 'metric' : r.units === 'metric', dual: !!r.dual, currency: r.currency, symbol: r.symbol };
 }
 
 const C = () => REGIONS.conversions;

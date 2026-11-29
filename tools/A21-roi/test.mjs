@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { roi, defaults, paybackMonths, seasonNights, autoHeaters, venueProfile } from './logic.js';
+import { roi, defaults, paybackMonths, seasonNights, autoHeaters } from './logic.js';
 
 const cfg = JSON.parse(readFileSync(new URL('./config.json', import.meta.url), 'utf8'));
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b} (±${tol})`);
@@ -18,6 +18,7 @@ test('1. COM-IN-01 worked example: $81,000 revenue, $24,300 margin, $1,330 runni
   near(r.payback_months, 18.3, 0.05, 'payback'); // $35,000 ÷ $1,914.2
   near(r.payback_on_margin_only, 17.3, 0.05, 'margin before running cost');
   near(r.payback_on_revenue, 5.2, 0.05, 'on revenue');
+  near(r.per_seat, 2025, 1e-6, 'a heated seat a season'); // $81,000 ÷ 40 seats, the page's second line
   assert.match(r.controls, /Affinity/);
 });
 test('2. COM-IN-01 sensitivity table: 25% → about 39 months, 75% → about 12', () => {
@@ -73,5 +74,20 @@ test('6. Season, auto heaters and cost per heater: March and November, 7 days �
   near(r.cost_of_sales, r.revenue - r.margin, 0.01, 'cost of sales');
   const none = roi({ ...defaults(cfg), months: '000000000000', days_per_week: 7 }, cfg);
   assert.equal(none.ok, false);
-  for (const v of cfg.venues) { const p = venueProfile(v.id, cfg); assert.ok(p.heated_seats > 0 && p.months.some(Boolean) && p.days_per_week >= 1, v.id); }
+});
+
+test('7. The page\'s four inputs: blank project cost is sized from the seats and still gives 18.3 months', () => {
+  const d = defaults(cfg);
+  const r = roi({ heated_seats: 40, average_check: 45, extra_nights: 60, installed_cost: '', heaters: '', installed_per_heater: cfg.investment.installed_per_heater.value }, cfg);
+  assert.equal(r.ok, true);
+  assert.equal(r.input.heaters, 7);
+  assert.equal(r.input.installed_cost, 35000);
+  near(r.payback_months, 18.3, 0.05, 'payback');
+  assert.equal(r.input.margin_pct, d.margin_pct);
+  assert.equal(r.input.capture_pct, d.capture_pct);
+  assert.equal(r.input.turns_per_night, d.turns_per_night);
+  const own = roi({ heated_seats: 40, average_check: 45, extra_nights: 60, installed_cost: '42000', heaters: '', installed_per_heater: 5000 }, cfg);
+  assert.equal(own.input.installed_cost, 42000, 'a typed quote wins over the placeholder');
+  const [q, t, b] = r.sensitivity.map((s) => s.payback_months);
+  assert.ok(q > t && t > b, 'quiet pays back slower than typical, busy faster');
 });

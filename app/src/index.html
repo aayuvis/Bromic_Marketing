@@ -17,24 +17,24 @@
       <span class="brand-rule" aria-hidden="true"></span>
       <span class="brand-sub">Content Hub</span>
     </a>
-    <nav class="regions" id="regions" aria-label="Region and language"></nav>
     <label class="search">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
       <input id="q" type="search" placeholder="Search content, keywords, sources" autocomplete="off" aria-label="Search">
+      <button type="button" class="kbd" id="cmdk-open" aria-label="Open quick find" title="Quick find"><kbd>⌘K</kbd></button>
     </label>
     <button class="theme" id="theme" type="button" aria-label="Switch light or dark">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></svg>
     </button>
   </div>
   <nav class="tabs" aria-label="Sections">
-    <details class="mega mega-home" data-tab="home"><summary aria-label="Home, and the library menu"><a href="#/home" class="mh-link">Home</a></summary><div class="mega-p" id="mega-library"></div></details>
-    <a href="#/knowledge" data-tab="knowledge">Knowledge</a>
-    <a href="#/whitepapers" data-tab="papers">White Papers</a>
-    <a href="#/cases" data-tab="cases">Case Studies</a>
-    <a href="#/retail" data-tab="retail">Retail</a>
-    <a href="#/training" data-tab="training">Training</a>
-    <details class="mega" data-tab="marketing"><summary>Marketing</summary><div class="mega-p" id="mega-marketing"></div></details>
-    <details class="mega" data-tab="todo"><summary>Review<span class="tab-n" id="review-n"></span></summary><div class="mega-p" id="mega-review"></div></details>
+    <details class="mega mega-home" data-tab="home"><summary aria-label="Home, and the library menu"><a href="#/home" class="mh-link"><i class="tab-ic" data-ic="home"></i>Home</a></summary><div class="mega-p" id="mega-library"></div></details>
+    <a href="#/knowledge" data-tab="knowledge"><i class="tab-ic" data-ic="idea"></i>Knowledge</a>
+    <a href="#/whitepapers" data-tab="papers"><i class="tab-ic" data-ic="plan"></i>White Papers</a>
+    <a href="#/cases" data-tab="cases"><i class="tab-ic" data-ic="covered-patio"></i>Case Studies</a>
+    <a href="#/retail" data-tab="retail"><i class="tab-ic" data-ic="dealer"></i>Retail</a>
+    <a href="#/training" data-tab="training"><i class="tab-ic" data-ic="exercise"></i>Training</a>
+    <details class="mega" data-tab="marketing"><summary><i class="tab-ic" data-ic="radiant-heat"></i>Marketing</summary><div class="mega-p" id="mega-marketing"></div></details>
+    <details class="mega" data-tab="todo"><summary><i class="tab-ic" data-ic="check"></i>Review<span class="tab-n" id="review-n"></span></summary><div class="mega-p" id="mega-review"></div></details>
   </nav>
 </header>
 <main id="view" tabindex="-1"></main>
@@ -42,6 +42,7 @@
   <span>Bromic Heating · Content Hub · Drafts for review</span>
   <span id="built"></span>
 </footer>
+<div class="cmdk" id="cmdk" hidden><div class="cmdk-bg" data-cmdk-close></div><div class="cmdk-box" role="dialog" aria-modal="true" aria-label="Quick find"><label class="cmdk-in"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="cmdk-q" type="search" placeholder="Find an article, case study, white paper, course or tool" autocomplete="off" aria-label="Quick find" aria-controls="cmdk-list" role="combobox" aria-expanded="true"><kbd>Esc</kbd></label><ul class="cmdk-list" id="cmdk-list" role="listbox"></ul></div></div>
 <div id="toast" role="status" aria-live="polite"></div>
 <button class="fb-fab" type="button" data-fb aria-label="Give feedback on this page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/></svg><span>Feedback</span></button>
 <script src="data.js"></script>
