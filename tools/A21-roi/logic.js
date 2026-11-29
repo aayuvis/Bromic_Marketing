@@ -117,20 +117,22 @@ export function roi(rawInput, cfg) {
 
 // ---- Extra nights from the weather (climate.json + cfg.climate) -------------------------------------
 // Evening ≈ low + weight × (high − low), from the month's average daily low and high (°F).
-// Each month is classed by that evening and counts a share of its nights:
-//   comfortable (≥ comfortable_f): share_comfortable_pct, or none once the evening reaches hot_f
-//   heat        (heat_f to comfortable_f): share_heat_pct — heat extends the season
-//   partial     (cold_f to heat_f): share_cold_pct — heat helps on the milder nights only
-//   cold        (below cold_f): none — too cold for outdoor dining
+// Each month is classed by that evening (the comfort zone with heaters) and counts a share of its nights:
+//   warm        (≥ hot_f): none — warm, no heat needed
+//   comfortable (comfortable_f to hot_f): share_comfortable_pct — comfortable without heat, cooler late hours
+//   heat        (heat_f to comfortable_f): share_heat_pct — comfortable with heaters (the heater comfort zone)
+//   partial     (cold_f to heat_f): share_cold_pct — chilly: heaters help on milder nights
+//   cold        (below cold_f): none — too cold to sit outside, even with heaters
 // Extra nights = the sum over the months, rounded to round_to.
-export const CLASSES = ['comfortable', 'heat', 'partial', 'cold'];
+export const CLASSES = ['warm', 'comfortable', 'heat', 'partial', 'cold'];
 
 export const eveningF = (lowF, highF, weight) => lowF + weight * (highF - lowF);
 export const toC = (f) => (f - 32) * 5 / 9;
 
 export function monthClass(evF, cfg) {
   const c = cfg.climate;
-  if (evF >= val(c.comfortable_f)) return { cls: 'comfortable', share: evF >= val(c.hot_f) ? 0 : val(c.share_comfortable_pct), hot: evF >= val(c.hot_f) };
+  if (evF >= val(c.hot_f)) return { cls: 'warm', share: 0, hot: true };
+  if (evF >= val(c.comfortable_f)) return { cls: 'comfortable', share: val(c.share_comfortable_pct) };
   if (evF >= val(c.heat_f)) return { cls: 'heat', share: val(c.share_heat_pct) };
   if (evF >= val(c.cold_f)) return { cls: 'partial', share: val(c.share_cold_pct) };
   return { cls: 'cold', share: 0 };

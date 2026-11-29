@@ -66,10 +66,12 @@ een elektriciteitsprijs voor zakelijke afnemers (in de VS het gemiddelde volgens
 
 Kies een stad en wij schatten de extra avonden uit haar maandelijkse klimaatnormalen[^s2]: als avondtemperatuur geldt de
 dagminimumtemperatuur plus 0,35 van het verschil met de dagmaximumtemperatuur, en elke maand krijgt een kleur op een strook van
-twaalf maanden. Vanaf 18 °C 's avonds zit u zonder verwarming comfortabel (15% van de avonden telt toch mee, vanaf 24 °C geen);
-onverwarmd noemen gasten gemiddeld zo'n 16 °C als laagste temperatuur waarbij ze buiten eten[^s3]. Tussen 7 en 18 °C verlengt
-verwarming het seizoen en telt elke avond; tussen 2 en 7 °C helpt ze op de mildere avonden, 40% ervan; onder 2 °C geen. Het totaal
-wordt afgerond op vijf: Chicago komt op zo'n 135 avonden (vooral april, mei en oktober), San Diego op zo'n 235, Miami op zo'n 25. De
+twaalf maanden. De regel is de comfortzone met terrasverwarming. Tussen 10 en 18 °C maken heaters de avond comfortabel en telt elke avond;
+onverwarmd noemen gasten gemiddeld zo'n 16 °C als laagste temperatuur waarbij ze buiten eten[^s3]. Tussen 18 en 24 °C zit u zonder
+verwarming comfortabel, met koelere late uren: 30% van de avonden telt. Tussen 7 en 10 °C is het fris en helpen heaters op de
+mildere avonden, de helft ervan. Onder 7 °C is het zelfs met heaters te koud om buiten te zitten, en vanaf 24 °C is het warm genoeg
+zonder verwarming: geen van beide telt. Het totaal wordt afgerond op vijf: Chicago komt op zo'n 115 avonden (mei en oktober
+helemaal, de helft van april, een deel van juni tot september), San Diego op zo'n 260, Miami op zo'n 55. De
 drempels en aandelen zijn onze werkaannames, gemarkeerd als [[VERIFY: comfortdrempels — Product team / Hospitality sales]].
 Weet u het niet? De pagina houdt de 60 avonden van het rekenvoorbeeld aan, en een getal dat u typt gaat altijd voor.
 

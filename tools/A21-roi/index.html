@@ -203,7 +203,8 @@ details.adjust[open] > summary::after { content: '−'; }
 .mo i { display: block; width: 100%; height: 26px; border: 1px solid transparent; }
 .mo b { font: 600 .62rem/1 var(--sans); letter-spacing: .06em; color: var(--steel-ink); }
 .mo:focus-visible i, .mo:hover i, .mo.on i { outline: 2px solid var(--ink); outline-offset: 1px; }
-.c-comfortable i { background: var(--white); border-color: var(--mist); }
+.c-warm i { background: var(--white); border-color: var(--mist); }
+.c-comfortable i { background: #FCE1D9; }
 .c-heat i { background: var(--flame); }
 .c-partial i { background: #F8B4A6; }
 .c-cold i { background: #A9AEB3; }
@@ -213,7 +214,7 @@ details.adjust[open] > summary::after { content: '−'; }
 .wx-key { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: .7rem; color: var(--steel-ink); }
 .wx-key span { display: inline-flex; align-items: center; gap: 5px; }
 .wx-key i { width: 10px; height: 10px; display: inline-block; border: 1px solid transparent; }
-.wx-key .c-comfortable { background: var(--white); border-color: var(--mist); } .wx-key .c-heat { background: var(--flame); }
+.wx-key .c-warm { background: var(--white); border-color: var(--mist); } .wx-key .c-comfortable { background: #FCE1D9; } .wx-key .c-heat { background: var(--flame); }
 .wx-key .c-partial { background: #F8B4A6; } .wx-key .c-cold { background: #A9AEB3; }
 .wx a, .wx button.linkish { font-size: .76rem; color: var(--ink); text-decoration-color: var(--flame); }
 button.linkish { background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; font: inherit; }
@@ -222,9 +223,9 @@ button.linkish { background: none; border: 0; padding: 0; cursor: pointer; text-
 .wx-table.open { display: block; }
 .wx-table table { font-size: .74rem; }
 .wx-table td, .wx-table th { padding: 4px 6px; }
-td.cls { white-space: nowrap; }
+td.cls { white-space: normal; min-width: 150px; }
 td.cls i { display: inline-block; width: 9px; height: 9px; margin-right: 5px; vertical-align: -1px; border: 1px solid transparent; }
-td.cls .c-comfortable i { border-color: var(--steel); }
+td.cls .c-warm i, td.cls .c-comfortable i { border-color: var(--steel); }
 .wx-table th { white-space: nowrap; }
 
 .below { margin-top: 28px; }
@@ -530,7 +531,7 @@ const CONFIG = {
     }
   },
   "climate": {
-    "_note": "Self-estimate of extra nights with heat from a city's monthly climate normals (climate.json). Evening ≈ low + evening_weight × (high − low). Each month is classed by that evening and counts a share of its nights; the sum is rounded to round_to. Thresholds and shares are Bromic working assumptions, not research findings.",
+    "_note": "Self-estimate of extra nights with heat from a city's monthly climate normals (climate.json): the comfort zone with heaters. Evening ≈ low + evening_weight × (high − low). Each month is classed by that evening and counts a share of its nights; the sum is rounded to round_to. Thresholds and shares are Bromic working assumptions, not research findings.",
     "evening_weight": {
       "value": 0.35,
       "unit": "× (high − low), added to the monthly low",
@@ -541,56 +542,56 @@ const CONFIG = {
     },
     "comfortable_f": {
       "value": 65,
-      "unit": "°F evening: at or above, comfortable without heat (18 °C)",
-      "source": "Bromic working assumption, informed by the National Restaurant Association 2021 State of the Restaurant Industry report: unheated, diners said on average the lowest temperature they will tolerate to eat outside is 60.5 °F (as reported by Restaurant Dive, 2 Feb 2021, https://www.restaurantdive.com/news/nearly-60-of-casual-operators-have-added-outdoor-dining-since-march-repor/594325). An evening at 65 °F (18 °C) or warmer is taken as comfortable without heat",
+      "unit": "°F evening: from here up to 75 °F, comfortable without heat, cooler late hours (18 °C)",
+      "source": "Bromic working assumption, informed by the National Restaurant Association 2021 State of the Restaurant Industry report: unheated, diners said on average the lowest temperature they will tolerate to eat outside is 60.5 °F (as reported by Restaurant Dive, 2 Feb 2021, https://www.restaurantdive.com/news/nearly-60-of-casual-operators-have-added-outdoor-dining-since-march-repor/594325). An evening at 65 °F (18 °C) or warmer is taken as comfortable without heat; below it, heaters make the evening comfortable (the owner's direction, 29 Nov 2026: heaters make 50–65 °F evenings comfortable; at freezing, heat cannot)",
       "verified": false,
       "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
       "owner": "Hospitality sales"
     },
     "hot_f": {
       "value": 75,
-      "unit": "°F evening: at or above, warm enough that heat adds no nights (24 °C)",
-      "source": "Bromic working assumption: added (29 Nov 2026) so a hot month (Miami or Dubai in summer) counts no heated nights, while a merely comfortable month keeps a small share",
+      "unit": "°F evening: at or above, warm, no heat needed (24 °C)",
+      "source": "Bromic working assumption: added (29 Nov 2026) so a hot month (Miami or Dubai in summer) counts no heated nights, while a merely comfortable month keeps a share",
       "verified": false,
       "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
       "owner": "Product team"
     },
     "heat_f": {
-      "value": 45,
-      "unit": "°F evening: from here up to comfortable, heat extends the season (7 °C)",
-      "source": "Bromic working assumption, in line with the sizing model's climate bands (templates/calculation-model.md: cool evenings about 40–50 °F are heated at full count, with a 0.85 coverage factor)",
+      "value": 50,
+      "unit": "°F evening: from here up to 65 °F, comfortable with heaters, the heater comfort zone (10 °C)",
+      "source": "Bromic working assumption, the owner's direction, 29 Nov 2026: heaters make 50–65 °F evenings comfortable; at freezing, heat cannot",
       "verified": false,
       "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
       "owner": "Product team"
     },
     "cold_f": {
-      "value": 35,
-      "unit": "°F evening: from here up to 45 °F, heat helps on milder nights only (2 °C); below, too cold for outdoor dining",
-      "source": "Bromic working assumption, in line with the sizing model's cold band (often below about 40 °F, 0.7 coverage factor)",
+      "value": 45,
+      "unit": "°F evening: from here up to 50 °F, chilly, heaters help on milder nights (7 °C); below, too cold to sit outside, even with heaters",
+      "source": "Bromic working assumption, the owner's direction, 29 Nov 2026: heaters make 50–65 °F evenings comfortable; at freezing, heat cannot. Below 45 °F (7 °C) evenings are taken as too cold to sit outside",
       "verified": false,
       "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
       "owner": "Product team"
     },
     "share_comfortable_pct": {
-      "value": 15,
-      "unit": "% of nights counted in a comfortable month (65–75 °F)",
-      "source": "Bromic working assumption: a comfortable month still has cooler nights and late hours when heat keeps guests seated",
+      "value": 30,
+      "unit": "% of nights counted in a comfortable month (65–75 °F): cooler late hours",
+      "source": "Bromic working assumption: a comfortable month still has cooler nights and late hours when heat keeps guests seated (the owner's direction, 29 Nov 2026: heaters make 50–65 °F evenings comfortable; at freezing, heat cannot)",
       "verified": false,
       "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
       "owner": "Product team"
     },
     "share_heat_pct": {
       "value": 100,
-      "unit": "% of nights counted in a month where heat extends the season (45–65 °F)",
-      "source": "Bromic working assumption: these are the nights a patio closes unheated and fills heated",
+      "unit": "% of nights counted in the heater comfort zone (50–65 °F)",
+      "source": "Bromic working assumption, the owner's direction, 29 Nov 2026: heaters make 50–65 °F evenings comfortable; at freezing, heat cannot: these are the nights a patio closes unheated and fills heated",
       "verified": false,
       "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
       "owner": "Product team"
     },
     "share_cold_pct": {
-      "value": 40,
-      "unit": "% of nights counted in a cold month (35–45 °F)",
-      "source": "Bromic working assumption: on the milder of these nights heat makes the patio usable; on the coldest it does not",
+      "value": 50,
+      "unit": "% of nights counted in a chilly month (45–50 °F)",
+      "source": "Bromic working assumption, the owner's direction, 29 Nov 2026: heaters make 50–65 °F evenings comfortable; at freezing, heat cannot: on the milder of these nights heaters make the patio usable; on the colder ones they do not",
       "verified": false,
       "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
       "owner": "Product team"
@@ -728,20 +729,22 @@ function roi(rawInput, cfg) {
 
 // ---- Extra nights from the weather (climate.json + cfg.climate) -------------------------------------
 // Evening ≈ low + weight × (high − low), from the month's average daily low and high (°F).
-// Each month is classed by that evening and counts a share of its nights:
-//   comfortable (≥ comfortable_f): share_comfortable_pct, or none once the evening reaches hot_f
-//   heat        (heat_f to comfortable_f): share_heat_pct — heat extends the season
-//   partial     (cold_f to heat_f): share_cold_pct — heat helps on the milder nights only
-//   cold        (below cold_f): none — too cold for outdoor dining
+// Each month is classed by that evening (the comfort zone with heaters) and counts a share of its nights:
+//   warm        (≥ hot_f): none — warm, no heat needed
+//   comfortable (comfortable_f to hot_f): share_comfortable_pct — comfortable without heat, cooler late hours
+//   heat        (heat_f to comfortable_f): share_heat_pct — comfortable with heaters (the heater comfort zone)
+//   partial     (cold_f to heat_f): share_cold_pct — chilly: heaters help on milder nights
+//   cold        (below cold_f): none — too cold to sit outside, even with heaters
 // Extra nights = the sum over the months, rounded to round_to.
-const CLASSES = ['comfortable', 'heat', 'partial', 'cold'];
+const CLASSES = ['warm', 'comfortable', 'heat', 'partial', 'cold'];
 
 const eveningF = (lowF, highF, weight) => lowF + weight * (highF - lowF);
 const toC = (f) => (f - 32) * 5 / 9;
 
 function monthClass(evF, cfg) {
   const c = cfg.climate;
-  if (evF >= val(c.comfortable_f)) return { cls: 'comfortable', share: evF >= val(c.hot_f) ? 0 : val(c.share_comfortable_pct), hot: evF >= val(c.hot_f) };
+  if (evF >= val(c.hot_f)) return { cls: 'warm', share: 0, hot: true };
+  if (evF >= val(c.comfortable_f)) return { cls: 'comfortable', share: val(c.share_comfortable_pct) };
   if (evF >= val(c.heat_f)) return { cls: 'heat', share: val(c.share_heat_pct) };
   if (evF >= val(c.cold_f)) return { cls: 'partial', share: val(c.share_cold_pct) };
   return { cls: 'cold', share: 0 };
@@ -1078,7 +1081,7 @@ const months = (m) => (m == null ? tr('never') : tr('months', { n: num(m, 1) }))
 // Where is the patio: a city's climate normals (climate.json) estimate the extra nights; a typed number overrides it.
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const MONTH = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-const CLS = { comfortable: 'Comfortable without heat', heat: 'Heat extends the season', partial: 'Cold: heat helps on milder nights', cold: 'Too cold for outdoor dining' };
+const CLS = { warm: 'Warm, no heat needed', comfortable: 'Comfortable without heat, cooler late hours', heat: 'Comfortable with heaters', partial: 'Chilly: heaters help on milder nights', cold: 'Too cold to sit outside, even with heaters' };
 const deg = (f) => (RC.metric ? `${num(Logic.toC(f), 0)} °C` : `${num(f, 0)} °F`);
 const degN = (f) => num(RC.metric ? Logic.toC(f) : f, 0);
 const U = () => (RC.metric ? '°C' : '°F');
@@ -1153,11 +1156,11 @@ function onWx(e) {
 
 function tip(i) {
   const m = place.est && place.est.months[i]; if (!m) return;
-  $('#wx-tip').textContent = `${MONTH[i]}: evenings about ${deg(m.evening_f)} · ${CLS[m.cls]}${m.hot ? ' (warm: heat adds none)' : ''} · ${num(m.nights, 0)} of ${m.days} nights`;
+  $('#wx-tip').textContent = `${MONTH[i]}: evenings about ${deg(m.evening_f)} · ${CLS[m.cls]} · ${num(m.nights, 0)} of ${m.days} nights`;
   $('#wx').querySelectorAll('.mo').forEach((el) => el.classList.toggle('on', +el.dataset.m === i));
 }
 
-// The months heat matters most: those where it extends the season, else the cold months it helps.
+// The months heat matters most: the heater comfort zone, else the chilly months it helps.
 // Runs of three or more months read as a range ("April to October", "November to March").
 function peakMonths(est) {
   const by = (c) => est.months.filter((m) => m.cls === c).map((m) => m.month);
@@ -1183,15 +1186,16 @@ function wxTable(c, est) {
   return `<div class="table-wrap"><table>
     <thead><tr><th>Month</th><th class="num">Low</th><th class="num">High</th><th class="num">Eve</th><th><span class="lbl">With heat</span></th><th class="num">Nights</th></tr></thead>
     <tbody>${est.months.map((m) => `<tr><td>${MON[m.month]}</td><td class="num">${degN(m.low_f)}</td><td class="num">${degN(m.high_f)}</td><td class="num">${degN(m.evening_f)}</td>
-      <td class="cls"><span class="c-${m.cls}" title="${esc(CLS[m.cls])}"><i></i></span><span class="lbl">${esc(CLS[m.cls])}${m.hot ? ', warm' : ''}</span></td><td class="num">${num(m.nights, 1)}</td></tr>`).join('')}
+      <td class="cls"><span class="c-${m.cls}" title="${esc(CLS[m.cls])}"><i></i></span><span class="lbl">${esc(CLS[m.cls])}</span></td><td class="num">${num(m.nights, 1)}</td></tr>`).join('')}
       <tr><td colspan="5">Total, rounded to ${num(v(CONFIG.climate.round_to))}. Temperatures in ${U()}: the average daily low and high, and the evening estimate.</td><td class="num total">${num(est.nights)}</td></tr></tbody>
   </table></div>`;
 }
 
 function ruleText() {
   const c = CONFIG.climate;
-  return `Evening ≈ low + ${num(v(c.evening_weight), 2)} × (high − low). ${CLS.comfortable}: ${deg(v(c.comfortable_f))} and up, ${v(c.share_comfortable_pct)}% of nights (none from ${deg(v(c.hot_f))}).
-    ${CLS.heat}: ${deg(v(c.heat_f))} to ${deg(v(c.comfortable_f))}, every night. ${CLS.partial}: ${deg(v(c.cold_f))} to ${deg(v(c.heat_f))}, ${v(c.share_cold_pct)}% of nights.
+  return `Evening ≈ low + ${num(v(c.evening_weight), 2)} × (high − low). ${CLS.warm}: ${deg(v(c.hot_f))} and up, none.
+    ${CLS.comfortable}: ${deg(v(c.comfortable_f))} to ${deg(v(c.hot_f))}, ${v(c.share_comfortable_pct)}% of nights.
+    ${CLS.heat} (the heater comfort zone): ${deg(v(c.heat_f))} to ${deg(v(c.comfortable_f))}, every night. ${CLS.partial}: ${deg(v(c.cold_f))} to ${deg(v(c.heat_f))}, ${v(c.share_cold_pct)}% of nights.
     ${CLS.cold}: below ${deg(v(c.cold_f))}, none.`;
 }
 
@@ -1205,7 +1209,7 @@ function renderWx() {
       `<button type="button" class="mo c-${m.cls}" data-m="${m.month}" role="listitem" aria-label="${MONTH[m.month]}: evenings about ${deg(m.evening_f)}, ${CLS[m.cls]}"><i></i><b>${MON[m.month][0]}</b></button>`).join('')}</div>
     <div class="wx-key">${key}</div>
     <div class="wx-tip" id="wx-tip" aria-live="polite"></div>
-    <p class="wx-line"><b>${esc(c.name)}: heat adds about ${num(est.nights)} evenings a year${peakPhrase(est)}.</b>
+    <p class="wx-line"><b>${esc(c.name)}: heaters add about ${num(est.nights)} comfortable evenings a year${peakPhrase(est)}.</b>
       ${typed ? `You entered ${num(form.elements.extra_nights.value)} nights; we use yours.` : ''}
       Based on ${esc(sourceLine(c))}; evening ≈ low + ${num(v(CONFIG.climate.evening_weight), 2)} × (high − low).
       <button type="button" class="linkish" data-act="table" aria-expanded="${place.table}">${place.table ? 'Hide the table' : 'Show the table and source'}</button></p>
@@ -1291,10 +1295,10 @@ function reportNights(i) {
   const c = place.city, est = place.est, typed = c && place.typed && i.extra_nights !== est.nights;
   if (!c) return `<h3>Extra nights</h3><p class="note">${num(i.extra_nights)} nights a year${i.extra_nights === Logic.defaults(CONFIG).extra_nights ? ', the worked example (no city chosen)' : ', your figure'}. Choose a city to estimate them from its weather.</p>`;
   return `<h3>Extra nights from ${esc(c.name)}'s weather</h3>
-    <p class="note">Estimate: about ${num(est.nights)} evenings a year${peakPhrase(est, ', ')}.${typed ? ` You entered ${num(i.extra_nights)} nights, and the payback uses yours.` : ''}</p>
+    <p class="note">Estimate: heaters add about ${num(est.nights)} comfortable evenings a year${peakPhrase(est, ', ')}.${typed ? ` You entered ${num(i.extra_nights)} nights, and the payback uses yours.` : ''}</p>
     <div data-noloc>${wxTable(c, est)}</div>
     <p class="note" data-noloc>${ruleText()}</p>
-    <p class="note">The thresholds and shares are Bromic's working assumptions, ${esc(v(CONFIG.climate.comfortable_f.verify))}. The 65 °F comfort line is informed by the National Restaurant Association's 2021 State of the Restaurant Industry report: unheated, diners put the lowest temperature they will eat outside at 60.5 °F on average.</p>
+    <p class="note">The thresholds and shares are Bromic's working assumptions, ${esc(v(CONFIG.climate.comfortable_f.verify))}. The comfort zone with heaters follows the owner's direction (29 Nov 2026): heaters make 50–65 °F evenings comfortable; at freezing, heat cannot. The 65 °F line is informed by the National Restaurant Association's 2021 State of the Restaurant Industry report: unheated, diners put the lowest temperature they will eat outside at 60.5 °F on average.</p>
     <p class="note">Source: <a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.source)}</a>, ${esc(c.station)}, ${esc(c.period)} monthly normals${c.wiki ? ` (read via <a href="${esc(c.wiki)}" target="_blank" rel="noopener">Wikipedia's climate table</a>, which cites it)` : ''}${c.note ? `. ${esc(c.note)}` : ''}.</p>`;
 }
 
@@ -1355,10 +1359,10 @@ function renderReport(r) {
     ['Electricity', CONFIG.running.price_kwh, i.price_kwh],
     ['Average spend a guest (default)', CONFIG.revenue.average_check, i.average_check], ['Extra nights (default)', CONFIG.revenue.extra_nights, i.extra_nights],
     ['Evening = low + this × (high − low)', CONFIG.climate.evening_weight, v(CONFIG.climate.evening_weight)],
-    ['Comfortable without heat from (°F evening)', CONFIG.climate.comfortable_f, v(CONFIG.climate.comfortable_f)], ['Heat adds no nights from (°F)', CONFIG.climate.hot_f, v(CONFIG.climate.hot_f)],
-    ['Heat extends the season from (°F)', CONFIG.climate.heat_f, v(CONFIG.climate.heat_f)], ['Heat helps on milder nights from (°F)', CONFIG.climate.cold_f, v(CONFIG.climate.cold_f)],
-    ['Nights counted, comfortable month', CONFIG.climate.share_comfortable_pct, v(CONFIG.climate.share_comfortable_pct)], ['Nights counted, heat extends', CONFIG.climate.share_heat_pct, v(CONFIG.climate.share_heat_pct)],
-    ['Nights counted, cold month', CONFIG.climate.share_cold_pct, v(CONFIG.climate.share_cold_pct)],
+    ['Warm, no heat needed from (°F evening)', CONFIG.climate.hot_f, v(CONFIG.climate.hot_f)], ['Comfortable without heat from (°F)', CONFIG.climate.comfortable_f, v(CONFIG.climate.comfortable_f)],
+    ['Comfortable with heaters from (°F)', CONFIG.climate.heat_f, v(CONFIG.climate.heat_f)], ['Chilly, heaters help on milder nights from (°F)', CONFIG.climate.cold_f, v(CONFIG.climate.cold_f)],
+    ['Nights counted, comfortable without heat', CONFIG.climate.share_comfortable_pct, v(CONFIG.climate.share_comfortable_pct)], ['Nights counted, comfortable with heaters', CONFIG.climate.share_heat_pct, v(CONFIG.climate.share_heat_pct)],
+    ['Nights counted, chilly month', CONFIG.climate.share_cold_pct, v(CONFIG.climate.share_cold_pct)],
   ];
   el.innerHTML = `
     <h2 id="report-h">Your Patio Heating Payback Report</h2>

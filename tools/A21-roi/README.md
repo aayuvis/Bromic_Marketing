@@ -49,32 +49,39 @@ other than 1991–2020: Brisbane 1999–2024, Perth 1993–2023, Canberra 1991�
 **Rule** (`logic.js` `climateNights`, every number in `config.json` → `climate`, each `[[VERIFY: comfort thresholds — Product team /
 Hospitality sales]]`):
 
+The comfort zone with heaters (the owner's direction, 29 Nov 2026: heaters make 50–65 °F evenings comfortable; at freezing, heat cannot):
+
 ```
 Evening       ≈ low + 0.35 × (high − low)            (dinner hours sit between the high and the overnight low, nearer the low)
-≥ 65 °F (18 °C)   Comfortable without heat           15% of nights; none once the evening reaches 75 °F (24 °C)
-45–65 °F (7–18)   Heat extends the season            every night
-35–45 °F (2–7)    Cold: heat helps on milder nights  40% of nights
-< 35 °F (2 °C)    Too cold for outdoor dining        none
+≥ 75 °F (24 °C)    Warm, no heat needed                                  none
+65–75 °F (18–24)   Comfortable without heat, cooler late hours           30% of nights
+50–65 °F (10–18)   Comfortable with heaters (the heater comfort zone)    every night
+45–50 °F (7–10)    Chilly: heaters help on milder nights                 50% of nights
+< 45 °F (7 °C)     Too cold to sit outside, even with heaters            none
 Extra nights  = Σ days in the month × its share, rounded to the nearest 5
 ```
 
-The 65 °F line is informed by the National Restaurant Association's 2021 State of the Restaurant Industry report: unheated, diners put
-the lowest temperature they will eat outside at 60.5 °F on average (Restaurant Dive, 2 Feb 2021). The 45 and 35 °F lines follow the
-sizing model's cool (about 40–50 °F) and cold (below about 40 °F) bands. All are Bromic's working assumptions.
+The 65 °F line is still informed by the National Restaurant Association's 2021 State of the Restaurant Industry report: unheated, diners
+put the lowest temperature they will eat outside at 60.5 °F on average (Restaurant Dive, 2 Feb 2021). The 50 and 45 °F lines and the
+shares follow the owner's direction above. All are Bromic's working assumptions.
 
 **Changed from the brief's first rule:** a comfortable month counted 15% of its nights however warm, which gave Miami about 55 and
 Dubai about 80 nights from summer months at 80–94 °F. A comfortable month now counts nothing once its evening reaches 75 °F: Miami 25,
 Dubai 45. The 15% stays for 65–75 °F months (cooler nights, late hours).
 
-**Results** (nights): Miami 25 · Dubai 45 · Delhi 100 · Minneapolis 120 · Toronto 130 · Chicago 135 (April, May, October) · New York
-160 · Phoenix 160 · Dallas 170 · Washington DC 180 · Atlanta 185 · Brisbane 175 · Los Angeles 235 · San Diego 235 · Sydney 235 · Berlin
-240 · Seattle 275 · London 290 · Melbourne 315 · San Francisco 365 · Wellington 365. A city where every month's evening sits between 45
-and 65 °F counts every night of the year; the line then says "all year". No city reproduces exactly 60, so the default stays
+**Comfort zone with heaters (owner, 29 Nov 2026):** the earlier rule counted every 45–65 °F night and 40% of 35–45 °F nights, so
+heat was credited on near-freezing evenings. The heater comfort zone is now 50–65 °F; 45–50 °F counts half; below 45 °F none. A
+65–75 °F month counts 30% (was 15%), which lifts the mild coastal cities (San Diego 235 → 260: "maybe even more").
+
+**Results** (nights): Miami 55 · Dubai 60 · Minneapolis 105 · Delhi 110 · Chicago 115 (May and October; half of April; 30% of June to
+September) · Toronto 120 · Washington DC 125 · Denver 125 · New York 135 · Dallas 140 · Atlanta 155 · Phoenix 170 · Berlin 185 · Seattle
+200 · Brisbane 200 · Amsterdam 200 · London 215 · Los Angeles 260 · San Diego 260 · Sydney 260 · Melbourne 280 · Wellington 320 · Auckland
+325 · San Francisco 365. A city where every month's evening sits between 50 and 65 °F counts every night of the year; the line then says "all year". No city reproduces exactly 60, so the default stays
 "Not sure – use 60 nights".
 
-**On the page**: under the two selects, a twelve-month strip (the weather chart) shaded by class — white for comfortable, flame for heat
-extends, light flame for cold-but-milder, grey for too cold — with each month's evening temperature on hover or tap; a key; one line
-("Chicago: heat adds about 135 evenings a year – mostly April, May and October. Based on NOAA NCEI U.S. Climate Normals, 1991–2020;
+**On the page**: under the two selects, a twelve-month strip (the weather chart) shaded by class — white for warm, pale flame for comfortable
+without heat, flame for comfortable with heaters, light flame for chilly, grey for too cold — with each month's evening temperature on hover or tap; a key; one line
+("Chicago: heaters add about 115 comfortable evenings a year – mostly May and October. Based on NOAA NCEI U.S. Climate Normals, 1991–2020;
 evening ≈ low + 0.35 × (high − low).") and "Show the table and source" for the month-by-month table, the rule and the link.
 `?units=metric` shows °C. The report adds the same table, the rule, the thresholds and the source; the lead form carries the city id.
 
@@ -157,11 +164,11 @@ Wi-Fi and app note.
 | `sizing.coverage_ft2` | 143 | ft² per heater | Lookbook 2026 p.21 (top of the 65–143 ft² range mapped to the 4500W Platinum); same basis as A20 | Product team | [[VERIFY: coverage of the 4500W model — Product team]] |
 | `sizing.derate` | 0.85 | × coverage (partly covered, cool evenings) | templates/calculation-model.md: the A03 factors for the default site, partly covered (1.0) × cool (0.85) | Product team | [[VERIFY: A03 cover and climate factors — Product team]] |
 | `climate.evening_weight` | 0.35 | × (high − low), added to the monthly low | Bromic working assumption: dinner hours (about 7–10 pm) fall between the afternoon high and the overnight low, nearer the low. A straight line from the monthly normals; no hourly data is used | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
-| `climate.comfortable_f` | 65 | °F evening: at or above, comfortable without heat (18 °C) | Bromic working assumption, informed by the National Restaurant Association 2021 State of the Restaurant Industry report: unheated, diners said on average the lowest temperature they will tolerate to eat outside is 60.5 °F (as reported by Restaurant Dive, 2 Feb 2021, https://www.restaurantdive.com/news/nearly-60-of-casual-operators-have-added-outdoor-dining-since-march-repor/594325). An evening at 65 °F (18 °C) or warmer is taken as comfortable without heat | Hospitality sales | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
-| `climate.hot_f` | 75 | °F evening: at or above, warm enough that heat adds no nights (24 °C) | Bromic working assumption: added (29 Nov 2026) so a hot month (Miami or Dubai in summer) counts no heated nights, while a merely comfortable month keeps a small share | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
-| `climate.heat_f` | 45 | °F evening: from here up to comfortable, heat extends the season (7 °C) | Bromic working assumption, in line with the sizing model's climate bands (templates/calculation-model.md: cool evenings about 40–50 °F are heated at full count, with a 0.85 coverage factor) | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
-| `climate.cold_f` | 35 | °F evening: from here up to 45 °F, heat helps on milder nights only (2 °C); below, too cold for outdoor dining | Bromic working assumption, in line with the sizing model's cold band (often below about 40 °F, 0.7 coverage factor) | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
-| `climate.share_comfortable_pct` | 15 | % of nights counted in a comfortable month (65–75 °F) | Bromic working assumption: a comfortable month still has cooler nights and late hours when heat keeps guests seated | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
-| `climate.share_heat_pct` | 100 | % of nights counted in a month where heat extends the season (45–65 °F) | Bromic working assumption: these are the nights a patio closes unheated and fills heated | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
-| `climate.share_cold_pct` | 40 | % of nights counted in a cold month (35–45 °F) | Bromic working assumption: on the milder of these nights heat makes the patio usable; on the coldest it does not | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
+| `climate.comfortable_f` | 65 | °F evening: from here up to 75 °F, comfortable without heat, cooler late hours (18 °C) | Bromic working assumption, informed by the National Restaurant Association 2021 State of the Restaurant Industry report: unheated, diners said on average the lowest temperature they will tolerate to eat outside is 60.5 °F (as reported by Restaurant Dive, 2 Feb 2021, https://www.restaurantdive.com/news/nearly-60-of-casual-operators-have-added-outdoor-dining-since-march-repor/594325). An evening at 65 °F (18 °C) or warmer is taken as comfortable without heat; below it, heaters make the evening comfortable (the owner's direction, 29 Nov 2026: heaters make 50–65 °F evenings comfortable; at freezing, heat cannot) | Hospitality sales | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
+| `climate.hot_f` | 75 | °F evening: at or above, warm, no heat needed (24 °C) | Bromic working assumption: added (29 Nov 2026) so a hot month (Miami or Dubai in summer) counts no heated nights, while a merely comfortable month keeps a share | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
+| `climate.heat_f` | 50 | °F evening: from here up to 65 °F, comfortable with heaters, the heater comfort zone (10 °C) | Bromic working assumption, the owner's direction, 29 Nov 2026: heaters make 50–65 °F evenings comfortable; at freezing, heat cannot | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
+| `climate.cold_f` | 45 | °F evening: from here up to 50 °F, chilly, heaters help on milder nights (7 °C); below, too cold to sit outside, even with heaters | Bromic working assumption, the owner's direction, 29 Nov 2026: heaters make 50–65 °F evenings comfortable; at freezing, heat cannot. Below 45 °F (7 °C) evenings are taken as too cold to sit outside | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
+| `climate.share_comfortable_pct` | 30 | % of nights counted in a comfortable month (65–75 °F): cooler late hours | Bromic working assumption: a comfortable month still has cooler nights and late hours when heat keeps guests seated (the owner's direction, 29 Nov 2026: heaters make 50–65 °F evenings comfortable; at freezing, heat cannot) | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
+| `climate.share_heat_pct` | 100 | % of nights counted in the heater comfort zone (50–65 °F) | Bromic working assumption, the owner's direction, 29 Nov 2026: heaters make 50–65 °F evenings comfortable; at freezing, heat cannot: these are the nights a patio closes unheated and fills heated | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
+| `climate.share_cold_pct` | 50 | % of nights counted in a chilly month (45–50 °F) | Bromic working assumption, the owner's direction, 29 Nov 2026: heaters make 50–65 °F evenings comfortable; at freezing, heat cannot: on the milder of these nights heaters make the patio usable; on the colder ones they do not | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |
 | `climate.round_to` | 5 | nights | Bromic working assumption: an estimate, rounded so it does not read as precise | Product team | [[VERIFY: comfort thresholds — Product team / Hospitality sales]] |

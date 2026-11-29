@@ -62,11 +62,12 @@ worked example's inputs[^s1].
 ## Nights From Your Weather
 
 Choose a city and we estimate the extra nights from its monthly climate normals[^s2]: the evening is taken as the low plus 0.35 of
-the gap to the high, and each month is shaded on a twelve-month strip. An evening of 65°F or warmer is comfortable without heat
-(15% of nights still count, none once evenings reach 75°F); diners put the lowest temperature they will eat outside unheated at
-60.5°F on average[^s3]. From 45 to 65°F heat extends the season and every night counts; from 35 to 45°F heat helps on the milder
-nights, 40% of them; below 35°F, none. The sum is rounded to five: Chicago comes to about 135 evenings (April, May and October
-most of all), San Diego about 235, Miami about 25. The thresholds and shares are our working assumptions, flagged
+the gap to the high, and each month is shaded on a twelve-month strip. The rule is the comfort zone with heaters. From 50 to 65°F heaters
+make the evening comfortable, and every night counts; diners put the lowest temperature they will eat outside unheated at 60.5°F
+on average[^s3]. From 65 to 75°F it is comfortable without heat, with cooler late hours: 30% of nights count. From 45 to 50°F it is
+chilly and heaters help on the milder nights, half of them. Below 45°F it is too cold to sit outside, even with heaters, and from
+75°F it is warm and needs no heat: neither counts. The sum is rounded to five: Chicago comes to about 115 evenings (May and October
+in full, half of April, a share of June to September), San Diego about 260, Miami about 55. The thresholds and shares are our working assumptions, flagged
 [[VERIFY: comfort thresholds — Product team / Hospitality sales]]. Not sure where? The page keeps the worked example's 60 nights,
 and a number you type always wins.
 

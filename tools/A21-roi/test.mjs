@@ -109,30 +109,39 @@ test('8. Climate table: every city has 12 lows and highs, a station, a source, a
   assert.deepEqual([city('chicago').max_f[0], city('chicago').min_f[0], city('chicago').max_f[6], city('chicago').min_f[6]], [32.8, 19.5, 85.2, 68.1]);
 });
 
-test('9. The rule: evening = low + 0.35 × (high − low), classed and counted, rounded to 5', () => {
+test('9. The rule: the comfort zone with heaters, evening = low + 0.35 × (high − low), classed and counted, rounded to 5', () => {
   assert.equal(eveningF(50, 70, 0.35), 57);
-  assert.deepEqual([70, 66, 55, 40, 30].map((e) => monthClass(e, cfg).cls), ['comfortable', 'comfortable', 'heat', 'partial', 'cold']);
-  assert.deepEqual([80, 66, 55, 40, 30].map((e) => monthClass(e, cfg).share), [0, 15, 100, 40, 0]);
+  assert.deepEqual([80, 70, 66, 55, 48, 40, 30].map((e) => monthClass(e, cfg).cls), ['warm', 'comfortable', 'comfortable', 'heat', 'partial', 'cold', 'cold']);
+  assert.deepEqual([80, 70, 66, 55, 48, 40, 30].map((e) => monthClass(e, cfg).share), [0, 30, 30, 100, 50, 0, 0]);
+  // the edges: 75 warm, 65 comfortable, 50 the heater comfort zone, 45 chilly, under 45 too cold
+  assert.deepEqual([75, 65, 50, 45, 44.9].map((e) => monthClass(e, cfg).cls), ['warm', 'comfortable', 'heat', 'partial', 'cold']);
+  // a 40 °F evening counts nothing: too cold to sit outside, even with heaters
+  const forty = { min_f: Array(12).fill(40), max_f: Array(12).fill(40) };
+  assert.equal(monthClass(40, cfg).share, 0, 'a 40 °F evening: too cold, even with heaters');
+  assert.equal(climateNights(forty, cfg).nights, 0, 'a year of 40 °F evenings counts no nights');
   const n = (id) => climateNights(city(id), cfg).nights;
   for (const c of climate.cities) { const r = climateNights(c, cfg); assert.equal(r.nights % 5, 0); assert.ok(r.nights >= 0 && r.nights <= 365, c.id); }
-  assert.ok(n('miami') <= 40, `Miami low: ${n('miami')}`);
-  assert.ok(n('dubai') <= 60, `Dubai low, winter evenings are pleasant: ${n('dubai')}`);
-  assert.ok(n('san-diego') >= 200, `San Diego high: ${n('san-diego')}`);
-  assert.ok(n('sydney') >= 200, `Sydney high: ${n('sydney')}`);
-  assert.ok(n('chicago') >= 100 && n('chicago') <= 170, `Chicago moderate: ${n('chicago')}`);
+  assert.ok(n('miami') <= 70, `Miami low: ${n('miami')}`);
+  assert.ok(n('dubai') <= 70, `Dubai low, winter evenings are pleasant: ${n('dubai')}`);
+  assert.ok(n('san-diego') >= 240, `San Diego high, maybe even more: ${n('san-diego')}`);
+  assert.ok(n('sydney') >= 240, `Sydney high: ${n('sydney')}`);
+  assert.ok(n('chicago') >= 90 && n('chicago') <= 150, `Chicago moderate: ${n('chicago')}`);
   assert.ok(n('chicago') < n('san-diego') && n('miami') < n('chicago'), 'Miami < Chicago < San Diego');
-  // Chicago: heat extends April, May and October; December to February are too cold
+  // Chicago: heaters make May and October comfortable; April is chilly; June to September comfortable without heat;
+  // November to March too cold, even with heaters
   const ch = climateNights(city('chicago'), cfg).months;
-  assert.deepEqual([3, 4, 9].map((m) => ch[m].cls), ['heat', 'heat', 'heat']);
-  assert.deepEqual([11, 0, 1].map((m) => ch[m].cls), ['cold', 'cold', 'cold']);
-  assert.equal(n('chicago'), 135);
+  assert.deepEqual([4, 9].map((m) => ch[m].cls), ['heat', 'heat']);
+  assert.equal(ch[3].cls, 'partial');
+  assert.deepEqual([5, 6, 7, 8].map((m) => ch[m].cls), ['comfortable', 'comfortable', 'comfortable', 'comfortable']);
+  assert.deepEqual([10, 11, 0, 1, 2].map((m) => ch[m].cls), ['cold', 'cold', 'cold', 'cold', 'cold']);
+  assert.equal(n('chicago'), 115);
 });
 
 test('10. A city fills the nights; a typed number overrides it; not sure keeps 60 nights and 18.3 months', () => {
   const base = { heated_seats: 40, average_check: 45, installed_cost: '', heaters: '', installed_per_heater: 5000 };
   const chi = climateNights(city('chicago'), cfg).nights;
   const r = roi({ ...base, extra_nights: chi }, cfg);
-  assert.equal(r.input.extra_nights, 135);
+  assert.equal(r.input.extra_nights, 115);
   assert.ok(r.payback_months < 18.3, 'more nights pay back sooner');
   assert.equal(roi({ ...base, extra_nights: 90 }, cfg).input.extra_nights, 90, 'typed override');
   assert.equal(defaults(cfg).extra_nights, 60, 'not sure: the worked example');

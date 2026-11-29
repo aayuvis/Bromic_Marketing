@@ -67,10 +67,13 @@ ein Strompreis für Gewerbekunden (im US-Rechner der US-Durchschnitt laut EIA; f
 
 Wählen Sie eine Stadt, und wir schätzen die zusätzlichen Abende aus ihren monatlichen Klimanormalwerten[^s2]: Als Abendtemperatur
 gilt das Tagesminimum plus 0,35 des Abstands zum Tagesmaximum, und jeder Monat wird auf einem Zwölf-Monats-Streifen eingefärbt.
-Ab 18 °C am Abend sitzt man ohne Heizung angenehm (15 % der Abende zählen trotzdem, ab 24 °C keine); unbeheizt nennen Gäste im
-Schnitt rund 16 °C als niedrigste Temperatur, bei der sie draußen essen[^s3]. Zwischen 7 und 18 °C verlängert die Heizung die
-Saison, und jeder Abend zählt; zwischen 2 und 7 °C hilft sie an den milderen Abenden, 40 % davon; unter 2 °C keiner. Die Summe wird
-auf fünf gerundet: Chicago kommt auf etwa 135 Abende (vor allem April, Mai und Oktober), San Diego auf etwa 235, Miami auf etwa 25.
+Die Regel ist die Komfortzone mit Heizstrahlern. Zwischen 10 und 18 °C machen Heizstrahler den Abend angenehm, und jeder Abend
+zählt; unbeheizt nennen Gäste im Schnitt rund 16 °C als niedrigste Temperatur, bei der sie draußen essen[^s3]. Zwischen 18 und
+24 °C sitzt man ohne Heizung angenehm, die späten Stunden sind kühler: 30 % der Abende zählen. Zwischen 7 und 10 °C ist es frisch,
+und Heizstrahler helfen an den milderen Abenden, der Hälfte davon. Unter 7 °C ist es selbst mit Heizstrahlern zu kalt zum
+Draußensitzen, ab 24 °C so warm, dass keine Heizung nötig ist: Beides zählt nicht. Die Summe wird auf fünf gerundet: Chicago kommt
+auf etwa 115 Abende (Mai und Oktober ganz, die Hälfte des April, ein Anteil von Juni bis September), San Diego auf etwa 260, Miami
+auf etwa 55.
 Die Schwellen und Anteile sind unsere Arbeitsannahmen, gekennzeichnet mit
 [[VERIFY: Komfortschwellen — Product team / Hospitality sales]]. Unsicher? Die Seite behält die 60 Abende des Rechenbeispiels, und
 eine eingetragene Zahl hat immer Vorrang.
