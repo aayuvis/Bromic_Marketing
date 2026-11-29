@@ -342,18 +342,17 @@
     const cases = (CS.records || []).filter((r) => s.re.test((r.title || '') + ' ' + (r.summary || ''))).slice(0, 2);
     const li = (t, h, attrs = '') => `<li><a href="${h}"${attrs}>${esc(t)}</a></li>`;
     const group = (k, rows) => rows.length ? `<div class="rm-g"><span class="label">${k}</span><ul>${rows.join('')}</ul></div>` : '';
+    const e = recs[0];
+    const links = [...arts.slice(0, 2).map((i) => ['Article', shortTitle(i.title), `#/item/${i.id}`, '']), ...papers.slice(0, 1).map(([t, h]) => ['White paper', t, h, /\.html$/.test(h) ? ' target="_blank" rel="noopener"' : '']),
+      ...courses.slice(0, 1).map((c) => ['Training', c.title, '#/training', c.slides ? ` data-deck="${esc(c.file)}" data-n="${c.slides}" data-title="${esc(c.title)}"` : '']), ...cases.slice(0, 1).map((r) => ['Case study', String(r.title).replace(/\s*[-–|]\s*Bromic.*$/i, ''), `#/cases/${encodeURIComponent(r.id)}`, ''])];
     return `<div class="rm-p-h">${icon(s.ic, 'bi lg')}<div><span class="bx-k">Space</span><h3 id="rm-h">${esc(s.name)}</h3></div></div>
-      ${recs.map((e, n) => `<div class="rm-rec">${IMG[e.image] ? `<span class="rm-rec-pic">${img(e.image)}</span>` : ''}<div><span class="label">${n ? 'Also consider' : 'Recommended'}</span><b>${esc(prod(e.product))}</b><p>${esc(clean(e.why))}</p>
-        <p class="rm-ctrl">${icon('controller-dimmer', 'bi sm')}<span><b>Controls</b> ${esc(ctrlFor(e.product))}</span></p></div></div>`).join('')}
-      <p class="rm-note">Wi-Fi and app control need compatible Affinity Smart-Heat® controls, sold separately.</p>
-      <div class="rm-gs">${group('Read', arts.map((i) => li(shortTitle(i.title), `#/item/${i.id}`)))}
-      ${group('White papers', papers.map(([t, h]) => li(t, h)))}
-      ${group('Training', courses.map((c) => c.slides ? `<li><a href="#/training" data-deck="${esc(c.file)}" data-n="${c.slides}" data-title="${esc(c.title)}">${esc(c.title)}</a></li>` : li(c.title, '#/training')))}
-      ${group('Case studies', cases.map((r) => li(String(r.title).replace(/\s*[-–|]\s*Bromic.*$/i, ''), `#/cases/${encodeURIComponent(r.id)}`)))}</div>`;
+      ${e ? `<div class="rm-rec">${IMG[e.image] ? `<span class="rm-rec-pic">${img(e.image)}</span>` : ''}<div><span class="label">Recommended</span><b>${esc(prod(e.product))}</b><p>${esc(clean(e.why))}</p></div></div>
+      <p class="rm-ctrl">${icon('controller-dimmer', 'bi sm')}<span><b>Controls</b> ${esc(ctrlFor(e.product))} Wi-Fi and app control need compatible Affinity Smart-Heat® controls, sold separately.</span></p>` : ''}
+      ${links.length ? `<div class="rm-g"><span class="label">In The Hub</span><ul>${links.map(([k, t, h, at]) => `<li><a href="${h}"${at}><small>${k}</small>${esc(t)}</a></li>`).join('')}</ul></div>` : ''}`;
   }
   function outdoorRoom() {
     const im = IMG[ROOM_IMG]; if (!im) return '';
-    const pins = SPACES.filter((s) => s.x != null), more = SPACES.filter((s) => s.x == null);  // the index below is a mouse shortcut; the tabs carry the keyboard
+    const pins = SPACES.filter((s) => s.x != null);
     const tab = (s) => `id="rm-t-${s.id}" role="tab" aria-selected="${roomSel === s.id}" aria-controls="rm-panel" data-room="${s.id}" tabindex="${roomSel === s.id ? 0 : -1}"`;
     return `<section class="fp-sec rm" aria-labelledby="rm-title">
       <div class="fp-h"><span class="fp-k">Explore</span><h2 id="rm-title">The Outdoor Room</h2>
@@ -361,15 +360,12 @@
       <div class="rm-grid">
         <div class="rm-stage"><div class="rm-pic"><img src="${im.file}" alt="${esc(im.alt)}" loading="lazy" width="${im.w}" height="${im.h}">
           <div class="rm-pins" role="tablist" aria-label="Spaces">${pins.map((s) => `<button type="button" class="rm-pin" style="left:${s.x}%;top:${s.y}%" ${tab(s)}><span class="rm-dot" aria-hidden="true"></span><span class="rm-lab">${esc(s.name)}</span></button>`).join('')}</div></div>
-          <div class="rm-more" role="tablist" aria-label="More spaces"><span class="label">More spaces</span>${more.map((s) => `<button type="button" class="rm-chip" ${tab(s)}>${icon(s.ic, 'bi sm')}${esc(s.name)}</button>`).join('')}</div>
-          <ul class="rm-idx" aria-hidden="true">${SPACES.map((s) => `<li><span data-room="${s.id}" class="${roomSel === s.id ? 'on' : ''}">${icon(s.ic, 'bi')}<b>${esc(s.name)}</b><small>${esc(((PF()[s.pf[0][0]] || []).find((e) => e.space === s.pf[0][1]) || {}).product || '').split(/, Affinity/)[0]}</small></span></li>`).join('')}</ul>
           <p class="rm-cap">Photo: a Bromic installation, Yorba Linda, California.</p></div>
         <div class="rm-p" id="rm-panel" role="tabpanel" aria-labelledby="rm-t-${roomSel}" aria-live="polite">${roomPanel(roomSel)}</div>
       </div></section>`;
   }
   function roomPick(id, focus) {
     roomSel = id;
-    document.querySelectorAll('.rm-idx [data-room]').forEach((b) => b.classList.toggle('on', b.dataset.room === id));
     document.querySelectorAll('[role=tab][data-room]').forEach((b) => { const on = b.dataset.room === id; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; if (on && focus) b.focus(); });
     const p = $('#rm-panel'); if (p) { p.setAttribute('aria-labelledby', 'rm-t-' + id); p.innerHTML = roomPanel(id); p.classList.remove('in'); void p.offsetWidth; p.classList.add('in'); }
   }
@@ -379,7 +375,7 @@
   });
   document.addEventListener('keydown', (e) => {
     const b = e.target.closest && e.target.closest('[data-room]'); if (!b || !['ArrowRight', 'ArrowLeft', 'ArrowDown', 'ArrowUp', 'Home', 'End'].includes(e.key)) return;
-    e.preventDefault(); const ids = SPACES.map((s) => s.id), i = ids.indexOf(b.dataset.room);
+    e.preventDefault(); const ids = SPACES.filter((s) => s.x != null).map((s) => s.id), i = ids.indexOf(b.dataset.room);
     const n = e.key === 'Home' ? 0 : e.key === 'End' ? ids.length - 1 : (i + (['ArrowRight', 'ArrowDown'].includes(e.key) ? 1 : -1) + ids.length) % ids.length;
     roomPick(ids[n], true);
   });
@@ -414,8 +410,6 @@
       { t: 'Retail', ic: 'dealer', h: '#/retail', pic: img('l-001-000'), n: ((HUB.retail || {}).pages || []).length, u: 'one-pagers', p: null, extra: (HUB.retailKit || []).length ? `${HUB.retailKit.length} print-ready PDFs` : '' },
       { t: 'Training', ic: 'exercise', h: '#/training', pic: img('l-010-075'), n: cReady.length, u: 'courses ready', p: [cReady.length, courses.length, 'courses built'] },
       { t: 'Image Approvals', ic: 'check', h: '#/approvals', pic: rv[0] && rv.find((r) => r.status === 'approved' && r.thumb) ? `<img src="${esc(rv.find((r) => r.status === 'approved' && r.thumb).thumb)}" alt="" loading="lazy">` : img('t2-select-black'), n: imgPending.length, u: 'waiting', p: [rv.length - imgPending.length, rv.length, 'decided'] },
-      { t: 'Design Tools', ic: 'measure', h: '#/tools', pic: img('t-009-025'), n: H.items.filter((i) => i.type === 'tool').length, u: 'calculators', p: null, extra: 'Sizing, running cost and return' },
-      { t: 'Product Marketing', ic: 'radiant-heat', h: '#/pm', pic: img('l-006-028'), n: (H.pm || []).length, u: 'launch frameworks', p: null },
     ];
     const bar = (a, b) => `<span class="pbar" aria-hidden="true"><i style="--w:${b ? Math.round(100 * a / b) : 0}%"></i></span>`;
     const wsCard = (w) => `<a class="pc ws" href="${w.h}"><span class="pc-pic">${w.pic}</span>
@@ -434,9 +428,7 @@
       <div class="bx bx-hello"><span class="bx-k">${esc(now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }))}</span>
         <h2>${hello}</h2>
         <a class="nx-big" href="${next.h}"><b data-count="${next.n}">${next.n}</b><span>${esc(next.t)}</span></a>
-        <div class="bx-mini"><a href="#/whitepapers"><b data-count="${pdfList().length}">${pdfList().length}</b><span>PDFs ready to share</span></a><a href="#/sources"><b>${(() => { const ss = H.items.flatMap((i) => i.sources); return ss.length ? Math.round(100 * ss.filter((x) => x.verified).length / ss.length) : 0; })()}%</b><span>sources checked</span></a><a href="#/images"><b data-count="${H.images.length}">${H.images.length}</b><span>Bromic images</span></a></div>
-        <div class="bx-row"><a class="btn primary flame" href="${next.h}">${esc(next.b)} ${ic.arrow}</a>
-          <span class="bx-sub"><a href="#/todo#chase">${chase.length} waiting on a fact</a><a href="#/approvals">${imgPending.length} images to sign off</a></span></div></div>
+        <div class="bx-row"><a class="btn primary flame" href="${next.h}">${esc(next.b)} ${ic.arrow}</a></div></div>
       <div class="bx bx-pipe"><div class="bx-pipe-h"><div><span class="bx-k">Review Pipeline</span><h3>From Draft To bromic.com</h3></div>
         <svg class="ring" viewBox="0 0 80 80" role="img" aria-label="${Math.round(pct * 100)}% approved or live"><circle cx="40" cy="40" r="34" class="ring-bg"/><circle cx="40" cy="40" r="34" class="ring-fg" style="--c:${C.toFixed(1)};--o:${(C * (1 - pct)).toFixed(1)}"/><text x="40" y="45" text-anchor="middle">${Math.round(pct * 100)}%</text></svg></div>
         <ol class="pipe">${steps.map(([t, n, h]) => `<li><a href="${h}"><span class="pipe-t">${esc(t)}</span><span class="pbar" aria-hidden="true"><i style="--w:${Math.max(n ? 3 : 0, Math.round(100 * n / maxS))}%"></i></span><b data-count="${n}">${n}</b></a></li>`).join('')}</ol>
@@ -519,28 +511,10 @@
       <div class="hero-in"><span class="flame-rule"></span><span class="label">Bromic Content Hub</span>
         <h1>${esc(STR('Extend The Moment'))}</h1>
         <p>Every Bromic article, guide, calculator and case study in one place, with a clear next step for each.</p>
-        <nav class="fp-ways" aria-label="What do you want to do?">
-          <a href="#/library"><span>01</span>${esc(STR('Find something to share'))}</a>
-          <a href="#/todo"><span>02</span>${esc(STR('Approve and chase'))}</a>
-          <a href="#/cases"><span>03</span>${esc(STR('Get a case study'))}</a>
-          <a href="#/images"><span>04</span>${esc(STR('Find an image'))}</a>
-        </nav></div>
+      </div>
     </section>
     ${bento()}
     ${outdoorRoom()}
-
-    <section id="fp-who" class="fp-sec">
-      <div class="fp-h"><span class="fp-k">${esc(STR('01 · Who it is for'))}</span><h2>${esc(STR('Made For Everyone Who Shapes The Outdoors'))}</h2>
-        <p>${esc(STR('Homeowners, architects, builders and hospitality operators each find stories and guides written for the way they work.'))}</p></div>
-      <div class="fp-auds">${audCards}</div>
-    </section>
-
-    <section id="fp-where" class="fp-sec">
-      <div class="fp-h"><span class="fp-k">${esc(STR('02 · Where they are'))}</span><h2>${esc(STR('From First Sketch To First Warm Evening'))}</h2>
-        <p>${esc(STR('Inspiration when the space is still an idea, and precise guidance as it comes to life.'))}</p></div>
-      <div class="fp-journey">${stages}</div>
-      <p class="fp-note"><a href="#/journey">${esc(STR('See the full map: every audience at every stage, with the question each piece answers'))} ${ic.arrow}</a></p>
-    </section>
 
     <section class="fp-sec">
       <div class="fp-h"><span class="fp-k">${esc(STR('Start here'))}</span><h2>${esc(STR('Signature Pieces'))}</h2></div>
