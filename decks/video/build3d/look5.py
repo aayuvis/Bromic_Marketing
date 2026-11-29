@@ -44,16 +44,19 @@ def _ramp(nt, fac, stops):
         el = e[i] if i < 2 else e.new(p); el.position = p; el.color = (*c, 1)
     nt.links.new(fac, r.inputs[0]); return r.outputs[0]
 
-def _bump(nt, h, strength, dist=0.001):
+def _bump(nt, h, strength, dist=0.001, bevel=0.0):
     b = nt.nodes.new('ShaderNodeBump'); b.inputs['Strength'].default_value = strength; b.inputs['Distance'].default_value = dist
-    nt.links.new(h, b.inputs['Height']); return b.outputs[0]
+    nt.links.new(h, b.inputs['Height'])
+    if bevel:                                         # rounded edges: the bevel shader feeds the bump's base normal
+        bv = nt.nodes.new('ShaderNodeBevel'); bv.samples = 6; bv.inputs['Radius'].default_value = bevel; nt.links.new(bv.outputs[0], b.inputs['Normal'])
+    return b.outputs[0]
 
 def powder(name, col, rough=0.44, coat=0.18):
     m, nt, b = _new(name)
     b.inputs['Base Color'].default_value = (*col, 1); b.inputs['Roughness'].default_value = rough
     b.inputs['Coat Weight'].default_value = coat; b.inputs['Coat Roughness'].default_value = 0.32
     n = nt.nodes.new('ShaderNodeTexNoise'); n.inputs['Scale'].default_value = 2600.0; n.inputs['Detail'].default_value = 2.0
-    nt.links.new(_bump(nt, n.outputs['Fac'], 0.035), b.inputs['Normal'])
+    nt.links.new(_bump(nt, n.outputs['Fac'], 0.045, 0.001, 0.0012), b.inputs['Normal'])
     _clip(nt, b.outputs[0]); return m
 
 def brushed(name, col=(0.62, 0.63, 0.64), rough=(0.20, 0.34), metal=1.0):
@@ -65,7 +68,7 @@ def brushed(name, col=(0.62, 0.63, 0.64), rough=(0.20, 0.34), metal=1.0):
     nt.links.new(n.outputs['Fac'], mr.inputs[0]); nt.links.new(mr.outputs[0], b.inputs['Roughness'])
     b.inputs['Base Color'].default_value = (*col, 1); b.inputs['Metallic'].default_value = metal; b.inputs['Anisotropic'].default_value = 0.55
     tg = nt.nodes.new('ShaderNodeTangent'); tg.direction_type = 'RADIAL'; tg.axis = 'X'; nt.links.new(tg.outputs[0], b.inputs['Tangent'])
-    nt.links.new(_bump(nt, n.outputs['Fac'], 0.06, 0.0003), b.inputs['Normal'])
+    nt.links.new(_bump(nt, n.outputs['Fac'], 0.06, 0.0003, 0.0010), b.inputs['Normal'])
     _clip(nt, b.outputs[0]); return m
 
 def plaster(name, col, rough=0.85, scale=40.0, amt=0.06):
@@ -84,14 +87,14 @@ def timber(name, dark, light, board=0.0889, groove=0.0035, rough=0.55, coat=0.12
     tone = wn.outputs['Value']
     # grain: noise stretched along x, offset per board so neighbouring boards never line up
     off = _math(nt, 'MULTIPLY', tone, 37.0)
-    v = _combine(nt, _math(nt, 'MULTIPLY', X, 0.7), _math(nt, 'ADD', _math(nt, 'MULTIPLY', A, 260.0), off), _math(nt, 'MULTIPLY', off, 0.5))
+    v = _combine(nt, _math(nt, 'MULTIPLY', X, 0.35), _math(nt, 'ADD', _math(nt, 'MULTIPLY', A, 70.0), off), _math(nt, 'MULTIPLY', off, 0.5))
     g1 = nt.nodes.new('ShaderNodeTexNoise'); g1.inputs['Scale'].default_value = 1.0; g1.inputs['Detail'].default_value = 8.0; g1.inputs['Roughness'].default_value = 0.6
     nt.links.new(v, g1.inputs['Vector'])
     wv = nt.nodes.new('ShaderNodeTexWave'); wv.wave_type = 'BANDS'; wv.bands_direction = 'Y'; wv.inputs['Scale'].default_value = 3.0
     wv.inputs['Distortion'].default_value = 6.0 * figure; wv.inputs['Detail'].default_value = 3.0
     nt.links.new(_combine(nt, _math(nt, 'MULTIPLY', X, 0.9), _math(nt, 'ADD', _math(nt, 'MULTIPLY', A, 9.0), off), 0.0), wv.inputs['Vector'])
     grain = _math(nt, 'ADD', _math(nt, 'MULTIPLY', g1.outputs['Fac'], 1.0 - 0.45 * figure), _math(nt, 'MULTIPLY', wv.outputs['Fac'], 0.45 * figure))
-    gcol = _ramp(nt, grain, [(0.25, dark), (0.80, light)])
+    gcol = _ramp(nt, grain, [(0.32, dark), (0.72, light)])
     # board tone: lighten/darken whole boards a little
     hsv = nt.nodes.new('ShaderNodeHueSaturation'); nt.links.new(gcol, hsv.inputs['Color']); hsv.inputs['Saturation'].default_value = 0.85
     nt.links.new(_math(nt, 'ADD', 0.75, _math(nt, 'MULTIPLY', tone, 0.5)), hsv.inputs['Value'])
@@ -127,13 +130,13 @@ QUARTZ_VERTS = 2000                                  # the quartz tubes are ligh
 def apply(sc, M, meshes):
     """Swap in the v5 materials (keeping the names render_hq.py reaches for) and the sky world."""
     new = {
-        'trim': powder('trim5', (0.032, 0.032, 0.035)), 'heater': powder('heater5', (0.032, 0.032, 0.035)),
+        'trim': powder('trim5', (0.030, 0.030, 0.032), 0.50, 0.08), 'heater': powder('heater5', (0.030, 0.030, 0.032), 0.50, 0.08),
         'fascia': powder('fascia5', (0.022, 0.022, 0.024), 0.5, 0.1),
         'steel': brushed('steel5'), 'inlet': brushed('inlet5', (0.60, 0.62, 0.64)), 'outlet': brushed('outlet5', (0.64, 0.62, 0.60)),
         'fanbr': brushed('fanbr5', (0.55, 0.56, 0.58), (0.28, 0.42)),
         'barrier': brushed('barrier5', (0.88, 0.89, 0.90), (0.10, 0.18)),
         'term': powder('term5', (0.20, 0.20, 0.21), 0.5, 0.05),
-        'board': timber('board5', (0.17, 0.065, 0.025), (0.34, 0.15, 0.065), groove=0.004, figure=0.35),                       # clear-finished hardwood soffit boards
+        'board': timber('board5', (0.20, 0.075, 0.032), (0.36, 0.16, 0.07), groove=0.004, figure=0.6),                       # clear-finished hardwood soffit boards
         'timber': timber('timber5', (0.56, 0.40, 0.24), (0.80, 0.64, 0.44), rough=0.75, coat=0.0, axis='Z', plain=True),
         'deck': timber('deck5', (0.50, 0.38, 0.25), (0.70, 0.56, 0.38), board=1.22, rough=0.8, coat=0.0, figure=1.6),
         'beam': timber('beam5', (0.22, 0.12, 0.06), (0.42, 0.25, 0.13), board=0.3, axis='Z', plain=True),
@@ -189,7 +192,7 @@ def sky(mode, strength=None):
     for i, (p, c) in enumerate(SKIES[mode]):
         el = e[i] if i < 2 else e.new(p); el.position = p; el.color = (*c, 1)
     mix.inputs['Factor'].default_value = 1.0
-    sun = bpy.data.lights['sun5']; sun.energy = {'day': 3.5, 'dusk': 1.2}[mode]; sun.color = (1.0, 0.86, 0.68) if mode == 'day' else (1.0, 0.62, 0.38)
+    sun = bpy.data.lights['sun5']; sun.energy = {'day': 3.5, 'dusk': 1.2, 'evening': 0.0}[mode]; sun.color = (1.0, 0.86, 0.68) if mode == 'day' else (1.0, 0.62, 0.38)
     if strength is not None: bg.inputs['Strength'].default_value = strength
 
 def element(on, studio=False, k=1.0):
@@ -202,3 +205,38 @@ def element(on, studio=False, k=1.0):
     el.inputs['Emission Color'].default_value = (r, g, b, 1); el.inputs['Base Color'].default_value = (0.25, 0.05, 0.03, 1)
     el.inputs['Emission Strength'].default_value = (1.8 if studio else 3.2) * (0.25 + 0.75 * k * k)
     q.inputs['Emission Strength'].default_value = 0.12 * k; q.inputs['Emission Color'].default_value = (r, g * 1.2, b, 1)
+
+
+def batts(name='batt5'):
+    """Glass-wool insulation: soft, fibrous, pale yellow (noise in colour, roughness 1, sheen, a deep fuzzy bump)."""
+    m, nt, b = _new(name); s_ = _pos(nt)
+    n1 = nt.nodes.new('ShaderNodeTexNoise'); n1.inputs['Scale'].default_value = 90.0; n1.inputs['Detail'].default_value = 12.0; n1.inputs['Roughness'].default_value = 0.7
+    n2 = nt.nodes.new('ShaderNodeTexNoise'); n2.inputs['Scale'].default_value = 700.0; n2.inputs['Detail'].default_value = 4.0
+    c = _ramp(nt, n1.outputs['Fac'], [(0.3, (0.62, 0.48, 0.24)), (0.7, (0.90, 0.76, 0.48))])
+    nt.links.new(c, b.inputs['Base Color']); b.inputs['Roughness'].default_value = 1.0
+    b.inputs['Sheen Weight'].default_value = 0.6; b.inputs['Sheen Roughness'].default_value = 0.5
+    h = _math(nt, 'ADD', n1.outputs['Fac'], _math(nt, 'MULTIPLY', n2.outputs['Fac'], 0.6))
+    nt.links.new(_bump(nt, h, 0.6, 0.004), b.inputs['Normal'])
+    _clip(nt, b.outputs[0]); return m
+
+ROOM = {}
+def build_section(sc, scene):
+    """Insulation batts in the joist bay beyond each end of the kit (illustrative: clear of the kit), and the solid-cut bookkeeping."""
+    import bpy as _b
+    m = batts(); B, T = scene.B, scene.T
+    for nm, x0, x1 in (('battL', -4.5, -1.30), ('battR', 1.25, 4.5)):
+        o = scene.box(nm, x0, x1, -0.184, 0.184, B + 0.002, T - 0.004, m)
+    for o in sc.objects:
+        if o.type == 'MESH' and (o.name.startswith(('board', 'joist', 'deck', 'batt')) and not o.name.startswith('boardPlug')):
+            ROOM[o.name] = (o.location.y - o.scale.y, o.location.y + o.scale.y, o.location.y, o.scale.y)
+
+def section(sc, yc, solid):
+    """Cut the ceiling, joists, deck and batts as SOLID boxes at y = yc (a real section with real faces, not hollow shells)."""
+    for n, (y0, y1, ly, sy) in ROOM.items():
+        o = sc.objects[n]
+        if not solid or yc < -5: o.location.y, o.scale.y = ly, sy; o['cut'] = 0; continue
+        a = max(y0, yc + 0.0004)
+        if a >= y1: o.location.y, o.scale.y = ly, sy; o['cut'] = 1
+        else: o.location.y, o.scale.y = (a + y1) / 2, (y1 - a) / 2; o['cut'] = 0
+
+SKIES['evening'] = [(0.0, (0.30, 0.26, 0.22)), (0.47, (0.70, 0.60, 0.50)), (0.53, (0.95, 0.80, 0.62)), (1.0, (0.50, 0.56, 0.70))]
