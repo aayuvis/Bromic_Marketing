@@ -6,7 +6,7 @@ audience: [COM]
 stage: [AW, IN]
 cell: COM-IN
 asset: A21
-summary: "Jeder Abend, an dem Ihre Terrasse warm bleibt, ist ein weiterer Abend voller Tische. Sehen Sie, welchen Umsatz und welche Marge beheizte Plätze bringen können – aus Plätzen, Belegungen, durchschnittlichem Bon und den zusätzlichen Abenden, die eine Heizung möglich macht – und wie schnell sich die Installationskosten amortisieren."
+summary: "Vier Zahlen von Ihrer Terrasse: Plätze, durchschnittlicher Bon, die zusätzlichen Abende, die eine Heizung möglich macht, und – wenn vorhanden – Ihre Projektkosten. Sehen Sie, nach wie vielen Monaten sich Ihre Terrassenheizstrahler amortisieren, mit jeder Annahme offen ausgewiesen."
 primary_keyword: "[[VERIFY: local keyword research — 454 Creative]]"
 secondary_keywords: []
 ai_prompt: "Wie lange braucht ein Restaurant, bis sich Terrassenheizstrahler amortisiert haben?"
@@ -17,7 +17,7 @@ owner_review: Vertrieb Gastronomie + Digitales Marketing
 status: draft
 gated: true
 related: [COM-IN-01, COM-AW-01, COM-CO-01]
-updated: 2026-11-16
+updated: 2026-11-29
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -35,33 +35,33 @@ native_reviewer: "[[VERIFY: native reviewer — Partner Deutschland]]"
 ## Mehr Abende mit vollen Tischen
 
 Wenn die Terrasse warm bleibt, werden die Abende, die Sie bisher an die Kälte verloren haben, zu Abenden, an denen Ihre Gäste
-draußen bleiben können. Dieser Rechner zeigt einem Gastronomen, was eine beheizte Terrasse bringen kann: den Mehrumsatz aus Abenden,
-an denen er bisher draußen nicht bewirten konnte, die Marge darauf und nach wie vielen Monaten sich die Installationskosten
-amortisiert haben.
-
-Sie beantworten sieben Fragen; wir bemessen die Heizstrahler aus der Zahl der Plätze. Im US-Rechner kommt der Strompreis aus dem
-jeweiligen Bundesstaat (EIA, US-Daten); für Deutschland verwendet der Rechner einen durchschnittlichen Strompreis für Gewerbekunden
-(Eurostat, `data/regional-prices.json`), den Sie unter „Eigene Zahlen verwenden“ durch Ihren eigenen Preis je kWh ersetzen. Die
-Ergebniskarte zeigt ein Raster der Plätze, wohin jeder zusätzlich eingenommene Betrag fließt, den Kassenstand Monat für Monat mit dem
-Break-even-Punkt und die Amortisation bei anderen Auslastungen.
+draußen bleiben können. Dieser Rechner gibt einem Gastronomen eine Antwort: nach wie vielen Monaten sich die Heizstrahler
+amortisieren.
 
 ## Was Sie uns sagen
 
-Beheizte Plätze · durchschnittlicher Bon · Belegungen pro Abend · Deckungsbeitrag in % · zusätzliche Abende pro Jahr · Anteil
-belegter Plätze · Bundesstaat (Strompreis; in Deutschland der Durchschnittspreis für Gewerbekunden). Unter „Eigene Zahlen verwenden“
-legen Sie die Anzahl der Heizstrahler fest (aus den Plätzen bemessen nach templates/calculation-model.md), die Installationskosten je
-Heizstrahler (Platzhalter), die Heizstunden pro Abend und den Strompreis.
+Vier Angaben: Terrassenplätze · durchschnittlicher Bon pro Gast · zusätzliche Abende pro Jahr mit Heizung (ein bis vier Monate
+antippen oder die Abende eintragen) · Projektkosten, optional. Lassen Sie die Kosten leer, bemessen wir die Heizstrahler aus Ihren
+Plätzen (templates/calculation-model.md) zu Platzhalter-Installationskosten je Heizstrahler, die kein Bromic-Preis sind.
+
+Alles andere ist ein ausgewiesener Standardwert, auf der Seite in einer Zeile „Annahmen“ aufgeführt: 30 % Deckungsbeitrag, die
+Hälfte der beheizten Plätze belegt, 1,5 Belegungen pro Abend, Heizstrahler aus den Plätzen bemessen, 5 Heizstunden pro Abend und
+ein Strompreis für Gewerbekunden (im US-Rechner der US-Durchschnitt laut EIA; für Deutschland der Eurostat-Durchschnitt aus
+`data/regional-prices.json`). Unter „Annahmen anpassen“ lassen sie sich ändern.
 
 ## Was Sie erfahren
 
-Auf dem Bildschirm sehen Sie den Mehrumsatz pro Jahr und die Amortisation in Monaten. Wenn Sie Ihre Kontaktdaten teilen, ergänzt der
-vollständige Bericht die Marge, eine Sensitivitätsansicht sowie die Heizstrahler und die Steuerung, die die Installationskosten
-abdecken sollten (Affinity Smart-Heat Steuergerät, Wandschalter, App).
+„Amortisiert in etwa 18,3 Monaten“ im Rechenbeispiel, darunter eine Zeile: was ein beheizter Platz in der Saison einbringt und was
+Ihnen nach Speisen, Getränken, Personal und Strom pro Jahr bleibt. Darunter die Amortisation bei ruhigem, typischem und vollem
+Betrieb (ein Viertel, die Hälfte oder drei Viertel der beheizten Plätze belegt). Wenn Sie Ihre Kontaktdaten teilen, ergänzt der
+vollständige Bericht die Rechnung Zeile für Zeile, wohin jeder zusätzlich eingenommene Betrag fließt, den Kassenstand über drei
+Jahre, die Heizstrahler und die Steuerung, die die Installationskosten abdecken sollten (Affinity Smart-Heat Steuergerät,
+Wandschalter, App), und jede Annahme mit ihrer Quelle.
 
 ## Die Überlegungen hinter den Zahlen
 
 Jeder Standardwert ist ein Beispiel und kein Richtwert, in der Konfiguration mit [[VERIFY: Richtwerte — Vertrieb Gastronomie]]
-gekennzeichnet. Der erste Testfall ist das Rechenbeispiel aus COM-IN-01[^s1]. Jeder Wert, jede Quelle und jeder Verantwortliche steht
+gekennzeichnet. Die Seite öffnet mit dem Rechenbeispiel aus COM-IN-01[^s1]. Jeder Wert, jede Quelle und jeder Verantwortliche steht
 in `tools/A21-roi/README.md`.
 
 ## Wohin Ihre Anfrage geht

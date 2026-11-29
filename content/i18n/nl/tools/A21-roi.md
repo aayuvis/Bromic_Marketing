@@ -10,7 +10,7 @@ audience: [COM]
 stage: [AW, IN]
 cell: COM-IN
 asset: A21
-summary: "Elke avond dat uw terras warm blijft, is weer een avond met volle tafels. Zie welke omzet en marge verwarmde zitplaatsen kunnen toevoegen – op basis van zitplaatsen, tafelrondes, gemiddelde besteding en de extra avonden die verwarming mogelijk maakt – en hoe snel de installatiekosten zijn terugverdiend."
+summary: "Vier getallen van uw terras: zitplaatsen, gemiddelde besteding, de extra avonden die verwarming mogelijk maakt en, als u die hebt, uw projectkosten. Zie in hoeveel maanden uw terrasverwarmers zijn terugverdiend, met elke aanname zichtbaar."
 primary_keyword: "[[VERIFY: local keyword research — 454 Creative]]"
 secondary_keywords: []
 ai_prompt: "Hoe lang duurt het voordat een horecazaak terrasverwarmers heeft terugverdiend?"
@@ -21,7 +21,7 @@ owner_review: verkoop horeca + digitale marketing
 status: draft
 gated: true
 related: [COM-IN-01, COM-AW-01, COM-CO-01]
-updated: 2026-11-16
+updated: 2026-11-29
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -35,32 +35,31 @@ sources:
 ## Meer avonden met volle tafels
 
 Als het terras warm blijft, worden de avonden die u vroeger aan de kou verloor avonden waarop uw gasten buiten kunnen blijven. Deze
-calculator laat een horecaondernemer zien wat het verwarmen van het terras kan opleveren: de extra omzet van avonden waarop hij
-eerder niemand buiten kon plaatsen, de marge daarop, en in hoeveel maanden de installatiekosten zijn terugverdiend.
-
-U beantwoordt zeven vragen; wij bepalen de verwarmers op basis van het aantal zitplaatsen, en de elektriciteitsprijs komt uit de
-regionale prijzen van de tool (voor Nederland een Eurostat-gemiddelde voor zakelijke afnemers; in de VS de staat, volgens de EIA).
-[[VERIFY: Nederlandse elektriciteitsprijs in data/regional-prices.json — financiën]] De resultaatkaart toont een raster van
-zitplaatsen, waar elke extra euro naartoe gaat, de kaspositie per maand met het break-evenpunt, en de terugverdientijd bij andere
-bezettingsgraden.
+calculator geeft een horecaondernemer één antwoord: in hoeveel maanden de verwarmers zijn terugverdiend.
 
 ## Wat u ons vertelt
 
-Verwarmde zitplaatsen · gemiddelde besteding · tafelrondes per avond · dekkingsbijdrage in % · extra avonden per jaar · aandeel
-bezette zitplaatsen · regio (elektriciteitsprijs). Onder "Gebruik uw eigen cijfers" stelt u de verwarmers in (bepaald op basis van
-de zitplaatsen volgens templates/calculation-model.md), de installatiekosten per verwarmer (voorlopige waarde), de verwarmde uren
-per avond en de elektriciteitsprijs.
+Vier dingen: terraszitplaatsen · gemiddelde besteding per gast · extra avonden per jaar met verwarming (tik één tot vier maanden
+aan, of typ het aantal avonden) · projectkosten, optioneel. Laat u de kosten leeg, dan bepalen wij de verwarmers op basis van uw
+zitplaatsen (templates/calculation-model.md) tegen voorlopige installatiekosten per verwarmer, die geen Bromic-prijs zijn.
+
+Al het andere is een vermelde standaardwaarde, op de pagina in één regel "Aannames": 30% dekkingsbijdrage, de helft van de
+verwarmde plaatsen bezet, 1,5 tafelrondes per avond, verwarmers bepaald op basis van de zitplaatsen, 5 verwarmde uren per avond en
+een elektriciteitsprijs voor zakelijke afnemers (in de VS het gemiddelde volgens de EIA; voor Nederland een Eurostat-gemiddelde).
+[[VERIFY: Nederlandse elektriciteitsprijs in data/regional-prices.json — financiën]] Onder "Aannames aanpassen" kunt u ze wijzigen.
 
 ## Wat u ontdekt
 
-Op het scherm ziet u de extra omzet per jaar en de terugverdientijd in maanden. Als u uw gegevens deelt, voegt het volledige rapport
-de marge toe, een gevoeligheidsanalyse en de verwarmers en bediening die de installatiekosten moeten dekken (Affinity
-Smart-Heat-regelaar, wandschakelaar, app).
+"Terugverdiend in ongeveer 18,3 maanden" in het rekenvoorbeeld, met één regel eronder: wat een verwarmde plaats per seizoen
+opbrengt en wat u per jaar overhoudt na eten, drinken, personeel en stroom. Daaronder de terugverdientijd bij een rustig, gewoon of
+druk terras (een kwart, de helft of driekwart van de verwarmde plaatsen bezet). Als u uw gegevens deelt, voegt het volledige rapport
+de berekening regel voor regel toe, waar elke extra euro naartoe gaat, de kaspositie over drie jaar, de verwarmers en de bediening
+die de installatiekosten moeten dekken (Affinity Smart-Heat-regelaar, wandschakelaar, app) en elke aanname met haar bron.
 
 ## Het denkwerk achter de getallen
 
 Elke standaardwaarde is een illustratie en geen benchmark, gemarkeerd als [[VERIFY: benchmarks — verkoop horeca]] in de
-configuratie. Het eerste testgeval is het rekenvoorbeeld in COM-IN-01[^s1]. Elke waarde, bron en eigenaar staat in
+configuratie. De pagina opent met het rekenvoorbeeld in COM-IN-01[^s1]. Elke waarde, bron en eigenaar staat in
 `tools/A21-roi/README.md`.
 
 ## Waar uw aanvraag naartoe gaat

@@ -7,7 +7,7 @@ audience: [COM]
 stage: [AW, IN]
 cell: COM-IN
 asset: A21
-summary: "Every night your patio stays warm is another night of full tables. See the revenue and margin heated seats can add, from seats, turns, average check and the extra nights heating opens, and how soon the installed cost pays back."
+summary: "Four numbers from your patio: seats, average spend, the extra nights heat adds and, if you have it, your project cost. See how many months your patio heaters take to pay back, with every assumption shown."
 primary_keyword: patio heater roi
 secondary_keywords: [restaurant patio heater payback, outdoor dining revenue calculator]
 ai_prompt: "How long does it take a restaurant to pay back patio heaters?"
@@ -18,7 +18,7 @@ owner_review: Hospitality sales + Digital marketing
 status: draft
 gated: true
 related: [COM-IN-01, COM-AW-01, COM-CO-01]
-updated: 2026-11-16
+updated: 2026-11-29
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -31,29 +31,32 @@ sources:
 
 ## More Nights Of Full Tables
 
-When the patio stays warm, the evenings you once lost to the cold become nights your guests can stay outside. This calculator shows
-an operator what heating the patio could add: the extra revenue from nights they could not seat outside before, the margin on it,
-and how many months the installed cost takes to pay back.
-
-You answer seven questions; we size the heaters from the seats and take the electricity price from your state (EIA). The result
-card shows a seat grid, where each added dollar goes, the cash position month by month with the break-even point, and payback at
-other shares of seats filled.
+When the patio stays warm, the evenings you once lost to the cold become nights your guests can stay outside. This calculator gives
+an operator one answer: how many months the heaters take to pay back.
 
 ## What You Tell Us
 
-Heated seats · average check · turns a night · contribution margin % · extra evenings a year · share of seats filled ·
-state (electricity price). Under "Use your own numbers" you can set heaters (sized from the seats by templates/calculation-model.md),
-installed cost a heater (placeholder), heated hours an evening and the electricity price.
+Four things: patio seats · average spend a guest · extra nights a year with heat (tap one to four months, or type the nights) ·
+project cost, optional. Leave the cost blank and we size the heaters from your seats (templates/calculation-model.md) at a
+placeholder installed cost a heater, which is not a Bromic price.
+
+Everything else is a stated default, listed on the page in one Assumptions line: 30% contribution margin, half the heated seats
+filled, 1.5 turns a night, heaters sized from the seats, 5 heated hours a night and the US commercial electricity price (EIA), the
+worked example's inputs[^s1].
+"Adjust assumptions" opens them for anyone who wants to change them.
 
 ## What You Discover
 
-On screen you see the added revenue a year and payback in months. When you share your details, the full report adds the margin, a
-sensitivity view and the heaters and controls the installed cost should cover (Affinity Smart-Heat controller, wall switch, app).
+"Pays back in about 18.3 months" on the worked example, with one line under it: what a heated seat brings in over the season and
+what you keep a year after food, drink, labour and electricity. Below it, payback when the patio is quiet, typical or busy (a
+quarter, half or three quarters of the heated seats filled). When you share your details, the full report adds the working line by
+line, where each added dollar goes, cash over three years, the heaters and the controls the installed cost should cover (Affinity
+Smart-Heat controller, wall switch, app) and every assumption with its source.
 
 ## The Thinking Behind The Numbers
 
 Every default is an illustration rather than a benchmark, flagged [[VERIFY: benchmarks — Hospitality sales]] in the config. The
-first test case is the worked example in COM-IN-01[^s1]. Every value, source and owner sits in `tools/A21-roi/README.md`.
+page opens on the worked example in COM-IN-01[^s1]. Every value, source and owner sits in `tools/A21-roi/README.md`.
 
 ## Where Your Enquiry Goes
 
