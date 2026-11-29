@@ -71,6 +71,9 @@ for o in meshes:                                        # brackets near a fan mo
 HOME = {o.name: o.matrix_world.copy() for o in meshes}
 FANOBJ = {o.name for F in FANS for o in F['parts'] + F['imp']}
 print('fans', [(round(F['cen'].x, 3), len(F['imp']), len(F['parts'])) for F in FANS], flush=True)
+LOOK5 = os.environ.get('LOOK', '5') == '5'            # v5 (29 Nov 2026): physically based materials and a sky (look5.py); LOOK=4 = v4
+if LOOK5:
+    import look5; M = look5.apply(sc, M, meshes)
 
 co = scene.camera(); clip = bpy.data.node_groups['Clip'].nodes['ycut'].outputs[0]
 sc.objects['glow'].data.energy = 0
@@ -117,13 +120,14 @@ def setup_frame(b, e=0.0, spin=None, on=True, ycut=None, camb=None, blur=False):
     co.matrix_world = Matrix(((X[0], Y[0], Z[0], loc[0]), (X[1], Y[1], Z[1], loc[1]), (X[2], Y[2], Z[2], loc[2]), (0, 0, 0, 1)))
     co.data.lens = lens; co.data.dof.focus_distance = (Vector(target) - Vector(loc)).length
     bright = b in (shots.OPEN, shots.END); studio2 = b == shots.EXPL
-    co.data.dof.aperture_fstop = 4.0 if bright else (11.0 if studio2 else 5.6)
+    co.data.dof.aperture_fstop = (3.2 if LOOK5 else 4.0) if bright else (11.0 if studio2 else 5.6)
     clip.default_value = shots.ycut_b(b) if ycut is None else ycut
     bg = sc.world.node_tree.nodes['Background']
     if b == shots.OPEN: bg.inputs[0].default_value = (0.80, 0.84, 0.92, 1); bg.inputs[1].default_value = float(os.environ.get('W0', '0.55'))
     elif b == shots.END: bg.inputs[0].default_value = (0.42, 0.40, 0.55, 1); bg.inputs[1].default_value = float(os.environ.get('W7', '0.45'))
     elif studio2: bg.inputs[0].default_value = (1.0, 1.0, 1.0, 1); bg.inputs[1].default_value = 0.35
     else: scene.set_world(False)
+    if LOOK5: look5.sky('day' if b == shots.OPEN else ('dusk' if b == shots.END else 'none'))
     sc.render.film_transparent = studio2; sc.render.image_settings.color_mode = 'RGBA' if studio2 else 'RGB'                # studio white is laid in 2D behind the parts (clean #FFF, no grey cast)
     for l in studio: l.hide_render = bright; l.data.energy = l.data['e0'] * (0.8 if studio2 else 1.0)
     under.energy = (float(os.environ.get('U0', '160')) if b == shots.OPEN else float(os.environ.get('U7', '90'))) if bright else 0
@@ -135,8 +139,10 @@ def setup_frame(b, e=0.0, spin=None, on=True, ycut=None, camb=None, blur=False):
     EL.inputs['Emission Color'].default_value = (1.0, 0.20, 0.035, 1)
     EL.inputs['Base Color'].default_value = EL_BASE if on else (0.16, 0.15, 0.15, 1)
     for s_ in STEEL:
+        if LOOK5: s_.inputs['Base Color'].default_value = ((0.34, 0.35, 0.36, 1) if studio2 else (0.62, 0.63, 0.64, 1)); continue
         s_.inputs['Base Color'].default_value = ((0.20, 0.21, 0.22, 1) if studio2 else (0.55, 0.56, 0.57, 1))
         s_.inputs['Roughness'].default_value = 0.48 if studio2 else 0.32
+    if LOOK5: look5.element(on, studio2, float(os.environ.get('GLOW', '1')) if on else 0.0)
     CUT.inputs['Emission Strength'].default_value = 6.0 if b == shots.PROT else 0.0
     HX = shots.heater_xf(e)
     for o in meshes:
