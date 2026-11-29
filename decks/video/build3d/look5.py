@@ -138,7 +138,7 @@ def apply(sc, M, meshes):
         'term': powder('term5', (0.20, 0.20, 0.21), 0.5, 0.05),
         'board': timber('board5', (0.20, 0.075, 0.032), (0.36, 0.16, 0.07), groove=0.004, figure=0.6),                       # clear-finished hardwood soffit boards
         'timber': timber('timber5', (0.56, 0.40, 0.24), (0.80, 0.64, 0.44), rough=0.75, coat=0.0, axis='Z', plain=True),
-        'deck': timber('deck5', (0.50, 0.38, 0.25), (0.70, 0.56, 0.38), board=1.22, rough=0.8, coat=0.0, figure=1.6),
+        'deck': timber('deck5', (0.30, 0.20, 0.11), (0.48, 0.34, 0.20), board=1.22, rough=0.8, coat=0.0, figure=1.6),
         'beam': timber('beam5', (0.22, 0.12, 0.06), (0.42, 0.25, 0.13), board=0.3, axis='Z', plain=True),
     }
     new['chassis'] = new['steel']
@@ -155,7 +155,7 @@ def apply(sc, M, meshes):
         n = o.data.materials[0].name
         for k in ('board', 'timber', 'deck', 'beam'):
             if n == k or n == M[k].name: o.data.materials.clear(); o.data.materials.append(new[k])
-    room = {'wall': plaster('wall5', (0.78, 0.75, 0.70)), 'floor': plaster('floor5', (0.52, 0.50, 0.47), 0.6, 6.0, 0.12),
+    room = {'wall': plaster('wall5', (0.78, 0.75, 0.70)), 'floor': plaster('floor5', (0.60, 0.54, 0.46), 0.6, 6.0, 0.15),
             'table': timber('table5', (0.30, 0.18, 0.10), (0.48, 0.31, 0.18), board=0.15, plain=True)}
     for o in sc.objects:
         if o.type == 'MESH' and o.data.materials and o.data.materials[0].name in room:
@@ -210,13 +210,13 @@ def element(on, studio=False, k=1.0):
 def batts(name='batt5'):
     """Glass-wool insulation: soft, fibrous, pale yellow (noise in colour, roughness 1, sheen, a deep fuzzy bump)."""
     m, nt, b = _new(name); s_ = _pos(nt)
-    n1 = nt.nodes.new('ShaderNodeTexNoise'); n1.inputs['Scale'].default_value = 90.0; n1.inputs['Detail'].default_value = 12.0; n1.inputs['Roughness'].default_value = 0.7
+    n1 = nt.nodes.new('ShaderNodeTexNoise'); n1.inputs['Scale'].default_value = 140.0; n1.inputs['Detail'].default_value = 12.0; n1.inputs['Roughness'].default_value = 0.7
     n2 = nt.nodes.new('ShaderNodeTexNoise'); n2.inputs['Scale'].default_value = 700.0; n2.inputs['Detail'].default_value = 4.0
-    c = _ramp(nt, n1.outputs['Fac'], [(0.3, (0.62, 0.48, 0.24)), (0.7, (0.90, 0.76, 0.48))])
+    c = _ramp(nt, n1.outputs['Fac'], [(0.25, (0.55, 0.36, 0.10)), (0.75, (0.88, 0.66, 0.26))])
     nt.links.new(c, b.inputs['Base Color']); b.inputs['Roughness'].default_value = 1.0
     b.inputs['Sheen Weight'].default_value = 0.6; b.inputs['Sheen Roughness'].default_value = 0.5
     h = _math(nt, 'ADD', n1.outputs['Fac'], _math(nt, 'MULTIPLY', n2.outputs['Fac'], 0.6))
-    nt.links.new(_bump(nt, h, 0.6, 0.004), b.inputs['Normal'])
+    nt.links.new(_bump(nt, h, 1.0, 0.012), b.inputs['Normal'])
     _clip(nt, b.outputs[0]); return m
 
 ROOM = {}
