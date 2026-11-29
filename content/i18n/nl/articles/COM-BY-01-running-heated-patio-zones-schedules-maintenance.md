@@ -107,7 +107,7 @@ Houd hem op één pagina, bij de ontvangst en in de app.
 6. Geur, flikkering, een uitgeschakelde groep of schade melden aan de leidinggevende, en dat toestel uitschakelen.
 
 **Sluiten**
-7. Bevestigen dat alle zones uit staan in de app of op de wandschakelaar.
+7. Bevestigen dat alle zones uit staan in de app of op de regelaar.
 8. Mobiele gasverwarmers: de flesafsluiter dichtdraaien en opslaan volgens het plan van uw vestiging.
 9. Storingen noteren voor het onderhoudsbedrijf.
 

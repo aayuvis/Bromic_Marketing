@@ -492,7 +492,6 @@ Affinity Smart-Heat-bediening verwarmt elke sectie alleen als die open is en all
 |---|---|
 | Verwarmers | Gegroepeerd per sectie |
 | Affinity-regelaar | Eén kanaal per zone: 1, 2 of 5 kanalen, volgens de Amerikaanse gegevens 6 kW per kanaal bij 208–277 V[^s13][^s14] |
-| Wandschakelaar | Handbediening voor het personeel op de post, 20 A, 120–277 V[^s16] |
 | App of GBS | Schema's, timers en bediening voor de hele locatie |
 
 - **Aan voor de service, uit bij sluiting:** schema's en timers in de Bromic Smart-Heat-app, gekoppeld aan de openingstijden.

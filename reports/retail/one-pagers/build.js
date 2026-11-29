@@ -300,7 +300,7 @@ const sizing = () => {
   const dwg = `<svg viewBox="0 0 678 232" class="dwg" role="img" aria-label="Plan of a 40 by 20 ft terrace with ten tables of four: seven Platinum Electric heaters on seven dimmer channels, or ten freestanding gas towers, one for every four seats">
     <text x="0" y="10" class="boxt">A · ELECTRIC, OVERHEAD</text><text x="0" y="21" class="boxs">PLATINUM ELECTRIC 4500 W · 143 FT² EACH</text>
     ${plan(0, 30, 'elec')}
-    <text x="0" y="214" class="flamet">7 HEATERS · 7 DIMMER CHANNELS</text><text x="0" y="226" class="boxs">E.G. A 5-CHANNEL + A 2-CHANNEL DIMMER · WALL SWITCH</text>
+    <text x="0" y="214" class="flamet">7 HEATERS · 7 DIMMER CHANNELS</text><text x="0" y="226" class="boxs">E.G. A 5-CHANNEL + A 2-CHANNEL DIMMER · BROMIC APP</text>
     <text x="352" y="10" class="boxt">B · GAS, FREESTANDING</text><text x="352" y="21" class="boxs">TUNGSTEN FREESTANDING GAS · 215 FT² EACH</text>
     ${plan(352, 30, 'gas')}
     <text x="352" y="214" class="flamet">10 TOWERS · NOT 5</text><text x="352" y="226" class="boxs">800 ÷ (215 × 0.85) = 4.4, BUT 4 SEATS A TOWER AT MOST</text>
@@ -445,7 +445,7 @@ const merchandising = () => {
   const bay = `<svg viewBox="0 0 678 222" class="dwg" role="img" aria-label="A suggested display bay: a live heater at its listed height on an Affinity Dimmer and one shelf label, the app on a tablet, Tungsten Classic, Select and Coastal side by side, and an Eclipse pendant over a set table">
     <rect x="0" y="${F}" width="678" height="7" style="fill:url(#hatch)" class="cut"/>
     <line x1="0" y1="${y(140)}" x2="440" y2="${y(140)}" class="obj"/>
-    <!-- 1 live heater, controller, switch, label -->
+    <!-- 1 live heater, controller, label -->
     <line x1="20" y1="${y(72)}" x2="210" y2="${y(72)}" class="lvl"/>
     ${heater(40, y(84), 110, 12)}
     <path d="M60 ${y(80)} l-10 60 M95 ${y(80)} v62 M130 ${y(80)} l10 60" class="rayp"/>
@@ -529,7 +529,7 @@ const ordering = () => {
     <text x="108" y="35" class="flamet" text-anchor="middle">+</text>
     <rect x="122" y="10" width="92" height="40" class="box"/><rect x="156" y="16" width="22" height="20" rx="2" class="box"/>${[0, 1, 2].map((k) => `<line x1="${161 + k * 6}" y1="19" x2="${161 + k * 6}" y2="33" class="thin"/>`).join('')}<text x="168" y="44" class="tiny" text-anchor="middle">AFFINITY CONTROLS</text>
     <text x="228" y="35" class="flamet" text-anchor="middle">+</text>
-    <rect x="242" y="10" width="86" height="40" class="box"/><rect x="278" y="16" width="12" height="20" rx="1.5" class="box"/><rect x="281.5" y="21" width="5" height="9" class="box"/><text x="285" y="44" class="tiny" text-anchor="middle">WALL SWITCH</text>
+    <rect x="242" y="10" width="86" height="40" class="box"/><rect x="278" y="16" width="12" height="20" rx="1.5" class="box"/><rect x="281.5" y="21" width="5" height="9" class="box"/><text x="285" y="44" class="tiny" text-anchor="middle">BROMIC APP</text>
     <text x="2" y="62" class="boxs">ONE ORDER LINE, EVERY TIME</text>
   </svg>`;
   return `<section class="page light">

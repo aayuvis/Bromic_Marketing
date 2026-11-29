@@ -158,7 +158,6 @@ Jeder Bromic-Heizstrahler wird mit seiner Steuerung installiert, damit die Wärm
 | [Affinity On/Off](https://www.bromic.com/product/affinity-smart-heat-on-off-controllers/) | Platinum, Tungsten, Cobalt | 1, 2 oder 5 Kanäle; bis 6 kW je Kanal bei 208–277 V[^s6] |
 | [Affinity Dimmer](https://www.bromic.com/product/affinity-smart-heat-dimmer-controllers/) | Platinum, Tungsten | Gleiche Kanäle und Last; dimmt in 1-%-Schritten[^s6] |
 | [Affinity Eclipse-Steuergerät](https://www.bromic.com/product/affinity-smart-heat-eclipse-controllers/) | Eclipse Electric | Ein Heizstrahler je Kanal[^s6] |
-| [Manueller Wandschalter](https://www.bromic.com/product/manual-wall-switch/) | Alle oben genannten | 20 A, 120–277 V; Set für innen oder außen[^s6] |
 | [Erweiterungsplatine](https://www.bromic.com/product/affinity-smart-heat-expansion-board/) | Gebäudeleittechnik oder Hausautomation | Ethernet und 0–10 V; im Gebäudeleittechnik-Modus ist die App deaktiviert[^s6] |
 
 Planen Sie Stromkreis und Steuergerät zusammen:
@@ -168,7 +167,7 @@ Planen Sie Stromkreis und Steuergerät zusammen:
 - Setzen Sie das Steuergerät dorthin, wo es das WLAN im 2,4-GHz-Band erreicht, und für die Einrichtung per Bluetooth höchstens ca. 9 m entfernt[^s6].
 - Die Bromic Smart-Heat App ergänzt Zonen, Zeitpläne und Timer. WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind[^s7].
 
-<div class="diagram">Diagramm: Einliniendarstellung von der Sicherung im Verteiler über den manuellen Wandschalter und den Kanal des Affinity-Steuergeräts zum Heizstrahler, dazu im Schnitt die Montagehöhen von 1,83 m an der Wand und 2,44 m an der Decke</div>
+<div class="diagram">Diagramm: Einliniendarstellung von der Sicherung im Verteiler über den Kanal des Affinity-Steuergeräts zum Heizstrahler, dazu im Schnitt die Montagehöhen von 1,83 m an der Wand und 2,44 m an der Decke</div>
 
 ## Die Vorschriften für eine sichere Installation
 

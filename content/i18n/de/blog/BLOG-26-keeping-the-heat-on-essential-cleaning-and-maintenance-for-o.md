@@ -71,7 +71,7 @@ Die Pflege eines Heizstrahlers für draußen ist einfach, wenn das Gerät ausges
 
 Unsere eigenen Hinweise, in dieser Reihenfolge:[^s1]
 
-1. **Ausschalten und abkühlen lassen.** Trennen Sie einen Elektro-Heizstrahler am Wandschalter oder Leitungsschutzschalter vom Netz und schließen Sie bei einem Gasheizstrahler die Gaszufuhr.
+1. **Ausschalten und abkühlen lassen.** Schalten Sie einen Elektro-Heizstrahler am Steuergerät aus und trennen Sie ihn am Leitungsschutzschalter vom Netz und schließen Sie bei einem Gasheizstrahler die Gaszufuhr.
 2. **Den Bereich freiräumen.** Entfernen Sie alles Brennbare sowie Schmutz, Nester und Laub um den Heizstrahler herum und darüber.
 3. **Lüften.** Gasheizstrahler brauchen freie Luft, damit sich die Abgase verteilen.
 4. **Gasanschlüsse auf Dichtheit prüfen,** indem Sie Seifenlauge darauf auftragen. Blasen bedeuten ein Leck – sperren Sie dann das Gas ab und rufen Sie umgehend einen Fachbetrieb.
@@ -101,7 +101,7 @@ Dies sind allgemeine Hinweise; die Installations- und Bedienungsanleitung Ihres 
 
 ## Damit Ihre Steuerung im Takt bleibt
 
-Ihre Steuerung bestimmt, wie und wann die Heizstrahler laufen, deshalb verdient sie eine eigene Prüfung. Testen Sie zu Beginn jeder Saison jede Zone an ihrem Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät, am Eclipse Steuergerät und am manuellen Wandschalter, und stellen Sie dann die Zeitpläne und Timer in der App für die kommenden Monate neu ein.[^s2] WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Steuerungen voraus, die separat erhältlich sind. Ein vom Sommer übrig gebliebener Zeitplan kann Heizstrahler über einer leeren Terrasse laufen lassen. Mehr zu Zonen und Zeitplänen lesen Betriebe unter [eine beheizte Terrasse betreiben](item:COM-BY-01) und Hausbesitzer unter [Smart-Heat Steuerung einrichten](item:RES-BY-01).
+Ihre Steuerung bestimmt, wie und wann die Heizstrahler laufen, deshalb verdient sie eine eigene Prüfung. Testen Sie zu Beginn jeder Saison jede Zone an ihrem Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät und am Eclipse Steuergerät, und stellen Sie dann die Zeitpläne und Timer in der App für die kommenden Monate neu ein.[^s2] WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Steuerungen voraus, die separat erhältlich sind. Ein vom Sommer übrig gebliebener Zeitplan kann Heizstrahler über einer leeren Terrasse laufen lassen. Mehr zu Zonen und Zeitplänen lesen Betriebe unter [eine beheizte Terrasse betreiben](item:COM-BY-01) und Hausbesitzer unter [Smart-Heat Steuerung einrichten](item:RES-BY-01).
 
 ## Ihre Heizstrahler zwischen den Saisons lagern
 

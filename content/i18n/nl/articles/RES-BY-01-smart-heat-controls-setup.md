@@ -67,7 +67,7 @@ Je systeem bouwt zich op in lagen, vanaf de wand.
 | Bromic Smart-Heat app | Telefoonapp, met compatibele Affinity-regelaars[^s1] | Warmte bijstellen, een timer per verwarmer instellen, scènes op een weekschema laten lopen, zones beheren, overal vandaan uitschakelen; rollen Admin en User voor het huishouden[^s1][^s3] |
 | Spraak en smart home | Amazon Alexa, Google Assistant, Control4, Crestron, Lutron[^s1] | Handsfree bediening en bediening voor het hele huis; de compatibiliteit verschilt en kan extra integratiehardware of configuratie vragen[^s1] |
 
-Een handmatige wandschakelaar is op zichzelf een complete, werkende bediening, al maakt hij geen verbinding met de app of met spraakassistenten. [[VERIFY: welke Affinity-regelaars wifi hebben, en welke verwarmers elke regelaar ondersteunt — productteam]]
+[[VERIFY: welke Affinity-regelaars wifi hebben, en welke verwarmers elke regelaar ondersteunt — productteam]]
 
 ## Zones die passen bij hoe je buiten leeft
 
@@ -122,12 +122,12 @@ Affinity-regelaars staan vermeld als compatibel met Control4, Crestron en Lutron
 
 In de eerste week wordt je bediening een vanzelfsprekend deel van je dag. Loop deze lijst één keer door, terwijl je installateur nog bereikbaar is.
 
-- **Test op de eerste dag** elke verwarmer via zijn regelaar en de Bromic Smart-Heat app, en noteer welke schakelaar welke verwarmer bedient.
+- **Test op de eerste dag** elke verwarmer via zijn regelaar en de Bromic Smart-Heat app, en noteer welk kanaal welke verwarmer bedient.
 - **Geef de zones in de app** de namen van de plekken waar je samenkomt – tafel, lounge, keuken – in plaats van groepsnummers.
 - **Stel één schema voor doordeweeks en één voor het weekend in,** en verfijn ze na een paar avonden buiten.
 - **Voeg een timer toe** voor late avonden, zodat de warmte stopt als je naar binnen gaat.
 - **Koppel je spraakassistent** en probeer een paar opdrachten op het terras zelf, waar je ze het meest zult gebruiken.
-- **Laat iedereen in huis zien** hoe je de warmte met de hand aan- en uitzet, zonder app.
+- **Laat iedereen in huis zien** hoe je de warmte in de app aan- en uitzet.
 - **Bewaar de installatiehandleiding** en de modelnummers van de regelaars bij je huisdocumenten.
 
 ## Wat je meeneemt
@@ -152,7 +152,7 @@ Ja. De Bromic Smart-Heat app stelt timers en schema's in, met compatibele Affini
 ### Kan ik de verwarmers bedienen als ik niet thuis ben?
 Ja. Zodra de regelaar via wifi of Ethernet verbonden is, stelt de app de warmte bij, beheert hij zones en schakelt hij verwarmers overal vandaan uit.[^s1][^s3]
 
-### Werkt een wandschakelaar nog als de wifi uitvalt?
+### Werken de verwarmers nog als de wifi uitvalt?
 [[VERIFY: gedrag van de handmatige bediening van Affinity-regelaars zonder netwerk — productteam]]
 
 ### Kan ik app-bediening toevoegen aan verwarmers die ik al heb?

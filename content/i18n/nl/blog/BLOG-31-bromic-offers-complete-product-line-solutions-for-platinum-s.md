@@ -124,7 +124,6 @@ Bediening wordt niet met de verwarmer meegeleverd, en elke installatie heeft er 
 |---|---|---|
 | Affinity Smart-Heat On/Off | Schakelt verwarmers per zone aan en uit | App, tijdschema's en timers via de Bromic Smart-Heat app |
 | Affinity Smart-Heat Dimmer | Stelt het vermogen per zone in stappen in | De gebruikelijke keuze als de ruimte op zachte avonden mildere warmte nodig heeft |
-| Handbediende wandschakelaar | Eenvoudig aan/uit aan de muur | Geen app of tijdschema's |
 | Affinity-uitbreidingsprint | Koppelt aan een gebouwbeheer- of domoticasysteem | Wordt gebruikt met een Affinity-regelaar |
 
 Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht.[^s5] Het oorspronkelijke artikel noemde oudere regelaars (een draadloze dimmer, een masterafstandsbediening en een domotica-plug-in), die nu door het Affinity-assortiment zijn vervangen. Onze [handleiding voor het instellen van de bediening](item:RES-BY-01) behandelt zones en tijdschema's, en op [bromic.nl](https://www.bromic.nl/) vind je het overzicht van de bediening.
@@ -134,7 +133,7 @@ Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, die ap
 - Model en vermogen per zone, met het verwarmd oppervlak getoetst aan de plattegrond.
 - Montagewijze en, bij inbouw, welke set en de diepte van de holte.
 - Een eigen groep per verwarmer, gedimensioneerd op de stroom van die verwarmer, plus de voeding van de ventilator bij een Low-Clearance-set. Zie [de juiste groep voor een verwarmer van 4500 W](item:BLD-IN-KB1).
-- De regelaar en de plek van de wandschakelaar of het bedienpaneel.
+- De regelaar en de plek ervan.
 
 In de VS worden elektrische verwarmers geïnstalleerd volgens ANSI/NFPA 70 (de NEC);[^s7] in Nederland volgens NEN 1010. Stem groepen, montagehoogtes en vrije afstanden af met je gemeente en een gekwalificeerde elektrotechnisch installateur. [[VERIFY: huidige Nederlandse normen voor de installatie van buitenverwarmers — Bromic Benelux distributor]]
 

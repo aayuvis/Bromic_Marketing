@@ -111,7 +111,7 @@ Bediening maakt van een verwarmer een zorgvuldig beheerde belasting, en daarom h
 - **Warmte volgens schema.** De Bromic Smart-Heat app stelt schema's en timers per zone in[^s3], zodat de warmte de openingstijden of de avonden van het huishouden volgt en nooit blijft aanstaan door een vergeten schakelaar.
 - **Naadloze integratie.** Affinity-bediening koppelt onder meer met Control4, Crestron en Lutron. De compatibiliteit verschilt per systeem en er kan extra integratiehardware nodig zijn[^s3].
 
-Voor wifi- en app-functies zijn compatibele Affinity Smart-Heat Controls nodig, die apart worden verkocht[^s3]. In elke zone hoort ook een handmatige wandschakelaar.
+Voor wifi- en app-functies zijn compatibele Affinity Smart-Heat Controls nodig, die apart worden verkocht[^s3].
 
 ## Elektrisch of gas in een koolstofarm gebouw
 

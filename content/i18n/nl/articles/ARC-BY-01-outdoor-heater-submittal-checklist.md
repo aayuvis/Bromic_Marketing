@@ -115,7 +115,6 @@ De richtlijn van Bromic noemt minimale montagehoogtes van 1,83 m boven de vloer 
 Elke Bromic-verwarmer komt met Affinity Smart-Heat®-bediening, en die bediening hoort in de indieningsstukken als onderdeel van de verwarmer zelf. Elke verwarmer op de tekeningen heeft nodig:
 
 - Een Affinity Smart-Heat®-regelaar (On/Off, Dimmer, of de Eclipse-regelaar voor Eclipse-verwarmers).
-- Een handmatige wandschakelaar.
 - De Bromic Smart-Heat-app voor zones, schema's en timers. Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht[^s2].
 
 Bij Control4, Crestron of Lutron verschilt de compatibiliteit per systeem en kan extra integratiehardware of configuratie nodig zijn[^s2]. Leg vast wie de interface levert, wie de programmering schrijft en wie de netwerkaansluiting bij de regelaar verzorgt. Toon de plek van de regelaar op de elektrotekening, beschut zoals de handleiding vraagt, samen met de koppeling tussen groepen en zones in het overzicht.

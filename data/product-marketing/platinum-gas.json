@@ -331,7 +331,7 @@
       },
       "controls": {
         "w": 2,
-        "claim": "One Affinity Smart-Heat® On/Off Controller runs several heaters by zone; a manual wall switch keeps it simple."
+        "claim": "One Affinity Smart-Heat® On/Off Controller runs several heaters by zone, and the Bromic Smart-Heat app keeps it simple."
       },
       "fuel": {
         "w": 3,
@@ -1122,7 +1122,7 @@
       "proof": [
         "Affinity On/Off: 1, 2 or 5 channels, up to 10 gas heaters a channel",
         "Expansion board for BMS",
-        "Manual wall switch option"
+        "Bromic Smart-Heat app: zones and schedules"
       ],
       "benefits": [
         "controls"

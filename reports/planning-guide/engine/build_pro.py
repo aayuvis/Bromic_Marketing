@@ -174,7 +174,7 @@ def build(ed='pro', inline=False, letter=False):
       <div class="gasn"><h3>Gas Supply</h3><p>Size piping for the total connected Btu/h, length and pressure to NFPA 54. Built-in gas also needs 110 V, 2 A at each heater; the freestanding gas heater runs on a 20 lb LPG cylinder or a 10 ft natural-gas quick-connect.</p></div></div></div>
   <p class="foot">Published amps from the product pages; Tungsten rows are W ÷ V and marked. Breaker sizes, Article 424 vs 422 and Tungsten amps await confirmation against the installation manuals. Feeders and services follow Article 220.</p>{folio()}</section>''')
     # 13 controls
-    cuts = ''.join(ph(i, c, 'ph cut') for i, c in [('w-affinity-dimmer-2ch-2', 'Dimmer: 1% steps'), ('w-affinity-5ch-onoff', 'On/Off: electric and gas'), ('w-expansion-board', 'Expansion board: BMS'), ('w-manual-1ch-indoor-switch-image', 'Wall switch: 20 A, 120–277 V')])
+    cuts = ''.join(ph(i, c, 'ph cut') for i, c in [('w-affinity-dimmer-2ch-2', 'Dimmer: 1% steps'), ('w-affinity-5ch-onoff', 'On/Off: electric and gas'), ('w-expansion-board', 'Expansion board: BMS')])
     pages.append(f'''<section class="pg g full">
   {head('Question 05 · Controls', 'Specify The Controls With Every Heater', 'Zoning is the efficiency strategy: one channel per zone that opens on its own, each at its own level. Every heater schedule carries a controls line.', '05')}
   <div class="pr2 ctl"><div>{svg('channels', '760 370', 'chart')}<div class="cuts">{cuts}</div></div>
@@ -194,7 +194,7 @@ def build(ed='pro', inline=False, letter=False):
   <div class="lays">{cards}</div>
   <p class="foot">Plans to scale. Warm zones show each heater’s effective coverage for the zone (approximate; it varies with mounting height, wind and installation); arrows show which way each heater faces; tags H1, H2… match the circuit and channel schedule. Counts from the Bromic sizing calculator for cool evenings (about 40–50°F). Amps calculated as W ÷ V for Tungsten.</p>{folio()}</section>''')
     # 17 rough-in
-    ri = ''.join(tick(t) for t in ['Heater tags on the RCP, with zone and channel', 'Blocking and recess framing, cavity depth checked', 'Circuit per heater or group at 125%; panel capacity', 'Junction boxes dimensioned, with access', 'Controller location, power and data runs; wall-switch boxes at the thresholds', 'Gas line, shut-offs and 110 V at each built-in gas heater'])
+    ri = ''.join(tick(t) for t in ['Heater tags on the RCP, with zone and channel', 'Blocking and recess framing, cavity depth checked', 'Circuit per heater or group at 125%; panel capacity', 'Junction boxes dimensioned, with access', 'Controller location, power and data runs', 'Gas line, shut-offs and 110 V at each built-in gas heater'])
     pages.append(f'''<section class="pg g full rough">
   {head('Question 06 · Rough-In', 'Power In Before The Ceiling Closes', 'Plan the rough-in while the ceiling is open and the wiring goes in once – hidden, and exactly where each heater hangs.', '06')}
   {svg('timeline', '740 690', 'chart wide', 2) if letter else svg('timeline', '1460 380', 'chart wide')}

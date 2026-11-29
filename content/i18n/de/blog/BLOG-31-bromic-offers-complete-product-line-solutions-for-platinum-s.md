@@ -126,7 +126,6 @@ Die Steuerung ist nicht im Lieferumfang des Heizstrahlers, und jede Installation
 |---|---|---|
 | Affinity Smart-Heat On/Off | Schaltet Heizstrahler zonenweise ein und aus | App, Zeitpläne und Timer über die Bromic Smart-Heat App |
 | Affinity Smart-Heat Dimmer | Stellt die Leistung zonenweise in Stufen ein | Die übliche Wahl, wo der Bereich an milden Abenden sanftere Wärme braucht |
-| Manueller Wandschalter | Einfaches Ein und Aus an der Wand | Keine App, keine Zeitpläne |
 | Affinity-Erweiterungsplatine | Anbindung an Gebäudeleittechnik oder Hausautomation | Zusammen mit einem Affinity-Steuergerät |
 
 WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Steuerungen voraus, die separat erhältlich sind.[^s5] Der ursprüngliche Beitrag nannte ältere Steuergeräte (einen Funk-Dimmer, eine Master-Fernbedienung und ein Hausautomations-Modul), die heute durch die Affinity-Reihe ersetzt sind. Unsere [Anleitung zur Einrichtung der Steuerung](item:RES-BY-01) behandelt Zonen und Zeitpläne, und die [Übersicht zur Steuerung](https://www.bromic.de/) enthält die Kompatibilitätstabelle.
@@ -136,7 +135,7 @@ WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat Steuerungen vorau
 - Modell und Leistung je Zone, die Heizfläche mit dem Grundriss abgeglichen.
 - Montageart und bei eingelassenen Geräten der Einbausatz und die Hohlraumtiefe.
 - Ein eigener Stromkreis, bemessen für die Stromaufnahme jedes Heizstrahlers, plus die Lüfterversorgung beim Low-Clearance-Einbausatz. Siehe [Absicherung für einen 4500-W-Heizstrahler](item:BLD-IN-KB1).
-- Das Steuergerät und der Ort von Wandschalter oder Bedienfeld.
+- Das Steuergerät und sein Standort.
 
 In den USA werden elektrische Heizstrahler nach ANSI/NFPA 70 (dem NEC) installiert,[^s7] in Deutschland nach DIN VDE 0100. Klären Sie Stromkreise, Montagehöhen und Abstände mit Ihrem örtlichen Bauamt und einem Elektrofachbetrieb. [[VERIFY: aktuelle VDE- und DVGW-Regeln für Heizstrahler im Außenbereich — Partner Deutschland]]
 

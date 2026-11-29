@@ -79,7 +79,6 @@ Met de verwarmingsapp van Bromic, in de appwinkels te vinden als Bromic Smart-He
 | Een wifinetwerk op 2,4 GHz, of ethernet | Bediening op afstand, schema's en spraak hebben een netwerkverbinding nodig[^s2][^s4] |
 | Eén e-mailadres voor de eigenaar van de locatie | Daaraan hangen het account en de rol Admin[^s1] |
 
-Een handmatige wandschakelaar is op zichzelf een volledige bediening, al is hij niet met de app verbonden.[^s2]
 
 ## De app instellen
 

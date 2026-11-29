@@ -72,7 +72,7 @@ Ja, wenn der Heizstrahler an einem Affinity Smart-Heat-Steuergerät läuft. Die 
 - [ ] Bluetooth eingeschaltet, innerhalb von 9 m zum Steuergerät, für die Einrichtung[^s1]
 - [ ] Das Steuergerät im 2,4-GHz-WLAN oder per Ethernet verbunden, für die Steuerung von unterwegs[^s1][^s2]
 
-Die App funktioniert nur mit Affinity-Steuergeräten, nicht mit den älteren Fernbedienungen von Bromic.[^s1] Ein Wandschalter bleibt daneben die einfache Bedienung vor Ort.
+Die App funktioniert nur mit Affinity-Steuergeräten, nicht mit den älteren Fernbedienungen von Bromic.[^s1]
 
 ![Affinity Smart-Heat Dimmer mit 5 Kanälen und ein Smartphone mit der Bromic App](img:w-affinity-dimmer-5ch)
 

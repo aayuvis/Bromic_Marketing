@@ -424,7 +424,6 @@ Elke verwarmer komt met zijn bediening. Laat de warmte zachter branden op een mi
 |---|---|
 | Verwarmer | Tungsten, Platinum, Eclipse of gas |
 | Affinity Smart-Heat-regelaar | On/Off, Dimmer of Eclipse |
-| Wandschakelaar | Aan en uit bij de deur, volgens de Amerikaanse gegevens 20 A, 120–277 V[^s16] |
 | Bromic Smart-Heat-app | Zones, schema's en timers, via een compatibele Affinity-regelaar |
 
 - **On/Off-regelaar:** schakelt elektrische of gasverwarmers, met 1, 2 of 5 kanalen[^s13].

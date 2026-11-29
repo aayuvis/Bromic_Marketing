@@ -257,16 +257,16 @@ const p4 = sheet(7, 'Equipment schedule', {
     ${row('Tungsten Select', `2, 3, 4 or 6 kW; 208, 240 or 277 V (2 kW: 240 V only)${sup(14)}`, 'Low-clearance recess, ceiling, wall, single-post', 'Black, White, Graphite', '64–144', `Dimmer as standard, or On/Off${sup(14)}`)}
     </tbody>
   </table>
-  <p class="note">Every zone also takes a manual wall switch (sheet 08). Gas heaters are written in Section 23 55 23. Warranty: Platinum Electric and Eclipse 3 years; Marine 5 years on land, 3 on vessels; Tungsten Select and Coastal 3 years heater, 7 years elements; Platinum Gas 2 years, excluding hoses and igniters.${sup(10, 12, 13, 15)}</p>`);
+  <p class="note">Gas heaters are written in Section 23 55 23. Warranty: Platinum Electric and Eclipse 3 years; Marine 5 years on land, 3 on vessels; Tungsten Select and Coastal 3 years heater, 7 years elements; Platinum Gas 2 years, excluding hoses and igniters.${sup(10, 12, 13, 15)}</p>`);
 
 // ------------------------------------------------------------------ 06 specifying the controls (owner, 22 Nov 2026)
-const crow = (fam, ctl) => `<tr><td class="ser">${fam}</td><td>${ctl}</td><td>Manual wall switch</td></tr>`;
+const crow = (fam, ctl) => `<tr><td class="ser">${fam}</td><td>${ctl}</td></tr>`;
 const pCtl = sheet(8, 'Specifying the controls', {
   eyebrow: '07 · CONTROLS',
   title: 'Specifying The Controls',
   lede: `Every heater is specified with its Affinity Smart-Heat controller and the Bromic Smart-Heat app. A heater without its controller is not a complete system.${sup(1)}`,
 }, `<table class="eq kctlt">
-    <thead><tr><th>Heater family</th><th>Controller to specify</th><th>Plus, each zone</th></tr></thead>
+    <thead><tr><th>Heater family</th><th>Controller to specify</th></tr></thead>
     <tbody>
     ${crow('Platinum Electric and Marine', `Affinity On/Off, or Affinity Dimmer for output in 1% steps${sup(16)}`)}
     ${crow('Tungsten Select and Coastal', `Affinity Dimmer as standard; On/Off where dimming is not wanted${sup(14)}`)}
@@ -287,7 +287,7 @@ const pCtl = sheet(8, 'Specifying the controls', {
     </ul>
   </div>
   <div class="kbox"><p class="eyebrow">PASTE INTO YOUR SPECIFICATION</p>
-    <p class="kpaste">Provide Affinity Smart-Heat® [On/Off] [Dimmer] [Eclipse] controller by Bromic Heating for each heater zone, as scheduled. Locate the wall switch where it is visible from the heated area. Wi-Fi and app features require compatible Affinity Smart-Heat Controls. Zone circuits as sized by the electrical engineer.</p></div>`);
+    <p class="kpaste">Provide Affinity Smart-Heat® [On/Off] [Dimmer] [Eclipse] controller by Bromic Heating for each heater zone, as scheduled. Locate each controller where it is accessible and within Wi-Fi range. Wi-Fi and app features require compatible Affinity Smart-Heat Controls. Zone circuits as sized by the electrical engineer.</p></div>`);
 
 // ------------------------------------------------------------------ 05 mounting and clearances
 const p5 = sheet(9, 'Mounting and clearances', {

@@ -175,6 +175,9 @@ def setup_frame(b, e=0.0, spin=None, on=True, ycut=None, camb=None, blur=False):
         for n in look5.ROOM: sc.objects[n].hide_render = studio2 or bool(sc.objects[n].get('cut', 0))
         sc.objects['backwall'].hide_render = studio2 or SECT
         k_ = sc.objects['key'].data; k_.color = (1, 1, 1); k_.size = 2.0
+        if SECT:                                          # round 3 (owner): a clean white studio behind the section
+            bg_ = sc.world.node_tree.nodes['Background']; bg_.inputs[0].default_value = (0.97, 0.97, 0.97, 1); bg_.inputs[1].default_value = 1.15
+            sc.world.node_tree.nodes['skymix'].inputs['A'].default_value = (0.97, 0.97, 0.97, 1)
         co.data.dof.aperture_fstop = 5.6 if SECT else (8.0 if studio2 else co.data.dof.aperture_fstop)
     for o in sc.objects:
         if o.name.startswith('leg'): o.hide_render = studio2

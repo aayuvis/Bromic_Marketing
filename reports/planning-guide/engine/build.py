@@ -185,7 +185,6 @@ def build(ed='homeowner', inline=False, letter=False):
   <div class="sys">
     <figure>{img('w-tungelec-stacked', alt='Tungsten Electric heaters')}<figcaption><b>Heater</b>Tungsten, Platinum, Eclipse or gas</figcaption></figure><span class="arr">→</span>
     <figure>{img('w-affinity-dimmer-2ch-2', alt='Affinity Smart-Heat Dimmer controller with the app on a phone')}<figcaption><b>Affinity Controller</b>On/Off, Dimmer or Eclipse</figcaption></figure><span class="arr">→</span>
-    <figure>{img('w-manual-1ch-indoor-switch-image', alt='Manual wall switch')}<figcaption><b>Wall Switch</b>On and off at the door</figcaption></figure><span class="arr">→</span>
     <figure class="ph">{svg('phone', '260 300', 'mini')}<figcaption><b>Bromic Smart-Heat App</b>Zones, schedules, timers</figcaption></figure></div>
   <ul class="trio"><li><b>On/Off Controller</b><span>Switches electric or gas heaters: 1, 2 or 5 channels.</span></li>
     <li><b>Dimmer Controller</b><span>Sets the warmth in 1% steps for Tungsten and Platinum Electric.</span></li>

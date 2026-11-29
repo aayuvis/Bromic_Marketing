@@ -15,7 +15,7 @@
 | A02-pro, A16 | Do most AHJs classify Bromic hard-wired radiant heaters under NEC Art. 424 (fixed space heating, 125% rule) or Art. 422? Breaker size and max heaters per circuit per installation manual. | Trade sales + licensed electrician |
 | A16 | Recess-kit framing dims: rough opening, cavity depth, clearance above kit, ceiling finish thickness, low-clearance recessing on Coastal/Select. | Product team |
 | A16 | Junction-box type and offset per model; whether the box is integral to the recess kit; heater and pole weights for blocking. | Product team |
-| A02-pro, A16, A02-commercial | Affinity controller: electrical rating, max load/heaters per channel, wiring topology (between breaker and heaters?), indoor/outdoor rating, wall-switch leg (line or low voltage), Wi-Fi range, integration protocols. | Product team |
+| A02-pro, A16, A02-commercial | Affinity controller: electrical rating, max load/heaters per channel, wiring topology (between breaker and heaters?), indoor/outdoor rating, Wi-Fi range, integration protocols. | Product team |
 | A02-homeowner, A02-pro | Which Affinity controllers support gas heaters (2021 listed gas on/off, wireless, wall switch only). | Product team |
 | A02-commercial | App multi-site / remote management; BMS (BACnet) support. | Product team |
 | A16 | Freestanding Tungsten gas on natural gas: quick-connect outlet requirement; NG/propane conversion policy. | Product team |

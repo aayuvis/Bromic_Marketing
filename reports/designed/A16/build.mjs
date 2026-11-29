@@ -238,7 +238,6 @@ const p8 = `<section class="page p8">
     <span class="label">The Runs To Rough In</span>
     <ul class="dash">
       <li><strong>Line voltage:</strong> panel → Affinity controller → heaters, one controller channel per zone. Controller wiring topology: ${TC}</li>
-      <li><strong>Wall switch:</strong> controller → switch box at the threshold. Line- or low-voltage switch leg and box size: ${TC}</li>
       <li><strong>Controller location:</strong> accessible, protected, within Wi-Fi range; check the signal there before close-in. Indoor or outdoor rating and mounting: ${TC}</li>
       <li><strong>Integration:</strong> controller → home-automation panel for Control4, Crestron or Lutron; compatibility varies and may need extra hardware.${sup(2)}</li>
       <li><strong>Spare conduit:</strong> heater zone → controller location, so later zones or integration need no opened finishes.</li>
@@ -320,7 +319,7 @@ const p11 = `<section class="page p11 form">
   </div>
   <div class="x hc blk">
     <span class="label">Controls</span>
-    <table class="hand"><tbody>${blank('Affinity controller(s) and channels')}${blank('Controller location')}${blank('Wall-switch location')}${blank('Integration platform', 'Control4 &nbsp;/&nbsp; Crestron &nbsp;/&nbsp; Lutron &nbsp;/&nbsp; none')}${blank('Wi-Fi confirmed at controller', 'Y &nbsp;/&nbsp; N')}</tbody></table>
+    <table class="hand"><tbody>${blank('Affinity controller(s) and channels')}${blank('Controller location')}${blank('Integration platform', 'Control4 &nbsp;/&nbsp; Crestron &nbsp;/&nbsp; Lutron &nbsp;/&nbsp; none')}${blank('Wi-Fi confirmed at controller', 'Y &nbsp;/&nbsp; N')}</tbody></table>
   </div>
   <div class="x hn blk">
     <span class="label">Notes</span>

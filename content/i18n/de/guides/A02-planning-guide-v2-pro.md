@@ -481,12 +481,11 @@ Zonierung ist die Effizienzstrategie: ein Kanal je Zone, die für sich öffnet, 
 | Affinity Smart-Heat On/Off | 1, 2, 5 | 6 kW bei 208–277 V; bis zu 10 Gasheizstrahler | Elektro und fest eingebautes Gas[^s13] |
 | Affinity Smart-Heat Dimmer | 1, 2, 5 | 6 kW bei 208–277 V; 1-%-Schritte | Tungsten und Platinum Electric[^s14] |
 | Affinity Smart-Heat Eclipse | 1, 5 | Ein Eclipse Heizstrahler | Eclipse[^s15] |
-| Manueller Wandschalter | Einfach oder doppelt | 20 A, 120–277 V | Alle[^s16] |
 | Erweiterungsplatine | – | Ethernet und 0–10 V zur GLT; der GLT-Modus deaktiviert die App | Integrierte Projekte[^s17] |
 
 **Heizstrahler an einem Kanal:** Tungsten 2000 W × 3, 3000 W × 2, 4000 oder 6000 W × 1; Platinum 2300 W × 2, 3400 oder 4500 W × 1; Cobalt × 1; Eclipse × 1 an einem Eclipse-Steuergerät; fest eingebautes Gas bis zu 10 an einem On/Off-Steuergerät[^s13]. Der Stromkreis kann eine noch niedrigere Grenze setzen.
 
-**Die Funktionsbeschreibung festlegen.** Weil der GLT-Modus die App deaktiviert[^s17], wählen Sie einen Weg und schreiben ihn fest. Bei Weg A steuern App Zeitpläne und Handbedienung. Bei Weg B steuert die GLT jede Zone über die Ethernet- oder 0–10-V-Schnittstelle der Erweiterungsplatine als örtlicher Bedienung. Zeichnen Sie das Steuergerät, seine Daten- und Stromleitungen und den Kanal jeder Zone in den Steuerungsplan.
+**Die Funktionsbeschreibung festlegen.** Weil der GLT-Modus die App deaktiviert[^s17], wählen Sie einen Weg und schreiben ihn fest. Bei Weg A steuert die Bromic Smart-Heat App Zeitpläne und Übersteuerung. Bei Weg B steuert die GLT jede Zone über die Ethernet- oder 0–10-V-Schnittstelle der Erweiterungsplatine. Zeichnen Sie das Steuergerät, seine Daten- und Stromleitungen und den Kanal jeder Zone in den Steuerungsplan.
 
 Die Steuergeräte sind nach IP54 geschützt, −20 bis 30 °C; WLAN 2,4 GHz, Bluetooth ca. 9 m, optional Ethernet; UL 60730-1[^s13]. WLAN- und App-Funktionen setzen eine kompatible Affinity Smart-Heat Steuerung voraus, separat erhältlich. Die Kompatibilität mit Control4, Crestron und Lutron ist unterschiedlich und kann zusätzliche Hardware erfordern[^s2][^s17]. [[VERIFY: Kanalleistung der Steuergeräte, Kompatibilität mit Cobalt und Gas (Datentabelle gegenüber FAQ), und Steuerung des Tungsten Freestanding Gas — Produktteam]]
 
@@ -564,7 +563,7 @@ Planen Sie die Rohinstallation, solange die Decke offen ist. Dann wird die Leitu
 - [ ] Verstärkungen und Einbaurahmen, Hohlraumtiefe geprüft
 - [ ] Stromkreis je Heizstrahler oder Gruppe nach DIN VDE 0100 (in den USA mit 125 %[^s24]); Kapazität der Verteilung
 - [ ] Anschlussdosen bemaßt, mit Zugang
-- [ ] Platz des Steuergeräts, Strom- und Datenleitungen; Dosen für Wandschalter an den Durchgängen
+- [ ] Platz des Steuergeräts, Strom- und Datenleitungen
 - [ ] Gasleitung, Absperrungen und Versorgung an jedem fest eingebauten Gasheizstrahler
 
 ![Ein Gehäuse eines Affinity Steuergeräts, angeschlossen](img:w-connecticut-private-res-tungsten-electric-1)

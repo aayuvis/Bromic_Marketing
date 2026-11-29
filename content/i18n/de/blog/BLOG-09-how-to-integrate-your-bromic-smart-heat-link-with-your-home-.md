@@ -96,7 +96,6 @@ Bromic Heizstrahler werden über Affinity Smart-Heat Steuergeräte, die separat 
 | App und Sprachsteuerung (Alexa, Google Home) | Affinity On/Off-, Dimmer- oder Eclipse-Steuergerät im WLAN | Keine Erweiterungsplatine nötig[^s1]. Apple Home wird nicht unterstützt[^s4] |
 | Hausautomation (Control4, Crestron, Lutron und andere) | Affinity-Steuergerät plus Erweiterungsplatine | 0–10 V und Ethernet; die Kompatibilität hängt vom System ab und kann zusätzliche Integrationshardware oder Konfiguration erfordern[^s3] |
 | Gebäudeleittechnik (GLT) | Affinity-Steuergerät plus Erweiterungsplatine, GLT-Modus | Die GLT übernimmt, die App wird deaktiviert[^s1][^s4] |
-| Keine Automation | Manueller Wandschalter | Ein und aus an der Wand; keine App, keine Sprachsteuerung |
 
 Bromic nennt außerdem Domotica und Josh.ai als kompatible Plattformen.[^s2] [[VERIFY: getestete Integrationen, Treiber oder Module für Control4, Crestron, Lutron, Domotica und Josh.ai, und ob 0–10 V die einzige Schnittstelle ist — Produktteam]]
 

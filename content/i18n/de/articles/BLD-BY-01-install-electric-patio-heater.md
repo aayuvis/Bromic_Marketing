@@ -100,7 +100,7 @@ Ein eingetragener Elektrofachbetrieb schließt jeden Heizstrahler nach dem Ansch
 
 - Den eigenen Stromkreis mit witterungsbeständigen Verschraubungen zum Anschlusspunkt des Heizstrahlers führen.
 - Den Stromkreis so über das Affinity-Steuergerät führen, wie der Plan es zeigt [[VERIFY: Affinity controller wiring topology and terminal layout — Produktteam]].
-- Den manuellen Wandschalter dort setzen, wo der Plan ihn vorsieht.
+- Die örtliche Trennvorrichtung vorsehen, wo die Elektrovorschriften sie verlangen.
 - Fehlerstromschutz (FI/RCD) vorsehen, wo DIN VDE 0100 oder der Netzbetreiber ihn verlangt. Zum Vergleich: In den USA verlangt der NEC 2023 ihn für Außensteckdosen an Wohngebäuden bis 150 V gegen Erde und bis 50 A[^s3], und ob ein fest angeschlossener Heizstrahler dort als „Steckdose“ gilt, ist eine Frage der örtlichen Auslegung. Siehe [die Antwort zum FI-Schutz](item:BLD-BY-KB1).
 
 ![Dachterrasse in der Stadt mit einem Heizstrahler, eingelassen in eine warme Holzuntersicht](img:t-006-016)
@@ -109,7 +109,7 @@ Ein eingetragener Elektrofachbetrieb schließt jeden Heizstrahler nach dem Ansch
 
 Bei der Inbetriebnahme bestätigen Sie, dass das System alles liefert, was dem Hausbesitzer versprochen wurde.
 
-1. **Einschalten und testen**: jeden Heizstrahler über seinen Wandschalter. Vergleichen Sie die Aufheizzeit mit der Beschreibung in der Anleitung für das Modell, denn ein Gerät, das langsam aufheizt, deutet meist auf die Spannung hin.
+1. **Einschalten und testen**: jeden Heizstrahler über sein Affinity-Steuergerät. Vergleichen Sie die Aufheizzeit mit der Beschreibung in der Anleitung für das Modell, denn ein Gerät, das langsam aufheizt, deutet meist auf die Spannung hin.
 2. **Jede Stufe prüfen.** Gehen Sie bei einem Dimmer-Steuergerät jede Stufe durch, und prüfen Sie bei Eclipse 33, 66 und 100 % Leistung sowie das dimmbare Ringlicht[^s1].
 3. **App koppeln**, wenn der Hausbesitzer sie gewählt hat. Die Bromic Smart-Heat App steuert Zonen, Zeitpläne und Timer und setzt kompatible Affinity Smart-Heat Steuerungen voraus, die separat erhältlich sind[^s1]. Benennen Sie jede Zone so, wie die Familie über den Raum spricht, etwa „Essplatz“ oder „Lounge“.
 4. **Integrationen verbinden**, wenn sie verkauft wurden – Amazon Alexa, Google Assistant, Control4, Crestron oder Lutron. Die Kompatibilität ist unterschiedlich und kann zusätzliche Integrationshardware oder Konfiguration erfordern[^s1]; stimmen Sie sich deshalb mit dem Medientechnik-Installateur ab.
@@ -120,7 +120,7 @@ Bei der Inbetriebnahme bestätigen Sie, dass das System alles liefert, was dem H
 
 Fünf Minuten mit dem Hausbesitzer bei der Übergabe ersparen später den Anruf „Wie schalte ich das ein?“.
 
-- Zeigen Sie den Wandschalter, das Steuergerät und, falls vorhanden, die App.
+- Zeigen Sie das Steuergerät und die Bromic Smart-Heat App.
 - Erklären Sie, dass Wärme im Freien von Hand oder per Zeitplan gesteuert wird, da ein Thermostat im Freien keine sinnvolle Rolle spielt[^s2].
 - Weisen Sie auf die Abstandszone hin und empfehlen Sie, Hängepflanzen und Dekorationen gut vom Heizstrahler fernzuhalten.
 - Übergeben Sie Anleitung, Montagebericht und Pflegehinweise [[VERIFY: cleaning and care guidance per finish — Produktteam]].

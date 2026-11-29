@@ -108,7 +108,6 @@ Jeder Eclipse wird mit einem Steuergerät kombiniert, das zusammen mit dem Heizs
 
 - **Affinity Smart-Heat Eclipse Controller.** Stellt die Wärme auf 0, 33, 66 oder 100 % und dimmt das Licht, je Zone, und verbindet sich mit der Bromic Smart-Heat App für Zeitpläne und Timer.[^s2][^s4]
 - **Eclipse Dimmer Controller mit Fernbedienung.** Heizstufen und Lichtdimmung über eine Handfernbedienung, im Lieferumfang von Eclipse Freestanding.[^s3]
-- **Manueller Wandschalter.** Einfaches Ein und Aus an der Wand, für Eclipse Electric.[^s2]
 
 WLAN- und App-Funktionen setzen kompatible Affinity Smart-Heat-Steuerungen voraus, die separat erhältlich sind.[^s4] Der Beitrag von 2023 nannte eine Eclipse Master Remote, deren Aufgabe heute die Affinity-Reihe übernimmt. [[VERIFY: ob das mitgelieferte Steuergerät von Eclipse Freestanding ohne Affinity-Steuergerät eine App-Steuerung ermöglicht — Produktteam]] Zur Einrichtung siehe unseren [Leitfaden zur Steuerung](item:RES-BY-01) und die [Übersicht der Steuerungen](https://www.bromic.de/). Lassen Sie Eclipse Electric von einem Elektrofachbetrieb nach DIN VDE 0100 anschließen.
 

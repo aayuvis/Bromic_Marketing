@@ -74,7 +74,7 @@ sources:
 
 Stel je je kopers voor op hun eerste avond in hun nieuwe huis, als ze na het eten naar buiten stappen op een terras dat al warm is. Die avond begint bij de voorbekabeling, met een paar groepen, dozen en wat regelwerk die weinig kosten zolang het plafond open is en later een terugkomafspraak besparen.
 
-Leg voor elke elektrische verwarmer (of groep verwarmers, afhankelijk van de regelaar) een eigen groep aan, bepaald met I = W ÷ V bij 230 V (in de VS met geleiders op 125% van de belasting[^s5]). Voeg een aansluitdoos en massief regelwerk toe op elke plek voor een verwarmer, paal of inbouwopening, een aparte leiding van elke verwarmer naar de plek van de regelaar en een inbouwdoos voor de wandschakelaar, en voor inbouwgas een afgedopte gasleiding met een bereikbare afsluiter. Leg dat allemaal vast vóór het timmerwerk, zolang het plafond nog open is.
+Leg voor elke elektrische verwarmer (of groep verwarmers, afhankelijk van de regelaar) een eigen groep aan, bepaald met I = W ÷ V bij 230 V (in de VS met geleiders op 125% van de belasting[^s5]). Voeg een aansluitdoos en massief regelwerk toe op elke plek voor een verwarmer, paal of inbouwopening, een aparte leiding van elke verwarmer naar de plek van de regelaar, de plaatselijke scheidingsinrichting die je installateur aanbrengt waar de elektrotechnische voorschriften die eisen, en voor inbouwgas een afgedopte gasleiding met een bereikbare afsluiter. Leg dat allemaal vast vóór het timmerwerk, zolang het plafond nog open is.
 
 ![Overdekte buitenkeuken en bar, verwarmd door verwarmers die vlak in het plafond zijn ingebouwd](img:l-010-067)
 
@@ -140,7 +140,7 @@ Elke waarde is het nominale vermogen gedeeld door de spanning. Gebruik dus de no
 
 [[VERIFY: (1) hoe Bromic-verwarmers in Nederland onder NEN 1010 worden ingedeeld; (2) de beveiliging en het maximale aantal verwarmers per groep volgens elke installatiehandleiding; (3) de maximale belasting per kanaal van de Affinity-regelaar en of die tussen beveiliging en verwarmers zit — verkoop vakhandel + licensed electrician]]
 
-[[DIAGRAM: Eenlijnschema: meterkast → eigen installatieautomaten → Affinity-regelaar (één kanaal per zone) → aansluitdozen bij de verwarmers; wandschakelaar en wifi aangegeven; geleiderdoorsneden open gelaten voor de installateur.]]
+[[DIAGRAM: Eenlijnschema: meterkast → eigen installatieautomaten → Affinity-regelaar (één kanaal per zone) → aansluitdozen bij de verwarmers; wifi aangegeven; geleiderdoorsneden open gelaten voor de installateur.]]
 
 ## Dozen en regelwerk op de juiste plek
 
@@ -181,7 +181,6 @@ Op de bouwplaats:
 Met Affinity Smart-Heat® Controls genieten uw kopers van warmte precies waar en wanneer ze die willen, dus bereid de bediening voor samen met de groepen van de verwarmers. Specificeer bij elke verwarmer de bijbehorende bediening: een Affinity Smart-Heat On/Off- of Dimmer-regelaar (Platinum, Tungsten Electric) of een Eclipse-regelaar (Eclipse) en de Bromic Smart-Heat app. Wifi- en Bromic Smart-Heat-appfuncties vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht[^s2]. Controleer het wifi-signaal op de plek van de regelaar voordat er wordt dichtgemaakt. 
 
 - **Netspanning:** Meterkast → Affinity-regelaar → verwarmers. Eén regelaarkanaal per zone. [[VERIFY: bedradingsschema van de regelaar — productteam]]
-- **Wandschakelaar:** Regelaar → schakelaardoos bij de doorgang. [[VERIFY: schakeldraad op netspanning of laagspanning; doosmaat — productteam]]
 - **Plek van de regelaar:** Bereikbaar, beschermd, binnen wifi-bereik. [[VERIFY: geschiktheid binnen/buiten en montage — productteam]]
 - **Integratie:** Regelaar → domoticapaneel. Control4, Crestron of Lutron; compatibiliteit verschilt en kan extra hardware vragen.[^s2]
 - **Reserveleiding:** Verwarmingszone → plek van de regelaar. Maakt latere zones of integratie mogelijk zonder afwerking open te breken.
@@ -260,7 +259,6 @@ Een vlotte keuring houdt de planning op schema en de oplevering aan de koper op 
 |---|---|
 | Affinity-regelaar(s) en kanalen | |
 | Plek van de regelaar | |
-| Plek van de wandschakelaar | |
 | Integratieplatform (Control4 / Crestron / Lutron / geen) | |
 | Wifi bij de regelaar bevestigd | J / N |
 

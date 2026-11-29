@@ -111,7 +111,7 @@ Die Steuerung macht aus einem Heizstrahler eine sorgfältig gesteuerte Last, und
 - **Wärme nach Zeitplan.** Die Bromic Smart-Heat App legt Zeitpläne und Timer je Zone fest[^s3], sodass die Wärme den Öffnungszeiten oder den Abenden des Haushalts folgt und nie wegen eines vergessenen Schalters weiterläuft.
 - **Nahtlose Integration.** Affinity-Steuergeräte lassen sich unter anderem mit Control4, Crestron und Lutron verbinden. Die Kompatibilität hängt vom System ab und kann zusätzliche Integrationshardware erfordern[^s3].
 
-WLAN- und App-Funktionen erfordern kompatible Affinity Smart-Heat Controls, die separat erhältlich sind[^s3]. Ein manueller Wandschalter gehört ebenfalls in jede Zone.
+WLAN- und App-Funktionen erfordern kompatible Affinity Smart-Heat Controls, die separat erhältlich sind[^s3].
 
 ## Elektro oder Gas in einem CO₂-armen Gebäude
 

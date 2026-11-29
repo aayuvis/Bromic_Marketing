@@ -74,7 +74,7 @@ native_reviewer: "[[VERIFY: native reviewer — Partner Deutschland]]"
 
 Stellen Sie sich Ihre Käufer an ihrem ersten Abend im neuen Zuhause vor, wie sie nach dem Essen auf eine Terrasse treten, die schon warm ist. Dieser Abend beginnt mit der Rohinstallation, mit ein paar Stromkreisen, Dosen und einer Unterkonstruktion, die wenig kosten, solange die Decke offen ist, und später eine Reklamation ersparen.
 
-Ziehen Sie für jeden Elektro-Heizstrahler (oder jede Heizstrahlergruppe, je nach Steuergerät) einen eigenen Stromkreis, bemessen aus I = W ÷ V als Dauerlast (in den USA mit Leitungen für mindestens 125 % der Last[^s5]). Setzen Sie eine Abzweigdose und eine tragfähige Unterkonstruktion an jede Position von Heizstrahler, Stange oder Einbaurahmen, führen Sie von jedem Heizstrahler eine Leitung zum Ort des Steuergeräts, setzen Sie eine Dose für den Wandschalter und sehen Sie für fest installiertes Gas eine herausgeführte, verschlossene Leitung mit zugänglicher Absperreinrichtung vor. Klären Sie das alles vor dem Rohbau, solange die Decke noch offen ist.
+Ziehen Sie für jeden Elektro-Heizstrahler (oder jede Heizstrahlergruppe, je nach Steuergerät) einen eigenen Stromkreis, bemessen aus I = W ÷ V als Dauerlast (in den USA mit Leitungen für mindestens 125 % der Last[^s5]). Setzen Sie eine Abzweigdose und eine tragfähige Unterkonstruktion an jede Position von Heizstrahler, Stange oder Einbaurahmen, führen Sie von jedem Heizstrahler eine Leitung zum Ort des Steuergeräts, sehen Sie die örtliche Trennvorrichtung vor, die Ihr Elektriker dort installiert, wo die Elektrovorschriften sie verlangen, und sehen Sie für fest installiertes Gas eine herausgeführte, verschlossene Leitung mit zugänglicher Absperreinrichtung vor. Klären Sie das alles vor dem Rohbau, solange die Decke noch offen ist.
 
 ![Überdachte Außenküche mit Bar, gewärmt von bündig in die Decke eingelassenen Heizstrahlern](img:l-010-067)
 
@@ -140,7 +140,7 @@ Jeder Wert ist die Nennleistung geteilt durch die Spannung. Ein Heizstrahler an 
 
 [[VERIFY: (1) wie die Bromic Elektro-Heizstrahler nach DIN VDE 0100 einzuordnen sind (in den USA: NEC Art. 424 oder Art. 422); (2) die Absicherung und die maximale Zahl der Heizstrahler je Stromkreis laut Installationsanleitung; (3) die maximale Last je Kanal des Affinity Steuergeräts und ob es zwischen Schutzorgan und Heizstrahlern sitzt — Fachhandelsvertrieb + Elektrofachbetrieb]]
 
-[[DIAGRAM: Übersichtsschaltplan: Verteilung → eigene Schutzorgane → Affinity Steuergerät (ein Kanal je Zone) → Abzweigdosen an den Heizstrahlern; Wandschalter und WLAN eingezeichnet; Leitungsquerschnitte für den Elektriker frei gelassen.]]
+[[DIAGRAM: Übersichtsschaltplan: Verteilung → eigene Schutzorgane → Affinity Steuergerät (ein Kanal je Zone) → Abzweigdosen an den Heizstrahlern; WLAN eingezeichnet; Leitungsquerschnitte für den Elektriker frei gelassen.]]
 
 ## Dosen und Unterkonstruktion am richtigen Ort
 
@@ -181,7 +181,6 @@ Auf der Baustelle:
 Mit den Affinity Smart-Heat® Controls genießen Ihre Käufer die Wärme genau dort und dann, wann sie sie möchten; bereiten Sie sie deshalb zusammen mit den Stromkreisen der Heizstrahler vor. Legen Sie für jeden Heizstrahler die passende Steuerung fest: ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät (Platinum, Tungsten Elektro) oder das Eclipse Steuergerät (Eclipse). WLAN- und Bromic-Smart-Heat-App-Funktionen erfordern kompatible Affinity Smart-Heat Steuerungen, die separat erhältlich sind[^s2]. Prüfen Sie das WLAN-Signal am Ort des Steuergeräts, bevor geschlossen wird.
 
 - **Netzspannung:** Verteilung → Affinity Steuergerät → Heizstrahler. Ein Kanal des Steuergeräts je Zone. [[VERIFY: Verdrahtungsschema des Steuergeräts — Produktteam]]
-- **Wandschalter:** Steuergerät → Schalterdose an der Tür. [[VERIFY: Schaltleitung in Netz- oder Kleinspannung; Dosengröße — Produktteam]]
 - **Ort des Steuergeräts:** Zugänglich, geschützt, in WLAN-Reichweite. [[VERIFY: Eignung für innen/außen und Montage — Produktteam]]
 - **Integration:** Steuergerät → Zentrale der Hausautomation. Control4, Crestron oder Lutron; Kompatibilität unterschiedlich, ggf. zusätzliche Hardware nötig.[^s2]
 - **Reserve-Leerrohr:** Heizzone → Ort des Steuergeräts. Ermöglicht spätere Zonen oder Integration, ohne fertige Oberflächen zu öffnen.
@@ -227,7 +226,6 @@ Eine reibungslose Prüfung hält den Zeitplan, und die Übergabe an den Käufer 
 - [ ] Kapazität der Verteilung geprüft; Last in die Leistungsbilanz aufgenommen
 - [ ] Abzweigdose an jedem Heizstrahler; Höhen ≥ 1,83 m Wand, ≥ 2,44 m Decke
 - [ ] Leitungen zum Ort des Affinity Steuergeräts
-- [ ] Dose für den Wandschalter an der Tür
 - [ ] Reserve-Leerrohr zum Ort des Steuergeräts
 - [ ] WLAN-Abdeckung am Steuergerät bestätigt
 
@@ -260,7 +258,6 @@ Eine reibungslose Prüfung hält den Zeitplan, und die Übergabe an den Käufer 
 |---|---|
 | Affinity Steuergerät(e) und Kanäle | |
 | Ort des Steuergeräts | |
-| Ort des Wandschalters | |
 | Integrationsplattform (Control4 / Crestron / Lutron / keine) | |
 | WLAN am Steuergerät bestätigt | J / N |
 

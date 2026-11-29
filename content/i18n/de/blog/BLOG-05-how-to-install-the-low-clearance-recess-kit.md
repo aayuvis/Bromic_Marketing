@@ -161,7 +161,6 @@ Jeder Kit wird mit zwei Zuleitungen und einem Affinity Smart-Heat-Steuergerät i
 | Stromkreis Heizstrahler | Eigener Stromkreis, für Dauerlast bemessen; siehe [Absicherung](item:BLD-IN-KB1) und [Fehlerstromschutz](item:BLD-BY-KB1) |
 | Lüfter des Kits | Eigene Versorgung, unabhängig vom Heizstrahler[^s3] |
 | Steuergerät | Affinity On/Off oder Affinity Dimmer: 1, 2 oder 5 Kanäle; die US-Produktseiten nennen 6 kW je Kanal bei 208–277 V[^s5] [[VERIFY: Kanalleistung und Ausführung der Steuergeräte für 230 V — Produktteam]] |
-| Schalter | Manueller Wandschalter; die US-Ausführung ist für 20 A, 120–277 V ausgelegt[^s5] [[VERIFY: Wandschalter für den deutschen Markt — Produktteam]] |
 
 Die Bromic Smart-Heat App ergänzt Zonen, Zeitpläne und Timer; WLAN- und App-Funktionen erfordern kompatible Affinity Smart-Heat Controls, separat erhältlich[^s6]. Ein Schaltplan für das Kit mit Affinity steht auf der Produktseite des Kits[^s3], und der technische Support von Bromic hilft Ihnen jederzeit gern weiter, erreichbar über [bromic.de](https://www.bromic.de/).
 

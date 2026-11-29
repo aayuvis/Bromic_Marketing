@@ -492,7 +492,6 @@ Die Affinity Smart-Heat Steuerung wärmt jeden Bereich nur, wenn er geöffnet is
 |---|---|
 | Heizstrahler | Nach Bereichen gruppiert |
 | Affinity Steuergerät | Ein Kanal je Zone: 1, 2 oder 5 Kanäle, laut US-Angaben 6 kW je Kanal bei 208–277 V[^s13][^s14] |
-| Wandschalter | Handbedienung für das Personal an der Station, 20 A, 120–277 V[^s16] |
 | App oder GLT | Zeitpläne, Timer und Steuerung für den ganzen Betrieb |
 
 - **Vor dem Service an, bei Schließung aus:** Zeitpläne und Timer in der Bromic Smart-Heat App, an die Öffnungszeiten gekoppelt.

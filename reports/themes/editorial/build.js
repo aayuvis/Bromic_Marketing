@@ -201,7 +201,6 @@ const html = `<!doctype html><html lang="en-US"><head><meta charset="utf-8">
       <li>Blocking in place for every heater and pole</li>
       <li>Recess openings framed to the manual</li>
       <li>Home runs to the Affinity controller location</li>
-      <li>Wall-switch box at the threshold</li>
       <li>Wi-Fi coverage confirmed at controller</li>
       <li>Gas line pressure-tested and capped; shut-offs accessible</li>
     </ul>

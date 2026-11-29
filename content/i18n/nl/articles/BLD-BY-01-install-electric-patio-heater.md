@@ -100,7 +100,7 @@ Een erkend elektrotechnisch installateur sluit elke verwarmer aan volgens het aa
 
 - De eigen groep naar het aansluitpunt van de verwarmer brengen met weerbestendige materialen.
 - De groep via de Affinity-regelaar voeren zoals het schema aangeeft [[VERIFY: aansluitschema en klemmenindeling van de Affinity-regelaar — productteam]].
-- De handmatige wandschakelaar plaatsen waar het plan hem tekent.
+- De plaatselijke scheidingsinrichting aanbrengen waar de elektrotechnische voorschriften die eisen.
 - Aardlekbeveiliging toepassen zoals NEN 1010 voorschrijft. In de VS eist de NEC van 2023 die voor buitencontactdozen bij woningen tot 150 V ten opzichte van aarde en tot 50 A[^s3], en of een vast aangesloten verwarmer daar als "contactdoos" geldt, is een lokale interpretatie. [[VERIFY: eisen van NEN 1010 voor aardlekbeveiliging van vast aangesloten buitentoestellen — Bromic Benelux distributor]] Zie [het antwoord over aardlekbeveiliging](item:BLD-BY-KB1).
 
 ![Stedelijk dakterras met een verwarmer ingebouwd in een warm houten plafond](img:t-006-016)
@@ -109,7 +109,7 @@ Een erkend elektrotechnisch installateur sluit elke verwarmer aan volgens het aa
 
 Bij de inbedrijfstelling bevestigt u dat het systeem alles levert wat de bewoner is beloofd.
 
-1. **Zet spanning en test** elke verwarmer op zijn wandschakelaar. Vergelijk de opwarmtijd met wat de handleiding voor dat model beschrijft, want een verwarmer die traag opwarmt, wijst meestal terug naar de spanning.
+1. **Zet spanning en test** elke verwarmer via zijn Affinity-regelaar. Vergelijk de opwarmtijd met wat de handleiding voor dat model beschrijft, want een verwarmer die traag opwarmt, wijst meestal terug naar de spanning.
 2. **Controleer elke stand.** Loop op een Dimmer-regelaar alle standen door, en controleer bij Eclipse 33, 66 en 100% vermogen en de dimbare randverlichting[^s1].
 3. **Koppel de app** als de bewoner daarvoor heeft gekozen. De Bromic Smart-Heat-app regelt zones, schema's en timers en vraagt om compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht[^s1]. Geef elke zone de naam die het gezin voor de ruimte gebruikt, zoals "Eettafel" of "Lounge".
 4. **Koppel integraties** als die zijn verkocht – Amazon Alexa, Google Assistant, Control4, Crestron of Lutron. De compatibiliteit verschilt en kan extra integratiehardware of configuratie vragen[^s1], dus stem af met de installateur van de audio- en domoticasystemen.
@@ -120,7 +120,7 @@ Bij de inbedrijfstelling bevestigt u dat het systeem alles levert wat de bewoner
 
 Vijf minuten met de bewoner bij de overdracht voorkomen later het telefoontje "hoe zet ik hem aan".
 
-- Laat de wandschakelaar, de regelaar en, als die er is, de app zien.
+- Laat de regelaar en de Bromic Smart-Heat app zien.
 - Leg uit dat buitenwarmte met de hand of via een schema wordt geregeld, omdat een thermostaat buiten geen zinvolle rol heeft[^s2].
 - Wijs de zone met vrije afstand aan, en raad aan hangplanten en decoratie ruim uit de buurt van de verwarmer te houden.
 - Laat de handleiding, de werkbon en de onderhoudsinstructies achter [[VERIFY: richtlijnen voor reiniging en onderhoud per afwerking — productteam]].

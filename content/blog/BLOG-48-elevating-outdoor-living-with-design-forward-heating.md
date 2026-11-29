@@ -129,7 +129,7 @@ A heater recessed flush into the ceiling or pergola. Platinum Smart-Heat Electri
 Yes. Eclipse Smart-Heat Electric combines radiant heat with dimmable light in one fitting[^s4].
 
 ### When should I choose the heater?
-Choose it with the ceiling, lighting and electrical plan, so the recess, circuit and switch go in once. A licensed electrician should confirm the circuit and mounting.
+Choose it with the ceiling, lighting and electrical plan, so the recess, circuit and controller go in once. A licensed electrician should confirm the circuit and mounting.
 
 ### Can Bromic help with the layout?
 Yes. [Design Your Space](https://www.bromic.com/design-your-space/) returns a tailored layout with coverage drawings, and you can see every option on the [outdoor heaters](https://www.bromic.com/outdoor-heaters/) page.

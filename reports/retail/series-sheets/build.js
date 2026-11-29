@@ -155,7 +155,7 @@ const SHEETS = [
     ],
     mounting: ['24 in twin pole, included', '8, 24, 48 in straight pole', '24 in curved pole', 'Wall mount pole', 'Freestanding arch'],
     mountNote: 'The pendant manual advises mounting under cover where possible.',
-    controls: 'The Affinity Smart-Heat® Eclipse Controller (one Eclipse a channel) brings heat and light into the Bromic app with dimming, schedules and zones; or the Eclipse Dimmer Controller with remote. Add a manual wall switch. App control of the Freestanding: {TC}.',
+    controls: 'The Affinity Smart-Heat® Eclipse Controller (one Eclipse a channel) brings heat and light into the Bromic app with dimming, schedules and zones; or the Eclipse Dimmer Controller with remote. App control of the Freestanding: {TC}.',
     accessories: 'Straight, Curved and Wall Mount Poles',
     pair: [
       ['Ceiling that should stay clean', 'Platinum Smart-Heat® Electric', 'recessed, with the Affinity Dimmer'],
@@ -193,7 +193,7 @@ const SHEETS = [
     ],
     mounting: ['Wall bracket, included', 'Ceiling pole, two heaters back to back', 'Tilt 0°, 10° or 20°', 'Heat deflector, optional', 'Covered areas'],
     mountNote: 'On the ceiling pole, gas and power run inside the pole.',
-    controls: 'The Affinity Smart-Heat® On/Off Controller switches up to 10 gas heaters a channel, or use a manual wall switch; the expansion board links the terrace to building systems. Gas heaters switch on and off; they do not dim.',
+    controls: 'The Affinity Smart-Heat® On/Off Controller switches up to 10 gas heaters a channel, with the Bromic Smart-Heat app; the expansion board links the terrace to building systems. Gas heaters switch on and off; they do not dim.',
     accessories: 'Ceiling Mounting Pole · Heat Deflector',
     pair: [
       ['Open seating away from walls', 'Tungsten Smart-Heat® Freestanding Gas', 'set at its own knob'],

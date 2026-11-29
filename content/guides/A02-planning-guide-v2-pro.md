@@ -483,7 +483,7 @@ Zoning is the efficiency strategy: one channel per zone that opens on its own, e
 
 **Heaters on one channel:** Tungsten 2000 W × 3, 3000 W × 2, 4000 or 6000 W × 1; Platinum 2300 W × 2, 3400 or 4500 W × 1; Cobalt × 1; Eclipse × 1 on an Eclipse controller; built-in gas up to 10 on an On/Off controller[^s13]. The circuit rating can set a lower limit still.
 
-**Write the sequence of operation.** Because BMS mode disables the app[^s17], choose one path and write it in. On path A, the app run schedules and overrides. On path B, the BMS drives each zone through the expansion board's Ethernet or 0–10 V interface kept as the local override. Show the controller, its data and power runs, and each zone's channel on the controls drawing.
+**Write the sequence of operation.** Because BMS mode disables the app[^s17], choose one path and write it in. On path A, the Bromic Smart-Heat app runs schedules and overrides. On path B, the BMS drives each zone through the expansion board's Ethernet or 0–10 V interface. Show the controller, its data and power runs, and each zone's channel on the controls drawing.
 
 Controllers are IP54, −4 to 86 °F; 2.4 GHz Wi-Fi, Bluetooth about 30 ft, optional Ethernet; UL 60730-1[^s13]. Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately. Control4, Crestron and Lutron compatibility varies and may need extra hardware[^s2][^s17]. [[VERIFY: controller capacities, Cobalt and gas compatibility (spec table vs FAQ), and Tungsten Freestanding Gas controls — Product team]]
 

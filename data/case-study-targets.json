@@ -10,7 +10,7 @@
   {"segment": "animal-care", "market": "US", "priority": "owner",
    "why": "Shelters and veterinary campuses have outdoor runs, adoption patios and waiting areas where radiant heat warms animals and people, not air; no story exists.",
    "prospects": "Municipal and non-profit animal shelters, humane societies, veterinary hospitals, boarding and daycare facilities, and the architects who design them.",
-   "lead_with": ["tungsten-electric", "platinum-electric"], "controls": "Affinity Smart-Heat On/Off with schedules, wall switch per run",
+   "lead_with": ["tungsten-electric", "platinum-electric"], "controls": "Affinity Smart-Heat On/Off with schedules in the Bromic Smart-Heat app",
    "capture": "Which spaces are heated (runs, play yards, adoption patio), mounting height and clearances near animals, cleaning and washdown, staff schedule, quote from the director",
    "angle": "Warm outdoor runs and adoption spaces, safely out of reach", "owner": "[[VERIFY: owner for animal-care outreach — US field sales]]"},
   {"segment": "multifamily", "market": "AU", "priority": "owner",

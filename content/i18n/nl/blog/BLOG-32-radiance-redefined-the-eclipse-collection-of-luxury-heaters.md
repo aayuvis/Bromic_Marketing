@@ -108,7 +108,6 @@ Elke Eclipse hoort bij een regelaar, die samen met de verwarmer zelf in de insta
 
 - **Affinity Smart-Heat Eclipse Controller.** Zet de warmte op 0, 33, 66 of 100% en dimt het licht, per zone, en verbindt met de Bromic Smart-Heat app voor schema's en timers.[^s2][^s4]
 - **Eclipse Dimmer Controller met afstandsbediening.** Warmtestanden en dimmen van het licht met een handafstandsbediening, meegeleverd met Eclipse Freestanding.[^s3]
-- **Handmatige wandschakelaar.** Eenvoudig aan en uit aan de wand, voor Eclipse Electric.[^s2]
 
 Wifi- en appfuncties vragen om compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht.[^s4] De blog uit 2023 noemde een Eclipse Master Remote, een rol die het Affinity-assortiment nu vervult. [[VERIFY: of de meegeleverde regelaar van Eclipse Freestanding appbediening geeft zonder Affinity-regelaar — productteam]] Voor het instellen, zie onze [gids over de bediening](item:RES-BY-01) en het [overzicht van de bediening](https://www.bromic.com/controls/). Laat Eclipse Electric aansluiten door een erkend installateur volgens NEN 1010.
 

@@ -253,7 +253,6 @@ B. Steuergeräte gemäß Plan:
 1. [Affinity Smart-Heat On/Off-Steuergerät] – Ein/Aus-Steuerung eines oder mehrerer Heizstrahler je Zone.
 2. [Affinity Smart-Heat Dimmer-Steuergerät] – stufenlose Leistung für Platinum- und Tungsten-Heizstrahler. [[VERIFY: Dimmer-Kompatibilität je Serie und Leistung — Produktteam]]
 3. [Affinity Smart-Heat Eclipse-Steuergerät] – Heizstufen und Randbeleuchtung für Eclipse-Heizstrahler.
-4. Manueller Wandschalter je Zone, Montagehöhe [__] mm über Oberkante Fertigfußboden, an einer Stelle mit Sicht auf den beheizten Bereich.
 
 C. App: Bromic Smart-Heat App für Zonen, Zeitpläne und Timer. WLAN-Anbindung und App-Funktionen erfordern kompatible Affinity Smart-Heat Controls, die separat erhältlich sind.[^s1] WLAN-Abdeckung an den Standorten der Steuergeräte vorsehen. [[VERIFY: Netzwerkanforderungen (Frequenzband, Signalstärke) — Produktteam]]
 
@@ -300,10 +299,9 @@ E. Steuerleitungen und Netzwerk nach den Anforderungen des Steuergeräteherstell
 **3.5 INBETRIEBNAHME**
 
 A. Jede Zone einschalten; prüfen, dass jeder Heizstrahler seine Betriebsleistung erreicht und jede Steuerstufe (Ein/Aus, Dimmerstufen, Eclipse-Heizstufen und Randbeleuchtung) reagiert.
-B. Prüfen, dass der Wandschalter wie vorgesehen übersteuert.
-C. Smart-Heat App einrichten: Zonen wie in den Plänen benennen, Zeitpläne und Timer nach den Betriebszeiten des Bauherrn.
-D. Jede Fremdsystem-Integration durchgängig testen.
-E. Gemessene Spannung und Stromstärke je Stromkreis im Inbetriebnahmeprotokoll festhalten.
+B. Smart-Heat App einrichten: Zonen wie in den Plänen benennen, Zeitpläne und Timer nach den Betriebszeiten des Bauherrn.
+C. Jede Fremdsystem-Integration durchgängig testen.
+D. Gemessene Spannung und Stromstärke je Stromkreis im Inbetriebnahmeprotokoll festhalten.
 
 **3.6 EINWEISUNG**
 
@@ -326,17 +324,17 @@ Ein paar klare Details in den Plänen sorgen dafür, dass ein eingelassener Heiz
 
 [[DIAGRAM: Schnitt durch eine Holz- oder Putzuntersicht mit eingelassenem Platinum-Heizstrahler im Einbaurahmen, Unterkonstruktion, Platzhalter Hohlraumtiefe, Linie Deckenbekleidung, Anschlussdose, Abstandsmaße als Platzhalter]]
 
-**D2 Ansicht Wandmontage.** Halterung, Montagehöhe über Fertigfußboden, Neigung, Abstand zu Decke und Öffnungen, Leitungseinführung, Lage des Wandschalters.
+**D2 Ansicht Wandmontage.** Halterung, Montagehöhe über Fertigfußboden, Neigung, Abstand zu Decke und Öffnungen, Leitungseinführung.
 
-[[DIAGRAM: Ansicht eines wandmontierten Heizstrahlers mit Platzhalter Montagehöhe (min. laut Anleitung), Neigungswinkel, Platzhalter Deckenabstand, Leitungseinführung, Lage von Wandschalter und Steuergerät]]
+[[DIAGRAM: Ansicht eines wandmontierten Heizstrahlers mit Platzhalter Montagehöhe (min. laut Anleitung), Neigungswinkel, Platzhalter Deckenabstand, Leitungseinführung, Lage des Steuergeräts]]
 
 **D3 Abhängung an Stangen.** Abhängestange oder Eclipse-Einzel-, Doppel- oder gebogene Stange, wirksame Höhe des Heizstrahlers, Befestigung am Tragwerk.
 
 [[DIAGRAM: Schnitt unter einer hohen oder geneigten Decke mit Abhängestange, die einen Heizstrahler auf wirksame Höhe bringt; zweite Ansicht einer Eclipse-Pendelleuchte an Einzel- und Doppelstange]]
 
-**D4 Heizflächenplan.** Positionen der Heizstrahler mit ungefähren Heizflächen über dem Möblierungsplan, Zonen, Stromkreise, Lage von Steuergeräten und Schaltern.
+**D4 Heizflächenplan.** Positionen der Heizstrahler mit ungefähren Heizflächen über dem Möblierungsplan, Zonen, Stromkreise, Lage der Steuergeräte.
 
-[[DIAGRAM: Grundriss einer Restaurantterrasse mit Möblierung, Heizstrahlersymbolen, ungefähren Heizflächen, Zonengrenzen, Stromkreisbezeichnungen und Lage der Affinity-Steuergeräte / Wandschalter]]
+[[DIAGRAM: Grundriss einer Restaurantterrasse mit Möblierung, Heizstrahlersymbolen, ungefähren Heizflächen, Zonengrenzen, Stromkreisbezeichnungen und Lage der Affinity-Steuergeräte]]
 
 ![Eingelassener Heizstrahler in einer weißen Decke an der Küste](img:l-005-022)
 

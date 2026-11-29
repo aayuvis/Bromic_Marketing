@@ -255,7 +255,6 @@ B. Regelaars, zoals aangegeven op de tekeningen:
 1. [Affinity Smart-Heat On/Off-regelaar] – aan/uit-bediening van een of meer verwarmers per zone.
 2. [Affinity Smart-Heat Dimmer-regelaar] – regelbaar vermogen voor Platinum- en Tungsten-verwarmers. [[VERIFY: compatibiliteit van de dimmer per serie en vermogen — productteam]]
 3. [Affinity Smart-Heat Eclipse-regelaar] – warmtestanden en randverlichting voor Eclipse-verwarmers.
-4. Handmatige wandschakelaar per zone, gemonteerd op [__] mm boven de afgewerkte vloer, op een plek die zichtbaar is vanuit de verwarmde ruimte.
 
 C. App: de Bromic Smart-Heat app voor zones, schema's en timers. Voor wifi-verbinding en app-functies zijn compatibele Affinity Smart-Heat Controls nodig, die apart worden verkocht.[^s1] Zorg voor wifi-dekking op de plaatsen van de regelaars. [[VERIFY: netwerkeisen (frequentieband, signaalsterkte) — productteam]]
 
@@ -302,10 +301,9 @@ E. Leg stuurbekabeling en netwerk aan volgens de eisen van de fabrikant van de r
 **3.5 INBEDRIJFSTELLING**
 
 A. Zet elke zone onder spanning; controleer of elke verwarmer zijn werkvermogen haalt en of elke stand van de regelaar reageert (aan/uit, dimniveaus, warmtestanden en randverlichting van de Eclipse).
-B. Controleer en de Bromic Smart-Heat app werkt zoals bedoeld.
-C. Stel de Smart-Heat app in: zones benoemd zoals op de tekeningen, schema's en timers volgens de openingstijden van de opdrachtgever.
-D. Test elke koppeling met systemen van derden van begin tot eind.
-E. Leg de gemeten spanning en stroom per groep vast in het rapport van de inbedrijfstelling.
+B. Stel de Smart-Heat app in: zones benoemd zoals op de tekeningen, schema's en timers volgens de openingstijden van de opdrachtgever.
+C. Test elke koppeling met systemen van derden van begin tot eind.
+D. Leg de gemeten spanning en stroom per groep vast in het rapport van de inbedrijfstelling.
 
 **3.6 INSTRUCTIE**
 
@@ -328,15 +326,15 @@ Een paar heldere details op de tekeningen zorgen ervoor dat een ingebouwde verwa
 
 [[DIAGRAM: doorsnede door een houten of gestukt overstek met een ingebouwde Platinum-verwarmer in zijn inbouwkit, klossen, label voor de diepte van de holte, lijn van de plafondafwerking, aansluitdoos, vrije afstanden als labels]]
 
-**D2 Aanzicht wandmontage.** Beugel, montagehoogte boven de afgewerkte vloer, kantelhoek, vrije afstand tot plafond en openingen, invoer van de leiding, plaats van de wandschakelaar.
+**D2 Aanzicht wandmontage.** Beugel, montagehoogte boven de afgewerkte vloer, kantelhoek, vrije afstand tot plafond en openingen, invoer van de leiding.
 
-[[DIAGRAM: aanzicht van een wandverwarmer met label voor de montagehoogte (minimum volgens de handleiding), kantelhoek, label voor de vrije afstand tot het plafond, leidinginvoer, plaats van wandschakelaar en regelaar]]
+[[DIAGRAM: aanzicht van een wandverwarmer met label voor de montagehoogte (minimum volgens de handleiding), kantelhoek, label voor de vrije afstand tot het plafond, leidinginvoer, plaats van de regelaar]]
 
 **D3 Ophanging aan een pendel.** Pendel of Eclipse-pendel (enkel, dubbel of gebogen), effectieve hoogte van de verwarmer, constructieve bevestiging.
 
 [[DIAGRAM: doorsnede onder een hoog of schuin plafond met een pendel die een verwarmer op effectieve hoogte brengt; tweede aanzicht van een hangende Eclipse aan een enkele en een dubbele pendel]]
 
-**D4 Plan verwarmd oppervlak.** Posities van de verwarmers met het verwarmd oppervlak bij benadering over de meubelopstelling, zones, groepen, plaats van regelaar en schakelaar.
+**D4 Plan verwarmd oppervlak.** Posities van de verwarmers met het verwarmd oppervlak bij benadering over de meubelopstelling, zones, groepen, plaats van de regelaar.
 
 [[DIAGRAM: plattegrond van een eetterras met meubels, symbolen voor de verwarmers, het verwarmd oppervlak bij benadering, zonegrenzen, labels voor de groepen en de plaats van de Affinity-regelaar]]
 

@@ -124,7 +124,6 @@ Ist ein Heizstrahler einmal eingebaut, gehört er dauerhaft zur Architektur, und
 |---|---|---|
 | Stromkreis | Eigener Stromkreis, für Dauerlast bemessen | Platinum nimmt bei 230 V rechnerisch ca. 10,0–19,6 A auf (die US-Produktseite nennt Werte bei 240 V und 208 V)[^s4]; Querschnitt und Absicherung legt der Elektrofachbetrieb nach DIN VDE 0100 fest, siehe [diese Antwort](item:BLD-IN-KB1) |
 | Steuergerät | Affinity On/Off oder Affinity Dimmer | 1, 2 oder 5 Kanäle; die US-Produktseiten nennen 6 kW je Kanal bei 208–277 V; Dimmer in 1-%-Schritten[^s6] [[VERIFY: Kanalleistung der Steuergeräte bei 230 V — Produktteam]] |
-| Wandschalter | Manueller Wandschalter | US-Ausführung 20 A, 120–277 V[^s6] [[VERIFY: Wandschalter für den deutschen Markt — Produktteam]] |
 | Lüfter des Low Clearance Kits | Eigene Versorgung | Der Lüfter des Kits braucht eine eigene Versorgung, getrennt vom Heizstrahler[^s3] |
 | Gebäudeleittechnik oder Hausautomation | Erweiterungsplatine (Expansion Board) | [^s6] |
 

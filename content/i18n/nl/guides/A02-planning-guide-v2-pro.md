@@ -481,12 +481,11 @@ Zoneren is de efficiëntiestrategie: één kanaal per zone die apart opengaat, e
 | Affinity Smart-Heat On/Off | 1, 2, 5 | 6 kW bij 208–277 V; tot 10 gasverwarmers | Elektrisch en ingebouwd gas[^s13] |
 | Affinity Smart-Heat Dimmer | 1, 2, 5 | 6 kW bij 208–277 V; stappen van 1% | Tungsten en Platinum Electric[^s14] |
 | Affinity Smart-Heat Eclipse | 1, 5 | Eén Eclipse-verwarmer | Eclipse[^s15] |
-| Handmatige wandschakelaar | Enkel of dubbel | 20 A, 120–277 V | Alle[^s16] |
 | Uitbreidingskaart | – | Ethernet en 0–10 V naar een GBS; de GBS-modus schakelt de app uit | Geïntegreerde projecten[^s17] |
 
 **Verwarmers op één kanaal:** Tungsten 2000 W × 3, 3000 W × 2, 4000 of 6000 W × 1; Platinum 2300 W × 2, 3400 of 4500 W × 1; Cobalt × 1; Eclipse × 1 op een Eclipse-regelaar; ingebouwd gas tot 10 op een On/Off-regelaar[^s13]. De groep kan een nog lagere grens stellen.
 
-**Schrijf de besturingsfilosofie uit.** Omdat de GBS-modus de app uitschakelt[^s17], kiest u één route en legt u die vast. Bij route A regelen de app schema's en handbediening. Bij route B stuurt het GBS elke zone via de Ethernet- of 0–10 V-interface van de uitbreidingskaart als lokale bediening. Teken de regelaar, de data- en voedingsleidingen en het kanaal van elke zone op de besturingstekening.
+**Schrijf de besturingsfilosofie uit.** Omdat de GBS-modus de app uitschakelt[^s17], kiest u één route en legt u die vast. Bij route A regelt de Bromic Smart-Heat app schema's en handbediening. Bij route B stuurt het GBS elke zone via de Ethernet- of 0–10 V-interface van de uitbreidingskaart. Teken de regelaar, de data- en voedingsleidingen en het kanaal van elke zone op de besturingstekening.
 
 De regelaars zijn IP54, −20 tot 30 °C; wifi 2,4 GHz, Bluetooth ca. 9 m, optioneel Ethernet; UL 60730-1[^s13]. Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, apart verkrijgbaar. De compatibiliteit met Control4, Crestron en Lutron verschilt en kan extra hardware vragen[^s2][^s17]. [[VERIFY: capaciteit van de regelaars, compatibiliteit met Cobalt en gas (specificatietabel tegenover FAQ), en bediening van de Tungsten Freestanding Gas — productteam]]
 
@@ -564,7 +563,7 @@ Plan de ruwbouw terwijl het plafond nog open is, dan gaat de bekabeling er één
 - [ ] Versterkingen en inbouwframes, diepte van de holte gecontroleerd
 - [ ] Groep per verwarmer of groep verwarmers volgens NEN 1010 (in de VS op 125%[^s24]); capaciteit van de meterkast
 - [ ] Aansluitdozen gemaatvoerd, met toegang
-- [ ] Plek van de regelaar, voedings- en dataleidingen; dozen voor wandschakelaars bij de doorgangen
+- [ ] Plek van de regelaar, voedings- en dataleidingen
 - [ ] Gasleiding, afsluiters en voeding bij elke ingebouwde gasverwarmer
 
 ![Een behuizing van een Affinity-regelaar, aangesloten](img:w-connecticut-private-res-tungsten-electric-1)

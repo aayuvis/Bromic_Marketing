@@ -107,7 +107,7 @@ Halten Sie sie auf einer Seite, am Empfang und in der App.
 6. Geruch, Flackern, ausgelöste Sicherungen oder Schäden der Betriebsleitung melden und das betroffene Gerät abschalten.
 
 **Schließen**
-7. Bestätigen, dass alle Zonen in der App oder am Wandschalter aus sind.
+7. Bestätigen, dass alle Zonen in der App oder am Steuergerät aus sind.
 8. Mobile Gasgeräte: Flaschenventil schließen und nach dem Plan Ihres Betriebs lagern.
 9. Störungen für die Wartungsfirma notieren.
 

@@ -59,8 +59,7 @@ export const sectionAA = `<svg viewBox="0 0 450 280" class="dwg" role="img" aria
   <!-- wall-mounted heater on bracket, tilted toward the occupied zone -->
   <line x1="56" y1="${yIn(79)}" x2="70" y2="${yIn(79)}" class="obj"/>
   <g transform="rotate(18 70 ${yIn(76)})"><rect x="66" y="${yIn(79)}" width="24" height="${n(7 * S)}" class="heat"/><line x1="90" y1="${yIn(78)}" x2="90" y2="${yIn(73)}" stroke="${T.flame}" stroke-width="1"/></g>
-  <!-- wall switch and controller -->
-  <rect x="56" y="${yIn(52)}" width="6" height="10" class="cut" style="fill:#fff"/>
+  <!-- controller -->
   <rect x="56" y="${yIn(64)}" width="9" height="14" class="cut" style="fill:#fff"/>
   <!-- dimensions -->
   ${dimV(122, yIn(72), F, '72 IN MIN · AFF', { ext: 82 })}
@@ -68,8 +67,6 @@ export const sectionAA = `<svg viewBox="0 0 450 280" class="dwg" role="img" aria
   <!-- callouts -->
   ${lead(268, yIn(99), 244, 50, 'CEILING-MOUNTED', { anchor: 'end' })}
   ${lead(62, yIn(59), 152, yIn(56), 'AFFINITY CONTROLLER')}
-  ${lead(60, yIn(47), 152, yIn(43), 'MANUAL WALL SWITCH')}
-  <text x="156" y="${yIn(43) + 12}" class="callt sub">VISIBLE FROM THE HEATED AREA</text>
   ${lead(88, yIn(80), 160, yIn(90), 'WALL-MOUNTED')}
   <text x="164" y="${yIn(90) + 11}" class="callt sub">AIM AT THE OCCUPIED ZONE</text>
   <text x="296" y="${F + 26}" class="callt sub" text-anchor="middle">FINISHED FLOOR</text>
@@ -112,8 +109,6 @@ export const zone = (x, name, ctrl, tags) => {
   return `<g><rect x="${x}" y="90" width="${Math.max(tags.length * 44 + 4, 100)}" height="38" class="box"/>
   <text x="${x + 6}" y="104" class="boxt">${ctrl[0]}</text><text x="${x + 6}" y="117" class="boxs">${ctrl[1]}</text>
   <line x1="${x + 6}" y1="128" x2="${x + 6 + (tags.length - 1) * 44 + 18}" y2="128" class="obj"/>${hs}
-  <circle cx="${x + Math.max(tags.length * 44 + 4, 100) - 9}" cy="${80}" r="6" class="box"/><text x="${x + Math.max(tags.length * 44 + 4, 100) - 9}" y="82.5" class="tiny" text-anchor="middle">WS</text>
-  <line x1="${x + Math.max(tags.length * 44 + 4, 100) - 9}" y1="86" x2="${x + Math.max(tags.length * 44 + 4, 100) - 9}" y2="90" class="obj"/>
   <text x="${x}" y="194" class="zonet">${name}</text></g>`;
 };
 export const controls = `<svg viewBox="0 0 450 206" class="dwg" role="img" aria-label="Control zoning diagram: one Affinity controller, the app over Wi-Fi">

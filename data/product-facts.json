@@ -494,9 +494,9 @@
     "controllers": [
      "On/Off",
      "Dimmer",
-     "Eclipse controller",
-     "manual wall switch"
+     "Eclipse controller"
     ],
+    "catalogue_also_lists": "Manual wall switch (bromic.com product page): not recommended (owner, 29 Nov 2026). Never recommend manual switches; the controls are the Affinity controllers and the Bromic Smart-Heat app.",
     "app": "Bromic Smart-Heat app: zones, schedules, timers",
     "app_details": {
      "source": "bromic.com blog, How to Use the New Bromic Heating App (published 16 Sep 2024, updated 23 Jan 2026), read 28 Nov 2026",

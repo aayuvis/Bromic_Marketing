@@ -115,7 +115,6 @@ Bromics Hinweise setzen Mindestmontagehöhen von 1,83 m über dem Boden für die
 Jeder Bromic Heizstrahler kommt mit Affinity Smart-Heat® Controls, und die Steuerung gehört als Teil des Heizstrahlers selbst in die Freigabeunterlagen. Jeder Heizstrahler in den Plänen braucht:
 
 - Ein Affinity Smart-Heat® Steuergerät (On/Off, Dimmer oder das Eclipse Steuergerät für Eclipse Heizstrahler).
-- Einen manuellen Wandschalter.
 - Die Bromic Smart-Heat App für Zonen, Zeitpläne und Timer. WLAN- und App-Funktionen erfordern kompatible Affinity Smart-Heat Controls, die separat erhältlich sind[^s2].
 
 Bei Control4, Crestron oder Lutron hängt die Kompatibilität vom System ab und kann zusätzliche Integrationshardware oder Konfiguration erfordern[^s2]. Legen Sie fest, wer die Schnittstelle liefert, wer die Programmierung übernimmt und wer den Netzwerkanschluss am Steuergerät bereitstellt. Zeigen Sie den Ort des Steuergeräts im Elektroplan, geschützt wie in der Anleitung gefordert, und die Zuordnung der Stromkreise zu den Zonen in der Liste.

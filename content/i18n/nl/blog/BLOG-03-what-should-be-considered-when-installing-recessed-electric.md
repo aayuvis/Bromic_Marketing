@@ -124,7 +124,6 @@ Eenmaal ingebouwd hoort de verwarmer voorgoed bij de architectuur, dus de bedien
 |---|---|---|
 | Groep | Apart, gedimensioneerd voor continue belasting | Bij 230 V neemt Platinum ongeveer 10 A (2300 W), 14,8 A (3400 W) of 19,6 A (4500 W) op (vermogen ÷ 230); de beveiliging volgt NEN 1010. De Amerikaanse stroomwaarden bij 208 en 240 V gelden hier niet[^s4]; achtergrond in [dit antwoord](item:BLD-IN-KB1) |
 | Regelaar | Affinity On/Off of Affinity Dimmer | 1, 2 of 5 kanalen, 6 kW per kanaal (volgens de Amerikaanse productpagina bij 208–277 V); Dimmer in stappen van 1%[^s6] [[VERIFY: uitvoering en kanaalbelasting van de Affinity-regelaars bij 230 V — Bromic Benelux distributor]] |
-| Wandschakelaar | Handmatige wandschakelaar | 20 A, 120–277 V[^s6] |
 | Ventilator van de Low Clearance-kit | Eigen voeding | De koelventilator van de kit heeft een eigen voeding nodig, los van de aansluiting van de verwarmer[^s3] |
 | Gebouwbeheer of domotica | Uitbreidingskaart | [^s6] |
 

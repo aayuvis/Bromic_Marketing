@@ -424,7 +424,6 @@ Zu jedem Heizstrahler gehört seine Steuerung. Lassen Sie die Wärme an einem mi
 |---|---|
 | Heizstrahler | Tungsten, Platinum, Eclipse oder Gas |
 | Affinity Smart-Heat Steuergerät | On/Off, Dimmer oder Eclipse |
-| Wandschalter | Ein und aus an der Tür, laut US-Angaben 20 A, 120–277 V[^s16] |
 | Bromic Smart-Heat App | Zonen, Zeitpläne und Timer, über ein kompatibles Affinity Steuergerät |
 
 - **On/Off-Steuergerät:** schaltet Elektro- oder Gasheizstrahler, mit 1, 2 oder 5 Kanälen[^s13].

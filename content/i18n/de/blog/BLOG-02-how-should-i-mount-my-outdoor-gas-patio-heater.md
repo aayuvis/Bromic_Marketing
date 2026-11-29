@@ -146,7 +146,6 @@ Quellen: Produktseiten[^s3][^s4]. Befestigen Sie Halterungen und Stangen an eine
 Auch Gasheizstrahler sind auf Strom angewiesen, und die US-Produktseiten nennen je Gerät einen Anschluss mit 110 V und 2 A für Zündung und Steuerung[^s3][^s4] [[VERIFY: Versorgungsspannung und Stromaufnahme der Gasmodelle für 230 V in Deutschland — Produktteam]]. Verlegen Sie diesen Stromkreis entlang der Gasleitung.
 
 - **Das Affinity Smart-Heat On/Off-Steuergerät** bietet 1, 2 oder 5 Kanäle mit bis zu 10 Gasheizstrahlern je Kanal[^s6]. Gasheizstrahler kennen nur Ein und Aus und lassen sich nicht dimmen[^s3].
-- **Der manuelle Wandschalter** ist für 20 A, 120–277 V (US-Ausführung) ausgelegt, als Innen- oder Außenset[^s6].
 - **Die Erweiterungsplatine** verbindet das System mit Gebäudeleittechnik oder Hausautomation[^s3].
 - **Die Bromic Smart-Heat App** ergänzt Zonen, Zeitpläne und Timer. WLAN- und App-Funktionen erfordern kompatible Affinity Smart-Heat Steuerungen, die separat erhältlich sind[^s7].
 

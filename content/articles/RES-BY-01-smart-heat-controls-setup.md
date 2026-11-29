@@ -124,7 +124,7 @@ The first week is when your controls become part of everyday life. Work through 
 - **Set one weekday schedule and one weekend schedule,** then fine-tune them after a few evenings outside.
 - **Add a timer** for late nights, so the heat stops when you go in.
 - **Link your voice assistant** and try a few commands from the patio itself, where you will use them most.
-- **Show everyone at home** how to switch the heat on and off by hand, without the app.
+- **Show everyone at home** how to switch the heat on and off in the app.
 - **Keep the installation manual** and the controller model numbers with your house documents.
 
 ## What To Take Away

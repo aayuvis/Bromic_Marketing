@@ -54,7 +54,7 @@ sources:
     verified: true
 ---
 
-Ja. Bromic Heizstrahler arbeiten mit Amazon Alexa und Google Assistant zusammen, und zwar über kompatible Affinity Smart-Heat® Controls, die sie mit der Bromic Smart-Heat App verbinden.[^s1] Ist alles eingerichtet, holen Sie die Wärme mit einem Wort herbei, fassen Heizstrahler zu Zonen zusammen und planen sie passend zu Ihren Abenden. WLAN-, App- und Sprachfunktionen setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind; ohne sie laufen Ihre Heizstrahler über einen manuellen Wandschalter.[^s1]
+Ja. Bromic Heizstrahler arbeiten mit Amazon Alexa und Google Assistant zusammen, und zwar über kompatible Affinity Smart-Heat® Controls, die sie mit der Bromic Smart-Heat App verbinden.[^s1] Ist alles eingerichtet, holen Sie die Wärme mit einem Wort herbei, fassen Heizstrahler zu Zonen zusammen und planen sie passend zu Ihren Abenden. WLAN-, App- und Sprachfunktionen setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind.[^s1]
 
 ## Alles, was Sie für App- und Sprachsteuerung brauchen
 
@@ -63,11 +63,11 @@ Ihr System baut sich in Ebenen auf, von der Wand aufwärts.
 | Ebene | Was es ist | Was es Ihnen bringt |
 |---|---|---|
 | Heizstrahler | Platinum, Tungsten Electric (Coastal und Select) oder Eclipse | Die Wärme |
-| Steuergerät | Affinity Smart-Heat On/Off-, Dimmer- oder Eclipse-Steuergerät (On/Off und Dimmer mit 1, 2 oder 5 Kanälen, je bis 6 kW[^s4]); und der Bromic Smart-Heat App[^s1] | Ein/Aus; der Dimmer ergänzt Leistungsstufen; das Eclipse-Steuergerät steuert Wärme und Licht des Eclipse |
+| Steuergerät | Affinity Smart-Heat On/Off-, Dimmer- oder Eclipse-Steuergerät (On/Off und Dimmer mit 1, 2 oder 5 Kanälen, je bis 6 kW[^s4])[^s1] | Ein/Aus; der Dimmer ergänzt Leistungsstufen; das Eclipse-Steuergerät steuert Wärme und Licht des Eclipse |
 | Bromic Smart-Heat App | Smartphone-App, mit kompatiblen Affinity-Steuergeräten[^s1] | Wärme regeln, einen Timer je Heizstrahler setzen, Szenen nach Wochenplan ausführen, Zonen verwalten, von überall ausschalten; Rollen „Admin“ und „User“ für den Haushalt[^s1][^s3] |
 | Sprache und Smart Home | Amazon Alexa, Google Assistant, Control4, Crestron, Lutron[^s1] | Freihändige Bedienung und Steuerung im ganzen Haus; die Kompatibilität ist unterschiedlich und kann zusätzliche Integrationshardware oder Konfiguration erfordern[^s1] |
 
-Ein manueller Wandschalter ist für sich genommen eine vollständige, funktionierende Steuerung, auch wenn er sich nicht mit der App oder mit Sprachassistenten verbindet. [[VERIFY: welche Affinity-Steuergeräte WLAN-fähig sind und welche Heizstrahler jedes Steuergerät unterstützt — Produktteam]]
+[[VERIFY: welche Affinity-Steuergeräte WLAN-fähig sind und welche Heizstrahler jedes Steuergerät unterstützt — Produktteam]]
 
 ## Zonen, die zu Ihrem Leben draußen passen
 
@@ -122,12 +122,12 @@ Affinity-Steuergeräte sind als kompatibel mit Control4, Crestron und Lutron gel
 
 In der ersten Woche wird Ihre Steuerung Teil des Alltags. Gehen Sie diese Liste einmal durch, solange Ihr Installateur noch erreichbar ist.
 
-- **Am ersten Tag** jeden Heizstrahler über sein Steuergerät oder seinen Wandschalter testen und notieren, welcher Schalter welchen Heizstrahler bedient.
+- **Am ersten Tag** jeden Heizstrahler über sein Steuergerät und die Bromic Smart-Heat App testen und notieren, welcher Kanal welchen Heizstrahler bedient.
 - **Die Zonen in der App** nach den Orten benennen, an denen Sie zusammenkommen – Tisch, Lounge, Küche –, statt nach den Stromkreisnummern.
 - **Einen Zeitplan für Werktage und einen fürs Wochenende festlegen** und beide nach einigen Abenden draußen verfeinern.
 - **Einen Timer ergänzen** für lange Abende, damit die Wärme endet, wenn Sie hineingehen.
 - **Ihren Sprachassistenten verknüpfen** und ein paar Befehle direkt auf der Terrasse ausprobieren, wo Sie sie am meisten nutzen werden.
-- **Allen im Haushalt zeigen,** wie man die Wärme ohne App von Hand ein- und ausschaltet.
+- **Allen im Haushalt zeigen,** wie man die Wärme in der App ein- und ausschaltet.
 - **Die Installationsanleitung** und die Modellnummern der Steuergeräte bei Ihren Hausunterlagen aufbewahren.
 
 ## Was Sie mitnehmen sollten
@@ -152,7 +152,7 @@ Ja. Die Bromic Smart-Heat App setzt Timer und Zeitpläne, mit kompatiblen Affini
 ### Kann ich die Heizstrahler steuern, wenn ich nicht zu Hause bin?
 Ja. Sobald das Steuergerät per WLAN oder Ethernet verbunden ist, regelt die App die Wärme, verwaltet Zonen und schaltet Heizstrahler von überall aus.[^s1][^s3]
 
-### Funktioniert der Wandschalter noch, wenn das WLAN ausfällt?
+### Funktionieren die Heizstrahler noch, wenn das WLAN ausfällt?
 [[VERIFY: Verhalten der manuellen Übersteuerung bei Affinity-Steuergeräten ohne Netzwerk — Produktteam]]
 
 ### Kann ich vorhandene Heizstrahler um eine App-Steuerung ergänzen?

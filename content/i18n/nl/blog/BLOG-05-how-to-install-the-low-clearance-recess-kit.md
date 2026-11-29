@@ -161,7 +161,6 @@ Elke kit wordt geïnstalleerd met twee voedingen en een Affinity Smart-Heat-rege
 | Groep voor de verwarmer | Apart, gedimensioneerd voor continue belasting volgens NEN 1010; zie [dimensionering van de beveiliging](item:BLD-IN-KB1) en [aardlekbeveiliging](item:BLD-BY-KB1) |
 | Koelventilator van de kit | Een eigen, aparte voeding, los van de verwarmer[^s3] |
 | Regelaar | Affinity On/Off of Affinity Dimmer: 1, 2 of 5 kanalen, 6 kW per kanaal (de Amerikaanse productpagina noemt 208–277 V)[^s5] [[VERIFY: uitvoering en kanaalbelasting van de Affinity-regelaars bij 230 V — Bromic Benelux distributor]] |
-| Schakelaar | Handmatige wandschakelaar, 20 A, 120–277 V[^s5] |
 
 De Bromic Smart-Heat app voegt zones, schema's en timers toe; voor wifi- en app-functies zijn compatibele Affinity Smart-Heat Controls nodig, die apart worden verkocht[^s6]. Een aansluitschema voor de kit met Affinity staat op de productpagina van de kit[^s3], en de technische ondersteuning van Bromic helpt u altijd graag verder via [bromic.nl](https://www.bromic.nl/).
 

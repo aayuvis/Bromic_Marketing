@@ -96,7 +96,6 @@ Bromic-verwarmers worden onderdeel van een slim huis via Affinity Smart-Heat-reg
 | App en spraak (Alexa, Google Home) | Affinity On/Off-, Dimmer- of Eclipse-regelaar op wifi | Geen uitbreidingsprint nodig[^s1]. Apple Home wordt niet ondersteund[^s4] |
 | Domoticasysteem voor het hele huis (Control4, Crestron, Lutron en andere) | Affinity-regelaar plus uitbreidingsprint | 0–10 V en Ethernet; de compatibiliteit verschilt per systeem en kan extra integratiehardware of configuratie vragen[^s3] |
 | Gebouwbeheersysteem (GBS/BMS) | Affinity-regelaar plus uitbreidingsprint, in BMS-modus | Het GBS neemt de besturing over en de app wordt uitgeschakeld[^s1][^s4] |
-| Geen automatisering | Handbediende wandschakelaar | Aan en uit aan de muur; geen app of spraak |
 
 Bromic noemt daarnaast Domotica en Josh.ai als compatibele platforms.[^s2] [[VERIFY: geteste integraties, drivers of modules voor Control4, Crestron, Lutron, Domotica en Josh.ai, en of 0–10 V de enige interface is — productteam]]
 

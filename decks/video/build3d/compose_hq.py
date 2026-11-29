@@ -71,7 +71,7 @@ def tint_plate(a, name, t):
     w = f(m['x'])[..., None]; b = shots.beat_at(T, t)[0]
     col = WARM * w + COOL * (1 - w)
     strength = (0.50 * w + 0.42 * (1 - w)) if b == KIT else 0.50 * w
-    if os.environ.get('LOOK', '5') == '5': strength = strength * (0.45 if b == KIT else 0.35)      # subtle: the haze and wisps carry it
+    if os.environ.get('LOOK', '5') == '5': strength = strength * (0.0 if b == KIT else 0.25)      # subtle: the haze and wisps carry it
     al = (cav[..., None] * strength)
     lum = a.mean(axis=2, keepdims=True) / 255
     return a * (1 - al) + (col * (0.55 + 0.6 * lum)) * al
@@ -497,7 +497,7 @@ def scrim(im, c, a):
     return Image.fromarray(np.clip(x * (1 - a * np.clip(1 - r, 0, 1) ** 1.5)[..., None], 0, 255).astype(np.uint8))
 
 _lut = []
-def filmic(im, vignette=0.10, grain=0.0035, white_clean=False):
+def filmic(im, vignette=0.10, grain=0.0035, white_clean=False, warm=True):
     """A gentle filmic curve (soft toe and shoulder), a slight vignette and very fine grain, dithered so whites never band."""
     if not _lut:
         x = np.linspace(0, 1, 256)
@@ -506,7 +506,7 @@ def filmic(im, vignette=0.10, grain=0.0035, white_clean=False):
         _lut.append(np.clip(y, 0, 1).astype(np.float32))
     a = np.asarray(im).astype(np.float32) / 255
     if not white_clean: a = np.interp(a, np.linspace(0, 1, 256), _lut[0]).astype(np.float32)
-    mid = 4 * a * (1 - a); a = a * (1 + mid * (np.array([1.022, 1.0, 0.968], np.float32) - 1))   # warm evening, midtones only
+    if warm: mid = 4 * a * (1 - a); a = a * (1 + mid * (np.array([1.022, 1.0, 0.968], np.float32) - 1))   # warm evening, midtones only
     H, W = a.shape[:2]
     if vignette:
         yy, xx = np.ogrid[0:H, 0:W]; r = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
@@ -520,7 +520,7 @@ def filmic(im, vignette=0.10, grain=0.0035, white_clean=False):
 # ---- airflow as soft wisps (streamlines), not dots and rays
 WISP_K = [(rng.uniform(0.005, 0.085), rng.uniform(-0.05, 0.10), rng.uniform(0, 6.28), rng.uniform(0.8, 1.2)) for _ in range(34)]
 WISP_N = [(rng.uniform(-0.56, 0.56), rng.uniform(-0.02, 0.10), rng.uniform(0, 6.28), rng.uniform(0.7, 1.3), rng.uniform(0, 1)) for _ in range(30)]
-AIRC, WARMC = np.array([118, 176, 232], float), np.array([255, 150, 82], float)
+AIRC, WARMC = np.array([128, 168, 205], float), np.array([236, 128, 72], float)
 def _seg_lines(pts, cols, alphas, width, crop, t, scale):
     out = []; prev = None
     for p, c, a in zip(pts, cols, alphas):
@@ -540,8 +540,8 @@ def wisps_kit(t, spin_in=1.0, crop=None, scale=1.0):
             ph_ = (s_ / 0.42 - 0.55 * sp * t + ph / 6.283) % 1.0
             pk = ph_ ** 3                                   # a streak: bright head, long soft tail behind it
             a = (0.06 + 0.50 * pk) * clamp(s_ / 0.15) * clamp((PL - s_) / 0.2) * spin_in
-            pts.append((x, y_, z)); cols.append(AIRC + (WARMC - AIRC) * 0.6 * w); al.append(a * 0.75)
-        lines += _seg_lines(pts, cols, al, 4, crop, t, scale)
+            pts.append((x, y_, z)); cols.append(AIRC); al.append(a * 0.85)          # one soft cool tone
+        lines += _seg_lines(pts, cols, al, 2, crop, t, scale)
     return lines
 def wisps_nokit(t, u, crop=None, scale=1.0):
     """Heat behind the heater with nowhere to go: warm wisps rise off the heater's back, turn under the deck and spread, building up."""
@@ -558,8 +558,8 @@ def wisps_nokit(t, u, crop=None, scale=1.0):
             else:
                 r = (v - 0.45) / 0.55; x = x0 + side * 0.55 * r + 0.02 * math.sin(r * 7 + ph + 1.3 * t); z = TOP - 0.022 - 0.01 * math.sin(r * 9 + ph + t)
             pk = (0.5 + 0.5 * math.sin(2 * math.pi * (v / 0.3 - 0.4 * t) + ph)) ** 2
-            pts.append((max(-1.5, min(1.5, x)), y, z)); cols.append(WARMC); al.append((0.12 + 0.5 * pk) * clamp(v / 0.08) * 0.8)
-        lines += _seg_lines(pts, cols, al, 4, crop, t, scale)
+            pts.append((max(-1.5, min(1.5, x)), y, z)); cols.append(WARMC); al.append((0.10 + 0.5 * pk) * clamp(v / 0.08) * 0.75)
+        lines += _seg_lines(pts, cols, al, 2, crop, t, scale)
     return lines
 def radiant(t, strength, size=(1920, 1080), crop=None):
     """Radiant heat as a soft warm wash falling from the heater face toward the seats (no rays)."""
@@ -585,8 +585,8 @@ def haze(t, u, size=(1920, 1080), crop=None):
     sh = int(t * 6) % _hz['n'][0].shape[1]
     n = 0.65 * np.roll(_hz['n'][0], sh, 1) + 0.35 * np.roll(_hz['n'][1], -2 * sh, 1)
     n = cv2.resize(n, (W, H)); n = (n - n.min()) / (n.max() - n.min() + 1e-6)
-    a = m * (0.15 + 0.85 * g) * (0.55 + 0.45 * n) * 0.55 * E(clamp((u - 0.15) / 0.6))
-    a = cv2.GaussianBlur(a, (0, 0), 6)
+    a = m * (0.10 + 0.90 * g) * (0.6 + 0.4 * n) * 0.30 * E(clamp((u - 0.15) / 0.6))
+    a = cv2.GaussianBlur(a, (0, 0), 3)
     out = np.zeros((H, W, 4), np.uint8); out[..., 0], out[..., 1], out[..., 2] = 255, 132, 60; out[..., 3] = np.clip(a * 255, 0, 255)
     return Image.fromarray(out, 'RGBA')
 
@@ -616,10 +616,9 @@ def frame_h(f):
     rl = []
     if LOOK5 and b in (NOKIT, KIT):
         if b == NOKIT: im = over(im, haze(t, u))
-        im = add_light(im, radiant(t, 1.0), 1.0)
         wl = wisps_nokit(t, u) if b == NOKIT else wisps_kit(t, clamp(bt / shots.SPINUP))
-        halo, core = glow_layer((1920, 1080), [], wl, 7)
-        im = add_light(im, halo, 1.6); im = over(im, core.filter(ImageFilter.GaussianBlur(1.2)))
+        halo, core = glow_layer((1920, 1080), [], wl, 2.5)
+        im = over(im, halo); im = over(im, core)
     elif b == NOKIT:
         dots, lines = trail_dots(particles_nokit(t, u), particles_nokit(t - 0.12, u - 0.12 / D), t)
         rl = ray_lines(t, 0.6)
@@ -685,7 +684,7 @@ def frame_h(f):
             d.line((x + 18 - r * 0.7, y + r * 0.7, x + 18 + r * 0.7, y - r * 0.7), fill=(*FLAME, int(255 * a)), width=5)
             text(d, (x + 56, y - 10), 'Not how to install', LS(28, True), FLAME, 'lm', a)
             text(d, (x + 56, y + 20), 'Always use the kit for your model', LS(20), INK, 'lm', a)
-        (legend5 if LOOK5 else legend)(d, clamp((bt - 1.0) / 0.6), 1500, 930)
+        (None if LOOK5 else legend(d, clamp((bt - 1.0) / 0.6), 1500, 930))
         if not LOOK5: colour_key(d, clamp((bt - 1.6) / 0.6), 1500, 862)
     if b == KIT:
         kicker(d, 'With the low-clearance recess kit', clamp(bt / 0.6)); title(d, 'Dual Fan-Ventilated. The Cavity Stays Cool.', 0.3, bt, size=52)
@@ -693,11 +692,11 @@ def frame_h(f):
         callout(d, t, (-0.5885, -0.02, 0.12), 'Dual cooling fans', (-60, -150), clamp((bt - 1.0) / 1.2) * clamp((s2 - 0.2 - bt) / 0.5))
         a = clamp((bt - s2 + 0.3) / 1.0) * clamp((s3 + 0.4 - bt) / 0.5)
         callout(d, t, (0.0, -0.02, 0.053), 'Radiant barrier', (40, 150), a)
-        if a > 0: text(d, (960, 200), 'The radiant barrier reduces heat build-up in the cavity', LS(30, True), (40, 100, 170), 'mm', a)
+        if a > 0: text(d, (960, 200), 'The radiant barrier reduces heat build-up in the cavity', LS(30, True), INK if LOOK5 else (40, 100, 170), 'mm', a)
         a = clamp((bt - 1.6) / 1.0) * clamp((s2 - 0.3 - bt) / 0.5)
-        if a > 0: text(d, (960, 200), 'The cavity cools as the air flows', LS(30, True), (40, 100, 170), 'mm', a)
+        if a > 0: text(d, (960, 200), 'The cavity cools as the air flows', LS(30, True), INK if LOOK5 else (40, 100, 170), 'mm', a)
         callout(d, t, (0.45, -0.02, -0.05), 'Radiant heat, down to the seats', (-300, 175), clamp((bt - s3 - 0.2) / 1.0) * clamp((D - bt) / 0.4))
-        (legend5 if LOOK5 else legend)(d, clamp((bt - 1.0) / 0.6), 1500, 930)
+        (None if LOOK5 else legend(d, clamp((bt - 1.0) / 0.6), 1500, 930))
         if not LOOK5: colour_key(d, clamp((bt - 1.6) / 0.6), 1500, 862)
     if b == PROT:
         kicker(d, 'Built-in protection', clamp(bt / 0.6)); title(d, 'Over-Temperature Cut-Out', 0.3, bt)
@@ -709,8 +708,9 @@ def frame_h(f):
         if b in (OPEN, END):
             k = heater_on(t) if b == OPEN else 1.0
             if b != OPEN or t - T['start'][OPEN] >= PH_END: im = shimmer(im, t, k)
-        if b not in (APP,) and not (b == OPEN and t - T['start'][OPEN] < PH_XF0): im = bloom(im, 0.22 if b != EXPL else 0.12)
-        im = filmic(im, 0.0 if b in (EXPL, APP) else 0.10, 0.0030 if b in (EXPL, APP) else 0.0038, white_clean=b in (EXPL, APP))
+        tech = b in (CEIL, EXPL, NOKIT, KIT, PROT)
+        if b in (OPEN, END) and not (b == OPEN and t - T['start'][OPEN] < PH_XF0): im = bloom(im, 0.22)
+        im = filmic(im, 0.0 if tech or b == APP else 0.10, 0.0025 if tech or b == APP else 0.0038, white_clean=tech or b == APP, warm=not tech and b != APP)
         return over(im, reduce(L, (1920, 1080)))              # type and logo laid on after the grain: crisp
     im = over(im, reduce(L, (1920, 1080)))
     return grade_v(im, b)

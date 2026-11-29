@@ -72,7 +72,7 @@ Ja, als de verwarmer op een Affinity Smart-Heat-regelaar draait. De Bromic app g
 - [ ] Bluetooth aan, binnen 9 m van de regelaar, voor de installatie[^s1]
 - [ ] De regelaar op 2,4 GHz-wifi of ethernet voor bediening van buitenshuis[^s1][^s2]
 
-De app werkt alleen met Affinity-regelaars, niet met de oudere afstandsbedieningen van Bromic.[^s1] Een wandschakelaar blijft ernaast als eenvoudige bediening ter plaatse.
+De app werkt alleen met Affinity-regelaars, niet met de oudere afstandsbedieningen van Bromic.[^s1]
 
 ![Affinity Smart-Heat Dimmer met 5 kanalen en een telefoon met de Bromic app](img:w-affinity-dimmer-5ch)
 

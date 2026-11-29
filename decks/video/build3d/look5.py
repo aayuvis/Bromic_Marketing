@@ -155,7 +155,7 @@ def apply(sc, M, meshes):
         n = o.data.materials[0].name
         for k in ('board', 'timber', 'deck', 'beam'):
             if n == k or n == M[k].name: o.data.materials.clear(); o.data.materials.append(new[k])
-    room = {'wall': plaster('wall5', (0.80, 0.80, 0.79)), 'floor': plaster('floor5', (0.66, 0.66, 0.65), 0.6, 6.0, 0.10),
+    room = {'wall': plaster('wall5', (0.80, 0.80, 0.79)), 'floor': plaster('floor5', (0.86, 0.86, 0.86), 0.7, 6.0, 0.04),
             'table': timber('table5', (0.30, 0.18, 0.10), (0.48, 0.31, 0.18), board=0.15, plain=True)}
     for o in sc.objects:
         if o.type == 'MESH' and o.data.materials and o.data.materials[0].name in room:

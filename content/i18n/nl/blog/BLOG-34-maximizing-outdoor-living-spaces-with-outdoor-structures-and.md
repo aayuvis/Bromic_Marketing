@@ -118,7 +118,7 @@ Lamellendaken en pergolaframes hebben meestal weinig inbouwdiepte. De [Low-Clear
 
 ## Bediening die samen met het dak wordt gepland
 
-Je bediening verdient vanaf het begin een plek in het plan. Een Affinity Smart-Heat On/Off- of Dimmer-regelaar bedient elektrische verwarmers per zone, met schema's en timers in de Bromic Smart-Heat app, terwijl een handmatige wandschakelaar de eenvoudigste keuze is.[^s2][^s3] Wifi- en appfuncties vragen om compatibele Affinity-bediening, die apart wordt verkocht.[^s4] Lopen de verlichting en lamellen van de constructie al via een domoticasysteem, dan koppelt de Affinity-uitbreidingskaart ook de verwarmers daaraan. Bekijk het [overzicht van de bediening](https://www.bromic.com/controls/) (Engelstalig) voor de hele reeks.
+Je bediening verdient vanaf het begin een plek in het plan. Een Affinity Smart-Heat On/Off- of Dimmer-regelaar bedient elektrische verwarmers per zone, met schema's en timers in de Bromic Smart-Heat app.[^s2][^s3] Wifi- en appfuncties vragen om compatibele Affinity-bediening, die apart wordt verkocht.[^s4] Lopen de verlichting en lamellen van de constructie al via een domoticasysteem, dan koppelt de Affinity-uitbreidingskaart ook de verwarmers daaraan. Bekijk het [overzicht van de bediening](https://www.bromic.com/controls/) (Engelstalig) voor de hele reeks.
 
 ## Voordat de constructie wordt gebouwd
 

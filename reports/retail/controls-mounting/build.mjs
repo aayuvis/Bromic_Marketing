@@ -57,17 +57,11 @@ const ctlDiagram = `<svg viewBox="0 0 678 240" class="dwg" role="img" aria-label
   <!-- the per-channel limit, marked -->
   <text x="8" y="196" class="flamet">UP TO 6 kW A CHANNEL</text><text x="8" y="208" class="boxs">AT 208–277 V · ADD UP EACH CHANNEL</text>
   <path d="M136 192 H262 V146" stroke="${T.flame}" stroke-width=".8" fill="none" marker-end="url(#arF)"/>
-  <!-- wall switch -->
-  <path d="M404 128 H470 V140" class="run"/>
-  <rect x="457" y="140" width="26" height="38" rx="2" class="box"/><rect x="465" y="149" width="10" height="20" rx="1.5" class="box"/>
-  <text x="470" y="192" class="boxt" text-anchor="middle">MANUAL WALL SWITCH</text>
-  <text x="470" y="203" class="boxs" text-anchor="middle">20 A · 120–277 V</text>
-  ${bub(494, 136, 3)}
   <!-- app -->
   <rect x="600" y="6" width="54" height="96" rx="8" class="box"/>
   <rect x="604" y="14" width="46" height="78" rx="2" class="scr"/>
   ${[0, 1, 2].map((i) => `<text x="608" y="${27 + i * 23}" class="tiny">ZONE ${i + 1}</text><line x1="608" y1="${34 + i * 23}" x2="646" y2="${34 + i * 23}" class="thin"/><circle cx="${630 - i * 10}" cy="${34 + i * 23}" r="2.8" fill="#fff" stroke="${T.flame}" stroke-width=".9"/>`).join('')}
-  ${bub(592, 10, 4)}
+  ${bub(592, 10, 3)}
   <text x="676" y="116" class="boxt" text-anchor="end">BROMIC APP</text>
   <text x="676" y="127" class="boxs" text-anchor="end">ZONES · SCHEDULES · TIMERS</text>
   <text x="676" y="144" class="boxs" text-anchor="end">ALEXA · GOOGLE ASSISTANT</text>
@@ -82,7 +76,7 @@ const ctlDiagram = `<svg viewBox="0 0 678 240" class="dwg" role="img" aria-label
   <rect x="306" y="190" width="72" height="30" rx="2" class="box"/>
   ${[0, 1, 2, 3, 4].map((i) => `<rect x="${316 + i * 11}" y="212" width="6" height="5" class="thin"/>`).join('')}
   <text x="342" y="204" class="tiny" text-anchor="middle">EXPANSION BOARD</text>
-  ${bub(296, 190, 5)}
+  ${bub(296, 190, 4)}
   <path d="M378 212 H530" class="run" marker-end="url(#arD)"/>
   <text x="536" y="200" class="boxt">BUILDING SYSTEMS</text><text x="536" y="211" class="boxs">ETHERNET · 0–10 V</text>
   <text x="536" y="222" class="boxs">BUILT INTO 5-CHANNEL UNITS</text><text x="536" y="233" class="boxs">BMS MODE TURNS THE APP OFF</text>
@@ -238,7 +232,7 @@ const controls = `<section class="page light">
   <figure class="panel sys">
     <div class="hdr"><span class="lbl">HOW A SYSTEM FITS TOGETHER</span><span class="lbl r">ILLUSTRATIVE · TWO-CHANNEL DIMMER</span></div>
     ${ctlDiagram}
-    <p class="order"><span>1</span> HEATERS <i>→</i> <span>2</span> AFFINITY CONTROLLER <i>→</i> <span>3</span> MANUAL WALL SWITCH <i>→</i> <span>4</span> BROMIC APP <i>·</i> <span>5</span> EXPANSION BOARD</p>
+    <p class="order"><span>1</span> HEATERS <i>→</i> <span>2</span> AFFINITY CONTROLLER <i>→</i> <span>3</span> BROMIC APP <i>·</i> <span>4</span> EXPANSION BOARD</p>
   </figure>
   <div class="sec"><div class="hdr"><span class="lbl">ON/OFF, DIMMER OR ECLIPSE</span><span class="lbl r">EVERY CONTROLLER IS SOLD SEPARATELY</span></div>${cards}</div>
   <div class="sec mxw"><div class="hdr"><span class="lbl">WHAT TO QUOTE WITH EACH SERIES</span><span class="lbl r">CONTROLS ARE REQUIRED ON EVERY HEATER</span></div>${quote}

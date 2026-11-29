@@ -118,7 +118,7 @@ Lamellendächer und Pergolarahmen haben meist flache Hohlräume. Das [Low-Cleara
 
 ## Eine Steuerung, geplant zusammen mit dem Dach
 
-Ihre Steuerung verdient von Anfang an einen Platz im Plan. Ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät betreibt elektrische Heizstrahler nach Zonen, mit Zeitplänen und Timern in der Bromic Smart-Heat App, während ein manueller Wandschalter die einfachste Wahl ist.[^s2][^s3] WLAN- und App-Funktionen setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind.[^s4] Laufen Licht und Lamellen der Konstruktion bereits über ein Hausautomationssystem, bindet die Affinity-Erweiterungsplatine auch die Heizstrahler dort ein. In der [Übersicht zur Steuerung](https://www.bromic.com/controls/) (auf Englisch) finden Sie die gesamte Serie.
+Ihre Steuerung verdient von Anfang an einen Platz im Plan. Ein Affinity Smart-Heat On/Off- oder Dimmer-Steuergerät betreibt elektrische Heizstrahler nach Zonen, mit Zeitplänen und Timern in der Bromic Smart-Heat App.[^s2][^s3] WLAN- und App-Funktionen setzen kompatible Affinity-Steuergeräte voraus, die separat erhältlich sind.[^s4] Laufen Licht und Lamellen der Konstruktion bereits über ein Hausautomationssystem, bindet die Affinity-Erweiterungsplatine auch die Heizstrahler dort ein. In der [Übersicht zur Steuerung](https://www.bromic.com/controls/) (auf Englisch) finden Sie die gesamte Serie.
 
 ## Bevor die Konstruktion gebaut wird
 

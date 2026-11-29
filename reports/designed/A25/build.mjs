@@ -124,7 +124,6 @@ const ctl = [
   ['Affinity Smart-Heat On/Off controller', 'Switches heaters on and off by zone, by app.', '6 kW per channel at 208–277 V; IP54 enclosure.', 6],
   ['Affinity Smart-Heat Dimmer controller', 'Sets heat output by zone, so owners turn it down on mild nights.', '6 kW per channel at 208–277 V.', 6],
   ['Affinity Eclipse controller', 'Runs Eclipse heat and rim lighting.', 'One Eclipse heater per channel.', 6],
-  ['Manual wall switch', 'Local on and off, single or dual.', '20 A, 120–277 V; indoor or outdoor kit.', 6],
   ['Bromic Smart-Heat app', 'Zones, schedules and timers from a phone.', 'Wi-Fi coverage at the controller.', 7],
   ['Affinity expansion board', 'Ethernet and 0–10 V for a building management or home automation system.', 'Built into the 5-channel controller; BMS mode turns off the app.', 6],
 ];
@@ -153,7 +152,7 @@ const p4 = sheet(DOC, 4, {
     </table>
     <p class="fn">Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately. The controls connect to Amazon Alexa and Google Assistant, and to Control4, Crestron and Lutron systems; compatibility varies by system and may need extra integration hardware or configuration.${sup(7)} The controllers are certified to UL 60730-1 and CAN/CSA E60730-1.${sup(6)} Compatibility of each controller with each Platinum and Tungsten wattage and voltage: ${TC}</p>
   </div>
-  <div class="x blk s4-dwg">${fig(controls, 'C', 'CONTROL ZONING · TYPICAL', 'ONE CONTROLLER CHANNEL AND ONE WALL SWITCH (WS) PER ZONE · APP OVER WI-FI')}</div>
+  <div class="x blk s4-dwg">${fig(controls, 'C', 'CONTROL ZONING · TYPICAL', 'ONE CONTROLLER CHANNEL PER ZONE · APP OVER WI-FI')}</div>
   <div class="x blk s4-pq"><p class="pullq">The warmth is always exactly where, and when, your client wants it.</p></div>
   `,
 });
@@ -163,7 +162,7 @@ const pre = [
   'Supply voltage confirmed for every heater (208, 240 or 277 V).',
   'One dedicated circuit per heater or per controller channel, sized from the installation manual and the code.',
   'Controller location chosen: dry, reachable, inside Wi-Fi range if the app is used.',
-  'Box and cable run to every wall switch.',
+  'The local disconnecting means your electrician provides where the electrical code requires it, located on the plan.',
   `Recess framing or suspension pole fixing agreed with the builder.${sup(4)}`,
   'Integration with the home or building system confirmed with the integrator.',
 ];

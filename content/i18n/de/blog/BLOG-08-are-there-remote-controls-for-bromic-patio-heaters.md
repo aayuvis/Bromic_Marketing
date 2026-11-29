@@ -105,10 +105,9 @@ Ihre Wahl hängt von der Energieart ab, davon, ob Sie die Wärme dimmen möchten
 | Affinity On/Off | Platinum und Tungsten, Gas oder Elektro; Cobalt Electric[^s2] | 1, 2 oder 5 | 6 kW bei 208–277 V, also auch bei 230 V; bis zu 10 Gasheizstrahler[^s2] | Volle Leistung oder aus, über App, Sprache oder Zeitpläne |
 | Affinity Dimmer | Platinum und Tungsten Electric; laut Bromic-FAQ auch Cobalt[^s3] | 1, 2 oder 5 | 6 kW[^s3] | Leistung in 1-%-Schritten, dazu App, Sprache und Zeitpläne[^s1] |
 | Affinity Eclipse Steuergerät | Eclipse Electric[^s4] | 1 oder 5 | Ein Eclipse Heizstrahler; 4 kW bei 220–240 V beim 1-Kanal-Gerät[^s4] | Wärme und Ringbeleuchtung über eine Steuerung |
-| Manueller Wandschalter | Tungsten und Platinum, Gas oder Elektro[^s5] | Einfach oder zweifach | 20 A, 120–277 V (US-Ausführung)[^s5] | Ein und aus an der Wand; keine App |
 | Affinity Erweiterungsplatine | 1- und 2-Kanal On/Off und Dimmer; im 5-Kanal-Gerät integriert[^s6] | – | – | Ethernet und 0–10 V für Hausautomation oder Gebäudeleittechnik |
 
-[[VERIFY: Kapazitäten der Steuergeräte und Kompatibilität der Heizstrahler, einschließlich Cobalt und Gas in der Spezifikationstabelle des On/Off; Ausführung des Wandschalters für 230 V in Deutschland — Produktteam]]
+[[VERIFY: Kapazitäten der Steuergeräte und Kompatibilität der Heizstrahler, einschließlich Cobalt und Gas in der Spezifikationstabelle des On/Off — Produktteam]]
 
 ## Wie viele Heizstrahler sich einen Kanal teilen
 
@@ -126,7 +125,7 @@ Bromics Kompatibilitätstabelle nennt diese Anzahl je Kanal für On/Off- und Dim
 
 Zwei Platinum Heizstrahler mit 2300 W können sich also einen Kanal teilen, während zwei Tungsten mit 6000 W ein 2-Kanal-Steuergerät brauchen.[^s2] Bei einem 2-Kanal-On/Off lassen sich die beiden Heizelemente eines Platinum mit 4500 W oder eines Tungsten mit 4000/6000 W getrennt schalten.[^s2] [[VERIFY: Anzahl je Kanal bei 230 V (die US-Angaben gelten für 208 V und 277 V) — Produktteam]]
 
-<div class="diagram">Diagramm: ein 2-Kanal Affinity Dimmer; Kanal 1 versorgt zwei Platinum Heizstrahler mit 2300 W über dem Tisch, Kanal 2 einen Tungsten mit 4000 W über der Lounge; Wandschalter und Smartphone als die beiden Bedienwege.</div>
+<div class="diagram">Diagramm: ein 2-Kanal Affinity Dimmer; Kanal 1 versorgt zwei Platinum Heizstrahler mit 2300 W über dem Tisch, Kanal 2 einen Tungsten mit 4000 W über der Lounge; Steuergerät und die Bromic Smart-Heat App auf dem Smartphone als Bedienwege.</div>
 
 ## Die früheren Steuergeräte, die Affinity ersetzt
 
@@ -157,7 +156,7 @@ Affinity-Steuerungen sind App-basiert und haben keine physische Fernbedienung.[^
 Die Einrichtung läuft über Bluetooth in bis zu ca. 9 m Entfernung, während Fernsteuerung, Zeitpläne und Sprachsteuerung 2,4-GHz-WLAN oder Ethernet brauchen.[^s2] Unser Beitrag [So nutzen Sie die Bromic Heating App (auf Englisch)](https://www.bromic.com/blog/how-to-use-the-new-bromic-heating-app/) führt Sie hindurch.
 
 ### Lassen sich Gasheizstrahler dimmen?
-Nein. Gasheizstrahler laufen am On/Off-Steuergerät oder an einem Wandschalter, mit voller Leistung oder aus.[^s2][^s3]
+Nein. Gasheizstrahler laufen am On/Off-Steuergerät und mit der Bromic Smart-Heat App, mit voller Leistung oder aus.[^s2][^s3]
 
 ### Kann eine App alle meine Steuergeräte bedienen?
 Ja. Bromic begrenzt weder die Zahl der Heizstrahler je Standort noch die Zahl der Standorte je Konto.[^s9]

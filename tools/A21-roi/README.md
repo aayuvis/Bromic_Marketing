@@ -145,8 +145,8 @@ The Assumptions line says so on the page, and the report lists every assumption 
 
 ## Controls
 
-The running-cost heater is Platinum Smart-Heat Electric 4500W with Affinity Smart-Heat Dimmer or On/Off controller and a wall
-switch per zone, and the Bromic Smart-Heat app. Wi-Fi and app features require compatible Affinity Smart-Heat controls, sold
+The running-cost heater is Platinum Smart-Heat Electric 4500W with Affinity Smart-Heat Dimmer or On/Off controller and the
+Bromic Smart-Heat app. Wi-Fi and app features require compatible Affinity Smart-Heat controls, sold
 separately. The answer card names the heaters with their controller; the report adds the app with the
 Wi-Fi and app note.
 

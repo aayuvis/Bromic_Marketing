@@ -145,7 +145,7 @@ Homes and cities are moving to electric. Heat pumps out-shipped gas furnaces aga
 **Hero stat:** Fastest-growing – electric outdoor heating (Fortune Business Insights, 2026)
 **The Implication:** Plan capacity now and the choice of fuel stays open. *Builders and electricians:* size panels and run outdoor circuits at rough-in, to NEC 2026. *Architects:* specify electric where gas is restricted. *Homeowners:* no tanks, no flame, instant heat at the switch.
 **Bromic Insight:** Electric infrared fits the all-electric home, and we offer gas where it still suits.
-*Visual: split image – propane tank fading out, wall switch lighting a heater.*
+*Visual: split image – propane tank fading out, the Bromic app on a phone lighting a heater.*
 
 ---
 

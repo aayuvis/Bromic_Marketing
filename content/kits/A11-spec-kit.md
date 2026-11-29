@@ -329,7 +329,7 @@ A few clear details on the drawings are what let a recessed heater sit perfectly
 
 [[DIAGRAM: section under a high or pitched ceiling showing a suspension pole bringing a heater to effective height; second view of an Eclipse pendant on single and double poles]]
 
-**D4 Coverage plan.** Heater positions with approximate coverage footprints over the furniture plan, zones, circuits, controller and switch locations.
+**D4 Coverage plan.** Heater positions with approximate coverage footprints over the furniture plan, zones, circuits, controller locations.
 
 [[DIAGRAM: plan of a dining terrace with furniture, heater symbols, approximate coverage footprints, zone boundaries, circuit tags and Affinity controller locations]]
 

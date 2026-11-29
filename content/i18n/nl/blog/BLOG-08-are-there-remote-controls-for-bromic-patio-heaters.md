@@ -105,7 +105,6 @@ Je keuze hangt af van de energiebron, of je de warmte wilt kunnen dimmen, en de 
 | Affinity On/Off | Platinum en Tungsten, gas of elektrisch; Cobalt Electric[^s2] | 1, 2 of 5 | 6 kW bij 208–277 V (1 kW bij 100–127 V); tot 10 gasverwarmers[^s2] | Volle warmte of uit, via de app, je stem of schema's |
 | Affinity Dimmer | Platinum en Tungsten Electric; Cobalt volgens de FAQ van Bromic[^s3] | 1, 2 of 5 | 6 kW[^s3] | Warmte in stappen van 1%, plus app, stem en schema's[^s1] |
 | Affinity Eclipse-regelaar | Eclipse Electric[^s4] | 1 of 5 | Eén Eclipse-verwarmer; 4 kW bij 220–240 V op de uitvoering met 1 kanaal[^s4] | Warmte en randlicht vanuit één bediening |
-| Handmatige wandschakelaar | Tungsten en Platinum, gas of elektrisch[^s5] | Enkel of dubbel | 20 A, 120–277 V[^s5] | Aan en uit bij de muur; geen app |
 | Affinity-uitbreidingskaart | On/Off en Dimmer met 1 en 2 kanalen; ingebouwd in de uitvoering met 5 kanalen[^s6] | – | – | Ethernet en 0–10 V voor domotica of een gebouwbeheersysteem |
 
 [[VERIFY: capaciteit van de regelaars en compatibiliteit met verwarmers, ook Cobalt en gas in de specificatietabel van de On/Off, en de capaciteit bij 230 V — productteam]]
@@ -126,7 +125,7 @@ De compatibiliteitstabel van Bromic geeft deze aantallen per kanaal voor On/Off-
 
 Twee Platinum-verwarmers van 2300 W kunnen dus één kanaal delen, terwijl twee Tungsten-verwarmers van 6000 W een regelaar met 2 kanalen nodig hebben.[^s2] Op een On/Off-regelaar met 2 kanalen kun je de twee elementen van een Platinum van 4500 W of een Tungsten van 4000/6000 W apart schakelen.[^s2] [[VERIFY: aantallen per kanaal bij 230 V — productteam]]
 
-<div class="diagram">Diagram: één Affinity Dimmer met 2 kanalen, kanaal 1 voedt twee Platinum-verwarmers van 2300 W boven de tafel, kanaal 2 voedt één Tungsten van 4000 W boven de lounge; wandschakelaar en telefoon als de twee manieren om te bedienen.</div>
+<div class="diagram">Diagram: één Affinity Dimmer met 2 kanalen, kanaal 1 voedt twee Platinum-verwarmers van 2300 W boven de tafel, kanaal 2 voedt één Tungsten van 4000 W boven de lounge; de regelaar en de Bromic Smart-Heat app op de telefoon als manieren om te bedienen.</div>
 
 ## De eerdere regelaars die Affinity vervangt
 

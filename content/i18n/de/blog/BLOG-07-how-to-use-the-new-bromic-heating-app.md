@@ -79,7 +79,6 @@ Mit der Bromic Heizungs-App, in den Stores als Bromic Smart-Heat geführt, steue
 | Ein WLAN im 2,4-GHz-Band oder Ethernet | Fernsteuerung, Zeitpläne und Sprachsteuerung brauchen eine Netzwerkverbindung[^s2][^s4] |
 | Eine E-Mail-Adresse für den Eigentümer des Standorts | Daran hängen das Konto und die Admin-Rolle[^s1] |
 
-Ein manueller Wandschalter ist für sich eine vollständige Steuerung, verbindet sich aber nicht mit der App.[^s2]
 
 ## Die App einrichten
 
@@ -117,7 +116,7 @@ Der Admin lädt andere per E-Mail über Einstellungen, Benutzer verwalten ein. A
 
 ## Wenn das WLAN ausfällt
 
-Das Steuergerät wechselt auf eine andere verfügbare Verbindung oder auf Bluetooth und kehrt zu WLAN oder Ethernet zurück, sobald diese wieder da sind.[^s2] Verliert das Steuergerät die Stromversorgung, zeigt die App seine Heizstrahler als offline an.[^s2] [[VERIFY: Zustand der Heizstrahler nach einem Stromausfall und ob ein Wandschalter ein Affinity-Steuergerät übersteuern kann — Produktteam]]
+Das Steuergerät wechselt auf eine andere verfügbare Verbindung oder auf Bluetooth und kehrt zu WLAN oder Ethernet zurück, sobald diese wieder da sind.[^s2] Verliert das Steuergerät die Stromversorgung, zeigt die App seine Heizstrahler als offline an.[^s2] [[VERIFY: Zustand der Heizstrahler nach einem Stromausfall — Produktteam]]
 
 ## Häufige Fragen
 

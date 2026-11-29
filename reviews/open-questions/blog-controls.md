@@ -2,7 +2,7 @@
 
 | item id | question | suggested owner |
 |---|---|---|
-| BLOG-07 | Heater state after a power cut; can a wall switch override an Affinity controller | Product team |
+| BLOG-07 | Heater state after a power cut | Product team |
 | BLOG-07 | Recommended replacement path for owners of the earlier wireless On/Off and Dimmer controllers (app is not backward compatible) | Product team |
 | BLOG-07 | App price and any subscription; settle one app name (store: "Bromic Smart-Heat"; site: "Bromic Heating App") | Product team |
 | BLOG-07 | Hero w-eclipse-electric-w-bromic-heating-app is a composite with app text: confirm use, and supply current app screenshots for the eight empty slots on the live post | Marketing |

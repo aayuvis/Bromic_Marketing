@@ -157,7 +157,6 @@ Elke verwarmer van Bromic wordt met zijn bediening geïnstalleerd, zodat de warm
 | [Affinity On/Off](https://www.bromic.com/product/affinity-smart-heat-on-off-controllers/) | Platinum, Tungsten, Cobalt | 1, 2 of 5 kanalen; tot 6 kW per kanaal bij 208–277 V[^s6] |
 | [Affinity Dimmer](https://www.bromic.com/product/affinity-smart-heat-dimmer-controllers/) | Platinum, Tungsten | Dezelfde kanalen en belasting; dimt in stappen van 1%[^s6] |
 | [Affinity Eclipse-regelaar](https://www.bromic.com/product/affinity-smart-heat-eclipse-controllers/) | Eclipse Electric | Eén verwarmer per kanaal[^s6] |
-| [Handmatige wandschakelaar](https://www.bromic.com/product/manual-wall-switch/) | Alle bovenstaande | 20 A, 120–277 V; set voor binnen of buiten[^s6] |
 | [Uitbreidingskaart](https://www.bromic.com/product/affinity-smart-heat-expansion-board/) | Gebouwbeheersysteem of domotica | Ethernet en 0–10 V; in GBS-modus werkt de app niet[^s6] |
 
 Plan de groep en de regelaar samen:
@@ -167,7 +166,7 @@ Plan de groep en de regelaar samen:
 - Plaats de regelaar waar hij 2,4 GHz-wifi bereikt, en binnen ongeveer 9 m voor het instellen via Bluetooth[^s6].
 - De Bromic Smart-Heat app voegt zones, schema's en timers toe. Wifi- en appfuncties vragen om compatibele Affinity Smart-Heat Controls, die apart worden verkocht[^s7].
 
-<div class="diagram">Schema: eenlijnschema van de installatieautomaat in de groepenkast via de handmatige wandschakelaar en het kanaal van de Affinity-regelaar naar de verwarmer, met de montagehoogtes van 1,83 m aan de wand en 2,44 m aan het plafond in doorsnede</div>
+<div class="diagram">Schema: eenlijnschema van de installatieautomaat in de groepenkast via het kanaal van de Affinity-regelaar naar de verwarmer, met de montagehoogtes van 1,83 m aan de wand en 2,44 m aan het plafond in doorsnede</div>
 
 ## De voorschriften achter een veilige installatie
 

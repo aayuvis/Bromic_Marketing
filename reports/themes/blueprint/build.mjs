@@ -67,8 +67,7 @@ const sectionAA = `<svg viewBox="0 0 450 280" class="dwg" role="img" aria-label=
   <!-- wall-mounted heater on bracket, tilted toward the occupied zone -->
   <line x1="56" y1="${yIn(79)}" x2="70" y2="${yIn(79)}" class="obj"/>
   <g transform="rotate(18 70 ${yIn(76)})"><rect x="66" y="${yIn(79)}" width="24" height="${n(7 * S)}" class="heat"/><line x1="90" y1="${yIn(78)}" x2="90" y2="${yIn(73)}" stroke="${T.flame}" stroke-width="1"/></g>
-  <!-- wall switch and controller -->
-  <rect x="56" y="${yIn(52)}" width="6" height="10" class="cut" style="fill:#fff"/>
+  <!-- controller -->
   <rect x="56" y="${yIn(64)}" width="9" height="14" class="cut" style="fill:#fff"/>
   <!-- dimensions -->
   ${dimV(122, yIn(72), F, '72 IN MIN · AFF', { ext: 82 })}
@@ -76,8 +75,6 @@ const sectionAA = `<svg viewBox="0 0 450 280" class="dwg" role="img" aria-label=
   <!-- callouts -->
   ${lead(268, yIn(99), 244, 50, 'CEILING-MOUNTED', { anchor: 'end' })}
   ${lead(62, yIn(59), 152, yIn(56), 'AFFINITY CONTROLLER')}
-  ${lead(60, yIn(47), 152, yIn(43), 'MANUAL WALL SWITCH')}
-  <text x="156" y="${yIn(43) + 12}" class="callt sub">VISIBLE FROM THE HEATED AREA</text>
   ${lead(88, yIn(80), 160, yIn(90), 'WALL-MOUNTED')}
   <text x="164" y="${yIn(90) + 11}" class="callt sub">AIM AT THE OCCUPIED ZONE</text>
   <text x="296" y="${F + 26}" class="callt sub" text-anchor="middle">FINISHED FLOOR</text>
@@ -120,8 +117,6 @@ const zone = (x, name, ctrl, tags) => {
   return `<g><rect x="${x}" y="90" width="${Math.max(tags.length * 44 + 4, 100)}" height="38" class="box"/>
   <text x="${x + 6}" y="104" class="boxt">${ctrl[0]}</text><text x="${x + 6}" y="117" class="boxs">${ctrl[1]}</text>
   <line x1="${x + 6}" y1="128" x2="${x + 6 + (tags.length - 1) * 44 + 18}" y2="128" class="obj"/>${hs}
-  <circle cx="${x + Math.max(tags.length * 44 + 4, 100) - 9}" cy="${80}" r="6" class="box"/><text x="${x + Math.max(tags.length * 44 + 4, 100) - 9}" y="82.5" class="tiny" text-anchor="middle">WS</text>
-  <line x1="${x + Math.max(tags.length * 44 + 4, 100) - 9}" y1="86" x2="${x + Math.max(tags.length * 44 + 4, 100) - 9}" y2="90" class="obj"/>
   <text x="${x}" y="194" class="zonet">${name}</text></g>`;
 };
 const controls = `<svg viewBox="0 0 450 206" class="dwg" role="img" aria-label="Control zoning diagram: one Affinity controller, the app over Wi-Fi">
@@ -281,7 +276,7 @@ const p2 = `<section class="page light">
   <div class="lower">
     <figure class="panel w">
       ${controls}
-      <figcaption><span class="bubble">C</span><span><b>CONTROL ZONING · AFFINITY SMART-HEAT<sup>®</sup></b><em>ONE CONTROLLER AND ONE WALL SWITCH (WS) PER ZONE · TYPICAL</em></span></figcaption>
+      <figcaption><span class="bubble">C</span><span><b>CONTROL ZONING · AFFINITY SMART-HEAT<sup>®</sup></b><em>ONE CONTROLLER PER ZONE · APP OVER WI-FI · TYPICAL</em></span></figcaption>
     </figure>
     <div class="notes">
       <p class="lbl">GENERAL NOTES</p>
@@ -322,7 +317,7 @@ const p3 = `<section class="page light">
       ${plan}
       <figcaption><span class="bubble">D4</span><span><b>COVERAGE PLAN · DINING TERRACE</b><em>ILLUSTRATIVE · FOOTPRINT AREAS FROM THE SCHEDULE · SHAPES INDICATIVE · NTS</em></span></figcaption>
       <div class="legend">
-        <span><i class="lg-h"></i>H1 PLATINUM · 65–143 FT²</span><span><i class="lg-e"></i>H2 ECLIPSE · 121 FT²</span><span><i class="lg-c">C</i>AFFINITY CONTROLLER</span><span><i class="lg-s">S</i>WALL SWITCH</span>
+        <span><i class="lg-h"></i>H1 PLATINUM · 65–143 FT²</span><span><i class="lg-e"></i>H2 ECLIPSE · 121 FT²</span><span><i class="lg-c">C</i>AFFINITY CONTROLLER</span>
       </div>
     </figure>
     <div class="cl">

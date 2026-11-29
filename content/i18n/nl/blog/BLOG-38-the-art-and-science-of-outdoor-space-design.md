@@ -103,7 +103,7 @@ Hij ontwerpt ruimtes die zich aanpassen aan het weer en aan verschillend gebruik
 | Sfeer telt | Kies verwarmers die in het plafond verdwijnen of ook als verlichting dienen |
 | Flexibel in elk seizoen | Deel verwarmers in zones in, zodat een half vol terras niet volledig wordt verwarmd |
 
-Voor een overdekt terras zoals hierboven geven Eclipse-verwarmers aan pendelstangen warmte en dimbaar licht uit één armatuur, terwijl ingebouwde Platinum Electric-verwarmers vlak in de overstek liggen. Elk wordt bediend met Affinity Smart-Heat-bediening, met de Eclipse-regelaar voor Eclipse en een On/Off- of Dimmer-regelaar voor Platinum, naast een wandschakelaar. Schema's via de app vragen om compatibele Affinity-bediening, die apart wordt verkocht. Bekijk de [pagina over verwarming voor restaurants](https://www.bromic.com/restaurants/) (Engelstalig) of vraag een gratis indeling aan via [Design Your Space](https://www.bromic.com/design-your-space/); in Nederland bereik je ons via [bromic.nl](https://www.bromic.nl/).
+Voor een overdekt terras zoals hierboven geven Eclipse-verwarmers aan pendelstangen warmte en dimbaar licht uit één armatuur, terwijl ingebouwde Platinum Electric-verwarmers vlak in de overstek liggen. Elk wordt bediend met Affinity Smart-Heat-bediening, met de Eclipse-regelaar voor Eclipse en een On/Off- of Dimmer-regelaar voor Platinum. Schema's via de app vragen om compatibele Affinity-bediening, die apart wordt verkocht. Bekijk de [pagina over verwarming voor restaurants](https://www.bromic.com/restaurants/) (Engelstalig) of vraag een gratis indeling aan via [Design Your Space](https://www.bromic.com/design-your-space/); in Nederland bereik je ons via [bromic.nl](https://www.bromic.nl/).
 
 ## Veelgestelde vragen
 

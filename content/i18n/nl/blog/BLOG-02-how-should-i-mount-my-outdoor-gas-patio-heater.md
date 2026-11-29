@@ -146,7 +146,6 @@ Bronnen: productpagina's[^s3][^s4]. Bevestig beugels en palen aan een constructi
 Ook gasverwarmers zijn afhankelijk van elektriciteit, en elk krijgt een voeding voor ontsteking en bediening (in de VS 110 V, 2 A)[^s3][^s4]. Leg die groep langs de gasleiding aan. [[VERIFY: voedingsspecificatie van de gasverwarmers bij 230 V — productteam]]
 
 - **De Affinity Smart-Heat On/Off-regelaar** biedt 1, 2 of 5 kanalen, met tot 10 gasverwarmers per kanaal[^s6]. Gasverwarmers schakelen alleen aan en uit en dimmen niet[^s3].
-- **De handmatige wandschakelaar** is in de Amerikaanse uitvoering geschikt voor 20 A, 120–277 V, als set voor binnen of buiten[^s6].
 - **De uitbreidingskaart** verbindt het systeem met een gebouwbeheersysteem of domoticasysteem[^s3].
 - **De Bromic Smart-Heat-app** voegt zones, schema's en timers toe. Wifi- en app-functies vereisen compatibele Affinity Smart-Heat-bediening, die apart wordt verkocht[^s7].
 
