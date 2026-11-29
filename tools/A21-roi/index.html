@@ -203,11 +203,14 @@ details.adjust[open] > summary::after { content: '−'; }
 .mo i { display: block; width: 100%; height: 26px; border: 1px solid transparent; }
 .mo b { font: 600 .62rem/1 var(--sans); letter-spacing: .06em; color: var(--steel-ink); }
 .mo:focus-visible i, .mo:hover i, .mo.on i { outline: 2px solid var(--ink); outline-offset: 1px; }
-.c-warm i { background: var(--white); border-color: var(--mist); }
-.c-comfortable i { background: #FCE1D9; }
-.c-heat i { background: var(--flame); }
-.c-partial i { background: #F8B4A6; }
-.c-cold i { background: #A9AEB3; }
+/* the comfort scale, cool to warm: flame is where heaters make the difference. Each step differs in lightness,
+   not hue alone, so it reads for colour-blind eyes too; the pale step carries a hairline so it shows on white. */
+.wx { --t-cold: #3E5566; --t-partial: #F7B8A4; --t-heat: var(--flame); --t-comfortable: #EEE8E0; --t-warm: #C4A882; --t-line: #CFC6BA; }
+.c-cold i { background: var(--t-cold); }
+.c-partial i { background: var(--t-partial); }
+.c-heat i { background: var(--t-heat); }
+.c-comfortable i { background: var(--t-comfortable); border-color: var(--t-line); }
+.c-warm i { background: var(--t-warm); }
 .wx-tip { font-size: .76rem; color: var(--ink); min-height: 1.2em; }
 .wx-line { font-size: .8rem; color: var(--steel-ink); line-height: 1.45; margin: 0; }
 .wx-line b { color: var(--ink); font-weight: 600; }
@@ -223,13 +226,12 @@ details.adjust[open] > summary::after { content: '−'; }
 .hm-grid span { font: 500 .6rem/12px var(--sans); color: var(--steel-ink); text-align: right; padding-right: 6px; white-space: nowrap; }
 .hm-grid span.dine { box-shadow: inset -2px 0 0 var(--flame); }
 .hm-grid b { font: 600 .6rem/1.4 var(--sans); letter-spacing: .04em; color: var(--steel-ink); text-align: center; }
-.h-warm { background: #D5D9DD; } .h-comfortable { background: #F1F1EF; } .h-heat { background: var(--flame); }
-.h-partial { background: #F8B4A6; } .h-cold { background: #8F9499; }
-.wx-key .h-warm { background: #D5D9DD; } .wx-key .h-comfortable { background: #F1F1EF; border-color: var(--mist); } .wx-key .h-heat { background: var(--flame); }
-.wx-key .h-partial { background: #F8B4A6; } .wx-key .h-cold { background: #8F9499; }
+.h-cold { background: var(--t-cold); } .h-partial { background: var(--t-partial); } .h-heat { background: var(--t-heat); }
+.h-comfortable { background: var(--t-comfortable); box-shadow: inset 0 0 0 .5px var(--t-line); } .h-warm { background: var(--t-warm); }
 .wx-key i { width: 10px; height: 10px; display: inline-block; border: 1px solid transparent; }
-.wx-key .c-warm { background: var(--white); border-color: var(--mist); } .wx-key .c-comfortable { background: #FCE1D9; } .wx-key .c-heat { background: var(--flame); }
-.wx-key .c-partial { background: #F8B4A6; } .wx-key .c-cold { background: #A9AEB3; }
+.wx-key .c-cold, .wx-key .h-cold { background: var(--t-cold); } .wx-key .c-partial, .wx-key .h-partial { background: var(--t-partial); }
+.wx-key .c-heat, .wx-key .h-heat { background: var(--t-heat); } .wx-key .c-warm, .wx-key .h-warm { background: var(--t-warm); }
+.wx-key .c-comfortable, .wx-key .h-comfortable { background: var(--t-comfortable); border-color: var(--t-line); box-shadow: none; }
 .wx a, .wx button.linkish { font-size: .76rem; color: var(--ink); text-decoration-color: var(--flame); }
 button.linkish { background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; font: inherit; }
 .wx, .wx > *, .q > * { min-width: 0; }
@@ -239,7 +241,7 @@ button.linkish { background: none; border: 0; padding: 0; cursor: pointer; text-
 .wx-table td, .wx-table th { padding: 4px 6px; }
 td.cls { white-space: normal; min-width: 150px; }
 td.cls i { display: inline-block; width: 9px; height: 9px; margin-right: 5px; vertical-align: -1px; border: 1px solid transparent; }
-td.cls .c-warm i, td.cls .c-comfortable i { border-color: var(--steel); }
+td.cls .c-comfortable i { border-color: var(--t-line); }
 .wx-table th { white-space: nowrap; }
 
 .below { margin-top: 28px; }
@@ -1194,6 +1196,7 @@ function setCity(id) {
 }
 
 // The heatmap: the same thresholds, an average day hour by hour (Logic.heatmap). Explanatory only.
+const KEY_ORDER = ['cold', 'partial', 'heat', 'comfortable', 'warm']; // the legend, cool to warm, left to right
 const HCLS = { warm: 'Warm, no heat needed', comfortable: 'Comfortable without heat', heat: 'Comfortable with heaters', partial: 'Chilly: heaters help on milder nights', cold: 'Too cold, even with heaters' };
 const hourLabel = (h) => (h === 12 ? 'noon' : h === 24 || h === 0 ? 'midnight' : `${h % 12 || 12} ${h < 12 ? 'am' : 'pm'}`);
 function hmView(c, map) {
@@ -1202,7 +1205,7 @@ function hmView(c, map) {
     const k = Logic.MAP_HOURS.indexOf(h), label = [8, 12, 16, 20, 23].includes(h) ? hourLabel(h) : '';
     return `<span class="${Logic.DINING_HOURS.includes(h) ? 'dine' : ''}">${label}</span>` + map.months.map((m) => `<i class="h-${m.hours[k].cls}" data-hm="${m.month},${k}"></i>`).join('');
   }).join('');
-  const peak = monthRuns(map.peak), key = Object.entries(HCLS).map(([k, l]) => `<span><i class="h-${k}"></i>${esc(l)}</span>`).join('');
+  const peak = monthRuns(map.peak), key = KEY_ORDER.map((k) => [k, HCLS[k]]).map(([k, l]) => `<span><i class="h-${k}"></i>${esc(l)}</span>`).join('');
   return `<div class="hm"><p class="wx-line"><b>Hour by hour, an average day</b> (8 am to midnight; the flame bar marks 5 to 11 pm)</p>
     <div class="hm-wrap"><div class="hm-grid" tabindex="0" role="img" aria-label="${esc(c.name)}: estimated temperature by month and hour. Use the arrow keys to read a cell.">${rows}
       <span></span>${MON.map((n) => `<b>${n[0]}</b>`).join('')}</div></div>
@@ -1282,7 +1285,7 @@ function renderWx() {
   const c = place.city, est = place.est;
   if (!c) { $('#wx').innerHTML = ''; return; }
   const typed = place.typed && Number(form.elements.extra_nights.value) !== est.nights;
-  const key = Object.entries(CLS).map(([k, l]) => `<span><i class="c-${k}"></i>${esc(l)}</span>`).join('');
+  const key = KEY_ORDER.map((k) => [k, CLS[k]]).map(([k, l]) => `<span><i class="c-${k}"></i>${esc(l)}</span>`).join('');
   $('#wx').innerHTML = `
     <div class="strip" role="list" aria-label="${esc(c.name)}: the months heat adds evenings">${est.months.map((m) =>
       `<button type="button" class="mo c-${m.cls}" data-m="${m.month}" role="listitem" aria-label="${MONTH[m.month]}: evenings about ${deg(m.evening_f)}, ${CLS[m.cls]}"><i></i><b>${MON[m.month][0]}</b></button>`).join('')}</div>
