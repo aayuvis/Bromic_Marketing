@@ -200,12 +200,12 @@ details.adjust[open] > summary::after { content: '−'; }
 .wx:empty { display: none; }
 .strip { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 3px; }
 .mo { display: grid; gap: 4px; justify-items: center; cursor: default; outline: none; background: none; border: 0; padding: 0; font: inherit; color: inherit; }
-.mo i { display: block; width: 100%; height: 26px; border: 1px solid transparent; }
+.mo i { display: block; width: 100%; height: 18px; border: 1px solid transparent; }
 .mo b { font: 600 .62rem/1 var(--sans); letter-spacing: .06em; color: var(--steel-ink); }
 .mo:focus-visible i, .mo:hover i, .mo.on i { outline: 2px solid var(--ink); outline-offset: 1px; }
 /* the comfort scale, cool to warm: flame is where heaters make the difference. Each step differs in lightness,
    not hue alone, so it reads for colour-blind eyes too; the pale step carries a hairline so it shows on white. */
-.wx { --t-cold: #3E5566; --t-partial: #F7B8A4; --t-heat: var(--flame); --t-comfortable: #EEE8E0; --t-warm: #C4A882; --t-line: #CFC6BA; }
+:root { --t-cold: #3E5566; --t-partial: #F7B8A4; --t-heat: var(--flame); --t-comfortable: #EEE8E0; --t-warm: #C4A882; --t-line: #CFC6BA; }
 .c-cold i { background: var(--t-cold); }
 .c-partial i { background: var(--t-partial); }
 .c-heat i { background: var(--t-heat); }
@@ -216,8 +216,13 @@ details.adjust[open] > summary::after { content: '−'; }
 .wx-line b { color: var(--ink); font-weight: 600; }
 .wx-key { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: .7rem; color: var(--steel-ink); }
 .wx-key span { display: inline-flex; align-items: center; gap: 5px; }
-/* the heatmap: months across, hours of an average day up (8 am at the foot) */
-.hm { display: grid; gap: 6px; margin-top: 6px; }
+/* the heatmap: months across, hours of an average day up (8 am at the foot); an outcome, so it sits in the dark result card */
+.hm { display: grid; gap: 6px; padding-top: 18px; border-top: 1px solid var(--dk2); }
+.stage .hm .wx-line, .stage .hm .wx-key, .stage .hm .wx-tip { color: var(--dkt); }
+.stage .hm .wx-line b, .stage .hm .wx-tip { color: var(--dkt2); }
+.stage .hm .hm-grid span, .stage .hm .hm-grid b { color: var(--dkt); }
+.stage .hm .hm-grid:focus-visible, .stage .hm .hm-grid i.on { outline-color: var(--white); }
+.stage .hm .h-comfortable, .stage .hm .wx-key .h-comfortable { box-shadow: inset 0 0 0 1px #8E8A85; }
 .hm-wrap { overflow-x: auto; max-width: 100%; }
 .hm-grid { display: grid; grid-template-columns: 3.4em repeat(12, minmax(14px, 1fr)); gap: 1px; outline: none; min-width: 0; }
 .hm-grid:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
@@ -1143,9 +1148,11 @@ function init() {
   $('#country').addEventListener('change', onCountry);
   $('#city').addEventListener('change', () => setCity($('#city').value));
   $('#wx').addEventListener('click', onWx);
-  ['mouseover', 'focusin'].forEach((ev) => $('#wx').addEventListener(ev, (e) => { const m = e.target.closest('.mo'); if (m) tip(+m.dataset.m);
+  ['mouseover', 'focusin'].forEach((ev) => $('#wx').addEventListener(ev, (e) => { const m = e.target.closest('.mo'); if (m) tip(+m.dataset.m); }));
+  // the heatmap is an outcome: it sits in the result card
+  ['mouseover', 'focusin', 'click'].forEach((ev) => $('#stage').addEventListener(ev, (e) => {
     const hc = e.target.closest('[data-hm]'); if (hc) { const [a, b] = hc.dataset.hm.split(',').map(Number); hmTip(a, b); } }));
-  $('#wx').addEventListener('keydown', hmKey);
+  $('#stage').addEventListener('keydown', hmKey);
   for (const k of ['heated_seats', 'extra_nights', 'margin_pct', 'capture_pct', 'turns_per_night', 'hours_per_night', 'kw_per_heater']) form.elements[k].value = d[k];
   form.elements.average_check.value = Math.round(d.average_check * FX);
   form.elements.installed_per_heater.value = Math.round(v(CONFIG.investment.installed_per_heater) * FX / 50) * 50;
@@ -1218,7 +1225,7 @@ function hmTip(m, k) {
   m = (m + 12) % 12; k = Math.max(0, Math.min(Logic.MAP_HOURS.length - 1, k)); place.cell = [m, k];
   const x = map.months[m].hours[k];
   $('#hm-tip').textContent = `${MONTH[m]}, ${hourLabel(x.h)}: about ${deg(x.f)} · ${HCLS[x.cls]}`;
-  $('#wx').querySelectorAll('.hm-grid i').forEach((el) => el.classList.toggle('on', el.dataset.hm === `${m},${k}`));
+  $('#stage').querySelectorAll('.hm-grid i').forEach((el) => el.classList.toggle('on', el.dataset.hm === `${m},${k}`));
 }
 function hmKey(e) {
   if (!e.target.closest('.hm-grid') || !place.map) return;
@@ -1227,8 +1234,6 @@ function hmKey(e) {
 }
 
 function onWx(e) {
-  const hc = e.target.closest('[data-hm]');
-  if (hc) { const [m, k] = hc.dataset.hm.split(',').map(Number); hmTip(m, k); return; }
   const m = e.target.closest('.mo');
   if (m) { tip(+m.dataset.m); return; }
   if (e.target.closest('[data-act=table]')) { place.table = !place.table; renderWx(); }
@@ -1295,7 +1300,6 @@ function renderWx() {
       ${typed ? `You entered ${num(form.elements.extra_nights.value)} nights; we use yours.` : ''}
       Based on ${esc(sourceLine(c))}; evening ≈ low + ${num(v(CONFIG.climate.evening_weight), 2)} × (high − low).
       <button type="button" class="linkish" data-act="table" aria-expanded="${place.table}">${place.table ? 'Hide the table' : 'Show the table and source'}</button></p>
-    ${hmView(c, place.map)}
     <div class="wx-table${place.table ? ' open' : ''}">${wxTable(c, est)}
       <p class="wx-line">Hour by hour: each hour of an average day is estimated from the month's average low and high, lowest at 6 am and highest at 3 pm, on a smooth (sine) curve between. Evening hours are 5 to 11 pm; an hour counts when heaters make it comfortable (${deg(v(CONFIG.climate.heat_f))} to ${deg(v(CONFIG.climate.comfortable_f))}). The hours are explanatory: the payback uses the nights above.</p>
       <p class="wx-line">${ruleText()} The thresholds and shares are Bromic's working assumptions. Monthly averages hide cold snaps and warm spells: use your own nights if you know them.</p>
@@ -1370,6 +1374,7 @@ function renderTeaser(r) {
     ${scenarios(r)}
     <p class="small">${own ? `Project cost ${usd(r.input.installed_cost)}, your figure.` : `Project cost ${usd(r.input.installed_cost)} is a placeholder, not a Bromic price.`}
       ${num(r.input.heaters)} ${esc(CONFIG.running.model)} heaters with ${esc(CONFIG.running.controls.split(';')[0])}.</p>
+    ${place.city ? hmView(place.city, place.map) : ''}
     <a class="to-report" href="#gate">Get the full report</a>`;
   peek(pb == null ? '—' : tr('mo', { n: num(pb, 1) }), pb == null ? tr('peekNo') : tr('peekPay', { v: usd(r.net) }));
 }
