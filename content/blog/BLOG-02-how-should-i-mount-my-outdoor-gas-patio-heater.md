@@ -63,7 +63,7 @@ sources:
     verified: false
   - id: s6
     publisher: Bromic Heating
-    title: "Affinity Smart-Heat On/Off controller and the Bromic Smart-Heat app pages"
+    title: "Affinity Smart-Heat On/Off controller pages"
     year: 2026
     url: https://www.bromic.com/product/affinity-smart-heat-on-off-controllers/
     supports: "On/Off controller 1, 2 or 5 channels, up to 10 gas heaters per channel; manual wall switch 20 A, 120–277 V, compatible with Tungsten and Platinum gas and electric"
@@ -148,7 +148,7 @@ Gas heaters still rely on electricity, and each takes a 110 V, 2 A supply for ig
 - **The expansion board** connects the system to a building management or home automation system[^s3].
 - **The Bromic Smart-Heat app** adds zones, schedules and timers. Wi-Fi and app features require compatible Affinity Smart-Heat Controls, sold separately[^s7].
 
-<div class="diagram">Diagram: side section of a ceiling-mounted gas heater on a drop pole, showing 96 in to floor, 36 in above without deflector and 14 in with, 36 in to combustibles, the gas line and the 110 V supply to the Affinity On/Off controller and the Bromic Smart-Heat app</div>
+<div class="diagram">Diagram: side section of a ceiling-mounted gas heater on a drop pole, showing 96 in to floor, 36 in above without deflector and 14 in with, 36 in to combustibles, the gas line and the 110 V supply to the Affinity On/Off controller</div>
 
 ## The Codes Behind A Safe Installation
 

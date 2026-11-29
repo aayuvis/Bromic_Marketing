@@ -58,7 +58,7 @@ sources:
     title: "Product pages: Tungsten Smart-Heat Electric, Eclipse Smart-Heat Freestanding (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "Tungsten Electric 65–160 ft², Affinity On/Off or Dimmer and the Bromic Smart-Heat app; Eclipse Freestanding 121 ft², Eclipse Dimmer Controller and remote included"
+    supports: "Tungsten Electric 65–160 ft², Affinity On/Off or Dimmer; Eclipse Freestanding 121 ft², Eclipse Dimmer Controller and remote included"
     verified: false
   - id: s6
     publisher: Bromic Heating

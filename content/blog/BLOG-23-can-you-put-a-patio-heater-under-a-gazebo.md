@@ -58,7 +58,7 @@ sources:
     title: "Platinum Smart-Heat Gas, Tungsten Smart-Heat Gas and Tungsten Smart-Heat Freestanding (product pages)"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-gas/
-    supports: "Platinum Gas 96 in minimum, deflector recommended under about 43 in (1,100 mm) above, 33/44 lb; Tungsten Gas 96 in minimum, deflector under 42 in; gas heaters controlled by Affinity On/Off controller and the Bromic Smart-Heat app; Tungsten Freestanding 215 ft², anti-tilt design"
+    supports: "Platinum Gas 96 in minimum, deflector recommended under about 43 in (1,100 mm) above, 33/44 lb; Tungsten Gas 96 in minimum, deflector under 42 in; gas heaters controlled by Affinity On/Off controller; Tungsten Freestanding 215 ft², anti-tilt design"
     verified: false
   - id: s6
     publisher: Bromic Heating

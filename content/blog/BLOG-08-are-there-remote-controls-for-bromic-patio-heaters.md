@@ -14,7 +14,7 @@ summary: "How you control Bromic heaters from anywhere today, with Affinity Smar
 primary_keyword: patio heater remote control
 secondary_keywords: [bromic controller, outdoor heater dimmer, patio heater app, affinity smart-heat]
 ai_prompt: "Can I control my Bromic patio heater with a remote?"
-meta_description: "Patio heater remote control, Bromic style: Affinity Smart-Heat controllers run from your phone, voice and the Bromic Smart-Heat app. Which controller fits each heater."
+meta_description: "Patio heater remote control, Bromic style: Affinity Smart-Heat controllers run from the Bromic Smart-Heat app on your phone, or by voice. Which controller fits each heater."
 cta: {label: "Book a design consult", asset: A07}
 hero: w-affinity-onoff
 images: [w-render-3]

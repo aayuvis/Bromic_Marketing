@@ -93,33 +93,10 @@ export default {
     "electric_note": "Electric radiant heat has no openness rule: sunrooms, garages and workshops are fine within the heater's manual and the electrical code. The indoor listing for each model is being confirmed by Bromic."
   },
   "enclosure": {
-    "open": {
-      "label": "Open",
-      "hint": "No roof over the heated area.",
-      "factor": {
-        "value": 0.85,
-        "unit": "× nominal coverage",
-        "source": "Assumption: no overhead cover, so no 'heat cloud' and more wind exposure (Planning Guide v1.2 Step 01, qualitative only)",
-        "verified": false,
-        "verify": "[[VERIFY: coverage derate for fully open spaces — Product team]]",
-        "owner": "Product team"
-      }
-    },
-    "partial": {
-      "label": "Partially covered",
-      "hint": "A pergola, umbrella or part roof over some of the area.",
-      "factor": {
-        "value": 1,
-        "unit": "× nominal coverage",
-        "source": "Assumption: Lookbook coverage treated as the partially covered reference case",
-        "verified": false,
-        "verify": "[[VERIFY: which setting the Lookbook coverage figures assume — Product team]]",
-        "owner": "Product team"
-      }
-    },
+    "_readme": "The planner asks no cover question (owner, 29 Nov 2026: \"don't give the option of open, partially covered or covered; assume covered and move on\"). Every space is sized as covered, a roof or pergola over the space.",
     "covered": {
       "label": "Covered",
-      "hint": "A solid roof, with walls on some sides.",
+      "hint": "The planner assumes a roof or pergola over the space.",
       "factor": {
         "value": 1.1,
         "unit": "× nominal coverage",
@@ -217,10 +194,18 @@ export default {
     "max_recommended_ft": {
       "value": 14,
       "unit": "ft",
-      "source": "Assumption: above this the result suggests a suspension pole (Planning Guide v1.2 Step 07 lists suspension poles to bring units down in high ceilings)",
+      "source": "Assumption, for heaters without an owner-approved height range (gas): above this the result suggests a suspension pole (Planning Guide v1.2 Step 07 lists suspension poles to bring units down in high ceilings)",
       "verified": false,
       "verify": "[[VERIFY: height above which to suggest a suspension pole — Product team]]",
       "owner": "Product team"
+    },
+    "max_height_input_ft": {
+      "value": 30,
+      "unit": "ft",
+      "source": "Tool guard rail, not a product fact: the highest ceiling the form accepts",
+      "verified": false,
+      "verify": "[[VERIFY: highest ceiling the form should accept — Digital marketing]]",
+      "owner": "Digital marketing"
     }
   },
   "layout": {
@@ -234,6 +219,400 @@ export default {
     }
   },
   "products": [
+    {
+      "id": "tungsten-classic-2000",
+      "family": "tungsten-classic",
+      "name": "Tungsten Smart-Heat Electric Classic 2000W",
+      "fuel": "electric",
+      "style": "built-in",
+      "status": "coming-soon",
+      "controls": "affinity",
+      "coverage_ft2": {
+        "value": 65,
+        "unit": "ft²",
+        "source": "data/product-facts.json tungsten-classic / tungsten-select / tungsten-coastal coverage_ft2 (owner, 28 Nov 2026: 65 / 100 / 130 / 160 ft² for 2 / 3 / 4 / 6 kW; Classic and Select give the same heat coverage)",
+        "verified": false,
+        "verify": "[[VERIFY: coverage of the Tungsten Classic 2000W — Product team]]",
+        "owner": "Product team"
+      },
+      "watts": {
+        "value": 2000,
+        "unit": "W",
+        "source": "data/product-facts.json tungsten-classic wattages_w",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      },
+      "mounts": [
+        "recessed",
+        "ceiling",
+        "wall"
+      ],
+      "heights": "tungsten-s2-2000",
+      "poles": "tungsten-classic",
+      "size_label": "2 kW",
+      "finishes": [
+        "Black"
+      ],
+      "warranty": "2 years",
+      "series": "Series II",
+      "launch": "January 2027"
+    },
+    {
+      "id": "tungsten-classic-3000",
+      "family": "tungsten-classic",
+      "name": "Tungsten Smart-Heat Electric Classic 3000W",
+      "fuel": "electric",
+      "style": "built-in",
+      "status": "coming-soon",
+      "controls": "affinity",
+      "coverage_ft2": {
+        "value": 100,
+        "unit": "ft²",
+        "source": "data/product-facts.json tungsten-classic / tungsten-select / tungsten-coastal coverage_ft2 (owner, 28 Nov 2026: 65 / 100 / 130 / 160 ft² for 2 / 3 / 4 / 6 kW; Classic and Select give the same heat coverage)",
+        "verified": false,
+        "verify": "[[VERIFY: coverage of the Tungsten Classic 3000W — Product team]]",
+        "owner": "Product team"
+      },
+      "watts": {
+        "value": 3000,
+        "unit": "W",
+        "source": "data/product-facts.json tungsten-classic wattages_w",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      },
+      "mounts": [
+        "recessed",
+        "ceiling",
+        "wall"
+      ],
+      "heights": "tungsten-s2-3000",
+      "poles": "tungsten-classic",
+      "size_label": "3 kW",
+      "finishes": [
+        "Black"
+      ],
+      "warranty": "2 years",
+      "series": "Series II",
+      "launch": "January 2027"
+    },
+    {
+      "id": "tungsten-classic-4000",
+      "family": "tungsten-classic",
+      "name": "Tungsten Smart-Heat Electric Classic 4000W",
+      "fuel": "electric",
+      "style": "built-in",
+      "status": "coming-soon",
+      "controls": "affinity",
+      "coverage_ft2": {
+        "value": 130,
+        "unit": "ft²",
+        "source": "data/product-facts.json tungsten-classic / tungsten-select / tungsten-coastal coverage_ft2 (owner, 28 Nov 2026: 65 / 100 / 130 / 160 ft² for 2 / 3 / 4 / 6 kW; Classic and Select give the same heat coverage)",
+        "verified": false,
+        "verify": "[[VERIFY: coverage of the Tungsten Classic 4000W — Product team]]",
+        "owner": "Product team"
+      },
+      "watts": {
+        "value": 4000,
+        "unit": "W",
+        "source": "data/product-facts.json tungsten-classic wattages_w",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      },
+      "mounts": [
+        "recessed",
+        "ceiling",
+        "wall"
+      ],
+      "heights": "tungsten-s2-4000",
+      "poles": "tungsten-classic",
+      "size_label": "4 kW",
+      "finishes": [
+        "Black"
+      ],
+      "warranty": "2 years",
+      "series": "Series II",
+      "launch": "January 2027"
+    },
+    {
+      "id": "tungsten-classic-6000",
+      "family": "tungsten-classic",
+      "name": "Tungsten Smart-Heat Electric Classic 6000W",
+      "fuel": "electric",
+      "style": "built-in",
+      "status": "coming-soon",
+      "controls": "affinity",
+      "coverage_ft2": {
+        "value": 160,
+        "unit": "ft²",
+        "source": "data/product-facts.json tungsten-classic / tungsten-select / tungsten-coastal coverage_ft2 (owner, 28 Nov 2026: 65 / 100 / 130 / 160 ft² for 2 / 3 / 4 / 6 kW; Classic and Select give the same heat coverage)",
+        "verified": false,
+        "verify": "[[VERIFY: coverage of the Tungsten Classic 6000W — Product team]]",
+        "owner": "Product team"
+      },
+      "watts": {
+        "value": 6000,
+        "unit": "W",
+        "source": "data/product-facts.json tungsten-classic wattages_w",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      },
+      "mounts": [
+        "recessed",
+        "ceiling",
+        "wall"
+      ],
+      "heights": "tungsten-s2-6000",
+      "poles": "tungsten-classic",
+      "size_label": "6 kW",
+      "finishes": [
+        "Black"
+      ],
+      "warranty": "2 years",
+      "series": "Series II",
+      "launch": "January 2027"
+    },
+    {
+      "id": "tungsten-select-2000",
+      "family": "tungsten-select",
+      "name": "Tungsten Smart-Heat Electric Select 2000W",
+      "fuel": "electric",
+      "style": "built-in",
+      "status": "current",
+      "controls": "affinity",
+      "coverage_ft2": {
+        "value": 65,
+        "unit": "ft²",
+        "source": "data/product-facts.json tungsten-classic / tungsten-select / tungsten-coastal coverage_ft2 (owner, 28 Nov 2026: 65 / 100 / 130 / 160 ft² for 2 / 3 / 4 / 6 kW; Classic and Select give the same heat coverage)",
+        "verified": false,
+        "verify": "[[VERIFY: coverage of the Tungsten Select 2000W — Product team]]",
+        "owner": "Product team"
+      },
+      "watts": {
+        "value": 2000,
+        "unit": "W",
+        "source": "data/product-facts.json tungsten-select wattages_w",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      },
+      "mounts": [
+        "recessed",
+        "ceiling",
+        "wall"
+      ],
+      "heights": "tungsten-s2-2000",
+      "poles": "tungsten-select",
+      "size_label": "2 kW",
+      "finishes": [
+        "Black",
+        "White",
+        "Graphite (4 and 6 kW)"
+      ],
+      "warranty": "3 years heater, 7 years elements",
+      "series": "Series II"
+    },
+    {
+      "id": "tungsten-select-3000",
+      "family": "tungsten-select",
+      "name": "Tungsten Smart-Heat Electric Select 3000W",
+      "fuel": "electric",
+      "style": "built-in",
+      "status": "current",
+      "controls": "affinity",
+      "coverage_ft2": {
+        "value": 100,
+        "unit": "ft²",
+        "source": "data/product-facts.json tungsten-classic / tungsten-select / tungsten-coastal coverage_ft2 (owner, 28 Nov 2026: 65 / 100 / 130 / 160 ft² for 2 / 3 / 4 / 6 kW; Classic and Select give the same heat coverage)",
+        "verified": false,
+        "verify": "[[VERIFY: coverage of the Tungsten Select 3000W — Product team]]",
+        "owner": "Product team"
+      },
+      "watts": {
+        "value": 3000,
+        "unit": "W",
+        "source": "data/product-facts.json tungsten-select wattages_w",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      },
+      "mounts": [
+        "recessed",
+        "ceiling",
+        "wall"
+      ],
+      "heights": "tungsten-s2-3000",
+      "poles": "tungsten-select",
+      "size_label": "3 kW",
+      "finishes": [
+        "Black",
+        "White",
+        "Graphite (4 and 6 kW)"
+      ],
+      "warranty": "3 years heater, 7 years elements",
+      "series": "Series II"
+    },
+    {
+      "id": "tungsten-select-4000",
+      "family": "tungsten-select",
+      "name": "Tungsten Smart-Heat Electric Select 4000W",
+      "fuel": "electric",
+      "style": "built-in",
+      "status": "current",
+      "controls": "affinity",
+      "coverage_ft2": {
+        "value": 130,
+        "unit": "ft²",
+        "source": "data/product-facts.json tungsten-classic / tungsten-select / tungsten-coastal coverage_ft2 (owner, 28 Nov 2026: 65 / 100 / 130 / 160 ft² for 2 / 3 / 4 / 6 kW; Classic and Select give the same heat coverage)",
+        "verified": false,
+        "verify": "[[VERIFY: coverage of the Tungsten Select 4000W — Product team]]",
+        "owner": "Product team"
+      },
+      "watts": {
+        "value": 4000,
+        "unit": "W",
+        "source": "data/product-facts.json tungsten-select wattages_w",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      },
+      "mounts": [
+        "recessed",
+        "ceiling",
+        "wall"
+      ],
+      "heights": "tungsten-s2-4000",
+      "poles": "tungsten-select",
+      "size_label": "4 kW",
+      "finishes": [
+        "Black",
+        "White",
+        "Graphite (4 and 6 kW)"
+      ],
+      "warranty": "3 years heater, 7 years elements",
+      "series": "Series II"
+    },
+    {
+      "id": "tungsten-select-6000",
+      "family": "tungsten-select",
+      "name": "Tungsten Smart-Heat Electric Select 6000W",
+      "fuel": "electric",
+      "style": "built-in",
+      "status": "current",
+      "controls": "affinity",
+      "coverage_ft2": {
+        "value": 160,
+        "unit": "ft²",
+        "source": "data/product-facts.json tungsten-classic / tungsten-select / tungsten-coastal coverage_ft2 (owner, 28 Nov 2026: 65 / 100 / 130 / 160 ft² for 2 / 3 / 4 / 6 kW; Classic and Select give the same heat coverage)",
+        "verified": false,
+        "verify": "[[VERIFY: coverage of the Tungsten Select 6000W — Product team]]",
+        "owner": "Product team"
+      },
+      "watts": {
+        "value": 6000,
+        "unit": "W",
+        "source": "data/product-facts.json tungsten-select wattages_w",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      },
+      "mounts": [
+        "recessed",
+        "ceiling",
+        "wall"
+      ],
+      "heights": "tungsten-s2-6000",
+      "poles": "tungsten-select",
+      "size_label": "6 kW",
+      "finishes": [
+        "Black",
+        "White",
+        "Graphite (4 and 6 kW)"
+      ],
+      "warranty": "3 years heater, 7 years elements",
+      "series": "Series II"
+    },
+    {
+      "id": "tungsten-coastal-4000",
+      "family": "tungsten-coastal",
+      "name": "Tungsten Smart-Heat Electric Coastal 4000W",
+      "fuel": "electric",
+      "style": "built-in",
+      "status": "current",
+      "controls": "affinity",
+      "coverage_ft2": {
+        "value": 130,
+        "unit": "ft²",
+        "source": "data/product-facts.json tungsten-classic / tungsten-select / tungsten-coastal coverage_ft2 (owner, 28 Nov 2026: 65 / 100 / 130 / 160 ft² for 2 / 3 / 4 / 6 kW; Classic and Select give the same heat coverage)",
+        "verified": false,
+        "verify": "[[VERIFY: coverage of the Tungsten Coastal 4000W — Product team]]",
+        "owner": "Product team"
+      },
+      "watts": {
+        "value": 4000,
+        "unit": "W",
+        "source": "data/product-facts.json tungsten-coastal wattages_w",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      },
+      "mounts": [
+        "recessed",
+        "ceiling",
+        "wall"
+      ],
+      "heights": "tungsten-s2-4000",
+      "poles": "tungsten-coastal",
+      "size_label": "4 kW",
+      "finishes": [
+        "Black",
+        "White"
+      ],
+      "warranty": "3 years heater, 7 years elements",
+      "series": "Series II"
+    },
+    {
+      "id": "tungsten-coastal-6000",
+      "family": "tungsten-coastal",
+      "name": "Tungsten Smart-Heat Electric Coastal 6000W",
+      "fuel": "electric",
+      "style": "built-in",
+      "status": "current",
+      "controls": "affinity",
+      "coverage_ft2": {
+        "value": 160,
+        "unit": "ft²",
+        "source": "data/product-facts.json tungsten-classic / tungsten-select / tungsten-coastal coverage_ft2 (owner, 28 Nov 2026: 65 / 100 / 130 / 160 ft² for 2 / 3 / 4 / 6 kW; Classic and Select give the same heat coverage)",
+        "verified": false,
+        "verify": "[[VERIFY: coverage of the Tungsten Coastal 6000W — Product team]]",
+        "owner": "Product team"
+      },
+      "watts": {
+        "value": 6000,
+        "unit": "W",
+        "source": "data/product-facts.json tungsten-coastal wattages_w",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      },
+      "mounts": [
+        "recessed",
+        "ceiling",
+        "wall"
+      ],
+      "heights": "tungsten-s2-6000",
+      "poles": "tungsten-coastal",
+      "size_label": "6 kW",
+      "finishes": [
+        "Black",
+        "White"
+      ],
+      "warranty": "3 years heater, 7 years elements",
+      "series": "Series II"
+    },
     {
       "id": "platinum-electric-2300",
       "family": "platinum-electric",
@@ -262,6 +641,13 @@ export default {
         "recessed",
         "ceiling",
         "wall"
+      ],
+      "heights": "platinum-2300",
+      "poles": "platinum-electric",
+      "size_label": "2.3 kW",
+      "finishes": [
+        "Black",
+        "White"
       ]
     },
     {
@@ -292,6 +678,13 @@ export default {
         "recessed",
         "ceiling",
         "wall"
+      ],
+      "heights": "platinum-3400",
+      "poles": "platinum-electric",
+      "size_label": "3.4 kW",
+      "finishes": [
+        "Black",
+        "White"
       ]
     },
     {
@@ -322,6 +715,13 @@ export default {
         "recessed",
         "ceiling",
         "wall"
+      ],
+      "heights": "platinum-4500",
+      "poles": "platinum-electric",
+      "size_label": "4.5 kW",
+      "finishes": [
+        "Black",
+        "White"
       ]
     },
     {
@@ -350,6 +750,11 @@ export default {
       },
       "mounts": [
         "pole"
+      ],
+      "heights": "eclipse",
+      "poles": "eclipse",
+      "finishes": [
+        "Black"
       ]
     },
     {
@@ -359,7 +764,7 @@ export default {
       "fuel": "electric",
       "style": "freestanding",
       "status": "current",
-      "controls": "eclipse",
+      "controls": "eclipse-freestanding",
       "coverage_ft2": {
         "value": 121,
         "unit": "ft²",
@@ -375,7 +780,10 @@ export default {
         "verified": false,
         "verify": "[[VERIFY: Eclipse Freestanding wattage and plug type — Product team]]",
         "owner": "Product team"
-      }
+      },
+      "finishes": [
+        "Black"
+      ]
     },
     {
       "id": "tungsten-freestanding-gas",
@@ -403,56 +811,6 @@ export default {
       }
     },
     {
-      "id": "tungsten-electric-coastal",
-      "family": "tungsten-electric",
-      "name": "Tungsten Smart-Heat Electric — Coastal collection",
-      "fuel": "electric",
-      "style": "built-in",
-      "status": "current",
-      "controls": "affinity",
-      "coverage_ft2": {
-        "value": [
-          64,
-          144
-        ],
-        "unit": "ft² (range by model and size)",
-        "source": "Lookbook 2026 pp.7, 15",
-        "verified": false,
-        "verify": "[[VERIFY: launch date and per-model coverage — Product team]]",
-        "owner": "Product team"
-      },
-      "mounts": [
-        "recessed",
-        "ceiling",
-        "wall"
-      ]
-    },
-    {
-      "id": "tungsten-electric-select",
-      "family": "tungsten-electric",
-      "name": "Tungsten Smart-Heat Electric — Select collection",
-      "fuel": "electric",
-      "style": "built-in",
-      "status": "current",
-      "controls": "affinity",
-      "coverage_ft2": {
-        "value": [
-          64,
-          144
-        ],
-        "unit": "ft² (range by model and size)",
-        "source": "Lookbook 2026 pp.11, 15",
-        "verified": false,
-        "verify": "[[VERIFY: launch date and per-model coverage — Product team]]",
-        "owner": "Product team"
-      },
-      "mounts": [
-        "recessed",
-        "ceiling",
-        "wall"
-      ]
-    },
-    {
       "id": "platinum-gas-s",
       "family": "platinum-gas",
       "name": "Platinum Smart-Heat Gas, smaller model",
@@ -471,7 +829,8 @@ export default {
       "mounts": [
         "ceiling",
         "wall"
-      ]
+      ],
+      "size_label": "Smaller model"
     },
     {
       "id": "platinum-gas-l",
@@ -492,7 +851,8 @@ export default {
       "mounts": [
         "ceiling",
         "wall"
-      ]
+      ],
+      "size_label": "Larger model"
     },
     {
       "id": "tungsten-gas-builtin-s",
@@ -513,7 +873,8 @@ export default {
       "mounts": [
         "ceiling",
         "wall"
-      ]
+      ],
+      "size_label": "Smaller model"
     },
     {
       "id": "tungsten-gas-builtin-l",
@@ -534,199 +895,43 @@ export default {
       "mounts": [
         "ceiling",
         "wall"
-      ]
-    },
-    {
-      "id": "tungsten-electric-2000",
-      "family": "tungsten-electric",
-      "name": "Tungsten Smart-Heat Electric 2000W",
-      "fuel": "electric",
-      "style": "built-in",
-      "status": "current",
-      "controls": "affinity",
-      "coverage_ft2": {
-        "value": 65,
-        "unit": "ft²",
-        "source": "bromic.com product page https://www.bromic.com/product/tungsten-smart-heat-electric/ (read 29 Oct 2026) spec table: 2000 W, 65 ft²",
-        "verified": false,
-        "verify": "[[VERIFY: coverage of the Tungsten Smart-Heat Electric 2000W — Product team]]",
-        "owner": "Product team"
-      },
-      "watts": {
-        "value": 2000,
-        "unit": "W",
-        "source": "bromic.com product page https://www.bromic.com/product/tungsten-smart-heat-electric/ (read 29 Oct 2026)",
-        "verified": false,
-        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
-        "owner": "Product team"
-      },
-      "mounts": [
-        "ceiling",
-        "wall"
-      ]
-    },
-    {
-      "id": "tungsten-electric-3000",
-      "family": "tungsten-electric",
-      "name": "Tungsten Smart-Heat Electric 3000W",
-      "fuel": "electric",
-      "style": "built-in",
-      "status": "current",
-      "controls": "affinity",
-      "coverage_ft2": {
-        "value": 100,
-        "unit": "ft²",
-        "source": "bromic.com product page https://www.bromic.com/product/tungsten-smart-heat-electric/ (read 29 Oct 2026) spec table: 3000 W, 100 ft²",
-        "verified": false,
-        "verify": "[[VERIFY: coverage of the Tungsten Smart-Heat Electric 3000W — Product team]]",
-        "owner": "Product team"
-      },
-      "watts": {
-        "value": 3000,
-        "unit": "W",
-        "source": "bromic.com product page https://www.bromic.com/product/tungsten-smart-heat-electric/ (read 29 Oct 2026)",
-        "verified": false,
-        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
-        "owner": "Product team"
-      },
-      "mounts": [
-        "ceiling",
-        "wall"
-      ]
-    },
-    {
-      "id": "tungsten-electric-4000",
-      "family": "tungsten-electric",
-      "name": "Tungsten Smart-Heat Electric 4000W",
-      "fuel": "electric",
-      "style": "built-in",
-      "status": "current",
-      "controls": "affinity",
-      "coverage_ft2": {
-        "value": 130,
-        "unit": "ft²",
-        "source": "bromic.com product page https://www.bromic.com/product/tungsten-smart-heat-electric/ (read 29 Oct 2026) spec table: 4000 W, 130 ft²",
-        "verified": false,
-        "verify": "[[VERIFY: coverage of the Tungsten Smart-Heat Electric 4000W — Product team]]",
-        "owner": "Product team"
-      },
-      "watts": {
-        "value": 4000,
-        "unit": "W",
-        "source": "bromic.com product page https://www.bromic.com/product/tungsten-smart-heat-electric/ (read 29 Oct 2026)",
-        "verified": false,
-        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
-        "owner": "Product team"
-      },
-      "mounts": [
-        "ceiling",
-        "wall"
-      ]
-    },
-    {
-      "id": "tungsten-electric-6000",
-      "family": "tungsten-electric",
-      "name": "Tungsten Smart-Heat Electric 6000W",
-      "fuel": "electric",
-      "style": "built-in",
-      "status": "current",
-      "controls": "affinity",
-      "coverage_ft2": {
-        "value": 160,
-        "unit": "ft²",
-        "source": "bromic.com product page https://www.bromic.com/product/tungsten-smart-heat-electric/ (read 29 Oct 2026) spec table: 6000 W, 160 ft²",
-        "verified": false,
-        "verify": "[[VERIFY: coverage of the Tungsten Smart-Heat Electric 6000W — Product team]]",
-        "owner": "Product team"
-      },
-      "watts": {
-        "value": 6000,
-        "unit": "W",
-        "source": "bromic.com product page https://www.bromic.com/product/tungsten-smart-heat-electric/ (read 29 Oct 2026)",
-        "verified": false,
-        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
-        "owner": "Product team"
-      },
-      "mounts": [
-        "ceiling",
-        "wall"
-      ]
-    },
-    {
-      "id": "cobalt-4000",
-      "family": "cobalt",
-      "name": "Cobalt Smart-Heat Electric 4000W",
-      "fuel": "electric",
-      "style": "built-in",
-      "status": "current",
-      "controls": "affinity",
-      "coverage_ft2": {
-        "value": 130,
-        "unit": "ft²",
-        "source": "bromic.com product page https://www.bromic.com/product/cobalt-smart-heat-electric/ (read 29 Oct 2026) spec table: 4000 W, 130 ft²",
-        "verified": false,
-        "verify": "[[VERIFY: coverage of the Cobalt Smart-Heat Electric 4000W — Product team]]",
-        "owner": "Product team"
-      },
-      "watts": {
-        "value": 4000,
-        "unit": "W",
-        "source": "bromic.com product page https://www.bromic.com/product/cobalt-smart-heat-electric/ (read 29 Oct 2026)",
-        "verified": false,
-        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
-        "owner": "Product team"
-      },
-      "mounts": [
-        "ceiling",
-        "wall"
-      ]
-    },
-    {
-      "id": "cobalt-6000",
-      "family": "cobalt",
-      "name": "Cobalt Smart-Heat Electric 6000W",
-      "fuel": "electric",
-      "style": "built-in",
-      "status": "current",
-      "controls": "affinity",
-      "coverage_ft2": {
-        "value": 160,
-        "unit": "ft²",
-        "source": "bromic.com product page https://www.bromic.com/product/cobalt-smart-heat-electric/ (read 29 Oct 2026) spec table: 6000 W, 160 ft²",
-        "verified": false,
-        "verify": "[[VERIFY: coverage of the Cobalt Smart-Heat Electric 6000W — Product team]]",
-        "owner": "Product team"
-      },
-      "watts": {
-        "value": 6000,
-        "unit": "W",
-        "source": "bromic.com product page https://www.bromic.com/product/cobalt-smart-heat-electric/ (read 29 Oct 2026)",
-        "verified": false,
-        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
-        "owner": "Product team"
-      },
-      "mounts": [
-        "ceiling",
-        "wall"
-      ]
+      ],
+      "size_label": "Larger model"
     }
   ],
   "controls": {
+    "_readme": "Controllers are counted, not channels (owner, 29 Nov 2026). Each channel carries up to max_kw_per_channel; heaters share a channel up to that load (bromic.com: two 2300 W Platinum on one 6 kW channel; training deck B3: two 3 kW Tungsten share one). The planner picks the fewest controllers from the sizes made, mixing sizes for the remainder; the 5-channel needs three-phase power (owner). No manual wall switch is recommended (owner, 29 Nov 2026: \"never recommend manual switches\"). Each channel runs on its own dedicated circuit (training deck C, Channels).",
     "affinity": {
+      "controller": "Affinity Smart-Heat Dimmer controller",
+      "controller_note": "An On/Off controller is available where dimming is not wanted.",
       "items": [
-        {
-          "name": "Affinity Smart-Heat Dimmer controller channel (controllers come in 1, 2 or 5 channels; an On/Off controller is available where dimming is not wanted)",
-          "per": "zone"
-        },
-        {
-          "name": "Manual wall switch",
-          "per": "zone"
-        },
         {
           "name": "Bromic Smart-Heat app (zones, schedules, timers)",
           "per": "system"
         }
       ],
+      "channel_sizes": {
+        "value": [
+          1,
+          2,
+          5
+        ],
+        "unit": "channels a controller",
+        "source": "data/product-facts.json affinity-controls site.facts dimmer.channels and on_off.channels (bromic.com, read 29 Oct 2026)",
+        "verified": false,
+        "verify": "[[VERIFY: controller capacities and compatibility — Product team]]",
+        "owner": "Product team"
+      },
+      "three_phase_only": {
+        "value": [
+          5
+        ],
+        "unit": "channel sizes that need three-phase power",
+        "source": "Owner (heat planner review, 29 Nov 2026): the 5-channel needs three-phase power; bromic.com Dimmer and On/Off 5-channel spec: 6 kW a channel on each three-phase supply (3-120/208 V, 3N-277/480 V and others)",
+        "verified": false,
+        "verify": "[[VERIFY: single-phase supply options for the 5-channel controllers — Product team]]",
+        "owner": "Product team"
+      },
       "max_heaters_per_controller": {
         "value": null,
         "unit": "heaters (or kW) per controller",
@@ -746,20 +951,35 @@ export default {
       "default_controller": "Affinity Smart-Heat Dimmer (owner, 16 Nov 2026: the default for every electric heater; gas runs on On/Off)"
     },
     "eclipse": {
+      "controller": "Affinity Smart-Heat Eclipse controller",
+      "controller_note": "Heat and rim lighting set from the app; the Eclipse Dimmer Controller with remote is the alternative.",
       "items": [
-        {
-          "name": "Affinity Smart-Heat Eclipse Dimmer Controller channel (1 or 5 channels; heat and rim lighting dimmed together)",
-          "per": "zone"
-        },
-        {
-          "name": "Manual wall switch",
-          "per": "zone"
-        },
         {
           "name": "Bromic Smart-Heat app (zones, schedules, timers)",
           "per": "system"
         }
       ],
+      "channel_sizes": {
+        "value": [
+          1,
+          5
+        ],
+        "unit": "channels a controller",
+        "source": "data/product-facts.json affinity-controls site.facts eclipse.channels (bromic.com, read 29 Oct 2026)",
+        "verified": false,
+        "verify": "[[VERIFY: controller capacities and compatibility — Product team]]",
+        "owner": "Product team"
+      },
+      "three_phase_only": {
+        "value": [
+          5
+        ],
+        "unit": "channel sizes that need three-phase power",
+        "source": "Owner (heat planner review, 29 Nov 2026): the 5-channel needs three-phase power; bromic.com Eclipse 5-channel spec: 6 kW a channel on three-phase supplies only",
+        "verified": false,
+        "verify": "[[VERIFY: single-phase supply options for the 5-channel Eclipse controller — Product team]]",
+        "owner": "Product team"
+      },
       "max_heaters_per_controller": {
         "value": 1,
         "unit": "Eclipse heaters per controller channel",
@@ -768,6 +988,19 @@ export default {
         "verify": "[[VERIFY: heaters per Eclipse controller; whether Eclipse Freestanding uses the same controller — Product team]]",
         "owner": "Product team"
       }
+    },
+    "eclipse-freestanding": {
+      "items": [
+        {
+          "name": "Eclipse Dimmer Controller and remote (included with the heater)",
+          "per": "heater"
+        },
+        {
+          "name": "Bromic Smart-Heat app (zones, schedules, timers)",
+          "per": "system"
+        }
+      ],
+      "source": "data/product-facts.json eclipse-freestanding site.facts.controls: Eclipse Dimmer Controller and remote included; app via the Bromic Heating app"
     },
     "gas-freestanding": {
       "items": [
@@ -786,20 +1019,36 @@ export default {
       }
     },
     "gas-builtin": {
+      "controller": "Affinity Smart-Heat On/Off controller",
+      "controller_note": "Gas is on and off only; dimming is not available on gas.",
       "items": [
-        {
-          "name": "Affinity Smart-Heat On/Off controller channel (dimming is not available on gas)",
-          "per": "zone"
-        },
-        {
-          "name": "Manual wall switch",
-          "per": "zone"
-        },
         {
           "name": "Bromic Smart-Heat app (zones, schedules, timers)",
           "per": "system"
         }
       ],
+      "channel_sizes": {
+        "value": [
+          1,
+          2,
+          5
+        ],
+        "unit": "channels a controller",
+        "source": "data/product-facts.json affinity-controls site.facts on_off.channels (bromic.com, read 29 Oct 2026)",
+        "verified": false,
+        "verify": "[[VERIFY: controller capacities and compatibility — Product team]]",
+        "owner": "Product team"
+      },
+      "three_phase_only": {
+        "value": [
+          5
+        ],
+        "unit": "channel sizes that need three-phase power",
+        "source": "Owner (heat planner review, 29 Nov 2026): the 5-channel needs three-phase power; bromic.com On/Off 5-channel spec: each three-phase setting",
+        "verified": false,
+        "verify": "[[VERIFY: single-phase supply options for the 5-channel On/Off controller — Product team]]",
+        "owner": "Product team"
+      },
       "max_heaters_per_controller": {
         "value": 10,
         "unit": "gas heaters per On/Off channel",
@@ -810,7 +1059,16 @@ export default {
       }
     },
     "app_note": "Wi-Fi and app features require compatible Affinity Smart-Heat controls, sold separately.",
-    "integration_note": "Works with Amazon Alexa, Google Assistant, Control4, Crestron and Lutron. Compatibility varies by system and may need additional integration hardware or configuration."
+    "integration_note": "Works with Amazon Alexa, Google Assistant, Control4, Crestron and Lutron. Compatibility varies by system and may need additional integration hardware or configuration.",
+    "three_phase": {
+      "label": "Is three-phase power available?",
+      "hint": "Ask your electrician. The 5-channel controller needs it.",
+      "choices": {
+        "yes": "Yes",
+        "no": "No",
+        "unsure": "Not sure"
+      }
+    }
   },
   "disclaimers": {
     "coverage": "Coverage is approximate and varies by heater model, mounting height, environment and installation conditions (Lookbook 2026). This is a first estimate, not a design.",
@@ -835,12 +1093,28 @@ export default {
       "image": "w-platinum-black"
     },
     {
-      "id": "tungsten-electric",
-      "name": "Tungsten Electric",
-      "tagline": "Linear heat in black or white, 2 to 6 kW",
+      "id": "tungsten-select",
+      "name": "Tungsten Select",
+      "tagline": "Series II in black, white or graphite, 2 to 6 kW",
       "fuel": "electric",
       "style": "built-in",
-      "image": "w-tungelec-stacked"
+      "image": "t2-select-black"
+    },
+    {
+      "id": "tungsten-coastal",
+      "name": "Tungsten Coastal",
+      "tagline": "Series II, marine-grade, 4 and 6 kW",
+      "fuel": "electric",
+      "style": "built-in",
+      "image": "t2-select-black"
+    },
+    {
+      "id": "tungsten-classic",
+      "name": "Tungsten Classic",
+      "tagline": "Series II in black, 2 to 6 kW, from January 2027",
+      "fuel": "electric",
+      "style": "built-in",
+      "image": "t2-classic"
     },
     {
       "id": "eclipse-electric",
@@ -857,14 +1131,6 @@ export default {
       "fuel": "electric",
       "style": "freestanding",
       "image": "w-eclipse-portable"
-    },
-    {
-      "id": "cobalt",
-      "name": "Cobalt Electric",
-      "tagline": "Silver linear heat for walls and ceilings",
-      "fuel": "electric",
-      "style": "built-in",
-      "image": "w-cobalt-electric-product"
     },
     {
       "id": "platinum-gas",
@@ -893,7 +1159,8 @@ export default {
   ],
   "controls_images": {
     "controller": "w-affinity-dimmer-1ch-2",
-    "switch": "w-manual-1ch-indoor-switch-image"
+    "controller5": "w-affinity-dimmer-5ch",
+    "onoff": "w-affinity-onoff"
   },
   "shapes": [
     {
@@ -935,27 +1202,250 @@ export default {
     }
   },
   "mounts": {
-    "_readme": "How a built-in heater is mounted (owner, 16 Nov 2026: recessed by default unless wall or ceiling is chosen). Which models recess: data/product-facts.json (Platinum Electric: recessed, ceiling, wall; Tungsten Coastal and Select: recessed low-clearance). A model that cannot recess is shown on the ceiling.",
+    "_readme": "How a built-in heater is mounted (owner, 16 Nov 2026: recessed by default unless wall or ceiling is chosen). Which models recess: data/product-facts.json (Platinum Electric: recessed, ceiling, wall; Tungsten Select and Coastal: low-clearance recess kit; Classic: the existing Tungsten recess kit). A model that cannot recess is shown on the ceiling.",
     "recessed": {
       "label": "Recessed",
       "note": "Flush in the ceiling with the Bromic recess kit, sold separately."
     },
     "ceiling": {
       "label": "Ceiling mount",
-      "note": "On the ceiling or a beam, on its bracket or a suspension pole."
+      "note": "On the ceiling or a beam, on its bracket, or on a pole where the ceiling is high."
     },
     "wall": {
       "label": "Wall mount",
-      "note": "In matched pairs on facing walls, angled towards the seating."
+      "note": "In matched pairs on facing walls, angled towards the seating, within the recommended height."
     },
     "pole": {
       "label": "Pendant on a pole",
-      "note": "Hung from the ceiling on a straight, double or curved pole."
+      "note": "Hung from the ceiling on a pole."
     },
     "freestanding": {
       "label": "Freestanding",
       "note": "Placed among the seating; moves with the furniture."
     },
-    "verify": "[[VERIFY: which Tungsten Electric and Cobalt models recess, and the recess kit per model — Product team]]"
+    "verify": "[[VERIFY: recess kit per model; Classic uses the existing Tungsten recess kit — Product team]]"
+  },
+  "heights": {
+    "_readme": "Recommended mounting height of the heater itself (floor to heater), by model. When the ceiling is above the top of the range, the planner hangs the heater on a pole that brings it into the range (`poles`); when no pole Bromic offers can, the model is not offered at that height.",
+    "tungsten-s2-2000": {
+      "min_ft": {
+        "value": 8,
+        "unit": "ft",
+        "source": "Owner-approved recommended mounting heights (data/product-facts.json mount_heights, owner 27 Nov 2026; Platinum and Eclipse confirmed by the owner in the heat planner review, 29 Nov 2026)",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      },
+      "max_ft": {
+        "value": 9,
+        "unit": "ft",
+        "source": "Owner-approved recommended mounting heights (data/product-facts.json mount_heights, owner 27 Nov 2026; Platinum and Eclipse confirmed by the owner in the heat planner review, 29 Nov 2026)",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      }
+    },
+    "tungsten-s2-3000": {
+      "min_ft": {
+        "value": 8,
+        "unit": "ft",
+        "source": "Owner-approved recommended mounting heights (data/product-facts.json mount_heights, owner 27 Nov 2026; Platinum and Eclipse confirmed by the owner in the heat planner review, 29 Nov 2026)",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      },
+      "max_ft": {
+        "value": 9,
+        "unit": "ft",
+        "source": "Owner-approved recommended mounting heights (data/product-facts.json mount_heights, owner 27 Nov 2026; Platinum and Eclipse confirmed by the owner in the heat planner review, 29 Nov 2026)",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      }
+    },
+    "tungsten-s2-4000": {
+      "min_ft": {
+        "value": 8,
+        "unit": "ft",
+        "source": "Owner-approved recommended mounting heights (data/product-facts.json mount_heights, owner 27 Nov 2026; Platinum and Eclipse confirmed by the owner in the heat planner review, 29 Nov 2026)",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      },
+      "max_ft": {
+        "value": 10,
+        "unit": "ft",
+        "source": "Owner-approved recommended mounting heights (data/product-facts.json mount_heights, owner 27 Nov 2026; Platinum and Eclipse confirmed by the owner in the heat planner review, 29 Nov 2026)",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      }
+    },
+    "tungsten-s2-6000": {
+      "min_ft": {
+        "value": 8,
+        "unit": "ft",
+        "source": "Owner-approved recommended mounting heights (data/product-facts.json mount_heights, owner 27 Nov 2026; Platinum and Eclipse confirmed by the owner in the heat planner review, 29 Nov 2026)",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      },
+      "max_ft": {
+        "value": 12,
+        "unit": "ft",
+        "source": "Owner-approved recommended mounting heights (data/product-facts.json mount_heights, owner 27 Nov 2026; Platinum and Eclipse confirmed by the owner in the heat planner review, 29 Nov 2026)",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      }
+    },
+    "platinum-2300": {
+      "min_ft": {
+        "value": 8,
+        "unit": "ft",
+        "source": "Owner-approved recommended mounting heights (data/product-facts.json mount_heights, owner 27 Nov 2026; Platinum and Eclipse confirmed by the owner in the heat planner review, 29 Nov 2026)",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      },
+      "max_ft": {
+        "value": 9,
+        "unit": "ft",
+        "source": "Owner-approved recommended mounting heights (data/product-facts.json mount_heights, owner 27 Nov 2026; Platinum and Eclipse confirmed by the owner in the heat planner review, 29 Nov 2026)",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      }
+    },
+    "platinum-3400": {
+      "min_ft": {
+        "value": 8,
+        "unit": "ft",
+        "source": "Owner-approved recommended mounting heights (data/product-facts.json mount_heights, owner 27 Nov 2026; Platinum and Eclipse confirmed by the owner in the heat planner review, 29 Nov 2026)",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      },
+      "max_ft": {
+        "value": 9,
+        "unit": "ft",
+        "source": "Owner-approved recommended mounting heights (data/product-facts.json mount_heights, owner 27 Nov 2026; Platinum and Eclipse confirmed by the owner in the heat planner review, 29 Nov 2026)",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      }
+    },
+    "platinum-4500": {
+      "min_ft": {
+        "value": 8,
+        "unit": "ft",
+        "source": "Owner-approved recommended mounting heights (data/product-facts.json mount_heights, owner 27 Nov 2026; Platinum and Eclipse confirmed by the owner in the heat planner review, 29 Nov 2026)",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      },
+      "max_ft": {
+        "value": 10,
+        "unit": "ft",
+        "source": "Owner-approved recommended mounting heights (data/product-facts.json mount_heights, owner 27 Nov 2026; Platinum and Eclipse confirmed by the owner in the heat planner review, 29 Nov 2026)",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      }
+    },
+    "eclipse": {
+      "min_ft": {
+        "value": 8,
+        "unit": "ft",
+        "source": "Owner (heat planner review, 29 Nov 2026): Eclipse head at 8 ft or more; data/product-marketing/eclipse.json (head at least 8 ft above the floor)",
+        "verified": false,
+        "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+        "owner": "Product team"
+      },
+      "max_ft": {
+        "value": 12,
+        "unit": "ft",
+        "source": "Assumption: no upper head height is published for Eclipse; the planner uses the widest owner-approved electric range (Tungsten 6 kW, 8–12 ft). bromic.com: the 48 in pole lowers the head to about 8 ft under high ceilings",
+        "verified": false,
+        "verify": "[[VERIFY: highest recommended Eclipse head height — Product team]]",
+        "owner": "Product team"
+      }
+    }
+  },
+  "poles": {
+    "_readme": "Poles that bring a heater down from a high ceiling. Lengths come only from Bromic sources; a length or fit Bromic has not confirmed is not offered (`lengths_in` empty) and carries a [[VERIFY]] note. `always`: the ceiling mount always hangs on a pole (Platinum and Eclipse); otherwise a pole is added only when the ceiling is above the range.",
+    "platinum-electric": {
+      "name": "Platinum Electric mounting pole",
+      "always": true,
+      "included_in": 8,
+      "lengths_in": {
+        "value": [
+          8,
+          24,
+          48
+        ],
+        "unit": "in (8 in in the box, 2 ft and 4 ft sold separately)",
+        "source": "bromic.com Platinum Electric Mounting Poles (read 29 Oct 2026, data/site-inventory.json): 8 in included, 2 ft and 4 ft; heater suspended between 8 and 9 ft; data/product-marketing/platinum-electric.json; owner, 29 Nov 2026",
+        "verified": false,
+        "verify": "[[VERIFY: pole lengths and the heater height each gives — Product team]]",
+        "owner": "Product team"
+      }
+    },
+    "eclipse": {
+      "name": "Eclipse pole",
+      "always": true,
+      "included_in": 24,
+      "twin_in": 24,
+      "lengths_in": {
+        "value": [
+          8,
+          24,
+          48
+        ],
+        "unit": "in (24 in twin pole in the box; 8 in and 48 in straight poles sold separately)",
+        "source": "data/product-facts.json eclipse-electric (single pole 8, 24 or 48 in; 24 in twin pole standard); bromic.com Eclipse poles (the 48 in pole lowers the head to about 8 ft)",
+        "verified": false,
+        "verify": "[[VERIFY: pole lengths and the heater height each gives — Product team]]",
+        "owner": "Product team"
+      }
+    },
+    "tungsten-classic": {
+      "name": "Tungsten Electric mounting pole",
+      "always": false,
+      "lengths_in": {
+        "value": [
+          36
+        ],
+        "unit": "in",
+        "source": "bromic.com Tungsten Electric Mounting Poles (read 29 Oct 2026, data/site-inventory.json): 3 ft; data/product-facts.json tungsten-classic: same mounting as Series I",
+        "verified": false,
+        "verify": "[[VERIFY: that the Series I 3 ft Tungsten pole fits Classic, and its length (a Bromic case study says a 1200 mm pole) — Product team]]",
+        "owner": "Product team"
+      }
+    },
+    "tungsten-select": {
+      "name": "Tungsten Series II suspension pole",
+      "always": false,
+      "lengths_in": {
+        "value": [],
+        "unit": "in",
+        "source": "None listed: data/product-marketing/tungsten-electric-series-ii.json accessories name no suspension pole",
+        "verified": false,
+        "verify": "[[VERIFY: suspension pole lengths for Tungsten Select and Coastal — Product team]]",
+        "owner": "Product team"
+      }
+    },
+    "tungsten-coastal": {
+      "name": "Tungsten Series II suspension pole",
+      "always": false,
+      "lengths_in": {
+        "value": [],
+        "unit": "in",
+        "source": "None listed: data/product-marketing/tungsten-electric-series-ii.json accessories name no suspension pole",
+        "verified": false,
+        "verify": "[[VERIFY: suspension pole lengths for Tungsten Select and Coastal — Product team]]",
+        "owner": "Product team"
+      }
+    }
   }
 };

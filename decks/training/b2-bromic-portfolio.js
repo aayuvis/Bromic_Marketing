@@ -211,7 +211,7 @@ async function main() {
   // 9 · Tungsten Series II: the hero render with callouts, as on the white paper's "Made For The Pergola"
   {
     const s = L.content('The Series', 'Electric · Launched October 2026', 'Tungsten Series II',
-      'Tungsten Series II is the slim, directional heater for patios and pergolas. Select and Coastal launched in October 2026; Classic follows in January 2027. Key facts: up to 6 kW, a single post with the cable inside, IPX5, and a low-clearance recess kit for a 7.5 in cavity with the box supplied. The angled bracket sets 15, 30 or 45 degrees, on every model from 2 to 6 kW. Controls: Affinity On/Off or Dimmer, each channel up to 6 kW at 208 to 277 V, so one 6 kW Tungsten a channel and the Bromic Smart-Heat app.');
+      'Tungsten Series II is the slim, directional heater for patios and pergolas. Select and Coastal launched in October 2026; Classic follows in January 2027. Key facts: up to 6 kW, a single post with the cable inside, IPX5, and a low-clearance recess kit for a 7.5 in cavity with the box supplied. The angled bracket sets 15, 30 or 45 degrees, on every model from 2 to 6 kW. Controls: Affinity On/Off or Dimmer, each channel up to 6 kW at 208 to 277 V, so one 6 kW Tungsten a channel, and the Bromic Smart-Heat app.');
     pic(s, 'rv-pr-select-black-hero', M, 1.85, 7.35, 4.9, 'cover', 'hero-render');
     const CO = [
       ['Up To 6 kW', '2, 3, 4 and 6 kW; dual elements on 4 and 6 kW. Up to 160 ft² a heater.', M + 0.2, 2.02],
@@ -260,7 +260,7 @@ async function main() {
       'Natural gas or propane, the same rated input on both.',
       'A ceramic-glass screen in a black or stainless body, designed to be seen.',
       'Wall bracket included, or two back to back on a ceiling pole. Tilts 0°, 10° or 20°. At least 8 ft up.'],
-    controls: 'Affinity On/Off to switch heaters by zone and the Bromic Smart-Heat app.',
+    controls: 'Affinity On/Off to switch heaters by zone, and the Bromic Smart-Heat app.',
     notes: 'Platinum Gas is the gas heater for restaurant, hotel and rooftop terraces where the heater is part of the look. Two sizes, natural gas or propane at the same input. Mount at least 8 ft above the floor; it is never recessed. Warranty is two years, excluding hoses and igniters. How many gas heaters one Affinity channel switches is to confirm with the Product team, so do not quote a number.' });
 
   // 13 · Tungsten Gas
@@ -269,7 +269,7 @@ async function main() {
       'Every model in natural gas or propane.',
       'Wall, beam or drop pole: pivot arm ±25°, poles in six lengths.',
       'A heat deflector brings top clearance from 3 ft to 14 in. 8 ft minimum height.'],
-    controls: 'Affinity On/Off by zone and the Bromic Smart-Heat app.',
+    controls: 'Affinity On/Off by zone, and the Bromic Smart-Heat app.',
     notes: 'Tungsten Gas is the compact, matte black honeycomb heater for covered bars, restaurants and alfresco areas. Coverage up to 160 or 215 square feet. Do not quote a BTU output for the mounted models: the published figures conflict and are to confirm with the Product team. Gas capacity on an Affinity channel is also to confirm.' });
 
   // 14 · Tungsten Freestanding Gas

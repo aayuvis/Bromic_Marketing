@@ -65,7 +65,7 @@ sources:
     title: "Product page: Tungsten Smart-Heat Electric (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "Tungsten Electric 2,000–6,000 W, 65–160 ft²; 4000/6000 W have two separately controllable elements; Affinity On/Off or Dimmer and the Bromic Smart-Heat app"
+    supports: "Tungsten Electric 2,000–6,000 W, 65–160 ft²; 4000/6000 W have two separately controllable elements; Affinity On/Off or Dimmer"
     verified: false
   - id: s7
     publisher: Bromic Heating

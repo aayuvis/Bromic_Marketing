@@ -60,7 +60,7 @@ sources:
     title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–28 Nov 2026)"
     year: 2026
     url: data/product-marketing/tungsten-electric-series-ii.json
-    supports: "Tungsten Series II 6 kW covers approx. 160 ft² (owner, 28 Nov 2026); Select and Coastal on Affinity On/Off or Dimmer controllers and the Bromic Smart-Heat app"
+    supports: "Tungsten Series II 6 kW covers approx. 160 ft² (owner, 28 Nov 2026); Select and Coastal on Affinity On/Off or Dimmer controllers"
     verified: true
 ---
 

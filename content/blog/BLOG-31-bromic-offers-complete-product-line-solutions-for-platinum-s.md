@@ -76,7 +76,7 @@ sources:
     supports: "US electric heaters follow ANSI/NFPA 70 (NEC); check with the local building authority"
     verified: true
 ---
-Platinum Smart-Heat Electric is a slim, sealed radiant heater that brings refined warmth to the spaces you design, in three outputs: 2300 W for about 65 ft², 3400 W for about 108 ft² and 4500 W for about 143 ft².[^s2] It comes in black or white, in Classic or marine-grade stainless, and mounts on a wall, on a ceiling pole or recessed flush with one of two recess kits.[^s1] Every installation is paired with an Affinity controller and the Bromic Smart-Heat app, sold separately.[^s2]
+Platinum Smart-Heat Electric is a slim, sealed radiant heater that brings refined warmth to the spaces you design, in three outputs: 2300 W for about 65 ft², 3400 W for about 108 ft² and 4500 W for about 143 ft².[^s2] It comes in black or white, in Classic or marine-grade stainless, and mounts on a wall, on a ceiling pole or recessed flush with one of two recess kits.[^s1] Every installation is paired with an Affinity controller, sold separately, and the Bromic Smart-Heat app.[^s2]
 
 ![Platinum Electric heater recessed flush in a timber-lined ceiling, almost invisible until it glows](img:w-bromic-shoot-may-11-2023-54)
 
@@ -148,7 +148,7 @@ Yes, in its Marine version, crafted in AISI 316 stainless steel. Discover more o
 
 ### Are controls included with the heater?
 
-No. Affinity controllers and the Bromic Smart-Heat app are sold separately, and every installation needs one of them.[^s2]
+No. Affinity controllers are sold separately, and every installation needs one of them.[^s2]
 
 ### What voltage does Platinum Electric run on?
 

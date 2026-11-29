@@ -480,7 +480,7 @@ const merchandising = () => {
   </svg>`;
   const legend = [
     ['Live heater', 'At its listed height, on an Affinity Dimmer'],
-    ['Controls beside it', 'Controller and the Bromic Smart-Heat app, one shelf label'],
+    ['Controls beside it', 'Controller, one shelf label'],
     ['The app', 'Zones and schedules on a store tablet'],
     ['Show the choice', 'Classic, Select, Coastal; finishes and fronts'],
     ['Heat and light', 'Eclipse pendant over a set table'],

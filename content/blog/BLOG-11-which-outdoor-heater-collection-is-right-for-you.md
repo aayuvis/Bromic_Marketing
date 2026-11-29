@@ -150,7 +150,7 @@ For the electric collections, Platinum, Tungsten and Cobalt run on an Affinity O
 
 **Tungsten Freestanding Gas** delivers about 38,000 BTU across 215 ft² on propane or natural gas, with a tilting head, wheels and an anti-tilt design.[^s1] [[VERIFY: 38,000 BTU (Lookbook) vs 38,500 BTU (product page) — Product team]]
 
-Gas heaters need open air around them: their manual allows them only in outdoor areas, under a roof with no more than two walls, or, with more walls, at least 25% of the total wall area fully open plus 30% of the rest.[^s10] [[VERIFY: the ventilation rule in each gas heater's current manual – Product team]] Electric heaters burn nothing and carry no such rule. Gas heaters switch on and off and do not dim, so they run from an Affinity On/Off controller, with up to 10 heaters per channel and the Bromic Smart-Heat app.[^s7] A licensed gas fitter installs fixed gas heaters; confirm clearances and ventilation with your local authority.
+Gas heaters need open air around them: their manual allows them only in outdoor areas, under a roof with no more than two walls, or, with more walls, at least 25% of the total wall area fully open plus 30% of the rest.[^s10] [[VERIFY: the ventilation rule in each gas heater's current manual – Product team]] Electric heaters burn nothing and carry no such rule. Gas heaters switch on and off and do not dim, so they run from an Affinity On/Off controller, with up to 10 heaters per channel, and the Bromic Smart-Heat app.[^s7] A licensed gas fitter installs fixed gas heaters; confirm clearances and ventilation with your local authority.
 
 ## How Many Heaters Will Your Space Need?
 

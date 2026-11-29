@@ -65,7 +65,7 @@ sources:
     title: "Platinum Smart-Heat Gas and Tungsten Smart-Heat Gas (product pages)"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-gas/
-    supports: "Platinum Gas 23,600 BTU (about 160 ft²) and 39,800 BTU (about 215 ft²), LPG or natural gas, 96 in minimum, on/off only, wind 20 km/h vs 12 mph on one page; Tungsten Gas about 160 or 215 ft², pivot arm; both controlled by Affinity On/Off controller (plus expansion board for BMS) and the Bromic Smart-Heat app; 2-year warranty excluding hoses and igniters"
+    supports: "Platinum Gas 23,600 BTU (about 160 ft²) and 39,800 BTU (about 215 ft²), LPG or natural gas, 96 in minimum, on/off only, wind 20 km/h vs 12 mph on one page; Tungsten Gas about 160 or 215 ft², pivot arm; both controlled by Affinity On/Off controller (plus expansion board for BMS); 2-year warranty excluding hoses and igniters"
     verified: false
   - id: s7
     publisher: Bromic Heating

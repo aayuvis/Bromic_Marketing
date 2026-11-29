@@ -124,7 +124,7 @@ Your controls deserve a place in the plan from the beginning. An Affinity Smart-
 - Heater positions on the structure's drawings, checked against coverage.
 - Cavity depth at each recessed position.
 - A circuit for each heater, plus the recess kit's fan supply, roughed in before the ceiling closes. See [pre-wiring a patio](item:BLD-IN-01).
-- The controller and the Bromic Smart-Heat app location.
+- The controller location.
 
 US electric heaters follow the NEC (ANSI/NFPA 70);[^s1] confirm circuits, clearances and heights with the local building authority and a licensed electrician. Our [design service](https://www.bromic.com/design-your-space/) will draw a free heat layout from your plans.
 

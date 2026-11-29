@@ -274,7 +274,7 @@ const RECO = [
     ctl: `Affinity Smart-Heat${R} Dimmer or On/Off and the Bromic Smart-Heat app.`, cap: 'Platinum Electric recessed in an alfresco ceiling. Bromic photograph.', src: ['cp', 'p1', 'p2', 'p7', 'b3'] },
   { img: 't-room', pos: 'center 45%', name: `Tungsten Smart-Heat${R} Electric Series II`, when: 'Recommend it when',
     pts: ['The heater is part of the look: black, white or graphite, front included, with three front patterns.', 'The ceiling is pitched, or the heat needs a single post or a tilt toward the seats.', 'The customer wants the longest cover: 3 years on the heater and 7 on the elements. By the sea, Coastal.'],
-    ctl: `Affinity Smart-Heat${R} Dimmer as standard, On/Off where dimming is not wanted and the Bromic Smart-Heat app.`, cap: 'Tungsten Series II in a coastal outdoor room. Concept render, not a product photograph.', src: ['d1', 'b1', 'pf', 's4', 'b3'] },
+    ctl: `Affinity Smart-Heat${R} Dimmer as standard, On/Off where dimming is not wanted, and the Bromic Smart-Heat app.`, cap: 'Tungsten Series II in a coastal outdoor room. Concept render, not a product photograph.', src: ['d1', 'b1', 'pf', 's4', 'b3'] },
 ];
 for (const r of RECO) cite(4, `${r.name}: ${r.pts.join(' ')} Controls: ${r.ctl}`, r.src);
 const WIFI = 'Wi-Fi and app features need compatible Affinity controls, sold separately.';

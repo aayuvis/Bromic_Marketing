@@ -89,7 +89,7 @@ async function main() {
     const P = [
       ['Where The Room Already Is', 'Beside the pergolas, the kitchens and the lounge sets.'],
       ['Mounted As At Home', 'On a beam, a ceiling or a wall, at its listed height.'],
-      ['Controls Beside It', 'The controller and the Bromic Smart-Heat app, with one label for both.'],
+      ['Controls Beside It', 'The controller, with one label for both.'],
       ['A Seat Under It', 'Set the table so a customer sits in the heat.'],
     ];
     P.forEach(([h, d], i) => {
@@ -221,7 +221,7 @@ async function main() {
   // 12 · exercise 1
   L.exercise({ section: 'Show The Choice', n: 1, minutes: 7, title: 'Plan A Heat Room Set',
     task: 'Sketch a heat room set for your own store, beside a pergola, outdoor kitchen or furniture set you already show.',
-    steps: ['Choose the neighbour: a pergola, an outdoor kitchen or a dining or lounge set.', 'Choose the heater for its style, and its finish for the frame colour.', 'Mark where it mounts, at its listed height, and where the controls and the Bromic Smart-Heat app sit.', 'Mark the seat under it, the demo spot and where the flyer and brochure live.'],
+    steps: ['Choose the neighbour: a pergola, an outdoor kitchen or a dining or lounge set.', 'Choose the heater for its style, and its finish for the frame colour.', 'Mark where it mounts, at its listed height, and where the controls sit.', 'Mark the seat under it, the demo spot and where the flyer and brochure live.'],
     img: 'w-dorrington-homes-platinum-electric-2',
     notes: 'Give 7 minutes: 4 to sketch alone or in pairs on paper, 3 to share two or three plans. No dimensions: use your own floor. A model answer: beside the black louvered pergola already on the floor, two Tungsten Select 6 kW in black on single posts from the beam (mount height 8 to 12 ft, if the store ceiling allows; otherwise a smaller model at its own listed height), an Affinity 2-channel Dimmer on the post beside the entrance to the set, one label covering heater and controls; a dining set for six under the heaters; a store tablet on a stand with the Bromic app; the flyers in a holder at the table and the Portfolio By Application brochure at the counter. For a modern set: Platinum Electric 4500 W in black glass on the beam (8 to 10 ft) and an Eclipse pendant over the table on its Eclipse controller. Debrief: did every heater have its controls beside it? Could a customer sit in the heat? Installation by a licensed electrician to local code. Display kits and fixtures from Bromic: to confirm with Marketing.' });
 
@@ -237,7 +237,7 @@ async function main() {
   // 15 · feel it
   {
     const s = L.content('A Live Demo', 'Let Them Feel It', 'A Heater On A Dimmer, Switched On In Front Of Them',
-      'The demo is a live electric heater, mounted at its listed height, on an Affinity Dimmer and the Bromic Smart-Heat app beside it. Switch it on in front of the customer. Platinum, Tungsten and Eclipse Electric are medium wave infrared and warm up in about 30 seconds (product facts: principles.wavelength, Planning Guide v1.2). Radiant heat warms people and objects directly, so they feel it on their face and hands, not in the air of the store. Then hand them the dimmer: turn it up for a cold night, down for a mild one. Listed heights: Tungsten 2 and 3 kW 8 to 9 ft, 4 kW 8 to 10 ft, 6 kW 8 to 12 ft; Platinum 2300 and 3400 W 8 to 9 ft, 4500 W 8 to 10 ft; Eclipse 8 ft and up. Pick the model your ceiling suits. Installation by a licensed electrician to local code. A space counts as outdoor when at least 30% of its perimeter is permanently open: a store demo is a short demonstration, so ask your rep and electrician what applies indoors (to confirm with the Product team). About 2 minutes.');
+      'The demo is a live electric heater, mounted at its listed height, on an Affinity Dimmer beside it. Switch it on in front of the customer. Platinum, Tungsten and Eclipse Electric are medium wave infrared and warm up in about 30 seconds (product facts: principles.wavelength, Planning Guide v1.2). Radiant heat warms people and objects directly, so they feel it on their face and hands, not in the air of the store. Then hand them the dimmer: turn it up for a cold night, down for a mild one. Listed heights: Tungsten 2 and 3 kW 8 to 9 ft, 4 kW 8 to 10 ft, 6 kW 8 to 12 ft; Platinum 2300 and 3400 W 8 to 9 ft, 4500 W 8 to 10 ft; Eclipse 8 ft and up. Pick the model your ceiling suits. Installation by a licensed electrician to local code. A space counts as outdoor when at least 30% of its perimeter is permanently open: a store demo is a short demonstration, so ask your rep and electrician what applies indoors (to confirm with the Product team). About 2 minutes.');
     stat(s, '30 s', 'To warm up: medium wave infrared.', M, 1.9, 4.2, { size: 72, h: 1.15, lh: 0.4 });
     const K = [['controller-dimmer', 'On An Affinity Dimmer', 'Hand them the dimmer: up for a cold night, down for a mild one.'],
       ['mount-height', 'At Its Listed Height', 'Mounted as it would be at home, by a licensed electrician.'],
@@ -385,7 +385,7 @@ async function main() {
 
   // 25 · closing
   L.closing({ title: 'Make Heat A *Room*',
-    points: ['Set heat beside the pergolas, kitchens and furniture.', 'Put the controls and the Bromic Smart-Heat app beside every heater.', 'Show finishes, frames and the ladder; modern starts at Platinum and Eclipse.', 'Switch it on in front of them, then hand over the dimmer and the tablet.', 'Send every customer home with the flyer and its QR code.'],
+    points: ['Set heat beside the pergolas, kitchens and furniture.', 'Put the controls beside every heater.', 'Show finishes, frames and the ladder; modern starts at Platinum and Eclipse.', 'Switch it on in front of them, then hand over the dimmer and the tablet.', 'Send every customer home with the flyer and its QR code.'],
     next: 'Before your next shift: walk your floor and mark where heat will sit.', img: 'l-013-100',
     notes: 'Close with the five habits. Ask everyone to name the one change they will make to their floor this week. Display kits, fixtures and a Bromic showroom guide: to confirm with Marketing; ask your Bromic rep. About 1 minute.' });
 

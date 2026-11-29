@@ -23,7 +23,7 @@ const PICKS = [
     c: `Affinity Smart-Heat${R} Dimmer or On/Off and the Bromic Smart-Heat app` },
   { img: 'pick-eclipse', pos: '50% 30%', space: 'Over The Dining Table', name: `Eclipse Smart-Heat${R} Electric Pendant`,
     d: 'Radiant heat and a warm, dimmable 3000K LED ring in one fixture, in three heat settings.',
-    c: `Affinity Smart-Heat${R} Eclipse Controller, or Eclipse Dimmer Controller with remote and the Bromic Smart-Heat app` },
+    c: `Affinity Smart-Heat${R} Eclipse Controller and the Bromic Smart-Heat app, or the Eclipse Dimmer Controller with remote` },
   { img: 'pick-freestanding', pos: '40% 50%', space: 'Open Seating, No Roof', name: `Eclipse Smart-Heat${R} Freestanding`,
     d: 'An arched arm on a weighted base with two wheels that plugs into an outdoor outlet.',
     c: 'Eclipse Dimmer Controller and remote, included' },

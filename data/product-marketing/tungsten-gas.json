@@ -995,7 +995,7 @@
    "year": 2026,
    "url": "https://www.bromic.com/product/tungsten-smart-heat-gas/",
    "verified": false,
-   "supports": "Coverage 160 and 215 ft², 33 and 44 lb, 110 V 2 A, matte black, 96 in minimum floor clearance, 8 ft optimum height, wind up to 8 mph, pivot arm ±25°, 2-year warranty excluding hoses and igniters, Affinity On/Off controller and the Bromic Smart-Heat app, list $1,828–$2,087"
+   "supports": "Coverage 160 and 215 ft², 33 and 44 lb, 110 V 2 A, matte black, 96 in minimum floor clearance, 8 ft optimum height, wind up to 8 mph, pivot arm ±25°, 2-year warranty excluding hoses and igniters, Affinity On/Off controller, list $1,828–$2,087"
   },
   {
    "id": "b2",
@@ -1013,7 +1013,7 @@
    "year": 2026,
    "url": "https://www.bromic.com/wp-content/uploads/sites/2/2026/02/Product-Cut-Sheet-Tungsten-Gas-1.pdf",
    "verified": false,
-   "supports": "Coverage up to 215 ft² in ideal conditions, IPX4, Intertek 4009079, 96 in minimum floor clearance, Affinity On/Off and the Bromic Smart-Heat app, honeycomb mesh, pivot arm bracket, poles 9.69 to 41.18 in"
+   "supports": "Coverage up to 215 ft² in ideal conditions, IPX4, Intertek 4009079, 96 in minimum floor clearance, Affinity On/Off, honeycomb mesh, pivot arm bracket, poles 9.69 to 41.18 in"
   },
   {
    "id": "b4",
@@ -1331,7 +1331,7 @@
   },
   {
    "space": "Residential covered patio with a gas line",
-   "product": "Tungsten Smart-Heat® Gas (mounted), Affinity Smart-Heat® On/Off Controls and the Bromic Smart-Heat app",
+   "product": "Tungsten Smart-Heat® Gas (mounted), Affinity Smart-Heat® On/Off Controls",
    "image": "w-residential-bogota-colombia-6",
    "why": "The gas is already there for the grill; one or two mounted heaters, switched from the app."
   },

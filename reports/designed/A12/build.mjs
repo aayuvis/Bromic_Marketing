@@ -397,7 +397,7 @@ const MOVES = [
   ['Panel space', 'Reserve breaker spaces for every heater zone plus one spare.', 'Late additions are where projects stall.'],
   ['Conduit', 'Empty conduit with pull string to every future heater and controller location, plus spare conduit to the panel.', 'Lets heat be added without opening finishes.'],
   ['Recess cavities', "Frame and block soffit cavities to the recess kit's dimensions.", 'Recessed heaters need depth that is hard to add later.'],
-  ['Controls', 'Locate controllers and the Bromic Smart-Heat app; plan Wi-Fi coverage at controller locations; coordinate any Control4, Crestron or Lutron interface.', 'Controls are required, and energy codes may require occupancy or timer shut-off.'],
+  ['Controls', 'Locate controllers; plan Wi-Fi coverage at controller locations; coordinate any Control4, Crestron or Lutron interface.', 'Controls are required, and energy codes may require occupancy or timer shut-off.'],
   ['Zoning', 'One zone per area used at different times.', 'Lets schedules match use, which saves energy.'],
   ['Damp and wet locations', 'Boxes, devices and heaters listed for the location.', 'Outdoor locations are damp or wet.'],
 ];

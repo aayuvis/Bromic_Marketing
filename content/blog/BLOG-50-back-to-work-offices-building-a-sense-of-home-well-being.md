@@ -122,7 +122,7 @@ sources:
     title: "Tungsten Smart-Heat Electric and Eclipse Smart-Heat Electric product pages (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "Tungsten Smart-Heat Electric (current range) minimum mounting 72 in on a wall and 96 in on a ceiling; 277 V on 4000 and 6000 W models; Eclipse minimum mounting 96 in, controlled by the Affinity Smart-Heat Eclipse Controller or Eclipse Dimmer Controller and the Bromic Smart-Heat app"
+    supports: "Tungsten Smart-Heat Electric (current range) minimum mounting 72 in on a wall and 96 in on a ceiling; 277 V on 4000 and 6000 W models; Eclipse minimum mounting 96 in, controlled by the Affinity Smart-Heat Eclipse Controller or Eclipse Dimmer Controller"
     verified: false
   - id: s15
     publisher: Bromic Heating

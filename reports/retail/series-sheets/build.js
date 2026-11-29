@@ -78,7 +78,7 @@ const SHEETS = [
     ],
     mounting: ['Single post', 'Flat ceiling', 'Pitched ceiling 3/12–12/12', 'Wall bracket, 14 or 18 in reach', 'Angled 15°, 30°, 45°', 'Low-clearance recess, 7.5 in'],
     mountNote: '45° on the 4 and 6 kW models: {TC}.',
-    controls: 'The Affinity Smart-Heat® Dimmer as standard, or the On/Off Controller where dimming is not wanted and the Bromic Smart-Heat app – 6 kW a channel at 208–277 V.',
+    controls: 'The Affinity Smart-Heat® Dimmer as standard, or the On/Off Controller where dimming is not wanted, and the Bromic Smart-Heat app – 6 kW a channel at 208–277 V.',
     accessories: 'Low-Clearance Recess Kit · Pitched-Ceiling Adaptor · Wall-Mounting Bracket · Mounting Bracket',
     pair: [
       ['Design-forward California room', 'Platinum Smart-Heat® Electric', 'flush and minimal, with the Affinity Dimmer'],

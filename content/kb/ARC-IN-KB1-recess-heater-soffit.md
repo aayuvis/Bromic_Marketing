@@ -71,7 +71,7 @@ The Tungsten Series II 6 kW is the only 6 kW recessed outdoor heater with a dual
 - [ ] Framing, trimmers and blocking around the recess box
 - [ ] Mounting height in section: a recessed Tungsten Series II at least 94 in from floor to face[^s4]; ceiling mounts at least 96 in, varying with output[^s1]
 - [ ] Conduit route and junction box location
-- [ ] Controller and the Bromic Smart-Heat app location
+- [ ] Controller location
 
 [[VERIFY: recess kit cut-out dimensions per model — Product team]]
 

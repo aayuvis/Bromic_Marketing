@@ -200,7 +200,7 @@ The most beautiful outdoor rooms let you feel the comfort without ever noticing 
 
 **Bromic insight** Recessed heaters disappear into the architecture. Heat You Can Feel, Not See.
 
-**Design move** Detail recess kits, controller and the Bromic Smart-Heat app early in the drawings.
+**Design move** Detail recess kits, controller early in the drawings.
 
 ## 09 Small Spaces, Beautifully Used
 

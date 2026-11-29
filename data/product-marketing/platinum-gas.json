@@ -56,7 +56,7 @@
     "Electronic spark ignition with flame ionisation monitoring and safety lockout (manual)",
     "Plug-in power: 36 in cord with a grounded three-prong plug, 110 V under 2 A; factory-fitted manual isolating valve and supplied CSA-approved flexible gas connector (manual)",
     "Wall bracket included; ceiling mounting pole carries two heaters back to back with gas and power run inside the pole; tilt 0°, 10° or 20° (manual)",
-    "Affinity Smart-Heat® On/Off Controller, up to 10 gas heaters a channel and the Bromic Smart-Heat app; expansion board for BMS (bromic.com)",
+    "Affinity Smart-Heat® On/Off Controller, up to 10 gas heaters a channel, and the Bromic Smart-Heat app; expansion board for BMS (bromic.com)",
     "Two-year warranty, excluding hoses and igniters (bromic.com)"
   ],
   "price_verify": "[[VERIFY: list price by model, fuel and finish, and by region — Sales operations]]",
@@ -231,7 +231,7 @@
       },
       "controls": {
         "w": 3,
-        "claim": "Affinity Smart-Heat® On/Off Controller in 1, 2 or 5 channels, up to 10 gas heaters a channel and the Bromic Smart-Heat app; expansion board for BMS. The heater has no switch of its own."
+        "claim": "Affinity Smart-Heat® On/Off Controller in 1, 2 or 5 channels, up to 10 gas heaters a channel, and the Bromic Smart-Heat app; expansion board for BMS. The heater has no switch of its own."
       },
       "fuel": {
         "w": 3,
@@ -1220,7 +1220,7 @@
       "space": "Covered residential courtyard or outdoor kitchen with a gas line",
       "product": "Platinum Smart-Heat® Gas",
       "image": "w-bromic-pg-residential-hr",
-      "why": "Radiant gas warmth that looks at home on a timber-clad eave and the Bromic Smart-Heat app or Affinity Smart-Heat® Controls."
+      "why": "Radiant gas warmth that looks at home on a timber-clad eave, on Affinity Smart-Heat® Controls and the Bromic Smart-Heat app."
     },
     {
       "space": "Open seating away from walls and ceilings",

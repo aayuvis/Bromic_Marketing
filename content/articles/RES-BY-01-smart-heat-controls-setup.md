@@ -119,7 +119,7 @@ Affinity controls are listed as compatible with Control4, Crestron and Lutron. C
 
 The first week is when your controls become part of everyday life. Work through this list once, while your installer is still on call.
 
-- **On day one,** test every heater from its controller and the Bromic Smart-Heat app, and note which switch runs which heater.
+- **On day one,** test every heater from its controller and the Bromic Smart-Heat app, and note which channel runs which heater.
 - **Name the zones** in the app after the places you gather – table, lounge, kitchen – rather than the circuit numbers.
 - **Set one weekday schedule and one weekend schedule,** then fine-tune them after a few evenings outside.
 - **Add a timer** for late nights, so the heat stops when you go in.

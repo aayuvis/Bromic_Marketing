@@ -65,7 +65,7 @@ sources:
     title: "Product pages: Tungsten Smart-Heat Electric, Platinum Smart-Heat Gas (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/tungsten-smart-heat-electric/
-    supports: "Tungsten Electric 2,000–6,000 W, 65–160 ft², Affinity On/Off or Dimmer and the Bromic Smart-Heat app; Platinum Gas coverage 160 and 215 ft² by model, Affinity On/Off and the Bromic Smart-Heat app"
+    supports: "Tungsten Electric 2,000–6,000 W, 65–160 ft², Affinity On/Off or Dimmer; Platinum Gas coverage 160 and 215 ft² by model, Affinity On/Off"
     verified: false
 ---
 

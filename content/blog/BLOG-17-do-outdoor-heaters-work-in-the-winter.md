@@ -66,7 +66,7 @@ sources:
     title: "Product pages: Tungsten Smart-Heat Electric, Platinum Smart-Heat Electric Marine, Affinity On/Off controllers (read 29 Oct 2026)"
     year: 2026
     url: https://www.bromic.com/product/platinum-smart-heat-electric-marine/
-    supports: "Tungsten Electric 65–160 ft², Affinity On/Off or Dimmer and the Bromic Smart-Heat app; Platinum Electric Marine 316 marine-grade stainless steel, IPX5; Affinity On/Off controller operating range -4°F to 86°F"
+    supports: "Tungsten Electric 65–160 ft², Affinity On/Off or Dimmer; Platinum Electric Marine 316 marine-grade stainless steel, IPX5; Affinity On/Off controller operating range -4°F to 86°F"
     verified: false
   - id: s7
     publisher: Bromic Heating

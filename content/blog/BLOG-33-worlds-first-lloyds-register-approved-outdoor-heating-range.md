@@ -132,6 +132,6 @@ ENV5 is the Lloyd's Register environmental category the heater is certified to.[
 
 ### Are controls included?
 
-Affinity controllers and the Bromic Smart-Heat app are sold separately,[^s1] and every installation needs one of them.
+Affinity controllers are sold separately,[^s1] and every installation needs one of them.
 
 When you are ready to plan your deck, our team will draw a layout for you. Book a design consult to get started.

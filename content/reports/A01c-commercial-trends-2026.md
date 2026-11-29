@@ -228,7 +228,7 @@ The best-run terraces are also the warmest, with heat exactly where guests sit a
 - Heat running all night over an empty terrace is margin quietly lost.
 - Outdoor heat cannot be held by a thermostat, so precise control keeps the cost in check.[^s14] Running cost follows a formula you can share with your team: kW × $/kWh.
 
-**Bromic insight.** The heater sets what is possible and the controls shape what it costs, which is why every Bromic recommendation includes an Affinity Smart-Heat On/Off or Dimmer controller, or the Eclipse controller and the Bromic Smart-Heat app.
+**Bromic insight.** The heater sets what is possible and the controls shape what it costs, which is why every Bromic recommendation includes an Affinity Smart-Heat On/Off or Dimmer controller, or the Eclipse controller, and the Bromic Smart-Heat app.
 
 **Design move.** Zone the heat to sections and servers, schedule it to the reservation book and use output steps (Eclipse runs at 33, 66 or 100%).[^s15] App zones, schedules and timers need compatible Affinity Smart-Heat Controls, sold separately. For a five-year cost by fuel, see [the TCO comparison](item:COM-CO-01).
 

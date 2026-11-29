@@ -118,7 +118,7 @@ The controls deserve the same care as the heaters, so there is never a stray rem
 
 Design press has followed the move from patio to outdoor room. Green Building & Design covered it in "Outdoor Living Rooms: The Evolution of Exterior Spaces", featuring Bromic[^s3]. In Australia, Australian House & Garden featured Bromic in an article on alfresco living[^s1]. The ideas translate to US homes unchanged, with wall, ceiling and recessed heaters in place of portable units, and warmth planned as part of the outdoor room[^s1].
 
-<div class="diagram">Diagram: section through a covered terrace showing the four mountings side by side (recessed, flush ceiling, wall, pole-hung), with the heat zone under each and the Bromic Smart-Heat app beside the light switches.</div>
+<div class="diagram">Diagram: section through a covered terrace showing the four mountings side by side (recessed, flush ceiling, wall, pole-hung), with the heat zone under each and the Affinity controller location shown.</div>
 
 ## Frequently asked
 
