@@ -39,7 +39,10 @@ const IMAGES = {
   't-classic': 'images/library/t2-classic.webp',
   't-select': 'images/library/t2-select-black.webp',
   't-coastal': 'images/library/l-005-020.webp',
+  't-platinum': 'images/library/w-platinum-black.webp',
+  't-eclipse': 'images/library/w-eclipse-electric.webp',
 };
+const TRIM = new Set(['t-platinum', 't-eclipse']); // studio cut-outs on white: crop to the product
 const HERO_Y = { 'why-hero': 0.62, 'sell-hero': 0.62, 'merch-hero': 0.42 };
 function prepImages() {
   fs.mkdirSync(path.join(HERE, 'img'), { recursive: true });
@@ -48,7 +51,7 @@ function prepImages() {
   const st = Object.fromEntries(man.map((m) => [m.file, m.status]));
   for (const src of Object.values(IMAGES)) if (/rejected/i.test(st[src] || '')) throw new Error('rejected image: ' + src);
   // heroes are cropped to the hero's shape and the shade is baked in (a see-through gradient would print as a full-page bitmap)
-  const jobs = Object.entries(IMAGES).map(([k, src]) => [path.join(ROOT, src), path.join(HERE, 'img', `${k}.jpg`), HERO_Y[k] ?? null]);
+  const jobs = Object.entries(IMAGES).map(([k, src]) => [path.join(ROOT, src), path.join(HERE, 'img', `${k}.jpg`), HERO_Y[k] ?? null, TRIM.has(k)]);
   const py = `
 import sys, json
 from PIL import Image
@@ -68,8 +71,12 @@ def shade(im):
             a = 1 - (1 - col[y]) * (1 - row[x])
             px[x, y] = int(a * 255)
     return Image.composite(Image.new('RGB', (w, h), (20, 18, 19)), im, mask)
-for src, out, yp in json.loads(sys.argv[1]):
+for src, out, yp, trim in json.loads(sys.argv[1]):
     im = Image.open(src).convert('RGB')
+    if trim:
+        bb = im.convert('L').point(lambda v: 255 if v < 240 else 0).getbbox()
+        p = 12
+        im = im.crop((max(bb[0] - p, 0), max(bb[1] - p, 0), min(bb[2] + p, im.width), min(bb[3] + p, im.height)))
     if yp is not None:
         w, h = im.size
         ch = round(w * 3.55 / 8.5)
@@ -173,7 +180,7 @@ const whyBromic = () => {
       <div class="sgrid">
         <div><span class="no">01</span><b>Design Service</b><p>Complimentary heater selection, placement and coverage drawings from photos, plans or drawings.</p><p class="mono">${DS}</p></div>
         <div><span class="no">02</span><b>Listed</b><p>Intertek ETL / cETL listed electric ranges.</p></div>
-        <div><span class="no">03</span><b>Warranty</b><p>Up to 3 years of warranty cover on Platinum Electric, Eclipse and Tungsten Series II, Coastal included.</p><p class="mono">Series II: 3 years heater, 7 years elements</p></div>
+        <div><span class="no">03</span><b>Warranty</b><p>Up to 3 years of warranty cover on Platinum Electric, Eclipse and Tungsten Series II Select and Coastal; 2 years on Classic.</p><p class="mono">Select, Coastal: 3 yrs heater, 7 yrs elements</p></div>
         <div><span class="no">04</span><b>Retailer Program</b><p>Retailer program terms, including pricing, design plans, extended warranty and a point of contact.</p><p class="mono">Terms: ${TC}</p></div>
       </div></div>
     ${ctaRow('MEET YOUR BROMIC REP', '', `${QUOTE} ${WIFI}`)}
@@ -200,7 +207,9 @@ const rangeSelector = () => {
   const s = PG['range-selector'].sections;
   const tbl = s[0].table;
   const tiers = s[1].table.rows;
-  const timg = [['t-classic', 'contain', '50% 50%', 'January 2027'], ['t-select', 'contain', '50% 50%', 'Available now'], ['t-coastal', 'cover', '50% 34%', 'Available now']];
+  // Good · Better · Best · The centre, each on a clean white product cut-out
+  const timg = [['t-classic', 'January 2027'], ['t-select', 'Available now'], ['t-platinum', 'Available now'], ['t-eclipse', 'Available now']];
+  if (tiers.length !== timg.length) throw new Error(`range-selector: ${tiers.length} tiers in retail.json, ${timg.length} tier images`);
   return `<section class="page light">
   <div class="grid"></div>${zones()}<div class="frame"></div>
   <div class="flow">
@@ -211,11 +220,11 @@ const rangeSelector = () => {
     ${tbl.rows.map((r, i) => `<tr><td class="pic"><svg viewBox="0 0 26 24" class="pg">${pic[PICS[i]]}</svg></td><td class="ser">${t(r[0])}</td><td>${t(r[1])}</td><td>${r[2] === '–' ? '<span class="no-m">–</span>' : t(r[2])}</td><td class="ctl">${t(r[3])}</td></tr>`).join('')}
     </tbody></table></div>
   <div class="split">
-    <div class="sec">${hdr('TUNGSTEN SERIES II · ' + s[1].h.toUpperCase(), 'SELECT AND COASTAL AVAILABLE NOW')}
-      <div class="tiers">${tiers.map((r, i) => `<div class="tier${i === 2 ? ' best' : ''}"><div class="tl"><span class="lbl">${r[0].toUpperCase()}</span><span class="av">${timg[i][3]}</span></div>
-        <div class="ti" style="background-image:url(img/${timg[i][0]}.jpg);background-size:${timg[i][1]};background-position:${timg[i][2]}"></div>
-        <p class="tn">${t(r[1].replace(/\s*\(January 2027\)/, ''))}</p><p class="tw"><i>WINS ON</i>${r[2]}</p><p class="tq"><i>QUOTE WITH</i>Affinity Dimmer</p></div>`).join('')}</div>
-      <div class="bar"><span>GOOD</span><span>BETTER</span><span>BEST</span></div>
+    <div class="sec">${hdr('THE ELECTRIC RANGE · ' + s[1].h.toUpperCase(), 'SELECT AND COASTAL AVAILABLE NOW')}
+      <div class="tiers">${tiers.map((r, i) => `<div class="tier${i === 2 ? ' best' : ''}${i === 3 ? ' ctr' : ''}"><div class="tl"><span class="lbl">${r[0].toUpperCase()}</span><span class="av">${timg[i][1]}</span></div>
+        <div class="ti" style="background-image:url(img/${timg[i][0]}.jpg)"></div>
+        <p class="tn">${t(r[1].replace(/\s*\(January 2027\)/, ''))}</p><p class="tw"><i>WINS ON</i>${r[2]}</p><p class="tq"><i>QUOTE WITH</i>${i === 3 ? 'Affinity Eclipse Controller' : 'Affinity Dimmer'} and the Smart-Heat app</p></div>`).join('')}</div>
+      <div class="bar"><span>GOOD</span><span>BETTER</span><span>BEST</span><span>THE CENTRE</span></div>
     </div>
     <div class="sec gas">${hdr(s[2].h.toUpperCase())}
       <svg viewBox="0 0 200 92" class="dwg">
@@ -362,7 +371,8 @@ const installWarranty = () => {
   </svg>`;
   // warranty bars: years of cover, as published; open terms print "to confirm"
   const W = [
-    ['Tungsten Series II', [[3, 'heater'], [7, 'elements']], 'All tiers, Coastal included'],
+    ['Tungsten Series II Select, Coastal', [[3, 'heater'], [7, 'elements']], ''],
+    ['Tungsten Series II Classic', [[2, '']], 'From January 2027'],
     ['Tungsten Electric (Series I)', [[2, 'heater'], [7, 'elements']], ''],
     ['Platinum Electric', [[3, '']], ''],
     ['Platinum Electric Marine', [[5, 'on land'], [3, 'on vessels']], ''],
@@ -461,9 +471,9 @@ const merchandising = () => {
     ${[0, 1, 2].map((k) => `<line x1="40" y1="${y(36) - 19 + k * 6}" x2="66" y2="${y(36) - 19 + k * 6}" class="thin"/><circle cx="${58 - k * 6}" cy="${y(36) - 19 + k * 6}" r="1.8" fill="#fff" stroke="${T.flame}" stroke-width=".8"/>`).join('')}
     <rect x="88" y="${y(36) - 26}" width="48" height="26" class="lab"/><text x="112" y="${y(36) - 15}" class="tiny" text-anchor="middle">20 FT²</text><text x="112" y="${y(36) - 5}" class="tiny" text-anchor="middle">A SEAT</text>
     ${bub(84, y(36) + 22, 3, true)}
-    <!-- the choice: three tiers and samples -->
+    <!-- the choice: Good, Better, Best (Eclipse, the centre, hangs over the table at right) -->
     <line x1="290" y1="${y(140)}" x2="290" y2="${F}" class="thin" stroke-dasharray="3 3"/>
-    ${['CLASSIC · GOOD', 'SELECT · BETTER', 'COASTAL · BEST'].map((n, k) => `${heater(310, y(112) + k * 30, 112, 11)}<text x="428" y="${y(112) + k * 30 + 8}" class="tiny">${n}</text>`).join('')}
+    ${['CLASSIC · GOOD', 'SELECT · BETTER', 'PLATINUM · BEST'].map((n, k) => `${heater(310, y(112) + k * 30, 112, 11)}<text x="428" y="${y(112) + k * 30 + 8}" class="tiny">${n}</text>`).join('')}
     ${[['#1d1d1d', 'BLACK'], ['#ffffff', 'WHITE'], ['#5b5e62', 'GRAPHITE']].map(([c, n], k) => `<rect x="${310 + k * 44}" y="${y(36)}" width="24" height="24" fill="${c}" stroke="${T.draw}" stroke-width=".7"/><text x="${322 + k * 44}" y="${y(36) + 33}" class="tiny" text-anchor="middle">${n}</text>`).join('')}
     <path d="M454 ${y(26)} l10 -9 l10 9 l-10 9 Z" class="box"/><ellipse cx="490" cy="${y(26)}" rx="11" ry="7" class="box"/><path d="M505 ${y(26) + 8} l10 -17 l10 17 Z" class="box"/>
     <text x="490" y="${y(26) + 22}" class="tiny" text-anchor="middle">DIAMOND · OVAL · TRIANGLE</text>
@@ -476,13 +486,14 @@ const merchandising = () => {
     <path d="M590 ${y(99)} l-8 60 M604 ${y(99)} v62 M618 ${y(99)} l8 60" class="rayp"/>
     <path d="M560 ${y(29)} H648 M568 ${y(29)} V${F} M640 ${y(29)} V${F}" class="furn"/>
     <path d="M548 ${F} V${y(17)} H562 M548 ${y(17)} V${y(34)} M660 ${F} V${y(17)} H646 M660 ${y(17)} V${y(34)}" class="furn"/>
+    <text x="599" y="${y(140) + 11}" class="tiny" text-anchor="end">ECLIPSE · THE CENTRE</text>
     ${bub(650, y(120), 5, true)}
   </svg>`;
   const legend = [
     ['Live heater', 'At its listed height, on an Affinity Dimmer'],
     ['Controls beside it', 'Controller, one shelf label'],
     ['The app', 'Zones and schedules on a store tablet'],
-    ['Show the choice', 'Classic, Select, Coastal; finishes and fronts'],
+    ['Show the choice', 'Classic, Select, Platinum; Eclipse at the table; finishes and fronts'],
     ['Heat and light', 'Eclipse pendant over a set table'],
   ];
   return `<section class="page photo">
@@ -645,18 +656,20 @@ h1,h2,h3{font-family:BzDidot,Didot,serif;font-weight:400}
 .pg{width:34px;height:31px;display:block}
 .pg .o{stroke:${T.draw};stroke-width:1;fill:none}.pg .h{fill:#fff;stroke:${T.draw};stroke-width:.9}.pg .r{stroke:${T.flame};stroke-width:.7;stroke-dasharray:1.6 1.4;fill:none}
 .split{display:grid;grid-template-columns:1fr 2.05in;gap:.24in}
-.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
 .tier{border:.7px solid ${T.draw};padding:6px 8px 7px;background:#fff}
 .tier.best{border-color:${T.flame}}
 .tl{display:flex;justify-content:space-between;align-items:center;color:${T.draw}}
 .tier.best .tl .lbl{color:${T.flame}}
+.tiers .tl{flex-direction:column;align-items:flex-start;gap:3px}
+.tier.ctr{border-style:dashed;background:#F6F7F9}.tier.ctr .ti{background-color:transparent;mix-blend-mode:multiply;background-size:auto 88%}
 .av{font:500 6.2px/1 BzMono,monospace;letter-spacing:.1em;text-transform:uppercase;color:${T.steel}}
-.ti{height:.7in;margin:6px 0;background-repeat:no-repeat;background-color:#fff}
-.tn{font-family:BzDidot,serif;font-size:17px;line-height:1.1}
+.ti{height:.7in;margin:6px 0;background-repeat:no-repeat;background-color:#fff;background-size:contain;background-position:50% 50%}
+.tn{font-family:BzDidot,serif;font-size:14.5px;line-height:1.1}
 .tw,.tq{font-size:9px;line-height:1.35;margin-top:4px;color:#3f3b3c}
 .tw i,.tq i{display:block;font:500 6.2px BzMono,monospace;font-style:normal;letter-spacing:.12em;color:${T.steel}}
 .tq i{color:${T.flame}}
-.bar{display:grid;grid-template-columns:repeat(3,1fr);margin-top:6px;height:12px;background:linear-gradient(90deg,rgba(28,43,68,.12),rgba(239,65,35,.6));font:500 6.2px/12px BzMono,monospace;letter-spacing:.2em;color:${T.draw};text-align:center}
+.bar{display:grid;grid-template-columns:repeat(4,1fr);margin-top:6px;height:12px;background:linear-gradient(90deg,rgba(28,43,68,.12),rgba(239,65,35,.6));font:500 6.2px/12px BzMono,monospace;letter-spacing:.2em;color:${T.draw};text-align:center}
 .gas .dwg{margin-bottom:6px}
 .bl{list-style:none}
 .bl li{position:relative;padding-left:11px;font-size:9.2px;line-height:1.45;color:#3f3b3c;margin-bottom:5px}

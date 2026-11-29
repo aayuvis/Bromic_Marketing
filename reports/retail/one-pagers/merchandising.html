@@ -90,18 +90,20 @@ h1,h2,h3{font-family:BzDidot,Didot,serif;font-weight:400}
 .pg{width:34px;height:31px;display:block}
 .pg .o{stroke:#1C2B44;stroke-width:1;fill:none}.pg .h{fill:#fff;stroke:#1C2B44;stroke-width:.9}.pg .r{stroke:#EF4123;stroke-width:.7;stroke-dasharray:1.6 1.4;fill:none}
 .split{display:grid;grid-template-columns:1fr 2.05in;gap:.24in}
-.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
 .tier{border:.7px solid #1C2B44;padding:6px 8px 7px;background:#fff}
 .tier.best{border-color:#EF4123}
 .tl{display:flex;justify-content:space-between;align-items:center;color:#1C2B44}
 .tier.best .tl .lbl{color:#EF4123}
+.tiers .tl{flex-direction:column;align-items:flex-start;gap:3px}
+.tier.ctr{border-style:dashed;background:#F6F7F9}.tier.ctr .ti{background-color:transparent;mix-blend-mode:multiply;background-size:auto 88%}
 .av{font:500 6.2px/1 BzMono,monospace;letter-spacing:.1em;text-transform:uppercase;color:#6B7480}
-.ti{height:.7in;margin:6px 0;background-repeat:no-repeat;background-color:#fff}
-.tn{font-family:BzDidot,serif;font-size:17px;line-height:1.1}
+.ti{height:.7in;margin:6px 0;background-repeat:no-repeat;background-color:#fff;background-size:contain;background-position:50% 50%}
+.tn{font-family:BzDidot,serif;font-size:14.5px;line-height:1.1}
 .tw,.tq{font-size:9px;line-height:1.35;margin-top:4px;color:#3f3b3c}
 .tw i,.tq i{display:block;font:500 6.2px BzMono,monospace;font-style:normal;letter-spacing:.12em;color:#6B7480}
 .tq i{color:#EF4123}
-.bar{display:grid;grid-template-columns:repeat(3,1fr);margin-top:6px;height:12px;background:linear-gradient(90deg,rgba(28,43,68,.12),rgba(239,65,35,.6));font:500 6.2px/12px BzMono,monospace;letter-spacing:.2em;color:#1C2B44;text-align:center}
+.bar{display:grid;grid-template-columns:repeat(4,1fr);margin-top:6px;height:12px;background:linear-gradient(90deg,rgba(28,43,68,.12),rgba(239,65,35,.6));font:500 6.2px/12px BzMono,monospace;letter-spacing:.2em;color:#1C2B44;text-align:center}
 .gas .dwg{margin-bottom:6px}
 .bl{list-style:none}
 .bl li{position:relative;padding-left:11px;font-size:9.2px;line-height:1.45;color:#3f3b3c;margin-bottom:5px}
@@ -241,7 +243,7 @@ h1,h2,h3{font-family:BzDidot,Didot,serif;font-weight:400}
     <line x1="40" y1="128.4" x2="66" y2="128.4" class="thin"/><circle cx="58" cy="128.4" r="1.8" fill="#fff" stroke="#EF4123" stroke-width=".8"/><line x1="40" y1="134.4" x2="66" y2="134.4" class="thin"/><circle cx="52" cy="134.4" r="1.8" fill="#fff" stroke="#EF4123" stroke-width=".8"/><line x1="40" y1="140.4" x2="66" y2="140.4" class="thin"/><circle cx="46" cy="140.4" r="1.8" fill="#fff" stroke="#EF4123" stroke-width=".8"/>
     <rect x="88" y="121.4" width="48" height="26" class="lab"/><text x="112" y="132.4" class="tiny" text-anchor="middle">20 FT²</text><text x="112" y="142.4" class="tiny" text-anchor="middle">A SEAT</text>
     <circle cx="84" cy="169.4" r="8" class="bubf"/><text x="84" y="172.4" class="bubt f" text-anchor="middle">3</text>
-    <!-- the choice: three tiers and samples -->
+    <!-- the choice: Good, Better, Best (Eclipse, the centre, hangs over the table at right) -->
     <line x1="290" y1="7" x2="290" y2="196" class="thin" stroke-dasharray="3 3"/>
     <g><rect x="310" y="44.8" width="112" height="11" rx="4.230769230769231" class="heat"/>
   <rect x="317.7" y="47.55" width="96.6" height="5.5" fill="none" stroke="#1C2B44" stroke-width=".4"/><polyline points="317.7,53.0 322.6,47.5 327.6,53.0 332.6,47.5 337.5,53.0 342.4,47.5 347.4,53.0 352.3,47.5 357.3,53.0 362.3,47.5 367.2,53.0 372.1,47.5 377.1,53.0 382.1,47.5 387.0,53.0 391.9,47.5 396.9,53.0 401.9,47.5 406.8,53.0 411.8,47.5" fill="none" stroke="#1C2B44" stroke-width=".35"/><polyline points="317.7,47.5 322.6,53.0 327.6,47.5 332.6,53.0 337.5,47.5 342.4,53.0 347.4,47.5 352.3,53.0 357.3,47.5 362.3,53.0 367.2,47.5 372.1,53.0 377.1,47.5 382.1,53.0 387.0,47.5 391.9,53.0 396.9,47.5 401.9,53.0 406.8,47.5 411.8,53.0" fill="none" stroke="#1C2B44" stroke-width=".35"/>
@@ -249,7 +251,7 @@ h1,h2,h3{font-family:BzDidot,Didot,serif;font-weight:400}
   <rect x="317.7" y="77.55" width="96.6" height="5.5" fill="none" stroke="#1C2B44" stroke-width=".4"/><polyline points="317.7,83.0 322.6,77.5 327.6,83.0 332.6,77.5 337.5,83.0 342.4,77.5 347.4,83.0 352.3,77.5 357.3,83.0 362.3,77.5 367.2,83.0 372.1,77.5 377.1,83.0 382.1,77.5 387.0,83.0 391.9,77.5 396.9,83.0 401.9,77.5 406.8,83.0 411.8,77.5" fill="none" stroke="#1C2B44" stroke-width=".35"/><polyline points="317.7,77.5 322.6,83.0 327.6,77.5 332.6,83.0 337.5,77.5 342.4,83.0 347.4,77.5 352.3,83.0 357.3,77.5 362.3,83.0 367.2,77.5 372.1,83.0 377.1,77.5 382.1,83.0 387.0,77.5 391.9,83.0 396.9,77.5 401.9,83.0 406.8,77.5 411.8,83.0" fill="none" stroke="#1C2B44" stroke-width=".35"/>
   <line x1="318.25" y1="80.3" x2="413.75" y2="80.3" stroke="#EF4123" stroke-width=".7" opacity=".85"/></g><text x="428" y="82.8" class="tiny">SELECT · BETTER</text><g><rect x="310" y="104.8" width="112" height="11" rx="4.230769230769231" class="heat"/>
   <rect x="317.7" y="107.55" width="96.6" height="5.5" fill="none" stroke="#1C2B44" stroke-width=".4"/><polyline points="317.7,113.0 322.6,107.5 327.6,113.0 332.6,107.5 337.5,113.0 342.4,107.5 347.4,113.0 352.3,107.5 357.3,113.0 362.3,107.5 367.2,113.0 372.1,107.5 377.1,113.0 382.1,107.5 387.0,113.0 391.9,107.5 396.9,113.0 401.9,107.5 406.8,113.0 411.8,107.5" fill="none" stroke="#1C2B44" stroke-width=".35"/><polyline points="317.7,107.5 322.6,113.0 327.6,107.5 332.6,113.0 337.5,107.5 342.4,113.0 347.4,107.5 352.3,113.0 357.3,107.5 362.3,113.0 367.2,107.5 372.1,113.0 377.1,107.5 382.1,113.0 387.0,107.5 391.9,113.0 396.9,107.5 401.9,113.0 406.8,107.5 411.8,113.0" fill="none" stroke="#1C2B44" stroke-width=".35"/>
-  <line x1="318.25" y1="110.3" x2="413.75" y2="110.3" stroke="#EF4123" stroke-width=".7" opacity=".85"/></g><text x="428" y="112.8" class="tiny">COASTAL · BEST</text>
+  <line x1="318.25" y1="110.3" x2="413.75" y2="110.3" stroke="#EF4123" stroke-width=".7" opacity=".85"/></g><text x="428" y="112.8" class="tiny">PLATINUM · BEST</text>
     <rect x="310" y="147.4" width="24" height="24" fill="#1d1d1d" stroke="#1C2B44" stroke-width=".7"/><text x="322" y="180.4" class="tiny" text-anchor="middle">BLACK</text><rect x="354" y="147.4" width="24" height="24" fill="#ffffff" stroke="#1C2B44" stroke-width=".7"/><text x="366" y="180.4" class="tiny" text-anchor="middle">WHITE</text><rect x="398" y="147.4" width="24" height="24" fill="#5b5e62" stroke="#1C2B44" stroke-width=".7"/><text x="410" y="180.4" class="tiny" text-anchor="middle">GRAPHITE</text>
     <path d="M454 160.9 l10 -9 l10 9 l-10 9 Z" class="box"/><ellipse cx="490" cy="160.9" rx="11" ry="7" class="box"/><path d="M505 168.9 l10 -17 l10 17 Z" class="box"/>
     <text x="490" y="182.9" class="tiny" text-anchor="middle">DIAMOND · OVAL · TRIANGLE</text>
@@ -262,14 +264,15 @@ h1,h2,h3{font-family:BzDidot,Didot,serif;font-weight:400}
     <path d="M590 62.3 l-8 60 M604 62.3 v62 M618 62.3 l8 60" class="rayp"/>
     <path d="M560 156.8 H648 M568 156.8 V196 M640 156.8 V196" class="furn"/>
     <path d="M548 196 V173.1 H562 M548 173.1 V150.1 M660 196 V173.1 H646 M660 173.1 V150.1" class="furn"/>
+    <text x="599" y="18" class="tiny" text-anchor="end">ECLIPSE · THE CENTRE</text>
     <circle cx="650" cy="34" r="8" class="bubf"/><text x="650" y="37" class="bubt f" text-anchor="middle">5</text>
   </svg>
-      <ol class="legend"><li><span class="no">1</span><b>Live heater</b>At its listed height, on an Affinity Dimmer</li><li><span class="no">2</span><b>Controls beside it</b>Controller, one shelf label</li><li><span class="no">3</span><b>The app</b>Zones and schedules on a store tablet</li><li><span class="no">4</span><b>Show the choice</b>Classic, Select, Coastal; finishes and fronts</li><li><span class="no">5</span><b>Heat and light</b>Eclipse pendant over a set table</li></ol></figure>
+      <ol class="legend"><li><span class="no">1</span><b>Live heater</b>At its listed height, on an Affinity Dimmer</li><li><span class="no">2</span><b>Controls beside it</b>Controller, one shelf label</li><li><span class="no">3</span><b>The app</b>Zones and schedules on a store tablet</li><li><span class="no">4</span><b>Show the choice</b>Classic, Select, Platinum; Eclipse at the table; finishes and fronts</li><li><span class="no">5</span><b>Heat and light</b>Eclipse pendant over a set table</li></ol></figure>
     <div class="three m3">
       <div class="col"><p class="eyebrow">Suggested</p><h3>Let Them Feel It</h3><ul class="bl"><li>A live electric heater mounted at its listed height, on an Affinity Dimmer, so customers feel warmth arrive in about 30 seconds and turn it up and down.</li><li>The Bromic app on a store tablet beside it, showing zones and schedules.</li><li>An Eclipse pendant over a set table, heat and light on together.</li></ul></div>
       <div class="col"><p class="eyebrow">Suggested</p><h3>Controls Beside Every Heater</h3><ul class="bl"><li>Place the matching controller next to each heater on display, with one shelf label covering both.</li></ul>
         <figure class="plate sm"><div class="pi" style="background-image:url(img/merch-dimmer.jpg);background-position:50% 45%"></div><figcaption><b>PHOTO</b> Affinity 2-channel Dimmer and the app</figcaption></figure></div>
-      <div class="col"><p class="eyebrow">Suggested</p><h3>Show The Choice</h3><ul class="bl"><li>Tungsten Classic, Select and Coastal side by side as Good, Better, Best.</li><li>Finish samples in black, white and graphite, and the Diamond, oval and triangle fronts.</li><li>A sizing card at the counter (20 ft² a seat) and the design service number.</li></ul></div>
+      <div class="col"><p class="eyebrow">Suggested</p><h3>Show The Choice</h3><ul class="bl"><li>Tungsten Classic, Tungsten Select and Platinum Electric side by side as Good, Better, Best, with Eclipse over a table as the centre.</li><li>Finish samples in black, white and graphite, and the Diamond, oval and triangle fronts.</li><li>A sizing card at the counter (20 ft² a seat) and the design service number.</li></ul></div>
     </div>
     <div class="fair"><b>BEFORE YOU INSTALL A DEMO</b><p>Installation by a licensed electrician / gas fitter to local code. Display kits, fixtures and a showroom guide: what is available to retailers and how to order, <i class="tc">To confirm</i></p></div>
     <div class="foot2"><p class="disc"><b>GOOD TO KNOW</b> Quote every heater with its Affinity Smart-Heat<sup class="r">®</sup> Controls and the Bromic Smart-Heat app. Wi-Fi and app features need compatible Affinity Smart-Heat<sup class="r">®</sup> Controls, sold separately. Every idea on this page is a suggestion.</p>

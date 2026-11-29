@@ -192,7 +192,7 @@
        "",
        "Classic (Good)",
        "Select (Better)",
-       "Coastal (Best)"
+       "Coastal (by the water)"
       ],
       "rows": [
        [
@@ -761,8 +761,12 @@
       ],
       "rows": [
        [
-        "Tungsten Series II",
-        "3 years heater, 7 years elements, Coastal included"
+        "Tungsten Series II Select and Coastal",
+        "3 years heater, 7 years elements"
+       ],
+       [
+        "Tungsten Series II Classic",
+        "2 years"
        ],
        [
         "Tungsten Electric (Series I)",
@@ -850,7 +854,7 @@
     {
      "h": "Show The Choice",
      "bullets": [
-      "Suggested: Tungsten Classic, Select and Coastal side by side as Good, Better, Best.",
+      "Suggested: Tungsten Classic, Tungsten Select and Platinum Electric side by side as Good, Better, Best, with Eclipse over a table as the centre.",
       "Suggested: finish samples in black, white and graphite, and the Diamond, oval and triangle fronts.",
       "Suggested: a sizing card at the counter (20 ft² a seat) and the design service number."
      ]

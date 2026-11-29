@@ -90,18 +90,20 @@ h1,h2,h3{font-family:BzDidot,Didot,serif;font-weight:400}
 .pg{width:34px;height:31px;display:block}
 .pg .o{stroke:#1C2B44;stroke-width:1;fill:none}.pg .h{fill:#fff;stroke:#1C2B44;stroke-width:.9}.pg .r{stroke:#EF4123;stroke-width:.7;stroke-dasharray:1.6 1.4;fill:none}
 .split{display:grid;grid-template-columns:1fr 2.05in;gap:.24in}
-.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
 .tier{border:.7px solid #1C2B44;padding:6px 8px 7px;background:#fff}
 .tier.best{border-color:#EF4123}
 .tl{display:flex;justify-content:space-between;align-items:center;color:#1C2B44}
 .tier.best .tl .lbl{color:#EF4123}
+.tiers .tl{flex-direction:column;align-items:flex-start;gap:3px}
+.tier.ctr{border-style:dashed;background:#F6F7F9}.tier.ctr .ti{background-color:transparent;mix-blend-mode:multiply;background-size:auto 88%}
 .av{font:500 6.2px/1 BzMono,monospace;letter-spacing:.1em;text-transform:uppercase;color:#6B7480}
-.ti{height:.7in;margin:6px 0;background-repeat:no-repeat;background-color:#fff}
-.tn{font-family:BzDidot,serif;font-size:17px;line-height:1.1}
+.ti{height:.7in;margin:6px 0;background-repeat:no-repeat;background-color:#fff;background-size:contain;background-position:50% 50%}
+.tn{font-family:BzDidot,serif;font-size:14.5px;line-height:1.1}
 .tw,.tq{font-size:9px;line-height:1.35;margin-top:4px;color:#3f3b3c}
 .tw i,.tq i{display:block;font:500 6.2px BzMono,monospace;font-style:normal;letter-spacing:.12em;color:#6B7480}
 .tq i{color:#EF4123}
-.bar{display:grid;grid-template-columns:repeat(3,1fr);margin-top:6px;height:12px;background:linear-gradient(90deg,rgba(28,43,68,.12),rgba(239,65,35,.6));font:500 6.2px/12px BzMono,monospace;letter-spacing:.2em;color:#1C2B44;text-align:center}
+.bar{display:grid;grid-template-columns:repeat(4,1fr);margin-top:6px;height:12px;background:linear-gradient(90deg,rgba(28,43,68,.12),rgba(239,65,35,.6));font:500 6.2px/12px BzMono,monospace;letter-spacing:.2em;color:#1C2B44;text-align:center}
 .gas .dwg{margin-bottom:6px}
 .bl{list-style:none}
 .bl li{position:relative;padding-left:11px;font-size:9.2px;line-height:1.45;color:#3f3b3c;margin-bottom:5px}
@@ -227,15 +229,17 @@ h1,h2,h3{font-family:BzDidot,Didot,serif;font-weight:400}
     <tr><td class="pic"><svg viewBox="0 0 26 24" class="pg"><path d="M3 2 V22 M3 2 H23" class="o"/><rect x="5" y="4" width="12" height="3.4" rx="1.4" class="h"/><rect x="5" y="9" width="3.4" height="9" rx="1.4" class="h"/><path d="M9 7 l-2 9 M14 8 l1 9 M10 13 l6 6" class="r"/></svg></td><td class="ser">Covered patio, wall or ceiling</td><td>Tungsten Select (Series II); Tungsten Classic from January 2027</td><td>Tungsten Gas, mounted</td><td class="ctl">Affinity Dimmer (electric); Affinity On/Off (gas)</td></tr><tr><td class="pic"><svg viewBox="0 0 26 24" class="pg"><path d="M1 4 H25" class="o"/><path d="M1 1 H25" class="o"/><rect x="7" y="1.6" width="12" height="2.4" class="h"/><path d="M10 6 l-2 14 M13 6 v14 M16 6 l2 14" class="r"/></svg></td><td class="ser">Shallow ceiling, flush look</td><td>Tungsten Select or Coastal, low-clearance kit (7.5 in cavity); Platinum Electric, low-clearance kit (7.1 in)</td><td>Gas is not recessed</td><td class="ctl">Affinity Dimmer</td></tr><tr><td class="pic"><svg viewBox="0 0 26 24" class="pg"><path d="M1 12 L13 2 L25 12" class="o"/><path d="M13 3 V10" class="o"/><rect x="7" y="10" width="12" height="3" rx="1.3" class="h"/><path d="M10 15 l-2 7 M16 15 l2 7" class="r"/></svg></td><td class="ser">Pitched porch or gable</td><td>Tungsten Series II with the Pitched-Ceiling Adaptor (3/12 to 12/12)</td><td>Tungsten Gas on a ceiling pole</td><td class="ctl">Affinity Dimmer or On/Off</td></tr><tr><td class="pic"><svg viewBox="0 0 26 24" class="pg"><path d="M1 16 q3 -3 6 0 t6 0 t6 0 t6 0" class="o"/><path d="M1 21 q3 -3 6 0 t6 0 t6 0 t6 0" class="o"/><path d="M3 3 H23" class="o"/><rect x="7" y="4" width="12" height="3" rx="1.3" class="h"/></svg></td><td class="ser">Coastal home or venue</td><td>Tungsten Coastal; Platinum Electric Marine</td><td><i class="tc">To confirm</i></td><td class="ctl">Affinity Dimmer</td></tr><tr><td class="pic"><svg viewBox="0 0 26 24" class="pg"><path d="M1 3 H25" class="o"/><rect x="6" y="3" width="14" height="3" class="h"/><path d="M2 15 q11 -10 22 0 q-11 10 -22 0 Z" class="o"/><circle cx="13" cy="15" r="3" class="h"/></svg></td><td class="ser">Heater on show, design-led room</td><td>Platinum Electric (glass-ceramic face)</td><td>Platinum Gas (black or stainless)</td><td class="ctl">Affinity Dimmer (electric); Affinity On/Off (gas)</td></tr><tr><td class="pic"><svg viewBox="0 0 26 24" class="pg"><path d="M13 1 V7" class="o"/><path d="M5 9 q8 -3 16 0 Z" class="h"/><path d="M4 17 H22 M7 17 V23 M19 17 V23" class="o"/><path d="M10 11 l-1 4 M16 11 l1 4" class="r"/></svg></td><td class="ser">Over a dining table, heat and light</td><td>Eclipse Smart-Heat<sup class="r">®</sup> Electric pendant</td><td><span class="no-m">–</span></td><td class="ctl">Affinity Eclipse Controller or Eclipse Dimmer Controller</td></tr><tr><td class="pic"><svg viewBox="0 0 26 24" class="pg"><path d="M5 23 V6 q0 -4 6 -4 h6" class="o"/><path d="M12 5 q6 -2 11 0 Z" class="h"/><path d="M14 23 H24 M16 19 H22 V23" class="o"/><path d="M16 8 l-1 7 M21 8 l1 7" class="r"/></svg></td><td class="ser">Open seating, no wall or roof</td><td>Eclipse Smart-Heat<sup class="r">®</sup> Freestanding</td><td>Tungsten Smart-Heat<sup class="r">®</sup> Freestanding (natural gas or propane)</td><td class="ctl">Eclipse Dimmer Controller and remote (included); gas tower at its own knob</td></tr>
     </tbody></table></div>
   <div class="split">
-    <div class="sec"><div class="hdr"><span class="lbl">TUNGSTEN SERIES II · GOOD, BETTER, BEST</span><span class="lbl r">SELECT AND COASTAL AVAILABLE NOW</span></div>
+    <div class="sec"><div class="hdr"><span class="lbl">THE ELECTRIC RANGE · GOOD, BETTER, BEST</span><span class="lbl r">SELECT AND COASTAL AVAILABLE NOW</span></div>
       <div class="tiers"><div class="tier"><div class="tl"><span class="lbl">GOOD</span><span class="av">January 2027</span></div>
-        <div class="ti" style="background-image:url(img/t-classic.jpg);background-size:contain;background-position:50% 50%"></div>
-        <p class="tn">Tungsten Classic</p><p class="tw"><i>WINS ON</i>Style and value</p><p class="tq"><i>QUOTE WITH</i>Affinity Dimmer</p></div><div class="tier"><div class="tl"><span class="lbl">BETTER</span><span class="av">Available now</span></div>
-        <div class="ti" style="background-image:url(img/t-select.jpg);background-size:contain;background-position:50% 50%"></div>
-        <p class="tn">Tungsten Select</p><p class="tw"><i>WINS ON</i>Style, performance and recessing</p><p class="tq"><i>QUOTE WITH</i>Affinity Dimmer</p></div><div class="tier best"><div class="tl"><span class="lbl">BEST</span><span class="av">Available now</span></div>
-        <div class="ti" style="background-image:url(img/t-coastal.jpg);background-size:cover;background-position:50% 34%"></div>
-        <p class="tn">Tungsten Coastal</p><p class="tw"><i>WINS ON</i>Recessing and life by the water</p><p class="tq"><i>QUOTE WITH</i>Affinity Dimmer</p></div></div>
-      <div class="bar"><span>GOOD</span><span>BETTER</span><span>BEST</span></div>
+        <div class="ti" style="background-image:url(img/t-classic.jpg)"></div>
+        <p class="tn">Tungsten Classic</p><p class="tw"><i>WINS ON</i>Style and value</p><p class="tq"><i>QUOTE WITH</i>Affinity Dimmer and the Smart-Heat app</p></div><div class="tier"><div class="tl"><span class="lbl">BETTER</span><span class="av">Available now</span></div>
+        <div class="ti" style="background-image:url(img/t-select.jpg)"></div>
+        <p class="tn">Tungsten Select</p><p class="tw"><i>WINS ON</i>Style, performance and recessing</p><p class="tq"><i>QUOTE WITH</i>Affinity Dimmer and the Smart-Heat app</p></div><div class="tier best"><div class="tl"><span class="lbl">BEST</span><span class="av">Available now</span></div>
+        <div class="ti" style="background-image:url(img/t-platinum.jpg)"></div>
+        <p class="tn">Platinum Electric</p><p class="tw"><i>WINS ON</i>Design: glass-ceramic, 2.1 in deep, quiet heat</p><p class="tq"><i>QUOTE WITH</i>Affinity Dimmer and the Smart-Heat app</p></div><div class="tier ctr"><div class="tl"><span class="lbl">THE CENTRE</span><span class="av">Available now</span></div>
+        <div class="ti" style="background-image:url(img/t-eclipse.jpg)"></div>
+        <p class="tn">Eclipse</p><p class="tw"><i>WINS ON</i>Heat and light over the table</p><p class="tq"><i>QUOTE WITH</i>Affinity Eclipse Controller and the Smart-Heat app</p></div></div>
+      <div class="bar"><span>GOOD</span><span>BETTER</span><span>BEST</span><span>THE CENTRE</span></div>
     </div>
     <div class="sec gas"><div class="hdr"><span class="lbl">GAS OR ELECTRIC</span></div>
       <svg viewBox="0 0 200 92" class="dwg">

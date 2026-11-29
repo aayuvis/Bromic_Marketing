@@ -90,18 +90,20 @@ h1,h2,h3{font-family:BzDidot,Didot,serif;font-weight:400}
 .pg{width:34px;height:31px;display:block}
 .pg .o{stroke:#1C2B44;stroke-width:1;fill:none}.pg .h{fill:#fff;stroke:#1C2B44;stroke-width:.9}.pg .r{stroke:#EF4123;stroke-width:.7;stroke-dasharray:1.6 1.4;fill:none}
 .split{display:grid;grid-template-columns:1fr 2.05in;gap:.24in}
-.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
 .tier{border:.7px solid #1C2B44;padding:6px 8px 7px;background:#fff}
 .tier.best{border-color:#EF4123}
 .tl{display:flex;justify-content:space-between;align-items:center;color:#1C2B44}
 .tier.best .tl .lbl{color:#EF4123}
+.tiers .tl{flex-direction:column;align-items:flex-start;gap:3px}
+.tier.ctr{border-style:dashed;background:#F6F7F9}.tier.ctr .ti{background-color:transparent;mix-blend-mode:multiply;background-size:auto 88%}
 .av{font:500 6.2px/1 BzMono,monospace;letter-spacing:.1em;text-transform:uppercase;color:#6B7480}
-.ti{height:.7in;margin:6px 0;background-repeat:no-repeat;background-color:#fff}
-.tn{font-family:BzDidot,serif;font-size:17px;line-height:1.1}
+.ti{height:.7in;margin:6px 0;background-repeat:no-repeat;background-color:#fff;background-size:contain;background-position:50% 50%}
+.tn{font-family:BzDidot,serif;font-size:14.5px;line-height:1.1}
 .tw,.tq{font-size:9px;line-height:1.35;margin-top:4px;color:#3f3b3c}
 .tw i,.tq i{display:block;font:500 6.2px BzMono,monospace;font-style:normal;letter-spacing:.12em;color:#6B7480}
 .tq i{color:#EF4123}
-.bar{display:grid;grid-template-columns:repeat(3,1fr);margin-top:6px;height:12px;background:linear-gradient(90deg,rgba(28,43,68,.12),rgba(239,65,35,.6));font:500 6.2px/12px BzMono,monospace;letter-spacing:.2em;color:#1C2B44;text-align:center}
+.bar{display:grid;grid-template-columns:repeat(4,1fr);margin-top:6px;height:12px;background:linear-gradient(90deg,rgba(28,43,68,.12),rgba(239,65,35,.6));font:500 6.2px/12px BzMono,monospace;letter-spacing:.2em;color:#1C2B44;text-align:center}
 .gas .dwg{margin-bottom:6px}
 .bl{list-style:none}
 .bl li{position:relative;padding-left:11px;font-size:9.2px;line-height:1.45;color:#3f3b3c;margin-bottom:5px}
