@@ -16,3 +16,4 @@ reports/themes/*/sample.pdf
 # case-study Project Files: page PNGs are previews, rebuilt by the engine; PDFs, data and cover thumbs are committed
 reports/designed/case-studies/*/pages/
 reports/designed/case-studies/**/img/
+decks/video/build3d/work/
