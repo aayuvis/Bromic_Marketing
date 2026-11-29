@@ -107,7 +107,7 @@ export async function mount(el, data, opts = {}) {
 
   function frame(f) {
     const vfov = camera.fov * DEG, hfov = 2 * Math.atan(Math.tan(vfov / 2) * camera.aspect);
-    const dist = (f.r / Math.sin(Math.min(vfov, hfov) / 2)) * (camera.aspect < 1 ? 1.0 : 0.8);
+    const dist = (f.r / Math.sin(Math.min(vfov, hfov) / 2)) * (camera.aspect < 1 ? 0.9 : 0.8);
     // day: a calm three-quarter view from above; evening: closer to eye level, under the roof, where the warmth is
     const az = -32 * DEG, el2 = (evening ? 19 : 26) * DEG, ty = f.ty;
     controls.target.set(0, ty, f.tz);

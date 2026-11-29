@@ -6,8 +6,23 @@
 The visitor picks the broad shape of the space (rectangle, L, U or courtyard, long and narrow, round), sets its size with a number
 or a slider, picks the cover (open / partially covered / covered) and the climate (mild / cool / cold), then taps a heater picture
 (Platinum, Tungsten, Eclipse, Eclipse Freestanding, Cobalt, Platinum Gas, Tungsten Gas, Tungsten Portable, or "Help me choose").
-Every heater card shows its own live count. The plan card draws the space to scale on a 5 ft grid, with each heater's reach as a glow
-clipped to the shape, then the count, the model with its photo, and the controls kit (controller, wall switch, app) with quantities.
+Every heater card shows its own live count. The stage beside the inputs (first on a phone) has two views, **Plan · 3D**, and two
+lights, **Day · Evening**. The plan is an architect's top-down drawing to scale: deck boards or stone pavers, furniture from the seat
+count (20 ft² a seat, tables of four, or two where it is narrow), each heater drawn to its real footprint (Tungsten Series II
+1144 / 1436 mm, Platinum Electric 840 / 1275 / 1351 mm, Platinum Gas 22.1 / 29.8 in, Tungsten Gas 19.3 / 25.4 in; widths not published
+are drawn in proportion) with its reach as a warm glow clipped to the shape, dimension lines, a scale bar and a north mark. Under the
+stage: the count, the model and its controls; below the inputs, the specification (output, coverage here, mounting, load) and the
+controls kit (controller, wall switch, app) with quantities.
+
+**3D** (`view3d.js`, loaded only when 3D is first opened): the same space from the same result: floor, cover (open sky, a louvred
+pergola, or a roof), walls where the gas question puts them (or the two walls a wall mount needs), furniture to scale, and the heaters
+at their mount height in the closest real shape (Tungsten bar, Platinum glass panel, Eclipse disc on a pole or arch, gas heads,
+Tungsten Portable). With nothing overhead, a built-in heater stands on a single slim post. Each heater has a warm pool on the floor
+sized to its coverage; in the evening, a warm light and a glow on its face. Orbit, zoom and pan by mouse or touch; arrow keys turn,
++/− zoom, 0 or the reset button frames the space again. Walls between the camera and the room turn to glass; a roof seen from above
+turns to a veil. It renders only on change or interaction and has no auto-rotation. three.js r160 is vendored in `vendor/` (MIT,
+`vendor/LICENSE-three.txt`; `OrbitControls.js` and `RoomEnvironment.js` import `./three.module.min.js` instead of `three`) and is
+never inlined. Without WebGL, or opened from file:// (browsers refuse module imports there), the 3D view says so and the plan stays.
 Heater positions are illustrative (`placeHeaters` spreads them by area; an L or U is split into arm columns so every arm gets heat).
 The full report (every model that fits, the controls for each, electrical load, the assumptions) sits behind the lead form.
 
@@ -32,6 +47,8 @@ Dimmer or Eclipse controller, wall switch and app. Wi-Fi and app features need c
 | `index.html` | The page. Brand CSS, config, logic and the lead gate are inlined between `@inline` markers by `tools/build-config.mjs`, so it runs from file:// or an iframe with no network |
 | `config.js` | Generated from `config.json` (do not edit) |
 | `test.mjs` | Unit tests; `node app/test/tools.mjs` runs them |
+| `view3d.js` | The 3D view, an ES module loaded on demand (not inlined), with three.js r160 from `vendor/` |
+| `vendor/` | three.js r160 (`three.module.min.js`, `OrbitControls.js`, `RoomEnvironment.js`), MIT licence; copied with the tool by `app/scripts/build.mjs` |
 
 Embed: `index.html?embed=1` drops the outer margins for an iframe. UTM parameters on the URL are carried into the lead payload.
 On submit the page shows the full report and logs the payload to the console. **The HubSpot form embed replaces that** (see
