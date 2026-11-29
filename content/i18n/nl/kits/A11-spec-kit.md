@@ -338,7 +338,7 @@ Een paar heldere details op de tekeningen zorgen ervoor dat een ingebouwde verwa
 
 **D4 Plan verwarmd oppervlak.** Posities van de verwarmers met het verwarmd oppervlak bij benadering over de meubelopstelling, zones, groepen, plaats van regelaar en schakelaar.
 
-[[DIAGRAM: plattegrond van een eetterras met meubels, symbolen voor de verwarmers, het verwarmd oppervlak bij benadering, zonegrenzen, labels voor de groepen en de plaats van de Affinity-regelaar en de Bromic Smart-Heat app]]
+[[DIAGRAM: plattegrond van een eetterras met meubels, symbolen voor de verwarmers, het verwarmd oppervlak bij benadering, zonegrenzen, labels voor de groepen en de plaats van de Affinity-regelaar]]
 
 ![Ingebouwde verwarmer in een wit plafond aan de kust](img:l-005-022)
 

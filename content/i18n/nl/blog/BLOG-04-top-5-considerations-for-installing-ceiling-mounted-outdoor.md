@@ -92,7 +92,7 @@ translation_status: machine-draft
 native_reviewer: "[[VERIFY: native reviewer — Bromic Benelux distributor]]"
 ---
 
-Een plafondverwarmer geeft zijn beste warmte op 2,4–2,7 m boven de vloer, nooit lager dan 2,4 m, met een pendel overal waar het plafond hoger komt dan ongeveer 2,7 m. Houd boven de verwarmer de vrije ruimte aan die de handleiding voorschrijft (ongeveer 360 mm voor gas met een warmtedeflector, ongeveer 0,9 m zonder), bevestig hem aan een constructie die op het gewicht van de verwarmer is berekend, en houd 0,9 m afstand tot brandbare materialen. Elke verwarmer wordt daarna aangesloten met een Affinity Smart-Heat-regelaar en de Bromic Smart-Heat app.
+Een plafondverwarmer geeft zijn beste warmte op 2,4–2,7 m boven de vloer, nooit lager dan 2,4 m, met een pendel overal waar het plafond hoger komt dan ongeveer 2,7 m. Houd boven de verwarmer de vrije ruimte aan die de handleiding voorschrijft (ongeveer 360 mm voor gas met een warmtedeflector, ongeveer 0,9 m zonder), bevestig hem aan een constructie die op het gewicht van de verwarmer is berekend, en houd 0,9 m afstand tot brandbare materialen. Elke verwarmer wordt daarna aangesloten met een Affinity Smart-Heat-regelaar.
 
 *Volg de installatiehandleiding van het exacte model. Elektrisch werk moet worden uitgevoerd door een vakbekwaam elektrotechnisch installateur en gaswerk door een vakbekwaam gasinstallateur, volgens de geldende voorschriften (in Nederland NEN 1010 en NEN 1078); stem de eisen af met uw gemeente.*
 
@@ -157,7 +157,7 @@ Elke plafondverwarmer krijgt een regelaar en een schakelaar, aangelegd samen met
 
 Houd de aansluitdoos bereikbaar. De details van de voorbekabeling staan in [onze gids voor de voorbekabeling](item:BLD-IN-01).
 
-<div class="diagram">Diagram: doorsnede van een overdekt terras met een verwarmer aan een pendel op 2,4–2,7 m, de vrije ruimte boven de kop, een straal van 0,9 m tot brandbare materialen, de aansluitdoos boven aan de pendel en de groep naar een Affinity-regelaar en de Bromic Smart-Heat app</div>
+<div class="diagram">Diagram: doorsnede van een overdekt terras met een verwarmer aan een pendel op 2,4–2,7 m, de vrije ruimte boven de kop, een straal van 0,9 m tot brandbare materialen, de aansluitdoos boven aan de pendel en de groep naar een Affinity-regelaar</div>
 
 ## De voorschriften achter een veilige installatie
 

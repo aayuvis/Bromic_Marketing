@@ -166,7 +166,7 @@ Strom passt zu überdachten, festen Installationen und erspart den Umgang mit Br
 
 ### Wie viele Heizstrahler braucht eine Terrasse?
 
-Für Heizstrahler über Kopf teilen Sie die Sitzfläche (ca. 1,9 m² je Platz) durch die Heizfläche jedes Heizstrahlers, angepasst an Überdachung und Klima, und runden auf: 40 Plätze, teilweise überdacht, an kühlen Abenden ergeben 74 ÷ (13,3 × 0,85) = 6,6, also sieben Platinum 4500 W mit Affinity Smart-Heat On/Off- oder Dimmer-Steuerung und die Bromic Smart-Heat App. Freistehende Heizstrahler versorgen jeweils nicht mehr als vier Plätze, dieselben 40 Plätze brauchen also zehn. Siehe [wie viele Heizstrahler für eine Terrasse mit 40 Plätzen](item:COM-IN-KB1).
+Für Heizstrahler über Kopf teilen Sie die Sitzfläche (ca. 1,9 m² je Platz) durch die Heizfläche jedes Heizstrahlers, angepasst an Überdachung und Klima, und runden auf: 40 Plätze, teilweise überdacht, an kühlen Abenden ergeben 74 ÷ (13,3 × 0,85) = 6,6, also sieben Platinum 4500 W mit Affinity Smart-Heat On/Off- oder Dimmer-Steuerung und der Bromic Smart-Heat App. Freistehende Heizstrahler versorgen jeweils nicht mehr als vier Plätze, dieselben 40 Plätze brauchen also zehn. Siehe [wie viele Heizstrahler für eine Terrasse mit 40 Plätzen](item:COM-IN-KB1).
 
 ### Brauche ich eine Genehmigung für Terrassenheizstrahler?
 

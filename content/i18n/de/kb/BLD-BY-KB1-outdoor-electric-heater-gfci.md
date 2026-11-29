@@ -73,7 +73,7 @@ Die US-Regel spricht von „Anschlüssen“ (outlets). Manche US-Behörden werte
 
 ## Wie der Fehlerstromschutz bei einem Heizstrahlerstromkreis umgesetzt wird
 
-Üblicherweise mit einem Fehlerstromschutzschalter oder einem FI/LS-Schalter im Verteiler, bemessen nach den Anforderungen des Stromkreises und der DIN VDE 0100. Er sitzt vor dem Affinity Smart-Heat Steuergerät und die Bromic Smart-Heat App[^s4], wie es der Schaltplan zeigt.
+Üblicherweise mit einem Fehlerstromschutzschalter oder einem FI/LS-Schalter im Verteiler, bemessen nach den Anforderungen des Stromkreises und der DIN VDE 0100. Er sitzt vor dem Affinity Smart-Heat Steuergerät[^s4], wie es der Schaltplan zeigt.
 
 ## Abnahme bei der Inbetriebnahme
 

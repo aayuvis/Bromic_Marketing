@@ -167,7 +167,7 @@ Dies ist eine Veranschaulichung auf Grundlage von Annahmen für ein Rechenbeispi
 
 **Annahmen:** 40 Plätze mit je 1,9 m² = 74 m²,[^s8] teilweise überdacht, kühle Abende (ein kombinierter Faktor von 0,85); 1000 Betriebsstunden je Heizstrahler und Jahr (zum Beispiel 5 Stunden pro Abend an 200 Abenden); die Tarife oben, fünf Jahre lang unverändert; Flüssiggas in Flaschen mit rund 17,8 nutzbaren Litern, 10 Minuten je Wechsel, im US-Beispiel 25 $ Arbeitskosten pro Stunde inklusive Nebenkosten. Ihre eigene Rechnung, Zonen und das Dimmen senken jede Zahl unten.
 
-- **Strom:** 74 ÷ (13,3 × 0,85) = 6,6 → 7 × Platinum 4500W, mit Affinity Smart-Heat® On/Off- oder Dimmer-Steuerung und die Bromic Smart-Heat App. 31,5 kW × 1000 h = **31.500 kWh im Jahr**; im US-Beispiel × 0,1407 $ = **4.432 $ im Jahr**.
+- **Strom:** 74 ÷ (13,3 × 0,85) = 6,6 → 7 × Platinum 4500W, mit Affinity Smart-Heat® On/Off- oder Dimmer-Steuerung und der Bromic Smart-Heat App. 31,5 kW × 1000 h = **31.500 kWh im Jahr**; im US-Beispiel × 0,1407 $ = **4.432 $ im Jahr**.
 - **Erdgas:** 10 × Tungsten Freestanding Gas. Nach Fläche würden 74 ÷ (20 × 0,85) = 4,4 auf 5 aufgerundet, aber sitzende Gäste verdecken die Strahlungswärme eines freistehenden Heizstrahlers, deshalb versorgt jeder höchstens 4 Plätze: 40 ÷ 4 = 10. 10 × 11,1 kW × 1000 h = **rund 111.400 kWh im Jahr**; im US-Beispiel 3800 Therm × 1,01 $ = **3.838 $ im Jahr**.
 - **Flüssiggas:** dieselben 10 Heizstrahler. 10 × 1,572 L × 1000 h = **rund 15.720 Liter im Jahr**; im US-Beispiel 4153 Gallonen × 2,46 $ = **10.216 $ im Jahr**, dazu 15.720 ÷ 17,8 = 884 Flaschenwechsel × 10 min = 147 Stunden, im US-Beispiel × 25 $ = **3.683 $ im Jahr** an Arbeitskosten.
 

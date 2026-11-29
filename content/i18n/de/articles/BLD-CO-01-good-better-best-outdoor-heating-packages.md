@@ -87,7 +87,7 @@ Die folgenden Produkte bilden die Bromic Stufen für Bauträger; Tungsten Classi
 
 App, Zeitpläne und Sprachsteuerung in der Stufe Premium erfordern kompatible Affinity Smart-Heat Steuerungen, die separat erhältlich sind, und die Smart-Home-Integration hängt vom System ab und kann zusätzliche Hardware oder Konfiguration erfordern[^s1]. Schreiben Sie das auf das Optionsblatt, damit jeder Käufer weiß, dass die App-Steuerung zur Stufe Premium gehört.
 
-Ergänzen Sie in jeder Stufe Eclipse über dem Esstisch: ca. 11 m², Leistung 33/66/100 % und dimmbare Ringbeleuchtung, mit eigenem Eclipse Steuergerät und die Bromic Smart-Heat App[^s1]. Classic und Select geben dieselbe Wärme; bemessen Sie also zuerst die Terrasse und lassen Sie den Käufer danach den Look wählen[^s5].
+Ergänzen Sie in jeder Stufe Eclipse über dem Esstisch: ca. 11 m², Leistung 33/66/100 % und dimmbare Ringbeleuchtung, mit eigenem Eclipse Steuergerät und der Bromic Smart-Heat App[^s1]. Classic und Select geben dieselbe Wärme; bemessen Sie also zuerst die Terrasse und lassen Sie den Käufer danach den Look wählen[^s5].
 
 ## Die Steuerung gehört in jede Stufe
 

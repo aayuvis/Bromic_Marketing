@@ -63,7 +63,7 @@ Ihr System baut sich in Ebenen auf, von der Wand aufwärts.
 | Ebene | Was es ist | Was es Ihnen bringt |
 |---|---|---|
 | Heizstrahler | Platinum, Tungsten Electric (Coastal und Select) oder Eclipse | Die Wärme |
-| Steuergerät | Affinity Smart-Heat On/Off-, Dimmer- oder Eclipse-Steuergerät (On/Off und Dimmer mit 1, 2 oder 5 Kanälen, je bis 6 kW[^s4]); und die Bromic Smart-Heat App[^s1] | Ein/Aus; der Dimmer ergänzt Leistungsstufen; das Eclipse-Steuergerät steuert Wärme und Licht des Eclipse |
+| Steuergerät | Affinity Smart-Heat On/Off-, Dimmer- oder Eclipse-Steuergerät (On/Off und Dimmer mit 1, 2 oder 5 Kanälen, je bis 6 kW[^s4]); und der Bromic Smart-Heat App[^s1] | Ein/Aus; der Dimmer ergänzt Leistungsstufen; das Eclipse-Steuergerät steuert Wärme und Licht des Eclipse |
 | Bromic Smart-Heat App | Smartphone-App, mit kompatiblen Affinity-Steuergeräten[^s1] | Wärme regeln, einen Timer je Heizstrahler setzen, Szenen nach Wochenplan ausführen, Zonen verwalten, von überall ausschalten; Rollen „Admin“ und „User“ für den Haushalt[^s1][^s3] |
 | Sprache und Smart Home | Amazon Alexa, Google Assistant, Control4, Crestron, Lutron[^s1] | Freihändige Bedienung und Steuerung im ganzen Haus; die Kompatibilität ist unterschiedlich und kann zusätzliche Integrationshardware oder Konfiguration erfordern[^s1] |
 
@@ -132,7 +132,7 @@ In der ersten Woche wird Ihre Steuerung Teil des Alltags. Gehen Sie diese Liste 
 
 ## Was Sie mitnehmen sollten
 
-- Jeder Heizstrahler gehört zu einer Steuerung: einem Affinity On/Off-, Dimmer- oder Eclipse-Steuergerät und die Bromic Smart-Heat App.
+- Jeder Heizstrahler gehört zu einer Steuerung: einem Affinity On/Off-, Dimmer- oder Eclipse-Steuergerät und der Bromic Smart-Heat App.
 - App, Zeitpläne, Zonen und Sprache setzen kompatible Affinity Smart-Heat Controls voraus, die separat erhältlich sind.[^s1]
 - Planen Sie Zonen danach, wie Sie den Bereich nutzen, bevor die Leitungen verlegt werden.
 - Zeitpläne und Timer sparen unnötige Stunden, und das Dimmen passt die Wärme an den Abend an.

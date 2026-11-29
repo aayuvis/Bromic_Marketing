@@ -107,7 +107,7 @@ Alle drie werken op 220–240 V of 208 V.[^s1] [[VERIFY: maritieme gegevens gele
 
 Platinum Electric Marine kan op een wand, aan een plafondstang of vlak ingebouwd in het dekplafond, waar hij bijna helemaal opgaat in de lijnen van het schip.[^s1][^s2] Beide Platinum-inbouwsets passen op de Marine-versie: de standaard [Recess Kit](https://www.bromic.com/product/platinum-electric-recess-kit/) en de [Low-Clearance Recess Kit](https://www.bromic.com/product/platinum-electric-low-clearance-recess-kit/) voor ondiepe plafondholtes (Engelstalig). Aan land zijn de minimale hoogtes 1,8 m op een wand en 2,4 m aan een plafond;[^s1] aan boord bepalen de klassevoorschriften van het schip en de werf wat geldt.
 
-<div class="diagram">Diagram: een doorsnede van een achterdek met Marine-verwarmers ingebouwd in het dekplafond boven de zitplekken, het verwarmde oppervlak op het dek, en de regelaar en de Bromic Smart-Heat app in het aangrenzende schot.</div>
+<div class="diagram">Diagram: een doorsnede van een achterdek met Marine-verwarmers ingebouwd in het dekplafond boven de zitplekken, het verwarmde oppervlak op het dek, en de regelaar in het aangrenzende schot.</div>
 
 ## Warmte precies waar de gasten samenkomen
 

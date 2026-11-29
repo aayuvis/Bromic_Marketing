@@ -15,7 +15,7 @@ summary: "Zo bedien je Bromic-verwarmers vandaag vanaf elke plek: met Affinity S
 primary_keyword: "[[VERIFY: local keyword research — 454 Creative]]"
 secondary_keywords: []
 ai_prompt: "Kan ik mijn Bromic-terrasverwarmer met een afstandsbediening bedienen?"
-meta_description: "Afstandsbediening voor je terrasverwarmer: Affinity Smart-Heat-regelaars via je telefoon, je stem en de Bromic Smart-Heat app, en welke bij welke verwarmer past."
+meta_description: "Afstandsbediening voor je terrasverwarmer: Affinity Smart-Heat-regelaars via de Bromic Smart-Heat app op je telefoon of met je stem, en welke bij welke verwarmer past."
 cta: {label: "Boek een ontwerpadvies", asset: A07}
 hero: w-affinity-onoff
 images: [w-render-3]

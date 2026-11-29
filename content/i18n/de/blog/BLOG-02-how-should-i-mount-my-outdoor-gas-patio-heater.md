@@ -150,7 +150,7 @@ Auch Gasheizstrahler sind auf Strom angewiesen, und die US-Produktseiten nennen 
 - **Die Erweiterungsplatine** verbindet das System mit Gebäudeleittechnik oder Hausautomation[^s3].
 - **Die Bromic Smart-Heat App** ergänzt Zonen, Zeitpläne und Timer. WLAN- und App-Funktionen erfordern kompatible Affinity Smart-Heat Steuerungen, die separat erhältlich sind[^s7].
 
-<div class="diagram">Diagramm: Seitenschnitt eines an der Decke an einer Abhängestange montierten Gasheizstrahlers mit 2,44 m zum Boden, 914 mm Freiraum darüber ohne und 356 mm mit Hitzeschild, 914 mm zu brennbaren Materialien, der Gasleitung und der Stromversorgung zum Affinity On/Off-Steuergerät und die Bromic Smart-Heat App</div>
+<div class="diagram">Diagramm: Seitenschnitt eines an der Decke an einer Abhängestange montierten Gasheizstrahlers mit 2,44 m zum Boden, 914 mm Freiraum darüber ohne und 356 mm mit Hitzeschild, 914 mm zu brennbaren Materialien, der Gasleitung und der Stromversorgung zum Affinity On/Off-Steuergerät</div>
 
 ## Die Vorschriften für eine sichere Installation
 

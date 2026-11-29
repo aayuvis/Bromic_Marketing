@@ -99,7 +99,7 @@ sources:
     verified: false
 ---
 
-Der richtige Bromic Heizstrahler beginnt mit drei Fragen zu Ihrem Außenbereich: wie offen er ist (offen, überdacht oder teilweise geschlossen), welche Energie Sie haben (Strom oder Gas) und wie die Wärme ihren Platz finden soll (eingelassen, an der Decke, an der Wand oder freistehend). Elektro ist auf überdachten und teilweise geschlossenen Terrassen zu Hause, Gas auf großen, gut belüfteten Flächen und freistehende Modelle auf offenem Gelände ohne Konstruktion darüber. Jeder installierte Heizstrahler wird mit seiner Steuerung kombiniert – einem Affinity Smart-Heat On/Off-, Dimmer- oder Eclipse-Steuergerät und die Bromic Smart-Heat App.[^s1]
+Der richtige Bromic Heizstrahler beginnt mit drei Fragen zu Ihrem Außenbereich: wie offen er ist (offen, überdacht oder teilweise geschlossen), welche Energie Sie haben (Strom oder Gas) und wie die Wärme ihren Platz finden soll (eingelassen, an der Decke, an der Wand oder freistehend). Elektro ist auf überdachten und teilweise geschlossenen Terrassen zu Hause, Gas auf großen, gut belüfteten Flächen und freistehende Modelle auf offenem Gelände ohne Konstruktion darüber. Jeder installierte Heizstrahler wird mit seiner Steuerung kombiniert – einem Affinity Smart-Heat On/Off-, Dimmer- oder Eclipse-Steuergerät und der Bromic Smart-Heat App.[^s1]
 
 ## Wärmen Terrassenheizstrahler im Freien wirklich?
 
@@ -134,7 +134,7 @@ Sie wägen noch Strom gegen Gas ab? Lesen Sie [Elektro- oder Gas-Terrassenheizst
 
 **Tungsten Coastal und Select**, im Oktober 2026 eingeführt, sind neue Tungsten-Kollektionen für ca. 6 bis 13 m², Coastal gefertigt aus seewasserbeständigem Edelstahl 316 und Select mit zusätzlichen Oberflächen.[^s1]
 
-Bei den elektrischen Kollektionen laufen Platinum, Tungsten und Cobalt über ein Affinity On/Off- (volle Leistung) oder Dimmer-Steuergerät (Leistung in 1-%-Schritten) und die Bromic Smart-Heat App.[^s9] Eclipse Electric läuft über das Affinity Eclipse-Steuergerät, das Wärme und Licht gemeinsam regelt.[^s6] [[VERIFY: ob Eclipse Electric weiterhin mit Eclipse Dimmer Controller und Fernbedienung als Alternative zum Affinity Eclipse-Steuergerät geliefert wird — Produktteam]]
+Bei den elektrischen Kollektionen laufen Platinum, Tungsten und Cobalt über ein Affinity On/Off- (volle Leistung) oder Dimmer-Steuergerät (Leistung in 1-%-Schritten) und der Bromic Smart-Heat App.[^s9] Eclipse Electric läuft über das Affinity Eclipse-Steuergerät, das Wärme und Licht gemeinsam regelt.[^s6] [[VERIFY: ob Eclipse Electric weiterhin mit Eclipse Dimmer Controller und Fernbedienung als Alternative zum Affinity Eclipse-Steuergerät geliefert wird — Produktteam]]
 
 ![Eingelassene Tungsten Electric Heizstrahler in einer Verandadecke](img:w-connecticut-privateresidence-tungstenelectri)
 
@@ -146,7 +146,7 @@ Bei den elektrischen Kollektionen laufen Platinum, Tungsten und Cobalt über ein
 
 **Tungsten Freestanding Gas** liefert ca. 11,1 kW auf ca. 20 m², mit Flüssiggas oder Erdgas, mit neigbarem Kopf, Rollen und Kippschutz.[^s1] [[VERIFY: ca. 11,1 kW (Lookbook) gegenüber ca. 11,3 kW (Produktseite) — Produktteam]]
 
-Gasheizstrahler brauchen freie Luft um sich herum: Ihre Anleitung erlaubt sie nur in Außenbereichen, unter einem Dach mit höchstens zwei Wänden oder, bei mehr Wänden, mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests.[^s10] [[VERIFY: die Belüftungsregel in der aktuellen Anleitung jedes Gasheizstrahlers – Produktteam]] Elektro-Heizstrahler verbrennen nichts und kennen keine solche Regel. Gasheizstrahler schalten ein und aus und lassen sich nicht dimmen, daher laufen sie über ein Affinity On/Off-Steuergerät mit bis zu 10 Heizstrahlern je Kanal und die Bromic Smart-Heat App.[^s7] Fest installierte Gasheizstrahler schließt ein Gasinstallateur nach DVGW-TRGI (Erdgas) oder TRF (Flüssiggas) an; klären Sie Abstände und Belüftung mit Ihrem örtlichen Bauamt. [[VERIFY: aktuelle VDE- und DVGW-Regeln für Heizstrahler im Außenbereich — Partner Deutschland]]
+Gasheizstrahler brauchen freie Luft um sich herum: Ihre Anleitung erlaubt sie nur in Außenbereichen, unter einem Dach mit höchstens zwei Wänden oder, bei mehr Wänden, mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests.[^s10] [[VERIFY: die Belüftungsregel in der aktuellen Anleitung jedes Gasheizstrahlers – Produktteam]] Elektro-Heizstrahler verbrennen nichts und kennen keine solche Regel. Gasheizstrahler schalten ein und aus und lassen sich nicht dimmen, daher laufen sie über ein Affinity On/Off-Steuergerät mit bis zu 10 Heizstrahlern je Kanal, und der Bromic Smart-Heat App.[^s7] Fest installierte Gasheizstrahler schließt ein Gasinstallateur nach DVGW-TRGI (Erdgas) oder TRF (Flüssiggas) an; klären Sie Abstände und Belüftung mit Ihrem örtlichen Bauamt. [[VERIFY: aktuelle VDE- und DVGW-Regeln für Heizstrahler im Außenbereich — Partner Deutschland]]
 
 ## Wie viele Heizstrahler braucht Ihr Bereich?
 

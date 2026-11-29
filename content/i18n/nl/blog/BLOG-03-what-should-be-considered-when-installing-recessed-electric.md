@@ -130,7 +130,7 @@ Eenmaal ingebouwd hoort de verwarmer voorgoed bij de architectuur, dus de bedien
 
 De Bromic Smart-Heat app voegt zones, schema's en timers toe. Voor wifi- en app-functies zijn compatibele Affinity Smart-Heat Controls nodig, die apart worden verkocht[^s7]. Plaats de regelaar zo dat hij ook na het sluiten van het plafond nog bereikbaar is voor onderhoud.
 
-<div class="diagram">Diagram: plafonddoorsnede door een ingebouwde Platinum-verwarmer met de dikte van de beplating, de diepte van de holte per kit, balken en klossen, de groep van de verwarmer en de aparte voeding van de ventilator van de Low Clearance-kit, en de Affinity-regelaar en de Bromic Smart-Heat app aan de wand</div>
+<div class="diagram">Diagram: plafonddoorsnede door een ingebouwde Platinum-verwarmer met de dikte van de beplating, de diepte van de holte per kit, balken en klossen, de groep van de verwarmer en de aparte voeding van de ventilator van de Low Clearance-kit, en de Affinity-regelaar aan de wand</div>
 
 ## Wat er op de tekeningen hoort
 

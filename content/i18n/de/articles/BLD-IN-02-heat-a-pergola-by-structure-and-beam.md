@@ -174,7 +174,7 @@ Sitzfläche ÷ (Heizfläche des Heizstrahlers × 0,85), aufgerundet, für eine P
 | 4,3 × 6,1 m | 26 m² | 3 | 3 | 3 | 3 |
 | 6,1 × 6,1 m | 37,2 m² | 4 | 3 | 4 | 4 |
 
-Beispiel: Eine Pergola von 4,3 × 6,1 m hat 26 m². 26 ÷ (14,9 × 0,85) = 2,05, also drei Tungsten 6 kW an einem Affinity Smart-Heat Dimmer mit 5 Kanälen und die Bromic Smart-Heat App.[^s8][^s9]
+Beispiel: Eine Pergola von 4,3 × 6,1 m hat 26 m². 26 ÷ (14,9 × 0,85) = 2,05, also drei Tungsten 6 kW an einem Affinity Smart-Heat Dimmer mit 5 Kanälen und der Bromic Smart-Heat App.[^s8][^s9]
 
 ![Lange Tafel in einem Gartenpavillon mit Zedernholzdach, schwarze Heizstrahler an Halterungen entlang beider Traufen](img:w-p1020710-hdr-2-denoiseai-clear)
 
@@ -214,7 +214,7 @@ Die Sicht der Hausbesitzer auf eine beheizte Pergola finden Sie unter [Wärme f�
 
 ### Kann ein Heizstrahler an einer Lamellenpergola montiert werden?
 
-Ja, an der tragenden Konstruktion: am Randträger, an einem Querträger oder an einem Nebenträger, nie an einer drehbaren Lamelle.[^s3] Üblich ist Tungsten Select am Einzelpfosten, auf die Sitzplätze geneigt, mit Affinity-Steuergerät und die Bromic Smart-Heat App.
+Ja, an der tragenden Konstruktion: am Randträger, an einem Querträger oder an einem Nebenträger, nie an einer drehbaren Lamelle.[^s3] Üblich ist Tungsten Select am Einzelpfosten, auf die Sitzplätze geneigt, mit Affinity-Steuergerät und der Bromic Smart-Heat App.
 
 ### Wie hoch sollte ein Heizstrahler an einer Pergola hängen?
 

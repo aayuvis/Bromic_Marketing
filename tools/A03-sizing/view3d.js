@@ -1,7 +1,8 @@
 // A03 · the 3D view of the heat planner. Loaded only when the visitor opens "3D" (index.html imports it on demand), with
 // three.js r160 vendored beside it (vendor/, MIT licence), so it works offline and inside the Hub's tool frame.
-// It draws exactly what the plan draws, from the same numbers: the space and its floor, the cover, the furniture at 20 ft²
-// a seat, and the recommended heaters at their mount height, each with a warm pool on the floor sized to its coverage.
+// It draws exactly what the plan draws, from the same numbers: the space and its floor, the roof over it (the planner always
+// assumes a covered space), the furniture at 20 ft² a seat, and the recommended heaters at the height the specification gives
+// (after any pole, drawn at its real length), each with a warm pool on the floor sized to its coverage.
 // Units are feet. Renders only when something changes or the visitor moves the camera.
 import * as THREE from './vendor/three.module.min.js';
 import { OrbitControls } from './vendor/OrbitControls.js';
@@ -155,9 +156,9 @@ export async function mount(el, data, opts = {}) {
 
     // the cover and its height
     const form = d.heater || { kind: 'bar', L: 4, W: 0.6, D: 0.45 };
-    const h = Math.max(6, d.height);
-    const roofed = d.enclosure !== 'open';
-    const ceil = slab + (d.mount === 'recessed' ? h : d.mount === 'pole' ? h + 2 : d.mount === 'wall' ? Math.max(h + 1.6, 8.5) : d.style === 'freestanding' ? Math.max(h, 9) : h + 0.4);
+    const h = Math.max(5, d.height), H = Math.max(6, d.ceiling || d.height);
+    const roofed = true;
+    const ceil = slab + (d.style === 'freestanding' ? Math.max(H, 9) : d.mount === 'wall' ? Math.max(H + 1.6, 8.5) : H);
     const charcoal = mat({ color: '#2B292B', roughness: 0.55, metalness: 0.35 });
     const render_ = mat({ color: '#F1EEE9', roughness: 0.92 }, 0.6);
     const beamD = 0.85;
@@ -212,30 +213,27 @@ export async function mount(el, data, opts = {}) {
         g.position.set(x, slab + h, z + (back ? -1 : 1) * 0.55);
         g.rotation.x = back ? -60 * DEG : 60 * DEG;
         g.userData.face = new THREE.Vector3(0, -Math.sin(30 * DEG), back ? 1 : -1).normalize();
-      } else if (d.posts) {
-        // nothing overhead: the heater stands on a single slim post
-        if (form.kind === 'disc') {
-          addBox(world, charcoal, 0.24, h + 0.9, 0.24, x - 1.6, slab + (h + 0.9) / 2, z, true);
-          addBox(world, charcoal, 1.7, 0.12, 0.12, x - 0.8, slab + h + 0.84, z, true);
-          addCyl(world, charcoal, 0.04, 0.8, x, slab + h + 0.42, z);
-          g.position.set(x, slab + h, z);
-        } else {
-          addBox(world, charcoal, 0.26, h, 0.26, x, slab + h / 2, z, true);
-          addBox(world, charcoal, 0.14, 0.4, 0.14, x, slab + h + 0.12, z, true);
-          g.position.set(x, slab + h + 0.32 + form.D / 2, z);
-          if (!along) g.rotation.y = Math.PI / 2;
-        }
-      } else {
+      } else if (d.mount === 'recessed') {
         if (!along) g.rotation.y = Math.PI / 2;
-        if (d.mount === 'pole' || form.kind === 'disc') {
-          const rod = Math.max(0.3, ceil - (slab + h));
-          addCyl(world, charcoal, 0.045, rod, x, slab + h + rod / 2, z);
-          g.position.set(x, slab + h, z);
-        } else if (d.mount === 'recessed') {
-          g.position.set(x, ceil + form.D / 2 - 0.06, z);
+        g.position.set(x, ceil + form.D / 2 - 0.06, z);
+      } else {
+        // hung from the roof: on its pole (the length the specification names), or on its bracket just under the ceiling.
+        // The heater's top sits at the specified height; it hangs level.
+        if (!along) g.rotation.y = Math.PI / 2;
+        const top = d.pole ? ceil - d.pole.len : Math.min(ceil - 0.3, slab + h);
+        const drop = Math.max(0.05, ceil - top);
+        const ax = along ? 1 : 0, az = along ? 0 : 1;
+        if (form.kind === 'disc') {
+          const off = d.pole && d.pole.twin ? [-0.33, 0.33] : [0];
+          for (const o of off) addCyl(world, charcoal, 0.05, drop, x + o, top + drop / 2, z);
+          g.position.set(x, top - form.D / 2, z);
+        } else if (form.kind === 'gas' || (form.kind === 'bar' && !form.post && !d.pole)) {
+          for (const sg of [-1, 1]) addBox(world, charcoal, 0.1, drop, 0.1, x + ax * sg * form.L * 0.32, top + drop / 2, z + az * sg * form.L * 0.32, false);
+          g.position.set(x, top - form.D / 2, z);
         } else {
-          for (const s of [-1, 1]) addBox(world, charcoal, 0.1, 0.35, 0.1, x + (along ? s * form.L * 0.32 : 0), ceil - 0.17, z + (along ? 0 : s * form.L * 0.32), false);
-          g.position.set(x, ceil - 0.35 - form.D / 2, z);
+          // a single post or pole at the middle: Tungsten Series II's single-post mount, Platinum's pole
+          addBox(world, charcoal, form.kind === 'bar' ? 0.13 : 0.09, drop, form.kind === 'bar' ? 0.13 : 0.09, x, top + drop / 2, z, true);
+          g.position.set(x, top - form.D / 2, z);
         }
       }
       world.add(g);
@@ -461,12 +459,19 @@ function heaterModel(f, mat, fx) {
     const L = f.L, W = f.W, D = f.D;
     box(body, L, D, W);
     if (f.kind === 'bar') {
-      box(mat({ color: '#121112', metalness: 0.5, roughness: 0.5 }), 0.07, D * 1.02, W * 1.02, -L / 2 + 0.035, 0, 0);
-      box(mat({ color: '#121112', metalness: 0.5, roughness: 0.5 }), 0.07, D * 1.02, W * 1.02, L / 2 - 0.035, 0, 0);
+      // end covers: stainless on Classic, black on Select and Coastal
+      const endM = f.ends === 'steel' ? mat({ color: '#B8BCC0', metalness: 0.85, roughness: 0.3 }) : mat({ color: '#121112', metalness: 0.5, roughness: 0.5 });
+      box(endM, 0.07, D * 1.02, W * 1.02, -L / 2 + 0.035, 0, 0);
+      box(endM, 0.07, D * 1.02, W * 1.02, L / 2 - 0.035, 0, 0);
       box(glow(1), L * 0.86, 0.02, W * 0.5, 0, -D / 2 - 0.006, 0);
-      // a fine grille over the element, as on the Tungsten face
       const gm = mat({ color: '#2A2829', metalness: 0.6, roughness: 0.4 });
-      for (let i = -2; i <= 2; i++) box(gm, L * 0.88, 0.012, 0.012, 0, -D / 2 - 0.02, (i / 2) * W * 0.26);
+      if (f.grille === 'diamond') {
+        // the Signature Diamond Pattern: a lattice of fine diagonals across the face
+        const n = Math.round(L / 0.12), step = (L * 0.88) / n, span = W * 0.62, len = Math.hypot(span, step);
+        for (let i = 0; i < n; i++) for (const sg of [-1, 1]) {
+          const b = box(gm, len, 0.01, 0.01, -L * 0.44 + step * (i + 0.5), -D / 2 - 0.02, 0); b.rotation.y = sg * Math.atan2(span, step);
+        }
+      } else for (let i = -2; i <= 2; i++) box(gm, L * 0.88, 0.012, 0.012, 0, -D / 2 - 0.02, (i / 2) * W * 0.26);   // Classic's wireframe
     } else if (f.kind === 'panel') {
       const glass = new THREE.MeshStandardMaterial({ color: '#0A0A0B', metalness: 0.2, roughness: 0.12, emissive: '#FF3A12', emissiveIntensity: 1 });
       glass.userData.k = 0.45; fx.emissive.push(glass);
@@ -481,10 +486,11 @@ function heaterModel(f, mat, fx) {
   } else if (f.kind === 'disc' || f.kind === 'arch') {
     const R = f.L / 2;
     const head = new THREE.Group();
-    const c = new THREE.Mesh(new THREE.CylinderGeometry(R, R * 0.96, 0.24, 64), body); c.castShadow = true; head.add(c);
-    const ring = new THREE.Mesh(new THREE.RingGeometry(R * 0.38, R * 0.86, 64), glow(1)); ring.rotation.x = Math.PI / 2; ring.position.y = -0.125; head.add(ring);
+    const hd = f.D || 0.24;
+    const c = new THREE.Mesh(new THREE.CylinderGeometry(R, R * 0.96, hd, 64), body); c.castShadow = true; head.add(c);
+    const ring = new THREE.Mesh(new THREE.RingGeometry(R * 0.38, R * 0.86, 64), glow(1)); ring.rotation.x = Math.PI / 2; ring.position.y = -hd / 2 - 0.005; head.add(ring);
     const led = new THREE.MeshStandardMaterial({ color: '#33261A', emissive: '#FFD7A6', emissiveIntensity: 1 }); led.userData.k = 0.5; fx.emissive.push(led);
-    const lamp = new THREE.Mesh(new THREE.CircleGeometry(R * 0.3, 40), led); lamp.rotation.x = Math.PI / 2; lamp.position.y = -0.126; head.add(lamp);
+    const lamp = new THREE.Mesh(new THREE.CircleGeometry(R * 0.3, 40), led); lamp.rotation.x = Math.PI / 2; lamp.position.y = -hd / 2 - 0.006; head.add(lamp);
     if (f.kind === 'arch') {
       const base = new THREE.Mesh(new THREE.CylinderGeometry(0.95, 1.0, 0.12, 48), body); base.position.y = 0.06; base.castShadow = true; g.add(base);
       const curve = new THREE.CubicBezierCurve3(new THREE.Vector3(0, 0.1, 0), new THREE.Vector3(0, 6.4, 0), new THREE.Vector3(0.2, 7.7, 0), new THREE.Vector3(1.9, 7.55, 0));
@@ -492,7 +498,7 @@ function heaterModel(f, mat, fx) {
       head.position.set(1.9, 7.3, 0); g.add(head);
       g.userData.faceY = 7.1;
       halo(R * 3.2, 7.1); fx.halos[fx.halos.length - 1].position.x = 1.9;
-    } else { g.add(head); g.userData.faceY = -0.2; halo(R * 3.2, -0.2); }
+    } else { g.add(head); g.userData.faceY = -hd / 2 - 0.05; halo(R * 3.2, -hd / 2 - 0.05); }
   } else if (f.kind === 'post') {
     // Tungsten Portable: a slim tapered column on a square base, the burner head under its hood
     box(body, f.L, 0.22, f.L, 0, 0.11, 0);

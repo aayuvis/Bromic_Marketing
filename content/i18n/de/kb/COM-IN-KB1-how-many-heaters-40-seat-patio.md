@@ -53,7 +53,7 @@ sources:
     verified: true
 ---
 
-Deckenheizstrahler werden nach der Fläche gezählt, und jeder freistehende Heizstrahler wärmt höchstens vier Plätze. Bei ca. 1,9 m² je Platz brauchen 40 Plätze rund 74 m².[^s3] Teilen Sie das durch die Heizfläche jedes Deckengeräts, angepasst an Überdachung und Klima, und runden Sie auf: Auf einer teilweise überdachten Terrasse an kühlen Abenden sind das sieben Platinum 4500 W (mit Affinity On/Off- oder Dimmer-Steuerung und die Bromic Smart-Heat App) oder acht Eclipse (mit dem Eclipse-Steuergerät). Freistehende Heizstrahler brauchen mindestens zehn.
+Deckenheizstrahler werden nach der Fläche gezählt, und jeder freistehende Heizstrahler wärmt höchstens vier Plätze. Bei ca. 1,9 m² je Platz brauchen 40 Plätze rund 74 m².[^s3] Teilen Sie das durch die Heizfläche jedes Deckengeräts, angepasst an Überdachung und Klima, und runden Sie auf: Auf einer teilweise überdachten Terrasse an kühlen Abenden sind das sieben Platinum 4500 W (mit Affinity On/Off- oder Dimmer-Steuerung und der Bromic Smart-Heat App) oder acht Eclipse (mit dem Eclipse-Steuergerät). Freistehende Heizstrahler brauchen mindestens zehn.
 
 ## Heizstrahler passend zu Ihrer Bestuhlung zählen
 

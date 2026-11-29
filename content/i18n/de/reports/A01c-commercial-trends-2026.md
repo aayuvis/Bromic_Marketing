@@ -315,7 +315,7 @@ Geburtstage, Verkostungen und lange Feiern bringen Gäste zurück, und die Terra
 
 **Einschätzung von Bromic.** Wärme, die zugleich Licht ist, wie Eclipse mit dimmbarer Ringbeleuchtung, lässt eine einzige Leuchte Szene und Temperatur bestimmen.[^s15]
 
-**Planungsschritt.** Behandeln Sie die Terrasse wie einen Raum, den Gäste buchen können, beheizt in Zonen, die Ihren Bereichen für geschlossene Gesellschaften entsprechen, jede mit eigenem Affinity-Steuergerät und die Bromic Smart-Heat App.
+**Planungsschritt.** Behandeln Sie die Terrasse wie einen Raum, den Gäste buchen können, beheizt in Zonen, die Ihren Bereichen für geschlossene Gesellschaften entsprechen, jede mit eigenem Affinity-Steuergerät und der Bromic Smart-Heat App.
 
 **Bromic-Projekt.** [Pink Hill Hotel](https://www.bromic.com/case-study/eclipse-electric-and-tungsten-electric-at-pink-hill-hotel/), Australien: Ein Pub mit Livemusik kombiniert Eclipse- und Tungsten-Electric-Heizstrahler mit Voreinstellungen am Eclipse Dimmer Controller.
 
