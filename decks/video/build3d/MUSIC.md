@@ -25,3 +25,8 @@ v3's track remains documented here for the record: "Another August" – The Cyni
 **v4.2 (29 Nov 2026):** the protection beat (VO line 7, "…with a manual reset") is cut on the owner's word (`recut.py`): 7.5 s, exactly three
 bars, taken out between the last kit line and the hero end, with an equal-power crossfade in the voice-free gap, so the beat grid runs on
 unbroken. The 16:9 films are now 77.3 s; the Reels (kit beat and end only) never carried the line and are unchanged.
+
+**v5 (29 Nov 2026, the realism pass):** a new picture on the same sound. The 16:9 films carry the v4.2 mixes unchanged (US with the
+corrected BROH-mik line 4, AU), and the Reels carry the v4 Reels mixes unchanged, so every approved take, the music, the ducking and the
+tonal cues (switch click and swell, assembly ticks, fan hum) keep their timing. The heater's switch-on glow starts on the mix's click (1.45 s).
+No new sounds were added: anything new would have meant remixing without the lost voice stems.
