@@ -201,6 +201,6 @@ US-Mieter nennen Außenterrassen als wichtigstes Erlebnismerkmal in Mietverhandl
 Ja. Elektrische Strahlungsheizer brauchen nur Stromkreise und Steuerung und passen daher zu Gebäuden ohne Gasanschluss, wie die emissionsfreie Dachterrasse in Albany zeigt[^s11].
 
 ### Wie werden Heizstrahler auf Büroterrassen gesteuert?
-Nach Zone und Zeitplan, über Affinity Smart-Heat Steuergeräte und der Bromic Smart-Heat App, oder über die Gebäudeleittechnik mit der Erweiterungsplatine[^s13]. WLAN- und App-Funktionen setzen kompatible Affinity-Steuerungen voraus, die separat erhältlich sind.
+Nach Zone und Zeitplan, über Affinity Smart-Heat Steuergeräte und die Bromic Smart-Heat App, oder über die Gebäudeleittechnik mit der Erweiterungsplatine[^s13]. WLAN- und App-Funktionen setzen kompatible Affinity-Steuerungen voraus, die separat erhältlich sind.
 
 Planen Sie die Wärme mit Ihrem Projektteam im Planungsleitfaden, Ausgabe für Fachplaner.

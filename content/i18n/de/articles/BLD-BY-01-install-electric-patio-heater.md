@@ -132,7 +132,7 @@ Fünf Minuten mit dem Hausbesitzer bei der Übergabe ersparen später den Anruf 
 - Prüfzeichen vorhanden.
 - Halterung an der Hinterfütterung, in der Höhe laut Anleitung; Abstände gemessen und fotografiert.
 - Einbaurahmen vor dem Heizstrahler eingesetzt; Stangen an einer dafür ausgelegten Konstruktion.
-- Nach dem Plan der Anleitung über Affinity-Steuergerät und der Bromic Smart-Heat App angeschlossen.
+- Nach dem Plan der Anleitung über das Affinity-Steuergerät angeschlossen.
 - Fehlerstromschutz vorgesehen, wo gefordert, und getestet.
 - Jede Leistungsstufe und jede Zone getestet; App und Integrationen gekoppelt, wenn verkauft.
 - Montagebericht ausgefüllt; Steuerung dem Hausbesitzer gezeigt.

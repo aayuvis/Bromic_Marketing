@@ -170,6 +170,6 @@ In den USA sammeln sich Mieter in den besten Gebäuden, und die Anwesenheit erre
 In vielen Klimazonen ja, mit Überdachung, Strom und Strahlungswärme. Die Wärme verlängert die Nutzung einer Außenfläche in die Morgen- und Abendstunden und in die kühleren Monate.
 
 ### Wie werden Heizstrahler im Büro gesteuert?
-Nach Zone und Zeitplan, über Affinity Smart-Heat Steuergeräte und der Bromic Smart-Heat App. WLAN- und App-Funktionen setzen kompatible Affinity-Steuerungen voraus, die separat erhältlich sind.
+Nach Zone und Zeitplan, über Affinity Smart-Heat Steuergeräte und die Bromic Smart-Heat App. WLAN- und App-Funktionen setzen kompatible Affinity-Steuerungen voraus, die separat erhältlich sind.
 
 Das ganze Bild zum Leben im Freien finden Sie im Bericht Outdoor Living Trends 2027.

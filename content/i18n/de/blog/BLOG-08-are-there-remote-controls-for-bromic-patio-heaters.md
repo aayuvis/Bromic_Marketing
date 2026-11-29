@@ -11,7 +11,7 @@ summary: "So steuern Sie Bromic Heizstrahler heute von überall: mit Affinity Sm
 primary_keyword: "[[VERIFY: local keyword research — 454 Creative]]"
 secondary_keywords: []
 ai_prompt: "Kann ich meinen Bromic Terrassenheizstrahler mit einer Fernbedienung steuern?"
-meta_description: "Fernbedienung für Terrassenheizstrahler: Affinity Smart-Heat Steuergeräte per Smartphone, Sprache und die Bromic Smart-Heat App, und welches zu welchem Gerät passt."
+meta_description: "Fernbedienung für Terrassenheizstrahler: Affinity Smart-Heat Steuergeräte über die Bromic Smart-Heat App auf dem Smartphone oder per Sprache, und welches zu welchem Gerät passt."
 cta: {label: "Planungsgespräch vereinbaren", asset: A07}
 hero: w-affinity-onoff
 images: [w-render-3]

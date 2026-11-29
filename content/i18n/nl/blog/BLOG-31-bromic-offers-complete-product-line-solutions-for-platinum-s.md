@@ -150,7 +150,7 @@ Ja, in de Marine-uitvoering, vervaardigd uit rvs AISI 316. Ontdek meer op de pag
 
 ### Wordt de bediening bij de verwarmer meegeleverd?
 
-Nee. Affinity-regelaars en de Bromic Smart-Heat app worden apart verkocht, en elke installatie heeft er een nodig.[^s2]
+Nee. Affinity-regelaars worden apart verkocht, en elke installatie heeft er een nodig.[^s2]
 
 ### Op welke spanning werkt Platinum Electric?
 

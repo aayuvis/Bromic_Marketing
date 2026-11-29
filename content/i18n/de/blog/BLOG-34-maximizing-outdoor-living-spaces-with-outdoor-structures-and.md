@@ -125,7 +125,7 @@ Ihre Steuerung verdient von Anfang an einen Platz im Plan. Ein Affinity Smart-He
 - Positionen der Heizstrahler in den Zeichnungen der Konstruktion, abgeglichen mit der Heizfläche.
 - Hohlraumtiefe an jeder Einbauposition.
 - Ein Stromkreis je Heizstrahler, dazu die Versorgung des Lüfters im Einbausatz, vorverlegt, bevor die Decke geschlossen wird. Siehe [Vorverkabelung einer Terrasse](item:BLD-IN-01).
-- Standort von Steuergerät und die Bromic Smart-Heat App.
+- Standort des Steuergeräts.
 
 In den USA folgen elektrische Heizstrahler dem NEC (ANSI/NFPA 70);[^s1] in Deutschland werden sie nach DIN VDE 0100 angeschlossen. Klären Sie Stromkreise, Abstände und Höhen mit Ihrem Bauamt und einem eingetragenen Elektrofachbetrieb ab. [[VERIFY: aktuelle VDE- und DVGW-Regeln für Heizstrahler im Außenbereich — Partner Deutschland]] Unser [Planungsservice](https://www.bromic.com/design-your-space/) zeichnet Ihnen anhand Ihrer Pläne kostenlos einen Wärmeplan; in Deutschland erreichen Sie uns über [bromic.de](https://www.bromic.de/).
 

@@ -140,7 +140,7 @@ Bestellen Sie Heizstrahler, Einbaurahmen und Steuerung zusammen, abgestimmt auf 
 - Anzahl der Heizstrahler nach Offenheit, Wind und kältestem Nutzungsabend ausgelegt; Zeichnung des Planungsservice liegt vor.
 - Netzspannung (230 V) bestätigt; passend ausgelegte Geräte bestellt.
 - Ein eigener Stromkreis je Heizstrahler, vom Elektrofachbetrieb für Dauerlast nach DIN VDE 0100 bemessen, innerhalb des Höchstwerts auf dem Typenschild.
-- Steuergerät und die Bromic Smart-Heat App im Elektroplan an der Terrassentür.
+- Steuergerät im Elektroplan an der Terrassentür.
 - App- und Smart-Home-Funktionen nur mit kompatiblen Affinity-Steuerungen verkauft.
 - Heizstrahler, Einbaurahmen und Steuerung auf den Termin der Rohinstallation bestellt.
 

@@ -125,7 +125,7 @@ Je bediening verdient vanaf het begin een plek in het plan. Een Affinity Smart-H
 - De plaats van de verwarmers op de tekeningen van de constructie, getoetst aan het verwarmde oppervlak.
 - De inbouwdiepte op elke inbouwpositie.
 - Een groep voor elke verwarmer, plus de voeding voor de ventilator van de inbouwset, aangelegd voordat het plafond dichtgaat. Zie [voorbekabeling voor een terras](item:BLD-IN-01).
-- De plaats van de regelaar en de Bromic Smart-Heat app.
+- De plaats van de regelaar.
 
 In de VS volgen elektrische verwarmers de NEC (ANSI/NFPA 70);[^s1] in Nederland sluit een erkend elektrotechnisch installateur ze aan volgens NEN 1010. Stem groepen, vrije afstanden en hoogtes af met je installateur en, waar nodig, je gemeente. [[VERIFY: huidige editie van NEN 1010 — Bromic Benelux distributor]] Onze [ontwerpservice](https://www.bromic.com/design-your-space/) tekent op basis van je plannen gratis een warmte-indeling; in Nederland bereik je ons via [bromic.nl](https://www.bromic.nl/).
 

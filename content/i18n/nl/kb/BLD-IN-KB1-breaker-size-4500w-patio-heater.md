@@ -79,7 +79,7 @@ Bestel een verwarmer die is uitgevoerd voor de netspanning op locatie, 230 V, 50
 - Stroom berekend op 230 V; groep en beveiliging door de installateur bepaald volgens NEN 1010.
 - Beveiliging binnen het maximum op het typeplaatje.
 - Kabeldoorsnede door de installateur bepaald op belastbaarheid en lengte.
-- Regelaar en de Bromic Smart-Heat app op het groepenschema.
+- Regelaar op het groepenschema.
 
 [^s1]: Bromic, Lookbook 2026.
 [^s2]: EC&M, NEC-eisen voor apparaten (Article 422; Article 100, continue belasting).

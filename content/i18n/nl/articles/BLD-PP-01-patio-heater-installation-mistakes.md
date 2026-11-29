@@ -140,7 +140,7 @@ Bestel verwarmers, inbouwsets en bediening samen, afgestemd op de datum van de v
 - Aantal verwarmers gedimensioneerd op openheid, wind en de koudste avond van gebruik; tekening van de ontwerpservice in het dossier.
 - Spanning op de locatie gecontroleerd; verwarmers in de passende uitvoering besteld.
 - Eén eigen groep per verwarmer, gedimensioneerd voor continue belasting volgens NEN 1010, binnen het maximum op het typeplaatje.
-- Regelaar en de Bromic Smart-Heat app op de elektrotechnische tekening, bij de terrasdeur.
+- Regelaar op de elektrotechnische tekening, bij de terrasdeur.
 - App- en domoticafuncties alleen verkocht met compatibele Affinity-bediening.
 - Verwarmers, inbouwsets en bediening besteld op de datum van de voorbekabeling.
 

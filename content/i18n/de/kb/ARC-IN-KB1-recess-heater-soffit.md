@@ -73,7 +73,7 @@ Der Tungsten Series II mit 6 kW ist der einzige Einbau-Heizstrahler für außen 
 - [ ] Unterkonstruktion, Wechsel und Hinterlegung rund um das Einbaugehäuse
 - [ ] Montagehöhe im Schnitt: ein eingebauter Tungsten Series II mindestens 2,4 m vom Boden bis zur Front[^s4]; Deckenmontage mindestens 2,4 m, je nach Leistung höher[^s1]
 - [ ] Leitungsführung im Leerrohr und Lage der Abzweigdose
-- [ ] Lage von Steuergerät und die Bromic Smart-Heat App
+- [ ] Lage des Steuergeräts
 
 [[VERIFY: Ausschnittmaße des Einbausatzes je Modell — Produktteam]]
 

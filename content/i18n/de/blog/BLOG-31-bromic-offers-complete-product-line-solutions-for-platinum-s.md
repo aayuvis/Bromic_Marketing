@@ -152,7 +152,7 @@ Ja, in der Marine-Ausführung, gefertigt aus Edelstahl AISI 316. Mehr dazu auf d
 
 ### Ist die Steuerung im Lieferumfang des Heizstrahlers enthalten?
 
-Nein. Affinity-Steuergeräte und die Bromic Smart-Heat App sind separat erhältlich, und jede Installation braucht eines davon.[^s2]
+Nein. Affinity-Steuergeräte sind separat erhältlich, und jede Installation braucht eines davon.[^s2]
 
 ### Mit welcher Spannung läuft Platinum Electric?
 

@@ -81,7 +81,7 @@ Bestellen Sie einen Heizstrahler, der für die Spannung vor Ort ausgelegt ist. I
 - Strom bei 230 V berechnet.
 - Absicherung und Leitungsquerschnitt vom Elektrofachbetrieb nach DIN VDE 0100 festgelegt, für Belastbarkeit und Leitungslänge.
 - Absicherung innerhalb des Höchstwerts auf dem Typenschild.
-- Steuergerät und die Bromic Smart-Heat App im Stromlaufplan eingetragen.
+- Steuergerät im Stromlaufplan eingetragen.
 
 [^s1]: Bromic, Lookbook 2026.
 [^s2]: EC&M, NEC-Anforderungen an Geräte (Article 422; Article 100 zur Dauerlast) – US-Vorschrift.

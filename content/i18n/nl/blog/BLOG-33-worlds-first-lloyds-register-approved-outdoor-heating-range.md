@@ -133,6 +133,6 @@ ENV5 is de milieucategorie van Lloyd's Register waarvoor de verwarmer is gecerti
 
 ### Is de bediening inbegrepen?
 
-Affinity-regelaars en de Bromic Smart-Heat app worden apart verkocht,[^s1] en elke installatie heeft er een nodig.
+Affinity-regelaars worden apart verkocht,[^s1] en elke installatie heeft er een nodig.
 
 Ben je klaar om je dek te plannen, dan tekent ons team een indeling voor je. Plan een ontwerpgesprek om te beginnen.

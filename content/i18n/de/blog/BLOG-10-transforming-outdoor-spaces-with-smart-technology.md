@@ -72,7 +72,7 @@ So wie der Beitrag ihn zusammenfasst, ist der Außenbereich für Smith kein Nebe
 
 Bei Bromic erleben Sie das mit der Affinity Smart-Heat-Reihe:[^s2]
 
-- **Ein On/Off-, Dimmer- oder Eclipse-Steuergerät** und der Bromic Smart-Heat App zu jedem installierten Heizstrahler.
+- **Ein On/Off-, Dimmer- oder Eclipse-Steuergerät** und die Bromic Smart-Heat App zu jedem installierten Heizstrahler.
 - **Die Bromic App** für Zonen, Zeitpläne und Timer.
 - **Alexa und Google Assistant**, ohne zusätzliche Hardware.[^s3]
 - **Control4, Crestron und Lutron** über den Ethernet- und 0–10-V-Anschluss der Affinity-Erweiterungsplatine; die Kompatibilität hängt vom jeweiligen System ab.[^s2][^s3]

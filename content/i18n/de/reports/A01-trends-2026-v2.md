@@ -203,7 +203,7 @@ Die schönsten Räume im Freien lassen Sie die Behaglichkeit spüren, ohne dass 
 
 **Bromic Einblick** Eingelassene Heizstrahler verschwinden in der Architektur. Wärme, die man spürt, aber nicht sieht.
 
-**Planungsschritt** Detaillieren Sie Einbaurahmen, Steuergerät und die Bromic Smart-Heat App früh in den Zeichnungen.
+**Planungsschritt** Detaillieren Sie Einbaurahmen und Steuergerät früh in den Zeichnungen.
 
 ## 09 Kleine Flächen, schön genutzt
 
