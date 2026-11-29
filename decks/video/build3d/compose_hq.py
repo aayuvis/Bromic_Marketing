@@ -404,7 +404,7 @@ def app_page(L, d, bt, D, W=1920, H=1080, vertical=False):
     d.line((120, 700, 220, 700), fill=(*FLAME, int(255 * a2)), width=3)
     text(d, (120, 860), 'App control needs compatible Affinity Smart-Heat controls, sold separately.', LS(21), (110, 110, 110), alpha=clamp((bt - 1.4) / 0.6))
 
-def end_card(L, d, bt, x=110, y=110, size=60, vertical=False):
+def end_card(L, d, bt, x=110, y=110, size=60, vertical=False, col=INK):
     a = clamp((bt - 0.6) / 0.8)
     if vertical:
         kicker(d, 'Tungsten Smart-Heat Electric Series II', a, 64, 110)
@@ -419,14 +419,14 @@ def end_card(L, d, bt, x=110, y=110, size=60, vertical=False):
         return
     kicker(d, 'Tungsten Smart-Heat Electric Series II', a, x, y)
     lines = ['The Only 6 kW Recessed Outdoor Heater', 'With A Dual Fan-Ventilated,', 'Low-Clearance Recess Kit']
-    for i, s in enumerate(lines): text(d, (x, y + 30 + i * (size + 14) + 20 * (1 - E(a))), s, DD(size), INK, alpha=clamp((bt - 0.6 - 0.35 * i) / 0.8))
+    for i, s in enumerate(lines): text(d, (x, y + 30 + i * (size + 14) + 20 * (1 - E(a))), s, DD(size), col, alpha=clamp((bt - 0.6 - 0.35 * i) / 0.8))
     a2 = clamp((bt - vo_t(END, 0.55)) / 0.6)
     if a2 > 0:
         f = LS(24, True); s = 'PLAN IT IN AT BROMIC.COM  ·  CONTACT US FOR A COMPLIMENTARY DESIGN PLAN'; w = d.textlength(s, font=f)
-        yb = 896
-        d.rectangle((x, yb, x + w + 56, yb + 56), fill=(255, 255, 255, int(150 * a2)), outline=(*INK, int(255 * a2)), width=2)
-        text(d, (x + 28, yb + 28), s, f, INK, 'lm', a2)
-    big_logo(L, clamp((bt - vo_t(END, 0.85)) / 0.8), 1540, 92, 280)
+        yb = 896; dark = col != INK
+        d.rectangle((x, yb, x + w + 56, yb + 56), fill=((18, 16, 16, int(120 * a2)) if dark else (255, 255, 255, int(150 * a2))), outline=(*col, int(255 * a2)), width=2)
+        text(d, (x + 28, yb + 28), s, f, col, 'lm', a2)
+    big_logo(L, clamp((bt - vo_t(END, 0.85)) / 0.8), 1540, 92, 280, dark=col == INK)
 
 
 # ================================================================== v5 look (owner, 29 Nov 2026: "more realistic")
@@ -479,6 +479,13 @@ def bloom(im, amt=0.22):
     g = cv2.resize(g, (a.shape[1], a.shape[0]), interpolation=cv2.INTER_LINEAR) * np.array([1.0, 0.62, 0.38], np.float32)
     out = (a ** 2.2 + g * amt * 4) ** (1 / 2.2)
     return Image.fromarray((np.clip(out, 0, 1) * 255).astype(np.uint8))
+
+def scrim(im, c, a):
+    """A soft dark wash centred at c (fractions of the frame) so white type reads on the ceiling."""
+    if a <= 0: return im
+    x = np.asarray(im).astype(np.float32); H, W = x.shape[:2]; yy, xx = np.ogrid[0:H, 0:W]
+    r = np.sqrt(((xx / W - c[0]) / 0.42) ** 2 + ((yy / H - c[1]) / 0.40) ** 2)
+    return Image.fromarray(np.clip(x * (1 - a * np.clip(1 - r, 0, 1) ** 1.5)[..., None], 0, 255).astype(np.uint8))
 
 _lut = []
 def filmic(im, vignette=0.10, grain=0.0035, white_clean=False):
@@ -585,11 +592,13 @@ def frame_h(f):
     if dots or lines:
         halo, core = glow_layer((1920, 1080), dots, lines, 9)
         im = add_light(im, halo, 2.2); im = over(im, core)
+    if LOOK5 and b in (OPEN, END):                    # white type on the timber ceiling: a soft scrim where the words sit
+        im = scrim(im, (0.78, 0.74) if b == OPEN else (0.22, 0.24), 0.42 * (clamp((t - T['start'][OPEN] - PH_END + 0.4) / 0.6) if b == OPEN else clamp((bt - 0.3) / 0.8)))
     L, d = new_layer((1920, 1080))
     if b == OPEN:                                     # three lines land with the voice; the heater switches on with the first
         for i, (w, fr) in enumerate((('2, 3, 4 and 6 kW.', 0.0), ('7.5 In.', 0.47), ('Worry-Free Recessing.', 0.74))):
             t0 = vo_t(OPEN, fr) - 0.15; t0 = max(t0, PH_END - 0.1 + 0.35 * i) if LOOK5 else t0; a = clamp((bt - t0) / 0.5)
-            text(d, (1010 + 40 * (1 - E(a)), 730 + i * 90), w, DD(74), INK, 'ls', a * clamp((D - bt) / 0.6))
+            text(d, (1010 + 40 * (1 - E(a)), 730 + i * 90), w, DD(74), WHITE if LOOK5 else INK, 'ls', a * clamp((D - bt) / 0.6))
         kicker(d, 'Tungsten Smart-Heat Electric Series II', clamp((bt - (PH_END - 0.3 if LOOK5 else 0.2)) / 0.6) * clamp((D - bt) / 0.6), 1014, 620)
     if b == CEIL:
         kicker(d, 'The low-clearance recess kit', clamp(bt / 0.6))
@@ -652,8 +661,8 @@ def frame_h(f):
         kicker(d, 'Built-in protection', clamp(bt / 0.6)); title(d, 'Over-Temperature Cut-Out', 0.3, bt)
         text(d, (72, 168), 'In the terminal box · manual reset', LS(26), INK, alpha=clamp((bt - 0.8) / 0.6))
         prot_inset(L, d, t, bt, D)
-    if b == END: end_card(L, d, bt)
-    if b != END or bt < vo_t(END, 0.8): logo_bug(L, clamp(t / 0.8) * (clamp((vo_t(END, 0.8) + 0.6 - bt) / 0.6) if b == END else 1.0), 1730, 44, 150, dark=True)
+    if b == END: end_card(L, d, bt, col=WHITE if LOOK5 else INK)
+    if b != END or bt < vo_t(END, 0.8): logo_bug(L, clamp(t / 0.8) * (clamp((vo_t(END, 0.8) + 0.6 - bt) / 0.6) if b == END else 1.0), 1730, 44, 150, dark=not (LOOK5 and b in (OPEN, END)))
     if LOOK5:
         if b in (OPEN, END):
             k = heater_on(t) if b == OPEN else 1.0
@@ -706,9 +715,14 @@ def frame_v(f):
         crop = (0, 0, 1080 / 1920); PW, PH = 1080, 608
         panel = full.resize((PW, PH), Image.LANCZOS)
         spin_in = clamp(bt / shots.SPINUP)
-        dots, lines = trail_dots(particles_kit(src_t, u, spin_in), particles_kit(src_t - 0.12, u, clamp((bt - 0.12) / shots.SPINUP)), src_t, crop, 0.75)
-        rh, _ = glow_layer((PW, PH), [], ray_lines(src_t, 0.65, crop, 0.75), 7); panel = add_light(panel, rh, 1.6)
-        halo, core = glow_layer((PW, PH), dots, lines, 6); panel = add_light(panel, halo, 2.2); panel = over(panel, core)
+        if LOOK5:
+            panel = add_light(panel, radiant(src_t, 1.0, (PW, PH), crop), 1.0)
+            halo, core = glow_layer((PW, PH), [], wisps_kit(src_t, spin_in, crop, 0.75), 5)
+            panel = add_light(panel, halo, 1.6); panel = over(panel, core.filter(ImageFilter.GaussianBlur(1.0)))
+        else:
+            dots, lines = trail_dots(particles_kit(src_t, u, spin_in), particles_kit(src_t - 0.12, u, clamp((bt - 0.12) / shots.SPINUP)), src_t, crop, 0.75)
+            rh, _ = glow_layer((PW, PH), [], ray_lines(src_t, 0.65, crop, 0.75), 7); panel = add_light(panel, rh, 1.6)
+            halo, core = glow_layer((PW, PH), dots, lines, 6); panel = add_light(panel, halo, 2.2); panel = over(panel, core)
         ca = cavity_air(src_t, (PW, PH), crop)
         if ca is not None: panel = over(panel, ca)
         canvas = Image.new('RGB', (1080, 1920), (244, 243, 241)); canvas.paste(panel, (0, 640))
@@ -732,6 +746,7 @@ def frame_v(f):
     if b != END or bt < vo_t(END, 0.8):
         logo_bug(L, clamp(t / 0.8) * (clamp((vo_t(END, 0.8) + 0.6 - bt) / 0.6) if b == END else 1.0), 870, 40, 160, dark=True)
     canvas = over(canvas, reduce(L, (1080, 1920)))
+    if LOOK5: return filmic(bloom(canvas, 0.18), 0.06, 0.0034)
     return grade(canvas, False)
 
 # ------------------------------------------------------------------ 6 s seamless loop: steady KIT frames, particles and fans cycling
@@ -741,6 +756,14 @@ def frame_loop(f):
     im = base(src)
     ca = cavity_air(src_t)
     if ca is not None: im = over(im, ca)
+    if LOOK5:                                          # wisps are periodic in t with period 1/0.55 s per packet: blend the seam as before
+        im = add_light(im, radiant(src_t, 1.0), 1.0)
+        def wl(tt): return glow_layer((1920, 1080), [], wisps_kit(tt), 7)
+        t = f / FPS; w = clamp((t - (P - 1.0)) / 1.0); h1, c1 = wl(t)
+        if w > 0: h0, c0 = wl(t - P); h1 = Image.blend(h1, h0, w); c1 = Image.blend(c1, c0, w)
+        im = add_light(im, h1, 1.6); im = over(im, c1.filter(ImageFilter.GaussianBlur(1.2)))
+        L, d = new_layer((1920, 1080)); logo_bug(L, 1.0, 1730, 44, 150, dark=True); im = over(im, reduce(L, (1920, 1080)))
+        return filmic(im)
     def layer(tt):
         dots, lines = trail_dots(particles_kit(tt, 0.5, 1.0), particles_kit(tt - 0.12, 0.5, 1.0), src_t)
         rays_ = []
