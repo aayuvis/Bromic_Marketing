@@ -6,18 +6,18 @@ audience: [RES]
 stage: [CO]
 cell: RES-CO
 asset: A03
-summary: "Skizzieren Sie Ihren Außenbereich, sagen Sie uns, wie stark er überdacht ist und wie kühl Ihre Abende werden, und sehen Sie ihn maßstäblich gezeichnet – mit der Wärme jedes Heizstrahlers, dem passenden Modell und der Steuerung, die es bedient. Den vollständigen Bericht erhalten Sie, sobald Sie Ihre Kontaktdaten teilen."
+summary: "Planen Sie Ihren überdachten Außenbereich maßstäblich: die Heizstrahler, die er braucht, und die Steuerung, die sie bedient."
 primary_keyword: "[[VERIFY: local keyword research — 454 Creative]]"
 secondary_keywords: []
 ai_prompt: "Wie viele Heizstrahler brauche ich für meine Terrasse?"
-meta_description: "Wie viele Heizstrahler braucht Ihre Terrasse? Geben Sie Fläche, Überdachung und Klima ein und sehen Sie die passenden Bromic-Heizstrahler maßstäblich, mit Steuerung."
+meta_description: "Wie viele Heizstrahler braucht Ihre Terrasse? Geben Sie Fläche, Klima und Deckenhöhe ein und sehen Sie die passenden Bromic-Heizstrahler maßstäblich, mit Steuerung."
 cta: {label: "Planungsgespräch buchen", asset: A07}
 hero: l-010-067
 owner_review: Digitales Marketing + 454 Creative
 status: draft
 gated: true
 related: [RES-PP-01, COM-IN-KB1, RES-CO-01]
-updated: 2026-11-16
+updated: 2026-11-29
 sources:
   - id: s1
     publisher: Bromic Heating
@@ -40,6 +40,13 @@ sources:
     url: https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf
     supports: "Gas heaters are not approved for indoor use; outdoor areas only, as the manual defines them: an overhead cover with no more than two walls, or, with a roof and more than two walls, at least 25% of the total wall area fully open plus 30% of the rest; screens and blinds count against the opening when down"
     verified: false
+  - id: s4
+    publisher: Bromic Heating
+    title: "Tungsten Smart-Heat Electric Series II: launch deck (July 2026), product framework and owner decisions (27–29 Nov 2026)"
+    year: 2026
+    url: data/product-marketing/tungsten-electric-series-ii.json
+    supports: "Series II Classic, Select and Coastal: 65/100/130/160 ft² at 2/3/4/6 kW (Coastal 4 and 6 kW); recommended mounting heights 8–9 ft (2 and 3 kW), 8–10 ft (4 kW), 8–12 ft (6 kW); Platinum 8–9 ft (2300, 3400 W) and 8–10 ft (4500 W), Eclipse 8 ft or more (owner, 27–29 Nov 2026)"
+    verified: true
 lang: de
 translation_of: A03
 translation_status: machine-draft
@@ -49,36 +56,44 @@ native_reviewer: "[[VERIFY: native reviewer — Partner Deutschland]]"
 ## So nehmen Ihre Abende Gestalt an
 
 Denken Sie an den Tisch, an dem nach dem Essen alle noch sitzen bleiben, und erzählen Sie uns dann von der Fläche drumherum. Sie
-wählen ihre Form – Rechteck, L, U oder Innenhof, lang und schmal oder rund –, legen ihre Größe fest, wie stark sie überdacht ist und
-wie kühl Ihre Abende werden, und tippen dann auf das Heizstrahler-Bild, das Sie anspricht (oder wählen „Hilfe bei der Auswahl“).
-Jede Heizstrahler-Karte zeigt dabei laufend ihre eigene Anzahl.
+wählen ihre Form – Rechteck, L, U oder Innenhof, lang und schmal oder rund –, legen ihre Größe fest und wie kühl Ihre Abende werden,
+tippen dann auf das Heizstrahler-Bild, das Sie anspricht (oder wählen „Hilfe bei der Auswahl“), und auf Wunsch seine Leistung. Jede
+Heizstrahler-Karte zeigt dabei laufend ihre eigene Anzahl. Der Planer geht von einer überdachten Fläche aus, mit Dach oder Pergola.
 
-Im Gegenzug sehen Sie Ihre Fläche maßstäblich gezeichnet, die Reichweite jedes Heizstrahlers als sanften Lichtschein, dazu die
-Anzahl der Heizstrahler, das am besten passende Modell und die Steuerung, die es bedient: ein Affinity Smart-Heat On/Off, ein Dimmer
-oder das Eclipse-Steuergerät, ein Wandschalter und die Bromic Smart-Heat App. WLAN- und App-Funktionen setzen kompatible
-Affinity-Steuerungen voraus, die separat erhältlich sind.
+Im Gegenzug sehen Sie Ihre Fläche maßstäblich gezeichnet, die Reichweite jedes Heizstrahlers als sanften Lichtschein, die Anzahl der
+Heizstrahler, das am besten passende Modell und alles, was es zum Betrieb braucht: die Affinity Smart-Heat Steuergeräte, für Sie
+gezählt (Dimmer für Strom, On/Off für Gas, das Eclipse-Steuergerät für Eclipse), die Bromic Smart-Heat App und die Abhängestangen,
+die einen Heizstrahler von einer hohen Decke herunterholen. WLAN- und App-Funktionen setzen kompatible Affinity-Steuerungen voraus,
+die separat erhältlich sind.
 
 ## Was Sie uns sagen
 
-Form · Seitenlängen oder Durchmesser (m) · Heizstrahler-Familie (Bildkarten) · Überdachung: offen, teilweise überdacht, überdacht · für Gas unter einem Dach die Wände drumherum: höchstens zwei, mehr Wände und gut geöffnet, mehr Wände und größtenteils geschlossen · Klima: mild, kühl, kalt · Energie: Strom, Gas,
-beides · Bauform: Einbau, freistehend, beides · Montagehöhe (m) · Zonen.
+Form · Seitenlängen oder Durchmesser (m) · wie kühl Ihre Abende sind: mild, kühl, kalt · Heizstrahler-Familie (Bildkarten) und ihre
+Leistung · für Gas die Wände rund um die Fläche: höchstens zwei, mehr Wände und gut geöffnet, mehr Wände und größtenteils geschlossen ·
+bei „Hilfe bei der Auswahl“ Energie und Bauform · Montage: eingebaut, Decke oder Wand · Deckenhöhe (m) · wo es die Steuergeräte
+ändert, ob Drehstrom vorhanden ist (ja, nein, nicht sicher).
 
 ## Was Sie erfahren
 
-Auf dem Bildschirm sehen Sie die Anzahl, das empfohlene Modell und sein Steuerungspaket. Wenn Sie Ihre Kontaktdaten teilen, ergänzt
-der vollständige Bericht jedes passende Modell, die Steuerung für jedes, die elektrische Last und die Annahmen hinter dem Plan.
+Auf dem Bildschirm sehen Sie die Anzahl, das empfohlene Modell und seine Steuerung. Wenn Sie Ihre Kontaktdaten teilen, ergänzt der
+vollständige Bericht jedes passende Modell, die Steuerung für jedes, die elektrische Last und die Annahmen hinter dem Plan.
 
 ## Die Überlegungen hinter den Zahlen
 
-Die Heizflächen stammen aus dem Lookbook 2026[^s1]. Die Faktoren für Überdachung, Klima und Höhe sind die Bromic-Empfehlungen von
-2021, in Zahlen übersetzt[^s2], und warten auf die Freigabe durch das Produktteam. Die Offenheitsregel ist eine Gasregel.
-Gasheizstrahler gehören nur in Außenbereiche, wie ihre Anleitung sie definiert: unter einem Dach mit höchstens zwei Wänden oder, bei
-mehr Wänden, mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests[^s3]. Ist eine überdachte
+Die Heizflächen stammen aus dem Lookbook 2026 und den Werten der Tungsten Series II[^s1][^s4]. Die Faktoren für Überdachung, Klima und Höhe
+sind die Bromic-Empfehlungen von 2021, in Zahlen übersetzt[^s2], und warten auf die Freigabe durch das Produktteam. Jedes Modell hat
+eine empfohlene Montagehöhe: Tungsten Series II 2 und 3 kW 2,4–2,7 m, 4 kW 2,4–3,0 m, 6 kW 2,4–3,7 m; Platinum 2300 und 3400 W
+2,4–2,7 m, 4500 W 2,4–3,0 m; Eclipse ab 2,4 m. Unter einer höheren Decke bringt eine Bromic-Abhängestange den Heizstrahler in diesen
+Bereich: Platinum 20 cm (im Lieferumfang), 61 cm oder 1,2 m; Eclipse 20 cm, 61 cm oder 1,2 m. Erreicht keine Stange von Bromic den
+Bereich, wird das Modell in dieser Höhe nicht angeboten, und der Plan sagt warum.
+[[VERIFY: Längen der Abhängestangen für Tungsten Select und Coastal – Produktteam]] Jeder Affinity-Kanal trägt bis zu 6 kW, und der
+Planer wählt die wenigsten Steuergeräte mit 1, 2 und 5 Kanälen; das 5-Kanal-Gerät braucht Drehstrom. Die Offenheitsregel ist eine
+Gasregel. Gasheizstrahler gehören nur in Außenbereiche, wie ihre Anleitung sie definiert: unter einem Dach mit höchstens zwei Wänden
+oder, bei mehr Wänden, mit mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests[^s3]. Ist eine
 Fläche geschlossener, bleibt Gas aus dem Plan. Für elektrische Strahlungswärme gilt keine Offenheitsregel, deshalb wird ein
 Wintergarten, eine Garage oder eine Werkstatt wie jede andere Fläche ausgelegt, mit den Vorgaben der Anleitung und nach VDE 0100.
-[[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]] Die Wände ändern die Anzahl nie. Tungsten Coastal und Tungsten Select
-zeigen eine Spanne, nie eine einzelne Anzahl. Jeder Wert, seine Quelle und sein Verantwortlicher stehen in
-`tools/A03-sizing/README.md`.
+[[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]] Die Wände ändern die Anzahl nie. Jeder Wert, seine Quelle und
+sein Verantwortlicher stehen in `tools/A03-sizing/README.md`.
 
 ## Wohin Ihre Anfrage geht
 

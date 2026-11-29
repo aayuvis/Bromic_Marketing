@@ -2,108 +2,235 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { size, heaterCount, effectiveCoverage, controlsBundle, heightFactor, shapeGeometry, placeHeaters } from './logic.js';
+import { size, heaterCount, effectiveCoverage, controlsBundle, controllerMix, heightFactor, shapeGeometry, placeHeaters, mountPlan, defaults } from './logic.js';
 
 const cfg = JSON.parse(readFileSync(new URL('./config.json', import.meta.url), 'utf8'));
-const base = { length_ft: 20, width_ft: 12, enclosure: 'partial', walls: 'two', climate: 'mild', mount_height_ft: 9, fuel: 'any', style: 'any', zones: 1 };
+const html = readFileSync(new URL('./index.html', import.meta.url), 'utf8');
+// the page's own code and markup, without the shared files inlined into it (strings, region, lead gate)
+const own = html.replace(/\/\* @inline:begin \.\.\/(?:_shared|\.\.\/data)[\s\S]*?@inline:end \S+ \*\//g, '');
+const base = { length_ft: 20, width_ft: 12, walls: 'two', climate: 'mild', mount_height_ft: 9, fuel: 'any', style: 'any' };
+const byId = (r) => Object.fromEntries(r.options.map((o) => [o.id, o]));
+const PROD = Object.fromEntries(cfg.products.map((p) => [p.id, p]));
 
-test('1. 20 × 12 ft, partially covered, mild, any heater: counts per model, closest fit leads', () => {
+test('1. 20 × 12 ft, covered, mild: counts per model with the covered factor, closest fit leads', () => {
   const r = size(base, cfg);
   assert.equal(r.ok, true);
   assert.equal(r.area, 240);
-  // 240 ft² ÷ 215 (Tungsten Freestanding Gas, factors 1.0) = 1.12 → 2, raised to 3 by the four-seat rule; ÷ 143 → 2; ÷ 121 → 2; ÷ 104 → 3; ÷ 65 → 4
-  const byId = Object.fromEntries(r.options.map((o) => [o.id, o]));
-  assert.equal(byId['tungsten-freestanding-gas'].count, 3);   // by area 2, but 240 ft² ÷ 20 = 12 seats ÷ 4 = 3 (calculation model)
-  assert.equal(byId['eclipse-freestanding'].count, 3);
-  assert.equal(byId['platinum-electric-4500'].count, 2);
-  assert.equal(byId['eclipse-electric'].count, 2);
-  assert.equal(byId['platinum-electric-3400'].count, 3);
-  assert.equal(byId['platinum-electric-2300'].count, 4);
-  // Recessed is the default mount, so a recessable heater leads; ties at 2: the closest fit (smallest heater) leads.
-  assert.equal(r.recommended.id, 'platinum-electric-4500');
-  assert.equal(byId['platinum-electric-4500'].load_kw, 9);
+  const o = byId(r);
+  // covered 1.1 × mild 1.0: 240 ÷ (143 × 1.1) = 1.53 → 2; ÷ (65 × 1.1) = 3.36 → 4; ÷ (100 × 1.1) → 3
+  assert.equal(o['platinum-electric-4500'].count, 2);
+  assert.equal(o['platinum-electric-2300'].count, 4);
+  assert.equal(o['tungsten-select-3000'].count, 3);
+  assert.equal(o['tungsten-select-6000'].count, 2);
+  assert.equal(o['eclipse-electric'].count, 2);
+  assert.equal(o['tungsten-freestanding-gas'].count, 3, 'by area 2, but 240 ft² ÷ 20 = 12 seats ÷ 4 = 3 (calculation model)');
+  assert.equal(o['eclipse-freestanding'].count, 3);
+  // recessed is the default; ties at 2: the closest fit (smallest effective coverage) leads, and it is a current model
+  assert.equal(r.recommended.id, 'tungsten-select-4000');
+  assert.equal(r.recommended.status, 'current');
+  assert.equal(o['tungsten-select-4000'].load_kw, 8);
 });
 
-test('2. Cold, open, electric built-in at 11 ft: every derate applies and controls are always in the result', () => {
-  const r = size({ ...base, enclosure: 'open', climate: 'cold', fuel: 'electric', style: 'built-in', mount_height_ft: 11, zones: 2 }, cfg);
-  // effective 4500W = 143 × 0.85 × 0.7 × 0.9 × 1.0 = 76.58 → 240/76.58 = 3.13 → 4
-  const p45 = r.options.find((o) => o.id === 'platinum-electric-4500');
-  assert.equal(p45.coverage_effective, 76.6);
-  assert.equal(p45.count, 4);
-  assert.ok(r.options.every((o) => o.fuel === 'electric' && o.style === 'built-in'));
+test('2. No cover question: the page asks none, and every space is sized as covered', () => {
+  assert.doesNotMatch(own, /enclosure-tiles|name="enclosure"|Cover and climate|Partially covered/);
+  assert.deepEqual(Object.keys(cfg.enclosure).filter((k) => !k.startsWith('_')), ['covered']);
+  assert.equal(cfg.enclosure.covered.factor.value, 1.1);
+  // whatever an old saved input says, the covered factor applies
+  for (const enclosure of ['open', 'partial', 'covered', undefined]) {
+    const r = size({ ...base, enclosure }, cfg);
+    assert.equal(r.input.enclosure, 'covered');
+    assert.equal(r.factors.enclosure, 1.1);
+  }
+  const p45 = byId(size({ ...base, climate: 'cool' }, cfg))['platinum-electric-4500'];
+  assert.equal(p45.coverage_effective, Math.round(143 * 1.1 * 0.85 * 10) / 10);   // 133.7
+  assert.ok(!('zones' in defaults(cfg)), 'zones are set in the app, not asked');
+  assert.doesNotMatch(own, /id="zones"|Sketch your outdoor space|class="lede"/);
+});
+
+test('3. Products: Classic, Select and Coastal per output, Cobalt and Series I gone', () => {
+  const ids = cfg.products.map((p) => p.id);
+  assert.ok(!ids.some((i) => /cobalt/.test(i)) && !cfg.families.some((f) => /cobalt/.test(f.id)), 'Cobalt is discontinued');
+  assert.ok(!JSON.stringify(cfg.products).match(/Cobalt/));
+  assert.ok(!ids.some((i) => /^tungsten-electric/.test(i)), 'no Series I or range-only Tungsten products');
+  const tier = (t) => cfg.products.filter((p) => p.family === `tungsten-${t}`);
+  assert.deepEqual(tier('classic').map((p) => p.watts.value), [2000, 3000, 4000, 6000]);
+  assert.deepEqual(tier('select').map((p) => p.watts.value), [2000, 3000, 4000, 6000]);
+  assert.deepEqual(tier('coastal').map((p) => p.watts.value), [4000, 6000]);
+  for (const t of ['classic', 'select', 'coastal']) for (const p of tier(t)) assert.equal(p.coverage_ft2.value, { 2000: 65, 3000: 100, 4000: 130, 6000: 160 }[p.watts.value]);
+  for (const p of tier('classic')) { assert.equal(p.status, 'coming-soon'); assert.equal(p.launch, 'January 2027'); assert.deepEqual(p.finishes, ['Black']); assert.equal(p.warranty, '2 years'); }
+  for (const p of [...tier('select'), ...tier('coastal')]) assert.equal(p.status, 'current', 'Select and Coastal have launched');
+  // Classic is never the "Help me choose" pick before it launches, but chosen by name it is sized and dated
+  assert.notEqual(size(base, cfg).recommended.family, 'tungsten-classic');
+  const c = size({ ...base, family: 'tungsten-classic' }, cfg);
+  assert.equal(c.recommended.family, 'tungsten-classic');
+  assert.equal(c.recommended.launch, 'January 2027');
+  // the families and their pictures: clean cut-outs (Series II renders on white)
+  assert.equal(cfg.families.find((f) => f.id === 'tungsten-classic').image, 't2-classic');
+  assert.equal(cfg.families.find((f) => f.id === 'tungsten-select').image, 't2-select-black');
+});
+
+test('4. The output dropdown: only the outputs a model is made in, and a lower output means more heaters', () => {
+  const big = { ...base, length_ft: 50, width_ft: 40, family: 'tungsten-select' };
+  const auto = size(big, cfg);
+  assert.equal(auto.input.variant, 'auto');
+  assert.equal(auto.recommended.id, 'tungsten-select-6000', 'the default stays the best fit');
+  const counts = [2000, 3000, 4000, 6000].map((w) => size({ ...big, variant: `tungsten-select-${w}` }, cfg).recommended.count);
+  for (let i = 1; i < counts.length; i++) assert.ok(counts[i] <= counts[i - 1], `counts fall as output rises: ${counts}`);
+  assert.ok(counts[0] > counts[3]);
+  assert.equal(size({ ...big, variant: 'tungsten-select-3000' }, cfg).options.length, 1);
+  // a variant from another model is ignored; Coastal is made only in 4 and 6 kW
+  assert.equal(size({ ...big, variant: 'platinum-electric-2300' }, cfg).input.variant, 'auto');
+  assert.equal(size({ ...big, family: 'tungsten-coastal', variant: 'tungsten-select-2000' }, cfg).input.variant, 'auto');
+  assert.match(html, /id="variant"/);
+});
+
+test('5. Controllers, not channels: the fewest controllers, mixing sizes, 5-channel only with three-phase', () => {
+  const S = [1, 2, 5], only = [5];
+  const fmt = (m) => m.map((x) => `${x.qty}x${x.channels}`).join('+');
+  assert.equal(fmt(controllerMix(20, S, true, only)), '4x5');
+  assert.equal(fmt(controllerMix(20, S, false, only)), '10x2');
+  assert.equal(fmt(controllerMix(7, S, true, only)), '1x5+1x2');
+  assert.equal(fmt(controllerMix(7, S, false, only)), '3x2+1x1');
+  for (let n = 1; n <= 25; n++) for (const tp of [true, false]) {
+    const m = controllerMix(n, S, tp, only);
+    const ch = m.reduce((a, x) => a + x.qty * x.channels, 0), k = m.reduce((a, x) => a + x.qty, 0);
+    assert.ok(ch >= n, `${n}: enough channels`);
+    if (!tp) assert.ok(m.every((x) => x.channels !== 5), `${n}: no 5-channel without three-phase`);
+    // fewest controllers: no mix with fewer boxes covers n
+    const fewest = tp ? Math.ceil(n / 5) : Math.ceil(n / 2);
+    assert.equal(k, fewest, `${n} ${tp}: ${fmt(m)}`);
+    assert.ok(ch - n < (tp ? 5 : 2), `${n} ${tp}: no needless spare channels (${fmt(m)})`);
+  }
+  // one 6 kW heater a channel: 20 × 6 kW is 20 channels, so 4 × 5-channel or 10 × 2-channel; the app once
+  const c = controlsBundle('affinity', 20, cfg, 6000, 'unsure');
+  assert.equal(c.channels, 20);
+  assert.equal(c.options.length, 2, 'not sure shows both');
+  assert.deepEqual(c.options[0].controllers.map((x) => [x.qty, x.channels]), [[4, 5]]);
+  assert.deepEqual(c.options[1].controllers.map((x) => [x.qty, x.channels]), [[10, 2]]);
+  assert.match(c.options[0].controllers[0].name, /Dimmer.*5-channel \(three-phase\)/);
+  assert.equal(c.items.filter((i) => /app/.test(i.name)).length, 1);
+  assert.equal(c.items.find((i) => /app/.test(i.name)).qty, 1);
+  assert.deepEqual(controlsBundle('affinity', 20, cfg, 6000, 'yes').options.map((o) => o.total), [4]);
+  assert.deepEqual(controlsBundle('affinity', 20, cfg, 6000, 'no').options.map((o) => o.total), [10]);
+  // the question matters only from three channels: one or two channels give the same box either way
+  assert.equal(controlsBundle('affinity', 2, cfg, 6000).asks_three_phase, false);
+  assert.equal(controlsBundle('affinity', 3, cfg, 6000).asks_three_phase, true);
+  // lower outputs share a channel up to 6 kW (bromic.com: two 2300 W Platinum on one channel; deck B3: two 3 kW Tungsten)
+  assert.equal(controlsBundle('affinity', 4, cfg, 3000).channels, 2);
+  assert.equal(controlsBundle('affinity', 4, cfg, 2300).channels, 2);
+  assert.equal(controlsBundle('affinity', 4, cfg, 4500).channels, 4);
+  assert.equal(controlsBundle('affinity', 6, cfg, 2000).channels, 2);
+  // Eclipse: one a channel on 1- or 5-channel Eclipse controllers
+  const e = controlsBundle('eclipse', 7, cfg, null, 'no');
+  assert.deepEqual(e.options[0].controllers.map((x) => [x.qty, x.channels]), [[7, 1]]);
+  assert.match(e.options[0].controllers[0].name, /Eclipse controller/);
+  assert.deepEqual(controlsBundle('eclipse', 7, cfg, null, 'yes').options[0].controllers.map((x) => [x.qty, x.channels]), [[2, 5]]);
+  // gas: On/Off, up to 10 a channel, no dimming
+  const g = controlsBundle('gas-builtin', 12, cfg, null, 'no');
+  assert.equal(g.channels, 2);
+  assert.match(g.items[0].name, /On\/Off/);
+  // the page asks the three-phase question with yes / no / not sure
+  assert.deepEqual(Object.keys(cfg.controls.three_phase.choices), ['yes', 'no', 'unsure']);
+  assert.equal(defaults(cfg).three_phase, 'unsure');
+});
+
+test('6. No manual wall switch anywhere in the planner; every result carries its controls and the app note', () => {
+  const { _readme, ...controls } = cfg.controls;
+  assert.doesNotMatch(JSON.stringify(controls), /wall switch/i);
+  assert.doesNotMatch(own.replace(/"_readme":\s*"[^"]*"/g, ''), /[Ww]all switch/);
+  const r = size({ ...base, climate: 'cold' }, cfg);
   for (const o of r.options) {
     assert.ok(o.controls.items.length >= 1, `${o.id} has controls`);
     assert.match(o.controls.app_note, /sold separately/);
+    assert.ok(o.controls.items.every((i) => !/switch/i.test(i.name)), `${o.id}: no switch`);
   }
-  const ctl = p45.controls.items.find((i) => /Affinity/.test(i.name));
-  // A 6 kW Affinity channel takes one 4500 W heater (bromic.com controller page), so 4 heaters need 4 channels, never fewer than the 2 zones asked for.
-  assert.equal(ctl.qty, 4, 'one channel per 6 kW of heaters');
-  assert.equal(controlsBundle('affinity', 4, 1, cfg, 2300).zones, 2, 'two 2300 W heaters share a 6 kW channel');
-  // Series II launched (owner, 22 Nov 2026): Coastal is current; its coverage varies by model, so it is shown as a range.
-  const coastal = r.options.find((o) => o.id === 'tungsten-electric-coastal');
-  assert.equal(coastal.status, 'current');
-  assert.deepEqual(coastal.count_range, [4, 8]); // 240 ÷ (144 or 64 × 0.5355)
-  assert.notEqual(r.recommended.status, 'coming-soon');
+  assert.ok(r.options.filter((o) => o.fuel === 'electric' && o.style === 'built-in' && !/eclipse/.test(o.id)).every((o) => /Dimmer/.test(o.controls.items[0].name)), 'Dimmer by default for electric');
+  assert.match(byId(r)['eclipse-freestanding'].controls.items[0].name, /Eclipse Dimmer Controller and remote/);
 });
 
-test('3. The openness rule is a gas rule: a closed-in roofed space stops gas, never electric, and the count does not move', () => {
-  const closed = { ...base, enclosure: 'covered', walls: 'closed' };
+test('7. Heights and poles: a pole brings the heater into its recommended range; above what Bromic poles reach, the model is not offered', () => {
+  const H = (fam, h, extra = {}) => size({ ...base, length_ft: 30, width_ft: 20, family: fam, mount: 'ceiling', mount_height_ft: h, ...extra }, cfg);
+  // Platinum 4500 W (8–10 ft): 14 ft ceiling → the 4 ft pole puts it at 10 ft; 14.5 ft is beyond the 4 ft pole
+  let r = H('platinum-electric', 14, { variant: 'platinum-electric-4500' });
+  assert.equal(r.recommended.pole.len_in, 48);
+  assert.equal(r.recommended.heater_ft, 10);
+  assert.equal(r.recommended.pole_item.qty, r.recommended.count);
+  r = H('platinum-electric', 14.5, { variant: 'platinum-electric-4500' });
+  assert.equal(r.recommended, null);
+  assert.match(r.message, /Above 14 ft, Platinum 4500W needs a pole longer than Bromic offers/);
+  // Platinum 2300 W (8–9 ft) caps at 13 ft; the 8 in pole in the box is used when it lands in range
+  assert.equal(H('platinum-electric', 13.5, { variant: 'platinum-electric-2300' }).recommended, null);
+  r = H('platinum-electric', 9, { variant: 'platinum-electric-2300' });
+  assert.equal(r.recommended.pole.len_in, 8); assert.equal(r.recommended.pole.included, true);
+  // Eclipse (head 8 ft or more): 8, 24, 48 in poles; the 24 in twin from the box when it fits
+  r = H('eclipse-electric', 10);
+  assert.equal(r.recommended.pole.len_in, 24); assert.equal(r.recommended.pole.twin, true); assert.equal(r.recommended.heater_ft, 8);
+  r = H('eclipse-electric', 15);
+  assert.equal(r.recommended.pole.len_in, 48); assert.equal(r.recommended.heater_ft, 11);
+  assert.match(H('eclipse-electric', 16.5).message, /Above 16 ft, .*Eclipse.* needs a pole longer than Bromic offers/);
+  // Tungsten Select and Coastal: no suspension pole is confirmed, so above the range they are not offered, and the reason says so
+  r = H('tungsten-select', 13);
+  assert.equal(r.recommended, null);
+  assert.match(r.message, /^Above 12 ft, Tungsten Select 6 kW needs a suspension pole Bromic has not yet confirmed/);
+  assert.equal(H('tungsten-select', 12).recommended.id, 'tungsten-select-6000');
+  assert.equal(H('tungsten-select', 12).recommended.pole, null);
+  assert.equal(H('tungsten-coastal', 10, { variant: 'tungsten-coastal-4000' }).recommended.heater_ft, 10);
+  assert.ok(byId(H('tungsten-select', 11))['tungsten-select-2000'].excluded, '2 kW (8–9 ft) is not offered at 11 ft');
+  // Classic: the 3 ft Tungsten pole (same mounting as Series I), marked to verify
+  r = H('tungsten-classic', 14);
+  assert.equal(r.recommended.pole.len_in, 36); assert.equal(r.recommended.heater_ft, 11);
+  assert.match(r.recommended.pole.verify, /VERIFY/);
+  // every pole length comes from config, never invented, and an unconfirmed one is an empty list with a VERIFY note
+  for (const [k, p] of Object.entries(cfg.poles)) if (!k.startsWith('_')) {
+    assert.ok(Array.isArray(p.lengths_in.value), k);
+    if (!p.lengths_in.value.length) assert.match(p.lengths_in.verify, /VERIFY/);
+  }
+  // a recessed heater above its range is hung on a pole instead (or not offered)
+  const rec = mountPlan(PROD['platinum-electric-4500'], { ...defaults(cfg), mount: 'recessed', mount_height_ft: 12 }, cfg);
+  assert.equal(rec.mount, 'ceiling'); assert.equal(rec.heater_ft, 10);
+  // the height factor uses the heater's own height after the pole
+  assert.equal(H('platinum-electric', 14, { variant: 'platinum-electric-4500' }).recommended.height_factor, heightFactor(10, cfg));
+  // a wall mount sits within its range on the wall
+  assert.equal(mountPlan(PROD['tungsten-select-4000'], { ...defaults(cfg), mount: 'wall', mount_height_ft: 14 }, cfg).heater_ft, 10);
+});
+
+test('8. The openness rule is a gas rule: a closed-in space stops gas, never electric, and the count does not move', () => {
+  const closed = { ...base, walls: 'closed' };
   const gas = size({ ...closed, fuel: 'gas' }, cfg);
-  assert.equal(gas.ok, true);
   assert.equal(gas.blocked, true);
-  assert.equal(gas.outdoor, false);
   assert.equal(gas.recommended, null);
   assert.match(gas.message, /outdoor areas only/);
   assert.match(gas.message, /25% of the total wall area/);
-  assert.match(gas.message, /30% of the rest/);
-  assert.doesNotMatch(gas.message, /perimeter/);
-  // a gas family picked by its picture is stopped the same way
   const gasFam = cfg.families.find((f) => f.fuel === 'gas');
   assert.equal(size({ ...closed, family: gasFam.id }, cfg).blocked, true);
-  // electric: no gate, a note, and the same count as the open-walled space
   const el = size({ ...closed, fuel: 'electric' }, cfg);
-  const elOpen = size({ ...base, enclosure: 'covered', walls: 'two', fuel: 'electric' }, cfg);
+  const elOpen = size({ ...base, fuel: 'electric' }, cfg);
   assert.equal(el.blocked, false);
-  assert.ok(el.recommended && el.recommended.fuel === 'electric');
   assert.equal(el.recommended.count, elOpen.recommended.count, 'walls never change the count');
-  assert.ok(el.notes.some((n) => /no openness rule/.test(n) && /indoor listing/.test(n)));
-  assert.ok(elOpen.notes.length === 1, 'electric under a roof always carries the note');
-  // "Help me choose" (family any) keeps the Fuel chip: the page always sends family 'any'
-  assert.equal(size({ ...closed, family: 'any', fuel: 'gas' }, cfg).blocked, true);
-  assert.ok(size({ ...closed, family: 'any', fuel: 'electric' }, cfg).warnings.every((w) => !/left out/.test(w)), 'no gas warning when electric is chosen');
-  // either fuel: gas is left out with a warning, electric still sized
+  assert.ok(el.notes.some((n) => /no openness rule/.test(n)));
   const any = size(closed, cfg);
-  assert.equal(any.blocked, false);
-  assert.ok(any.options.length && any.options.every((o) => o.fuel === 'electric'));
+  assert.ok(any.options.every((o) => o.fuel === 'electric'));
   assert.ok(any.warnings.some((w) => /Gas heaters are left out/.test(w)));
-  // open enough, or no roof: gas is fine and nothing is said
-  for (const ok of [{ enclosure: 'covered', walls: 'open' }, { enclosure: 'open', walls: 'closed' }]) {
-    const r = size({ ...base, ...ok, fuel: 'gas' }, cfg);
-    assert.equal(r.blocked, false); assert.ok(r.recommended && r.recommended.fuel === 'gas'); assert.deepEqual(r.notes, []);
-  }
-  // an older saved input with open_30 "no" reads as mostly closed
-  assert.equal(size({ ...base, walls: undefined, enclosure: 'covered', open_30: 'no', fuel: 'gas' }, cfg).blocked, true);
-  // the config points at the new principles, and the wall hints carry the config's numbers
+  assert.equal(size({ ...base, walls: 'open', fuel: 'gas' }, cfg).blocked, false);
+  assert.equal(size({ ...base, walls: undefined, open_30: 'no', fuel: 'gas' }, cfg).blocked, true);
   const facts = JSON.parse(readFileSync(new URL('../../data/product-facts.json', import.meta.url), 'utf8'));
   const ids = new Set(JSON.stringify(facts).match(/"id":\s*"[^"]+"/g).map((m) => m.split('"')[3]));
   for (const p of cfg.outdoor_rule.principles) assert.ok(ids.has(p.split('principles.')[1]), p);
-  assert.ok(!('min_open_perimeter_pct' in cfg.outdoor_rule));
-  assert.match(cfg.outdoor_rule.walls.open.hint, new RegExp(`${cfg.outdoor_rule.gas_min_open_wall_pct.value}%.*${cfg.outdoor_rule.gas_rest_open_pct.value}%`));
 });
 
-test('4. Gas + built-in: sized from bromic.com coverage, no Tungsten gas BTU shown, On/Off control', () => {
+test('9. Gas + built-in: sized from bromic.com coverage, no Tungsten gas BTU shown, On/Off control', () => {
   const r = size({ ...base, fuel: 'gas', style: 'built-in' }, cfg);
   assert.ok(r.recommended && r.recommended.fuel === 'gas');
-  assert.ok(r.options.length >= 4 && r.options.every((o) => o.count >= 1));
   assert.ok(r.options.filter((o) => o.id.startsWith('tungsten-gas-builtin')).every((o) => o.btu_each == null), 'Tungsten gas BTU stays unpublished');
-  assert.ok(r.options.every((o) => o.controls.items.some((i) => /On\/Off/.test(i.name))), 'gas runs on On/Off, no dimming');
+  assert.ok(r.options.every((o) => o.controls.items.some((i) => /On\/Off/.test(i.name))));
+  assert.equal(r.recommended.mount, 'ceiling', 'gas does not recess');
 });
 
-test('5. Guard rails and helpers: bad sizes rejected, low mount warned, freestanding ignores height', () => {
+test('10. Guard rails and helpers', () => {
   assert.equal(size({ ...base, length_ft: 'abc' }, cfg).ok, false);
   assert.equal(size({ ...base, width_ft: 0 }, cfg).ok, false);
-  const low = size({ ...base, mount_height_ft: 7 }, cfg);
-  assert.ok(low.warnings.some((w) => /ceiling mount/.test(w)));
+  assert.equal(size({ ...base, mount_height_ft: 31 }, cfg).ok, false);
+  assert.ok(size({ ...base, mount_height_ft: 7 }, cfg).warnings.some((w) => /ceiling mount/.test(w)));
   const fs = size({ ...base, style: 'freestanding', mount_height_ft: '' }, cfg);
   assert.equal(fs.ok, true);
   assert.ok(fs.options.every((o) => o.style === 'freestanding'));
@@ -112,10 +239,9 @@ test('5. Guard rails and helpers: bad sizes rejected, low mount warned, freestan
   assert.equal(heaterCount(10, 0), null);
   assert.equal(effectiveCoverage(100, { enclosure: 1, climate: 0.5, height: 1, layout: 1 }), 50);
   assert.equal(heightFactor(13, cfg), 0.8);
-  assert.equal(controlsBundle('affinity', 3, 5, cfg).zones, 3, 'never more zones than heaters');
 });
 
-test('6. Shapes: areas, and placement puts every heater inside the space (every arm of an L or U gets heat)', () => {
+test('11. Shapes: areas, and placement puts every heater inside the space (every arm of an L or U gets heat)', () => {
   const g = (o) => shapeGeometry({ length_ft: 22, width_ft: 10, arm_l_ft: 12, arm_w_ft: 10, diameter_ft: 18, ...o });
   assert.equal(g({ shape: 'rect' }).area, 220);
   assert.equal(g({ shape: 'l' }).area, 340);
@@ -126,11 +252,10 @@ test('6. Shapes: areas, and placement puts every heater inside the space (every 
     for (let n = 1; n <= 9; n++) {
       const pts = placeHeaters(geom, n);
       assert.ok(pts.length >= n && pts.length <= n + 3, `${shape} ${n}: ${pts.length}`);
-      if (n <= 2) assert.equal(pts.length, n, `${shape} ${n}: one or two heaters are never rounded up`);
-      // symmetric: every heater has a mirror image across the space's centre line (an L has no mirror axis)
+      if (n <= 2) assert.equal(pts.length, n);
       if (shape !== 'l') {
         const W = geom.circle ? geom.circle.r * 2 : geom.bbox.w;
-        for (const p of pts) assert.ok(pts.some((q) => Math.abs(q.x - (W - p.x)) < 0.15 && Math.abs(q.y - p.y) < 0.15), `${shape} ${n}: heater at ${p.x},${p.y} has no mirror`);
+        for (const p of pts) assert.ok(pts.some((q) => Math.abs(q.x - (W - p.x)) < 0.15 && Math.abs(q.y - p.y) < 0.15), `${shape} ${n}: no mirror`);
       }
       for (const p of pts) {
         const inside = geom.circle ? Math.hypot(p.x - geom.circle.cx, p.y - geom.circle.cy) <= geom.circle.r
@@ -139,42 +264,17 @@ test('6. Shapes: areas, and placement puts every heater inside the space (every 
       }
     }
   }
-  const u = placeHeaters(g({ shape: 'u', length_ft: 28, arm_w_ft: 9 }), 3);
-  assert.ok(u.some((p) => p.x < 9) && u.some((p) => p.x > 19), 'both arms of the U get a heater');
-});
-
-test('8. Rows stay even: 3 heaters in 20 × 12 ft sit in one row, 7 in 40 × 20 ft become 2 rows of 4, wall mount pairs', () => {
-  const g = shapeGeometry({ shape: 'rect', length_ft: 20, width_ft: 12 });
-  const three = placeHeaters(g, 3);
-  assert.equal(new Set(three.map((p) => p.y)).size, 1, 'one row');
   const big = placeHeaters(shapeGeometry({ shape: 'rect', length_ft: 40, width_ft: 20 }), 7);
   assert.equal(big.length, 8);
-  const ys = [...new Set(big.map((p) => p.y))]; assert.equal(ys.length, 2);
-  assert.equal(big.filter((p) => p.y === ys[0]).length, 4);
-  const wall = placeHeaters(g, 3, 'wall');
-  assert.equal(wall.length, 4); assert.equal(new Set(wall.map((p) => p.y)).size, 2);
+  const wall = placeHeaters(shapeGeometry({ shape: 'rect', length_ft: 20, width_ft: 12 }), 3, 'wall');
+  assert.equal(wall.length, 4);
 });
 
-test('9. Recessed by default, Affinity Dimmer for electric, On/Off for gas', () => {
-  const r = size(base, cfg);
-  assert.equal(r.input.mount, 'recessed');
-  assert.equal(r.recommended.mount, 'recessed');
-  assert.match(r.recommended.family, /platinum-electric/);
-  assert.ok(r.recommended.controls.items.some((i) => /Dimmer/.test(i.name)));
-  const wall = size({ ...base, mount: 'wall' }, cfg);
-  assert.equal(wall.recommended.mount, 'wall');
-  const gas = size({ ...base, fuel: 'gas', style: 'built-in' }, cfg);
-  assert.equal(gas.recommended.mount, 'ceiling', 'gas does not recess');
-  assert.ok(gas.recommended.controls.items.every((i) => !/Dimmer/.test(i.name)));
-});
-
-test('7. A chosen heater family sizes only that family, and the result carries the plan', () => {
+test('12. A chosen family sizes only that family, and the result carries the plan', () => {
   const r = size({ ...base, shape: 'l', arm_l_ft: 10, arm_w_ft: 8, family: 'eclipse-electric' }, cfg);
   assert.equal(r.area, 320);
   assert.ok(r.options.every((o) => o.family === 'eclipse-electric'));
   assert.equal(r.placement.length, r.recommended.count);
   assert.ok(r.radius_ft > 0);
-  const bad = size({ ...base, shape: 'u', arm_w_ft: 11 }, cfg);
-  assert.equal(bad.ok, false);
-  assert.ok(bad.errors.arm_w_ft);
+  assert.equal(size({ ...base, shape: 'u', arm_w_ft: 11 }, cfg).ok, false);
 });

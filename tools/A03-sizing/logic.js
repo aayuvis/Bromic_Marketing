@@ -203,7 +203,7 @@ export function heatersPerChannel(spec, watts) {
 }
 
 // Controls for `count` heaters of one family: controllers counted (not channels), and the app. Controls are always part of the
-// recommendation. No manual wall switch (owner, 29 Nov 2026).
+// recommendation. No manual switches are recommended (owner, 29 Nov 2026).
 export function controlsBundle(controlsKey, count, cfg, watts = null, threePhase = 'unsure') {
   const spec = cfg.controls[controlsKey];
   const base = { app_note: cfg.controls.app_note, integration_note: cfg.controls.integration_note };
