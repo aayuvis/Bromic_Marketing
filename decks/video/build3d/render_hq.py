@@ -128,7 +128,7 @@ def setup_frame(b, e=0.0, spin=None, on=True, ycut=None, camb=None, blur=False):
     elif studio2: bg.inputs[0].default_value = (1.0, 1.0, 1.0, 1); bg.inputs[1].default_value = 0.35
     else: scene.set_world(False)
     SECT = b in (shots.CEIL, shots.NOKIT, shots.KIT, shots.PROT)
-    if LOOK5: look5.sky('day' if b == shots.OPEN else ('dusk' if b == shots.END else ('evening' if SECT else 'none')), 0.9 if SECT else None)
+    if LOOK5: look5.sky('day' if b == shots.OPEN else ('dusk' if b == shots.END else 'none'))   # technical beats: v1's bright neutral studio
     sc.render.film_transparent = studio2; sc.render.image_settings.color_mode = 'RGBA' if studio2 else 'RGB'                # studio white is laid in 2D behind the parts (clean #FFF, no grey cast)
     for l in studio: l.hide_render = bright; l.data.energy = l.data['e0'] * (0.8 if studio2 else 1.0)
     under.energy = (float(os.environ.get('U0', '160')) if b == shots.OPEN else float(os.environ.get('U7', '90'))) if bright else 0
@@ -174,8 +174,8 @@ def setup_frame(b, e=0.0, spin=None, on=True, ycut=None, camb=None, blur=False):
         look5.section(sc, clip.default_value, SECT)
         for n in look5.ROOM: sc.objects[n].hide_render = studio2 or bool(sc.objects[n].get('cut', 0))
         sc.objects['backwall'].hide_render = studio2 or SECT
-        k_ = sc.objects['key'].data; k_.color = (1.0, 0.86, 0.72) if SECT else (1, 1, 1); k_.size = 3.2 if SECT else 2.0; k_.energy = k_['e0'] * (0.55 if SECT else 1.0)
-        co.data.dof.aperture_fstop = 4.0 if SECT else (6.0 if studio2 else co.data.dof.aperture_fstop)
+        k_ = sc.objects['key'].data; k_.color = (1, 1, 1); k_.size = 2.0
+        co.data.dof.aperture_fstop = 5.6 if SECT else (8.0 if studio2 else co.data.dof.aperture_fstop)
     for o in sc.objects:
         if o.name.startswith('leg'): o.hide_render = studio2
     sc.render.use_motion_blur = blur
