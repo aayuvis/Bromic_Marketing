@@ -81,14 +81,16 @@ export async function mount(el, data, opts = {}) {
   const ghostMat = new THREE.MeshStandardMaterial({ color: '#FFFFFF', transparent: true, opacity: 0.12, depthWrite: false, roughness: 0.2 });
   // Seen from above, the roof turns to a light veil so the heaters and their warmth stay in view; from below it is solid.
   function xray() {
-    const above = camera.position.y > roofY + 0.6;
-    for (const m of roofMats) { const o = above ? m.userData.veil : 1; if (m.opacity !== o) { m.opacity = o; m.transparent = o < 1; m.depthWrite = o >= 1; m.needsUpdate = true; } }
+    const above = roofY > 0 && camera.position.y > roofY + 0.6;
+    for (const h of fx.halos) h.visible = evening && !above;
+    for (const m of roofMats) { const o = above ? m.userData.veil * (evening ? 0.6 : 1) : 1; if (m.opacity !== o) { m.opacity = o; m.transparent = o < 1; m.depthWrite = o >= 1; m.needsUpdate = true; } }
   }
   function ghostWalls() {
     if (!walls.length) return;
     const dir = new THREE.Vector3().subVectors(camera.position, controls.target); dir.y = 0; dir.normalize();
     for (const w of walls) {
       const facing = w.n.x * dir.x + w.n.z * dir.z > 0.2;
+      ghostMat.opacity = evening ? 0.05 : 0.1;
       for (const m of w.meshes) { m.material = facing ? ghostMat : m.userData.solid; m.castShadow = !facing; }
       if (w.edges) w.edges.visible = facing;
     }
@@ -105,9 +107,9 @@ export async function mount(el, data, opts = {}) {
 
   function frame(f) {
     const vfov = camera.fov * DEG, hfov = 2 * Math.atan(Math.tan(vfov / 2) * camera.aspect);
-    const dist = (f.r / Math.sin(Math.min(vfov, hfov) / 2)) * 0.86;
+    const dist = (f.r / Math.sin(Math.min(vfov, hfov) / 2)) * (camera.aspect < 1 ? 1.0 : 0.8);
     // day: a calm three-quarter view from above; evening: closer to eye level, under the roof, where the warmth is
-    const az = -32 * DEG, el2 = (evening ? 11 : 26) * DEG, ty = evening ? Math.min(4.5, f.ty + 1.5) : f.ty;
+    const az = -32 * DEG, el2 = (evening ? 19 : 26) * DEG, ty = f.ty;
     controls.target.set(0, ty, f.tz);
     camera.position.set(Math.sin(az) * Math.cos(el2) * dist * -1, Math.sin(el2) * dist + ty, Math.cos(az) * Math.cos(el2) * dist + f.tz);
     camera.near = Math.max(0.3, dist / 200); camera.far = dist * 12; camera.updateProjectionMatrix();
@@ -118,7 +120,7 @@ export async function mount(el, data, opts = {}) {
   function applyLook() {
     const L = evening ? LOOK.evening : LOOK.day;
     scene.background = skyTexture(L.sky);
-    scene.fog = new THREE.Fog(L.sky[1], fit ? fit.r * 3 : 80, fit ? fit.r * 9 : 300);
+    scene.fog = new THREE.Fog(L.sky[1], fit ? fit.r * 2.6 : 60, fit ? fit.r * 7 : 200);
     renderer.toneMappingExposure = L.exposure;
     hemi.color.set(L.hemi[0]); hemi.groundColor.set(L.hemi[1]); hemi.intensity = L.hemi[2];
     sun.color.set(L.sun[0]); sun.intensity = L.sun[1];
@@ -204,7 +206,7 @@ export async function mount(el, data, opts = {}) {
       const along = alongX(d, p);
       if (d.style === 'freestanding' || form.kind === 'post' || form.kind === 'arch') {
         g.position.set(x, slab, z);
-        if (form.kind === 'arch') g.rotation.y = Math.atan2(-x, -z) - Math.PI / 2;   // the arch leans over the seating
+        if (form.kind === 'arch') g.rotation.y = Math.atan2(z, -x);   // the arch leans in, over the seating
       } else if (p.wall) {
         const back = p.y < Hh / 2;
         g.position.set(x, slab + h, z + (back ? -1 : 1) * 0.55);
@@ -254,7 +256,7 @@ export async function mount(el, data, opts = {}) {
     // frame: fit the camera to the space and the roof
     const r = Math.hypot(W, Hh) / 2 + 2.5;
     const nf = { r: Math.max(r, (roofed ? ceil : h) * 0.9), ty: Math.min(3, (roofed ? ceil : h) * 0.3), tz: 0 };
-    ground.scale.setScalar(Math.max(60, r * 6));
+    ground.scale.setScalar(Math.max(200, r * 20));
     const sh = sun.shadow.camera, b = r + 4;
     sh.left = -b; sh.right = b; sh.top = b; sh.bottom = -b; sh.near = 1; sh.far = b * 6; sh.updateProjectionMatrix();
     sun.position.set(-0.55, 1, 0.35).normalize().multiplyScalar(b * 2.5); sun.target.position.set(0, 0, 0);
@@ -312,7 +314,7 @@ export async function mount(el, data, opts = {}) {
     applyLook();
     if (fade < 1) {
       const t0 = performance.now();
-      const step = (t) => { fade = Math.min(1, (t - t0) / 650); fade = 1 - Math.pow(1 - fade, 3); applyLook(); renderer.render(scene, camera); if (fade < 1) requestAnimationFrame(step); };
+      const step = (t) => { fade = Math.min(1, (t - t0) / 650); fade = 1 - Math.pow(1 - fade, 3); applyLook(); xray(); renderer.render(scene, camera); if (fade < 1) requestAnimationFrame(step); };
       requestAnimationFrame(step);
     }
     render();

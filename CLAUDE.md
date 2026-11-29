@@ -117,6 +117,23 @@ issues). For every rejection or comment not yet learned, add one concrete, testa
 requirements doc and the matching check to the QC agent, then set `learned: true` on that item and commit. Approved images
 show what good looks like: note the pattern. Never regenerate a rejected scene the same way.
 
+## Reviewed vs not reviewed (owner, 29 Nov 2026)
+
+"Any existing piece of content must be marked reviewed, whereas any new AI-generated content must be marked as not reviewed."
+`app/scripts/build.mjs` (one block, `flag()`) gives every record the Hub renders `reviewed` (true/false) and `review_basis`.
+**Reviewed:** Bromic's own published material only: bromic.com pages and blog posts (`site`), Bromic case-study pages and gallery
+projects (`data/case-studies.json` kinds `case-study`, `project`), and library images whose source is Bromic (bromic.com, the Lookbook,
+Trends 2026, the Planning Guide, the marine presentation, the Series II launch deck, owner-supplied Bromic photography).
+**Not reviewed:** everything made here with AI: every `content/**` item and translation, white papers, trend reports, planning guides,
+designed editions, the retail one-pagers and kit, training decks, product marketing frameworks and playbooks, campaigns, tools, the
+recess-kit films and Reels, the icon set, generated (`g-`) and third-party web-find (`v-`) images, every Image Approvals image (owner
+approval of an image is separate and still shown) and web-find case studies. Unclear defaults to not reviewed. The Hub shows one badge
+(`rvBadge()`, `.rvb`: "Not Reviewed" in flame outline, "Reviewed" in steel with a check line) on every card and detail page, a
+"Review" filter where a page has filters, and "N pieces not yet reviewed" on Home. It sits beside the workflow statuses (draft,
+approved, 454 Creative, live), never instead of them. **Override:** `reviewed: true` (and optional `review_basis`) in an item's front
+matter or on a data record, or a key in `data/review-overrides.json` (`item:<id>`, `image:<id>`, `case:<id>`, `tool:<dir>`, …).
+Flip only what has passed the owner's review process (to be defined).
+
 ## Calculations: one simple model
 
 Every tool and every article that does arithmetic follows [templates/calculation-model.md](templates/calculation-model.md) (owner,
