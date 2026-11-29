@@ -99,7 +99,7 @@ def heater_on(t):
     """0 -> 1: the heater switches on as the first line lands (OPEN); always on elsewhere."""
     b, u = shots.beat_at(T, t); bt = t - T['start'][b]
     if b != OPEN: return 1.0
-    if os.environ.get('LOOK', '5') == '5': return clamp((bt - 2.4) / 1.5)
+    if os.environ.get('LOOK', '5') == '5': return clamp((bt - (shots.LEAD[OPEN] + 0.25)) / 1.5)   # on the approved mix's switch click
     return E(clamp((bt - (shots.LEAD[OPEN] + 0.25)) / 1.6))
 
 def lin(a): return (a / 255.0) ** 2.2
@@ -441,7 +441,7 @@ def end_card(L, d, bt, x=110, y=110, size=60, vertical=False, col=INK):
 # ================================================================== v5 look (owner, 29 Nov 2026: "more realistic")
 LOOK5 = os.environ.get('LOOK', '5') == '5'
 PHOTO_ID = 'pr-c-black-recessed-pair-spotted-gum-dining-afternoon-system'   # owner-approved: two black Series II, recess kit, timber boards
-PH_END, PH_XF0, SWITCH, RAMP = 2.1, 1.3, 2.4, 1.5   # the photo holds to PH_END, dissolving from PH_XF0; the heater comes on at SWITCH over RAMP s
+PH_END, PH_XF0, SWITCH, RAMP = 2.1, 1.3, 1.45, 1.5   # the photo holds to PH_END, dissolving from PH_XF0; the heater comes on at SWITCH over RAMP s
 _photo = []
 def photo_frame(bt):
     """The real installation: the approved photo's scene (its system banner is not used), a slow push-in toward the left heater."""
@@ -788,7 +788,7 @@ def frame_v(f):
     if b != END or bt < vo_t(END, 0.8):
         logo_bug(L, clamp(t / 0.8) * (clamp((vo_t(END, 0.8) + 0.6 - bt) / 0.6) if b == END else 1.0), 870, 40, 160, dark=True)
     canvas = over(canvas, reduce(L, (1080, 1920)))
-    if LOOK5: return filmic(bloom(canvas, 0.18), 0.06, 0.0034)
+    if LOOK5: return filmic(bloom(canvas, 0.18), 0.06, 0.0034) if b == END else filmic(canvas, 0.0, 0.0025, white_clean=True, warm=False)
     return grade(canvas, False)
 
 # ------------------------------------------------------------------ 6 s seamless loop: steady KIT frames, particles and fans cycling
