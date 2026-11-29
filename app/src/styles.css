@@ -1467,3 +1467,11 @@ main:has(.home-glow) { position: relative; isolation: isolate; }
 @media (max-width: 640px) { .img-f label { flex: 1 1 100%; } .img-f select { width: 100%; } }
 .cs-tile-b:has(.rvb) { height: 106px; } .cs-tile-b .rvb { margin-top: auto; }
 @media (max-width: 900px) { .cs-tile-b:has(.rvb) { height: 98px; } }
+
+/* compact tool page bar (owner, 29 Nov 2026: keep the tool above the fold) */
+.tool-bar{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px;margin:6px 0 10px}
+.tool-bar .crumbs{margin:0}
+.tool-bar-r{margin-left:auto;display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.tool-bar-r .ed-start,.tool-bar-r > div{margin:0}
+.btn.sm{padding:6px 12px;font-size:13px}
+@media (max-width:640px){.tool-bar-r{margin-left:0;width:100%}}

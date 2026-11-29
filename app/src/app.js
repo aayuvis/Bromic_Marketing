@@ -787,10 +787,9 @@
   }
   function tool(t) {
     const c = H.items.find((i) => i.type === 'tool' && t.startsWith(i.asset || '#'));
-    return `<nav class="crumbs"><a href="#/tools">Tools</a><span>/</span><span>${esc(t)}</span></nav>
-      <div class="ph"><div>${rvBadge(rvOf('tool', t), 'rvb-head')}<h1>${esc(c?.title || t)}</h1>${c?.summary ? `<p>${esc(c.summary)}</p>` : ''}</div>
-      <div class="btns"><a class="btn" href="tools/${esc(t)}/index.html?region=us&lang=en${cMetric ? '&units=metric' : ''}${FRAMED ? '&framed=1' : ''}" target="_blank" rel="noopener">${ic.ext}Open full page</a>${c ? `<a class="btn" href="#/item/${esc(c.id)}">About this tool</a>` : ''}</div></div>
-      <div class="ed-start">${contentBar('#/tool/' + encodeURIComponent(t), ['en'], true)}</div>
+    // Compact bar (owner, 29 Nov 2026): the tool carries its own title, so nothing here pushes it below the fold.
+    return `<div class="tool-bar"><nav class="crumbs"><a href="#/tools">Tools</a><span>/</span><span>${esc(c?.title || t)}</span></nav>${rvBadge(rvOf('tool', t), 'rvb-head')}
+      <div class="tool-bar-r">${contentBar('#/tool/' + encodeURIComponent(t), ['en'], true)}<a class="btn sm" href="tools/${esc(t)}/index.html?region=us&lang=en${cMetric ? '&units=metric' : ''}${FRAMED ? '&framed=1' : ''}" target="_blank" rel="noopener">${ic.ext}Full page</a>${c ? `<a class="btn sm" href="#/item/${esc(c.id)}">About</a>` : ''}</div></div>
       <iframe class="tool-frame" src="tools/${esc(t)}/index.html?embed=1&region=us&lang=en${cMetric ? '&units=metric' : ''}${FRAMED ? '&framed=1' : ''}" title="${esc(c?.title || t)}"></iframe>`;
   }
 
