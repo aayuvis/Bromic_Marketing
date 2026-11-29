@@ -77,18 +77,18 @@ def timber(name, dark, light, board=0.0889, groove=0.0035, rough=0.55, coat=0.12
     tone = wn.outputs['Value']
     # grain: noise stretched along x, offset per board so neighbouring boards never line up
     off = _math(nt, 'MULTIPLY', tone, 37.0)
-    v = _combine(nt, _math(nt, 'MULTIPLY', X, 1.5), _math(nt, 'ADD', _math(nt, 'MULTIPLY', A, 140.0), off), _math(nt, 'MULTIPLY', off, 0.5))
+    v = _combine(nt, _math(nt, 'MULTIPLY', X, 0.7), _math(nt, 'ADD', _math(nt, 'MULTIPLY', A, 260.0), off), _math(nt, 'MULTIPLY', off, 0.5))
     g1 = nt.nodes.new('ShaderNodeTexNoise'); g1.inputs['Scale'].default_value = 1.0; g1.inputs['Detail'].default_value = 8.0; g1.inputs['Roughness'].default_value = 0.6
     nt.links.new(v, g1.inputs['Vector'])
     wv = nt.nodes.new('ShaderNodeTexWave'); wv.wave_type = 'BANDS'; wv.bands_direction = 'Y'; wv.inputs['Scale'].default_value = 3.0
     wv.inputs['Distortion'].default_value = 6.0 * figure; wv.inputs['Detail'].default_value = 3.0
     nt.links.new(_combine(nt, _math(nt, 'MULTIPLY', X, 0.9), _math(nt, 'ADD', _math(nt, 'MULTIPLY', A, 9.0), off), 0.0), wv.inputs['Vector'])
-    grain = _math(nt, 'ADD', _math(nt, 'MULTIPLY', g1.outputs['Fac'], 0.65), _math(nt, 'MULTIPLY', wv.outputs['Fac'], 0.35 * figure))
-    gcol = _ramp(nt, grain, [(0.30, dark), (0.72, light)])
+    grain = _math(nt, 'ADD', _math(nt, 'MULTIPLY', g1.outputs['Fac'], 0.55), _math(nt, 'MULTIPLY', wv.outputs['Fac'], 0.45 * figure))
+    gcol = _ramp(nt, grain, [(0.18, dark), (0.88, light)])
     # board tone: lighten/darken whole boards a little
     hsv = nt.nodes.new('ShaderNodeHueSaturation'); nt.links.new(gcol, hsv.inputs['Color'])
-    nt.links.new(_math(nt, 'ADD', 0.86, _math(nt, 'MULTIPLY', tone, 0.28)), hsv.inputs['Value'])
-    nt.links.new(_math(nt, 'ADD', 0.97, _math(nt, 'MULTIPLY', tone, 0.08)), hsv.inputs['Hue'])
+    nt.links.new(_math(nt, 'ADD', 0.84, _math(nt, 'MULTIPLY', tone, 0.32)), hsv.inputs['Value'])
+    nt.links.new(_math(nt, 'ADD', 0.485, _math(nt, 'MULTIPLY', tone, 0.03)), hsv.inputs['Hue'])
     col = hsv.outputs[0]
     if not plain:                                     # V-groove: dark and recessed within `groove` of a board edge
         fr = _math(nt, 'FRACT', _math(nt, 'DIVIDE', A, board))
