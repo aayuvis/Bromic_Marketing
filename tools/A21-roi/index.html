@@ -191,6 +191,39 @@ details.adjust[open] > summary::after { content: '−'; }
 .to-report { margin-top: auto; color: var(--white); font: 600 .74rem/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; text-decoration-color: var(--flame); }
 .empty { color: var(--dkt2); }
 
+/* where is the patio: the weather chart */
+.place select { flex: 1; min-width: 0; min-height: 44px; }
+.place select:disabled { display: none; }
+.nights { justify-content: space-between; }
+.nights .hint { flex: 1; }
+.wx { display: grid; gap: 8px; }
+.wx:empty { display: none; }
+.strip { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 3px; }
+.mo { display: grid; gap: 4px; justify-items: center; cursor: default; outline: none; background: none; border: 0; padding: 0; font: inherit; color: inherit; }
+.mo i { display: block; width: 100%; height: 26px; border: 1px solid transparent; }
+.mo b { font: 600 .62rem/1 var(--sans); letter-spacing: .06em; color: var(--steel-ink); }
+.mo:focus-visible i, .mo:hover i, .mo.on i { outline: 2px solid var(--ink); outline-offset: 1px; }
+.c-comfortable i { background: var(--white); border-color: var(--mist); }
+.c-heat i { background: var(--flame); }
+.c-partial i { background: #F8B4A6; }
+.c-cold i { background: #A9AEB3; }
+.wx-tip { font-size: .76rem; color: var(--ink); min-height: 1.2em; }
+.wx-line { font-size: .8rem; color: var(--steel-ink); line-height: 1.45; margin: 0; }
+.wx-line b { color: var(--ink); font-weight: 600; }
+.wx-key { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: .7rem; color: var(--steel-ink); }
+.wx-key span { display: inline-flex; align-items: center; gap: 5px; }
+.wx-key i { width: 10px; height: 10px; display: inline-block; border: 1px solid transparent; }
+.wx-key .c-comfortable { background: var(--white); border-color: var(--mist); } .wx-key .c-heat { background: var(--flame); }
+.wx-key .c-partial { background: #F8B4A6; } .wx-key .c-cold { background: #A9AEB3; }
+.wx a, .wx button.linkish { font-size: .76rem; color: var(--ink); text-decoration-color: var(--flame); }
+button.linkish { background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; font: inherit; }
+.wx-table { display: none; }
+.wx-table.open { display: block; }
+.wx-table table { font-size: .74rem; }
+.wx-table td, .wx-table th { padding: 4px 6px; }
+td.cls { white-space: nowrap; }
+td.cls i { display: inline-block; width: 9px; height: 9px; margin-right: 5px; vertical-align: -1px; border: 1px solid transparent; }
+
 .below { margin-top: 28px; }
 .report-chart { background: var(--ink); padding: 16px; margin: 0 0 16px; }
 .report-chart svg { display: block; width: 100%; height: auto; }
@@ -251,12 +284,14 @@ td.total { font-weight: 600; }
       </div>
 
       <div class="q" data-field="extra_nights">
-        <label class="k" for="extra_nights">Extra nights a year with heat</label>
-        <div class="row wrap">
-          <div class="chips" role="radiogroup" aria-label="Season heat adds" id="season"></div>
-          <span class="num" data-u="nights"><input id="extra_nights" name="extra_nights" type="number" inputmode="numeric" min="1" max="366" step="1"></span>
+        <label class="k" for="country">Where is the patio?</label>
+        <div class="row place">
+          <select id="country" aria-label="Country"></select>
+          <select id="city" aria-label="City"></select>
         </div>
-        <span class="hint">Nights you would close the patio without heat. A month is about 30 nights.</span>
+        <div class="wx" id="wx" data-noloc></div>
+        <div class="row nights"><label class="hint" for="extra_nights">Or enter the extra nights a year with heat</label>
+          <span class="num" data-u="nights"><input id="extra_nights" name="extra_nights" type="number" inputmode="numeric" min="1" max="366" step="1"></span></div>
         <span class="err" data-err="extra_nights"></span>
       </div>
 
@@ -489,6 +524,81 @@ const CONFIG = {
       "verify": "[[VERIFY: A03 cover and climate factors — Product team]]",
       "owner": "Product team"
     }
+  },
+  "climate": {
+    "_note": "Self-estimate of extra nights with heat from a city's monthly climate normals (climate.json). Evening ≈ low + evening_weight × (high − low). Each month is classed by that evening and counts a share of its nights; the sum is rounded to round_to. Thresholds and shares are Bromic working assumptions, not research findings.",
+    "evening_weight": {
+      "value": 0.35,
+      "unit": "× (high − low), added to the monthly low",
+      "source": "Bromic working assumption: dinner hours (about 7–10 pm) fall between the afternoon high and the overnight low, nearer the low. A straight line from the monthly normals; no hourly data is used",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "comfortable_f": {
+      "value": 65,
+      "unit": "°F evening: at or above, comfortable without heat (18 °C)",
+      "source": "Bromic working assumption, informed by the National Restaurant Association 2021 State of the Restaurant Industry report: unheated, diners said on average the lowest temperature they will tolerate to eat outside is 60.5 °F (as reported by Restaurant Dive, 2 Feb 2021, https://www.restaurantdive.com/news/nearly-60-of-casual-operators-have-added-outdoor-dining-since-march-repor/594325). An evening at 65 °F (18 °C) or warmer is taken as comfortable without heat",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Hospitality sales"
+    },
+    "hot_f": {
+      "value": 75,
+      "unit": "°F evening: at or above, warm enough that heat adds no nights (24 °C)",
+      "source": "Bromic working assumption: added (29 Nov 2026) so a hot month (Miami or Dubai in summer) counts no heated nights, while a merely comfortable month keeps a small share",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "heat_f": {
+      "value": 45,
+      "unit": "°F evening: from here up to comfortable, heat extends the season (7 °C)",
+      "source": "Bromic working assumption, in line with the sizing model's climate bands (templates/calculation-model.md: cool evenings about 40–50 °F are heated at full count, with a 0.85 coverage factor)",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "cold_f": {
+      "value": 35,
+      "unit": "°F evening: from here up to 45 °F, heat helps on milder nights only (2 °C); below, too cold for outdoor dining",
+      "source": "Bromic working assumption, in line with the sizing model's cold band (often below about 40 °F, 0.7 coverage factor)",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "share_comfortable_pct": {
+      "value": 15,
+      "unit": "% of nights counted in a comfortable month (65–75 °F)",
+      "source": "Bromic working assumption: a comfortable month still has cooler nights and late hours when heat keeps guests seated",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "share_heat_pct": {
+      "value": 100,
+      "unit": "% of nights counted in a month where heat extends the season (45–65 °F)",
+      "source": "Bromic working assumption: these are the nights a patio closes unheated and fills heated",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "share_cold_pct": {
+      "value": 40,
+      "unit": "% of nights counted in a cold month (35–45 °F)",
+      "source": "Bromic working assumption: on the milder of these nights heat makes the patio usable; on the coldest it does not",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "round_to": {
+      "value": 5,
+      "unit": "nights",
+      "source": "Bromic working assumption: an estimate, rounded so it does not read as precise",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    }
   }
 };
 /* @inline:end config.json */
@@ -615,6 +725,9 @@ function roi(rawInput, cfg) {
 return { FIELDS, MONTH_DAYS, seasonNights, autoHeaters, defaults, normalise, addedRevenue, runningCost, kwhPerYear, paybackMonths, evaluate, roi };
 })();
 /* @inline:end logic.js */
+
+/* @inline:begin climate.json */
+/* @inline:end climate.json */
 
 /* @inline:begin ../../data/regions.json */
 const REGIONS = {"_readme":"The Hub's regions and languages (templates/regionalisation.md). A region sets units, currency, mains voltage, the codes an installer works to and the local Bromic site. Code names are the standard titles; every installation still goes to the local authority and a licensed installer, and the [[VERIFY]] notes ask a regional reviewer to confirm the current edition.","default":"us","regions":[{"id":"us","label":"US","name":"United States","langs":["en"],"units":"imperial","temp":"F","currency":"USD","symbol":"$","voltage":"120/240 V, 60 Hz","site":"https://www.bromic.com/","electrical_code":"NEC (NFPA 70)","gas_code":"NFPA 54 (natural gas) and NFPA 58 (propane)","installer":"a licensed electrician or gas fitter","authority":"your local building authority","propane":"20 lb exchange cylinders or a bulk tank","verify":null,"cylinder_kg":9.07},{"id":"ca","label":"Canada","name":"Canada","langs":["en"],"units":"metric","dual":true,"temp":"C","currency":"CAD","symbol":"C$","voltage":"120/240 V, 60 Hz","site":"https://www.bromic.ca/","electrical_code":"Canadian Electrical Code (CSA C22.1)","gas_code":"CSA B149.1 (natural gas and propane installation code)","installer":"a licensed electrician or a licensed gas technician","authority":"your provincial or municipal authority","propane":"20 lb cylinders or a bulk tank","verify":"[[VERIFY: current CEC and B149.1 editions and provincial amendments — Canada sales]]","cylinder_kg":9.07},{"id":"au","label":"AUS","name":"Australia","langs":["en"],"units":"metric","temp":"C","currency":"AUD","symbol":"A$","voltage":"230 V, 50 Hz","site":"https://www.bromic.com.au/","electrical_code":"AS/NZS 3000 (Wiring Rules)","gas_code":"AS/NZS 5601.1 (gas installations)","installer":"a licensed electrician or licensed gasfitter","authority":"your state or territory regulator and local council","propane":"LPG in 9 kg cylinders or larger bottles","verify":"[[VERIFY: current AS/NZS 3000 and 5601.1 editions — Bromic AU technical team]]","cylinder_kg":9},{"id":"nz","label":"NZ","name":"New Zealand","langs":["en"],"units":"metric","temp":"C","currency":"NZD","symbol":"NZ$","voltage":"230 V, 50 Hz","site":"https://www.bromic.com.au/","electrical_code":"AS/NZS 3000 (Wiring Rules), under the Electricity (Safety) Regulations 2010","gas_code":"AS/NZS 5601.1, under the Gas (Safety and Measurement) Regulations 2010","installer":"a registered electrician or registered gasfitter","authority":"your local council","propane":"LPG in 9 kg cylinders or larger bottles","verify":"[[VERIFY: New Zealand regulations, and whether NZ customers go to bromic.com.au or a NZ distributor — Bromic AU/NZ team]]","cylinder_kg":9},{"id":"uk","label":"UK","name":"United Kingdom","langs":["en"],"units":"metric","temp":"C","currency":"GBP","symbol":"£","voltage":"230 V, 50 Hz","site":"https://www.bromic.co.uk/","electrical_code":"BS 7671 (IET Wiring Regulations)","gas_code":"the Gas Safety (Installation and Use) Regulations 1998","installer":"a registered electrician or a Gas Safe registered engineer","authority":"your local authority building control","propane":"LPG (propane) in 13 kg or 19 kg cylinders","verify":"[[VERIFY: current BS 7671 amendment and Part P notification for outdoor circuits — Bromic UK]]","cylinder_kg":13},{"id":"benelux","label":"Benelux","name":"Belgium, Netherlands, Luxembourg","langs":["nl","en"],"units":"metric","temp":"C","currency":"EUR","symbol":"€","voltage":"230 V, 50 Hz","site":"https://www.bromic.nl/","sites":{"nl":"https://www.bromic.nl/","en":"https://www.bromic.nl/"},"electrical_code":"NEN 1010 (Netherlands); AREI/RGIE (Belgium)","gas_code":"NEN 1078 (Netherlands); NBN D 51-003 (Belgium)","installer":"a qualified electrician or gas installer (in Belgium, with an AREI/RGIE inspection)","authority":"your municipality","propane":"propane in 10.5 kg or 11 kg cylinders","verify":"[[VERIFY: current Dutch, Belgian and Luxembourg codes — Bromic Benelux distributor]]","langs_planned":["fr"],"note":"French (Belgium, Luxembourg) and Belgian-specific context are on hold (owner, 30 Oct 2026). Dutch is written for the Netherlands.","cylinder_kg":10.5},{"id":"de","label":"Germany","name":"Germany","langs":["de","en"],"units":"metric","temp":"C","currency":"EUR","symbol":"€","voltage":"230 V, 50 Hz","site":"https://www.bromic.de/","electrical_code":"DIN VDE 0100","gas_code":"DVGW-TRGI (natural gas) and TRF (LPG)","installer":"a registered electrician (Elektrofachbetrieb) or gas installer","authority":"your local building authority (Bauamt)","propane":"propane in 5 kg or 11 kg cylinders","verify":"[[VERIFY: current VDE and DVGW rules for outdoor heaters — Germany partner]]","cylinder_kg":11}],"languages":{"en":"English","nl":"Nederlands","de":"Deutsch"},"conversions":{"ft_to_m":0.3048,"ft2_to_m2":0.09290304,"in_to_mm":25.4,"btu_h_to_kw":0.00029307107,"gal_us_to_l":3.785411784,"lb_to_kg":0.45359237,"therm_to_kwh":29.3071},"languages_planned":{"fr":"Français"},"cylinder_note":"cylinder_kg: the common patio-heater cylinder size per region (US/Canada 20 lb = 9.07 kg; AU/NZ 9 kg; UK 13 kg propane; Benelux 10.5 kg; Germany 11 kg), from the propane field above. Usable gallons = kg ÷ 1.923 kg a US gallon (4.24 lb, as in A20's config). [[VERIFY: regional cylinder sizes used by hospitality venues — regional teams]]"};

@@ -114,3 +114,34 @@ export function roi(rawInput, cfg) {
     controls: cfg.running.controls, model: cfg.running.model,
   };
 }
+
+// ---- Extra nights from the weather (climate.json + cfg.climate) -------------------------------------
+// Evening ≈ low + weight × (high − low), from the month's average daily low and high (°F).
+// Each month is classed by that evening and counts a share of its nights:
+//   comfortable (≥ comfortable_f): share_comfortable_pct, or none once the evening reaches hot_f
+//   heat        (heat_f to comfortable_f): share_heat_pct — heat extends the season
+//   partial     (cold_f to heat_f): share_cold_pct — heat helps on the milder nights only
+//   cold        (below cold_f): none — too cold for outdoor dining
+// Extra nights = the sum over the months, rounded to round_to.
+export const CLASSES = ['comfortable', 'heat', 'partial', 'cold'];
+
+export const eveningF = (lowF, highF, weight) => lowF + weight * (highF - lowF);
+export const toC = (f) => (f - 32) * 5 / 9;
+
+export function monthClass(evF, cfg) {
+  const c = cfg.climate;
+  if (evF >= val(c.comfortable_f)) return { cls: 'comfortable', share: evF >= val(c.hot_f) ? 0 : val(c.share_comfortable_pct), hot: evF >= val(c.hot_f) };
+  if (evF >= val(c.heat_f)) return { cls: 'heat', share: val(c.share_heat_pct) };
+  if (evF >= val(c.cold_f)) return { cls: 'partial', share: val(c.share_cold_pct) };
+  return { cls: 'cold', share: 0 };
+}
+
+export function climateNights(city, cfg) {
+  const w = val(cfg.climate.evening_weight), step = val(cfg.climate.round_to) || 1;
+  const months = city.min_f.map((lo, i) => {
+    const hi = city.max_f[i], ev = eveningF(lo, hi, w), m = monthClass(ev, cfg);
+    return { month: i, low_f: lo, high_f: hi, evening_f: ev, ...m, days: MONTH_DAYS[i], nights: MONTH_DAYS[i] * m.share / 100 };
+  });
+  const total = months.reduce((n, m) => n + m.nights, 0);
+  return { months, total, nights: Math.round(total / step) * step };
+}

@@ -2,9 +2,11 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { roi, defaults, paybackMonths, seasonNights, autoHeaters } from './logic.js';
+import { roi, defaults, paybackMonths, seasonNights, autoHeaters, climateNights, monthClass, eveningF } from './logic.js';
 
 const cfg = JSON.parse(readFileSync(new URL('./config.json', import.meta.url), 'utf8'));
+const climate = JSON.parse(readFileSync(new URL('./climate.json', import.meta.url), 'utf8'));
+const city = (id) => climate.cities.find((c) => c.id === id);
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b} (±${tol})`);
 
 test('1. COM-IN-01 worked example: $81,000 revenue, $24,300 margin, $1,330 running, about 18.3 months', () => {
@@ -90,4 +92,49 @@ test('7. The page\'s four inputs: blank project cost is sized from the seats and
   assert.equal(own.input.installed_cost, 42000, 'a typed quote wins over the placeholder');
   const [q, t, b] = r.sensitivity.map((s) => s.payback_months);
   assert.ok(q > t && t > b, 'quiet pays back slower than typical, busy faster');
+});
+
+test('8. Climate table: every city has 12 lows and highs, a station, a source, a period and a link', () => {
+  const countries = new Set(climate.countries.map((c) => c.id));
+  assert.ok(climate.cities.length >= 40, 'at least 40 cities');
+  for (const c of climate.cities) {
+    assert.ok(countries.has(c.country), `${c.id}: country ${c.country}`);
+    assert.equal(c.min_f.length, 12, c.id); assert.equal(c.max_f.length, 12, c.id);
+    c.min_f.forEach((lo, i) => assert.ok(Number.isFinite(lo) && lo < c.max_f[i] && lo > -30 && c.max_f[i] < 115, `${c.id} month ${i + 1}`));
+    for (const k of ['name', 'station', 'source', 'period', 'url']) assert.ok(c[k], `${c.id}: ${k}`);
+    assert.match(c.url, /^https?:\/\//, `${c.id}: url`);
+  }
+  for (const id of new Set(climate.countries.map((c) => c.id))) assert.ok(climate.cities.some((c) => c.country === id), `${id} has a city`);
+  // Chicago Midway, NOAA 1991–2020: January 32.8 / 19.5 °F, July 85.2 / 68.1 °F
+  assert.deepEqual([city('chicago').max_f[0], city('chicago').min_f[0], city('chicago').max_f[6], city('chicago').min_f[6]], [32.8, 19.5, 85.2, 68.1]);
+});
+
+test('9. The rule: evening = low + 0.35 × (high − low), classed and counted, rounded to 5', () => {
+  assert.equal(eveningF(50, 70, 0.35), 57);
+  assert.deepEqual([70, 66, 55, 40, 30].map((e) => monthClass(e, cfg).cls), ['comfortable', 'comfortable', 'heat', 'partial', 'cold']);
+  assert.deepEqual([80, 66, 55, 40, 30].map((e) => monthClass(e, cfg).share), [0, 15, 100, 40, 0]);
+  const n = (id) => climateNights(city(id), cfg).nights;
+  for (const c of climate.cities) { const r = climateNights(c, cfg); assert.equal(r.nights % 5, 0); assert.ok(r.nights >= 0 && r.nights <= 365, c.id); }
+  assert.ok(n('miami') <= 40, `Miami low: ${n('miami')}`);
+  assert.ok(n('dubai') <= 60, `Dubai low, winter evenings are pleasant: ${n('dubai')}`);
+  assert.ok(n('san-diego') >= 200, `San Diego high: ${n('san-diego')}`);
+  assert.ok(n('sydney') >= 200, `Sydney high: ${n('sydney')}`);
+  assert.ok(n('chicago') >= 100 && n('chicago') <= 170, `Chicago moderate: ${n('chicago')}`);
+  assert.ok(n('chicago') < n('san-diego') && n('miami') < n('chicago'), 'Miami < Chicago < San Diego');
+  // Chicago: heat extends April, May and October; December to February are too cold
+  const ch = climateNights(city('chicago'), cfg).months;
+  assert.deepEqual([3, 4, 9].map((m) => ch[m].cls), ['heat', 'heat', 'heat']);
+  assert.deepEqual([11, 0, 1].map((m) => ch[m].cls), ['cold', 'cold', 'cold']);
+  assert.equal(n('chicago'), 135);
+});
+
+test('10. A city fills the nights; a typed number overrides it; not sure keeps 60 nights and 18.3 months', () => {
+  const base = { heated_seats: 40, average_check: 45, installed_cost: '', heaters: '', installed_per_heater: 5000 };
+  const chi = climateNights(city('chicago'), cfg).nights;
+  const r = roi({ ...base, extra_nights: chi }, cfg);
+  assert.equal(r.input.extra_nights, 135);
+  assert.ok(r.payback_months < 18.3, 'more nights pay back sooner');
+  assert.equal(roi({ ...base, extra_nights: 90 }, cfg).input.extra_nights, 90, 'typed override');
+  assert.equal(defaults(cfg).extra_nights, 60, 'not sure: the worked example');
+  near(roi({ ...base, extra_nights: defaults(cfg).extra_nights }, cfg).payback_months, 18.3, 0.05, 'default payback');
 });

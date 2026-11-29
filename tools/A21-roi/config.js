@@ -169,5 +169,80 @@ export default {
       "verify": "[[VERIFY: A03 cover and climate factors — Product team]]",
       "owner": "Product team"
     }
+  },
+  "climate": {
+    "_note": "Self-estimate of extra nights with heat from a city's monthly climate normals (climate.json). Evening ≈ low + evening_weight × (high − low). Each month is classed by that evening and counts a share of its nights; the sum is rounded to round_to. Thresholds and shares are Bromic working assumptions, not research findings.",
+    "evening_weight": {
+      "value": 0.35,
+      "unit": "× (high − low), added to the monthly low",
+      "source": "Bromic working assumption: dinner hours (about 7–10 pm) fall between the afternoon high and the overnight low, nearer the low. A straight line from the monthly normals; no hourly data is used",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "comfortable_f": {
+      "value": 65,
+      "unit": "°F evening: at or above, comfortable without heat (18 °C)",
+      "source": "Bromic working assumption, informed by the National Restaurant Association 2021 State of the Restaurant Industry report: unheated, diners said on average the lowest temperature they will tolerate to eat outside is 60.5 °F (as reported by Restaurant Dive, 2 Feb 2021, https://www.restaurantdive.com/news/nearly-60-of-casual-operators-have-added-outdoor-dining-since-march-repor/594325). An evening at 65 °F (18 °C) or warmer is taken as comfortable without heat",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Hospitality sales"
+    },
+    "hot_f": {
+      "value": 75,
+      "unit": "°F evening: at or above, warm enough that heat adds no nights (24 °C)",
+      "source": "Bromic working assumption: added (29 Nov 2026) so a hot month (Miami or Dubai in summer) counts no heated nights, while a merely comfortable month keeps a small share",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "heat_f": {
+      "value": 45,
+      "unit": "°F evening: from here up to comfortable, heat extends the season (7 °C)",
+      "source": "Bromic working assumption, in line with the sizing model's climate bands (templates/calculation-model.md: cool evenings about 40–50 °F are heated at full count, with a 0.85 coverage factor)",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "cold_f": {
+      "value": 35,
+      "unit": "°F evening: from here up to 45 °F, heat helps on milder nights only (2 °C); below, too cold for outdoor dining",
+      "source": "Bromic working assumption, in line with the sizing model's cold band (often below about 40 °F, 0.7 coverage factor)",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "share_comfortable_pct": {
+      "value": 15,
+      "unit": "% of nights counted in a comfortable month (65–75 °F)",
+      "source": "Bromic working assumption: a comfortable month still has cooler nights and late hours when heat keeps guests seated",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "share_heat_pct": {
+      "value": 100,
+      "unit": "% of nights counted in a month where heat extends the season (45–65 °F)",
+      "source": "Bromic working assumption: these are the nights a patio closes unheated and fills heated",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "share_cold_pct": {
+      "value": 40,
+      "unit": "% of nights counted in a cold month (35–45 °F)",
+      "source": "Bromic working assumption: on the milder of these nights heat makes the patio usable; on the coldest it does not",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "round_to": {
+      "value": 5,
+      "unit": "nights",
+      "source": "Bromic working assumption: an estimate, rounded so it does not read as precise",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    }
   }
 };
