@@ -90,7 +90,7 @@ const p3 = `<section class="page p3">
   <div class="x pull blk"><q>A heater planned at the drawing stage sits exactly over the table, flush in a clean ceiling, with nothing to patch.</q></div>
   <div class="x opt blk">
     <span class="label">Offer It At The Options Stage</span>
-    <p>A pre-wire package of circuits, boxes, blocking and a switch box can be sold even when the heaters are bought later, so your buyers move into an outdoor space that is ready for warmth whenever they choose. The builder program and its Good–Better–Best guide show how (A15).</p>
+    <p>A pre-wire package of circuits, boxes and blocking can be sold even when the heaters are bought later, so your buyers move into an outdoor space that is ready for warmth whenever they choose. The builder program and its Good–Better–Best guide show how (A15).</p>
   </div>
   ${F(3, 'r')}
 </section>`;
@@ -99,7 +99,7 @@ const p3 = `<section class="page p3">
 const steps = [
   ['Plans', 'Builder, designer, Bromic design service', 'Heated zones, heater type and count, mount type, fuel.'],
   ['Pre-framing', 'Framer, builder', 'Recess openings, blocking, ceiling build-up.'],
-  ['Electrical rough-in', 'Licensed electrician', 'Circuits, boxes, control runs, switch location, panel capacity.'],
+  ['Electrical rough-in', 'Licensed electrician', 'Circuits, boxes, control runs, controller location, panel capacity.'],
   ['Gas rough-in', 'Licensed gas fitter', 'Line size, stub-out, shut-off.'],
   ['Rough inspection', 'AHJ', 'Inspect before close-in.'],
   ['Trim-out', 'Electrician, gas fitter', 'Heaters, recess kits, controllers, commissioning.'],
@@ -286,7 +286,7 @@ const p9 = `<section class="page p9">
 // ------------------------------------------------------------------ 10 printable checklist
 const cl = [
   ['Before framing', ['Heated zones and seating drawn', 'Heater model, count, fuel and mount type chosen per zone', 'Recess kits and poles identified', 'Framing plan shows openings and blocking']],
-  ['Electrical rough-in', ['Load per heater calculated (I = W ÷ V) at the supply voltage', 'Conductors ≥ 125% of load; breakers per manual and NEC', 'Panel capacity checked; load added to Art. 220 calculation', 'Junction box at every heater; heights ≥ 72" wall, ≥ 96" ceiling', 'Home runs to the Affinity controller location', 'Wall-switch box at the threshold', 'Spare conduit to controller location', 'Wi-Fi coverage confirmed at controller']],
+  ['Electrical rough-in', ['Load per heater calculated (I = W ÷ V) at the supply voltage', 'Conductors ≥ 125% of load; breakers per manual and NEC', 'Panel capacity checked; load added to Art. 220 calculation', 'Junction box at every heater; heights ≥ 72" wall, ≥ 96" ceiling', 'Home runs to the Affinity controller location', 'Spare conduit to controller location', 'Wi-Fi coverage confirmed at controller']],
   ['Gas rough-in (gas models)', ['Line sized for total Btu/h by licensed fitter', 'Stub-outs capped at each location; shut-offs accessible', 'Pressure test passed']],
   ['Before close-in', ['Rough inspection passed', 'Photos of every box and opening, with dimensions, filed with the job']],
 ];

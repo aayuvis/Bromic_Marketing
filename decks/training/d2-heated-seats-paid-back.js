@@ -177,9 +177,9 @@ async function main() {
     const s = L.content('Seats, Seasons And Return', 'Bromic Venues', 'Four Terraces That Stayed Open',
       'Four of our own published case studies (2 min); the details are on each page at bromic.com/case-study. Stella\'s Wine Bar at The Post Oak Hotel, Houston: four Eclipse pendants and two Platinum Electric heaters, laid out from a 2D heat plan by our design service. Rare Society, San Clemente: Platinum Electric heating semi-enclosed patios. A rooftop bar sixteen storeys up in Irvine: wind and window-washing rigs ruled out gas and perimeter mounts, so we mixed Eclipse Freestanding with hard-wired Tungsten Electric. Centrico, North Orange County: ceiling-mounted Platinum Gas, planned to meet fire code. Also worth telling: Kahite Golf Course in Tennessee built a covered patio of about 100 seats with nine Tungsten 6000 W, and the case study reports it doubled the club\'s seating. Some of these used earlier controls; today each would carry its Affinity controls and the Bromic Smart-Heat app, as shown. We quote no revenue from any of them.');
     const V = [['w-stellas-bromic-eclipse-and-platinum-electric', 'Stella\'s Wine Bar', 'Houston, Texas', 'Four Eclipse pendants and two Platinum Electric, from our 2D heat plan.', 'Eclipse controller · Affinity Dimmer'],
-      ['w-rare-society-platinum-electric-1', 'Rare Society', 'San Clemente, California', 'Platinum Electric over semi-enclosed patios.', 'Affinity On/Off or Dimmer · wall switch'],
+      ['w-rare-society-platinum-electric-1', 'Rare Society', 'San Clemente, California', 'Platinum Electric over semi-enclosed patios.', 'Affinity On/Off or Dimmer'],
       ['w-bromic-sep18th-18', 'A Rooftop Bar', 'Irvine, California', 'Sixteen storeys up: Eclipse Freestanding and hard-wired Tungsten Electric.', 'Eclipse Dimmer Controller · Affinity Dimmer'],
-      ['w-bromic-centrico-photos', 'Centrico', 'North Orange County, California', 'Ceiling-mounted Platinum Gas, planned to meet fire code.', 'Affinity On/Off · wall switch']];
+      ['w-bromic-centrico-photos', 'Centrico', 'North Orange County, California', 'Ceiling-mounted Platinum Gas, planned to meet fire code.', 'Affinity On/Off']];
     const cw = (W - 2 * M - 3 * 0.3) / 4;
     V.forEach(([im, n, loc, d, c], i) => {
       const x = M + i * (cw + 0.3);
@@ -274,7 +274,7 @@ async function main() {
     L.icon(s, 'zones', rx, 1.95, 0.6);
     rule(s, rx, 2.7, rw);
     H1(s, 'One controller channel a zone', { x: rx, y: 2.82, w: rw, h: 0.5, fontSize: 21 });
-    T(s, 'Affinity On/Off or Dimmer for Tungsten and Platinum; the Affinity Eclipse controller for Eclipse; a wall switch for every zone.', { x: rx, y: 3.38, w: rw, h: 0.95, fontSize: 14 });
+    T(s, 'Affinity On/Off or Dimmer for Tungsten and Platinum; the Affinity Eclipse controller for Eclipse; the Bromic app for every zone.', { x: rx, y: 3.38, w: rw, h: 0.95, fontSize: 14 });
     rule(s, rx, 4.5, rw, HEX.FLAME, 1.5);
     H1(s, 'Zone the service, then let the wiring follow.', { x: rx, y: 4.62, w: rw, h: 0.8, fontSize: 19 });
     T(s, 'A small terrace may need only two zones.', { x: rx, y: 5.45, w: rw, h: 0.4, fontSize: 13, color: HEX.STEEL });
@@ -313,11 +313,11 @@ async function main() {
   // 17 · the controls for each zone
   {
     const s = L.content('Zones And Controls', 'Controls', 'Every Heater Arrives With Its Controls',
-      'The controls for each kind of zone (1.5 min). Tungsten and Platinum electric: an Affinity On/Off, or the Dimmer for output in 1% steps, in 1, 2 or 5 channels, each up to 6 kW at 208–277 V; Tungsten 4000 and 6000 W also run on 277 V, the supply many restaurants and hotels have. Eclipse: the Affinity Eclipse controller, one Eclipse a channel, heat and light set separately; Eclipse Freestanding comes with its own Eclipse Dimmer Controller and remote. Mounted gas: on and off, on the Affinity On/Off by zone. And a wall switch, 20 A, 120–277 V, for every zone. The app adds zones, schedules and timers; Wi-Fi and app features need compatible Affinity controls, sold separately. Controller capacities are to confirm on the current cut sheet with the Product team. Sources: A25, product facts, deck B3.');
+      'The controls for each kind of zone (1.5 min). Tungsten and Platinum electric: an Affinity On/Off, or the Dimmer for output in 1% steps, in 1, 2 or 5 channels, each up to 6 kW at 208–277 V; Tungsten 4000 and 6000 W also run on 277 V, the supply many restaurants and hotels have. Eclipse: the Affinity Eclipse controller, one Eclipse a channel, heat and light set separately; Eclipse Freestanding comes with its own Eclipse Dimmer Controller and remote. Mounted gas: on and off, on the Affinity On/Off by zone. The app adds zones, schedules and timers; Wi-Fi and app features need compatible Affinity controls, sold separately. Controller capacities are to confirm on the current cut sheet with the Product team. Sources: A25, product facts, deck B3.');
     const P = [['w-platinum-black', 'Tungsten And Platinum Electric', 'Affinity On/Off or Dimmer', '1, 2 or 5 channels, each up to 6 kW at 208–277 V.'],
       ['w-eclipse-electric', 'Eclipse', 'Affinity Eclipse controller', 'One Eclipse a channel, heat and light set separately.'],
       ['w-tungsten-gas-500', 'Mounted Gas', 'Affinity On/Off', 'On and off, by zone.'],
-      ['w-manual-1ch-indoor-switch-image', 'Every Zone', 'A wall switch', '20 A, 120–277 V, single or dual.']];
+      ['w-bromic-heating-app-blog-image', 'Every Zone', 'The Bromic app', 'Zones, schedules and timers.']];
     const cw = (W - 2 * M - 3 * 0.3) / 4;
     P.forEach(([im, h, c, d], i) => {
       const x = M + i * (cw + 0.3);
@@ -375,7 +375,7 @@ async function main() {
       task: 'A hotel terrace under a louvered pergola, 9 ft to the beams, cool evenings. The hotel runs a BMS. Zone it and size it.',
       steps: ['Draw the zones around the service: bar, dining, edge.', 'Size each zone: seats × 20 ft² ÷ (heat area × 0.85).', 'Choose the controllers and count the channels.', 'Write the evening schedule, and say who runs it: app or BMS.'],
       img: WHITE,
-      notes: 'Ten minutes in pairs (1 to set up, 7 to work, 2 to debrief). Model answer, with Tungsten Select 6 kW on the beams (160 square feet, 8 to 12 ft, so 9 ft suits it). Bar rail, 12 seats: 240 square feet ÷ (160 × 0.85) = 1.76, two heaters. Main dining, 32 seats: 640 ÷ 136 = 4.71, five. Windward edge, 12 seats: 240 ÷ 136 = 1.76, two. Nine heaters; each 6 kW heater fills one Affinity Dimmer channel (up to 6 kW at 208–277 V), so nine channels: two 5-channel Dimmers, one for dining and one for bar and edge with a spare channel for later. A wall switch for each zone. A modern hotel might prefer Platinum 4500 W (143, 8–10 ft): two, six and two, ten heaters, same logic. Because the hotel runs a BMS, the 5-channel controllers\' built-in expansion board connects over Ethernet or 0–10 V; in BMS mode the app is disabled, so the schedule lives in the BMS. Schedule: bar on at opening, dining on as the first tables are seated, edge only when busy or windy, dimmed on milder nights, timers off after each zone\'s last cover, all off at close. Debrief: did anyone zone by heater instead of by service? Did every zone get its wall switch? Bromic\'s design service would confirm the count and positions (calculation-model.md; COM-BY-01; A25).' });
+      notes: 'Ten minutes in pairs (1 to set up, 7 to work, 2 to debrief). Model answer, with Tungsten Select 6 kW on the beams (160 square feet, 8 to 12 ft, so 9 ft suits it). Bar rail, 12 seats: 240 square feet ÷ (160 × 0.85) = 1.76, two heaters. Main dining, 32 seats: 640 ÷ 136 = 4.71, five. Windward edge, 12 seats: 240 ÷ 136 = 1.76, two. Nine heaters; each 6 kW heater fills one Affinity Dimmer channel (up to 6 kW at 208–277 V), so nine channels: two 5-channel Dimmers, one for dining and one for bar and edge with a spare channel for later. A modern hotel might prefer Platinum 4500 W (143, 8–10 ft): two, six and two, ten heaters, same logic. Because the hotel runs a BMS, the 5-channel controllers\' built-in expansion board connects over Ethernet or 0–10 V; in BMS mode the app is disabled, so the schedule lives in the BMS. Schedule: bar on at opening, dining on as the first tables are seated, edge only when busy or windy, dimmed on milder nights, timers off after each zone\'s last cover, all off at close. Debrief: did anyone zone by heater instead of by service? Did every zone get its own channel? Bromic\'s design service would confirm the count and positions (calculation-model.md; COM-BY-01; A25).' });
     const F = { x: 7.35, y: 1.85, w: 5.38, h: 4.9 };
     const X = F.x + 0.45, Y = F.y + 0.55, PW = 4.0, PH = 3.85;
     box(s, X, Y, PW, PH, null, 'terrace', { line: HEX.INK, lw: 1, dash: 'dash' });
@@ -435,10 +435,10 @@ async function main() {
   // 23 · the shift routine
   {
     const s = L.content('Care And Maintenance', 'Every Shift', 'One Page At The Host Stand',
-      'Keep it to one page, at the host stand and in the app (1 min). Opening: a visual check, heaters undamaged, grilles clear, nothing hung on or near them; umbrellas, banners and décor clear of the heaters per the manual; portable gas upright, wheels locked, at least 5 ft from buildings, awnings and exits where the International Fire Code applies; switch on by zone as tables are seated. During service: adjust output by zone so guests can stay where they are; report any odour, flicker, tripped breaker or damage to the manager and switch that unit off. Closing: confirm every zone is off in the app or at the wall switch; close the cylinder valve on portable gas and store it per the site plan; log faults for the maintenance contractor. Source: COM-BY-01 (IFC 2021 §605.5).');
+      'Keep it to one page, at the host stand and in the app (1 min). Opening: a visual check, heaters undamaged, grilles clear, nothing hung on or near them; umbrellas, banners and décor clear of the heaters per the manual; portable gas upright, wheels locked, at least 5 ft from buildings, awnings and exits where the International Fire Code applies; switch on by zone as tables are seated. During service: adjust output by zone so guests can stay where they are; report any odour, flicker, tripped breaker or damage to the manager and switch that unit off. Closing: confirm every zone is off in the app or at the controller; close the cylinder valve on portable gas and store it per the site plan; log faults for the maintenance contractor. Source: COM-BY-01 (IFC 2021 §605.5).');
     const C = [['Opening', ['Heaters undamaged, grilles clear, nothing hung on them.', 'Umbrellas and décor clear of every heater.', 'Portable gas upright, wheels locked, 5 ft from buildings and exits.', 'On by zone as tables are seated.']],
       ['During Service', ['Adjust output by zone, so guests stay where they sit.', 'Odour, flicker, a tripped breaker or damage: switch that unit off and tell the manager.']],
-      ['Closing', ['Every zone off, in the app or at the wall switch.', 'Portable gas: cylinder valve closed, stored per the site plan.', 'Faults logged for the maintenance contractor.']]];
+      ['Closing', ['Every zone off, in the app or at the controller.', 'Portable gas: cylinder valve closed, stored per the site plan.', 'Faults logged for the maintenance contractor.']]];
     const cw = (W - 2 * M - 2 * 0.4) / 3;
     C.forEach(([h, items], i) => {
       const x = M + i * (cw + 0.4);
@@ -475,7 +475,7 @@ async function main() {
 
   // 25 · closing
   L.closing({ section: 'Close', title: 'Heat The Seats You Can *Fill*',
-    points: ['Run the payback on your own numbers.', 'Size from seats: 20 ft² a seat, coverage × 0.85.', 'Gas follows its ventilation rule; never recessed.', 'One channel a zone, a wall switch for each.', 'Clean weekly; licensed trades each season.'],
+    points: ['Run the payback on your own numbers.', 'Size from seats: 20 ft² a seat, coverage × 0.85.', 'Gas follows its ventilation rule; never recessed.', 'One channel a zone, run from the Bromic app.', 'Clean weekly; licensed trades each season.'],
     next: 'Next: run the payback calculator with your own figures, and send us your floor plan.', img: 'rv-ts2-ai-06',
     notes: 'Close (1 min). Read the five habits. Ask each operator to name the input they are least sure of, usually the share of seats filled, and how they will find out: their own booking data from last shoulder season. Leave the payback calculator (A21) and the COM-CO-01 cost comparison with them, and offer the design service for their floor plan.' });
 

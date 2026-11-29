@@ -262,7 +262,7 @@ block(s, 7.95, 5.35, 4.78, 'Power inside the post and beam', 'Pre-wire every pos
 exPanel({ section: C1, n: 1, minutes: 8, title: 'Find The Five Faults',
   task: 'Five things on this pergola break the rules. Find every one.',
   steps: ['Work in pairs.', 'Check each dimension and fixing against the rules from this module.', 'Circle each fault and say the fix out loud.', 'First pair with all five calls time.'],
-  notes: 'How to run it: show the slide, set a timer for five minutes, then take answers round the room, one fault per pair. Debrief, the five faults: 1, the left heater is 84 in above the floor on a ceiling mount; the minimum is 96 in. 2, the left heater is 6 in below the beam; Tungsten needs 12 in from the heater top to the ceiling. 3, the heaters are 10 in apart; the minimum is 20 in. 4, the right heater hangs from a rotating louvre; fix only to the perimeter beam, a fan beam or a sub-beam. 5, the shade sail is 2 ft from the heater face; combustibles need 3 ft. The wall switch on the post is fine, a good distractor.',
+  notes: 'How to run it: show the slide, set a timer for five minutes, then take answers round the room, one fault per pair. Debrief, the five faults: 1, the left heater is 84 in above the floor on a ceiling mount; the minimum is 96 in. 2, the left heater is 6 in below the beam; Tungsten needs 12 in from the heater top to the ceiling. 3, the heaters are 10 in apart; the minimum is 20 in. 4, the right heater hangs from a rotating louvre; fix only to the perimeter beam, a fan beam or a sub-beam. 5, the shade sail is 2 ft from the heater face; combustibles need 3 ft.',
   draw: (s, X, Y) => {
     const F = Y + 4.45; // floor
     rect(s, X, Y, W - M - X, 4.9, HEX.WHITE, { line: HEX.INK, lw: 0.75, name: 'drawing-frame' });
@@ -279,7 +279,7 @@ exPanel({ section: C1, n: 1, minutes: 8, title: 'Find The Five Faults',
     rect(s, X + 2.4, Y + 1.77, 2.4, 0.08, HEX.WHITE, { line: HEX.FLAME, dash: 'dash', name: 'shade-sail' });
     cap(s, 'Shade sail', X + 3.4, Y + 1.88, 1.4, { size: 12 });
     dim(s, X + 1.0, Y + 1.03, X + 1.0, F - 0.02, '84 in', { lw: 0.6, size: 12 });
-    rect(s, X + 4.8, Y + 2.6, 0.13, 0.22, HEX.INK, { name: 'wall-switch' }); cap(s, 'Wall switch', X + 3.55, Y + 2.85, 1.2, { size: 12, align: 'right' });
+   
     rect(s, X + 2.2, F - 0.75, 2.0, 0.08, HEX.STEEL, { name: 'table' }); rect(s, X + 2.4, F - 0.67, 0.06, 0.67, HEX.STEEL, { name: 'leg' }); rect(s, X + 3.95, F - 0.67, 0.06, 0.67, HEX.STEEL, { name: 'leg' });
     line(s, X + 0.15, F, X + 5.23, F, { width: 1.5, name: 'floor' });
   } });
@@ -530,14 +530,14 @@ moduleDivider({ section: C4, code: 'C4', kicker: 'Module C4', title: '*Controls*
   notes: 'Module C4. Controls are never an extra: every heater recommendation includes its controls, and a heater is a finished job only once they are in and commissioned. Wi-Fi and app features need compatible Affinity Smart-Heat Controls, sold separately, so they belong on every quote.' });
 
 s = L.content(C4, 'Affinity Smart-Heat® Controls', 'Choose The Right Controller',
-  'Four ways to run the heat. The On/Off controller switches heaters by zone, in 1, 2 or 5 channels, 6 kW a channel at 208 to 277 V, in an IP54 enclosure. The Dimmer has the same channels and capacity and dims in 1% steps; it is our recommended controller for electric heaters. The Eclipse controller runs one Eclipse a channel with heat and light set separately, or there is the Eclipse Dimmer Controller with a remote. The manual wall switch gives local on and off, 20 A, 120 to 277 V. Sources: A25, pergola guide, product facts.');
+  'Four ways to run the heat. The On/Off controller switches heaters by zone, in 1, 2 or 5 channels, 6 kW a channel at 208 to 277 V, in an IP54 enclosure. The Dimmer has the same channels and capacity and dims in 1% steps; it is our recommended controller for electric heaters. The Eclipse controller runs one Eclipse a channel with heat and light set separately, or there is the Eclipse Dimmer Controller with a remote. The Bromic Smart-Heat app runs zones, schedules and timers. Sources: A25, pergola guide, product facts.');
 [['w-affinity-onoff', 'On/Off', '1, 2 or 5 channels. 6 kW a channel at 208–277 V. IP54.'],
  ['w-affinity-dimmer-5ch', 'Dimmer', 'Same channels and capacity. Dims in 1% steps. Our pick for electric.'],
  ['pf-eclipse-pendant', 'Eclipse Controller', 'One Eclipse a channel; heat and light set separately.'],
- ['w-manual-1ch-indoor-switch-image', 'Wall Switch', 'Local on and off. 20 A, 120–277 V; single or dual.']].forEach(([img, t, d], k) => {
+ ['w-bromic-heating-app-blog-image', 'Bromic App', 'Zones, schedules and timers from the client\'s phone.']].forEach(([img, t, d], k) => {
   // the range page: each control cut out on white at one height, a hairline, its name in Didot
   const x = M + k * 3.1;
-  pic(s, img, x, 1.95, 2.85, 2.55, img.startsWith('pf-') ? 'cover' : 'contain');
+  pic(s, img, x, 1.95, 2.85, 2.55, /^pf-|app/.test(img) ? 'cover' : 'contain');
   rule(s, x, 4.7, 2.85, k === 1 ? HEX.FLAME : HEX.INK, k === 1 ? 1.5 : 0.75);
   if (k === 1) T(s, 'OUR PICK', { x, y: 4.8, w: 2.85, h: 0.25, fontSize: 9, bold: true, color: HEX.FLAME, charSpacing: 4 });
   H1(s, t, { x, y: 5.05, w: 2.85, h: 0.5, fontSize: 21 });
@@ -556,13 +556,13 @@ s = L.content(C4, 'Channels', 'Count The Channels',
 });
 card(s, M, 5.15, 7.95, 1.55, HEX.WASH);
 H1(s, '3 Channels: A 5-Channel Dimmer, Two Spare', { x: M + 0.3, y: 5.3, w: 7.4, h: 0.55, fontSize: 22 });
-T(s, 'Plus a wall switch, and the app on the client\'s phone.', { x: M + 0.3, y: 5.9, w: 7.4, h: 0.6, fontSize: 15, color: HEX.INK });
+T(s, 'Plus the Bromic app on the client\'s phone.', { x: M + 0.3, y: 5.9, w: 7.4, h: 0.6, fontSize: 15, color: HEX.INK });
 big(s, 9.0, 1.95, 3.7, '6 kW', 'A channel, at 208–277 V, on its own circuit');
 big(s, 9.0, 3.6, 3.7, '1, 2, 5', 'Channels on the On/Off and Dimmer', { lh: 0.4 });
 big(s, 9.0, 5.15, 3.7, '1 Eclipse', 'A channel on the Eclipse controller', { lh: 0.4 });
 
 s = L.content(C4, 'Wiring', 'How It All Connects',
-  'The picture to carry in your head. Each controller channel has its own dedicated circuit from the panel, and each channel feeds a zone of heaters. The manual wall switch gives local on and off, and serves as the local disconnect where the code asks for one. Put the controller somewhere dry, reachable and inside Wi-Fi range if the app is used. For a home or building system, the expansion board adds Ethernet and 0 to 10 V; it is built into the 5-channel controller, and BMS mode turns off the app. Follow the wiring diagram in the manual for every terminal. Sources: A25 and pergola guide.');
+  'The picture to carry in your head. Each controller channel has its own dedicated circuit from the panel, and each channel feeds a zone of heaters. Where the electrical code requires a local disconnecting means, the electrician provides it. Put the controller somewhere dry, reachable and inside Wi-Fi range if the app is used. For a home or building system, the expansion board adds Ethernet and 0 to 10 V; it is built into the 5-channel controller, and BMS mode turns off the app. Follow the wiring diagram in the manual for every terminal. Sources: A25 and pergola guide.');
 {
   // a schematic, drawn like the manual's: hairline boxes, each part's mark, power in ink, channels in flame, data dashed
   const box = (x, y, w, h, t, sub, o = {}) => {
@@ -575,7 +575,7 @@ s = L.content(C4, 'Wiring', 'How It All Connects',
   [0, 1, 2].forEach((i) => { const y = 2.05 + i * 1.35; box(9.3, y, 3.43, 1.05, `Zone ${i + 1}`, 'Heaters on one channel', { zone: true }); line(s, 7.3, 3.85, 9.28, y + 0.52, { color: HEX.FLAME, width: 1.5, end: 'triangle', name: 'channel' }); });
   line(s, 3.05, 3.85, 4.28, 3.85, { color: HEX.INK, width: 1.75, end: 'triangle', name: 'circuit' });
   T(s, 'Dedicated circuit', { x: 3.0, y: 3.5, w: 1.3, h: 0.3, fontSize: 10, color: HEX.STEEL, align: 'center' });
-  box(4.3, 5.45, 3.0, 1.2, 'Wall Switch', 'Local on/off; the disconnect where code asks', { icon: 'wall-switch' });
+  box(4.3, 5.45, 3.0, 1.2, 'Local Disconnect', 'By the electrician, where code requires', { icon: 'circuit' });
   line(s, 5.8, 4.7, 5.8, 5.43, { color: HEX.INK, width: 1.5, name: 'link' });
   box(M, 5.45, 3.0, 1.2, 'Phone', 'Bromic app: zones, schedules', { icon: 'app' });
   line(s, 3.6, 5.6, 4.28, 4.55, { color: HEX.STEEL, width: 1.25, dash: 'dash', name: 'wifi' });
@@ -587,7 +587,7 @@ callout(s, 'BMS mode turns off the app. Follow the wiring diagram in the manual.
 s = L.content(C4, 'Commissioning', 'Commission It Before You Leave',
   'Commissioning is the last hour on site and the part the customer remembers. Power up and check every heater and every zone runs, from the controller. Pair the controller in the Bromic app, name the zones the way the client talks about the space, set schedules and timers with them, and add Alexa or Google Assistant if they use them. Source: Series II training module 5 and the pergola guide checklist.');
 // six numbered steps under hairlines, Didot numerals, the photograph bled off the right
-['Power up; check every heater and zone runs.', 'Pair the controller in the Bromic app.', 'Name the zones: dining, lounge, bar.', 'Set schedules and timers with the client.', 'Add Alexa or Google Assistant if they use them.', 'Test the wall switch, then show it.'].forEach((t, k) => {
+['Power up; check every heater and zone runs.', 'Pair the controller in the Bromic app.', 'Name the zones: dining, lounge, bar.', 'Set schedules and timers with the client.', 'Add Alexa or Google Assistant if they use them.', 'Show the client the controller and the app.'].forEach((t, k) => {
   const y = 1.95 + k * 0.8;
   rule(s, M, y, 7.0, k === 0 ? HEX.INK : HEX.LINE);
   num(s, k + 1, M, y + 0.08, { size: 26, h: 0.62, w: 0.9 });
@@ -611,7 +611,7 @@ pic(s, 'w-bromic-home-automation-hero', 7.7, 1.95, 5.03, 4.75);
 L.exercise({ section: C4, n: 4, minutes: 8, title: 'Which Controller, How Many Channels?', img: 'w-affinity-dimmer-5ch', imgMode: 'contain',
   task: 'Four jobs. Name the controller and count the channels for each.',
   steps: ['A pergola: three 6 kW Select heaters; the owner wants to dim from the phone.', 'A restaurant: two Eclipse pendants, heat and light set separately.', 'A patio: two Platinum Gas heaters.', 'A hotel terrace run from the building management system.'],
-  notes: 'How to run it: individual work for four minutes, then compare in pairs, then take one answer per job from the room. Debrief. Job 1: three 6 kW heaters, three channels, so a 5-channel Affinity Dimmer and the app. Job 2: the Affinity Eclipse controller, one Eclipse a channel, so two channels: the 5-channel, or two 1-channel controllers. Job 3: gas is on and off only, so an Affinity On/Off controller; whether the On/Off spec lists every gas model is to confirm with the Product team. Job 4: the 5-channel controller has the expansion board built in, with Ethernet and 0 to 10 V for the BMS; remind them BMS mode turns off the app. Every answer includes its wall switch.' });
+  notes: 'How to run it: individual work for four minutes, then compare in pairs, then take one answer per job from the room. Debrief. Job 1: three 6 kW heaters, three channels, so a 5-channel Affinity Dimmer and the app. Job 2: the Affinity Eclipse controller, one Eclipse a channel, so two channels: the 5-channel, or two 1-channel controllers. Job 3: gas is on and off only, so an Affinity On/Off controller; whether the On/Off spec lists every gas model is to confirm with the Product team. Job 4: the 5-channel controller has the expansion board built in, with Ethernet and 0 to 10 V for the BMS; remind them BMS mode turns off the app. Every answer includes the Bromic app.' });
 
 L.quiz({ section: C4, n: 'C4', q: 'How Many 6 kW Heaters On One Dimmer Channel?', options: ['One', 'Two', 'Three'], answer: 0,
   why: 'Each Affinity On/Off or Dimmer channel carries up to 6 kW at 208–277 V: one 6 kW Tungsten a channel. Source: pergola guide, controls box.' });
@@ -657,9 +657,9 @@ action(s, M, 5.6, 7.3, 1.1, 'Partners: one more year', 'On qualifying products, 
 pic(s, 'dk-Tungsten-Series-II-Select-family-three-finishes', 8.3, 1.95, 4.43, 4.75, 'contain');
 
 s = L.content(C5, 'Handover', 'Hand Over In Five Steps',
-  'A good handover takes twenty minutes and earns the next job. Show the wall switch. Put the app on their phone with the zones and schedules set. By the sea, show the wipe-down. Walk them through the warranty. Then ask to photograph the finished job: a heated patio at dusk sells the next one, and as a partner your project can be featured by Bromic. Source: A25 and the pergola guide checklist.');
+  'A good handover takes twenty minutes and earns the next job. Show the controller. Put the app on their phone with the zones and schedules set. By the sea, show the wipe-down. Walk them through the warranty. Then ask to photograph the finished job: a heated patio at dusk sells the next one, and as a partner your project can be featured by Bromic. Source: A25 and the pergola guide checklist.');
 // five numbered steps across, then a dusk photograph across the foot: the shot that sells the next job
-[['Show The Wall Switch', 'On, off and where it is.'],
+[['Show The Controller', 'Where it is, and its zones.'],
  ['The App On Their Phone', 'Zones and schedules set.'],
  ['Show The Care', 'By the sea, the wipe-down.'],
  ['Walk Through The Warranty', 'What is covered and for how long.'],
@@ -675,11 +675,11 @@ pic(s, 'l-014-122', M, 4.3, W - 2 * M, 2.4);
 exPanel({ section: C5, n: 5, minutes: 6, title: 'The Commissioning Checklist Race',
   task: 'Twelve cards, rough-in to handover. Put them in order, fastest team wins.',
   steps: ['Teams of three get the twelve cards, shuffled.', 'Lay them in the order you would do them on site.', 'Call time when you are done; we check together.', 'A wrong card costs 30 seconds.'],
-  notes: 'How to run it: print the twelve cards for each team, or use the slide and have teams write the letters in order. Debrief, the order: confirm supply voltage for every heater; run one dedicated circuit per channel; choose a dry controller spot in Wi-Fi range; box and cable run to the wall switch; wire the recess fans to an unswitched supply; fit the heater and front; power up and check every zone runs; pair the controller in the app; name the zones with the client; set schedules and timers; show the coastal wipe-down; walk through the warranty. The first four are rough-in, the next three install and test, the last five the handover. Accept small swaps in the handover order if the team can say why.',
+  notes: 'How to run it: print the twelve cards for each team, or use the slide and have teams write the letters in order. Debrief, the order: confirm supply voltage for every heater; run one dedicated circuit per channel; choose a dry controller spot in Wi-Fi range; provide the local disconnecting means where the electrical code requires it; wire the recess fans to an unswitched supply; fit the heater and front; power up and check every zone runs; pair the controller in the app; name the zones with the client; set schedules and timers; show the coastal wipe-down; walk through the warranty. The first four are rough-in, the next three install and test, the last five the handover. Accept small swaps in the handover order if the team can say why.',
   draw: (s, X, Y, w) => {
     const cards = ['Pair the controller in the app', 'Confirm supply voltage for every heater', 'Wire recess fans to an unswitched supply', 'Name the zones with the client',
       'Run one dedicated circuit per channel', 'Fit the heater and front', 'Choose a dry controller spot in Wi-Fi range', 'Set schedules and timers',
-      'Power up; check every zone runs', 'Box and cable run to the wall switch', 'Show the coastal wipe-down', 'Walk through the warranty'];
+      'Power up; check every zone runs', 'Local disconnect where code requires', 'Show the coastal wipe-down', 'Walk through the warranty'];
     // the twelve cards as a shuffled list: a hairline over each, its letter in flame Didot
     cards.forEach((t, i) => {
       const cy = Y + i * 0.405;
@@ -717,7 +717,7 @@ const Q = [
   ['Under A Roof With Three Walls, Gas Needs…', ['10% of the walls open', '25% of the total wall area fully open, plus 30% of the rest', 'No open walls'], 1, 'At least 25% of the total wall area fully open, plus 30% of the rest. Module C3.'],
   ['Can A Gas Heater Be Recessed?', ['Yes, with the low-clearance kit', 'Only Platinum Gas', 'No'], 2, 'Gas heaters cannot be recessed. Module C3.'],
   ['One Affinity Dimmer Channel Carries Up To…', ['3 kW', '6 kW at 208–277 V', '10 kW'], 1, '6 kW a channel at 208–277 V. Module C4.'],
-  ['Two Eclipse, Heat And Light Separate, Run On…', ['An Affinity On/Off controller', 'The Affinity Eclipse controller, one Eclipse a channel', 'A manual wall switch alone'], 1, 'The Eclipse controller runs one Eclipse a channel, heat and light separately. Module C4.'],
+  ['Two Eclipse, Heat And Light Separate, Run On…', ['An Affinity On/Off controller', 'The Affinity Eclipse controller, one Eclipse a channel', 'The Bromic app alone, with no controller'], 1, 'The Eclipse controller runs one Eclipse a channel, heat and light separately. Module C4.'],
   ['By The Coast, A Heater Needs…', ['A yearly wipe only', 'Salt spray wiped off, a fortnightly clean, a yearly technician check', 'No care'], 1, 'Wipe off salt spray, clean fortnightly by the coast, yearly check by a qualified technician. Module C5.'],
   ['The Warranty On Tungsten Select And Coastal Is…', ['2 years', '3 years heater, 7 years elements', '5 years'], 1, '3 years on the heater and 7 years on the elements. Module C5.'],
 ];

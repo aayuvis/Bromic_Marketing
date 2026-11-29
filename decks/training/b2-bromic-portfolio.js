@@ -27,7 +27,7 @@ async function main() {
   L.start({ title: 'The Bromic Portfolio', footer: 'Dealer Training · The Bromic Portfolio' });
   await L.prepIcons();
   for (const [id, lift] of [['w-platinum-black', 1], ['w-eclipse-electric', 1], ['w-eclipse-portable', 1.2], ['w-tungsten-gas-500', 1], ['w-bromic-platinum-gas-300-on', 1],
-    ['w-tungportfront-1', 1], ['t2-classic', 1], ['t2-select-black', 1], ['w-affinity-dimmer-5ch', 1], ['w-manual-1ch-indoor-switch-image', 1]]) await cutout(id, lift);
+    ['w-tungportfront-1', 1], ['t2-classic', 1], ['t2-select-black', 1], ['w-affinity-dimmer-5ch', 1]]) await cutout(id, lift);
   const R = () => L.pres.shapes.RECTANGLE;
   const box = (s, x, y, w, h, color, name = 'panel') => s.addShape(R(), { x, y, w, h, fill: { color }, line: { color, width: 0 }, objectName: name });
   const cap = (s, t, x, y, w, o = {}) => T(s, t.toUpperCase(), { x, y, w, h: 0.28, fontSize: 9.5, bold: true, charSpacing: 3, color: HEX.FLAME, ...o });
@@ -302,14 +302,13 @@ async function main() {
   // 17 · controls: the controllers side by side on white, each over its rule
   {
     const s = L.content('The Series', 'Affinity Smart-Heat', 'Every Heater Leaves With Its Controls',
-      'The rule: every heater on a quote has its control next to it. Affinity On/Off and Dimmer come in 1, 2 or 5 channels, each up to 6 kW at 208 to 277 V: one 6 kW Tungsten a channel. Eclipse takes the Affinity Eclipse controller, one Eclipse a channel. A manual wall switch is the local disconnect where code asks for one. The Bromic app runs zones, schedules, timers and dimming, with Alexa and Google Assistant; Control4, Crestron and Lutron compatibility varies and may need extra hardware. Wi-Fi and app features need compatible Affinity controls, sold separately.');
+      'The rule: every heater on a quote has its control next to it. Affinity On/Off and Dimmer come in 1, 2 or 5 channels, each up to 6 kW at 208 to 277 V: one 6 kW Tungsten a channel. Eclipse takes the Affinity Eclipse controller, one Eclipse a channel. Where the electrical code requires a local disconnecting means, the electrician provides it. The Bromic app runs zones, schedules, timers and dimming, with Alexa and Google Assistant; Control4, Crestron and Lutron compatibility varies and may need extra hardware. Wi-Fi and app features need compatible Affinity controls, sold separately.');
     const C = [
       [cuts['w-affinity-dimmer-5ch'], 'contain', 'Affinity On/Off Or Dimmer', 'Tungsten and Platinum. 1, 2 or 5 channels, up to 6 kW a channel at 208–277 V.'],
       [null, 'heater-eclipse', 'Affinity Eclipse Controller', 'One Eclipse a channel. Heat and light set separately.'],
-      [cuts['w-manual-1ch-indoor-switch-image'], 'contain', 'Wall Switch', 'The local disconnect, where the code asks for one.'],
       ['w-bromic-heating-app-blog-image', 'cover', 'The Bromic App', 'Zones, schedules, timers and dimming. Alexa and Google.'],
     ];
-    const cw = (W - 2 * M - 3 * 0.35) / 4;
+    const cw = (W - 2 * M - (C.length - 1) * 0.35) / C.length;
     C.forEach(([im, mode, h, d], i) => {
       const x = M + i * (cw + 0.35);
       if (im) pic(s, im, x, 1.85, cw, 2.45, mode, 'controller');
@@ -425,7 +424,7 @@ async function main() {
   const ex3 = L.exercise({ section: 'Nine Spaces, The Right Heat', n: 3, minutes: 15, title: 'Build The Right Package',
     task: 'A 16 × 20 ft covered patio, white flush ceiling, 9 ft high, an 8 in cavity. They want it quiet and on their phone.',
     img: 'w-platinumelectricflushmountedw-lowclearancere',
-    notes: 'Fifteen minutes in pairs or threes. Work in order: heater, then mounting, then controller; the next slide shows the options. Model answer. 1, the heater: Platinum Electric 4500 W in white. 16 by 20 is 320 square feet; 320 divided by (143 times 0.85, 121.6) is 2.63, so three heaters. 2, the mounting: recessed flush with the low-clearance kit, which needs a 7.1 in cavity, so 8 inches works. Platinum 4500 W mounts at 8 to 10 ft, so 9 ft is right. 3, the controller: an Affinity 5-channel Dimmer with one heater a channel and the app; three dedicated circuits by a licensed electrician. An alternative: three Tungsten Select 6 kW in white (320 divided by 136 is 2.35, so three), recessed in the 7.5 in kit, on the same controller. Debrief: who forgot the wall switch or the circuits? App features need compatible Affinity controls, sold separately; it goes on the quote.' });
+    notes: 'Fifteen minutes in pairs or threes. Work in order: heater, then mounting, then controller; the next slide shows the options. Model answer. 1, the heater: Platinum Electric 4500 W in white. 16 by 20 is 320 square feet; 320 divided by (143 times 0.85, 121.6) is 2.63, so three heaters. 2, the mounting: recessed flush with the low-clearance kit, which needs a 7.1 in cavity, so 8 inches works. Platinum 4500 W mounts at 8 to 10 ft, so 9 ft is right. 3, the controller: an Affinity 5-channel Dimmer with one heater a channel and the app; three dedicated circuits by a licensed electrician. An alternative: three Tungsten Select 6 kW in white (320 divided by 136 is 2.35, so three), recessed in the 7.5 in kit, on the same controller. Debrief: who forgot the controller, the app or the circuits? App features need compatible Affinity controls, sold separately; it goes on the quote.' });
   {
     // three choices, in order, on the wash action panel
     const STEPS = [['Pick The Heater', 'Series, output and finish. Size it: seating area ÷ (heat area × 0.85), rounded up.'],
@@ -457,7 +456,7 @@ async function main() {
         ['recess-kit', null, 'Low-Clearance Recess Kit', 'Flush: 7.5 in Tungsten, 7.1 in Platinum'], ['single-post', null, 'Single Post', 'Tungsten Select, wiring inside']]],
       ['Pick The Controller', 5.25, [
         ['controller-onoff', null, 'Affinity On/Off', '1, 2 or 5 channels, up to 6 kW each'], ['controller-dimmer', null, 'Affinity Dimmer', 'Dimming, zones and schedules in the app'],
-        ['heater-eclipse', null, 'Affinity Eclipse Controller', 'One Eclipse a channel'], ['wall-switch', null, 'Wall Switch', 'The local disconnect']]],
+        ['heater-eclipse', null, 'Affinity Eclipse Controller', 'One Eclipse a channel']]],
     ];
     rows.forEach(([h, y, opts], r) => {
       rule(s, lx, y, W - 2 * M, HEX.INK, 0.75);

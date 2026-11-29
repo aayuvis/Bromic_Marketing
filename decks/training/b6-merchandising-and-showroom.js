@@ -241,7 +241,7 @@ async function main() {
     stat(s, '30 s', 'To warm up: medium wave infrared.', M, 1.9, 4.2, { size: 72, h: 1.15, lh: 0.4 });
     const K = [['controller-dimmer', 'On An Affinity Dimmer', 'Hand them the dimmer: up for a cold night, down for a mild one.'],
       ['mount-height', 'At Its Listed Height', 'Mounted as it would be at home, by a licensed electrician.'],
-      ['wall-switch', 'The Wall Switch Beside It', 'Switch it on in front of them.']];
+      ['app', 'The App On A Tablet', 'Set a zone and a schedule in front of them.']];
     K.forEach(([ic, h, d], i) => {
       const y = 3.85 + i * 1.0;
       L.icon(s, ic, M, y + 0.05, 0.5);
@@ -280,7 +280,7 @@ async function main() {
   // 17 · staff demo script
   {
     const s = L.content('A Live Demo', 'Staff Demo Script', 'Two Minutes, Five Moves',
-      'Every member of staff runs the same demo, in their own words. 0:00, ask the evening question: "When do you picture using it?" 0:15, ask the style question, and stand at the right display. 0:30, switch the heater on at the wall switch and let them stand under it; in about 30 seconds they feel it. 1:00, hand them the dimmer and the tablet: turn it down, set a zone, show a schedule. 1:30, close with the controls and the next step: every heater comes with its Affinity controls, app features need compatible Affinity controls sold separately, and here is the flyer with the QR code to Bromic\'s free design service. Switch the heater off when they leave. Never quote a price or a spec you are unsure of: "I\'ll confirm that for you." About 2 minutes.');
+      'Every member of staff runs the same demo, in their own words. 0:00, ask the evening question: "When do you picture using it?" 0:15, ask the style question, and stand at the right display. 0:30, switch the heater on from the app and let them stand under it; in about 30 seconds they feel it. 1:00, hand them the dimmer and the tablet: turn it down, set a zone, show a schedule. 1:30, close with the controls and the next step: every heater comes with its Affinity controls, app features need compatible Affinity controls sold separately, and here is the flyer with the QR code to Bromic\'s free design service. Switch the heater off when they leave. Never quote a price or a spec you are unsure of: "I\'ll confirm that for you." About 2 minutes.');
     const S = [['0:00', 'Ask The Evening', '"When do you picture using it?"'],
       ['0:15', 'Ask The Style', '"How would you describe the style of your space?"'],
       ['0:30', 'Switch It On', '"Stand here. You\'ll feel it in about 30 seconds."'],
@@ -302,7 +302,7 @@ async function main() {
     task: 'In pairs, run the demo script on a customer, then swap. Keep it to two minutes.',
     steps: ['The customer names their space and style; the dealer asks both questions.', 'The dealer switches the heater on (or mimes it) and hands over the dimmer and the tablet.', 'The dealer closes with the controls and the flyer, before the two minutes are up.', 'The customer scores out of 3, then swap roles.'],
     img: 'w-eclipse-electric-w-bromic-heating-app',
-    notes: 'Give 6 minutes: about 2 each way plus a minute to debrief. Use the store\'s live heater if you have one; otherwise mime the switch and use a phone for the app. Time it with a phone. Scoring, 1 point each: both questions asked before any product is named; the customer was handed the controls (dimmer or app) rather than watching; the close named the controls, said app features need compatible Affinity controls sold separately, and handed over the flyer with its QR code. A model run: "When do you picture using it?" "Evenings on the terrace." "And the style?" "Modern." Walk to Platinum and Eclipse, switch on at the wall switch, "stand here, you\'ll feel it in about 30 seconds", hand over the dimmer, set the dining zone on the tablet, then: "It comes with its Affinity controls; the app needs compatible Affinity controls, sold separately. Scan this and our design team will plan your space, free." Debrief: who ran over time, and where?' });
+    notes: 'Give 6 minutes: about 2 each way plus a minute to debrief. Use the store\'s live heater if you have one; otherwise use a phone for the app. Time it with a phone. Scoring, 1 point each: both questions asked before any product is named; the customer was handed the controls (dimmer or app) rather than watching; the close named the controls, said app features need compatible Affinity controls sold separately, and handed over the flyer with its QR code. A model run: "When do you picture using it?" "Evenings on the terrace." "And the style?" "Modern." Walk to Platinum and Eclipse, switch on from the app, "stand here, you\'ll feel it in about 30 seconds", hand over the dimmer, set the dining zone on the tablet, then: "It comes with its Affinity controls; the app needs compatible Affinity controls, sold separately. Scan this and our design team will plan your space, free." Debrief: who ran over time, and where?' });
 
   // 19 · divider
   L.divider({ n: '04', title: 'Out The *Door*', line: 'Seasonal resets, the flyer and the brochure.', img: 'l-007-039',

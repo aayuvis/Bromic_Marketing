@@ -321,11 +321,10 @@ async function main() {
   // 21 · heat and controls on the first quote
   {
     const s = L.content('The First Quote', 'The First Quote', 'Heat And Controls On The First Quote',
-      'Every heater on a quote has its control next to it. For Tungsten and Platinum that is an Affinity On/Off or Dimmer controller, 1, 2 or 5 channels, each up to 6 kW at 208 to 277 V as the local disconnect where code asks for one. Eclipse takes the Affinity Eclipse controller, or the Eclipse Dimmer Controller with remote. Wi-Fi and app features need compatible Affinity controls, sold separately; say so on the quote. Wiring is by a licensed electrician on a dedicated circuit; permit and GFCI rules vary by jurisdiction.');
+      'Every heater on a quote has its control next to it. For Tungsten and Platinum that is an Affinity On/Off or Dimmer controller, 1, 2 or 5 channels, each up to 6 kW at 208 to 277 V. Eclipse takes the Affinity Eclipse controller, or the Eclipse Dimmer Controller with remote. Wi-Fi and app features need compatible Affinity controls, sold separately; say so on the quote. Wiring is by a licensed electrician on a dedicated circuit; permit and GFCI rules vary by jurisdiction.');
     const lines = [
       ['The heaters', 'Sized to the seating area, at the right mounting height.'],
       ['The controls', 'Affinity On/Off or Dimmer for Tungsten and Platinum; the Eclipse controller for Eclipse.'],
-      ['A wall switch', 'The local disconnect, where the code asks for one.'],
       ['The pre-wire', 'A dedicated circuit to every heater position, by a licensed electrician.'],
       ['The app set-up', 'Zones and schedules on the customer\'s phone at handover.'],
     ];
@@ -337,7 +336,7 @@ async function main() {
       H1(s, h, { x: M + 0.75, y: y + 0.12, w: 2.0, h: 0.5, fontSize: 19 });
       T(s, d, { x: M + 2.85, y: y + 0.14, w: 3.75, h: 0.8, fontSize: 13 });
     });
-    rule(s, M, 1.85 + 5 * 0.97, 6.6);
+    rule(s, M, 1.85 + lines.length * 0.97, 6.6);
     pic(s, 'w-affinity-dimmer-5ch', 7.7, 1.75, 5.0, 4.45, 'contain', 'photo');
     rule(s, 7.7, 6.3, 5.0, HEX.LINE);
     T(s, 'Affinity Smart-Heat Dimmer, 5 channels. Wi-Fi and app features need compatible Affinity controls, sold separately.', { x: 7.7, y: 6.38, w: 5.0, h: 0.45, fontSize: 10, color: HEX.STEEL });

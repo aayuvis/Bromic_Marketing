@@ -158,7 +158,7 @@ const html = `<!doctype html><html lang="en-US"><head><meta charset="utf-8">
     <h2 class="didot">Designed To Fit. Built To Perform.</h2>
     <p class="lede">Picture your buyers on their first evening at home, stepping outside after dinner to a patio that is already warm. That evening starts at rough-in, with a few circuits, boxes and blocking that cost little while the ceiling is open and save a callback later.</p>
     <p>Fewer than one in four homeowners prioritize heating at planning.<sup>1</sup> Many of the rest ask for it once the drywall, soffits and stone are finished, and by then it means opening a finished ceiling, running surface conduit and placing the heater wherever the wire reaches instead of over the table.</p>
-    <p>A pre-wire package of circuits, boxes, blocking and a switch box can be sold at the options stage even when the heaters are bought later, so your buyers move into an outdoor space that is ready for warmth whenever they choose.</p>
+    <p>A pre-wire package of circuits, boxes and blocking can be sold at the options stage even when the heaters are bought later, so your buyers move into an outdoor space that is ready for warmth whenever they choose.</p>
   </div>
   <div class="caption cap-spread"><b>Flush in the ceiling</b> – heaters recessed into a porch ceiling, the detail buyers notice in the model home.</div>
   <div class="pull"><q>A heater planned at the drawing stage sits exactly over the table, flush in a clean ceiling, with nothing to patch.</q></div>
@@ -167,7 +167,7 @@ const html = `<!doctype html><html lang="en-US"><head><meta charset="utf-8">
   <div class="steps">
     <div class="step"><span class="no">1</span><span class="t">Plans</span><span class="who">Builder, designer, Bromic design service</span><span class="d">Heated zones, heater type and count, mount type, fuel.</span></div>
     <div class="step"><span class="no">2</span><span class="t">Pre-framing</span><span class="who">Framer, builder</span><span class="d">Recess openings, blocking, ceiling build-up.</span></div>
-    <div class="step"><span class="no">3</span><span class="t">Electrical</span><span class="who">Licensed electrician</span><span class="d">Circuits, boxes, control runs, switch location, panel capacity.</span></div>
+    <div class="step"><span class="no">3</span><span class="t">Electrical</span><span class="who">Licensed electrician</span><span class="d">Circuits, boxes, control runs, controller location, panel capacity.</span></div>
     <div class="step"><span class="no">4</span><span class="t">Gas</span><span class="who">Licensed gas fitter</span><span class="d">Line size, stub-out, shut-off.</span></div>
     <div class="step"><span class="no">5</span><span class="t">Inspection</span><span class="who">AHJ</span><span class="d">Inspect before close-in.</span></div>
     <div class="step"><span class="no">6</span><span class="t">Trim-out</span><span class="who">Electrician, gas fitter</span><span class="d">Heaters, recess kits, controllers, commissioning.</span></div>

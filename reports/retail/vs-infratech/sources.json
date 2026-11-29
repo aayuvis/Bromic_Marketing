@@ -1,7 +1,7 @@
 {
  "_readme": "Internal: the source of every fact on Bromic-Vs-Infratech.pdf, page by page, for the Specification and compliance review. Not printed and not published. Built by build.js.",
  "needs_approval": "Specification and compliance",
- "built": "2026-11-23",
+ "built": "2026-11-29",
  "facts": [
   {
    "page": 1,

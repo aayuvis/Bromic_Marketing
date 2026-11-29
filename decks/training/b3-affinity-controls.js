@@ -62,12 +62,12 @@ async function main() {
 
   // 7 · The line-up
   { const s = L.content('The Line-Up', 'The Line-Up', 'Meet The Affinity Family',
-    'On/Off: switches heaters by channel, in 1, 2 or 5 channels. Dimmer: the same channels, with output from 0 to 100% in 1% steps – the one we recommend for Tungsten and Platinum electric. Eclipse controller: made for Eclipse, one Eclipse a channel, heat and light set separately in the app. Manual wall switch: 20 A, 120–277 V, single or dual, the simple local switch. All controllers are IP54 and connect over 2.4 GHz Wi-Fi and Bluetooth. Controller capacities are still to be confirmed by the Product team, so check the current cut sheet before you commit a design.');
+    'On/Off: switches heaters by channel, in 1, 2 or 5 channels. Dimmer: the same channels, with output from 0 to 100% in 1% steps – the one we recommend for Tungsten and Platinum electric. Eclipse controller: made for Eclipse, one Eclipse a channel, heat and light set separately in the app. The Bromic Smart-Heat app runs zones, schedules and timers. All controllers are IP54 and connect over 2.4 GHz Wi-Fi and Bluetooth. Controller capacities are still to be confirmed by the Product team, so check the current cut sheet before you commit a design.');
     const items = [['w-affinity-onoff', 'On/Off', '1, 2 or 5 channels. Switches each zone on and off.'], ['w-affinity-dimmer-2ch-2', 'Dimmer', '1, 2 or 5 channels. Dims in 1% steps.'],
-      ['w-eclipse-electric-w-bromic-heating-app', 'Eclipse Controller', 'One Eclipse a channel. Heat and light from the app.'], ['w-manual-1ch-indoor-switch-image', 'Wall Switch', '20 A, 120–277 V. Single or dual.']];
+      ['w-eclipse-electric-w-bromic-heating-app', 'Eclipse Controller', 'One Eclipse a channel. Heat and light from the app.'], ['w-bromic-heating-app-blog-image', 'Bromic App', 'Zones, schedules and timers from a phone.']];
     // the range page: the controls themselves on white, side by side; the name in Didot over a rule, one line
     const cw = (W - 2 * M - 3 * 0.3) / 4;
-    items.forEach(([img, t, b], i) => { const x = M + i * (cw + 0.3); pic(s, img, x, 1.85, cw, 3.2, img.includes('eclipse') ? 'cover' : 'contain', 'controller-' + i);
+    items.forEach(([img, t, b], i) => { const x = M + i * (cw + 0.3); pic(s, img, x, 1.85, cw, 3.2, /eclipse|app/.test(img) ? 'cover' : 'contain', 'controller-' + i);
       rule(s, x, 5.25, cw, i === 1 ? HEX.FLAME : HEX.INK, i === 1 ? 2 : 0.75);
       H1(s, t, { x, y: 5.37, w: cw, h: 0.45, fontSize: 22 }); T(s, b, { x, y: 5.85, w: cw, h: 0.85, fontSize: 14 }); }); }
 
@@ -89,8 +89,8 @@ async function main() {
       T(s, sub, { x: M + 1.4, y: y + 0.45, w: 5.0, h: 0.3, fontSize: 12, color: HEX.STEEL });
       T(s, ctl, { x: 7.0, y: y + 0.06, w: 5.7, h: 0.72, fontSize: 14, color: HEX.INK, valign: 'middle' });
       rule(s, M, y + 0.82, W - 2 * M, 'C9C9C6', 0.75); });
-    L.icon(s, 'wall-switch', M, 6.5, 0.38);
-    T(s, 'Add a manual wall switch where the code asks for a local disconnect.', { x: M + 0.5, y: 6.55, w: 9, h: 0.3, fontSize: 12, color: HEX.STEEL }); }
+    L.icon(s, 'app', M, 6.5, 0.38);
+    T(s, 'Every heater runs on its Affinity controller and the Bromic Smart-Heat app.', { x: M + 0.5, y: 6.55, w: 9, h: 0.3, fontSize: 12, color: HEX.STEEL }); }
 
   // 9 · Channels and capacity
   { const s = L.content('The Line-Up', 'Channels And Capacity', 'Up To 6 kW A Channel',
@@ -179,8 +179,8 @@ async function main() {
 
   // 18 · The quote
   { const s = L.content('Quoting Controls', 'Recommended Controls & Accessories', 'Five Lines On Every Quote',
-    'Build every quote in this order. The heaters. The Affinity controller, sized by channels. A manual wall switch where the code asks for a local disconnect. The expansion board if a 1- or 2-channel controller goes to a building system. And the circuit, wired by a licensed electrician on a dedicated circuit – check with the local authority for permits. Say once, clearly: Wi-Fi and app features need compatible Affinity controls, sold separately.');
-    const lines = [['Heaters', 'Model, output, finish'], ['Affinity controller', 'On/Off, Dimmer or Eclipse – 1, 2 or 5 channels'], ['Manual wall switch', 'Where the code asks for a local disconnect'],
+    'Build every quote in this order. The heaters. The Affinity controller, sized by channels. The Bromic Smart-Heat app, with the note that Wi-Fi and app features need compatible Affinity controls. The expansion board if a 1- or 2-channel controller goes to a building system. And the circuit, wired by a licensed electrician on a dedicated circuit – check with the local authority for permits. Say once, clearly: Wi-Fi and app features need compatible Affinity controls, sold separately.');
+    const lines = [['Heaters', 'Model, output, finish'], ['Affinity controller', 'On/Off, Dimmer or Eclipse – 1, 2 or 5 channels'], ['Bromic Smart-Heat app', 'Zones and schedules; compatible Affinity controls'],
       ['Expansion board', 'For a BMS on a 1- or 2-channel controller'], ['Circuit and install', 'Licensed electrician, dedicated circuit']];
     // the quote as a sheet: a dark header, five numbered lines under hairlines
     box(s, M, 1.85, 7.4, 0.42, HEX.INK, 'quote-head');

@@ -131,7 +131,7 @@ const p5 = `<section class="page p5">
       ${row('Mounting', 'Wall or ceiling bracket', `Recess kit${sup(6)}`, 'Recess kit; Eclipse on single, double or curved pole')}
       ${row('Controls (required)', 'Affinity Smart-Heat On/Off controller', 'Affinity Smart-Heat Dimmer controller + Bromic Smart-Heat app (schedules, timers)', `Affinity Dimmer controller (Platinum) + Affinity Eclipse controller + app with zones; integration with Control4, Crestron or Lutron where the home has it (compatibility varies; may need extra integration hardware)${sup(5)}`)}
       ${row('Zones', 'One', 'One or two', 'Two or more (dining, lounge)')}
-      ${row('Pre-wire scope', 'Dedicated circuit(s), box at heater, box at switch', 'Dedicated circuits, recess framing and blocking, controller location, Wi-Fi coverage', 'As Better, plus pendant structure, extra zone circuits, integrator coordination')}
+      ${row('Pre-wire scope', 'Dedicated circuit(s), box at heater, controller location', 'Dedicated circuits, recess framing and blocking, controller location, Wi-Fi coverage', 'As Better, plus pendant structure, extra zone circuits, integrator coordination')}
       ${row('Price · cost · lead time', TC, TC, TC)}
       </tbody>
     </table>
@@ -150,10 +150,10 @@ const p6 = `<section class="page p6">
   <div class="x tg blk">
     <span class="label">Good</span>
     <h2>Warmth Where Everyone Sits</h2>
-    <p class="lede">A wall- or ceiling-mounted Platinum heater is aimed at the table and runs on one zone, with one switch and one controller. It is the simplest pre-wire and the easiest line to add to the options sheet, and Marine variants suit coastal lots.${sup(5)}</p>
+    <p class="lede">A wall- or ceiling-mounted Platinum heater is aimed at the table and runs on one zone, with one controller and the Bromic Smart-Heat app. It is the simplest pre-wire and the easiest line to add to the options sheet, and Marine variants suit coastal lots.${sup(5)}</p>
     <div class="rows tierrows">
       <div><b>Controls</b><span>Affinity Smart-Heat On/Off controller and the Bromic Smart-Heat app</span></div>
-      <div><b>Pre-wire</b><span>Dedicated circuit(s), box at heater, box at switch</span></div>
+      <div><b>Pre-wire</b><span>Dedicated circuit(s), box at heater, controller location</span></div>
     </div>
   </div>
   ${photo(I('better'), 'b6', '50% 50%')}

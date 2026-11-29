@@ -755,12 +755,12 @@ const CD = (n) => require('path').join(__dirname, 'img', 'commercial-deck', 'cd-
 
   {
     const s = L.content('About Bromic', 'Controls', 'Affinity Smart-Heat Controls',
-      'Every heater is specified with its controls. Affinity On/Off and Dimmer controllers come in 1, 2 or 5 channels, each channel up to 6 kW at 208–277 V, so one 6 kW heater a channel. The Affinity Eclipse controller runs heat and light separately. A manual wall switch acts as the local disconnect where the code asks for one. The Bromic app adds zones, schedules and timers, with Amazon Alexa and Google Assistant, and Control4, Crestron and Lutron integration; compatibility varies by system and may need extra hardware. Wi-Fi and app features need compatible Affinity controls, sold separately.');
+      'Every heater is specified with its controls. Affinity On/Off and Dimmer controllers come in 1, 2 or 5 channels, each channel up to 6 kW at 208–277 V, so one 6 kW heater a channel. The Affinity Eclipse controller runs heat and light separately. Where the electrical code requires a local disconnecting means, the electrician provides it. The Bromic app adds zones, schedules and timers, with Amazon Alexa and Google Assistant, and Control4, Crestron and Lutron integration; compatibility varies by system and may need extra hardware. Wi-Fi and app features need compatible Affinity controls, sold separately.');
     // the controller cut out on white, four controls each with its own mark, the app photograph bled right
     pic(s, 'w-affinity-dimmer-5ch', M, 1.9, 2.9, 4.0, 'contain');
     cap(s, 'Affinity Dimmer, 5 channels', M, 5.95, 2.9, { fontSize: 10, h: 0.25 });
     [['controller-dimmer', 'On/Off or Dimmer', '1, 2 or 5 channels, up to 6 kW a channel at 208–277 V'], ['heater-eclipse', 'Eclipse controller', 'Heat and light set separately'],
-      ['wall-switch', 'Manual wall switch', 'The local disconnect'], ['app', 'App', 'Zones, schedules, timers, voice and home systems']].forEach(([ic, h, b], i) => {
+      ['app', 'The Bromic App', 'Zones, schedules and timers'], ['voice', 'Voice And Home Systems', 'Alexa, Google Assistant, Control4, Crestron, Lutron']].forEach(([ic, h, b], i) => {
       const x = 3.85, y = 1.9 + i * 1.02;
       icon(s, ic, x, y + 0.14, 0.5);
       block(s, x + 0.7, y, 4.0, h, b, { ls: 18, lh: 0.4, bh: 0.5, bs: 13 });
