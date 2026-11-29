@@ -556,7 +556,7 @@ def radiant(t, strength, size=(1920, 1080), crop=None):
     for i in range(14):
         k0, k1 = i / 14, (i + 1) / 14; z0, z1 = -0.03 - 0.95 * k0, -0.03 - 0.95 * k1; w0, w1 = 0.66 + 0.5 * k0, 0.66 + 0.5 * k1
         q = [proj(t, p, crop=crop) for p in ((-w0, 0.0, z0), (w0, 0.0, z0), (w1, 0.0, z1), (-w1, 0.0, z1))]
-        a = strength * 0.20 * (1 - k0) ** 1.6 * (0.92 + 0.08 * math.sin(t * 3 + i))
+        a = strength * 0.10 * (1 - k0) ** 2.0 * (0.92 + 0.08 * math.sin(t * 3 + i))
         if all(q): d.polygon([(p[0], p[1]) for p in q], fill=(255, 120, 50, int(255 * a)))
     return reduce(L, size).filter(ImageFilter.GaussianBlur(18))
 def legend5(d, a, x, y, dark=False):
