@@ -289,20 +289,20 @@ Gasten blijven zitten als ze erop kunnen rekenen dat ze het comfortabel hebben, 
 | Verwarmde zitplaatsen | 40 |
 | Beurten per avond | 1,5 |
 | Gemiddelde besteding | $ 45 |
-| Extra avonden per jaar | 60 |
+| Extra avonden per jaar | 120 (4 maanden) |
 | Bezette verwarmde zitplaatsen | 50% |
-| Extra omzet | 40 × 1,5 × $ 45 × 60 × 50% = $ 81.000 |
-| Dekkingsbijdrage bij 30% marge | $ 24.300 |
-| Gebruikskosten: 7 × Platinum Electric 4500 W, 5 uur, 60 avonden, tegen 14,07 dollarcent/kWh | 9.450 kWh = $ 1.330[^s18] |
-| Nettowinst per jaar | $ 22.970 |
+| Extra omzet | 40 × 1,5 × $ 45 × 120 × 50% = $ 162.000 |
+| Dekkingsbijdrage bij 30% marge | $ 48.600 |
+| Gebruikskosten: 7 × Platinum Electric 4500 W, 5 uur, 120 avonden, tegen 14,07 dollarcent/kWh | 18.900 kWh = $ 2.659[^s18] |
+| Nettowinst per jaar | $ 45.941 |
 
 **Terugverdientijd, naar bezetting van de verwarmde zitplaatsen**
 
 | Bezet | Terugverdientijd |
 |---|---|
-| Een kwart | 38,8 maanden |
-| De helft | 18,3 maanden |
-| Driekwart | 12,0 maanden |
+| Een kwart | 19,4 maanden |
+| De helft | 9,1 maanden |
+| Driekwart | 6,0 maanden |
 
 Op basis van een Amerikaanse plaatsvervangende installatieprijs van $ 35.000 voor verwarmers, Affinity Smart-Heat-bediening, bekabeling en vergunningen; dat is geen prijs van Bromic. De bedragen zijn een Amerikaans voorbeeld; wij rekenen niet in euro's. Beurten, besteding, avonden en marge zijn planningsaannames; uw kassasysteem en de weersgebonden sluitingen van vorig jaar geven uw eigen cijfers. De [ROI-calculator](asset:A21) rekent het voor uw locatie door. [[VERIFY: installatiekosten per verwarmer — Hospitality sales]] [[VERIFY: richtwaarden voor beurten, besteding en seizoensverlenging per klimaat — Hospitality sales]]
 

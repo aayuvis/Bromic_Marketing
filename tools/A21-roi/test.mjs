@@ -9,36 +9,36 @@ const climate = JSON.parse(readFileSync(new URL('./climate.json', import.meta.ur
 const city = (id) => climate.cities.find((c) => c.id === id);
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b} (±${tol})`);
 
-test('1. COM-IN-01 worked example: $81,000 revenue, $24,300 margin, $1,330 running, about 18.3 months', () => {
+test('1. COM-IN-01 worked example: $162,000 revenue, $48,600 margin, $2,659 running, about 9.1 months', () => {
   const r = roi(defaults(cfg), cfg); // the config defaults ARE the article's inputs (templates/calculation-model.md)
   assert.equal(r.ok, true);
-  near(r.revenue, 81000, 1e-6, 'added revenue'); // 40 × 1.5 × $45 × 60 × 0.5
-  near(r.margin, 24300, 1e-6, 'added margin'); // × 30%
-  near(r.kwh, 9450, 1e-9, 'kWh'); // 7 × 4.5 kW × 5 h × 60
-  near(r.running, 1330, 0.5, 'running cost'); // × $0.1407 = $1,329.62
-  near(r.net, 22970, 0.5, 'net annual gain');
-  near(r.payback_months, 18.3, 0.05, 'payback'); // $35,000 ÷ $1,914.2
-  near(r.payback_on_margin_only, 17.3, 0.05, 'margin before running cost');
-  near(r.payback_on_revenue, 5.2, 0.05, 'on revenue');
-  near(r.per_seat, 2025, 1e-6, 'a heated seat a season'); // $81,000 ÷ 40 seats, the page's second line
+  near(r.revenue, 162000, 1e-6, 'added revenue'); // 40 × 1.5 × $45 × 120 × 0.5
+  near(r.margin, 48600, 1e-6, 'added margin'); // × 30%
+  near(r.kwh, 18900, 1e-9, 'kWh'); // 7 × 4.5 kW × 5 h × 120
+  near(r.running, 2659, 0.5, 'running cost'); // × $0.1407 = $2,659.23
+  near(r.net, 45941, 0.5, 'net annual gain');
+  near(r.payback_months, 9.1, 0.05, 'payback'); // $35,000 ÷ $3,828.4
+  near(r.payback_on_margin_only, 8.6, 0.05, 'margin before running cost');
+  near(r.payback_on_revenue, 2.6, 0.05, 'on revenue');
+  near(r.per_seat, 4050, 1e-6, 'a heated seat a season'); // $162,000 ÷ 40 seats, the page's second line
   assert.match(r.controls, /Affinity/);
 });
-test('2. COM-IN-01 sensitivity table: 25% → about 39 months, 75% → about 12', () => {
+test('2. COM-IN-01 sensitivity table: 25% → about 19.4 months, 75% → about 6.0', () => {
   const r = roi(defaults(cfg), cfg);
   const [lo, mid, hi] = r.sensitivity;
-  near(lo.revenue, 40500, 1e-6, '25% revenue');
-  near(lo.net, 10820, 0.5, '25% net');
-  near(lo.payback_months, 38.8, 0.05, '25% payback');
+  near(lo.revenue, 81000, 1e-6, '25% revenue');
+  near(lo.net, 21641, 0.5, '25% net');
+  near(lo.payback_months, 19.4, 0.05, '25% payback');
   near(mid.payback_months, r.payback_months, 1e-9, '50% matches the main result');
-  near(hi.revenue, 121500, 1e-6, '75% revenue');
-  near(hi.net, 35120, 0.5, '75% net');
-  near(hi.payback_months, 12.0, 0.05, '75% payback');
-  near(r.capture_for_12_months, 74.8, 0.1, 'capture for a one-year payback');
+  near(hi.revenue, 243000, 1e-6, '75% revenue');
+  near(hi.net, 70241, 0.5, '75% net');
+  near(hi.payback_months, 6.0, 0.05, '75% payback');
+  near(r.capture_for_12_months, 38.7, 0.1, 'capture for a one-year payback');
 });
 test('3. No heaters to run, a different margin: running cost falls out, payback follows the margin', () => {
-  const r = roi({ ...defaults(cfg), heaters: 0, margin_pct: 60, installed_cost: 48600 }, cfg);
+  const r = roi({ ...defaults(cfg), heaters: 0, margin_pct: 60, installed_cost: 97200 }, cfg);
   assert.equal(r.running, 0);
-  near(r.margin, 48600, 1e-6, 'margin');
+  near(r.margin, 97200, 1e-6, 'margin');
   near(r.payback_months, 12, 1e-9, 'exactly a year');
   near(r.capture_for_12_months, 50, 1e-9, 'capture needed for a one-year payback');
 });
@@ -78,17 +78,17 @@ test('6. Season, auto heaters and cost per heater: March and November, 7 days �
   assert.equal(none.ok, false);
 });
 
-test('7. The page\'s four inputs: blank project cost is sized from the seats and still gives 18.3 months', () => {
+test('7. The page\'s four inputs: blank project cost is sized from the seats and still gives 9.1 months', () => {
   const d = defaults(cfg);
-  const r = roi({ heated_seats: 40, average_check: 45, extra_nights: 60, installed_cost: '', heaters: '', installed_per_heater: cfg.investment.installed_per_heater.value }, cfg);
+  const r = roi({ heated_seats: 40, average_check: 45, extra_nights: 120, installed_cost: '', heaters: '', installed_per_heater: cfg.investment.installed_per_heater.value }, cfg);
   assert.equal(r.ok, true);
   assert.equal(r.input.heaters, 7);
   assert.equal(r.input.installed_cost, 35000);
-  near(r.payback_months, 18.3, 0.05, 'payback');
+  near(r.payback_months, 9.1, 0.05, 'payback');
   assert.equal(r.input.margin_pct, d.margin_pct);
   assert.equal(r.input.capture_pct, d.capture_pct);
   assert.equal(r.input.turns_per_night, d.turns_per_night);
-  const own = roi({ heated_seats: 40, average_check: 45, extra_nights: 60, installed_cost: '42000', heaters: '', installed_per_heater: 5000 }, cfg);
+  const own = roi({ heated_seats: 40, average_check: 45, extra_nights: 120, installed_cost: '42000', heaters: '', installed_per_heater: 5000 }, cfg);
   assert.equal(own.input.installed_cost, 42000, 'a typed quote wins over the placeholder');
   const [q, t, b] = r.sensitivity.map((s) => s.payback_months);
   assert.ok(q > t && t > b, 'quiet pays back slower than typical, busy faster');
@@ -137,13 +137,13 @@ test('9. The rule: the comfort zone with heaters, evening = low + 0.35 × (high 
   assert.equal(n('chicago'), 115);
 });
 
-test('10. A city fills the nights; a typed number overrides it; not sure keeps 60 nights and 18.3 months', () => {
+test('10. A city fills the nights; a typed number overrides it; not sure is 4 months, 120 nights and 9.1 months', () => {
   const base = { heated_seats: 40, average_check: 45, installed_cost: '', heaters: '', installed_per_heater: 5000 };
   const chi = climateNights(city('chicago'), cfg).nights;
   const r = roi({ ...base, extra_nights: chi }, cfg);
   assert.equal(r.input.extra_nights, 115);
-  assert.ok(r.payback_months < 18.3, 'more nights pay back sooner');
+  assert.ok(r.payback_months > 9.1, 'fewer nights than the default pay back later');
   assert.equal(roi({ ...base, extra_nights: 90 }, cfg).input.extra_nights, 90, 'typed override');
-  assert.equal(defaults(cfg).extra_nights, 60, 'not sure: the worked example');
-  near(roi({ ...base, extra_nights: defaults(cfg).extra_nights }, cfg).payback_months, 18.3, 0.05, 'default payback');
+  assert.equal(defaults(cfg).extra_nights, 120, 'not sure: 4 months, the worked example');
+  near(roi({ ...base, extra_nights: defaults(cfg).extra_nights }, cfg).payback_months, 9.1, 0.05, 'default payback');
 });

@@ -28,7 +28,7 @@ sources:
     title: "Restaurant patio heater ROI: payback, worked example (COM-IN-01, draft)"
     year: 2026
     url: content/articles/COM-IN-01-patio-heater-roi-restaurant-payback.md
-    supports: "Worked example and its assumptions: 40 seats × 1.5 turns × $45 × 60 nights × 50% capture = $81,000"
+    supports: "Worked example and its assumptions: 40 seats × 1.5 turns × $45 × 120 nights × 50% capture = $162,000"
     verified: true
   - id: s2
     publisher: NOAA National Centers for Environmental Information (US); Environment and Climate Change Canada; Bureau of Meteorology; NIWA; Met Office; KNMI; Deutscher Wetterdienst; Météo-France; AEMET and the other national services named per city
@@ -73,11 +73,11 @@ mildere avonden, de helft ervan. Onder 7 °C is het zelfs met heaters te koud om
 zonder verwarming: geen van beide telt. Het totaal wordt afgerond op vijf: Chicago komt op zo'n 115 avonden (mei en oktober
 helemaal, de helft van april, een deel van juni tot september), San Diego op zo'n 260, Miami op zo'n 55. De
 drempels en aandelen zijn onze werkaannames, gemarkeerd als [[VERIFY: comfortdrempels — Product team / Hospitality sales]].
-Weet u het niet? De pagina houdt de 60 avonden van het rekenvoorbeeld aan, en een getal dat u typt gaat altijd voor.
+Weet u het niet? De pagina gaat uit van 4 maanden, 120 avonden, het getal van het rekenvoorbeeld, en een getal dat u typt gaat altijd voor.
 
 ## Wat u ontdekt
 
-"Terugverdiend in ongeveer 18,3 maanden" in het rekenvoorbeeld, met één regel eronder: wat een verwarmde plaats per seizoen
+"Terugverdiend in ongeveer 9,1 maanden" in het rekenvoorbeeld, met één regel eronder: wat een verwarmde plaats per seizoen
 opbrengt en wat u per jaar overhoudt na eten, drinken, personeel en stroom. Daaronder de terugverdientijd bij een rustig, gewoon of
 druk terras (een kwart, de helft of driekwart van de verwarmde plaatsen bezet). Als u uw gegevens deelt, voegt het volledige rapport
 de berekening regel voor regel toe, de maandtabel van de stad met de regel en de bron, waar elke extra euro naartoe gaat, de kaspositie over drie jaar, de verwarmers en de bediening

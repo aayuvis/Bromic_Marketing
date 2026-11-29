@@ -99,15 +99,15 @@ Zusätzliche Abende sind der einfachste Fall. Verlängern die Heizstrahler statt
 
 Dieses Beispiel dient der Veranschaulichung, mit US-Werten in US-Dollar; jede Größe ist so gewählt, dass sie die Methode zeigt, und es ist weder als Richtwert noch als Versprechen zu lesen. Setzen Sie für Ihren Betrieb Ihre eigenen Werte in Euro und Ihren Strompreis je kWh ein. [[VERIFY: Richtwerte — Vertrieb Gastronomie]]
 
-**Annahmen (US-Beispiel):** 40 beheizte Plätze; 1,5 Belegungen pro Abend; 45 US-$ durchschnittlicher Bon; 60 zusätzliche Abende im Jahr; 50 % der Plätze besetzt; 30 % Deckungsbeitrag; sieben Platinum Smart-Heat® Electric 4500 W mit Affinity Smart-Heat® On/Off- oder Dimmer-Steuerung und einem Wandschalter, an diesen Abenden je 5 Stunden in Betrieb; Strom zu 14,07 US-Cent/kWh, dem US-Durchschnitt für Gewerbekunden von Januar bis Mai 2026[^s2]; Installationskosten 35.000 US-$ (7 × 5.000 US-$, ein Platzhalter für ein vollständiges Angebot einschließlich Steuerung, Verkabelung und Genehmigungen, kein Bromic-Preis). [[VERIFY: Installationskosten je Heizstrahler — Vertrieb Gastronomie]]
+**Annahmen (US-Beispiel):** 40 beheizte Plätze; 1,5 Belegungen pro Abend; 45 US-$ durchschnittlicher Bon; 120 zusätzliche Abende im Jahr (4 Monate, die Voreinstellung des Rechners, wenn keine Stadt gewählt ist); 50 % der Plätze besetzt; 30 % Deckungsbeitrag; sieben Platinum Smart-Heat® Electric 4500 W mit Affinity Smart-Heat® On/Off- oder Dimmer-Steuerung und einem Wandschalter, an diesen Abenden je 5 Stunden in Betrieb; Strom zu 14,07 US-Cent/kWh, dem US-Durchschnitt für Gewerbekunden von Januar bis Mai 2026[^s2]; Installationskosten 35.000 US-$ (7 × 5.000 US-$, ein Platzhalter für ein vollständiges Angebot einschließlich Steuerung, Verkabelung und Genehmigungen, kein Bromic-Preis). [[VERIFY: Installationskosten je Heizstrahler — Vertrieb Gastronomie]]
 
-Sieben Heizstrahler ergeben sich aus der Auslegung für 40 Plätze: 40 × ca. 1,9 m² je Platz = ca. 74 m²[^s5], ÷ (13,3 m² Heizfläche[^s3] × 0,85 für eine teilweise überdachte Terrasse an kühlen Abenden) = 6,6, aufgerundet 7. Tungsten Select mit 6 kW schafft es mit sechs: ca. 74 m² ÷ (ca. 14,9 m²[^s6] × 0,85) = 5,9, aufgerundet 6, bei 6 × 6 kW × 5 h × 60 Abende = 10.800 kWh Verbrauch im Jahr. Siehe [wie viele Heizstrahler eine Terrasse mit 40 Plätzen braucht](item:COM-IN-KB1).
+Sieben Heizstrahler ergeben sich aus der Auslegung für 40 Plätze: 40 × ca. 1,9 m² je Platz = ca. 74 m²[^s5], ÷ (13,3 m² Heizfläche[^s3] × 0,85 für eine teilweise überdachte Terrasse an kühlen Abenden) = 6,6, aufgerundet 7. Tungsten Select mit 6 kW schafft es mit sechs: ca. 74 m² ÷ (ca. 14,9 m²[^s6] × 0,85) = 5,9, aufgerundet 6, bei 6 × 6 kW × 5 h × 120 Abende = 21.600 kWh Verbrauch im Jahr. Siehe [wie viele Heizstrahler eine Terrasse mit 40 Plätzen braucht](item:COM-IN-KB1).
 
-- Mehrumsatz: 40 × 1,5 × 45 US-$ × 60 × 0,5 = **81.000 US-$ im Jahr**
-- Mehrdeckungsbeitrag: 81.000 US-$ × 30 % = **24.300 US-$**
-- Betriebskosten: 7 × 4,5 kW × 5 h × 60 Abende = 9.450 kWh × 0,1407 US-$ = **1.330 US-$** (mit Ihrem Tarif: 9.450 kWh × Ihr Preis je kWh)
-- Jährlicher Nettogewinn: 24.300 US-$ − 1.330 US-$ = **22.970 US-$**, also rund 1.914 US-$ im Monat
-- Amortisation: 35.000 US-$ ÷ 1.914 US-$ = **rund 18,3 Monate**
+- Mehrumsatz: 40 × 1,5 × 45 US-$ × 120 × 0,5 = **162.000 US-$ im Jahr**
+- Mehrdeckungsbeitrag: 162.000 US-$ × 30 % = **48.600 US-$**
+- Betriebskosten: 7 × 4,5 kW × 5 h × 120 Abende = 18.900 kWh × 0,1407 US-$ = **2.659 US-$** (mit Ihrem Tarif: 18.900 kWh × Ihr Preis je kWh)
+- Jährlicher Nettogewinn: 48.600 US-$ − 2.659 US-$ = **45.941 US-$**, also rund 3.828 US-$ im Monat
+- Amortisation: 35.000 US-$ ÷ 3.828 US-$ = **rund 9,1 Monate**
 
 In diesem Beispiel sind die Betriebskosten gering im Vergleich zum Deckungsbeitrag. Am stärksten bewegen der Anteil der besetzten Plätze und die Zahl der zusätzlichen Abende die Amortisation.
 
@@ -119,11 +119,11 @@ Die Amortisation reagiert sehr empfindlich darauf, wie voll die Terrasse ist. Di
 
 | Besetzte Plätze (Annahme) | Mehrumsatz | Jährlicher Nettogewinn | Amortisation |
 |---|---|---|---|
-| 25 % | 40.500 US-$ | 10.820 US-$ | rund 38,8 Monate |
-| 50 % | 81.000 US-$ | 22.970 US-$ | rund 18,3 Monate |
-| 75 % | 121.500 US-$ | 35.120 US-$ | rund 12,0 Monate |
+| 25 % | 81.000 US-$ | 21.641 US-$ | rund 19,4 Monate |
+| 50 % | 162.000 US-$ | 45.941 US-$ | rund 9,1 Monate |
+| 75 % | 243.000 US-$ | 70.241 US-$ | rund 6,0 Monate |
 
-Eine Amortisation in einem Jahr erfordert, dass etwa 75 % der beheizten Plätze besetzt sind.
+Eine Amortisation in einem Jahr erfordert, dass etwa 39 % der beheizten Plätze besetzt sind.
 
 Teilen Sie diese Tabelle mit dem, der unterschreibt. Ein Vorhaben, das sich auch im ungünstigen Fall noch rechnet, ist das, das genehmigt wird.
 
@@ -161,7 +161,7 @@ Mit Ihrem eigenen, abgeleitet aus vergangenen Abenden in der Übergangszeit. Hab
 
 ### Sollte ich für die Amortisation den Umsatz oder den Deckungsbeitrag nehmen?
 
-Den Deckungsbeitrag. Der Umsatz überzeichnet die Rendite, weil Speisen, Getränke und variable Personalkosten von jedem zusätzlichen Gast abgehen. Im US-Beispiel läge die Amortisation allein auf Umsatzbasis bei 5,2 Monaten (35.000 US-$ ÷ (81.000 US-$ ÷ 12)), auf Basis des Deckungsbeitrags vor Energie bei 17,3 Monaten (35.000 US-$ ÷ (24.300 US-$ ÷ 12)) und nach Energie bei 18,3.
+Den Deckungsbeitrag. Der Umsatz überzeichnet die Rendite, weil Speisen, Getränke und variable Personalkosten von jedem zusätzlichen Gast abgehen. Im US-Beispiel läge die Amortisation allein auf Umsatzbasis bei 2,6 Monaten (35.000 US-$ ÷ (162.000 US-$ ÷ 12)), auf Basis des Deckungsbeitrags vor Energie bei 8,6 Monaten (35.000 US-$ ÷ (48.600 US-$ ÷ 12)) und nach Energie bei 9,1.
 
 ### Was sollten die Installationskosten enthalten?
 

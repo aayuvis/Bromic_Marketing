@@ -11,7 +11,7 @@ The owner (29 Nov 2026): "way way simpler … keep it simple yet make it beautif
 1. **Patio seats** (number and slider).
 2. **Average spend a guest** (number and slider).
 3. **Where is the patio?** A country, then a city: the extra nights a year with heat fill in from the city's weather (below). The first
-   choice, **Not sure – use 60 nights**, keeps the worked example's 60 nights, so the page still opens on 18.3 months. A number typed
+   choice, **Not sure – use 4 months (120 nights)**, the owner's default (29 Nov 2026) and the worked example's 120 nights, so the page opens on 9.1 months. A number typed
    under "Or enter the extra nights a year with heat" always wins.
 4. **Project cost**, optional. Blank = heaters sized from the seats × the installed cost a heater, a placeholder, not a Bromic price
    (the field says so). A typed quote replaces it.
@@ -76,8 +76,8 @@ heat was credited on near-freezing evenings. The heater comfort zone is now 50�
 **Results** (nights): Miami 55 · Dubai 60 · Minneapolis 105 · Delhi 110 · Chicago 115 (May and October; half of April; 30% of June to
 September) · Toronto 120 · Washington DC 125 · Denver 125 · New York 135 · Dallas 140 · Atlanta 155 · Phoenix 170 · Berlin 185 · Seattle
 200 · Brisbane 200 · Amsterdam 200 · London 215 · Los Angeles 260 · San Diego 260 · Sydney 260 · Melbourne 280 · Wellington 320 · Auckland
-325 · San Francisco 365. A city where every month's evening sits between 50 and 65 °F counts every night of the year; the line then says "all year". No city reproduces exactly 60, so the default stays
-"Not sure – use 60 nights".
+325 · San Francisco 365. A city where every month's evening sits between 50 and 65 °F counts every night of the year; the line then says "all year". With no city chosen the default is
+"Not sure – use 4 months (120 nights)" (the owner, 29 Nov 2026; Toronto's weather gives the same 120).
 
 **On the page**: under the two selects, a twelve-month strip (the weather chart) shaded by class — white for warm, pale flame for comfortable
 without heat, flame for comfortable with heaters, light flame for chilly, grey for too cold — with each month's evening temperature on hover or tap; a key; one line
@@ -94,7 +94,7 @@ evening ≈ low + 0.35 × (high − low).") and "Show the table and source" for 
 | `logic.js` | Pure functions (`FIELDS`, `defaults`, `normalise`, `seasonNights`, `autoHeaters`, `addedRevenue`, `runningCost`, `kwhPerYear`, `paybackMonths`, `evaluate`, `roi`, `eveningF`, `monthClass`, `climateNights`). No DOM, no imports. |
 | `index.html` | The page; `node tools/build-config.mjs` inlines brand.css, config.json, logic.js, the region helpers and lead.js between the `@inline` markers. |
 | `config.js` | Generated from config.json. Do not edit. |
-| `test.mjs` | `node tools/A21-roi/test.mjs` (10 cases: the worked example, the climate table, the rule on Miami, Dubai, Chicago, San Diego and Sydney, the override and the 60-night default; also run by `node app/test/tools.mjs`). |
+| `test.mjs` | `node tools/A21-roi/test.mjs` (10 cases: the worked example, the climate table, the rule on Miami, Dubai, Chicago, San Diego and Sydney, the override and the 120-night (4-month) default; also run by `node app/test/tools.mjs`). |
 
 ## The maths (COM-IN-01)
 
@@ -106,27 +106,27 @@ Net annual gain = added margin − running cost
 Payback months  = installed cost ÷ (net annual gain ÷ 12)      (none if net gain ≤ 0)
 ```
 
-## Margin basis — what makes 18.3 months
+## Margin basis — what makes 9.1 months
 
-The article's worked example is the config default and test case 1: 40 × 1.5 × $45 × 60 × 50% = **$81,000**;
-× **30% contribution margin** (gross margin after food, drink and variable labour) = $24,300; less running cost of
-7 × 4.5 kW × 5 h × 60 nights = 9,450 kWh × $0.1407 = $1,330; net $22,970 = $1,914 a month; $35,000 ÷ $1,914 =
-**18.3 months**. The page opens on exactly this (40 seats, $45, 2 months, project cost blank → 7 × $5,000): test case 7.
+The article's worked example is the config default and test case 1: 40 × 1.5 × $45 × 120 × 50% = **$162,000**;
+× **30% contribution margin** (gross margin after food, drink and variable labour) = $48,600; less running cost of
+7 × 4.5 kW × 5 h × 120 nights = 18,900 kWh × $0.1407 = $2,659; net $45,941 = $3,828 a month; $35,000 ÷ $3,828 =
+**9.1 months**. The page opens on exactly this (40 seats, $45, no city chosen: 4 months, 120 nights; project cost blank → 7 × $5,000): test case 7.
 
 | Basis | Payback on $35,000 |
 |---|---|
-| Revenue ($81,000) | 5.2 months — overstates the return |
-| 30% margin before running cost ($24,300) | 17.3 months |
-| **30% margin after running cost ($22,970)** | **18.3 months — the basis used, on the page and here** |
+| Revenue ($162,000) | 2.6 months — overstates the return |
+| 30% margin before running cost ($48,600) | 8.6 months |
+| **30% margin after running cost ($45,941)** | **9.1 months — the basis used, on the page and here** |
 
-Test 2 reproduces the article's sensitivity table (25% → $40,500 / $10,820 / about 39 months; 75% → $121,500 / $35,120 /
-about 12 months). The report also shows the low/mid/high table and the capture rate needed for a 12-month payback (about 75%).
+Test 2 reproduces the article's sensitivity table (25% → $81,000 / $21,641 / about 19.4 months; 75% → $243,000 / $70,241 /
+about 6.0 months). The report also shows the low/mid/high table and the capture rate needed for a 12-month payback (about 39%).
 
 ## Defaults, not questions
 
 The brief lists seats, check, turns, nights, capture, margin and installed cost. The page asks four; margin (30%), seats filled (50%),
 turns (1.5), heaters (sized from the seats: seats × 20 ft² ÷ (143 ft² × 0.85)), 4.5 kW a heater, 5 hours a night and $0.1407/kWh are
-defaults, because the article's 18.3 months depends on them and few operators know them offhand. Set heaters to 0 under Adjust
+defaults, because the article's 9.1 months depends on them and few operators know them offhand. Set heaters to 0 under Adjust
 assumptions to leave running cost out.
 
 ## Every default is an assumption
@@ -150,9 +150,9 @@ Wi-Fi and app note.
 | `revenue.heated_seats` | 40 | seats inside heated coverage | COM-IN-01 worked example (illustrative input, not a benchmark) | Hospitality sales | [[VERIFY: benchmarks — Hospitality sales]] |
 | `revenue.average_check` | 45 | $ revenue per guest | COM-IN-01 worked example (illustrative input, not a benchmark) | Hospitality sales | [[VERIFY: benchmarks — Hospitality sales]] |
 | `revenue.turns_per_night` | 1.5 | seatings per seat per evening | COM-IN-01 worked example (illustrative input, not a benchmark) | Hospitality sales | [[VERIFY: benchmarks — Hospitality sales]] |
-| `revenue.extra_nights` | 60 | nights a year the patio opens that it would not unheated | COM-IN-01 worked example (illustrative input, not a benchmark) | Hospitality sales | [[VERIFY: benchmarks — Hospitality sales]] |
+| `revenue.extra_nights` | 120 | nights a year the patio opens that it would not unheated | The owner's direction, 29 Nov 2026: with no city chosen, assume 4 months (120 extra nights). The COM-IN-01 worked example uses it (illustrative input, not a benchmark) | Hospitality sales | [[VERIFY: benchmarks — Hospitality sales]] |
 | `revenue.capture_pct` | 50 | % of heated seats filled on those nights | COM-IN-01 worked example (illustrative input, not a benchmark); the article advises starting low | Hospitality sales | [[VERIFY: benchmarks — Hospitality sales]] |
-| `revenue.margin_pct` | 30 | % contribution (gross) margin: revenue left after food, drink and variable labour | COM-IN-01 worked example (illustrative input, not a benchmark). This is the basis that gives the article's 18.3-month payback | Hospitality sales | [[VERIFY: benchmarks — Hospitality sales]] |
+| `revenue.margin_pct` | 30 | % contribution (gross) margin: revenue left after food, drink and variable labour | COM-IN-01 worked example (illustrative input, not a benchmark). This is the basis that gives the article's 9.1-month payback | Hospitality sales | [[VERIFY: benchmarks — Hospitality sales]] |
 | `running.heaters` | 7 | heaters | COM-IN-01 worked example: 40 seats × 20 ft² ÷ (143 × 0.85) = 6.6 → 7 (templates/calculation-model.md) | Hospitality sales | [[VERIFY: benchmarks — Hospitality sales]] |
 | `running.kw_per_heater` | 4.5 | kW per heater | Lookbook 2026 p.21 (Platinum Smart-Heat Electric 4500W); data/product-facts.json | Product team | [[VERIFY: sign-off of product-facts.json — Product team]] |
 | `running.hours_per_night` | 5 | heated hours per extra night | COM-IN-01 worked example (illustrative input) | Hospitality sales | [[VERIFY: benchmarks — Hospitality sales]] |

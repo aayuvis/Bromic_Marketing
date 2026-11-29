@@ -25,7 +25,7 @@ sources:
     title: "Restaurant patio heater ROI: payback, worked example (COM-IN-01, draft)"
     year: 2026
     url: content/articles/COM-IN-01-patio-heater-roi-restaurant-payback.md
-    supports: "Worked example and its assumptions: 40 seats × 1.5 turns × $45 × 60 nights × 50% capture = $81,000"
+    supports: "Worked example and its assumptions: 40 seats × 1.5 turns × $45 × 120 nights × 50% capture = $162,000"
     verified: true
   - id: s2
     publisher: NOAA National Centers for Environmental Information (US); Environment and Climate Change Canada; Bureau of Meteorology; NIWA; Met Office; KNMI; Deutscher Wetterdienst; Météo-France; AEMET and the other national services named per city
@@ -68,12 +68,12 @@ on average[^s3]. From 65 to 75°F it is comfortable without heat, with cooler la
 chilly and heaters help on the milder nights, half of them. Below 45°F it is too cold to sit outside, even with heaters, and from
 75°F it is warm and needs no heat: neither counts. The sum is rounded to five: Chicago comes to about 115 evenings (May and October
 in full, half of April, a share of June to September), San Diego about 260, Miami about 55. The thresholds and shares are our working assumptions, flagged
-[[VERIFY: comfort thresholds — Product team / Hospitality sales]]. Not sure where? The page keeps the worked example's 60 nights,
+[[VERIFY: comfort thresholds — Product team / Hospitality sales]]. Not sure where? The page assumes 4 months, 120 nights, the worked example's figure,
 and a number you type always wins.
 
 ## What You Discover
 
-"Pays back in about 18.3 months" on the worked example, with one line under it: what a heated seat brings in over the season and
+"Pays back in about 9.1 months" on the worked example, with one line under it: what a heated seat brings in over the season and
 what you keep a year after food, drink, labour and electricity. Below it, payback when the patio is quiet, typical or busy (a
 quarter, half or three quarters of the heated seats filled). When you share your details, the full report adds the working line by
 line, the city's month-by-month table with the rule and its source, where each added dollar goes, cash over three years, the heaters and the controls the installed cost should cover (Affinity

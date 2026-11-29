@@ -289,20 +289,20 @@ Gäste bleiben sitzen, wenn sie sich darauf verlassen können, dass es angenehm 
 | Beheizte Plätze | 40 |
 | Belegungen je Abend | 1,5 |
 | Durchschnittlicher Bon | 45 US-$ |
-| Zusätzliche Abende im Jahr | 60 |
+| Zusätzliche Abende im Jahr | 120 (4 Monate) |
 | Belegte beheizte Plätze | 50 % |
-| Zusatzumsatz | 40 × 1,5 × 45 US-$ × 60 × 50 % = 81.000 US-$ |
-| Deckungsbeitrag bei 30 % Marge | 24.300 US-$ |
-| Betriebskosten: 7 × Platinum Electric 4500 W, 5 Stunden, 60 Abende, zu 14,07 US-Cent/kWh | 9.450 kWh = 1.330 US-$[^s18] |
-| Nettogewinn im Jahr | 22.970 US-$ |
+| Zusatzumsatz | 40 × 1,5 × 45 US-$ × 120 × 50 % = 162.000 US-$ |
+| Deckungsbeitrag bei 30 % Marge | 48.600 US-$ |
+| Betriebskosten: 7 × Platinum Electric 4500 W, 5 Stunden, 120 Abende, zu 14,07 US-Cent/kWh | 18.900 kWh = 2.659 US-$[^s18] |
+| Nettogewinn im Jahr | 45.941 US-$ |
 
 **Amortisation, nach Belegung der beheizten Plätze**
 
 | Belegt | Amortisation |
 |---|---|
-| Ein Viertel | 38,8 Monate |
-| Die Hälfte | 18,3 Monate |
-| Drei Viertel | 12,0 Monate |
+| Ein Viertel | 19,4 Monate |
+| Die Hälfte | 9,1 Monate |
+| Drei Viertel | 6,0 Monate |
 
 Auf Basis eines US-Platzhalters von 35.000 US-$ Installationskosten für Heizstrahler, Affinity Smart-Heat Steuerung, Verkabelung und Genehmigungen; das ist kein Bromic Preis. Die Beträge sind ein US-Beispiel; wir rechnen sie nicht in Euro um. Belegungen, Bon, Abende und Marge sind Planungsannahmen; Ihr Kassensystem und die wetterbedingten Schließungen des Vorjahres liefern Ihre eigenen Werte. Der [ROI-Rechner](asset:A21) rechnet es für Ihren Standort durch. [[VERIFY: Installationskosten je Heizstrahler — Hospitality sales]] [[VERIFY: Richtwerte für Belegungen, Bon und Saisonverlängerung je Klima — Hospitality sales]]
 

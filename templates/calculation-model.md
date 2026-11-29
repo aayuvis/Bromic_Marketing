@@ -70,6 +70,7 @@ COM-CO-01 (1,000 heater hours; 14.07¢/kWh, $1.01/therm, $2.46/gal; 10 minutes a
 | Natural gas, Tungsten Freestanding | 10 | 3,800 therms | $3,838 | none | $19,190 |
 | Propane, Tungsten Freestanding | 10 | 4,153 gal | $10,216 | 884 swaps, 147 h, $3,683 | $69,499 |
 
-COM-IN-01 (1.5 turns, $45 check, 60 extra nights, 30% margin, 7 × Platinum 4500W × 5 h, 14.07¢/kWh, installed 7 × $5,000
-placeholder = $35,000): revenue $81,000; margin $24,300; running 9,450 kWh = $1,330; net $22,970; payback 18.3 months.
-At 25% / 50% / 75% filled: 38.8 / 18.3 / 12.0 months. A one-year payback needs about 75% filled.
+COM-IN-01 (1.5 turns, $45 check, 120 extra nights (4 months, the A21 default with no city chosen: the owner, 29 Nov 2026), 30% margin,
+7 × Platinum 4500W × 5 h, 14.07¢/kWh, installed 7 × $5,000 placeholder = $35,000): revenue $162,000; margin $48,600; running
+18,900 kWh = $2,659; net $45,941; payback 9.1 months. At 25% / 50% / 75% filled: 19.4 / 9.1 / 6.0 months. A one-year payback
+needs about 39% filled.

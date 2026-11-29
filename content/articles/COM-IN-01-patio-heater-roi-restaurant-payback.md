@@ -96,15 +96,15 @@ Extra nights is the simplest case. If the heaters instead lengthen evenings you 
 
 This example is illustrative, with every input chosen to show the method, and it should be read as neither a benchmark nor a promise. [[VERIFY: benchmarks — Hospitality sales]]
 
-**Assumptions:** 40 heated seats; 1.5 turns a night; $45 average check; 60 extra nights a year; 50% of seats filled; 30% contribution margin; seven Platinum Smart-Heat® Electric 4500W heaters with Affinity Smart-Heat® On/Off or Dimmer controls and a wall switch, running 5 hours a night on those nights; electricity at 14.07¢/kWh, the US commercial average for January–May 2026[^s2]; installed cost $35,000 (7 × $5,000, a placeholder for a full quote including controls, wiring and permits, not a Bromic price). [[VERIFY: installed cost per heater — Hospitality sales]]
+**Assumptions:** 40 heated seats; 1.5 turns a night; $45 average check; 120 extra nights a year (4 months, the calculator's default when no city is chosen); 50% of seats filled; 30% contribution margin; seven Platinum Smart-Heat® Electric 4500W heaters with Affinity Smart-Heat® On/Off or Dimmer controls and a wall switch, running 5 hours a night on those nights; electricity at 14.07¢/kWh, the US commercial average for January–May 2026[^s2]; installed cost $35,000 (7 × $5,000, a placeholder for a full quote including controls, wiring and permits, not a Bromic price). [[VERIFY: installed cost per heater — Hospitality sales]]
 
-Seven heaters is the sizing for 40 seats: 40 × 20 ft² a seat = 800 ft²[^s5], ÷ (143 ft² coverage[^s3] × 0.85 for a partly covered patio on cool evenings) = 6.6, rounded up to 7. Tungsten Select 6 kW gets there with six: 800 ÷ (160 ft²[^s6] × 0.85) = 5.9, rounded up to 6, at 6 × 6 kW × 5 h × 60 nights = 10,800 kWh, or about $1,520 a year to run. See [how many heaters a 40-seat patio needs](item:COM-IN-KB1).
+Seven heaters is the sizing for 40 seats: 40 × 20 ft² a seat = 800 ft²[^s5], ÷ (143 ft² coverage[^s3] × 0.85 for a partly covered patio on cool evenings) = 6.6, rounded up to 7. Tungsten Select 6 kW gets there with six: 800 ÷ (160 ft²[^s6] × 0.85) = 5.9, rounded up to 6, at 6 × 6 kW × 5 h × 120 nights = 21,600 kWh, or about $3,040 a year to run. See [how many heaters a 40-seat patio needs](item:COM-IN-KB1).
 
-- Added revenue: 40 × 1.5 × $45 × 60 × 0.5 = **$81,000 a year**
-- Added margin: $81,000 × 30% = **$24,300**
-- Running cost: 7 × 4.5 kW × 5 h × 60 nights = 9,450 kWh × $0.1407 = **$1,330**
-- Net annual gain: $24,300 − $1,330 = **$22,970**, or about $1,914 a month
-- Payback: $35,000 ÷ $1,914 = **about 18.3 months**
+- Added revenue: 40 × 1.5 × $45 × 120 × 0.5 = **$162,000 a year**
+- Added margin: $162,000 × 30% = **$48,600**
+- Running cost: 7 × 4.5 kW × 5 h × 120 nights = 18,900 kWh × $0.1407 = **$2,659**
+- Net annual gain: $48,600 − $2,659 = **$45,941**, or about $3,828 a month
+- Payback: $35,000 ÷ $3,828 = **about 9.1 months**
 
 In this example the running cost is small beside the margin. The inputs that move payback most are the share of seats filled and the number of extra nights.
 
@@ -116,11 +116,11 @@ Payback is very sensitive to how full the patio is. The table keeps the same exa
 
 | Seats filled (assumption) | Added revenue | Net annual gain | Payback |
 |---|---|---|---|
-| 25% | $40,500 | $10,820 | about 38.8 months |
-| 50% | $81,000 | $22,970 | about 18.3 months |
-| 75% | $121,500 | $35,120 | about 12.0 months |
+| 25% | $81,000 | $21,641 | about 19.4 months |
+| 50% | $162,000 | $45,941 | about 9.1 months |
+| 75% | $243,000 | $70,241 | about 6.0 months |
 
-A one-year payback needs about 75% of the heated seats filled.
+A one-year payback needs about 39% of the heated seats filled.
 
 Share this table with whoever signs. A case that still pays back at the low end is the one that earns approval.
 
@@ -158,7 +158,7 @@ Your own, drawn from past shoulder-season nights. If you have none yet, run the 
 
 ### Should I use revenue or margin for payback?
 
-Use margin. Revenue overstates the return, because food, drink and variable labour come out of every added cover. In the example, payback on revenue alone would read 5.2 months ($35,000 ÷ ($81,000 ÷ 12)); on margin before energy, 17.3 months ($35,000 ÷ ($24,300 ÷ 12)); on margin after energy, 18.3.
+Use margin. Revenue overstates the return, because food, drink and variable labour come out of every added cover. In the example, payback on revenue alone would read 2.6 months ($35,000 ÷ ($162,000 ÷ 12)); on margin before energy, 8.6 months ($35,000 ÷ ($48,600 ÷ 12)); on margin after energy, 9.1.
 
 ### What should installed cost include?
 

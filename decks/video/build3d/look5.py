@@ -68,6 +68,13 @@ def brushed(name, col=(0.62, 0.63, 0.64), rough=(0.20, 0.34), metal=1.0):
     nt.links.new(_bump(nt, n.outputs['Fac'], 0.06, 0.0003), b.inputs['Normal'])
     _clip(nt, b.outputs[0]); return m
 
+def plaster(name, col, rough=0.85, scale=40.0, amt=0.06):
+    m, nt, b = _new(name); n = nt.nodes.new('ShaderNodeTexNoise'); n.inputs['Scale'].default_value = scale; n.inputs['Detail'].default_value = 10.0
+    c = _ramp(nt, n.outputs['Fac'], [(0.3, tuple(v * (1 - amt) for v in col)), (0.7, tuple(min(1, v * (1 + amt)) for v in col))])
+    nt.links.new(c, b.inputs['Base Color']); b.inputs['Roughness'].default_value = rough
+    nt.links.new(_bump(nt, n.outputs['Fac'], 0.05), b.inputs['Normal'])
+    nt.links.new(b.outputs[0], nt.nodes['Material Output'].inputs['Surface']); return m
+
 def timber(name, dark, light, board=0.0889, groove=0.0035, rough=0.55, coat=0.12, axis='Y', figure=1.0, plain=False):
     """Boards running along world x, `board` wide across `axis`; each board its own tone (white noise on the board index), grain
     streaks along the board, a little figure, and a V-groove between boards. plain=True: framing timber (no boards, no grooves)."""
@@ -84,7 +91,7 @@ def timber(name, dark, light, board=0.0889, groove=0.0035, rough=0.55, coat=0.12
     wv.inputs['Distortion'].default_value = 6.0 * figure; wv.inputs['Detail'].default_value = 3.0
     nt.links.new(_combine(nt, _math(nt, 'MULTIPLY', X, 0.9), _math(nt, 'ADD', _math(nt, 'MULTIPLY', A, 9.0), off), 0.0), wv.inputs['Vector'])
     grain = _math(nt, 'ADD', _math(nt, 'MULTIPLY', g1.outputs['Fac'], 0.55), _math(nt, 'MULTIPLY', wv.outputs['Fac'], 0.45 * figure))
-    gcol = _ramp(nt, grain, [(0.18, dark), (0.88, light)])
+    gcol = _ramp(nt, grain, [(0.05, dark), (0.95, light)])
     # board tone: lighten/darken whole boards a little
     hsv = nt.nodes.new('ShaderNodeHueSaturation'); nt.links.new(gcol, hsv.inputs['Color'])
     nt.links.new(_math(nt, 'ADD', 0.84, _math(nt, 'MULTIPLY', tone, 0.32)), hsv.inputs['Value'])
@@ -95,7 +102,7 @@ def timber(name, dark, light, board=0.0889, groove=0.0035, rough=0.55, coat=0.12
         d = _math(nt, 'MINIMUM', fr, _math(nt, 'SUBTRACT', 1.0, fr))
         gv = _math(nt, 'SMOOTH_MIN', _math(nt, 'DIVIDE', _math(nt, 'MULTIPLY', d, board), groove), 1.0, 0.2)
         dk = nt.nodes.new('ShaderNodeMix'); dk.data_type = 'RGBA'; dk.blend_type = 'MULTIPLY'
-        nt.links.new(_math(nt, 'SUBTRACT', 1.0, gv), dk.inputs['Factor']); nt.links.new(col, dk.inputs['A']); dk.inputs['B'].default_value = (0.25, 0.2, 0.17, 1)
+        nt.links.new(_math(nt, 'SUBTRACT', 1.0, gv), dk.inputs['Factor']); nt.links.new(col, dk.inputs['A']); dk.inputs['B'].default_value = (0.08, 0.05, 0.03, 1)
         col = dk.outputs['Result']
         h = _math(nt, 'ADD', _math(nt, 'MULTIPLY', gv, 1.0), _math(nt, 'MULTIPLY', g1.outputs['Fac'], 0.08))
     else:
@@ -126,7 +133,7 @@ def apply(sc, M, meshes):
         'fanbr': brushed('fanbr5', (0.55, 0.56, 0.58), (0.28, 0.42)),
         'barrier': brushed('barrier5', (0.88, 0.89, 0.90), (0.10, 0.18)),
         'term': powder('term5', (0.20, 0.20, 0.21), 0.5, 0.05),
-        'board': timber('board5', (0.30, 0.15, 0.07), (0.62, 0.38, 0.20)),                       # clear-finished hardwood soffit boards
+        'board': timber('board5', (0.36, 0.19, 0.09), (0.56, 0.33, 0.17), groove=0.005),                       # clear-finished hardwood soffit boards
         'timber': timber('timber5', (0.56, 0.40, 0.24), (0.80, 0.64, 0.44), rough=0.75, coat=0.0, axis='Z', plain=True),
         'deck': timber('deck5', (0.50, 0.38, 0.25), (0.70, 0.56, 0.38), board=1.22, rough=0.8, coat=0.0, figure=1.6),
         'beam': timber('beam5', (0.22, 0.12, 0.06), (0.42, 0.25, 0.13), board=0.3, axis='Z', plain=True),
@@ -145,6 +152,13 @@ def apply(sc, M, meshes):
         n = o.data.materials[0].name
         for k in ('board', 'timber', 'deck', 'beam'):
             if n == k or n == M[k].name: o.data.materials.clear(); o.data.materials.append(new[k])
+    room = {'wall': plaster('wall5', (0.78, 0.75, 0.70)), 'floor': plaster('floor5', (0.52, 0.50, 0.47), 0.6, 6.0, 0.12),
+            'table': timber('table5', (0.30, 0.18, 0.10), (0.48, 0.31, 0.18), board=0.15, plain=True)}
+    for o in sc.objects:
+        if o.type == 'MESH' and o.data.materials and o.data.materials[0].name in room:
+            k = o.data.materials[0].name; o.data.materials.clear(); o.data.materials.append(room[k])
+    sun = bpy.data.lights.new('sun5', 'SUN'); sun.energy = 0.0; sun.angle = math.radians(2.5); sun.color = (1.0, 0.86, 0.68)
+    so = bpy.data.objects.new('sun5', sun); sc.collection.objects.link(so); so.rotation_euler = (math.radians(62), 0, math.radians(15))
     keep = {k: M[k] for k in ('element', 'cutout', 'insul')}
     for k, v in new.items(): M[k] = v
     M.update(keep); M['quartz'] = q
@@ -167,6 +181,7 @@ def sky(mode, strength=None):
     """'day' / 'dusk': the sky gradient lights the scene; anything else hands the Background colour back to render_hq.py."""
     nt = bpy.context.scene.world.node_tree; mix = nt.nodes['skymix']; r = nt.nodes['sky'].color_ramp; bg = nt.nodes['Background']
     if mode not in SKIES:
+        if 'sun5' in bpy.data.lights: bpy.data.lights['sun5'].energy = 0.0
         mix.inputs['Factor'].default_value = 0.0; mix.inputs['A'].default_value = bg.inputs['Color'].default_value   # render_hq.py's colour (kept on the socket)
         return
     e = r.elements
@@ -174,6 +189,7 @@ def sky(mode, strength=None):
     for i, (p, c) in enumerate(SKIES[mode]):
         el = e[i] if i < 2 else e.new(p); el.position = p; el.color = (*c, 1)
     mix.inputs['Factor'].default_value = 1.0
+    sun = bpy.data.lights['sun5']; sun.energy = {'day': 3.5, 'dusk': 1.2}[mode]; sun.color = (1.0, 0.86, 0.68) if mode == 'day' else (1.0, 0.62, 0.38)
     if strength is not None: bg.inputs['Strength'].default_value = strength
 
 def element(on, studio=False, k=1.0):

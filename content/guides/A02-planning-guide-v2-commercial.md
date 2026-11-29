@@ -286,20 +286,20 @@ Guests settle in when they can count on being comfortable, so a heated terrace b
 | Heated seats | 40 |
 | Turns a night | 1.5 |
 | Average check | $45 |
-| Extra nights a year | 60 |
+| Extra nights a year | 120 (4 months) |
 | Heated seats filled | 50% |
-| Added revenue | 40 × 1.5 × $45 × 60 × 50% = $81,000 |
-| Contribution at a 30% margin | $24,300 |
-| Running cost: 7 × Platinum Electric 4500 W, 5 hours, 60 nights, at 14.07¢/kWh | 9,450 kWh = $1,330[^s18] |
-| Net gain a year | $22,970 |
+| Added revenue | 40 × 1.5 × $45 × 120 × 50% = $162,000 |
+| Contribution at a 30% margin | $48,600 |
+| Running cost: 7 × Platinum Electric 4500 W, 5 hours, 120 nights, at 14.07¢/kWh | 18,900 kWh = $2,659[^s18] |
+| Net gain a year | $45,941 |
 
 **Payback, by how full the heated seats are**
 
 | Heated seats filled | Payback |
 |---|---|
-| A quarter | 38.8 months |
-| Half | 18.3 months |
-| Three quarters | 12.0 months |
+| A quarter | 19.4 months |
+| Half | 9.1 months |
+| Three quarters | 6.0 months |
 
 On a $35,000 installed placeholder for heaters, Affinity Smart-Heat Controls, wiring and permits, which is not a Bromic price. Turns, check, nights and margin are planning assumptions; your POS and last year's weather closures give your own. The [ROI calculator](asset:A21) runs the numbers for your site. [[VERIFY: installed cost per heater — Hospitality sales]] [[VERIFY: benchmark ranges for turns, check and season extension by climate — Hospitality sales]]
 

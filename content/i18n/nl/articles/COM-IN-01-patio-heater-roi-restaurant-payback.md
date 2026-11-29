@@ -99,15 +99,15 @@ Extra avonden zijn het eenvoudigste geval. Verlengen de verwarmers juist avonden
 
 Dit voorbeeld is illustratief en in Amerikaanse dollars: het is gebaseerd op Amerikaanse gegevens en niet omgerekend naar euro's. Elke invoer is gekozen om de methode te laten zien en is geen maatstaf en geen belofte. Vul voor Nederland uw eigen besteding, tarief en offerte in. [[VERIFY: benchmarks — verkoop horeca]]
 
-**Aannames:** 40 verwarmde zitplaatsen; 1,5 tafelwisselingen per avond; gemiddelde besteding $45; 60 extra avonden per jaar; 50% van de zitplaatsen bezet; 30% dekkingsbijdrage; zeven Platinum Smart-Heat® Electric 4500 W-verwarmers met Affinity Smart-Heat® On/Off- of Dimmer-bediening en een wandschakelaar, 5 uur per avond aan op die avonden; elektriciteit tegen 14,07 dollarcent per kWh, het Amerikaanse gemiddelde voor bedrijven over januari–mei 2026[^s2]; geïnstalleerde kosten $35.000 (7 × $5.000, een plaatshouder voor een volledige offerte inclusief bediening, bekabeling en vergunningen, geen prijs van Bromic). [[VERIFY: geïnstalleerde kosten per verwarmer — verkoop horeca]]
+**Aannames:** 40 verwarmde zitplaatsen; 1,5 tafelwisselingen per avond; gemiddelde besteding $45; 120 extra avonden per jaar (4 maanden, de standaard van de calculator als er geen stad is gekozen); 50% van de zitplaatsen bezet; 30% dekkingsbijdrage; zeven Platinum Smart-Heat® Electric 4500 W-verwarmers met Affinity Smart-Heat® On/Off- of Dimmer-bediening en een wandschakelaar, 5 uur per avond aan op die avonden; elektriciteit tegen 14,07 dollarcent per kWh, het Amerikaanse gemiddelde voor bedrijven over januari–mei 2026[^s2]; geïnstalleerde kosten $35.000 (7 × $5.000, een plaatshouder voor een volledige offerte inclusief bediening, bekabeling en vergunningen, geen prijs van Bromic). [[VERIFY: geïnstalleerde kosten per verwarmer — verkoop horeca]]
 
-Zeven verwarmers is de dimensionering voor 40 zitplaatsen: 40 × ca. 1,9 m² per zitplaats = ca. 74 m²[^s5], ÷ (13,3 m² verwarmd oppervlak[^s3] × 0,85 voor een deels overdekt terras op koele avonden) = 6,6, naar boven afgerond 7. Tungsten Select van 6 kW doet het met zes: ca. 74 m² ÷ (ca. 14,9 m²[^s6] × 0,85) = 5,9, naar boven afgerond 6, bij 6 × 6 kW × 5 uur × 60 avonden = 10.800 kWh verbruik per jaar. Zie [hoeveel verwarmers een terras met 40 zitplaatsen nodig heeft](item:COM-IN-KB1).
+Zeven verwarmers is de dimensionering voor 40 zitplaatsen: 40 × ca. 1,9 m² per zitplaats = ca. 74 m²[^s5], ÷ (13,3 m² verwarmd oppervlak[^s3] × 0,85 voor een deels overdekt terras op koele avonden) = 6,6, naar boven afgerond 7. Tungsten Select van 6 kW doet het met zes: ca. 74 m² ÷ (ca. 14,9 m²[^s6] × 0,85) = 5,9, naar boven afgerond 6, bij 6 × 6 kW × 5 uur × 120 avonden = 21.600 kWh verbruik per jaar. Zie [hoeveel verwarmers een terras met 40 zitplaatsen nodig heeft](item:COM-IN-KB1).
 
-- Extra omzet: 40 × 1,5 × $45 × 60 × 0,5 = **$81.000 per jaar**
-- Extra marge: $81.000 × 30% = **$24.300**
-- Gebruikskosten: 7 × 4,5 kW × 5 uur × 60 avonden = 9450 kWh × $0,1407 = **$1.330** (in Nederland: 9450 kWh × uw prijs per kWh)
-- Netto jaarlijkse winst: $24.300 − $1.330 = **$22.970**, of ongeveer $1.914 per maand
-- Terugverdientijd: $35.000 ÷ $1.914 = **ongeveer 18,3 maanden**
+- Extra omzet: 40 × 1,5 × $45 × 120 × 0,5 = **$162.000 per jaar**
+- Extra marge: $162.000 × 30% = **$48.600**
+- Gebruikskosten: 7 × 4,5 kW × 5 uur × 120 avonden = 18.900 kWh × $0,1407 = **$2.659** (in Nederland: 18.900 kWh × uw prijs per kWh)
+- Netto jaarlijkse winst: $48.600 − $2.659 = **$45.941**, of ongeveer $3.828 per maand
+- Terugverdientijd: $35.000 ÷ $3.828 = **ongeveer 9,1 maanden**
 
 In dit voorbeeld zijn de gebruikskosten klein naast de marge. De invoer die de terugverdientijd het meest beweegt, is het deel van de bezette zitplaatsen en het aantal extra avonden.
 
@@ -119,11 +119,11 @@ De terugverdientijd is zeer gevoelig voor hoe vol het terras is. De tabel houdt 
 
 | Bezette zitplaatsen (aanname) | Extra omzet | Netto jaarlijkse winst | Terugverdientijd |
 |---|---|---|---|
-| 25% | $40.500 | $10.820 | ongeveer 38,8 maanden |
-| 50% | $81.000 | $22.970 | ongeveer 18,3 maanden |
-| 75% | $121.500 | $35.120 | ongeveer 12,0 maanden |
+| 25% | $81.000 | $21.641 | ongeveer 19,4 maanden |
+| 50% | $162.000 | $45.941 | ongeveer 9,1 maanden |
+| 75% | $243.000 | $70.241 | ongeveer 6,0 maanden |
 
-Voor een terugverdientijd van één jaar moet ongeveer 75% van de verwarmde zitplaatsen bezet zijn.
+Voor een terugverdientijd van één jaar moet ongeveer 39% van de verwarmde zitplaatsen bezet zijn.
 
 Deel deze tabel met wie er tekent. Een berekening die zich ook aan de lage kant nog terugverdient, is degene die wordt goedgekeurd.
 
@@ -161,7 +161,7 @@ Met uw eigen cijfer, afgeleid van eerdere avonden in het voor- en naseizoen. Heb
 
 ### Moet ik voor de terugverdientijd omzet of marge gebruiken?
 
-Marge. Omzet overschat het rendement, omdat eten, drinken en variabele personeelskosten van elke extra gast afgaan. In het voorbeeld zou de terugverdientijd op alleen omzet 5,2 maanden zijn ($35.000 ÷ ($81.000 ÷ 12)); op marge vóór energie 17,3 maanden ($35.000 ÷ ($24.300 ÷ 12)); op marge na energie 18,3.
+Marge. Omzet overschat het rendement, omdat eten, drinken en variabele personeelskosten van elke extra gast afgaan. In het voorbeeld zou de terugverdientijd op alleen omzet 2,6 maanden zijn ($35.000 ÷ ($162.000 ÷ 12)); op marge vóór energie 8,6 maanden ($35.000 ÷ ($48.600 ÷ 12)); op marge na energie 9,1.
 
 ### Wat moeten de geïnstalleerde kosten omvatten?
 

@@ -1,6 +1,6 @@
 // Generated from config.json by tools/build-config.mjs — edit config.json, not this file.
 export default {
-  "_readme": "Every assumption the A21 patio heating payback calculator uses. An assumption is any object with a `value`: it carries unit, source, verified and owner, and a [[VERIFY]] note while verified is false. The page asks four things (seats, average spend, extra nights, optional project cost); every other value here is a stated default, shown in the Assumptions line and the report and changeable under \"Adjust assumptions\". Revenue defaults are the COM-IN-01 worked example's illustrative inputs, NOT benchmarks: every one waits on [[VERIFY: benchmarks — Hospitality sales]]. Payback is on contribution (gross) margin after running cost, the article's basis: 30% margin less $1,330 of electricity gives the article's 18.3 months. Edit this file, then run `node tools/build-config.mjs`.",
+  "_readme": "Every assumption the A21 patio heating payback calculator uses. An assumption is any object with a `value`: it carries unit, source, verified and owner, and a [[VERIFY]] note while verified is false. The page asks four things (seats, average spend, extra nights, optional project cost); every other value here is a stated default, shown in the Assumptions line and the report and changeable under \"Adjust assumptions\". Revenue defaults are the COM-IN-01 worked example's illustrative inputs, NOT benchmarks: every one waits on [[VERIFY: benchmarks — Hospitality sales]]. Payback is on contribution (gross) margin after running cost, the article's basis: 30% margin less $2,659 of electricity gives the article's 9.1 months. With no city chosen, the extra nights default to 4 months (120 nights, the owner's direction, 29 Nov 2026). Edit this file, then run `node tools/build-config.mjs`.",
   "tool": {
     "asset_id": "A21",
     "matrix_cell": "COM-IN",
@@ -45,9 +45,9 @@ export default {
       "owner": "Hospitality sales"
     },
     "extra_nights": {
-      "value": 60,
+      "value": 120,
       "unit": "nights a year the patio opens that it would not unheated",
-      "source": "COM-IN-01 worked example (illustrative input, not a benchmark)",
+      "source": "The owner's direction, 29 Nov 2026: with no city chosen, assume 4 months (120 extra nights). The COM-IN-01 worked example uses it (illustrative input, not a benchmark)",
       "verified": false,
       "verify": "[[VERIFY: benchmarks — Hospitality sales]]",
       "owner": "Hospitality sales"

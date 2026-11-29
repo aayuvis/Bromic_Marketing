@@ -24,7 +24,7 @@ sources:
     title: "Restaurant patio heater ROI: payback, worked example (COM-IN-01, draft)"
     year: 2026
     url: content/articles/COM-IN-01-patio-heater-roi-restaurant-payback.md
-    supports: "Worked example and its assumptions: 40 seats × 1.5 turns × $45 × 60 nights × 50% capture = $81,000"
+    supports: "Worked example and its assumptions: 40 seats × 1.5 turns × $45 × 120 nights × 50% capture = $162,000"
     verified: true
   - id: s2
     publisher: NOAA National Centers for Environmental Information (US); Environment and Climate Change Canada; Bureau of Meteorology; NIWA; Met Office; KNMI; Deutscher Wetterdienst; Météo-France; AEMET and the other national services named per city
@@ -75,12 +75,12 @@ Draußensitzen, ab 24 °C so warm, dass keine Heizung nötig ist: Beides zählt 
 auf etwa 115 Abende (Mai und Oktober ganz, die Hälfte des April, ein Anteil von Juni bis September), San Diego auf etwa 260, Miami
 auf etwa 55.
 Die Schwellen und Anteile sind unsere Arbeitsannahmen, gekennzeichnet mit
-[[VERIFY: Komfortschwellen — Product team / Hospitality sales]]. Unsicher? Die Seite behält die 60 Abende des Rechenbeispiels, und
+[[VERIFY: Komfortschwellen — Product team / Hospitality sales]]. Unsicher? Die Seite rechnet mit 4 Monaten, 120 Abenden, dem Wert des Rechenbeispiels, und
 eine eingetragene Zahl hat immer Vorrang.
 
 ## Was Sie erfahren
 
-„Amortisiert in etwa 18,3 Monaten“ im Rechenbeispiel, darunter eine Zeile: was ein beheizter Platz in der Saison einbringt und was
+„Amortisiert in etwa 9,1 Monaten“ im Rechenbeispiel, darunter eine Zeile: was ein beheizter Platz in der Saison einbringt und was
 Ihnen nach Speisen, Getränken, Personal und Strom pro Jahr bleibt. Darunter die Amortisation bei ruhigem, typischem und vollem
 Betrieb (ein Viertel, die Hälfte oder drei Viertel der beheizten Plätze belegt). Wenn Sie Ihre Kontaktdaten teilen, ergänzt der
 vollständige Bericht die Rechnung Zeile für Zeile, die Monatstabelle der Stadt mit Regel und Quelle, wohin jeder zusätzlich eingenommene Betrag fließt, den Kassenstand über drei

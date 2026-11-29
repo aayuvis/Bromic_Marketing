@@ -105,8 +105,8 @@ async function main() {
   // 6 · worked example
   {
     const s = L.content('Seats, Seasons And Return', 'With These Inputs', 'One Worked Example, Every Input An Assumption',
-      'Run it once together (2 min). These are the default inputs in our payback calculator, taken from the worked example in the COM-IN-01 article. They are illustrative, not benchmarks, and none of them is a Bromic claim: replace every one with your own. 40 heated seats, 1.5 turns a night, a 45 dollar average check, 60 extra nights, half the heated seats filled: 81,000 dollars of added revenue. At a 30% contribution margin that is 24,300. Seven Platinum 4500 W for five hours on 60 nights is 9,450 kWh; at 14.07 cents (EIA, US commercial average, January to May 2026) that is 1,330 dollars. Net gain 22,970 dollars a year, 1,914 a month. The installed cost of 35,000 dollars is a placeholder in the tool, seven heaters at 5,000 all in: it is not a Bromic price or a quote. 35,000 ÷ 1,914 is 18.3 months. Typical installed cost per heater is still to confirm with Specification and compliance; the benchmark inputs with Hospitality sales.');
-    const IN = [['Heated seats', '40'], ['Turns a night', '1.5'], ['Average check', '$45'], ['Extra nights a year', '60'], ['Share of seats filled', '50%'], ['Contribution margin', '30%'],
+      'Run it once together (2 min). These are the default inputs in our payback calculator, taken from the worked example in the COM-IN-01 article. They are illustrative, not benchmarks, and none of them is a Bromic claim: replace every one with your own. 40 heated seats, 1.5 turns a night, a 45 dollar average check, 120 extra nights (4 months, the calculator's default when no city is chosen), half the heated seats filled: 162,000 dollars of added revenue. At a 30% contribution margin that is 48,600. Seven Platinum 4500 W for five hours on 120 nights is 18,900 kWh; at 14.07 cents (EIA, US commercial average, January to May 2026) that is 2,659 dollars. Net gain 45,941 dollars a year, 3,828 a month. The installed cost of 35,000 dollars is a placeholder in the tool, seven heaters at 5,000 all in: it is not a Bromic price or a quote. 35,000 ÷ 3,828 is 9.1 months. Typical installed cost per heater is still to confirm with Specification and compliance; the benchmark inputs with Hospitality sales.');
+    const IN = [['Heated seats', '40'], ['Turns a night', '1.5'], ['Average check', '$45'], ['Extra nights a year', '120 (4 months)'], ['Share of seats filled', '50%'], ['Contribution margin', '30%'],
       ['Heaters × kW × hours', '7 × 4.5 kW × 5 h'], ['Electricity', '14.07¢ / kWh'], ['Installed cost (placeholder)', '$35,000']];
     caps(s, 'Inputs · replace every one with yours', M, 1.85, 6);
     IN.forEach(([a, b], i) => {
@@ -120,15 +120,15 @@ async function main() {
     const px = 6.95, pw = W - M - px;
     box(s, px, 1.85, pw, 4.9, HEX.INK, 'result-panel');
     kick(s, 'What the sum gives, a year', px + 0.35, 2.1, 5);
-    const bw = pw - 3.35, max = 81000;
-    [['Added revenue', 81000, '$81,000', 'B9B5B0'], ['× 30% margin', 24300, '$24,300', 'B9B5B0'], ['− running cost', 1330, '$1,330', '8A8580'], ['Net gain', 22970, '$22,970', HEX.FLAME]].forEach(([a, v, f, c], i) => {
+    const bw = pw - 3.35, max = 162000;
+    [['Added revenue', 162000, '$162,000', 'B9B5B0'], ['× 30% margin', 48600, '$48,600', 'B9B5B0'], ['− running cost', 2659, '$2,659', '8A8580'], ['Net gain', 45941, '$45,941', HEX.FLAME]].forEach(([a, v, f, c], i) => {
       const y = 2.55 + i * 0.6;
       T(s, a, { x: px + 0.35, y, w: 1.55, h: 0.42, fontSize: 12, color: 'E6E2DE', valign: 'middle' });
       box(s, px + 1.95, y + 0.11, Math.max(0.05, bw * v / max), 0.2, c, 'bar');
       T(s, f, { x: px + pw - 1.25, y, w: 0.95, h: 0.42, fontSize: 12, bold: true, color: i === 3 ? HEX.FLAME : HEX.WHITE, align: 'right', valign: 'middle' });
     });
     rule(s, px + 0.35, 5.05, pw - 0.7, '5A5556', 0.5);
-    H1(s, '18.3', { x: px + 0.35, y: 5.12, w: 1.9, h: 1.1, fontSize: 60, color: HEX.FLAME });
+    H1(s, '9.1', { x: px + 0.35, y: 5.12, w: 1.9, h: 1.1, fontSize: 60, color: HEX.FLAME });
     T(s, 'months to pay back $35,000, with these inputs', { x: px + 2.25, y: 5.35, w: pw - 2.6, h: 0.75, fontSize: 14, color: HEX.WHITE, valign: 'middle' });
     T(s, 'Installed cost is the tool\'s placeholder, not a Bromic price.', { x: px + 0.35, y: 6.25, w: pw - 0.7, h: 0.3, fontSize: 10, color: 'B9B5B0' });
   }
@@ -136,11 +136,11 @@ async function main() {
   // 7 · sensitivity
   {
     const s = L.content('Seats, Seasons And Return', 'Sensitivity', 'The Share Of Seats You Fill Moves Everything',
-      'One input matters more than the rest (1.5 min). Keep every other input of the worked example and change only the share of heated seats filled. At 25%, added revenue is 40,500 dollars, net gain 10,820, payback about 39 months. At 50%, 18.3 months. At 75%, 121,500 dollars, net gain 35,120, about 12 months. A one-year payback needs about 75% of the heated seats filled on the extra nights. Our article advises starting low: estimate the share you are confident of, not the one you hope for. Source: tools/A21-roi test case 2 and README; COM-IN-01.');
-    const R = [['25%', 38.8, 'Net gain $10,820 a year'], ['50%', 18.3, 'Net gain $22,970 a year'], ['75%', 12.0, 'Net gain $35,120 a year']];
+      'One input matters more than the rest (1.5 min). Keep every other input of the worked example and change only the share of heated seats filled. At 25%, added revenue is 81,000 dollars, net gain 21,641, payback about 19.4 months. At 50%, 9.1 months. At 75%, 243,000 dollars, net gain 70,241, about 6 months. A one-year payback needs about 39% of the heated seats filled on the extra nights. Our article advises starting low: estimate the share you are confident of, not the one you hope for. Source: tools/A21-roi test case 2 and README; COM-IN-01.');
+    const R = [['25%', 19.4, 'Net gain $21,641 a year'], ['50%', 9.1, 'Net gain $45,941 a year'], ['75%', 6.0, 'Net gain $70,241 a year']];
     caps(s, 'Seats filled', M, 1.85, 2.4); caps(s, 'Payback, months', 3.2, 1.85, 4);
     R.forEach(([p, m, d], i) => {
-      const y = 2.3 + i * 1.2, bw = 6.4 * m / 38.8;
+      const y = 2.3 + i * 1.2, bw = 6.4 * m / 19.4;
       rule(s, M, y, W - 2 * M, i ? 'C9C9C6' : HEX.INK, 0.5);
       H1(s, p, { x: M, y: y + 0.12, w: 2.4, h: 0.9, fontSize: 48, color: HEX.INK });
       box(s, 3.2, y + 0.42, bw, 0.22, i === 2 ? HEX.FLAME : HEX.STEEL, 'bar');
@@ -149,7 +149,7 @@ async function main() {
     });
     rule(s, M, 2.3 + 3 * 1.2, W - 2 * M, 'C9C9C6', 0.5);
     box(s, M, 6.0, W - 2 * M, 0.75, HEX.WASH, 'action-box');
-    H1(s, 'A one-year payback needs about 75% of heated seats filled. Start with the share you are sure of.', { x: M + 0.35, y: 6.0, w: W - 2 * M - 0.7, h: 0.75, fontSize: 18, valign: 'middle' });
+    H1(s, 'A one-year payback needs about 39% of heated seats filled. Start with the share you are sure of.', { x: M + 0.35, y: 6.0, w: W - 2 * M - 0.7, h: 0.75, fontSize: 18, valign: 'middle' });
   }
 
   // 8 · exercise 1
@@ -158,7 +158,7 @@ async function main() {
       task: 'Fill in the worksheet with your own terrace. Every number is yours, not ours.',
       steps: ['Heated seats, turns, average check: from your own book.', 'Extra nights: the months heat would keep the terrace open.', 'Share filled: the figure you are sure of. Then margin.', 'Heaters from the seats; running cost; your installed quote; payback.'],
       img: WHITE,
-      notes: 'Eight minutes, alone or with your own team (1 to explain, 5 to fill in, 2 to compare). There is no single right answer: the model answer is the method. Check each worksheet for four things. One, heated seats are only the seats inside the heat, not the whole terrace. Two, extra nights are nights the terrace would be closed or empty without heat, not every night it opens. Three, revenue is turned into contribution margin before running cost comes off; payback on revenue would read about 5 months on the worked example instead of 18.3. Four, the heater count follows the model, 20 ft² a seat and coverage × 0.85, with its controls on the quote, and the installed cost is the operator\'s own quote, never a number from this slide. Example to fall back on: the worked example (40 seats, 1.5 turns, $45, 60 nights, 50%, 30%, seven Platinum 4500 W for 5 h at 14.07¢, $35,000 placeholder) gives $81,000, $24,300, $1,330, $22,970 and 18.3 months. Point to the online calculator (A21) to run it again with exact energy prices by state.' });
+      notes: 'Eight minutes, alone or with your own team (1 to explain, 5 to fill in, 2 to compare). There is no single right answer: the model answer is the method. Check each worksheet for four things. One, heated seats are only the seats inside the heat, not the whole terrace. Two, extra nights are nights the terrace would be closed or empty without heat, not every night it opens. Three, revenue is turned into contribution margin before running cost comes off; payback on revenue would read about 2.6 months on the worked example instead of 9.1. Four, the heater count follows the model, 20 ft² a seat and coverage × 0.85, with its controls on the quote, and the installed cost is the operator\'s own quote, never a number from this slide. Example to fall back on: the worked example (40 seats, 1.5 turns, $45, 120 nights, 50%, 30%, seven Platinum 4500 W for 5 h at 14.07¢, $35,000 placeholder) gives $162,000, $48,600, $2,659, $45,941 and 9.1 months. Point to the online calculator (A21) to run it again with exact energy prices by state.' });
     const F = { x: 7.35, y: 1.85, w: 5.38, h: 4.9 };
     box(s, F.x, F.y, F.w, F.h, HEX.GREY, 'worksheet');
     kick(s, 'Worksheet', F.x + 0.3, F.y + 0.2, 3);
