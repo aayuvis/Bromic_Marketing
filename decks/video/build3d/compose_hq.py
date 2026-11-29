@@ -94,6 +94,7 @@ def heater_on(t):
     """0 -> 1: the heater switches on as the first line lands (OPEN); always on elsewhere."""
     b, u = shots.beat_at(T, t); bt = t - T['start'][b]
     if b != OPEN: return 1.0
+    if os.environ.get('LOOK', '5') == '5': return clamp((bt - 2.4) / 1.5)
     return E(clamp((bt - (shots.LEAD[OPEN] + 0.25)) / 1.6))
 
 def lin(a): return (a / 255.0) ** 2.2
@@ -103,6 +104,11 @@ def base(f):
     t = f / FPS; b, u = shots.beat_at(T, t)
     if b == OPEN:                                       # OFF plate -> ON plate, blended in (approximately) linear light: the glow fades up
         k = heater_on(t)
+        if LOOK5:
+            bt = t - T['start'][OPEN]; cad = plate_frame('P0OFF', t, glow_ramp(img('P0OFF'), img('P0ON'), k))
+            if bt >= PH_END: return cad
+            x = E(clamp((bt - PH_XF0) / (PH_END - PH_XF0)))
+            return Image.blend(photo_frame(bt), cad, x) if x > 0 else photo_frame(bt)
         if k <= 0: return plate_frame('P0OFF', t)
         if k >= 1: return plate_frame('P0ON', t)
         return plate_frame('P0OFF', t, srgb(lin(img('P0OFF')) * (1 - k) + lin(img('P0ON')) * k))
@@ -420,6 +426,138 @@ def end_card(L, d, bt, x=110, y=110, size=60, vertical=False):
         text(d, (x + 28, yb + 28), s, f, INK, 'lm', a2)
     big_logo(L, clamp((bt - vo_t(END, 0.85)) / 0.8), 1540, 92, 280)
 
+
+# ================================================================== v5 look (owner, 29 Nov 2026: "more realistic")
+LOOK5 = os.environ.get('LOOK', '5') == '5'
+PHOTO_ID = 'pr-c-black-recessed-pair-spotted-gum-dining-afternoon-system'   # owner-approved: two black Series II, recess kit, timber boards
+PH_END, PH_XF0, SWITCH, RAMP = 2.1, 1.3, 2.4, 1.5   # the photo holds to PH_END, dissolving from PH_XF0; the heater comes on at SWITCH over RAMP s
+_photo = []
+def photo_frame(bt):
+    """The real installation: the approved photo's scene (its system banner is not used), a slow push-in toward the left heater."""
+    if not _photo:
+        im = Image.open(os.path.join(ROOT, 'images', 'review', 'full', PHOTO_ID + '.jpg')).convert('RGB')
+        _photo.append(im.crop((0, 0, im.size[0], 2160)))           # the scene above the banner, 16:9
+    im = _photo[0]; W, H = im.size; z = 1.0 + 0.07 * E(clamp(bt / PH_END)); cx, cy = W * (0.5 - 0.16 * E(clamp(bt / PH_END))), H * (0.5 - 0.18 * E(clamp(bt / PH_END)))
+    w, h = W / z, H / z; x0 = min(max(cx - w / 2, 0), W - w); y0 = min(max(cy - h / 2, 0), H - h)
+    return im.resize((1920, 1080), Image.LANCZOS, box=(x0, y0, x0 + w, y0 + h))
+
+def glow_ramp(off, on, k):
+    """Switch-on in linear light: the glow comes up dark red and warms to the deep orange of the ON plate over the ramp (never white)."""
+    if k <= 0: return off
+    if k >= 1: return on
+    a, b_ = lin(off), lin(on); d = np.maximum(b_ - a, 0)
+    tint = np.array([1.0, 0.25 + 0.75 * k ** 1.5, 0.15 + 0.85 * k ** 1.5], np.float32)
+    return srgb(a + d * (k ** 1.6) * tint)
+
+HEATER_RECT = [(-0.70, -0.075, -0.03), (0.70, -0.075, -0.03), (0.70, 0.075, -0.03), (-0.70, 0.075, -0.03)]
+def shimmer(im, t, strength):
+    """Heat shimmer: a faint refraction wobble in the air just in front of the heater face (screen-space, soft-masked, time-varying)."""
+    if strength <= 0.01: return im
+    q = [proj(t, p) for p in HEATER_RECT]
+    if not all(q): return im
+    xs, ys = [p[0] for p in q], [p[1] for p in q]; pad = 60
+    x0, x1 = int(max(0, min(xs) - pad)), int(min(1920, max(xs) + pad)); y0, y1 = int(max(0, min(ys) - pad)), int(min(1080, max(ys) + pad * 2))
+    if x1 - x0 < 8 or y1 - y0 < 8: return im
+    a = np.asarray(im).astype(np.float32); sub = a[y0:y1, x0:x1]; h, w = sub.shape[:2]
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    dx = np.sin(yy / 9.0 + t * 7.1) * np.sin(xx / 23.0 - t * 3.3) + 0.5 * np.sin(yy / 4.3 - t * 11.0 + xx / 31.0)
+    dy = np.sin(xx / 11.0 + t * 6.3) * np.cos(yy / 17.0 + t * 2.7)
+    m = np.zeros((h, w), np.float32); poly = np.array([[p[0] - x0, p[1] - y0] for p in q], np.int32)
+    cv2.fillConvexPoly(m, poly, 1.0); m = cv2.GaussianBlur(m, (0, 0), 28) * strength
+    out = cv2.remap(sub, xx + dx * 1.6 * m, yy + dy * 1.1 * m, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    a[y0:y1, x0:x1] = out; return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+
+def bloom(im, amt=0.22):
+    """Soft bloom around the brightest, warmest pixels (the glowing elements): two blurred, warm-tinted layers added in linear light."""
+    a = np.asarray(im).astype(np.float32) / 255; l = a.max(axis=2)
+    m = np.clip((l - 0.80) / 0.2, 0, 1) * np.clip((a[..., 0] - a[..., 2]) * 3, 0, 1)
+    if m.max() < 0.02: return im
+    src = (a ** 2.2) * m[..., None]; small = cv2.resize(src, (480, 270), interpolation=cv2.INTER_AREA)
+    g = cv2.GaussianBlur(small, (0, 0), 3) * 0.6 + cv2.GaussianBlur(small, (0, 0), 12) * 0.4
+    g = cv2.resize(g, (a.shape[1], a.shape[0]), interpolation=cv2.INTER_LINEAR) * np.array([1.0, 0.62, 0.38], np.float32)
+    out = (a ** 2.2 + g * amt * 4) ** (1 / 2.2)
+    return Image.fromarray((np.clip(out, 0, 1) * 255).astype(np.uint8))
+
+_lut = []
+def filmic(im, vignette=0.10, grain=0.0035, white_clean=False):
+    """A gentle filmic curve (soft toe and shoulder), a slight vignette and very fine grain, dithered so whites never band."""
+    if not _lut:
+        x = np.linspace(0, 1, 256)
+        y = np.clip(x + 0.045 * np.sin(2 * np.pi * x) * -1, 0, 1)        # S-curve: a touch deeper shadows, a touch brighter highs
+        y = 0.012 + y * (0.988 - 0.012) + (x ** 6) * 0.012                # lifted toe, highlights kept at white
+        _lut.append(np.clip(y, 0, 1).astype(np.float32))
+    a = np.asarray(im).astype(np.float32) / 255
+    if not white_clean: a = np.interp(a, np.linspace(0, 1, 256), _lut[0]).astype(np.float32)
+    H, W = a.shape[:2]
+    if vignette:
+        yy, xx = np.ogrid[0:H, 0:W]; r = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
+        a *= (1 - vignette * np.clip(r - 0.5, 0, 1) ** 1.6)[..., None]
+    rg = np.random.default_rng(int(1e6 * random.random()))
+    n = rg.normal(0, grain, (H, W, 1)).astype(np.float32)
+    n = (n + cv2.GaussianBlur(n, (0, 0), 0.7)[..., None]) * 0.5      # very fine, slightly soft grain
+    a += n + rg.uniform(-0.5, 0.5, (H, W, 1)).astype(np.float32) / 255                       # +1 LSB dither: no banding on white
+    return Image.fromarray((np.clip(a, 0, 1) * 255 + 0.5).astype(np.uint8))
+
+# ---- airflow as soft wisps (streamlines), not dots and rays
+WISP_K = [(rng.uniform(0.005, 0.085), rng.uniform(-0.05, 0.10), rng.uniform(0, 6.28), rng.uniform(0.8, 1.2)) for _ in range(34)]
+WISP_N = [(rng.uniform(-0.56, 0.56), rng.uniform(-0.02, 0.10), rng.uniform(0, 6.28), rng.uniform(0.7, 1.3), rng.uniform(0, 1)) for _ in range(30)]
+AIRC, WARMC = np.array([118, 176, 232], float), np.array([255, 150, 82], float)
+def _seg_lines(pts, cols, alphas, width, crop, t, scale):
+    out = []; prev = None
+    for p, c, a in zip(pts, cols, alphas):
+        q = proj(t, p, crop=crop)
+        if q and prev and a > 0.01: out.append(((prev[0], prev[1]), (q[0], q[1]), tuple(int(v) for v in c), a, max(2, int(width * scale))))
+        prev = q
+    return out
+def wisps_kit(t, spin_in=1.0, crop=None, scale=1.0):
+    """Room air drawn in at the inlet end, along behind the heater and out at the far end: each wisp a streamline with travelling
+    brighter packets, cool where it enters and warmer as it picks up the heat behind the heater."""
+    lines = []
+    for dz, y, ph, sp in WISP_K:
+        ss = np.linspace(0, PL, 90); pts, cols, al = [], [], []
+        for s_ in ss:
+            x, z = along(s_); z += dz * 0.9 + 0.005 * math.sin(8 * s_ + 2.1 * t + ph); y_ = y + 0.004 * math.sin(5 * s_ + ph)
+            w = clamp((x + 0.45) / 1.0) if x > -0.6 else 0.0
+            pk = (0.5 + 0.5 * math.sin(2 * math.pi * (s_ / 0.42 - 0.55 * sp * t) + ph)) ** 2.2
+            a = (0.10 + 0.55 * pk) * clamp(s_ / 0.15) * clamp((PL - s_) / 0.2) * spin_in
+            pts.append((x, y_, z)); cols.append(AIRC + (WARMC - AIRC) * 0.6 * w); al.append(a * 0.75)
+        lines += _seg_lines(pts, cols, al, 4, crop, t, scale)
+    return lines
+def wisps_nokit(t, u, crop=None, scale=1.0):
+    """Heat behind the heater with nowhere to go: warm wisps rise off the heater's back, turn under the deck and spread, building up."""
+    lines = []
+    for x0, y, ph, sp, birth in WISP_N:
+        b0 = 0.06 + 0.6 * birth
+        if u < b0: continue
+        grow = clamp((u - b0) * T['dur'][shots.NOKIT] * sp / 2.2)
+        side = 1 if x0 > 0 else -1; pts, cols, al = [], [], []
+        for k in range(70):
+            v = k / 69 * grow
+            if v < 0.45:
+                r = v / 0.45; x = x0 + 0.02 * math.sin(r * 5 + ph + t); z = 0.065 + (TOP - 0.09) * (1 - (1 - r) ** 2)
+            else:
+                r = (v - 0.45) / 0.55; x = x0 + side * 0.55 * r + 0.02 * math.sin(r * 7 + ph + 1.3 * t); z = TOP - 0.022 - 0.01 * math.sin(r * 9 + ph + t)
+            pk = (0.5 + 0.5 * math.sin(2 * math.pi * (v / 0.3 - 0.4 * t) + ph)) ** 2
+            pts.append((max(-1.5, min(1.5, x)), y, z)); cols.append(WARMC); al.append((0.12 + 0.5 * pk) * clamp(v / 0.08) * 0.8)
+        lines += _seg_lines(pts, cols, al, 4, crop, t, scale)
+    return lines
+def radiant(t, strength, size=(1920, 1080), crop=None):
+    """Radiant heat as a soft warm wash falling from the heater face toward the seats (no rays)."""
+    L, d = new_layer(size)
+    for i in range(14):
+        k0, k1 = i / 14, (i + 1) / 14; z0, z1 = -0.03 - 0.95 * k0, -0.03 - 0.95 * k1; w0, w1 = 0.66 + 0.5 * k0, 0.66 + 0.5 * k1
+        q = [proj(t, p, crop=crop) for p in ((-w0, 0.0, z0), (w0, 0.0, z0), (w1, 0.0, z1), (-w1, 0.0, z1))]
+        a = strength * 0.20 * (1 - k0) ** 1.6 * (0.92 + 0.08 * math.sin(t * 3 + i))
+        if all(q): d.polygon([(p[0], p[1]) for p in q], fill=(255, 120, 50, int(255 * a)))
+    return reduce(L, size).filter(ImageFilter.GaussianBlur(18))
+def legend5(d, a, x, y, dark=False):
+    if a <= 0: return
+    col = WHITE if dark else INK
+    d.rounded_rectangle((x - 16, y - 18, x + 330, y + 96), 10, fill=((20, 20, 22, int(170 * a)) if dark else (255, 255, 255, int(205 * a))))
+    for i, (c, s_) in enumerate(((tuple(int(v) for v in AIRC), 'Air flow'), (tuple(int(v) for v in WARMC), 'Convective heat'), ((255, 120, 50), 'Radiant heat'))):
+        yy = y + 8 + i * 30; pts = [(x + j * 2, yy + 3 * math.sin(j / 2.2)) for j in range(9)]
+        d.line(pts, fill=(*c, int(255 * a)), width=4); text(d, (x + 26, yy), s_, LS(21), col, 'lm', a)
+
 # ------------------------------------------------------------------ one 16:9 frame
 def frame_h(f):
     t = f / FPS; b, u = shots.beat_at(T, t); bt = t - T['start'][b]; D = T['dur'][b]
@@ -428,10 +566,15 @@ def frame_h(f):
     if ca is not None: im = over(im, ca)
     dots, lines = [], []
     rl = []
-    if b == NOKIT:
+    if LOOK5 and b in (NOKIT, KIT):
+        im = add_light(im, radiant(t, 1.0), 1.0)
+        wl = wisps_nokit(t, u) if b == NOKIT else wisps_kit(t, clamp(bt / shots.SPINUP))
+        halo, core = glow_layer((1920, 1080), [], wl, 7)
+        im = add_light(im, halo, 1.6); im = over(im, core.filter(ImageFilter.GaussianBlur(1.2)))
+    elif b == NOKIT:
         dots, lines = trail_dots(particles_nokit(t, u), particles_nokit(t - 0.12, u - 0.12 / D), t)
         rl = ray_lines(t, 0.6)
-    if b == KIT:
+    elif b == KIT:
         spin_in = clamp(bt / shots.SPINUP)
         dots, lines = trail_dots(particles_kit(t, u, spin_in), particles_kit(t - 0.12, u, clamp((bt - 0.12) / shots.SPINUP)), t)
         rl = ray_lines(t, 0.65)
@@ -443,9 +586,9 @@ def frame_h(f):
     L, d = new_layer((1920, 1080))
     if b == OPEN:                                     # three lines land with the voice; the heater switches on with the first
         for i, (w, fr) in enumerate((('2, 3, 4 and 6 kW.', 0.0), ('7.5 In.', 0.47), ('Worry-Free Recessing.', 0.74))):
-            t0 = vo_t(OPEN, fr) - 0.15; a = clamp((bt - t0) / 0.5)
+            t0 = vo_t(OPEN, fr) - 0.15; t0 = max(t0, PH_END - 0.1 + 0.35 * i) if LOOK5 else t0; a = clamp((bt - t0) / 0.5)
             text(d, (1010 + 40 * (1 - E(a)), 730 + i * 90), w, DD(74), INK, 'ls', a * clamp((D - bt) / 0.6))
-        kicker(d, 'Tungsten Smart-Heat Electric Series II', clamp((bt - 0.2) / 0.6) * clamp((D - bt) / 0.6), 1014, 620)
+        kicker(d, 'Tungsten Smart-Heat Electric Series II', clamp((bt - (PH_END - 0.3 if LOOK5 else 0.2)) / 0.6) * clamp((D - bt) / 0.6), 1014, 620)
     if b == CEIL:
         kicker(d, 'The low-clearance recess kit', clamp(bt / 0.6))
         title(d, 'Recessed In A 7.5 In Cavity', 0.3, bt)
@@ -491,7 +634,7 @@ def frame_h(f):
             d.line((x + 18 - r * 0.7, y + r * 0.7, x + 18 + r * 0.7, y - r * 0.7), fill=(*FLAME, int(255 * a)), width=5)
             text(d, (x + 56, y - 10), 'Not how to install', LS(28, True), FLAME, 'lm', a)
             text(d, (x + 56, y + 20), 'Always use the kit for your model', LS(20), INK, 'lm', a)
-        legend(d, clamp((bt - 1.0) / 0.6), 1500, 930); colour_key(d, clamp((bt - 1.6) / 0.6), 1500, 862)
+        (legend5 if LOOK5 else legend)(d, clamp((bt - 1.0) / 0.6), 1500, 930); colour_key(d, clamp((bt - 1.6) / 0.6), 1500, 862)
     if b == KIT:
         kicker(d, 'With the low-clearance recess kit', clamp(bt / 0.6)); title(d, 'Dual Fan-Ventilated. The Cavity Stays Cool.', 0.3, bt, size=52)
         s2, s3 = vo_t(KIT, 0.43), vo_t(KIT, 0.70)    # the radiant-barrier sentence, then "the cavity stays cool"
@@ -502,13 +645,20 @@ def frame_h(f):
         a = clamp((bt - 1.6) / 1.0) * clamp((s2 - 0.3 - bt) / 0.5)
         if a > 0: text(d, (960, 200), 'The cavity cools as the air flows', LS(30, True), (40, 100, 170), 'mm', a)
         callout(d, t, (0.45, -0.02, -0.05), 'Radiant heat, down to the seats', (-300, 175), clamp((bt - s3 - 0.2) / 1.0) * clamp((D - bt) / 0.4))
-        legend(d, clamp((bt - 1.0) / 0.6), 1500, 930); colour_key(d, clamp((bt - 1.6) / 0.6), 1500, 862)
+        (legend5 if LOOK5 else legend)(d, clamp((bt - 1.0) / 0.6), 1500, 930); colour_key(d, clamp((bt - 1.6) / 0.6), 1500, 862)
     if b == PROT:
         kicker(d, 'Built-in protection', clamp(bt / 0.6)); title(d, 'Over-Temperature Cut-Out', 0.3, bt)
         text(d, (72, 168), 'In the terminal box · manual reset', LS(26), INK, alpha=clamp((bt - 0.8) / 0.6))
         prot_inset(L, d, t, bt, D)
     if b == END: end_card(L, d, bt)
     if b != END or bt < vo_t(END, 0.8): logo_bug(L, clamp(t / 0.8) * (clamp((vo_t(END, 0.8) + 0.6 - bt) / 0.6) if b == END else 1.0), 1730, 44, 150, dark=True)
+    if LOOK5:
+        if b in (OPEN, END):
+            k = heater_on(t) if b == OPEN else 1.0
+            if b != OPEN or t - T['start'][OPEN] >= PH_END: im = shimmer(im, t, k)
+        if b not in (APP,) and not (b == OPEN and t - T['start'][OPEN] < PH_XF0): im = bloom(im, 0.22 if b != EXPL else 0.12)
+        im = over(im, reduce(L, (1920, 1080)))
+        return filmic(im, 0.0 if b in (EXPL, APP) else 0.10, 0.0030 if b in (EXPL, APP) else 0.0038, white_clean=b in (EXPL, APP))
     im = over(im, reduce(L, (1920, 1080)))
     return grade_v(im, b)
 

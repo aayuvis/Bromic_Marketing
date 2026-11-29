@@ -168,6 +168,53 @@ const CD = (n) => require('path').join(__dirname, 'img', 'commercial-deck', 'cd-
     cap(s, 'Hospitality terraces in Las Vegas (top) and London.', 6.55, 6.68, 6.1, { fontSize: 10, h: 0.22 });
   }
 
+  // the heating heatmap (after the commercial deck's "The Goal - Take off the Chill" page): months across, hours up,
+  // each hour estimated from the month's NOAA normal low and high, shaded by the comfort bands of the payback calculator (A21)
+  {
+    const path = require('path');
+    const CL = require(path.join(__dirname, '..', '..', 'tools', 'A21-roi', 'climate.json'));
+    const CF = require(path.join(__dirname, '..', '..', 'tools', 'A21-roi', 'config.json')).climate;
+    const city = CL.cities.find((c) => c.id === 'san-diego');
+    // a standard diurnal curve: the low at 6 am, a half cosine up to the high at 3 pm, a half cosine back down to the next 6 am
+    const hourF = (lo, hi, h) => (h >= 6 && h <= 15) ? lo + (hi - lo) * (1 - Math.cos(Math.PI * (h - 6) / 9)) / 2
+      : hi - (hi - lo) * (1 - Math.cos(Math.PI * ((h > 15 ? h : h + 24) - 15) / 15)) / 2;
+    const band = (t) => t >= CF.hot_f.value ? 'warm' : t >= CF.comfortable_f.value ? 'ok' : t >= CF.heat_f.value ? 'heat' : t >= CF.cold_f.value ? 'chilly' : 'cold';
+    const FILL = { warm: 'C9CED3', ok: 'F2F2F0', heat: HEX.FLAME, chilly: 'F6A891', cold: '8C9196' };
+    const DAYS = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31], MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    const HOURS = [...Array(16)].map((_, k) => 8 + k); // 8 am to 11 pm, each cell the hour that starts there
+    const EVE = [17, 18, 19, 20, 21, 22]; // dining hours, 5 to 11 pm
+    let added = 0; const heatMonths = [];
+    MON.forEach((_, m) => { const n = EVE.filter((h) => band(hourF(city.min_f[m], city.max_f[m], h)) === 'heat').length; added += n * DAYS[m]; if (n >= 3) heatMonths.push(MON[m]); });
+    const ADDED = Math.round(added / 10) * 10;
+    const s = L.content('Why Heat The Outdoors', 'Southern California, An Example', 'Heat Adds Hours To The Year',
+      `This rebuilds the commercial deck's "Take off the Chill" chart for one place: San Diego, an example of Southern California. Months run across, hours of the day up the side, from 8 am to midnight. Each cell is the estimated temperature for that hour of an average day in that month. Grey-white is comfortable without heat, 65 to 75 degrees; pale steel is warm, 75 and up; flame is the heater comfort zone, 50 to 65 degrees, when an unheated patio empties and a heated one fills; light flame is chilly, 45 to 50, when heaters help on the milder nights; dark grey, below 45, is too cold even with heaters, and San Diego never gets there. Read it: from June to October the evenings look after themselves. From November to April the afternoon is fine, but the dinner hours fall into the flame zone. Without heat the terrace closes at dusk for half the year; with heat those evenings are sellable. Count the flame cells in the dining hours, 5 to 11 pm, and multiply by the days in each month: about ${ADDED} evening hours a year (${added} counted). Method: the month's average daily low and high from NOAA NCEI U.S. Climate Normals 1991 to 2020, ${city.station}. Each hour is estimated with a standard diurnal curve: the low near sunrise at 6 am, rising on a half cosine to the high at 3 pm, then falling back to the low at 6 am. Real days scatter around the average, so this is a picture of a typical day, not a forecast. The comfort bands are Bromic working assumptions set for the payback calculator, informed by the National Restaurant Association's 2021 finding that diners, unheated, will eat outside down to about 60.5 degrees on average. Ask: what does this chart look like for your city?`);
+    // the grid: months across, hours up (8 am at the foot, midnight at the top), as the original
+    const gx = 1.45, gy = 1.9, cwid = 0.6, ch = 0.27, gw = cwid * 12, gh = ch * HOURS.length;
+    MON.forEach((mn, m) => {
+      HOURS.forEach((h, k) => {
+        const t = hourF(city.min_f[m], city.max_f[m], h), b = band(t);
+        rect(s, gx + m * cwid, gy + gh - (k + 1) * ch, cwid, ch, FILL[b], { line: HEX.WHITE, lw: 0.75, name: 'cell-' + b });
+      });
+      T(s, mn, { x: gx + m * cwid, y: gy + gh + 0.06, w: cwid, h: 0.25, fontSize: 10, color: HEX.STEEL, align: 'center' });
+    });
+    const hl = (h) => (h % 12 || 12) + (h < 12 || h === 24 ? ' am' : ' pm');
+    [8, 12, 16, 20, 24].forEach((h) => T(s, h === 24 ? 'midnight' : h === 12 ? 'noon' : hl(h), { x: gx - 0.95, y: gy + gh - (h - 8) * ch - 0.11, w: 0.85, h: 0.22, fontSize: 9.5, color: HEX.STEEL, align: 'right', valign: 'middle' }));
+    // the dining hours, bracketed on the right of the grid
+    const ey0 = gy + gh - (23 - 8) * ch, ey1 = gy + gh - (17 - 8) * ch;
+    seg(s, gx + gw + 0.12, ey0, gx + gw + 0.12, ey1, HEX.INK, 1);
+    seg(s, gx + gw + 0.06, ey0, gx + gw + 0.12, ey0, HEX.INK, 1); seg(s, gx + gw + 0.06, ey1, gx + gw + 0.12, ey1, HEX.INK, 1);
+    T(s, 'DINING\nHOURS\n5–11 PM', { x: gx + gw + 0.2, y: (ey0 + ey1) / 2 - 0.35, w: 0.9, h: 0.7, fontSize: 7.5, bold: true, color: HEX.INK, charSpacing: 1.5, valign: 'middle' });
+    // the right column: the figure, the key, the source
+    const rx = 9.75, rw = W - M - rx;
+    stat(s, String(ADDED), `Evening hours a year heat adds between 5 and 11 pm, mostly ${heatMonths[0]}–${heatMonths[heatMonths.length - 1]}.`, rx, 1.9, rw, { size: 60, h: 0.95, lh: 0.75, ls: 13 });
+    [['warm', '75 °F and up: warm'], ['ok', '65–75 °F: comfortable without heat'], ['heat', '50–65 °F: comfortable with heaters'], ['chilly', '45–50 °F: chilly, heaters help'], ['cold', 'Below 45 °F: too cold, even with heat']].forEach(([b, t], i) => {
+      const y = 4.0 + i * 0.36;
+      rect(s, rx, y + 0.03, 0.3, 0.2, FILL[b], { line: b === 'ok' ? 'D6D6D3' : FILL[b], lw: 0.5, name: 'key-' + b });
+      T(s, t, { x: rx + 0.42, y, w: rw - 0.42, h: 0.26, fontSize: 11.5, color: HEX.INK, valign: 'middle' });
+    });
+    cap(s, `San Diego, NOAA NCEI U.S. Climate Normals 1991–2020. Each hour estimated from the month's average low and high: low at 6 am, high at 3 pm, a sine curve between. Comfort bands: working assumptions.`, gx - 0.95, 6.5, W - M - gx + 0.95, { fontSize: 9.5, h: 0.4 });
+  }
+
   {
     const s = L.content('Why Heat The Outdoors', 'Applications', 'Heat Opens Spaces You Already Have',
       'Outdoor space adds usable square footage without the cost of building enclosed space, but only if it is comfortable. Walk the six tiles. Homes: a longer entertaining season. Rooftops and amenities: shared space residents and tenants use all year. Restaurants and hotels: guests stay longer and spend more per visit. Entries and valet: places people pass through become places they wait in comfort. Workplaces: outdoor work and meeting space supports return to the office. Venues and marine: stadiums, golf, theatres, decks and yachts. Ask: which of these is on your boards?');
@@ -233,20 +280,31 @@ const CD = (n) => require('path').join(__dirname, 'img', 'commercial-deck', 'cd-
   // the ways people heat the outdoors (commercial deck): patio towers, fire towers, fireplaces and tables, infrared
   {
     const s = L.content('Heat And Fuel', 'Heater Types', 'Four Ways People Heat The Outdoors',
-      'The commercial deck sets the options side by side. Patio or mushroom heaters: the freestanding propane towers sold in big-box stores. They are prone to damage and tipping, the tank runs out at the worst time, the tanks need safe storage, and they are often an afterthought rather than part of the design. Most of their heat rises from the top. Fire towers and fireplaces or fire tables: ambience over performance. They give indirect heat, warm only the people closest, raise safety and storage questions, are costly to run and need staff to light and watch them. Infrared heaters, fixed to the structure or on a stand: direct heat aimed at the seats, instant, quiet and controllable. Fire features still have a place: specify them for atmosphere, and the radiant heat for comfort. Photographs from the Bromic commercial deck (patio heaters, fire tower, suspended fireplace) and Bromic\'s photo library (infrared on a pergola beam).');
-    const G = [[CD('029-104'), 'Patio Towers', 'Tanks to change and store, easy to knock over. Heat rises from the top.'],
-      [CD('030-108'), 'Fire Towers', 'Ambience over performance. Indirect heat, costly to run, needs staff.'],
-      [CD('028-102'), 'Fireplaces, Fire Tables', 'Warm only the people closest. Clearances and safety to plan.'],
-      ['w-boardwalk-edits-49', 'Infrared', 'Direct heat aimed at the seats. Instant, quiet, on controls.']];
+      'The commercial deck sets the options side by side. Patio or mushroom heaters: the freestanding propane towers sold in big-box stores. They are prone to damage and tipping, the tank runs out at the worst time, the tanks need safe storage, and they are often an afterthought rather than part of the design. Most of their heat rises from the top. Fire towers and fireplaces or fire tables: ambience over performance. They give indirect heat, warm only the people closest, raise safety and storage questions, are costly to run and need staff to light and watch them. Infrared heaters, fixed to the structure or on a stand: direct heat aimed at the seats, instant, quiet and controllable. Fire features still have a place: specify them for atmosphere, and the radiant heat for comfort. The stars are our assessment, rated 1 to 5 from the pros and cons on this slide and in the commercial deck; they are not test data, so say so. Heating effectiveness, how well each actually warms people outdoors. Patio towers 2: some radiant warmth near the head, but much of the heat rises from the top and drifts on a breeze, and the tank runs out at the worst time. Fire towers 1: ambience over performance, indirect heat that warms only a step or two around the column. Fireplaces and fire tables 2: real warmth for the people closest, little for the rest of the table. Infrared 5: direct heat aimed at the seats, instant, unaffected by moving air and controllable by zone. Aesthetic appeal. Patio towers 1: big-box appliances, often an afterthought that does not fit the design. Fire towers 4: a column of flame people photograph. Fireplaces and fire tables 5: the focal point of a terrace. Infrared 4: fixed to the structure, recessed or on a stand, it can disappear into the ceiling or the beam, though a surface-mounted heater is still a visible fixture. The takeaway: fire sets the mood; only infrared both warms the seats and sits within the architecture. Specify both where the budget allows: fire for atmosphere, infrared for comfort. Photographs from the Bromic commercial deck (patio heaters, fire tower, suspended fireplace) and Bromic\'s photo library (infrared on a pergola beam).');
+    // each option rated 1 to 5 for heat and for looks: our assessment from the pros and cons on the slide (reasoning in the notes)
+    const G = [[CD('029-104'), 'Patio Towers', 'Tanks to change and store, easy to knock over. Heat rises from the top.', 2, 1],
+      [CD('030-108'), 'Fire Towers', 'Ambience over performance. Indirect heat, costly to run, needs staff.', 1, 4],
+      [CD('028-102'), 'Fireplaces, Fire Tables', 'Warm only the people closest. Clearances and safety to plan.', 2, 5],
+      ['w-boardwalk-edits-49', 'Infrared', 'Direct heat aimed at the seats. Instant, quiet, on controls.', 5, 4]];
     const cw = (W - 2 * M - 3 * 0.25) / 4;
-    G.forEach(([img, h, b], i) => {
+    const stars = (n, x, y) => { for (let k = 0; k < 5; k++) s.addShape(S.STAR_5_POINT, { x: x + k * 0.27, y, w: 0.21, h: 0.2,
+      fill: { color: k < n ? HEX.FLAME : HEX.WHITE }, line: { color: k < n ? HEX.FLAME : 'B4B8BC', width: 0.75 }, objectName: k < n ? 'star' : 'star-empty' }); };
+    G.forEach(([img, h, b, heat, look], i) => {
       const x = M + i * (cw + 0.25), last = i === 3;
-      pic(s, img, x, 1.85, cw, 2.75);
-      rule(s, x, 4.75, cw, last ? HEX.FLAME : HEX.INK, last ? 1.5 : 0.75);
-      num(s, i + 1, x, 4.85, { size: 16, h: 0.35, w: 0.5 });
-      H1(s, h, { x, y: 5.2, w: cw, h: 0.45, fontSize: 18 });
-      T(s, b, { x, y: 5.7, w: cw - 0.05, h: 0.95, fontSize: 13 });
+      pic(s, img, x, 1.85, cw, 1.95);
+      rule(s, x, 3.92, cw, last ? HEX.FLAME : HEX.INK, last ? 1.5 : 0.75);
+      num(s, i + 1, x, 4.02, { size: 15, h: 0.34, w: 0.45 });
+      H1(s, h, { x: x + 0.45, y: 3.99, w: cw - 0.45, h: 0.4, fontSize: 18 });
+      T(s, b, { x, y: 4.45, w: cw - 0.05, h: 0.6, fontSize: 12.5 });
+      [['Heating effectiveness', heat], ['Aesthetic appeal', look]].forEach(([k, n], r) => {
+        const y = 5.12 + r * 0.5;
+        T(s, k.toUpperCase(), { x, y, w: 1.55, h: 0.2, fontSize: 7.5, bold: true, color: HEX.STEEL, charSpacing: 1.5, valign: 'middle' });
+        stars(n, x + 1.52, y);
+      });
     });
+    fbar(s, M, 6.2, 0.6);
+    T(s, 'Fire sets the mood. Only infrared both warms the seats and sits within the architecture.', { x: M + 0.25, y: 6.2, w: 8.6, h: 0.6, fontSize: 19, fontFace: 'Bodoni MT', color: HEX.INK, valign: 'middle' });
+    T(s, 'Our assessment, rated 1 to 5 from the pros and cons above. Not test data.', { x: 9.6, y: 6.2, w: W - M - 9.6, h: 0.6, fontSize: 10, color: HEX.STEEL, valign: 'middle', align: 'right' });
   }
 
   {
