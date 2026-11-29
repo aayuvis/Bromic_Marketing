@@ -2,6 +2,9 @@ Tungsten Smart-Heat Electric Series II – low-clearance recess kit, premium 3D 
 Facts only from the launch framework (data/product-marketing/tungsten-electric-series-ii.json: 2, 3, 4 and 6 kW; 7.5 in / 190.5 mm cavity;
 integrated cooling fans, two per the owner; recess box supplied; app schedules and timers; complimentary design plan), the low-clearance
 recess kit instructions and the named parts of the 6 kW heater and recess kit CAD. The claim line is the owner's cleared wording (28 Nov 2026).
+Pronunciation: Bromic is said BROH-mik (long O as in "bro", stress on the first syllable). The TTS text is respelled "Broh-mick" (tts_batch.py SAY);
+on-screen text and subtitles stay "Bromic". Every take is listen-checked with hear.py (Whisper + the first vowel's F1). v4.1 (29 Nov 2026): the US
+line 4 take said "Braumik" (F1 720 Hz) and was replaced (Chirp 3 HD Achernar, F1 477 Hz); the AU line 4 and both line 8 takes already said BROH-mik.
 Which way the fans blow and what the fan thermostat does are to be confirmed by the Product team, so neither is stated. No timer duration is stated.
 
 [1 · Cold open]

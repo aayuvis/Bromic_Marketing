@@ -8,6 +8,8 @@ VOICE = {'us': 'Achernar', 'au': 'Sulafat'}[VER]
 STYLE = {'us': 'Say this as a warm, upbeat American product presenter, smiling, with energy and natural conversational pacing, lightly stressing the key words:',
          'au': 'Say this in a natural Australian accent, as a warm, upbeat presenter, smiling, with energy and natural conversational pacing, lightly stressing the key words:'}[VER]
 VO = [' '.join(v.split()) for v in re.findall(r'\[\d · [^\]]*\]\n(.+?)(?:\n\n|\Z)', open(os.path.join(HERE, 'voiceover.txt')).read(), re.S)]
+SAY = [('Bromic', 'Broh-mick'), ('bromic', 'broh-mick')]   # TTS text only: "Bromic" is said BROH-mik (the v4 US take said "Braumik")
+VO = [__import__('functools').reduce(lambda s, r: s.replace(*r), SAY, v) for v in VO]
 def score(p, words):
     w = wave.open(p); sr = w.getframerate(); a = np.frombuffer(w.readframes(w.getnframes()), np.int16) / 32768
     N, H = int(0.04 * sr), int(0.01 * sr); f0 = []
