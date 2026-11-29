@@ -298,9 +298,9 @@ const CD = (n) => require('path').join(__dirname, 'img', 'commercial-deck', 'cd-
       pic(s, img, x, 1.85, cw, 1.95);
       rule(s, x, 3.92, cw, last ? HEX.FLAME : HEX.INK, last ? 1.5 : 0.75);
       H1(s, h, { x, y: 3.99, w: cw, h: 0.4, fontSize: 17 });
-      T(s, b, { x, y: 4.45, w: cw - 0.05, h: 0.6, fontSize: 12.5 });
+      T(s, b, { x, y: 4.42, w: cw - 0.05, h: 0.62, fontSize: 12 });
       [['Heating effectiveness', heat], ['Aesthetic appeal', look]].forEach(([k, n], r) => {
-        const y = 5.08 + r * 0.55;
+        const y = 5.14 + r * 0.53;
         T(s, k.toUpperCase(), { x, y, w: cw, h: 0.2, fontSize: 8, bold: true, color: HEX.STEEL, charSpacing: 2, valign: 'middle' });
         stars(n, x, y + 0.24);
       });
