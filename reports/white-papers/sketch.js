@@ -477,6 +477,70 @@
     T(svg, bx + 7 * s, y0 + 10 * s + 34, 'Soffit closes the channel; the kit’s trim sits on it.', { size: 11.5, anchor: 'middle', fill: INK2, halo: false });
   };
 
+  /* where a recess kit can go on a pergola: four crisp sections (concepts, not to scale beyond the kit's own figures) */
+  D.recess3 = function (svg) {
+    const s = 8, yc = 150, cav = 7.5 * s, bw = 2 * s, bd = 8 * s, gap = 10 * s, LIN = '#D9D7D2', FR = '#F2F2F0';
+    const dimH = (x1, x2, y, t) => { cl(svg, x1, y, x2, y, FINK, 0.9); cl(svg, x1, y - 4, x1, y + 4, FINK, 0.9); cl(svg, x2, y - 4, x2, y + 4, FINK, 0.9); T(svg, (x1 + x2) / 2, y + 15, t, { size: 11.5, anchor: 'middle', fill: FINK, weight: 700 }); };
+    const dimV = (x, y1, y2, t) => { cl(svg, x, y1, x, y2, FINK, 0.9); cl(svg, x - 4, y1, x + 4, y1, FINK, 0.9); cl(svg, x - 4, y2, x + 4, y2, FINK, 0.9); T(svg, x + 6, (y1 + y2) / 2 + 4, t, { size: 11.5, fill: FINK, weight: 700 }); };
+    const kit = (x) => { cr(svg, x + 2, yc - cav, gap - 4, cav, '#3A3A3A', INK, 1); cr(svg, x - 5, yc + 4, gap + 10, 4, INK, INK, 1); cl(svg, x + 5, yc + 12, x + gap - 5, yc + 12, FLAME, 3);
+      [0.3, 0.7].forEach(f => { el('circle', { cx: x + gap * f, cy: yc - cav + 13, r: 7, fill: 'none', stroke: '#BDBDBD', 'stroke-width': 1.2 }, svg); }); };
+    const head = (x, n, t, ok) => { el('circle', { cx: x + 12, cy: 18, r: 11, fill: ok ? INK : FLAME }, svg); T(svg, x + 12, 22.5, n, { size: 12, anchor: 'middle', fill: '#fff', weight: 700, halo: false }); T(svg, x + 29, 23, t, { size: 13, weight: 700, halo: false }); };
+    const cap = (x, a, b) => { T(svg, x + 95, 214, a, { size: 11.5, anchor: 'middle', fill: INK2, halo: false }); T(svg, x + 95, 229, b, { size: 11.5, anchor: 'middle', fill: INK2, halo: false }); };
+    // 1 solid roof bay
+    let x = 0; head(x, '1', 'A solid roof bay', true);
+    cr(svg, x + 8, yc - bd - 10, 174, 10, LIN, INK2, 1); hatch(svg, x + 8, yc - bd - 10, 174, 10);
+    const a1 = x + 88 - gap / 2; cr(svg, a1 - bw, yc - bd, bw, bd, FR, INK, 1.1); cr(svg, a1 + gap, yc - bd, bw, bd, FR, INK, 1.1);
+    cr(svg, x + 8, yc, 174, 4, LIN, INK2, 1); kit(a1); dimH(a1, a1 + gap, yc + 32, '10 in clear'); dimV(a1 + gap + bw + 6, yc - cav, yc, '7.5 in');
+    cap(x, 'A fixed panel in place of louvres,', 'framed and lined below');
+    // 2 soffit or eave
+    x = 190; head(x, '2', 'A soffit or eave', true);
+    cr(svg, x + 8, 44, 16, 196 - 44, LIN, INK2, 1); hatch(svg, x + 8, 44, 16, 152);
+    cr(svg, x + 24, yc - bd - 10, 158, 10, LIN, INK2, 1); cr(svg, x + 176, yc - bd, 6, bd + 8, FR, INK, 1);
+    cr(svg, x + 24, yc, 158, 4, LIN, INK2, 1); const a2 = x + 92; cr(svg, a2 - bw, yc - bd, bw, bd, FR, INK, 1.1); kit(a2);
+    dimH(x + 24, a2, yc + 32, '500 mm to the wall');
+    cap(x, 'The house soffit, or a closed', 'eave along the pergola edge');
+    // 3 twin-beam channel
+    x = 380; head(x, '3', 'A twin-beam channel', true);
+    const a3 = x + 95 - gap / 2; cr(svg, a3 - bw, yc - bd, bw, bd, FR, INK, 1.1); cr(svg, a3 + gap, yc - bd, bw, bd, FR, INK, 1.1);
+    [x + 12, x + 26, x + 164, x + 178].forEach(xx => cl(svg, xx - 6, yc - 16, xx + 6, yc - 48, STEEL, 2.2));
+    T(svg, x + 2, yc + 2, 'louvres', { size: 10, fill: STEEL, halo: false });
+    cr(svg, a3 - bw - 6, yc, gap + 2 * bw + 12, 4, LIN, INK2, 1); kit(a3);
+    dimH(a3, a3 + gap, yc + 32, '10 in clear');
+    cap(x, 'Two beams 10 in apart, closed', 'below with a soffit');
+    // 4 not inside one beam
+    x = 570; head(x, '✕', 'Not in one beam', false);
+    const bx = x + 95 - 3 * s; cr(svg, bx, yc - 10 * s, 6 * s, 10 * s, FR, INK, 1.2);
+    const cut = cr(svg, x + 95 - gap / 2, yc - cav, gap, cav, 'none', FLAME, 1.4); cut.setAttribute('stroke-dasharray', '5 4');
+    cl(svg, x + 62, yc - 74, x + 128, yc - 8, FLAME, 2.6); cl(svg, x + 128, yc - 74, x + 62, yc - 8, FLAME, 2.6);
+    dimH(bx, bx + 6 * s, yc + 32, '6 in beam, at most');
+    cap(x, 'Too narrow for a 10 in cut-out;', 'never cut or notch a beam');
+  };
+
+  /* how Affinity is wired and grouped: panel, one circuit a channel, controller, heaters in zones, app and integrations */
+  D.affinity = function (svg) {
+    const box = (x, y, w, h, t, sub, f, st) => { cr(svg, x, y, w, h, f || '#fff', st || INK, 1); T(svg, x + w / 2, y + (sub ? h / 2 - 2 : h / 2 + 4), t, { size: 11.5, anchor: 'middle', weight: 700, halo: false }); if (sub) T(svg, x + w / 2, y + h / 2 + 13, sub, { size: 9.5, anchor: 'middle', fill: STEEL, halo: false }); };
+    const ys = [150, 190, 230];
+    box(8, 160, 70, 60, 'Panel', 'breakers');
+    ys.forEach(y => cl(svg, 78, y + 0, 168, y, INK, 1.2));
+    T(svg, 123, 250, 'one dedicated', { size: 9.5, anchor: 'middle', fill: STEEL, halo: false });
+    T(svg, 123, 263, 'circuit a channel', { size: 9.5, anchor: 'middle', fill: STEEL, halo: false });
+    cr(svg, 168, 126, 192, 128, WASH, FINK, 1.2); T(svg, 240, 146, 'Affinity controller', { size: 12, anchor: 'middle', weight: 700, halo: false });
+    T(svg, 240, 162, 'On/Off · Dimmer · Eclipse', { size: 9.5, anchor: 'middle', fill: STEEL, halo: false });
+    ys.forEach((y, i) => { cr(svg, 312, y - 9, 40, 18, '#fff', FINK, 1); T(svg, 332, y + 4, 'CH' + (i + 1), { size: 9.5, anchor: 'middle', weight: 700, fill: FINK, halo: false }); });
+    ys.forEach((y, i) => { cl(svg, 352, y, 392, y, INK, 1.2); cr(svg, 392, y - 6, 120, 12, INK, INK, 1); cl(svg, 402, y + 8, 502, y + 8, FLAME, 2.4); T(svg, 452, y - 10, 'Heater ' + (i + 1), { size: 9.5, anchor: 'middle', fill: INK2, halo: false }); });
+    const br = (y1, y2, t, sub) => { cl(svg, 522, y1, 530, y1, FINK, 1); cl(svg, 530, y1, 530, y2, FINK, 1); cl(svg, 522, y2, 530, y2, FINK, 1); T(svg, 538, (y1 + y2) / 2 - 1, t, { size: 11, weight: 700, fill: FINK, halo: false }); T(svg, 538, (y1 + y2) / 2 + 13, sub, { size: 9.5, fill: STEEL, halo: false }); };
+    br(ys[0] - 8, ys[1] + 12, 'Zone: dining', 'on together, one level');
+    br(ys[2] - 8, ys[2] + 12, 'Zone: lounge', 'its own schedule');
+    // app and integrations
+    cr(svg, 188, 10, 110, 64, '#fff', INK, 1); cr(svg, 228, 18, 30, 48, INK, INK, 1); cl(svg, 234, 40, 252, 40, FLAME, 2); cl(svg, 234, 48, 246, 48, '#fff', 1.4);
+    T(svg, 243, 88, 'Bromic Smart-Heat app', { size: 11, anchor: 'middle', weight: 700, halo: false });
+    cl(svg, 243, 96, 243, 126, INK2, 1, '4 3'); T(svg, 236, 114, 'Bluetooth set-up, then Wi-Fi or Ethernet', { size: 9.5, fill: STEEL, halo: false, anchor: 'end' });
+    box(360, 10, 96, 40, 'Alexa · Google', 'no extra board');
+    box(466, 10, 120, 40, 'Control4 · Crestron', 'Lutron, where compatible');
+    box(596, 10, 78, 40, 'BMS', 'Ethernet, 0–10 V');
+    cl(svg, 298, 30, 360, 30, STEEL, 0.9, '3 3'); cl(svg, 360, 126, 526, 50, STEEL, 0.9, '3 3'); cl(svg, 360, 126, 635, 50, STEEL, 0.9, '3 3');
+  };
+
   function draw() {
     window.HEIGHTS = window.HEIGHTS || [];
     document.querySelectorAll('svg[data-diag]').forEach(svg => { const k = svg.dataset.diag; if (D[k]) D[k](svg); });

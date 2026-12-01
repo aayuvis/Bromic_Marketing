@@ -433,3 +433,21 @@ table.t{font-size:11.6px}
 .f3q small{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--steel)}
 .f3h{height:610px}
 .f3b{top:640px}
+/* v5: app screens, recessed projects, Classic vs Select */
+.phones{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:10px 0 16px}
+.phones .phi{height:290px;display:flex;align-items:center;justify-content:center}
+.phones .phi img{max-height:100%;max-width:100%;object-fit:contain}
+.phones figcaption{font-size:11px;line-height:1.4;color:var(--ink-2);margin-top:6px}
+.phones figcaption span{display:block;color:var(--flame);font-weight:700;font-size:10px;letter-spacing:.12em}
+.phones figcaption b{display:block;color:var(--ink);font-size:12px}
+.rph{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0 14px}
+.rph .rpi{height:165px;overflow:hidden}
+.rph .rpi img{width:100%;height:100%;object-fit:cover}
+.rph figcaption{font-size:10px;line-height:1.35;color:var(--steel);margin-top:4px}
+.cvs{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:6px 0 4px}
+.cvs>div{border-top:3px solid var(--ink);padding-top:8px}
+.cvs>div.best{border-color:var(--flame)}
+.cvs .cvi{height:70px;background:var(--paper-2);display:flex;align-items:center;justify-content:center;margin-bottom:6px}
+.cvs .cvi img{max-width:94%;max-height:56px;object-fit:contain}
+.cvs .tier{font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--flame)}
+.cvs h3{font-size:19px;margin:2px 0 0}

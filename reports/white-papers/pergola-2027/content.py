@@ -450,8 +450,124 @@ CK = _P['For Pergola Makers And Dealers']['blocks']
 EX = _P['Executive Summary']['blocks']
 HEIGHTS = [['Tungsten|2 and 3 kW', 8, 9], ['Tungsten|4 kW', 8, 10], ['Tungsten|6 kW', 8, 12], ['Platinum|2300, 3400 W', 8, 9], ['Platinum|4500 W', 8, 10], ['Eclipse|2,900 W', 8, 9]]
 WHERE = dict(type='louvered', bays=2, heaters=[['t', 0.16], ['e', 0.33], ['wr', 1], ['r', 0.67]], tables=[0.33, 0.67], span=288, H=114)
-TOC = [('The Market', 4), ('What Buyers Want', 7), ('The Bromic Answer', 9), ('Fit And Plan', 16)]
+TOC = [('The Market', 4), ('What Buyers Want', 7), ('The Bromic Answer', 9), ('Fit And Plan', 17)]
 SL = _P['Slim Structures']['blocks']
+# ---------- v5 (sales feedback relayed by the owner, 1 Dec 2026): Affinity, recessing, Select on its post, Classic vs Select ----------
+# Facts: data/product-facts.json (affinity-controls incl. app_details and site; tungsten-select, -classic, -coastal; platinum-electric),
+# data/product-marketing/tungsten-electric-series-ii.json (tiers, accessories), platinum-electric.json (LC kit) and the
+# C installer deck's LC kit figures (decks/training/c-certified-installer.js, from the LC Ceiling Recess Kit instructions).
+# [[VERIFY: controller capacities and compatibility; channel counts per controller — Product team]]
+# [[VERIFY: LC kit cut-outs, clearances, fan supply and kit weights (52 / 61 lb) against the current kit instructions — Product team]]
+# [[VERIFY: Classic IP rating, voltages and whether Classic takes the single post or tilt bracket — Product team]]
+S('app', 'Bromic Heating, "How to Use the New Bromic Heating App" (16 Sep 2024, updated 23 Jan 2026) and the app and smart-controls pages, with their app screen animations. bromic.com/blog/how-to-use-the-new-bromic-heating-app/; bromic.com/affinity-smart-heat-app/; bromic.com/smart-controls/')
+S('affcat', 'Bromic Heating, Affinity Smart-Heat Control System catalogue 2026. pim.bromic.com/wp-content/uploads/2026/08/Bromic-affinity-smart-heat-control-system-2026.pdf')
+S('lcman', 'Bromic Heating, LC Ceiling Recess Kit for Tungsten Series II instructions; Platinum Electric Low-Clearance Ceiling Recess Kit manual; Series II training points.')
+
+PHONES = [('w-bromic-app-dimming', 'Dim each heater', 'On or off, and a 0–100% slider on dimmable heaters.'),
+          ('w-bromic-app-scene-heaters', 'Choose a scene\'s heaters', 'Tick the heaters a scene runs, and set their level.'),
+          ('w-bromic-app-scene-schedule', 'Set the days and times', 'A 7-day schedule with an on time and an off time.'),
+          ('w-bromic-app-scenes-list', 'Scenes run themselves', 'Weekend breakfast, a Thursday evening: on, then off.')]
+AFF1 = pg('issue', 'How Affinity Works · 1 of 2', 'One App For Every Heater',
+  ('lede', 'Affinity controllers and the Bromic Smart-Heat app run every heater on the pergola: on, off, dimmed, timed, grouped and scheduled.'),
+  ('html', '<div class="phones">' + ''.join(f'<figure><div class="phi">{img(i, t)}</div><figcaption><span>{n:02d}</span><b>{t}</b>{d}</figcaption></figure>' for n, (i, t, d) in enumerate(PHONES, 1)) + '</div>'),
+  ('cols', [[
+    ('h4', 'What the app does'),
+    ('ul', ['**Each heater:** on and off, with a 0–100% slider on dimmable heaters; 1% steps on the Affinity Dimmer.',
+            '**Timers:** a timer on each heater, so it switches itself off.',
+            '**Zones:** group heaters to switch on together, run at the same level, or switch off at a set time.',
+            '**Scenes:** a 7-day schedule that sets the on and off times.',
+            '**Users:** Admin and User roles, invited by email: suits guests and holiday rentals.']),
+  ], [
+    ('h4', 'Set up at handover'),
+    ('ul', ['**Installed first:** a licensed electrician fits the heaters and the controller.',
+            '**Pair over Bluetooth:** download the app on iOS or Android, create an account, name the site, and pair the controller from within 30 ft.',
+            '**Name each channel,** then build the zones and scenes with the customer.',
+            '**Connect over Wi-Fi or Ethernet** for control from anywhere.']),
+    ('p', 'The app works with Affinity controllers only, not Bromic\'s legacy remotes. Wi-Fi and app features need compatible Affinity Smart-Heat controls, sold separately.'),
+  ]]),
+  ('p', 'App screens: Bromic Heating, bromic.com.'))
+
+AFF2 = pg('issue', 'How Affinity Works · 2 of 2', 'Zones, Smart Home And What To Quote',
+  ('diag', 'affinity', '680 270'),
+  ('h4', 'Smart home and building systems'),
+  ('table', {'head': ['System', 'How it connects', 'Good to know'], 'rows': [
+    ['**Amazon Alexa, Google Assistant**', 'Voice control through the app\'s connected controller', 'No extra board needed'],
+    ['**Control4, Crestron, Lutron**', 'Home-automation integration, where compatible', 'Varies by system; may need extra hardware or set-up'],
+    ['**Building management (BMS)**', 'Ethernet or 0–10 V through the expansion board, built into the 5-channel controller', 'BMS mode turns the app off'],
+  ]}),
+  ('h4', 'What to quote: one controller, counted by channels'),
+  ('table', {'head': ['Controller', 'Channels', 'Each channel', 'Use it for'], 'rows': [
+    ['**Affinity Dimmer**', '1, 2 or 5', 'Up to 6 kW at 208–277 V, in 1% steps', 'Tungsten and Platinum Electric, dimmed'],
+    ['**Affinity On/Off**', '1, 2 or 5', 'Up to 6 kW at 208–277 V, or up to 10 gas heaters', 'Full-power on and off, electric or gas'],
+    ['**Affinity Eclipse**', '1 or 5', 'One Eclipse heater', 'Eclipse: heat and light set separately'],
+  ]}),
+  ('box', 'Count the channels', [('ul', [
+    '**One heater a channel** gives each its own slider and timer; zones then group them in the app. Each channel takes its own dedicated circuit.',
+    '**Three Tungsten 6 kW over a 14 × 20 ft pergola:** three channels, so one 5-channel Dimmer, with two spare for later.',
+    '**Two Platinum 4500 W over a lounge:** one 2-channel Dimmer. **Four Eclipse pendants:** one 5-channel Eclipse controller.',
+  ])], True))
+
+RECESS1 = pg('issue', 'Recessing On A Pergola · 1 of 2', 'Where You Can Recess On A Pergola',
+  ('lede', 'A recess kit needs a closed ceiling with a cavity above it. A pergola beam is too narrow to take one, so plan a recessed bay.'),
+  ('diag', 'recess3', '760 240'),
+  ('table', {'head': ['', 'Tungsten Select, Coastal: LC kit, recessed', 'Platinum Electric: LC kit, flush'], 'rows': [
+    ['**Ceiling cut-out**', '1257 × 255 mm (2, 4 kW); 1550 × 255 mm (3, 6 kW)', '995 × 240 mm (2300 W); 1430 × 240 mm (3400 W); 1550 × 317 mm (4500 W)'],
+    ['**Cavity above the ceiling**', '190.5 mm (7.5 in) minimum', '180 mm (7.1 in) minimum'],
+    ['**Clear between framing**', '255 mm (10 in)', '240 mm (9.4 in); 317 mm (12.5 in) for 4500 W'],
+    ['**Clearances**', '500 mm (19.7 in) to a wall and between heaters; 200 mm (7.9 in) at the terminal-box end', 'As the kit manual'],
+    ['**Ceiling slope**', 'Flat, or up to 1/4 in per inch; control box at the low end', 'Up to 1/4 in per inch'],
+    ['**Height, floor to face**', '94 in (2400 mm) or more', 'About 8 ft (2400 mm)'],
+    ['**Cooling and box**', 'Dual fan-ventilated; recess box supplied, nothing to build on site', 'Integrated cooling fan and thermal cut-offs; recess box supplied'],
+  ]}),
+  ('p', 'Tungsten Classic takes the existing Tungsten recess kit, not the low-clearance kit. Coastal\'s kit is marine-grade, powder-coated 316 stainless. Gas heaters are never recessed.'))
+
+RPH = [('w-mountain-view-retreat-platinum-electric-rece', 'Platinum Electric flush in the fixed frame of a louvered roof.'),
+       ('w-platinumelectricflushmountedw-lowclearancere', 'Platinum Electric with the low-clearance kit in a boarded patio ceiling.'),
+       ('w-bromic-shoot-may-11-2023-39', 'Installers lifting Platinum Electric into its low-clearance kit in a timber soffit.'),
+       ('l-005-022', 'Tungsten Coastal recessed with the low-clearance kit in a terrace ceiling.')]
+RECESS2 = pg('issue', 'Recessing On A Pergola · 2 of 2', 'Recessed On Real Projects',
+  ('photo', 'w-louvered-pergola-with-recessed-platinum-elec', 340, 'Platinum Electric recessed flush in the solid section of a louvered pergola, over an outdoor kitchen.', '50% 25%'),
+  ('html', '<div class="rph">' + ''.join(f'<figure><div class="rpi">{img(i, t)}</div><figcaption>{t}</figcaption></figure>' for i, t in RPH) + '</div>'),
+  ('cols', [[
+    ('h4', 'Install requirements'),
+    ('ul', ['**Never cut or notch a beam or joist.** If one is in the way, move the heater.',
+            '**Fans on their own supply:** a dedicated, unswitched supply under 1 A, powered at all times (Tungsten LC kit).',
+            '**Never cover the kit** with insulation.',
+            '**The framing carries the kit:** 52 or 61 lb for the Tungsten LC kit, by size.']),
+  ], [
+    ('h4', 'Before you quote'),
+    ('ul', ['**Agree the bay with the pergola maker:** loads, drainage and their frame warranty.',
+            '**Check the cavity, lining (10–30 mm), slope and height** against the table.',
+            '**Quote the kit with each heater,** and one controller channel a heater.']),
+  ]]))
+
+CVS = pg('portfolio', 'A Portfolio That Fits Every Need · 2 of 2', 'Tungsten Classic Or Tungsten Select',
+  ('lede', 'The same heat coverage. Classic is the entry price; Select is the step up in design, mounting and recessing.'),
+  ('html', '<div class="cvs">'
+           f'<div><div class="cvi">{img("t2-classic", "Tungsten Classic")}</div><span class="tier">Good · the entry price</span><h3>Tungsten Classic</h3></div>'
+           f'<div class="best"><div class="cvi">{img("t2-select-black", "Tungsten Select in black")}</div><span class="tier">Better · the step up</span><h3>Tungsten Select</h3></div></div>'),
+  ('table', {'head': ['', 'Tungsten Classic', 'Tungsten Select'], 'rows': [
+    ['**Available**', 'January 2027', 'Now: launched October 2026'],
+    ['**Outputs and heat**', '2, 3, 4, 6 kW · 65, 100, 130, 160 ft²', '2, 3, 4, 6 kW · the same coverage'],
+    ['**Voltage**', 'The same options as Tungsten today', '208, 240 and 277 V (2 kW: 240 V only)'],
+    ['**Colour**', 'Black, stainless end covers, metal face guard', '*Black, white or graphite (graphite on 4 and 6 kW)'],
+    ['**Front**', 'Wireframe', '*Diamond Pattern; oval and triangle fronts sold separately'],
+    ['**Mounting**', 'The same mounting as Tungsten Series I', '*Single post, cable inside, no junction box on show; IPX5'],
+    ['**Angles and pitch**', 'The Series I brackets', '*Bracket at 15°, 30° or 45°; pitched-ceiling adaptor 3/12 to 12/12'],
+    ['**Recessing**', 'Existing Tungsten recess kit', '*Low-clearance kit: 7.5 in cavity, dual fan-ventilated'],
+    ['**Warranty**', '2 years', '*3 years on the heater, 7 on the elements'],
+    ['**Controls**', 'Affinity On/Off or Dimmer and the Bromic Smart-Heat app', 'Affinity On/Off or Dimmer and the Bromic Smart-Heat app'],
+  ]}),
+  ('cols', [[
+    ('h4', 'Choose Classic for'),
+    ('ul', ['**Budget-led projects** that still put heat on the quote.', '**Simple ceiling or wall mounts** on a solid beam or wall.', '**Black frames,** where one finish suits.']),
+  ], [
+    ('h4', 'Choose Select for'),
+    ('ul', ['**Pergolas:** the single post hides the cable; IPX5 for open louvres.', '**Recessing, pitched roofs and angled heat** at the seats.', '**Colour matching** to white and grey frames, and a longer warranty.']),
+  ]]),
+  ('p', 'Relative price points only: list prices come from Bromic sales operations. Platinum and Eclipse sit above them in the portfolio.'))
+
+SELECT_POST = [('l-008-059', 'Tungsten Select on its single post under a timber pergola.', '50% 12%'), ('l-007-041', 'Tungsten Select on single posts along a pergola\'s beams.', '40% 25%')]
 NEW = [PAGES[0],
   pg('exec', 'Executive Summary', 'The Pergola Is Now The Outdoor Room', EX[0], EX[1], ('photo', 'l-006-028', 200, 'Tungsten Select over a terrace lounge.', '50% 55%')),
   pg('toc', 'Contents', 'Inside', ('html', '<div class="toc2">' + ''.join(f'<a class="tc"><span class="tn">{i:02d}</span><span class="tt2">{t}</span><span class="tp">{p}</span></a>' for i, (t, p) in enumerate(TOC, 1)) + '</div>'),
@@ -463,13 +579,18 @@ NEW = [PAGES[0],
   pg('research', 'What Our Research Shows', 'Six Things Buyers Want From Heat', ('html', '<div class="rs r2">' + ''.join(_tiles) + '</div>')),
   pg('issue', 'Slim Structures', 'A Slimmer Heater For A Slim Beam', ('lede', 'Narrower, lighter, on one post.'), SL[2], SL[4], SL[5]),
   _P['Life By The Water'],
-  pg('issue', 'One Connected Outdoor Room', 'Heat That Joins The Smart Home', SM[0], SM[1], SM[2], SM[3]),
-  pg('issue', 'Clean Installs', 'One Post, Wiring Inside, Nothing On Show', ('lede', 'Power runs hidden through the post and beam, all the way to the heater.'), _P['Clean Installs']['blocks'][1], _P['Clean Installs']['blocks'][2]),
+  AFF1, AFF2,
+  # IMAGE SLOT (Select on its single post): the sales lead will supply a pergola dealer's install photos. Drop them in images/inbox/
+  # as select-single-post-pergola-<n>.jpg, run `python3 scripts/ingest_images.py`, then put the new ids in SELECT_POST below.
+  # Never name the dealer in the guide. [[VERIFY: replace with the pergola dealer's install photos – Sales]]
+  pg('issue', 'Clean Installs', 'One Post, Wiring Inside, Nothing On Show', ('lede', 'Power runs hidden through the post and beam, all the way to the heater.'), _P['Clean Installs']['blocks'][1], _P['Clean Installs']['blocks'][2],
+     ('html', '<div class="cols" style="gap:10px">' + ''.join(f'<div><figure style="height:190px"><img src="img/{i}.jpg" alt="{t}" style="object-position:{pos}"></figure><figcaption>{t}</figcaption></div>' for i, t, pos in SELECT_POST) + '</div>')),
   _P['Colour That Matches The Frame'],
   _P['A Portfolio That Fits Every Need · 1 of 2'],
-  _P['A Portfolio That Fits Every Need · 2 of 2'],
+  CVS,
   pg('types', 'Every Pergola Type', 'Where Bromic Fits On Every Structure', ('html', '<div class="tgrid t2">' + ''.join(_tt) + '</div>')),
   pg('beams', 'Every Beam', 'How Tungsten And Platinum Mount To Any Beam', _P['Every Beam']['blocks'][0], ('html', '<div class="bgrid">' + ''.join(_bt) + '</div>')),
+  RECESS1, RECESS2,
   _P['Against The Competition'] | {'blocks': _P['Against The Competition']['blocks'][:2] + [('photo', 'w-mountain-view-retreat-platinum-electric-rece', 200, 'Platinum Electric recessed in a louvered roof.')]},
   pg('plan', 'Planning', 'Where And How High', ('h4', 'Mounting height, heater to floor'), ('diag', 'heights', '680 380'),
      ('h4', 'Where to mount on the pergola'), ('html', f'<figure><svg class="diag" data-type="{E(json_dumps(WHERE))}" viewBox="0 0 680 230"></svg></figure>'),

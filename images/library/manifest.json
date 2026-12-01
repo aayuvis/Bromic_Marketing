@@ -16072,5 +16072,117 @@
   "kind": "rendering",
   "rights": "Third-party design rendering supplied by the owner 23 Nov 2026 for internal Hub use; [[VERIFY: permission to publish and credit \u2013 Marketing]]",
   "status": "third-party"
+ },
+ {
+  "id": "w-bromic-app-dimming",
+  "file": "images/library/w-bromic-app-dimming.webp",
+  "thumb": "images/library/w-bromic-app-dimming-t.webp",
+  "w": 630,
+  "h": 1234,
+  "orientation": "portrait",
+  "product": "Affinity Smart-Heat Controls",
+  "setting": "app screenshot",
+  "audiences": [
+   "RES",
+   "BLD",
+   "COM"
+  ],
+  "alt": "Bromic Heating app, Appliances tab: a Platinum heater on and dimmed to 66% on its slider, Tungsten elements listed below",
+  "source": "bromic.com",
+  "source_file": "https://pim.bromic.com/wp-content/uploads/2024/10/Bromic-App-Affinity-Difference-GIF.gif",
+  "source_url": "https://pim.bromic.com/wp-content/uploads/2024/10/Bromic-App-Affinity-Difference-GIF.gif",
+  "page_url": "https://www.bromic.com/affinity-smart-heat-app/",
+  "used_on": [
+   "https://www.bromic.com/affinity-smart-heat-app/"
+  ],
+  "page": 0,
+  "kind": "screenshot",
+  "rights": "Bromic-published (bromic.com); [[VERIFY: usage rights \u2014 Marketing]]",
+  "status": "site-source",
+  "notes": "Still frame 140 of the animated GIF on bromic.com, cropped to the phone, background set to white. Device names in the app (e.g. \"Test\", \"Portable Eclipse New\") are Bromic's demo labels."
+ },
+ {
+  "id": "w-bromic-app-scene-heaters",
+  "file": "images/library/w-bromic-app-scene-heaters.webp",
+  "thumb": "images/library/w-bromic-app-scene-heaters-t.webp",
+  "w": 630,
+  "h": 1234,
+  "orientation": "portrait",
+  "product": "Affinity Smart-Heat Controls",
+  "setting": "app screenshot",
+  "audiences": [
+   "RES",
+   "BLD",
+   "COM"
+  ],
+  "alt": "Bromic Heating app, setting up a scene: Tungsten Element 1 and 2 ticked at 100%",
+  "source": "bromic.com",
+  "source_file": "https://pim.bromic.com/wp-content/uploads/2024/09/Bromic-HT-App_Setting-up-Scenes.gif",
+  "source_url": "https://pim.bromic.com/wp-content/uploads/2024/09/Bromic-HT-App_Setting-up-Scenes.gif",
+  "page_url": "https://www.bromic.com/smart-controls/",
+  "used_on": [
+   "https://www.bromic.com/smart-controls/"
+  ],
+  "page": 0,
+  "kind": "screenshot",
+  "rights": "Bromic-published (bromic.com); [[VERIFY: usage rights \u2014 Marketing]]",
+  "status": "site-source",
+  "notes": "Still frame 159 of the animated GIF on bromic.com, cropped to the phone, background set to white. Device names in the app (e.g. \"Test\", \"Portable Eclipse New\") are Bromic's demo labels."
+ },
+ {
+  "id": "w-bromic-app-scene-schedule",
+  "file": "images/library/w-bromic-app-scene-schedule.webp",
+  "thumb": "images/library/w-bromic-app-scene-schedule-t.webp",
+  "w": 630,
+  "h": 1234,
+  "orientation": "portrait",
+  "product": "Affinity Smart-Heat Controls",
+  "setting": "app screenshot",
+  "audiences": [
+   "RES",
+   "BLD",
+   "COM"
+  ],
+  "alt": "Bromic Heating app, a scene's weekly schedule: Saturday and Sunday, start 08:00, end 10:00",
+  "source": "bromic.com",
+  "source_file": "https://pim.bromic.com/wp-content/uploads/2024/09/Bromic-HT-App_Setting-up-Scenes.gif",
+  "source_url": "https://pim.bromic.com/wp-content/uploads/2024/09/Bromic-HT-App_Setting-up-Scenes.gif",
+  "page_url": "https://www.bromic.com/smart-controls/",
+  "used_on": [
+   "https://www.bromic.com/smart-controls/"
+  ],
+  "page": 0,
+  "kind": "screenshot",
+  "rights": "Bromic-published (bromic.com); [[VERIFY: usage rights \u2014 Marketing]]",
+  "status": "site-source",
+  "notes": "Still frame 265 of the animated GIF on bromic.com, cropped to the phone, background set to white. Device names in the app (e.g. \"Test\", \"Portable Eclipse New\") are Bromic's demo labels."
+ },
+ {
+  "id": "w-bromic-app-scenes-list",
+  "file": "images/library/w-bromic-app-scenes-list.webp",
+  "thumb": "images/library/w-bromic-app-scenes-list-t.webp",
+  "w": 630,
+  "h": 1234,
+  "orientation": "portrait",
+  "product": "Affinity Smart-Heat Controls",
+  "setting": "app screenshot",
+  "audiences": [
+   "RES",
+   "BLD",
+   "COM"
+  ],
+  "alt": "Bromic Heating app, Scenes tab: two scenes on their 7-day schedules, Morning Coffee 08:00-10:00 and Book Club 18:00-20:00",
+  "source": "bromic.com",
+  "source_file": "https://pim.bromic.com/wp-content/uploads/2024/09/Bromic-HT-App_Setting-up-Scenes.gif",
+  "source_url": "https://pim.bromic.com/wp-content/uploads/2024/09/Bromic-HT-App_Setting-up-Scenes.gif",
+  "page_url": "https://www.bromic.com/smart-controls/",
+  "used_on": [
+   "https://www.bromic.com/smart-controls/"
+  ],
+  "page": 0,
+  "kind": "screenshot",
+  "rights": "Bromic-published (bromic.com); [[VERIFY: usage rights \u2014 Marketing]]",
+  "status": "site-source",
+  "notes": "Still frame 644 of the animated GIF on bromic.com, cropped to the phone, background set to white. Device names in the app (e.g. \"Test\", \"Portable Eclipse New\") are Bromic's demo labels."
  }
 ]

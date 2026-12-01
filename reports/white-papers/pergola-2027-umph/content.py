@@ -66,11 +66,6 @@ OBJ = [('"It\'s over budget."', 'Tungsten Classic and Select give the same heat 
 script2 = pg('script', 'Selling Heat · 2 of 2', 'Answers To Every Objection',
   ('html', '<div class="ob">' + ''.join(f'<div class="obj"><h3>{q}</h3><p>{a_}</p></div>' for q, a_ in OBJ) + '</div>'))
 
-def sm_page():
-    SMB = find('Heat That Joins The Smart Home')['blocks']
-    return pg('issue', 'One Connected Outdoor Room', 'One App For The Roof And The Heat', SMB[0], ('diag', 'smart', '680 320'), SMB[2],
-              ('photos', [('w-bromic-heating-app-blog-image', 'The Bromic app.'), ('w-affinity-dimmer-5ch', 'Affinity 5-channel controller.')], 190))
-
 def research():
     p_ = dict(find('Six Things Buyers Want From Heat')); p_['blocks'] = [(b[0], b[1].replace('img/t2-single-post-black.jpg', 'img/w-vbb7428.jpg')) if b[0] == 'html' else b for b in p_['blocks']]; return p_
 
@@ -145,24 +140,7 @@ after5 = pg('before', 'Extend The Moment', 'Before 5 PM. After 5 PM.',
   ('p', 'After 5 pm: an illustration made from the daytime photograph of this Bromic installation.'))
 
 
-recess = pg('plan', 'Recessing In A Pergola', 'The Centre-Beam Question',
-  ('lede', 'Can a recess kit go in the centre beam? Not inside it, but between two of them.'),
-  ('diag', 'channel', '680 285'),
-  ('table', {'head': ['', 'Tungsten Series II LC kit', 'Platinum LC kit'], 'rows': [
-    ['**Ceiling cut-out**', '1257 × 255 mm (2, 4 kW); 1550 × 255 mm (3, 6 kW)', '995 × 240 mm (2300 W); 1430 × 240 mm (3400 W); 1550 × 317 mm (4500 W)'],
-    ['**Clear gap between beams**', '255 mm (10 in)', '240 mm (9.4 in); 317 mm (12.5 in) for 4500 W'],
-    ['**Cavity depth**', '190.5 mm (7.5 in)', '180 mm (7.1 in) from the glass'],
-    ['**Trim on the ceiling**', '1331 or 1624 × 283 mm', 'Stainless trim around the glass'],
-    ['**Ceiling (soffit) board**', '10–30 mm thick', '10–30 mm thick'],
-  ]}),
-  ('cols', [[
-    ('h4', 'Centre beams today'),
-    ('ul', ['US louvered roofs: 2×8 to 6×10 in beams, 2–6 in wide.', 'European frames: 150–220 mm profiles, blades inside.', 'Engineered roofs: box beams to 300 × 50 mm, single or double.']),
-  ], [
-    ('h4', 'How to recess'),
-    ('ul', ['**Build a heater channel:** two centre beams with at least 10 in clear (9.4 in for Platinum 2300/3400 W), closed below with a soffit.', '**Or a solid bay:** a fixed panel in place of louvres, framed to the same clear width and depth.', '**Agree it with the pergola maker:** loads, drainage and their warranty.']),
-  ]]))
-
+# Recessing, Affinity and Classic vs Select come from the base edition's v5 pages (sales feedback, 1 Dec 2026), found by title.
 PAGES = [cover, hook,
   ren('The Pergola Is Now The Outdoor Room', 'Make Every Pergola A Four-Season Room'),
   after5, script1, script2,
@@ -173,14 +151,14 @@ PAGES = [cover, hook,
   ren('A Slimmer Heater For A Slim Beam', 'Lighter On The Beam, Lighter On The Eye'),
   see, lookup,
   find('Built For Salt Air'),
-  sm_page(),
+  find('One App For Every Heater'), find('Zones, Smart Home And What To Quote'),
   ren('One Post, Wiring Inside, Nothing On Show', 'Nothing On Show'),
   colour(),
-  evening,
   ren('Every Fuel, Every Setting, Every Mount', 'One Brand For The Whole Backyard'),
-  find('The Same Warmth At Every Price Point'),
+  find('Tungsten Classic Or Tungsten Select'),
   ren('Where Bromic Fits On Every Structure', 'Every Structure, Warmed'),
   ren('How Tungsten And Platinum Mount To Any Beam', 'Any Beam, One Plate'),
+  find('Where You Can Recess On A Pergola'), find('Recessed On Real Projects'),
 
   case1, case2, case3,
   dict(find('Built For The Pergola. Ahead Where It Counts.'), blocks=find('Built For The Pergola. Ahead Where It Counts.')['blocks'][:2]),
