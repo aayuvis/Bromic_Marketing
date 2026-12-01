@@ -340,7 +340,7 @@ icon(s, 'mount-pitched', 8.3, 1.9, 0.62);
   block(s, 8.3, 2.75 + k * 1.3, 4.43, t, d, { ls: 20, lh: 0.45, bh: 0.6, rc: k === 1 ? HEX.FLAME : HEX.INK, rw: k === 1 ? 1.5 : 0.75 }));
 
 s = L.content(C2, 'Tungsten Series II', 'The Low-Clearance Recess Kit',
-  'The low-clearance kit recesses Select and Coastal flush in a 7.5 in cavity. It brings its own recess box, so there is nothing to build on site. The integrated cooling fans go on a dedicated, unswitched supply under 1 A, and stay powered at all times. Never cover the kit with insulation. The structure must carry the kit, 52 or 61 lb. The Coastal kit is powder-coated 316 stainless, IPX5, and is never installed on boats. Source: Series II training points and launch deck. To confirm with the Product team: the number of fans and whether code asks for any fire-rated lining.');
+  'The low-clearance kit recesses Select and Coastal in a 7.5 in cavity. It brings its own recess box, so there is nothing to build on site. The integrated cooling fans go on a dedicated, unswitched supply under 1 A, and stay powered at all times. Never cover the kit with insulation. The structure must carry the kit, 52 or 61 lb. The Coastal kit is powder-coated 316 stainless, IPX5, and is never installed on boats. Source: Series II training points and launch deck. To confirm with the Product team: the number of fans and whether code asks for any fire-rated lining.');
 pic(s, 't2-low-clearance-recess', M, 1.95, 5.3, 4.8, 'contain');
 H1(s, '7.5 in', { x: M, y: 1.95, w: 2.5, h: 0.8, fontSize: 40, color: HEX.FLAME });
 T(s, 'cavity', { x: M, y: 2.72, w: 2.5, h: 0.3, fontSize: 12, color: HEX.STEEL });
