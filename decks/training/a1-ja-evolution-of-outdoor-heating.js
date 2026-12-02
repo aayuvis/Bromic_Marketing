@@ -648,7 +648,7 @@ const m2 = (ft2) => (ft2 * FT2M2).toFixed(1);
   {
     const P = [[2300, 65], [3400, 108], [4500, 143]];
     const s = L.content('Bromic と Platinum', 'Platinum Smart-Heat Electric', '建築に溶け込む、薄型の中波長ヒーター');
-    s.addNotes(`Platinum Smart-Heat Electric は、日本で登録されている唯一の Bromic ヒーターです。薄型のガラスセラミックパネルで、色は黒または白。光はほとんど目立たず、中波長の赤外線で客席をむらなく暖めます。取り付けは天井付け、壁付け、または低天井用の専用キットで天井に埋め込み（フラッシュ）。ステンレスのポールで下げることもできます。本体は304ステンレスのシャーシ。出力は2,300、3,400、4,500 W で、暖房面積は約${m2(65)}、${m2(108)}、${m2(143)} m²（米国の公表値、240 V）。最低取り付け高さは天井2.4 m、壁1.8 m。日本の電源（200 V）での定格と暖房面積、登録されている機種は担当者にご確認ください。ヒーターは必ず制御機器とセットで計画します（次のスライド）。[[VERIFY: models registered in Japan and their rating and coverage at 200 V; Japanese certification; the Marine version's availability in Japan — Japan sales]]`);
+    s.addNotes(`Platinum Smart-Heat Electric は、日本で登録されている唯一の Bromic ヒーターです。薄型のガラスセラミックパネルで、色は黒または白。光はほとんど目立たず、中波長の赤外線で客席をむらなく暖めます。取り付けは天井付け、壁付け、または低天井用の専用キットで天井に埋め込み（フラッシュ）。ステンレスのポールで下げることもできます。海辺向けの Platinum Electric Marine は、日本ではまだ販売していません。本体は304ステンレスのシャーシ。出力は2,300、3,400、4,500 W で、暖房面積は約${m2(65)}、${m2(108)}、${m2(143)} m²（米国の公表値、240 V）。最低取り付け高さは天井2.4 m、壁1.8 m。日本の電源（200 V）での定格と暖房面積、登録されている機種は担当者にご確認ください。ヒーターは必ず制御機器とセットで計画します（次のスライド）。[[VERIFY: models registered in Japan and their rating and coverage at 200 V; Japanese certification — Japan sales]]`);
     pic(s, 'w-louvered-pergola-with-recessed-platinum-elec', M, 1.95, 6.2, 3.3);
     pic(s, 'w-platinumelectricflushmountedw-lowclearancere', M, 5.35, 3.05, 1.4);
     pic(s, 'w-bromic-patio-heater-platinum-electric', M + 3.15, 5.35, 3.05, 1.4);
