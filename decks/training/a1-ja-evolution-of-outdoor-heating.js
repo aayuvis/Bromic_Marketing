@@ -80,14 +80,14 @@ const m2 = (ft2) => (ft2 * FT2M2).toFixed(1);
   L.cover({
     kicker: '設計者のためのランチ＆ラーン', title: '屋外暖房の*進化*',
     sub: '放射暖房、エネルギー源、配置計画で、屋外空間を一年中使える「部屋」に変える方法。',
-    meta: '約60分  ·  演習6つ、確認テスト2つ  ·  Bromic Heating', img: 'w-kion-sui-madrid-spain-tungsten-electric-4',
+    meta: '約60分  ·  演習6つ、確認テスト2つ  ·  Bromic Heating', img: 'w-bromic-platinum-electric-black-in-situ',
     notes: 'ご参加ありがとうございます。これから約1時間で、屋外暖房がなぜ大切なのか、暖房方式の違い、エネルギー源の選び方、ヒーターの選定と配置、そして今後の動向を見ていきます。短い演習が6つと確認テストが2つあるので、筆記用具をご用意ください。前半は特定の製品ではなく考え方の話です。Bromic と日本で展開している Platinum については、冒頭で少しご紹介し、最後にまとめてお話しします。米国 AIA/CES の単位認定はこの日本版には付きません。' });
 
   // ---------- 2 講師 ----------
   {
     const s = L.content('はじめに', '講師紹介', '本日の講師');
     s.addNotes('スライドの3つの線に、お名前、役職、連絡先を事前に書き込んでください。担当している案件の種類を一言で伝え、会場に「いま屋外空間のある案件を担当している方は？」と聞いてみましょう。その案件を演習で思い浮かべてもらいます。');
-    bleed(s, 'w-p1021414-hdr-denoiseai-low-light', 7.6);
+    bleed(s, 'w-hr-studio-anja-vissers-057-1', 7.6);
     [['氏名', 2.15], ['役職', 3.2], ['連絡先', 4.25]].forEach(([k, y]) => {
       kick(s, k, M, y, 6, { fontSize: 11 });
       rule(s, M, y + 0.85, 6.3, HEX.INK, 0.75);
@@ -128,11 +128,11 @@ const m2 = (ft2) => (ft2 * FT2M2).toFixed(1);
       num(s, i + 1, M, y + 0.12, { size: 28, h: 0.65, w: 0.9 });
       H1(s, t, { x: M + 1.0, y: y + 0.18, w: 6.2, h: 0.7, fontSize: 18 });
     });
-    bleed(s, 'l-007-041', 8.45);
+    bleed(s, 'w-dorrington-homes-platinum-electric-1', 8.45);
   }
 
   // ---------- Part 1 ----------
-  L.divider({ n: '01', title: 'なぜ屋外を暖めるのか', section: 'なぜ屋外を暖めるのか', img: 'w-tungsten-electric-wall-mount-canada',
+  L.divider({ n: '01', title: 'なぜ屋外を暖めるのか', section: 'なぜ屋外を暖めるのか', img: 'w-bromic-sep18th-3-1',
     line: '快適さが、屋外空間を「使われる部屋」に変える。',
     notes: 'パート1、約10分。「一年の半分、使われずに空いている屋外空間を設計したことがある方は？」と挙手を求めてください。その空いている半年を埋めるのが今日のテーマです。外を夏にするのではなく、夜や春秋の肌寒さを取り除くことで、空いていたはずの時間に使われる空間にします。' });
 
@@ -235,11 +235,11 @@ const m2 = (ft2) => (ft2 * FT2M2).toFixed(1);
   }
 
   L.statement({ section: 'なぜ屋外を暖めるのか', kicker: '計画のすき間', line: '屋外空間を計画するとき、暖房を最優先に挙げる住宅所有者は*23%*だけ',
-    img: 'l-001-000',
+    img: 'w-bromic-pe-white-residential',
     notes: '出典：Atomik Research による米国の住宅所有者2,000人超への調査、Bromic Heating 委託、2026年2月発表。暖房を計画の最優先に挙げたのは23%ですが、67%は「屋外を使う時間を延ばすのにいちばん効くのは暖房」と答えています。このすき間が設計者の出番です。暖房は図面の上なら簡単に計画できますが、天井を閉じた後に足すと高くつきます。' });
 
   // ---------- Part 2 ----------
-  L.divider({ n: '02', title: '熱とエネルギー源', section: '熱とエネルギー源', img: 'w-p1021449-hdr-denoiseai-low-light',
+  L.divider({ n: '02', title: '熱とエネルギー源', section: '熱とエネルギー源', img: 'w-brussels-residence-platinumelectric-3-lr-102',
     line: '熱の伝わり方、屋外で赤外線が選ばれる理由、敷地に合うエネルギー源。',
     notes: 'パート2、約17分。熱の伝わり方、ヒーターの種類、赤外線の波長、エネルギー源。演習2つと確認テスト1つ。' });
 
@@ -350,7 +350,7 @@ const m2 = (ft2) => (ft2 * FT2M2).toFixed(1);
   });
 
   // ---------- Part 3 ----------
-  L.divider({ n: '03', title: '選定と配置', section: '選定と配置', img: 'w-tungsten-electric-ceiling-mounted-chile',
+  L.divider({ n: '03', title: '選定と配置', section: '選定と配置', img: 'w-commercial-australia-sydney-manly-wharf-15',
     line: '敷地、快適ゾーン、高さ、取り付け、離隔、そしてデザイン演習。',
     notes: 'パート3、約25分。本日の中心です。演習3つ、確認テスト1つ、10分のチームデザイン演習。' });
 
@@ -587,7 +587,7 @@ const m2 = (ft2) => (ft2 * FT2M2).toFixed(1);
   }
 
   // ---------- Part 4 ----------
-  L.divider({ n: '04', title: '暖房のこれから', section: '暖房のこれから', img: 'w-slc-bromic-heater-1-cropped',
+  L.divider({ n: '04', title: '暖房のこれから', section: '暖房のこれから', img: 'w-hr-villabouwsels-20822',
     line: '電化、ゾーン、スマート制御、そして熱と光をひとつの器具に。',
     notes: 'パート4、約5分。これから数年で設計に影響する動向です。' });
 
