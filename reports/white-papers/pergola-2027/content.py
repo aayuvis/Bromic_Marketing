@@ -458,6 +458,7 @@ SL = _P['Slim Structures']['blocks']
 # C installer deck's LC kit figures (decks/training/c-certified-installer.js, from the LC Ceiling Recess Kit instructions).
 # [[VERIFY: controller capacities and compatibility; channel counts per controller — Product team]]
 # [[VERIFY: LC kit cut-outs, clearances, fan supply and kit weights (52 / 61 lb) against the current kit instructions — Product team]]
+# [[VERIFY: recessing in an open-top beam with no kit — models allowed, side clearance to the beam, open area above (and louvres closed), mounting, warranty cover — Product team]]
 # [[VERIFY: Classic IP rating, voltages and whether Classic takes the single post or tilt bracket — Product team]]
 S('app', 'Bromic Heating, "How to Use the New Bromic Heating App" (16 Sep 2024, updated 23 Jan 2026) and the app and smart-controls pages, with their app screen animations. bromic.com/blog/how-to-use-the-new-bromic-heating-app/; bromic.com/affinity-smart-heat-app/; bromic.com/smart-controls/')
 S('affcat', 'Bromic Heating, Affinity Smart-Heat Control System catalogue 2026. pim.bromic.com/wp-content/uploads/2026/08/Bromic-affinity-smart-heat-control-system-2026.pdf')
@@ -508,8 +509,8 @@ AFF2 = pg('issue', 'How Affinity Works · 2 of 2', 'Zones, Smart Home And What T
   ])], True))
 
 RECESS1 = pg('issue', 'Recessing On A Pergola · 1 of 2', 'Where You Can Recess On A Pergola',
-  ('lede', 'A recess kit needs a closed ceiling with a cavity above it. A pergola beam is too narrow to take one, so plan a recessed bay.'),
-  ('diag', 'recess3', '760 240'),
+  ('lede', 'A recess kit needs a cavity above it, closed below: a solid bay, a soffit, a twin-beam channel or a beam open on top. A beam open on top can also take the heater with no kit, the heat rising out above it.'),
+  ('diag', 'recess3', '950 240'),
   ('table', {'head': ['', 'Tungsten Select, Coastal: LC kit, recessed', 'Platinum Electric: LC kit, flush'], 'rows': [
     ['**Ceiling cut-out**', '1257 × 255 mm (2, 4 kW); 1550 × 255 mm (3, 6 kW)', '995 × 240 mm (2300 W); 1430 × 240 mm (3400 W); 1550 × 317 mm (4500 W)'],
     ['**Cavity above the ceiling**', '190.5 mm (7.5 in) minimum', '180 mm (7.1 in) minimum'],
@@ -530,7 +531,7 @@ RECESS2 = pg('issue', 'Recessing On A Pergola · 2 of 2', 'Recessed On Real Proj
   ('html', '<div class="rph">' + ''.join(f'<figure><div class="rpi">{img(i, t)}</div><figcaption>{t}</figcaption></figure>' for i, t in RPH) + '</div>'),
   ('cols', [[
     ('h4', 'Install requirements'),
-    ('ul', ['**Never cut or notch a beam or joist.** If one is in the way, move the heater.',
+    ('ul', ['**Never cut or notch a beam or joist on site.** If one is in the way, move the heater.',
             '**Fans on their own supply:** a dedicated, unswitched supply under 1 A, powered at all times (Tungsten LC kit).',
             '**Never cover the kit** with insulation.',
             '**The framing carries the kit:** 52 or 61 lb for the Tungsten LC kit, by size.']),
@@ -538,7 +539,9 @@ RECESS2 = pg('issue', 'Recessing On A Pergola · 2 of 2', 'Recessed On Real Proj
     ('h4', 'Before you quote'),
     ('ul', ['**Agree the bay with the pergola maker:** loads, drainage and their frame warranty.',
             '**Check the cavity, lining (10–30 mm), slope and height** against the table.',
-            '**Quote the kit with each heater,** and one controller channel a heater.']),
+            '**Quote the kit with each heater,** and one controller channel a heater.',
+            '**Open-top beam, with kit:** 10 in clear inside; the maker makes or approves the opening.',
+            '**Open-top beam, no kit:** side gaps, open area, louvres and warranty to confirm with Bromic.']),
   ]]))
 
 CVS = pg('portfolio', 'A Portfolio That Fits Every Need · 2 of 2', 'Tungsten Classic Or Tungsten Select',

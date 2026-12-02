@@ -31,6 +31,31 @@
      ]
     },
     {
+     "id": "A1-JA",
+     "title": "屋外暖房の進化 · The Evolution Of Outdoor Heating (Japanese)",
+     "format": "設計者向けランチ＆ラーン（日本版）· no AIA credit",
+     "minutes": 60,
+     "file": "Bromic-JA-Evolution-Of-Outdoor-Heating",
+     "status": "ready",
+     "lang": "ja",
+     "objectives": [
+      "屋外暖房の価値を説明できる",
+      "暖房方式の違いを見分けられる",
+      "エネルギー源を比較できる",
+      "選定と配置のポイントを実践できる",
+      "今後の動向を見通せる"
+     ],
+     "exercises": [
+      "波長を選ぶ",
+      "エネルギー源を選ぶ",
+      "どの席に座りますか？",
+      "ヒーターを探せ",
+      "施工の間違いを直す",
+      "この平面に暖房を描く（チーム演習）"
+     ],
+     "note": "Japan edition: metric, Tokyo heat map, Bromic pages recommend Platinum Smart-Heat Electric only (the one Bromic heater registered in Japan); Affinity controls and the Bromic Smart-Heat app arrive in Q1 2027."
+    },
+    {
      "id": "A2",
      "title": "Design Studio Workshop",
      "format": "45-minute studio session",

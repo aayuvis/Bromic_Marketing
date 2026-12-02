@@ -17,3 +17,4 @@ reports/themes/*/sample.pdf
 reports/designed/case-studies/*/pages/
 reports/designed/case-studies/**/img/
 decks/video/build3d/work/
+.claude/settings.local.json

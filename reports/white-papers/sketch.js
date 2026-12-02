@@ -507,13 +507,25 @@
     cr(svg, a3 - bw - 6, yc, gap + 2 * bw + 12, 4, LIN, INK2, 1); kit(a3);
     dimH(a3, a3 + gap, yc + 32, '10 in clear');
     cap(x, 'Two beams 10 in apart, closed', 'below with a soffit');
-    // 4 not inside one beam
-    x = 570; head(x, '✕', 'Not in one beam', false);
-    const bx = x + 95 - 3 * s; cr(svg, bx, yc - 10 * s, 6 * s, 10 * s, FR, INK, 1.2);
-    const cut = cr(svg, x + 95 - gap / 2, yc - cav, gap, cav, 'none', FLAME, 1.4); cut.setAttribute('stroke-dasharray', '5 4');
-    cl(svg, x + 62, yc - 74, x + 128, yc - 8, FLAME, 2.6); cl(svg, x + 128, yc - 74, x + 62, yc - 8, FLAME, 2.6);
-    dimH(bx, bx + 6 * s, yc + 32, '6 in beam, at most');
-    cap(x, 'Too narrow for a 10 in cut-out;', 'never cut or notch a beam');
+    // 4 a beam open on top: the kit sits inside it, the cavity open above
+    x = 570; head(x, '4', 'A beam open on top', true);
+    const ob = x + 95 - gap / 2, ow = 0.6 * s, oh = bd + 2 * s;
+    cr(svg, ob - ow, yc - oh, ow, oh, FR, INK, 1.1); cr(svg, ob + gap, yc - oh, ow, oh, FR, INK, 1.1);
+    cr(svg, ob - ow, yc, gap + 2 * ow, 4, FR, INK, 1.1); kit(ob);
+    [ob + gap * 0.3, ob + gap * 0.7].forEach(xx => { cl(svg, xx, yc - cav - 6, xx, yc - oh - 14, STEEL, 1.2, '3 3'); cp(svg, [[xx - 4, yc - oh - 10], [xx, yc - oh - 18], [xx + 4, yc - oh - 10]], STEEL, STEEL, 1); });
+    T(svg, ob + gap + ow + 6, yc - oh - 6, 'open', { size: 10, fill: STEEL, halo: false });
+    dimH(ob, ob + gap, yc + 32, '10 in clear inside');
+    cap(x, 'Open above, so the cavity is clear;', 'the opening agreed with the maker');
+    // 5 an open-top beam, heater on its own mounting, no kit: heat escapes upward (clearances to confirm)
+    x = 760; head(x, '5', 'Open-top beam, no kit', true);
+    const nb = x + 95 - gap / 2 - s;
+    cr(svg, nb - ow, yc - oh, ow, oh, FR, INK, 1.1); cr(svg, nb + gap + 2 * s, yc - oh, ow, oh, FR, INK, 1.1);
+    cl(svg, nb + gap / 2 + s, yc - oh - 4, nb + gap / 2 + s, yc - 3 * s, INK, 2);
+    cr(svg, nb + s, yc - 3 * s, gap, 2.6 * s, '#3A3A3A', INK, 1); cl(svg, nb + s + 6, yc - 0.4 * s + 3, nb + s + gap - 6, yc - 0.4 * s + 3, FLAME, 3);
+    [nb + s + gap * 0.25, nb + s + gap * 0.75].forEach(xx => { cl(svg, xx, yc - 3 * s - 6, xx, yc - oh - 14, STEEL, 1.2, '3 3'); cp(svg, [[xx - 4, yc - oh - 10], [xx, yc - oh - 18], [xx + 4, yc - oh - 10]], STEEL, STEEL, 1); });
+    dimH(nb, nb + s, yc + 32, ''); dimH(nb + s + gap, nb + gap + 2 * s, yc + 32, '');
+    T(svg, x + 95, yc + 47, 'side gaps to confirm', { size: 11.5, anchor: 'middle', fill: FINK, weight: 700, halo: false });
+    cap(x, 'Heat rises out the top;', 'clearances to confirm');
   };
 
   /* how Affinity is wired and grouped: panel, one circuit a channel, controller, heaters in zones, app and integrations */
