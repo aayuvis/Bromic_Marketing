@@ -458,7 +458,9 @@ SL = _P['Slim Structures']['blocks']
 # C installer deck's LC kit figures (decks/training/c-certified-installer.js, from the LC Ceiling Recess Kit instructions).
 # [[VERIFY: controller capacities and compatibility; channel counts per controller — Product team]]
 # [[VERIFY: LC kit cut-outs, clearances, fan supply and kit weights (52 / 61 lb) against the current kit instructions — Product team]]
-# [[VERIFY: recessing in an open-top beam with no kit — models allowed, side clearance to the beam, open area above (and louvres closed), mounting, warranty cover — Product team]]
+# Open-top beam, no kit (Product, 2 Dec 2026): yes and no. Not for Tungsten Series II 4 and 6 kW (the heat generation would be too high);
+# 2 and 3 kW could be possible, but the pergola restrictions need to be understood better. Footnoted as a possibility for 2 and 3 kW.
+# [[VERIFY: for 2 and 3 kW direct in the beam: side clearance to the beam, open area above (and louvres closed), mounting, warranty cover — Product team]]
 # [[VERIFY: Classic IP rating, voltages and whether Classic takes the single post or tilt bracket — Product team]]
 S('app', 'Bromic Heating, "How to Use the New Bromic Heating App" (16 Sep 2024, updated 23 Jan 2026) and the app and smart-controls pages, with their app screen animations. bromic.com/blog/how-to-use-the-new-bromic-heating-app/; bromic.com/affinity-smart-heat-app/; bromic.com/smart-controls/')
 S('affcat', 'Bromic Heating, Affinity Smart-Heat Control System catalogue 2026. pim.bromic.com/wp-content/uploads/2026/08/Bromic-affinity-smart-heat-control-system-2026.pdf')
@@ -509,7 +511,7 @@ AFF2 = pg('issue', 'How Affinity Works · 2 of 2', 'Zones, Smart Home And What T
   ])], True))
 
 RECESS1 = pg('issue', 'Recessing On A Pergola · 1 of 2', 'Where You Can Recess On A Pergola',
-  ('lede', 'A recess kit needs a cavity above it, closed below: a solid bay, a soffit, a twin-beam channel or a beam open on top. A beam open on top can also take the heater with no kit, the heat rising out above it.'),
+  ('lede', 'A recess kit needs a cavity above it, closed below: a solid bay, a soffit, a twin-beam channel or a beam open on top. A heater straight in an open-top beam, with no kit, is in the note below.'),
   ('diag', 'recess3', '950 240'),
   ('table', {'head': ['', 'Tungsten Select, Coastal: LC kit, recessed', 'Platinum Electric: LC kit, flush'], 'rows': [
     ['**Ceiling cut-out**', '1257 × 255 mm (2, 4 kW); 1550 × 255 mm (3, 6 kW)', '995 × 240 mm (2300 W); 1430 × 240 mm (3400 W); 1550 × 317 mm (4500 W)'],
@@ -520,7 +522,8 @@ RECESS1 = pg('issue', 'Recessing On A Pergola · 1 of 2', 'Where You Can Recess 
     ['**Height, floor to face**', '94 in (2400 mm) or more', 'About 8 ft (2400 mm)'],
     ['**Cooling and box**', 'Dual fan-ventilated; recess box supplied, nothing to build on site', 'Integrated cooling fan and thermal cut-offs; recess box supplied'],
   ]}),
-  ('p', 'Tungsten Classic takes the existing Tungsten recess kit, not the low-clearance kit. Coastal\'s kit is marine-grade, powder-coated 316 stainless. Gas heaters are never recessed.'))
+  ('p', 'Tungsten Classic takes the existing Tungsten recess kit, not the low-clearance kit. Coastal\'s kit is marine-grade, powder-coated 316 stainless. Gas heaters are never recessed.'),
+  ('p', '**Direct in the beam, no kit (5):** a possibility for Tungsten Series II 2 and 3 kW only, once the pergola\'s own limits are understood and Bromic confirms it. Never for 4 and 6 kW: the heat would be too high.'))
 
 RPH = [('w-mountain-view-retreat-platinum-electric-rece', 'Platinum Electric flush in the fixed frame of a louvered roof.'),
        ('w-platinumelectricflushmountedw-lowclearancere', 'Platinum Electric with the low-clearance kit in a boarded patio ceiling.'),
@@ -541,7 +544,7 @@ RECESS2 = pg('issue', 'Recessing On A Pergola · 2 of 2', 'Recessed On Real Proj
             '**Check the cavity, lining (10–30 mm), slope and height** against the table.',
             '**Quote the kit with each heater,** and one controller channel a heater.',
             '**Open-top beam, with kit:** 10 in clear inside; the maker makes or approves the opening.',
-            '**Open-top beam, no kit:** side gaps, open area, louvres and warranty to confirm with Bromic.']),
+            '**Open-top beam, no kit:** possible for Tungsten Series II 2 and 3 kW only, to confirm with Bromic and the pergola maker; never 4 or 6 kW.']),
   ]]))
 
 CVS = pg('portfolio', 'A Portfolio That Fits Every Need · 2 of 2', 'Tungsten Classic Or Tungsten Select',

@@ -517,7 +517,7 @@
     dimH(ob, ob + gap, yc + 32, '10 in clear inside');
     cap(x, 'Open above, so the cavity is clear;', 'the opening agreed with the maker');
     // 5 an open-top beam, heater on its own mounting, no kit: heat escapes upward (clearances to confirm)
-    x = 760; head(x, '5', 'Open-top beam, no kit', true);
+    x = 760; head(x, '5', 'No kit: 2, 3 kW only', false);
     const nb = x + 95 - gap / 2 - s;
     cr(svg, nb - ow, yc - oh, ow, oh, FR, INK, 1.1); cr(svg, nb + gap + 2 * s, yc - oh, ow, oh, FR, INK, 1.1);
     cl(svg, nb + gap / 2 + s, yc - oh - 4, nb + gap / 2 + s, yc - 3 * s, INK, 2);
@@ -525,7 +525,7 @@
     [nb + s + gap * 0.25, nb + s + gap * 0.75].forEach(xx => { cl(svg, xx, yc - 3 * s - 6, xx, yc - oh - 14, STEEL, 1.2, '3 3'); cp(svg, [[xx - 4, yc - oh - 10], [xx, yc - oh - 18], [xx + 4, yc - oh - 10]], STEEL, STEEL, 1); });
     dimH(nb, nb + s, yc + 32, ''); dimH(nb + s + gap, nb + gap + 2 * s, yc + 32, '');
     T(svg, x + 95, yc + 47, 'side gaps to confirm', { size: 11.5, anchor: 'middle', fill: FINK, weight: 700, halo: false });
-    cap(x, 'Heat rises out the top;', 'clearances to confirm');
+    cap(x, 'A possibility, to confirm;', 'never 4 or 6 kW');
   };
 
   /* how Affinity is wired and grouped: panel, one circuit a channel, controller, heaters in zones, app and integrations */
