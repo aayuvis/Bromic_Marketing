@@ -96,17 +96,9 @@ const m2 = (ft2) => (ft2 * FT2M2).toFixed(1);
     T(s, 'ご質問はいつでもどうぞ。製品に関するご質問は最後にまとめてお受けします。', { x: M + 0.25, y: 5.55, w: 6.2, h: 0.95, fontSize: 18, fontFace: HF, color: HEX.INK, valign: 'middle' });
   }
 
-  // ---------- 3 Bromic とは (new for Japan) ----------
-  {
-    const s = L.content('はじめに', 'Bromic について', '屋外暖房に特化したオーストラリア発のブランド');
-    s.addNotes('Bromic の紹介は1分程度で。Bromic はオーストラリアで生まれた屋外暖房のブランドで、母体の Bromic Group の歴史は1978年にさかのぼります。屋外暖房は2008年から手がけ、現在は30か国以上で展開しています（bromic.com の会社紹介より）。住宅のテラスやパーゴラから、ホテル、レストラン、ルーフトップまで、設計者と一緒に「使われる屋外空間」をつくってきました。日本では Platinum Smart-Heat Electric が登録済みで、制御機器の Affinity Smart-Heat コントローラーと Bromic Smart-Heat アプリは2027年第1四半期に日本導入予定です。[[VERIFY: founding years (Bromic Group 1978; outdoor heating 2008, the site also says 2007) and the country count (30+; the site also says 24) — Marketing]]');
-    const F = [['1978', 'Bromic Group の創業。オーストラリア・シドニーを拠点とする。'], ['2008', '屋外暖房の事業を開始。デザインと技術の両面で開発を続ける。'], ['30+', '世界30か国以上で展開。住宅、ホスピタリティ、商業施設で採用。']];
-    F.forEach(([f, t], i) => stat(s, f, t, M, 1.95 + i * 1.6, 5.3, { size: 44, h: 0.72, lh: 0.7, ls: 13 }));
-    pic(s, 'w-lilymu-parramattasquare-sydney-platinumelect-2', 6.4, 1.95, W - M - 6.4, 2.85);
-    pic(s, 'w-23-03-12-bromic-heating-hyatt-dehradun-85', 6.4, 4.95, (W - M - 6.4 - 0.15) / 2, 1.75);
-    pic(s, 'w-platinum-electric-javiers-crystal-cove-newpo', 6.4 + (W - M - 6.4 - 0.15) / 2 + 0.15, 4.95, (W - M - 6.4 - 0.15) / 2, 1.75);
-    cap(s, 'シドニー、デラドゥン（インド）、ニューポートビーチ（米国）の Bromic 採用事例。', 6.4, 6.73, W - M - 6.4, { fontSize: 10, h: 0.22 });
-  }
+  // ---------- 3 Bromic とは: the shared company page (about-bromic.js); the rest of the section follows the hour ----------
+  const AB = require('./about-bromic')({ L, section: 'はじめに' }, 'ja');
+  AB.who();
 
   // ---------- 4 Bromic と日本 (new for Japan) ----------
   {
@@ -648,8 +640,10 @@ const m2 = (ft2) => (ft2 * FT2M2).toFixed(1);
 
   // ---------- Bromic Platinum in Japan (after the hour) ----------
   plainDivider({ kicker: '日本で展開する Bromic', big: 'B', title: 'Bromic Platinum', section: 'Bromic と Platinum', img: 'w-mountain-view-retreat-platinum-electric-rece',
-    line: '日本で登録済みのヒーターと、2027年に届く制御。',
-    notes: 'ここからは製品のご紹介です。日本で登録済みの Platinum Smart-Heat Electric と、2027年第1四半期に導入予定の Affinity 制御についてお話しします。' });
+    line: '世界での展開と実績、日本で登録済みの Platinum、2027年に届く制御。',
+    notes: 'ここからは Bromic と製品のご紹介です。世界での展開、受賞歴、採用実績、そして日本で登録済みの Platinum Smart-Heat Electric と、2027年第1四半期に導入予定の Affinity 制御についてお話しします。' });
+  const AB2 = require('./about-bromic')({ L, section: 'Bromic と Platinum' }, 'ja');
+  AB2.map(); AB2.awards(); AB2.spec();
 
   {
     const P = [[2300, 65], [3400, 108], [4500, 143]];
@@ -668,6 +662,8 @@ const m2 = (ft2) => (ft2 * FT2M2).toFixed(1);
       T(s, b, { x: rx, y: y + 0.38, w: rw, h: 0.45, fontSize: 12.5, color: HEX.INK });
     });
   }
+
+  AB2.lead();
 
   {
     const s = L.content('Bromic と Platinum', 'スタイルで選ぶ', 'ひとつのヒーターで、さまざまな建築に');
@@ -703,6 +699,8 @@ const m2 = (ft2) => (ft2 * FT2M2).toFixed(1);
     cap(s, 'Wi-Fi とアプリの機能には対応する Affinity コントローラーが必要（別売）。', 3.85, 6.1, 4.9, { h: 0.5, fontSize: 10 });
     bleed(s, APP_PHOTO, 8.95);
   }
+
+  AB2.support();
 
   {
     const s = L.content('Bromic と Platinum', '設計サービス', '図面を送ってください。ヒートマップをお返しします');

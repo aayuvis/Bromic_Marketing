@@ -707,8 +707,11 @@ const CD = (n) => require('path').join(__dirname, 'img', 'commercial-deck', 'cd-
 
   // ---------- Appendix: About Bromic (after the CE hour) ----------
   plainDivider({ kicker: 'Appendix  ·  After the session', big: 'A', title: 'About Bromic', section: 'About Bromic', img: 'l-006-028',
-    line: 'The CE hour has ended. A short look at the range, for anyone with product questions.',
+    line: 'The CE hour has ended. Who Bromic is, the range, and how we support your projects.',
     notes: 'Make the break clear: the CE course is complete. This appendix is optional and only for attendees who want product information.' });
+  // the company section (owner, 2 Dec 2026): who Bromic is, where, recognition, who specifies it, where it leads; support follows the range
+  const AB = require('./about-bromic')({ L, section: 'About Bromic' }, 'en');
+  AB.who(); AB.map(); AB.awards(); AB.spec(); AB.lead();
 
   {
     const s = L.content('About Bromic', 'The Range', 'One Family For Every Outdoor Room',
@@ -768,6 +771,8 @@ const CD = (n) => require('path').join(__dirname, 'img', 'commercial-deck', 'cd-
     cap(s, 'Wi-Fi and app features need compatible Affinity controls, sold separately. Home-system compatibility varies.', 3.85, 6.1, 4.7, { h: 0.55, fontSize: 10 });
     bleed(s, APP_PHOTO, 8.95);
   }
+
+  AB.support();
 
   {
     const s = L.content('About Bromic', 'Design Service', 'Send Us Your Plan, We Send The Heat Map',
