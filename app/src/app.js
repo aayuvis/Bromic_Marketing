@@ -1643,7 +1643,7 @@
   // Kept in this browser only; the export is what reaches the web team.
   let wbSel = new Set(); try { wbSel = new Set(JSON.parse(localStorage.getItem('bromic-hub-web-sel-v1') || '[]')); } catch {}
   const wbKeep = () => { try { localStorage.setItem('bromic-hub-web-sel-v1', JSON.stringify([...wbSel])); } catch {} };
-  const wbRows = () => { const B = HUB.webBench || {}; return [...(B.priorities || []).map((r) => ({ id: r.id, kind: 'Priority', severity: r.impact, area: r.owner, finding: r.title, evidence: r.why, fix: r.fix, url: (r.urls || []).join(' ') })), ...(B.errors || []).map((e) => ({ id: e.id, kind: 'Finding', severity: e.severity, area: e.area, finding: e.finding, evidence: e.evidence, fix: e.fix, url: [].concat(e.url || '').join(' ') }))]; };
+  const wbRows = () => { const B = HUB.webBench || {}; return [...(B.priorities || []).map((r) => ({ id: r.id, kind: 'Priority', severity: r.impact, area: r.owner, finding: r.title, evidence: r.why, fix: r.fix, url: (r.urls || []).join(' ') })), ...((B.phase2 || {}).items || []).map((x) => ({ id: x.id, kind: 'Phase 2 · ' + x.wave + x.rank, severity: 'Score ' + x.score, area: x.owner, finding: x.title, evidence: x.why, fix: x.what.join(' '), url: x.families.join('; ') })), ...(B.errors || []).map((e) => ({ id: e.id, kind: 'Finding', severity: e.severity, area: e.area, finding: e.finding, evidence: e.evidence, fix: e.fix, url: [].concat(e.url || '').join(' ') }))]; };
   function wbExport(how) {
     const rows = wbRows().filter((r) => wbSel.has(r.id)); if (!rows.length) { toast('Tick the findings to send first.'); return; }
     if (how === 'csv') {
@@ -1656,8 +1656,11 @@
     const txt = 'bromic.com: fixes for the web team (' + rows.length + ')\n\n' + rows.map((r, i) => `${i + 1}. [${String(r.severity).toUpperCase()}] ${r.finding}\n   Page: ${r.url || 'sitewide'}\n   Seen: ${r.evidence}\n   Fix: ${r.fix}`).join('\n\n');
     try { navigator.clipboard.writeText(txt); toast(rows.length + ' findings copied. Paste them into an email or ticket.'); } catch { toast('Copy failed: use Export CSV.'); }
   }
-  function websitePage() {
+  function websitePage(sub) {
     const B = HUB.webBench; if (!B) return '<div class="empty">The website benchmark is being written.</div>';
+    const P2 = B.phase2, isP2 = sub === 'phase2' && P2;
+    const subnav = `<nav class="wb-sub" aria-label="Website sections"><a href="#/website" aria-current="${!isP2}">Phase 1 · Fix <span>${(B.errors || []).length + (B.priorities || []).length}</span></a>${P2 ? `<a href="#/website/phase2" aria-current="${!!isP2}">Phase 2 · Grow <span>${P2.items.length}</span></a>` : ''}</nav>`;
+    if (isP2) return websiteP2(B, P2, subnav);
     const SEV = { high: 'High', medium: 'Medium', low: 'Low' };
     const pill = (t, c) => `<span class="wb-pill wb-${c}">${esc(t)}</span>`;
     const dots = (n) => `<span class="wb-dots" aria-label="${n} of 5">${[1, 2, 3, 4, 5].map((k) => `<i class="${k <= n ? 'on' : ''}"></i>`).join('')}</span>`;
@@ -1666,10 +1669,11 @@
     const areasE = [...new Set((B.errors || []).map((e) => e.area))];
     const cnt = (sv) => (B.errors || []).filter((e) => e.severity === sv).length;
     const tick = (id) => `<input type="checkbox" class="wb-ck" data-wbck="${id}" ${wbSel.has(id) ? 'checked' : ''} aria-label="Select ${id} for the web team">`;
-    const bar = `<div class="wb-bar"><b>${wbSel.size}</b> selected<span class="wb-sp"></span><button type="button" class="btn" data-wbsel="shown">Select all shown</button><button type="button" class="btn" data-wbsel="clear">Clear</button><button type="button" class="btn primary" data-wbexp="csv">Export CSV</button><button type="button" class="btn" data-wbexp="copy">Copy for email</button></div>`;
+    const bar = wbBar();
     return `<div class="wb">
       <div class="ph"><div><span class="label">bromic.com · Website Benchmark</span><h1>${esc(B.title || 'The New bromic.com, Old Against New')}</h1>
         <p>${esc(B.intro || '')}</p></div>${rvBadge(B)}</div>
+      ${subnav}
       ${bar}
       <section class="wb-sum"><div class="wb-head"><span class="label">The Short Version</span><h2>${esc((B.summary || {}).headline || '')}</h2></div>
         <ul class="wb-bul">${((B.summary || {}).bullets || []).map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
@@ -1692,6 +1696,29 @@
       ${(B.pages || []).length ? `<section><div class="wb-head"><span class="label">Pages Read</span><h2>Page By Page</h2></div><div class="wb-tw"><table class="wb-t"><thead><tr><th>Page</th><th>Title</th><th>H1</th><th>Notes</th></tr></thead><tbody>
         ${B.pages.map((r) => `<tr><td class="wb-u">${links([r.url])}</td><td>${esc(r.title || '')}</td><td>${esc(r.h1 || '')}</td><td>${esc(r.notes || '')}</td></tr>`).join('')}</tbody></table></div></section>` : ''}
       <section class="wb-m"><span class="label">Method And Limits</span><ul>${(B.method || []).map((t) => `<li>${esc(t)}</li>`).join('')}</ul><p class="muted">Read on ${esc(B.read_on || '')}.</p></section>
+    </div>`;
+  }
+
+  function wbBar() { return `<div class="wb-bar"><b>${wbSel.size}</b> selected<span class="wb-sp"></span><button type="button" class="btn" data-wbsel="shown">Select all shown</button><button type="button" class="btn" data-wbsel="clear">Clear</button><button type="button" class="btn primary" data-wbexp="csv">Export CSV</button><button type="button" class="btn" data-wbexp="copy">Copy for email</button></div>`; }
+  function websiteP2(B, P, subnav) {
+    const tick = (id) => `<input type="checkbox" class="wb-ck" data-wbck="${id}" ${wbSel.has(id) ? 'checked' : ''} aria-label="Select ${id} for the web team">`;
+    const dots = (n, l) => `<span class="wb-sc"><small>${l}</small><span class="wb-dots" aria-label="${l} ${n} of 5">${[1, 2, 3, 4, 5].map((k) => `<i class="${k <= n ? 'on' : ''}"></i>`).join('')}</span></span>`;
+    const card = (x) => `<article class="wb-g${wbSel.has(x.id) ? ' wb-on' : ''}">
+        <header class="wb-gh">${tick(x.id)}<span class="wb-gr">${x.wave}${x.rank}</span><div class="wb-gt"><span class="label">${esc(x.type)} · ${esc(x.owner)}</span><h3>${esc(x.title)}</h3></div>
+          <div class="wb-gs"><b title="Impact × confidence ÷ effort">${x.score}</b>${dots(x.impact, 'Impact')}${dots(x.confidence, 'Confidence')}${dots(x.effort, 'Effort')}</div></header>
+        <ul class="wb-gw">${x.what.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
+        <p class="wb-why"><b>Why:</b> ${esc(x.why)}</p>
+        <dl class="wb-gd"><dt>Search families</dt><dd>${x.families.map(esc).join(' · ')}</dd><dt>Ready in the Hub</dt><dd>${x.assets.map(esc).join(' · ') || 'To write'}</dd><dt>Measure</dt><dd>${esc(x.kpi)}</dd>${x.depends ? `<dt>Needs first</dt><dd>${esc(x.depends)}</dd>` : ''}</dl>
+      </article>`;
+    return `<div class="wb">
+      <div class="ph"><div><span class="label">bromic.com · Website Benchmark</span><h1>${esc(P.title)}</h1><p>${esc(P.intro)}</p></div>${rvBadge(B)}</div>
+      ${subnav}${wbBar()}
+      <section class="wb-sum"><div class="wb-head"><span class="label">The Premise</span><h2>Rebuild Breadth, Then Compound</h2></div><p class="wb-prem">${esc(P.premise)}</p>
+        <div class="wb-waves">${P.waves.map((w) => `<a class="wb-wv" href="#/website/phase2" data-wbjump="${w.id}"><span class="label">${esc(w.window)}</span><b>${esc(w.name)}</b><span>${esc(w.goal)}</span><i>${P.items.filter((x) => x.wave === w.id).length} moves</i></a>`).join('')}</div></section>
+      ${P.waves.map((w) => `<section id="wb-wave-${w.id}"><div class="wb-head"><span class="label">${esc(w.window)}</span><h2>${esc(w.name)}</h2><p class="muted">${esc(w.goal)}</p></div>
+        <div class="wb-gl">${P.items.filter((x) => x.wave === w.id).map(card).join('')}</div></section>`).join('')}
+      <section class="wb-area"><div class="wb-cols wb-cols2"><div><h3>How We Will Know</h3><ul>${P.kpis.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div><div class="wb-do"><h3>Guardrails</h3><ul>${P.guardrails.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div></div></section>
+      <section class="wb-m"><span class="label">Method</span><p class="muted">${esc(P.score_note)}</p></section>
     </div>`;
   }
 
@@ -1750,7 +1777,7 @@
     document.querySelectorAll('.tabs a').forEach((x) => x.toggleAttribute('aria-current', false) || (x.dataset.tab === tab && x.setAttribute('aria-current', 'page')));
     document.querySelectorAll('.tabs .mega').forEach((m) => { m.open = false; m.toggleAttribute('data-on', m.dataset.tab === tab); });
     const html = p === '' ? home() : p === 'library' ? library() : p === 'item' ? item(decodeURIComponent(a || '')) : p === 'journey' ? journey(a) : p === 'assets' ? assets(a)
-      : p === 'tools' ? tools() : p === 'tool' ? tool(a) : p === 'images' ? images() : p === 'sources' ? sources() : p === 'review' ? review() : p === 'site' ? sitePage() : p === 'cases' ? casesPage(a) : p === 'blog' ? blogPage() : p === 'whitepapers' ? whitepapersPage() : p === 'todo' ? todo() : p === 'pm' ? pmPage(a) : p === 'campaigns' ? campaignsPage(a) : p === 'knowledge' ? knowledgePage(a) : p === 'retail' ? retailPage(a) : p === 'training' ? trainingPage() : p === 'trends' ? trendsPage() : p === 'guides' ? guidesPage() : p === 'approvals' ? approvalsPage() : p === 'icons' ? iconsPage() : p === 'website' ? websitePage() : '<div class="empty">Not found. <a href="#/home">Overview</a></div>';
+      : p === 'tools' ? tools() : p === 'tool' ? tool(a) : p === 'images' ? images() : p === 'sources' ? sources() : p === 'review' ? review() : p === 'site' ? sitePage() : p === 'cases' ? casesPage(a) : p === 'blog' ? blogPage() : p === 'whitepapers' ? whitepapersPage() : p === 'todo' ? todo() : p === 'pm' ? pmPage(a) : p === 'campaigns' ? campaignsPage(a) : p === 'knowledge' ? knowledgePage(a) : p === 'retail' ? retailPage(a) : p === 'training' ? trainingPage() : p === 'trends' ? trendsPage() : p === 'guides' ? guidesPage() : p === 'approvals' ? approvalsPage() : p === 'icons' ? iconsPage() : p === 'website' ? websitePage(a) : '<div class="empty">Not found. <a href="#/home">Overview</a></div>';
     view.innerHTML = html;
     document.querySelector('.cs-modal')?.remove(); document.body.classList.remove('cs-locked');
     if (p === 'cases' && a && CSR[a]) csModal(CSR[a]);
@@ -1801,6 +1828,7 @@
     }
     const lb = e.target.closest('[data-aplb]'); if (lb && !e.metaKey && !e.ctrlKey) { e.preventDefault(); apLightbox(lb.dataset.aplb); return; }
     if (e.target.closest('[data-rtprint]')) { document.body.classList.add('rt-print'); window.print(); setTimeout(() => document.body.classList.remove('rt-print'), 500); return; }
+    const wbj = e.target.closest('[data-wbjump]'); if (wbj) { e.preventDefault(); const t = document.getElementById('wb-wave-' + wbj.dataset.wbjump); if (t) window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - 170, behavior: 'smooth' }); return; }
     const wbx = e.target.closest('[data-wbexp]'); if (wbx) { wbExport(wbx.dataset.wbexp); return; }
     const wbl = e.target.closest('[data-wbsel]'); if (wbl) { if (wbl.dataset.wbsel === 'clear') wbSel.clear(); else view.querySelectorAll('[data-wbck]').forEach((c) => wbSel.add(c.dataset.wbck)); wbKeep(); route.keepScroll = true; route(); return; }
     const wbs = e.target.closest('[data-wbsev]'); if (wbs) { e.preventDefault(); wbF.sev = wbF.sev === wbs.dataset.wbsev ? '' : wbs.dataset.wbsev; route.keepScroll = true; route(); return; }
@@ -1868,7 +1896,7 @@
     if (e.target.dataset.cskind !== undefined) { csKind = e.target.value; view.innerHTML = casesPage(); return; }
     if (e.target.dataset.csrev !== undefined) { csRev = e.target.value; view.innerHTML = casesPage(); return; }
     if (e.target.dataset.wsf) { wsF[e.target.dataset.wsf] = e.target.value; view.innerHTML = casesPage(); return; }
-    if (e.target.dataset.wbck) { const id = e.target.dataset.wbck; e.target.checked ? wbSel.add(id) : wbSel.delete(id); wbKeep(); const b = view.querySelector('.wb-bar b'); if (b) b.textContent = wbSel.size; const tr = e.target.closest('tr'); if (tr) tr.classList.toggle('wb-on', e.target.checked); return; }
+    if (e.target.dataset.wbck) { const id = e.target.dataset.wbck; e.target.checked ? wbSel.add(id) : wbSel.delete(id); wbKeep(); const b = view.querySelector('.wb-bar b'); if (b) b.textContent = wbSel.size; const tr = e.target.closest('tr, .wb-g'); if (tr) tr.classList.toggle('wb-on', e.target.checked); return; }
     if (e.target.dataset.wbf) { wbF[e.target.dataset.wbf] = e.target.value; route.keepScroll = true; route(); return; }
     if (e.target.dataset.sitef) { const k = e.target.dataset.sitef; siteF[k] = e.target.type === 'checkbox' ? (e.target.checked ? '1' : '') : e.target.value; view.innerHTML = sitePage(); }
   });

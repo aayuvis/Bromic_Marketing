@@ -1507,8 +1507,32 @@ main:has(.home-glow) { position: relative; isolation: isolate; }
 .wb-e { border-top: 1px solid var(--ink); padding-top: 10px; } .wb-e h3 { margin: 4px 0 6px; font-size: 18px; } .wb-e p { margin: 0; font-size: 14px; line-height: 1.5; color: var(--ink-2); }
 .wb-m ul { padding-left: 18px; font-size: 13px; color: var(--ink-2); }
 @media (max-width: 760px) { .wb-cols { grid-template-columns: 1fr; } }
-.wb-bar { position: sticky; top: 112px; z-index: 5; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; background: var(--paper); border-bottom: 1px solid var(--line); padding: 10px 0; font-size: 14px; }
+.wb-bar { position: static; z-index: 5; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; background: var(--paper); border-bottom: 1px solid var(--line); padding: 10px 0; font-size: 14px; }
 .wb-bar b { font-size: 18px; } .wb-sp { flex: 1; }
 .wb-ck { width: 18px; height: 18px; accent-color: var(--flame); margin: 2px 8px 0 0; cursor: pointer; flex: none; }
 .wb-t tr.wb-on td { background: var(--flame-wash); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.wb-sub { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin: 18px 0 0; }
+.wb-sub a { padding: 10px 16px; font-size: 13px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--steel); text-decoration: none; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.wb-sub a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--flame); }
+.wb-sub a span { font-weight: 400; color: var(--steel); margin-left: 4px; }
+.wb-prem { max-width: 900px; font-size: 16px; line-height: 1.55; }
+.wb-waves { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 18px; }
+.wb-wv { display: flex; flex-direction: column; gap: 6px; border-top: 2px solid var(--flame); padding-top: 10px; color: var(--ink); text-decoration: none; }
+.wb-wv b { font-family: var(--serif, 'GFS Didot', Didot, serif); font-weight: 400; font-size: 22px; } .wb-wv span:not(.label) { font-size: 14px; color: var(--ink-2); line-height: 1.45; } .wb-wv i { font-style: normal; font-size: 12px; color: var(--steel); }
+.wb-gl { display: flex; flex-direction: column; gap: 16px; }
+.wb-g { border: 1px solid var(--line); padding: 18px 20px; background: var(--card); }
+.wb-g.wb-on { border-color: var(--flame); background: var(--flame-wash); }
+.wb-gh { display: grid; grid-template-columns: auto auto 1fr auto; gap: 12px; align-items: start; }
+.wb-gr { font-family: var(--serif, 'GFS Didot', Didot, serif); font-size: 28px; color: var(--flame-ink); line-height: 1; min-width: 44px; }
+.wb-gt h3 { margin: 4px 0 0; font-size: 20px; }
+.wb-gs { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; } .wb-gs b { font-size: 26px; font-weight: 400; font-family: var(--serif, 'GFS Didot', Didot, serif); }
+.wb-sc { display: flex; align-items: center; gap: 6px; } .wb-sc small { font-size: 11px; color: var(--steel); width: 70px; text-align: right; }
+.wb-sc .wb-dots i { width: 8px; height: 8px; }
+.wb-gw { margin: 12px 0 8px; padding-left: 20px; } .wb-gw li { margin: 5px 0; line-height: 1.5; font-size: 14.5px; }
+.wb-why { font-size: 14px; color: var(--ink-2); line-height: 1.5; margin: 6px 0 10px; }
+.wb-gd { display: grid; grid-template-columns: 150px 1fr; gap: 4px 14px; font-size: 13px; margin: 0; border-top: 1px solid var(--line); padding-top: 10px; }
+.wb-gd dt { color: var(--steel); font-weight: 600; } .wb-gd dd { margin: 0; color: var(--ink-2); }
+.wb-cols2 { grid-template-columns: 1fr 1fr; }
+@media (max-width: 760px) { .wb-waves { grid-template-columns: 1fr; } .wb-gh { grid-template-columns: auto auto 1fr; } .wb-gs { grid-column: 1 / -1; align-items: flex-start; } .wb-gd { grid-template-columns: 1fr; } }
+@media (min-width: 900px) { .wb-bar { position: sticky; top: 112px; } }

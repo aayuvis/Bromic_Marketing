@@ -1601,5 +1601,588 @@
   "Not visible to us: Core Web Vitals, analytics, rankings, menus drawn by scripts, embedded forms, canonical and hreflang tags on most pages. Confirm the forms render.",
   "Cobalt stays on the site for six months as the previous product (owner, 3 December 2026): its listing is not a fault, its dead links are.",
   "Scores are the content team's judgement. Every finding links to the page it was seen on; facts from the product data that the Product team has not yet confirmed are marked in that data."
- ]
+ ],
+ "phase2": {
+  "title": "Phase 2: Grow Organic Traffic",
+  "intro": "Once the Phase 1 fixes are in, these are the changes and new content that should move search and AI visibility most, ranked within each wave by impact, then by score (impact × confidence ÷ effort). Most of the content is already written in this Hub; the job is to publish it onto the right pages.",
+  "premise": "The 2026 loss was breadth, not trust: impressions fell 24.4% year on year while clicks fell 10.0% (SEO strategy). Phase 2 rebuilds breadth on owner pages, adds what only Bromic can offer (tools, data, projects), and makes every answer easy for an engine to quote.",
+  "waves": [
+   {
+    "id": "A",
+    "name": "Wave A · Recover",
+    "window": "Days 0–30",
+    "goal": "Win back the breadth lost in 2026 on the pages that lost most, and get the new site read by every engine."
+   },
+   {
+    "id": "B",
+    "name": "Wave B · Own The Questions",
+    "window": "Days 30–90",
+    "goal": "Publish what the Hub has already written onto the right owner pages, add the tools, and open the topics no page owns yet."
+   },
+   {
+    "id": "C",
+    "name": "Wave C · Compound",
+    "window": "Days 90–180",
+    "goal": "Earn links and citations, go local, and turn products, video and images into traffic of their own."
+   }
+  ],
+  "items": [
+   {
+    "id": "g01",
+    "wave": "A",
+    "title": "Measure Before Moving: Search Console, Bing And AI Citations",
+    "type": "Foundation",
+    "owner": "Digital marketing",
+    "what": [
+     "Verify www.bromic.com in Google Search Console and Bing Webmaster Tools; submit the sitemap index to both; turn on IndexNow so new and changed pages reach Bing (which feeds ChatGPT search and Copilot) within hours.",
+     "Group pages by the 40 search families in GA4 and Search Console; tag the Design Request form with the page and family that sent the visitor.",
+     "Start a monthly answer-engine sample: the same 40 questions (one per family) asked of ChatGPT, Perplexity, Gemini and Google AI Overviews, logging whether Bromic is named or linked."
+    ],
+    "why": "Without a baseline nothing in Phase 2 can be proved. The strategy's Jun–Aug 2025 to Jun–Aug 2026 comparison is the baseline; Bing matters because its index feeds Copilot and other answer engines.",
+    "families": [
+     "All 40 families"
+    ],
+    "assets": [
+     "data/page-ownership.json (families, owner URLs, ai_prompt per item)"
+    ],
+    "impact": 5,
+    "confidence": 5,
+    "effort": 1,
+    "score": 25.0,
+    "kpi": "Non-brand impressions and ranking queries per family; AI mentions out of 40 prompts; organic Design Requests",
+    "depends": "Phase 1: staging host and sitemap fixes",
+    "rank": 1
+   },
+   {
+    "id": "g04",
+    "wave": "A",
+    "title": "A Tungsten Series II Launch Hub",
+    "type": "New product",
+    "owner": "Digital marketing · Product team",
+    "what": [
+     "One page that owns \"Tungsten Series II\": Classic, Select and Coastal side by side, Series I against Series II, the low-clearance recess in a 7.5 in cavity, 45° tilt, warranty, controls and the recess-kit film with a transcript.",
+     "Clean URLs for Select and Coastal (no -2), a \"new\" link from the home page and every Tungsten page; Series I labelled as the previous generation."
+    ],
+    "why": "A launch is the one time new searches appear for a product name and its features (low-clearance recessed heater, recessed patio heater for low ceilings). Today the launch is hard to find and the clean Select URL is a 404.",
+    "families": [
+     "Tungsten electric heater",
+     "recessed / flush-mounted outdoor heater",
+     "recessed heater installation detail"
+    ],
+    "assets": [
+     "RES-CO-02 Series II vs Series I",
+     "ARC-IN-KB2 recess in a 7.5 in cavity",
+     "Series II product-marketing framework and launch playbook",
+     "Recess-kit film (16:9 and Reels)"
+    ],
+    "impact": 5,
+    "confidence": 4,
+    "effort": 2,
+    "score": 10.0,
+    "kpi": "Branded Series II queries; recessed-heater impressions; Select and Coastal page entrances",
+    "depends": "Phase 1: Series II spec fixes",
+    "rank": 2
+   },
+   {
+    "id": "g02",
+    "wave": "A",
+    "title": "Rebuild The Three Category Owners",
+    "type": "Category pages",
+    "owner": "Digital marketing · Product team",
+    "what": [
+     "/outdoor-heaters/, Electric and Gas: a 40–80 word answer to \"which outdoor heater do I need\", then a selection table by fuel, mounting and space with the controls for each heater, installation types, FAQs, and plain links to every product page and the Design Request.",
+     "Literal category language in title and H1 (outdoor heaters, electric patio heaters, gas patio heaters); Tungsten Series II named in the table."
+    ],
+    "why": "/outdoor-heaters/ fell from 234.9K to 124.5K impressions (−47%) and the old Electric URL had 139.7K in 2025 against 63.0K for the current page in 2026 (strategy figures). These are the widest doors to the site.",
+    "families": [
+     "outdoor heater / outdoor heaters / patio heater",
+     "electric outdoor heater",
+     "gas outdoor heater / propane patio heater"
+    ],
+    "assets": [
+     "RES-CO-01 decision table",
+     "A03 sizing",
+     "RES-PP-01 placement",
+     "COM-CO-01, COM-CO-KB1",
+     "Category briefs in the SEO gap analysis"
+    ],
+    "impact": 5,
+    "confidence": 4,
+    "effort": 3,
+    "score": 6.7,
+    "kpi": "Impressions and clicks on the three owners back toward 2025",
+    "depends": "Phase 1: product facts corrected",
+    "rank": 3
+   },
+   {
+    "id": "g03",
+    "wave": "A",
+    "title": "Upgrade The Seven Authority Pages On The Answer Template",
+    "type": "AEO",
+    "owner": "Marketing · Product team",
+    "what": [
+     "Infrared vs radiant (first), the three categories, the Tungsten and Platinum Electric product pages, and gas or electric: a direct answer first, a comparison table, an original diagram, Bromic engineering commentary, a named technical reviewer and last-reviewed date, FAQ markup, and links down to products and the Design Request."
+    ],
+    "why": "The infrared-vs-radiant post fell from about 103K to 39K impressions; the Tungsten Electric product page from 110.2K to 60.1K (−46%), Platinum Electric from 76.7K to 35.2K (−54%) (strategy figures). Answer engines quote pages that answer first and show who checked them.",
+    "families": [
+     "infrared vs radiant heater",
+     "radiant heat transfer",
+     "Tungsten electric heater",
+     "Platinum electric heater",
+     "electric vs gas patio heater"
+    ],
+    "assets": [
+     "ARC-CO-01 radiant heat by wavelength",
+     "RES-CO-KB1 infrared in wind",
+     "A11 spec kit",
+     "the recess-kit film"
+    ],
+    "impact": 5,
+    "confidence": 4,
+    "effort": 3,
+    "score": 6.7,
+    "kpi": "Impressions recovered on the seven; AI mentions on their questions",
+    "depends": "A named engineering reviewer (Product team)",
+    "rank": 4
+   },
+   {
+    "id": "g05",
+    "wave": "A",
+    "title": "Product Pages That Answer: Spec Text, Controls, FAQ, Schema",
+    "type": "Product pages",
+    "owner": "Digital marketing · Product team",
+    "what": [
+     "On every heater page: a one-sentence classification (\"an electric, medium-wave infrared heater for covered patios\"), specs as text not images, coverage in ft², the controls that run it and the recess kit, 3–6 FAQs that match the spec table, and Product schema with brand, model, SKU and offers."
+    ],
+    "why": "Product pages carry the commercial searches, and answer engines lift specs from text, not from images or PDFs. The fact check found FAQ answers contradicting spec tables.",
+    "families": [
+     "Tungsten, Platinum and Eclipse heaters",
+     "outdoor heater controls"
+    ],
+    "assets": [
+     "data/product-facts.json",
+     "A11 spec kit",
+     "Product-marketing frameworks per range"
+    ],
+    "impact": 4,
+    "confidence": 4,
+    "effort": 2,
+    "score": 8.0,
+    "kpi": "Product-page impressions; product rich results; Talk to Sales and Design Requests from product pages",
+    "depends": "Phase 1: product facts corrected",
+    "rank": 5
+   },
+   {
+    "id": "g06",
+    "wave": "B",
+    "title": "Publish The Knowledge Hub Onto The Owner Pages",
+    "type": "Content",
+    "owner": "Marketing · Digital marketing",
+    "what": [
+     "Ship the Hub's 25 articles and 27 quick answers by the ownership map: 11 upgrade a live post, 14 merge into a live page as a section or FAQ, 7 publish new. Group them in a Heating Knowledge Center with topic hubs.",
+     "Every piece: reviewer and date, sources, FAQ markup, links up to its category and across to related answers, one call to action."
+    ],
+    "why": "The answers are already written answer-first with tables and FAQs; they target questions buyers ask (how many heaters per circuit, what size, under a covered patio, on a wood deck, GFCI, 120 V vs 240 V). Published on the owner pages they add depth without competing URLs.",
+    "families": [
+     "patio heater clearance / covered patio",
+     "install / mount an electric patio heater",
+     "pre-wire patio for heaters",
+     "are infrared patio heaters safe",
+     "outdoor heaters in winter",
+     "patio heater maintenance"
+    ],
+    "assets": [
+     "25 articles and 27 quick answers in the Knowledge tab"
+    ],
+    "impact": 5,
+    "confidence": 4,
+    "effort": 3,
+    "score": 6.7,
+    "kpi": "Ranking non-brand queries; Knowledge Center entrances; AI mentions",
+    "depends": "Ownership map confirmed",
+    "rank": 1
+   },
+   {
+    "id": "g07",
+    "wave": "B",
+    "title": "Put The Heat Planner And Payback Calculator On bromic.com",
+    "type": "Tools",
+    "owner": "Digital marketing · 454 Creative",
+    "what": [
+     "Heat planner: draw the space, get the heaters, the controls with channel count, the recess kits and a 3D view; email the full plan (lead capture).",
+     "Payback calculator: pick a US city, get the extra evening hours heat adds (from climate normals) and the months to pay back; restaurant version.",
+     "Each tool on its own page with an answer-first explanation of the method, FAQ and links to products."
+    ],
+    "why": "Tools are what the strategy calls proprietary value: they answer \"how many patio heaters do I need\" and \"is a restaurant patio heater worth it\" with something an answer engine cannot paraphrase, and they earn links and Design Requests.",
+    "families": [
+     "free outdoor heating design plan",
+     "restaurant patio heater ROI",
+     "commercial patio heater fuel cost",
+     "how many patio heaters do I need"
+    ],
+    "assets": [
+     "A03 heat planner (3D view, bill of materials)",
+     "A21 payback calculator (54 cities)",
+     "COM-IN-KB1 how many heaters for a 40-seat patio"
+    ],
+    "impact": 5,
+    "confidence": 4,
+    "effort": 3,
+    "score": 6.7,
+    "kpi": "Tool sessions, completions and plans emailed; Design Requests from tools; links earned",
+    "depends": "Hosting on bromic.com",
+    "rank": 2
+   },
+   {
+    "id": "g09",
+    "wave": "B",
+    "title": "Consolidate The Blog, 73 Posts To About 56 Owners",
+    "type": "Content",
+    "owner": "Digital marketing",
+    "what": [
+     "Carry out the blog audit: rewrite on the existing URLs, merge with 301s (five \"choosing a heater\" posts into one; the fuel-source post into gas or electric), retire what is out of date.",
+     "Blog index with pagination, categories and dates; related posts by family."
+    ],
+    "why": "Seventeen merges remove posts that compete with each other; the blog index shows 9 of 74 posts, so most of the archive is reachable only through search.",
+    "families": [
+     "All education families"
+    ],
+    "assets": [
+     "content/reports/blog-audit.md",
+     "50 blog rewrites in the Hub"
+    ],
+    "impact": 4,
+    "confidence": 4,
+    "effort": 2,
+    "score": 8.0,
+    "kpi": "Impressions per surviving post; fewer URLs per query",
+    "depends": "Phase 1: broken links repaired",
+    "rank": 3
+   },
+   {
+    "id": "g11",
+    "wave": "B",
+    "title": "Case Studies As Searchable Data",
+    "type": "Proof",
+    "owner": "Marketing",
+    "what": [
+     "Publish the 37 Bromic case studies and the approved web finds with location, space type, products and controls; filters by space, product and city; the heat plan where one exists; Article schema with place.",
+     "Link each project from the products and application pages it proves."
+    ],
+    "why": "Projects answer \"what does it look like in a space like mine\" and carry city and venue names that bring long-tail and local searches.",
+    "families": [
+     "restaurant patio heaters",
+     "hotel and resort outdoor heating",
+     "outdoor heater for home"
+    ],
+    "assets": [
+     "214 case-study records (37 Bromic, 62 web finds, 115 projects) in the Case Studies tab"
+    ],
+    "impact": 4,
+    "confidence": 4,
+    "effort": 2,
+    "score": 8.0,
+    "kpi": "Case-study entrances; clicks to products and Design Request",
+    "depends": "Owner sign-off on web-find drafts",
+    "rank": 4
+   },
+   {
+    "id": "g10",
+    "wave": "B",
+    "title": "Comparison Pages Buyers Search For",
+    "type": "Commercial content",
+    "owner": "Marketing · Specification and compliance",
+    "what": [
+     "Within the range: Tungsten vs Platinum vs Eclipse; Classic vs Select; electric vs gas by space.",
+     "Against the market: a factual Bromic vs Infratech page (low-clearance recess run time, 316 coastal range, gas and electric, controls), every line sourced and signed off."
+    ],
+    "why": "\"X vs Y\" searches come late in the decision, and answer engines build comparisons from whichever page states them plainly. Without our page, theirs is the source.",
+    "families": [
+     "electric vs gas patio heater",
+     "Tungsten, Platinum and Eclipse",
+     "new: Bromic vs Infratech"
+    ],
+    "assets": [
+     "Product-marketing matrix 3 (Infratech, sourced)",
+     "Retail one-pager: selling against Infratech",
+     "Classic or Select page in the pergola guide"
+    ],
+    "impact": 4,
+    "confidence": 3,
+    "effort": 2,
+    "score": 6.0,
+    "kpi": "Impressions and clicks on comparison queries; assisted Design Requests",
+    "depends": "Sign-off by Specification and compliance",
+    "rank": 5
+   },
+   {
+    "id": "g08",
+    "wave": "B",
+    "title": "Open The Topics No Page Owns Yet",
+    "type": "New pages",
+    "owner": "Marketing · Digital marketing",
+    "what": [
+     "Pergola heaters (by pergola type and beam, recessing in a solid bay or open-top beam).",
+     "Garage, workshop, sunroom and screened-porch heating with electric radiant heat (no openness rule for electric).",
+     "Balcony and condo heaters; pool, cabana and outdoor kitchen; rooftop and hotel terraces; entries and valet.",
+     "Coastal and marine heaters (316 stainless, Tungsten Coastal and Platinum Marine).",
+     "Each as one owner page with an answer, a table, projects and products; added to the ownership map so nothing competes."
+    ],
+    "why": "These are real buying situations with no owner on bromic.com today, and the Hub already holds the material. Hotels, marine and freestanding are families with no Hub draft yet.",
+    "families": [
+     "hotel and resort outdoor heating",
+     "marine and superyacht heaters",
+     "freestanding / portable patio heater",
+     "new: pergola heaters",
+     "new: garage and workshop heaters",
+     "new: balcony heaters"
+    ],
+    "assets": [
+     "BLD-IN-02 heat a pergola by structure and beam",
+     "Pergola channel guide 2027",
+     "RES-CO-KB5 sunroom, garage, workshop",
+     "RES-PP-KB3 balcony and condo",
+     "BLD-IN-KB3 outdoor kitchen, pool, cabana",
+     "COM-AW-02 rooftop and hotel terrace",
+     "COM-AW-KB1 entries and valet",
+     "RES-PP-KB4 coastal and pool"
+    ],
+    "impact": 4,
+    "confidence": 4,
+    "effort": 3,
+    "score": 5.3,
+    "kpi": "New ranking queries in each family; entrances to the new owners",
+    "depends": "Product team: electric indoor-use listing per model",
+    "rank": 6
+   },
+   {
+    "id": "g12",
+    "wave": "B",
+    "title": "A Glossary And Spec Explainer",
+    "type": "AEO",
+    "owner": "Marketing · Product team",
+    "what": [
+     "Short definitions that answer engines can quote: medium-wave infrared, radiant vs convective heat, IP rating, kW to square feet of coverage, BTU to kW, 208 vs 240 V, low-clearance recess, heat deflector, Affinity channel."
+    ],
+    "why": "Definitions are short, self-contained answers that engines can quote whole. One page, each term an anchor with its own FAQ entry and a link to the page that goes deeper.",
+    "families": [
+     "radiant heat transfer",
+     "infrared heater",
+     "outdoor heater controls"
+    ],
+    "assets": [
+     "data/product-facts.json principles",
+     "The lunch-and-learn course content"
+    ],
+    "impact": 3,
+    "confidence": 4,
+    "effort": 1,
+    "score": 12.0,
+    "kpi": "AI mentions on definition prompts; glossary entrances",
+    "depends": "",
+    "rank": 7
+   },
+   {
+    "id": "g16",
+    "wave": "C",
+    "title": "Shopping And Product Rich Results",
+    "type": "Commerce",
+    "owner": "Digital marketing",
+    "what": [
+     "Once the buy path exists: a product feed to Google Merchant Center (free listings) with GTIN or SKU, price and availability; Product schema with offers on every heater, controller and kit.",
+     "Ratings shown only from genuine reviews, collected after purchase or installation."
+    ],
+    "why": "Prices are already on the site; free listings and product rich results put them in Google's Shopping tab and product panels at no media cost.",
+    "families": [
+     "Tungsten, Platinum and Eclipse heaters",
+     "outdoor heater controls"
+    ],
+    "assets": [
+     "Product data and prices on bromic.com"
+    ],
+    "impact": 4,
+    "confidence": 3,
+    "effort": 2,
+    "score": 6.0,
+    "kpi": "Free-listing clicks; product rich-result impressions",
+    "depends": "A buy path (checkout or dealer links)",
+    "rank": 1
+   },
+   {
+    "id": "g13",
+    "wave": "C",
+    "title": "An Outdoor Living Statistics Page And Digital PR",
+    "type": "Authority",
+    "owner": "Marketing",
+    "what": [
+     "A stats page from Trends 2027 (North America, Australia, UK, hospitality), every figure with its source and year; charts others can embed with a link.",
+     "Pitch the findings to design, building and hospitality press each season; answer journalist queries with Bromic engineers as named experts."
+    ],
+    "why": "Original statistics are what press and answer engines link to and quote; links from press raise every page on the domain.",
+    "families": [
+     "outdoor living trends and statistics",
+     "outdoor design trends for architects"
+    ],
+    "assets": [
+     "Trends 2027 reports (4 regions)",
+     "A01 stats and corrections",
+     "Bromic Trends 2026 (Atomik Research)"
+    ],
+    "impact": 4,
+    "confidence": 3,
+    "effort": 3,
+    "score": 4.0,
+    "kpi": "Referring domains; press mentions; stats-page entrances",
+    "depends": "Marketing sign-off on figures",
+    "rank": 2
+   },
+   {
+    "id": "g14",
+    "wave": "C",
+    "title": "Where To Buy, Dealer Pages And Local Search",
+    "type": "Local",
+    "owner": "Sales · Digital marketing",
+    "what": [
+     "A dealer locator by ZIP code, a page per authorised dealer or showroom with products on display, and Google Business Profiles for Bromic's own US locations.",
+     "Co-marketing pages with pergola and shade partners that link both ways."
+    ],
+    "why": "Buyers search \"outdoor heaters near me\" and \"patio heater showroom\"; local results go to businesses with a location page and profile. Prices without a buy path send that demand elsewhere.",
+    "families": [
+     "new: outdoor heaters near me / dealer"
+    ],
+    "assets": [
+     "Retail Hub one-pagers",
+     "Pergola channel guide"
+    ],
+    "impact": 4,
+    "confidence": 3,
+    "effort": 3,
+    "score": 4.0,
+    "kpi": "Locator searches; dealer-page entrances; calls and direction requests",
+    "depends": "Phase 1: where-to-buy decision",
+    "rank": 3
+   },
+   {
+    "id": "g19",
+    "wave": "C",
+    "title": "Be A Clear Entity To Every Engine",
+    "type": "AEO",
+    "owner": "Digital marketing · Marketing",
+    "what": [
+     "One canonical facts page (founded, countries, HQs, ranges, certifications) that every other page and press kit repeats; Organization schema with phone, address and sameAs; a Wikidata entry; an llms.txt that points engines to the owner pages; consistent robots across bromic.com, .com.au and the other country sites.",
+     "hreflang between the country sites so each market's page ranks in its market."
+    ],
+    "why": "Answer engines describe a brand from the facts they find most consistently. Today the founding year (2007, 2008, 1978) and country count (24, 30+, 50+) vary across pages, and the Australian site blocks the AI crawlers.",
+    "families": [
+     "Bromic (brand)"
+    ],
+    "assets": [
+     "About Bromic section (lunch and learns)",
+     "data/regions.json"
+    ],
+    "impact": 3,
+    "confidence": 4,
+    "effort": 1,
+    "score": 12.0,
+    "kpi": "Brand-query AI answers correct and consistent",
+    "depends": "Marketing confirms the company facts",
+    "rank": 4
+   },
+   {
+    "id": "g17",
+    "wave": "C",
+    "title": "Video That Ranks",
+    "type": "Media",
+    "owner": "Marketing · Digital marketing",
+    "what": [
+     "YouTube: the recess-kit film, installation and app how-tos, project walk-throughs; chapters and transcripts; VideoObject schema on the pages that embed them."
+    ],
+    "why": "Installation and how-to searches often show video results, and YouTube is a search engine of its own; transcripts give answer engines text to quote.",
+    "families": [
+     "install / mount an electric patio heater",
+     "recessed heater installation detail",
+     "patio heater app"
+    ],
+    "assets": [
+     "Recess-kit films (16:9 and Reels)",
+     "Training decks (installer course)"
+    ],
+    "impact": 3,
+    "confidence": 4,
+    "effort": 2,
+    "score": 6.0,
+    "kpi": "Video views from search; embeds; entrances from video results",
+    "depends": "",
+    "rank": 5
+   },
+   {
+    "id": "g18",
+    "wave": "C",
+    "title": "Images Worth Finding",
+    "type": "Media",
+    "owner": "Digital marketing",
+    "what": [
+     "Fold the ~174 thin gallery pages into galleries by space and product with descriptive alt text and an image sitemap; pin the best to Pinterest boards by style."
+    ],
+    "why": "Design buyers start with images; thin single-image pages dilute the site and rank for nothing.",
+    "families": [
+     "outdoor heater for home",
+     "design inspiration"
+    ],
+    "assets": [
+     "Image Library (Bromic photography)"
+    ],
+    "impact": 3,
+    "confidence": 3,
+    "effort": 2,
+    "score": 4.5,
+    "kpi": "Image-search clicks; Pinterest saves and visits",
+    "depends": "Phase 1: alt text",
+    "rank": 6
+   },
+   {
+    "id": "g15",
+    "wave": "C",
+    "title": "Climate Pages For The Top US Metros",
+    "type": "Local",
+    "owner": "Digital marketing · Marketing",
+    "what": [
+     "For 10 metros where Bromic has projects or dealers first: the evening hours heat adds month by month (climate normals), local projects, dealers and code notes, and the payback calculator preset to the city.",
+     "Only where the page has real local substance; no templated doorway pages."
+    ],
+    "why": "Local-intent searches (\"patio heater Chicago\", \"outdoor heating Seattle restaurant\") are served poorly by national pages; real climate data makes each page distinct.",
+    "families": [
+     "new: outdoor heater + city"
+    ],
+    "assets": [
+     "A21 climate data (54 cities)",
+     "Case studies by city",
+     "AIA deck heat map method"
+    ],
+    "impact": 3,
+    "confidence": 3,
+    "effort": 3,
+    "score": 3.0,
+    "kpi": "Impressions for city queries; local Design Requests",
+    "depends": "Dealer locator",
+    "rank": 7
+   }
+  ],
+  "kpis": [
+   "Non-brand impressions and the number of ranking non-brand queries, by family, Jun–Aug 2027 against Jun–Aug 2025 and 2026.",
+   "Impressions and clicks on the four pages that lost most: home, /outdoor-heaters/, Tungsten Electric and Platinum Electric.",
+   "Answer-engine mentions: Bromic named or linked in answers to the 40 family questions, sampled monthly.",
+   "Organic and AI-referred Design Requests and Talk to Sales, by family and page.",
+   "Referring domains and press mentions from the statistics page and digital PR."
+  ],
+  "guardrails": [
+   "One owner URL per search family; a new page only where no owner exists, added to the ownership map first.",
+   "No templated city or product pages without real local or product substance.",
+   "Every statistic sourced with publisher and year; every spec from the product data; competitor lines factual, sourced and signed off.",
+   "Every heater shown with its controls (Affinity and the Bromic Smart-Heat app); never a manual or wall switch; \"flush\" for Platinum only.",
+   "Search-volume tiers stay internal and directional; they never appear in copy.",
+   "US English and imperial on bromic.com; country sites keep their own units and codes, linked by hreflang."
+  ],
+  "score_note": "Impact, confidence and effort are the content team's 1–5 judgement (effort 5 is most work). Within a wave, moves are ranked by impact, then by score = impact × confidence ÷ effort. Impression figures quoted are the SEO strategy's Jun–Aug 2025 and 2026 Search Console numbers."
+ }
 }
