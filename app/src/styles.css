@@ -1536,3 +1536,4 @@ main:has(.home-glow) { position: relative; isolation: isolate; }
 .wb-cols2 { grid-template-columns: 1fr 1fr; }
 @media (max-width: 760px) { .wb-waves { grid-template-columns: 1fr; } .wb-gh { grid-template-columns: auto auto 1fr; } .wb-gs { grid-column: 1 / -1; align-items: flex-start; } .wb-gd { grid-template-columns: 1fr; } }
 @media (min-width: 900px) { .wb-bar { position: sticky; top: 112px; } }
+.wb-cols ol { padding-left: 18px; margin: 0; } .wb-cols ol li { margin: 6px 0; line-height: 1.45; font-size: 14px; } .wb-t details summary { cursor: pointer; color: var(--flame-ink); font-size: 12px; }

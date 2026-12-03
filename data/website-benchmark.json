@@ -2184,5 +2184,2108 @@
    "US English and imperial on bromic.com; country sites keep their own units and codes, linked by hreflang."
   ],
   "score_note": "Impact, confidence and effort are the content team's 1–5 judgement (effort 5 is most work). Within a wave, moves are ranked by impact, then by score = impact × confidence ÷ effort. Impression figures quoted are the SEO strategy's Jun–Aug 2025 and 2026 Search Console numbers."
+ },
+ "staging": {
+  "checked_on": "2026-12-03",
+  "item": "p01",
+  "headline": "Still live on 3 December: every page read points at the staging host",
+  "summary": [
+   "151 pages read (38 product, 81 page, 6 blog category, 26 blog posts); none is clean.",
+   "Structured data names us.pim-stg.454.agency as the website and organisation on all 151 (9–17 values a page: #website, #organization, site URL, search URL, logo, breadcrumbs); /builders-outdoor-heating/ even gives its own URL as the staging host.",
+   "40 pages link to staging files or to pim.bromic.com: 68 distinct files on pim-stg.454.agency (every spec sheet and manual on /technical-resources/, all 8 Revit files, the 2026 catalogue, the controls catalogue, the app manual, the sample design) and 20 distinct pim.bromic.com links.",
+   "48 pages show images from pim-stg.454.agency, and 18 use a staging image as the share image.",
+   "The staging files load for anyone without a login; pim.bromic.com returns 401, so its links are dead for visitors; robots.txt on both staging hosts blocks only /wp-admin/, so search engines can crawl and index the files there.",
+   "The Tungsten Select page's \"Mounting Options\" link opens the staging admin edit page (wp-admin/post.php?post=53680&action=edit)."
+  ],
+  "hosts": [
+   {
+    "url": "https://pim-stg.454.agency/",
+    "status_or_result": "HTTP 401 Unauthorized (home behind auth)"
+   },
+   {
+    "url": "https://us.pim-stg.454.agency/",
+    "status_or_result": "HTTP 503 Service Unavailable"
+   },
+   {
+    "url": "https://pim.bromic.com/",
+    "status_or_result": "HTTP 401 Unauthorized"
+   },
+   {
+    "url": "https://pim.bromic.com/blog/what-is-the-difference-between-an-infrared-heater-and-a-radiant-heater/",
+    "status_or_result": "HTTP 401 Unauthorized (in-content links to pim.bromic.com are dead for visitors)"
+   },
+   {
+    "url": "https://pim-stg.454.agency/wp-content/uploads/2026/02/Product-Cut-Sheet-Affinity-Control-OnOff.pdf",
+    "status_or_result": "Loads publicly: 744 KB PDF (one-page cut sheet), no auth"
+   },
+   {
+    "url": "https://pim-stg.454.agency/wp-content/uploads/2026/05/2026-Bromic-Product-Catalog.pdf",
+    "status_or_result": "Served publicly (download started; file > 10 MB, exceeded fetch limit)"
+   },
+   {
+    "url": "https://pim-stg.454.agency/?attachment_id=36854",
+    "status_or_result": "Loads publicly: WordPress attachment page 'Bromic Smart Heat Control Instruction Manual' on the staging site, full site chrome, nav links to us.pim-stg.454.agency"
+   },
+   {
+    "url": "https://pim-stg.454.agency/robots.txt",
+    "status_or_result": "Loads. 'User-agent: * / Disallow: /wp-admin/ / Allow: /wp-admin/admin-ajax.php' - crawlers are NOT blocked from the staging uploads or attachment pages"
+   },
+   {
+    "url": "https://pim.bromic.com/robots.txt",
+    "status_or_result": "Loads. Same WordPress default: only /wp-admin/ disallowed"
+   },
+   {
+    "url": "https://pim-stg.454.agency/wp-admin/post.php?post=53680&action=edit&lang=en",
+    "status_or_result": "not fetched (admin edit URL linked from the live Tungsten Select page; deliberately not opened)"
+   }
+  ],
+  "fix": [
+   "Schema: check WordPress Settings > General (WordPress and Site Address) and Yoast's Site representation read https://www.bromic.com, then rebuild Yoast's indexables (a site migrated from staging keeps the old host in that table until it is reset and re-indexed); clear every cache; confirm with Google's Rich Results Test.",
+   "Move every file and image from pim-stg.454.agency to bromic.com (Media Library or a CDN on bromic.com); search-and-replace the URLs in the database; 301 each staging file URL to its new bromic.com address.",
+   "Replace every pim.bromic.com link with the live www.bromic.com page (the blog posts first: do-patio-heaters-work has 8).",
+   "Fix the Select \"Mounting Options\" link.",
+   "Put both staging hosts behind a login for files too, add noindex (X-Robots-Tag) and a robots.txt that disallows everything, and ask Google to remove any indexed staging URLs.",
+   "Re-run this check after the fix; the Hub can repeat it on request."
+  ],
+  "not_checked": "Thank-you and variant pages, gallery items, the 36 case-study pages and blog posts outside the 26 sampled were not read.",
+  "pages": [
+   {
+    "id": "s046",
+    "url": "https://www.bromic.com/infrared-outdoor-heating/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [
+     "https://pim-stg.454.agency/wp-content/uploads/2024/02/Tungsten-Portable-Residential-Edited.png",
+     "https://pim-stg.454.agency/wp-content/uploads/2024/01/DW-Design-Build-Residential-Image-7-1.png",
+     "https://pim-stg.454.agency/wp-content/uploads/2024/01/DW-Design-Build-Residential-Image-4-1.png",
+     "https://pim-stg.454.agency/wp-content/uploads/2023/11/Residential-Bogota-Colombia-6-scaled.jpg",
+     "https://pim-stg.454.agency/wp-content/uploads/2023/10/TungstenE_White_Residential_HR-scaled.jpg",
+     "https://pim-stg.454.agency/wp-content/uploads/2023/09/Bromic_PG_Residential_HR-scaled.jpg"
+    ],
+    "pim_dead": 0,
+    "staging_files": 6,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s103",
+    "url": "https://www.bromic.com/residential/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 13,
+    "links": [
+     "https://pim-stg.454.agency/wp-content/uploads/2024/02/Tungsten-Portable-Residential-Edited.png",
+     "https://pim-stg.454.agency/wp-content/uploads/2024/01/DW-Design-Build-Residential-Image-7-1.png",
+     "https://pim-stg.454.agency/wp-content/uploads/2024/01/DW-Design-Build-Residential-Image-4-1.png",
+     "https://pim-stg.454.agency/wp-content/uploads/2023/11/Residential-Bogota-Colombia-6-scaled.jpg",
+     "https://pim-stg.454.agency/wp-content/uploads/2023/10/TungstenE_White_Residential_HR-scaled.jpg",
+     "https://pim-stg.454.agency/wp-content/uploads/2023/09/Bromic_PG_Residential_HR-scaled.jpg"
+    ],
+    "pim_dead": 0,
+    "staging_files": 6,
+    "imgs": 1,
+    "other": [
+     "og/front-matter image: https://pim.bromic.com/wp-content/uploads/2024/10/Final-Black.png",
+     "schema image on pim.bromic.com"
+    ]
+   },
+   {
+    "id": "s060",
+    "url": "https://www.bromic.com/affinity-smart-heat-app/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim-stg.454.agency/wp-content/uploads/2024/09/Bromic-Smart-Heat-Control-Instruction-Manual-ALL.pdf"
+    ],
+    "pim_dead": 0,
+    "staging_files": 1,
+    "imgs": 4,
+    "other": [
+     "FAQPage schema answer links https://pim-stg.454.agency/wp-content/uploads/2024/09/Bromic-Smart-Heat-Control-Instruction-Manual-ALL.pdf"
+    ]
+   },
+   {
+    "id": "s041",
+    "url": "https://www.bromic.com/catalogs-and-literature/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [
+     "https://pim-stg.454.agency/wp-content/uploads/2026/05/2026-Bromic-Product-Catalog.pdf"
+    ],
+    "pim_dead": 0,
+    "staging_files": 1,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s100",
+    "url": "https://www.bromic.com/podcast/mastering-outdoor-design/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim-stg.454.agency/wp-content/uploads/2025/02/Archispeak-358-AU-‘Mastering-Outdoor-Space-Design-with-Frank-Cavanaugh.docx"
+    ],
+    "pim_dead": 0,
+    "staging_files": 1,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s096",
+    "url": "https://www.bromic.com/podcast/multi-residential-outdoor-spaces/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim-stg.454.agency/wp-content/uploads/2024/03/Archispeak-329-AU-Outdoor-Trends-in-Multi-Family-and-Mixed-Use-Design.docx"
+    ],
+    "pim_dead": 0,
+    "staging_files": 1,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s101",
+    "url": "https://www.bromic.com/podcast/outdoor-design-trends-on-cruise-ships/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim-stg.454.agency/wp-content/uploads/2025/04/Archispeak-363-AU-Outdoor-Design-Trends-on-Cruise-Ships.docx"
+    ],
+    "pim_dead": 0,
+    "staging_files": 1,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s099",
+    "url": "https://www.bromic.com/podcast/outdoor-product-design/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim-stg.454.agency/wp-content/uploads/2024/06/Archispeak-339-AU-Outdoor-Design-Innovation-with-Struxure-and-Bromic-Heating-Transcript.docx"
+    ],
+    "pim_dead": 0,
+    "staging_files": 1,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s098",
+    "url": "https://www.bromic.com/podcast/sustainable-outdoor-spaces/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim-stg.454.agency/wp-content/uploads/2024/05/Archispeak-332-AU-Embracing-Sustainability.docx"
+    ],
+    "pim_dead": 0,
+    "staging_files": 1,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s102",
+    "url": "https://www.bromic.com/podcast/the-future-of-home-automation/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim-stg.454.agency/wp-content/uploads/2025/06/AU-The-Future-of-Home-Automation.docx"
+    ],
+    "pim_dead": 0,
+    "staging_files": 1,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s097",
+    "url": "https://www.bromic.com/podcast/workplace-outdoor-spaces/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim-stg.454.agency/wp-content/uploads/2024/04/Archispeak-333-AU-Evolving-Workplace-Design.docx"
+    ],
+    "pim_dead": 0,
+    "staging_files": 1,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s093",
+    "url": "https://www.bromic.com/product-catalog/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [
+     "https://pim-stg.454.agency/wp-content/uploads/2026/05/2026-Bromic-Product-Catalog.pdf"
+    ],
+    "pim_dead": 0,
+    "staging_files": 1,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s113",
+    "url": "https://www.bromic.com/technical-resources/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [
+     "https://pim-stg.454.agency/wp-content/uploads/2025/04/Product-Cut-Sheet-Eclipse-Electric-1.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2021/07/BMC-00693-Bromic-Eclipse-Electric-Pendant-Instruction-Manual-US_REV2_20250328.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2021/07/Bromic-Eclipse-Electric-Pendant-Instruction-Manual-US.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2025/04/Product-Cut-Sheet-Eclipse-Portable.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2021/07/BMC-00694-Bromic-Eclipse-Electric-Portable-Instruction-Manual-US_REV3_20250325-2.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2025/04/Product-Cut-Sheet-Platinum-Electric-Marine.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Electric-SII-Instruction-Manual-US_v4.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Electric-SII-Instruction-Manual-4.5kW-AU-UK-US_v1.1.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2025/12/Bromic-Platinum-Electric-Low-Clearance-Recess-Kit-Manual-EN.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2025/05/LCRK-Affinity-Wiring-Guide-NA.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2025/04/Product-Cut-Sheet-Platinum-Gas.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2021/07/Bromic-Platinum-Smart-Heat-Gas-Instruction-Manual-US-V2.43.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2025/04/Product-Cut-Sheet-Tungsten-Electric.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2021/07/Bromic-Tungsten-Smart-Heat-Electric-Instruction-Manual-US.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2025/04/Product-Cut-Sheet-Tungsten-Gas.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2026/05/Manual-Tungsten-Gas-V2.3.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2025/04/Product-Cut-Sheet-Tungsten-Portable.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2021/07/Bromic-Tungsten-Smart-Heat-Portable-Instruction-Manual-US_V1.8.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2025/04/Product-Cut-Sheet-Cobalt-Electric.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2025/01/Bromic-Cobalt-Smart-Heat-Electric-Instruction-Manual-US.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2025/04/Product-Cut-Sheet-Affinity-Control-OnOff.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2024/09/Bromic-Smart-Heat-Control-Instruction-Manual-ALL.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2025/04/Product-Cut-Sheet-Affinity-Control-Dimmer.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2025/04/Product-Cut-Sheet-Affinity-Control-Eclipse.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2021/06/Bromic-On-Off-Control-Installation-Manual-US.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2021/06/Dimmer-Controller-Installation-Manual-US.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2024/04/Bromic-Eclipse-Remote-Master-Eclipse-Remote-Manual-V1.4-042024.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2021/09/Bromic-Smart-Heat-Link-Installation-Guide.pdf",
+     "https://pim-stg.454.agency/wp-content/uploads/2021/09/Bromic-Smart-Heat-Link-Protocol-Tool_rev4.0-1.xlsx",
+     "https://pim-stg.454.agency/?attachment_id=35937"
+    ],
+    "pim_dead": 0,
+    "staging_files": 30,
+    "imgs": 0,
+    "other": [
+     "40 staging download links in total (30 unique)"
+    ]
+   },
+   {
+    "id": "s047",
+    "url": "https://www.bromic.com/access-bim-files/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [
+     "https://pim-stg.454.agency/wp-content/uploads/2023/01/Heater-Bromic-Eclipse-Electric-Ceiling-Mounted.rfa",
+     "https://pim-stg.454.agency/wp-content/uploads/2023/01/Heater-Bromic-Eclipse-Electric-Wall-Mounted.rfa",
+     "https://pim-stg.454.agency/wp-content/uploads/2023/01/Heater-Bromic-Eclipse-Electric-Portable.rfa",
+     "https://pim-stg.454.agency/wp-content/uploads/2023/01/Heater-Bromic-Platinum-Gas-Ceiling-Mounted.rfa",
+     "https://pim-stg.454.agency/wp-content/uploads/2023/01/Heater-Bromic-Platinum-Gas-Wall-Mounted.rfa",
+     "https://pim-stg.454.agency/wp-content/uploads/2023/01/Heater-Bromic-Tungsten-Gas-Ceiling-Mounted.rfa",
+     "https://pim-stg.454.agency/wp-content/uploads/2023/01/Heater-Bromic-Tungsten-Gas-Wall-Mounted.rfa",
+     "https://pim-stg.454.agency/wp-content/uploads/2023/01/Heater-Bromic-Tungsten-Gas-Portable.rfa",
+     "https://pim-stg.454.agency/wp-content/uploads/2025/08/Bromic-Catalog-US-1.pdf"
+    ],
+    "pim_dead": 0,
+    "staging_files": 9,
+    "imgs": 0,
+    "other": [
+     "og/front-matter image: http://us.pim-stg.454.agency/wp-content/uploads/sites/2/2023/08/technical-resources-mounting.webp"
+    ]
+   },
+   {
+    "id": "s106",
+    "url": "https://www.bromic.com/revit-bim-files/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 12,
+    "links": [
+     "https://pim-stg.454.agency/wp-content/uploads/2023/01/Heater-Bromic-Eclipse-Electric-Ceiling-Mounted.rfa",
+     "https://pim-stg.454.agency/wp-content/uploads/2023/01/Heater-Bromic-Eclipse-Electric-Wall-Mounted.rfa",
+     "https://pim-stg.454.agency/wp-content/uploads/2023/01/Heater-Bromic-Eclipse-Electric-Portable.rfa",
+     "https://pim-stg.454.agency/wp-content/uploads/2023/01/Heater-Bromic-Platinum-Gas-Ceiling-Mounted.rfa",
+     "https://pim-stg.454.agency/wp-content/uploads/2023/01/Heater-Bromic-Platinum-Gas-Wall-Mounted.rfa",
+     "https://pim-stg.454.agency/wp-content/uploads/2023/01/Heater-Bromic-Tungsten-Gas-Ceiling-Mounted.rfa",
+     "https://pim-stg.454.agency/wp-content/uploads/2023/01/Heater-Bromic-Tungsten-Gas-Wall-Mounted.rfa",
+     "https://pim-stg.454.agency/wp-content/uploads/2023/01/Heater-Bromic-Tungsten-Gas-Portable.rfa",
+     "https://pim-stg.454.agency/wp-content/uploads/2025/08/Bromic-Catalog-US-1.pdf"
+    ],
+    "pim_dead": 0,
+    "staging_files": 9,
+    "imgs": 0,
+    "other": [
+     "og/front-matter image: http://us.pim-stg.454.agency/wp-content/uploads/sites/2/2023/08/technical-resources-mounting.webp"
+    ]
+   },
+   {
+    "id": "s128",
+    "url": "https://www.bromic.com/blog/do-patio-heaters-work/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 12,
+    "links": [
+     "https://pim.bromic.com/outdoor-heaters/",
+     "https://pim.bromic.com/product/platinum-smart-heat-gas/",
+     "https://pim.bromic.com/blog/how-to-select-the-right-fuel-source-for-your-space/",
+     "https://pim.bromic.com/design-your-space/",
+     "https://pim.bromic.com/eclipse-collection/",
+     "https://pim.bromic.com/platinum-collection/",
+     "https://pim.bromic.com/tungsten-collection/",
+     "https://pim.bromic.com/talk-to-sales/"
+    ],
+    "pim_dead": 8,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": [
+     "11 pim.bromic.com links (8 unique)"
+    ]
+   },
+   {
+    "id": "s142",
+    "url": "https://www.bromic.com/blog/best-way-to-heat-an-outdoor-patio/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 12,
+    "links": [
+     "https://pim.bromic.com/design-your-space/",
+     "https://pim.bromic.com/outdoor-heaters/",
+     "https://pim.bromic.com/talk-to-sales/",
+     "https://pim.bromic.com/tungsten-collection/",
+     "https://pim.bromic.com/platinum-collection/",
+     "https://pim.bromic.com/product/platinum-smart-heat-electric-marine/",
+     "https://pim.bromic.com/eclipse-collection/"
+    ],
+    "pim_dead": 7,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": [
+     "8 pim.bromic.com links (7 unique)"
+    ]
+   },
+   {
+    "id": "s005",
+    "url": "https://www.bromic.com/product/tungsten-smart-heat-electric/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim.bromic.com/2022/01/10/what-is-the-difference-between-an-infrared-heater-and-a-radiant-heater/",
+     "https://pim.bromic.com/sustainable-design-principles/",
+     "https://pim.bromic.com/controls/",
+     "https://pim.bromic.com/?attachment_id=25360",
+     "https://pim.bromic.com/tungsten-collection/",
+     "https://pim.bromic.com/technical-resources/"
+    ],
+    "pim_dead": 6,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s145",
+    "url": "https://www.bromic.com/blog/what-are-the-clearances-to-heat-my-covered-patio/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 12,
+    "links": [
+     "https://pim.bromic.com/product/platinum-smart-heat-electric/",
+     "https://pim.bromic.com/technical-resources/",
+     "https://pim.bromic.com/design-your-space/"
+    ],
+    "pim_dead": 3,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": [
+     "4 pim.bromic.com links (3 unique)"
+    ]
+   },
+   {
+    "id": "s028",
+    "url": "https://www.bromic.com/product/affinity-smart-heat-dimmer-controllers/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim-stg.454.agency/wp-content/uploads/2026/02/Product-Cut-Sheet-Affinity-Control-Dimmer.pdf",
+     "https://pim-stg.454.agency/?attachment_id=6035",
+     "https://pim-stg.454.agency/?attachment_id=36854"
+    ],
+    "pim_dead": 0,
+    "staging_files": 3,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s037",
+    "url": "https://www.bromic.com/product/affinity-smart-heat-eclipse-controllers/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim-stg.454.agency/wp-content/uploads/2026/02/Product-Cut-Sheet-Affinity-Control-Eclipse.pdf",
+     "https://pim-stg.454.agency/?attachment_id=6035",
+     "https://pim-stg.454.agency/?attachment_id=36854"
+    ],
+    "pim_dead": 0,
+    "staging_files": 3,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s013",
+    "url": "https://www.bromic.com/product/affinity-smart-heat-on-off-controllers/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim-stg.454.agency/wp-content/uploads/2026/02/Product-Cut-Sheet-Affinity-Control-OnOff.pdf",
+     "https://pim-stg.454.agency/?attachment_id=6035",
+     "https://pim-stg.454.agency/?attachment_id=36854"
+    ],
+    "pim_dead": 0,
+    "staging_files": 3,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s011",
+    "url": "https://www.bromic.com/product/manual-wall-switch/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim-stg.454.agency/?attachment_id=36256",
+     "https://pim-stg.454.agency/?attachment_id=36332",
+     "https://pim-stg.454.agency/?attachment_id=35937"
+    ],
+    "pim_dead": 0,
+    "staging_files": 3,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s137",
+    "url": "https://www.bromic.com/blog/patio-heater-in-a-garage/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 12,
+    "links": [
+     "https://pim.bromic.com/outdoor-heaters/outdoor-electric-heaters/",
+     "https://pim.bromic.com/outdoor-heaters/natural-gas/"
+    ],
+    "pim_dead": 2,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s036",
+    "url": "https://www.bromic.com/product/gas-mounting-poles/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim-stg.454.agency/?attachment_id=1561",
+     "https://pim-stg.454.agency/?attachment_id=1470"
+    ],
+    "pim_dead": 0,
+    "staging_files": 2,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s001",
+    "url": "https://www.bromic.com/product/tungsten-smart-heat-electric-select-2/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim-stg.454.agency/wp-admin/post.php?post=53680&action=edit&lang=en",
+     "https://pim.bromic.com/blog/what-is-the-difference-between-an-infrared-heater-and-a-radiant-heater/"
+    ],
+    "pim_dead": 1,
+    "staging_files": 1,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s130",
+    "url": "https://www.bromic.com/blog/how-long-do-propane-patio-heaters-last/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 12,
+    "links": [
+     "https://pim.bromic.com/outdoor-heaters/natural-gas/"
+    ],
+    "pim_dead": 1,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s151",
+    "url": "https://www.bromic.com/blog/how-to-install-a-bromic-eclipse-freestanding-heater/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim.bromic.com/wp-content/uploads/2021/07/Bromic-Eclipse-Electric-Portable-Instruction-Manual-US.pdf"
+    ],
+    "pim_dead": 1,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s140",
+    "url": "https://www.bromic.com/blog/how-to-install-the-low-clearance-recess-kit/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 10,
+    "links": [
+     "https://pim.bromic.com/wp-content/uploads/2021/08/Platinum-Electric-Low-Clearance-Ceiling-Recess-Instruction-Manual-REV3.pdf"
+    ],
+    "pim_dead": 1,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s133",
+    "url": "https://www.bromic.com/blog/the-future-of-comfort-and-design/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 12,
+    "links": [
+     "https://pim.bromic.com/outdoor-heaters/outdoor-electric-heaters/"
+    ],
+    "pim_dead": 1,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s059",
+    "url": "https://www.bromic.com/controls/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [
+     "https://pim-stg.454.agency/wp-content/uploads/2026/08/Bromic-affinity-smart-heat-control-system-2026.pdf"
+    ],
+    "pim_dead": 0,
+    "staging_files": 1,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s108",
+    "url": "https://www.bromic.com/design-your-space/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [
+     "https://pim-stg.454.agency/wp-content/uploads/2021/09/Design-Services-Project-Example.pdf"
+    ],
+    "pim_dead": 0,
+    "staging_files": 1,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s033",
+    "url": "https://www.bromic.com/product/affinity-smart-heat-expansion-board/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim-stg.454.agency/?attachment_id=6035"
+    ],
+    "pim_dead": 0,
+    "staging_files": 1,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s015",
+    "url": "https://www.bromic.com/product/eclipse-dimmer-controller/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim-stg.454.agency/?attachment_id=32731"
+    ],
+    "pim_dead": 0,
+    "staging_files": 1,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s022",
+    "url": "https://www.bromic.com/product/gas-wall-mounting-bracket/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim-stg.454.agency/?attachment_id=1470"
+    ],
+    "pim_dead": 0,
+    "staging_files": 1,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s019",
+    "url": "https://www.bromic.com/product/platinum-gas-heat-deflector/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim-stg.454.agency/?attachment_id=1561"
+    ],
+    "pim_dead": 0,
+    "staging_files": 1,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s038",
+    "url": "https://www.bromic.com/product/tungsten-electric-recess-kit/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim-stg.454.agency/?attachment_id=2071"
+    ],
+    "pim_dead": 0,
+    "staging_files": 1,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s002",
+    "url": "https://www.bromic.com/product/tungsten-smart-heat-electric-coastal/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim.bromic.com/blog/what-is-the-difference-between-an-infrared-heater-and-a-radiant-heater/"
+    ],
+    "pim_dead": 1,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s017",
+    "url": "https://www.bromic.com/product/tungsten-smart-heat-electric-low-clearance-recess-kit/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim-stg.454.agency/?attachment_id=58661"
+    ],
+    "pim_dead": 0,
+    "staging_files": 1,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s006",
+    "url": "https://www.bromic.com/product/tungsten-smart-heat-freestanding/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [
+     "https://pim.bromic.com/?attachment_id=25360"
+    ],
+    "pim_dead": 1,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s040",
+    "url": "https://www.bromic.com/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s052",
+    "url": "https://www.bromic.com/bestbuy/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 13,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": [
+     "og/front-matter image: https://pim.bromic.com/wp-content/uploads/2021/09/8.jpg",
+     "schema primaryimage on pim.bromic.com"
+    ]
+   },
+   {
+    "id": "s054",
+    "url": "https://www.bromic.com/builder-outdoor-heating-101/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": [
+     "og/front-matter image: https://us.pim-stg.454.agency/wp-content/uploads/sites/2/2026/04/ar-homes-4118_opt.jpg"
+    ]
+   },
+   {
+    "id": "s056",
+    "url": "https://www.bromic.com/builders-outdoor-heating/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 17,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 4,
+    "other": [
+     "schema WebPage url itself is staging: https://us.pim-stg.454.agency/builders-outdoor-heating/"
+    ]
+   },
+   {
+    "id": "s071",
+    "url": "https://www.bromic.com/design-guides/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 13,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": [
+     "og/front-matter image: https://pim.bromic.com/wp-content/uploads/2021/09/guide.png",
+     "schema image on pim.bromic.com"
+    ]
+   },
+   {
+    "id": "s061",
+    "url": "https://www.bromic.com/design-milk/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s062",
+    "url": "https://www.bromic.com/dwell/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s063",
+    "url": "https://www.bromic.com/eclipse-collection/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 3,
+    "other": []
+   },
+   {
+    "id": "s064",
+    "url": "https://www.bromic.com/electric-old/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s065",
+    "url": "https://www.bromic.com/extend-the-moment/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 13,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": [
+     "og/front-matter image: https://pim.bromic.com/wp-content/uploads/2025/11/bromic_25_booth_extendthemoment_lockup_wh_360.png",
+     "schema thumbnailUrl on pim.bromic.com"
+    ]
+   },
+   {
+    "id": "s066",
+    "url": "https://www.bromic.com/faqs/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s092",
+    "url": "https://www.bromic.com/high-end-outdoor-heaters/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s069",
+    "url": "https://www.bromic.com/houzz/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s051",
+    "url": "https://www.bromic.com/lp-architects-designers/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 13,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": [
+     "og/front-matter image: https://pim.bromic.com/wp-content/uploads/2026/06/WatkinsRd_Dalkeith02-scaled.jpg",
+     "schema primaryimage on pim.bromic.com (3)"
+    ]
+   },
+   {
+    "id": "s117",
+    "url": "https://www.bromic.com/lp-builders/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 9,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": [
+     "og/front-matter image: https://us.pim-stg.454.agency/wp-content/uploads/sites/2/2026/10/Bromic-Platinum-Electric-White-Recessed2.png"
+    ]
+   },
+   {
+    "id": "s091",
+    "url": "https://www.bromic.com/luxury-outdoor-heaters/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 2,
+    "other": []
+   },
+   {
+    "id": "s072",
+    "url": "https://www.bromic.com/outdoor-design-trends/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 13,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": [
+     "og/front-matter image: https://pim.bromic.com/wp-content/uploads/2023/06/Outdoor-Design-Trends-Cover-Image.png",
+     "schema image on pim.bromic.com"
+    ]
+   },
+   {
+    "id": "s076",
+    "url": "https://www.bromic.com/outdoor-heaters/built-in/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s074",
+    "url": "https://www.bromic.com/outdoor-heaters/ceiling-mounted/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 12,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s075",
+    "url": "https://www.bromic.com/outdoor-heaters/flush-mounted/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s078",
+    "url": "https://www.bromic.com/outdoor-heaters/freestanding/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s077",
+    "url": "https://www.bromic.com/outdoor-heaters/outdoor-electric-heaters/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s079",
+    "url": "https://www.bromic.com/outdoor-heaters/outdoor-gas-heaters/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s080",
+    "url": "https://www.bromic.com/outdoor-heaters/wall-mounted/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s083",
+    "url": "https://www.bromic.com/outdoor-heating-planning-guide/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s084",
+    "url": "https://www.bromic.com/outdoor-living-trends/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s085",
+    "url": "https://www.bromic.com/outdoor-lookbook/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s086",
+    "url": "https://www.bromic.com/outdoor-planning-where-to-start/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 13,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 2,
+    "other": [
+     "og/front-matter image: https://pim.bromic.com/wp-content/uploads/2026/03/AU.jpg",
+     "schema image on pim.bromic.com (3)"
+    ]
+   },
+   {
+    "id": "s087",
+    "url": "https://www.bromic.com/platinum-collection/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 2,
+    "other": []
+   },
+   {
+    "id": "s088",
+    "url": "https://www.bromic.com/podcast/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 4,
+    "other": []
+   },
+   {
+    "id": "s089",
+    "url": "https://www.bromic.com/podcast/hospitality-and-outdoor-spaces/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s095",
+    "url": "https://www.bromic.com/podcast/residential-outdoor-spaces/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s104",
+    "url": "https://www.bromic.com/restaurant-outdoor-heating-planning-guide/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 13,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": [
+     "og/front-matter image: https://pim.bromic.com/wp-content/uploads/2024/11/OHPG-Hosp_.png",
+     "schema image on pim.bromic.com (3)"
+    ]
+   },
+   {
+    "id": "s111",
+    "url": "https://www.bromic.com/sustainable-design-principles/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": []
+   },
+   {
+    "id": "s110",
+    "url": "https://www.bromic.com/talk-to-sales/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 14,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 1,
+    "other": [
+     "og/front-matter image: https://pim.bromic.com/wp-content/uploads/2021/09/8.jpg",
+     "schema image on pim.bromic.com"
+    ]
+   },
+   {
+    "id": "s115",
+    "url": "https://www.bromic.com/tungsten-collection/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 3,
+    "other": []
+   },
+   {
+    "id": "s114",
+    "url": "https://www.bromic.com/about-bromic/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s048",
+    "url": "https://www.bromic.com/accessories/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s049",
+    "url": "https://www.bromic.com/aia-ce/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": [
+     "og/front-matter image: http://us.pim-stg.454.agency/wp-content/uploads/sites/2/2022/09/AIA-Continuing-Education-Provider.png"
+    ]
+   },
+   {
+    "id": "s081",
+    "url": "https://www.bromic.com/applications/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s050",
+    "url": "https://www.bromic.com/architects-designers/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s118",
+    "url": "https://www.bromic.com/blog/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": [
+     "og/front-matter image: https://us.pim-stg.454.agency/wp-content/uploads/sites/2/2025/12/eclipse_portable_residential-scene_web.jpg"
+    ]
+   },
+   {
+    "id": "s139",
+    "url": "https://www.bromic.com/blog/are-infrared-outdoor-heaters-safe/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 12,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s148",
+    "url": "https://www.bromic.com/blog/can-you-put-a-patio-heater-under-a-gazebo/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 12,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s120",
+    "url": "https://www.bromic.com/blog/category/design-inspiration/",
+    "type": "category",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s121",
+    "url": "https://www.bromic.com/blog/category/heating-education/",
+    "type": "category",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s122",
+    "url": "https://www.bromic.com/blog/category/how-to/",
+    "type": "category",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s123",
+    "url": "https://www.bromic.com/blog/category/industry-news/",
+    "type": "category",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s124",
+    "url": "https://www.bromic.com/blog/category/installation/",
+    "type": "category",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s125",
+    "url": "https://www.bromic.com/blog/category/outdoor-heating-insights/",
+    "type": "category",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s149",
+    "url": "https://www.bromic.com/blog/combating-corrosion-outdoor-heating-in-coastal-environments/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 12,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s136",
+    "url": "https://www.bromic.com/blog/elevating-outdoor-living-with-design-forward-heating/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s147",
+    "url": "https://www.bromic.com/blog/gas-or-electric-patio-heaters-which-one-is-right-for-me/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 12,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s150",
+    "url": "https://www.bromic.com/blog/heating-people-not-places-the-fundamentals-of-heat-transfer/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 12,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s144",
+    "url": "https://www.bromic.com/blog/how-should-i-mount-my-outdoor-electric-patio-heater/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s143",
+    "url": "https://www.bromic.com/blog/how-to-select-the-right-fuel-source-for-your-space/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 12,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s138",
+    "url": "https://www.bromic.com/blog/how-to-use-the-new-bromic-heating-app/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s126",
+    "url": "https://www.bromic.com/blog/outdoor-heating-guide-on-sustainable-design-principles/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s135",
+    "url": "https://www.bromic.com/blog/revolutionizing-outdoor-living-in-extreme-climates/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s146",
+    "url": "https://www.bromic.com/blog/the-bromic-low-clearance-recess-kit-a-practical-solution-for-installing-a-recessed-electric-heater/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s132",
+    "url": "https://www.bromic.com/blog/thinking-of-getting-an-outdoor-heater/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 12,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s134",
+    "url": "https://www.bromic.com/blog/what-is-an-ip-rating-and-why-is-it-important/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 12,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s129",
+    "url": "https://www.bromic.com/blog/what-is-the-difference-between-an-infrared-heater-and-a-radiant-heater/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 12,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s131",
+    "url": "https://www.bromic.com/blog/what-makes-an-outdoor-heater-top-rated/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 12,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s141",
+    "url": "https://www.bromic.com/blog/why-mushroom-heaters-are-bad-for-business/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 12,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s127",
+    "url": "https://www.bromic.com/blog/worlds-first-lloyds-register-approved-outdoor-heating-range-for-marine-applications/",
+    "type": "post",
+    "schema": true,
+    "schema_n": 12,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s053",
+    "url": "https://www.bromic.com/bring-warmth-with-bromic/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s055",
+    "url": "https://www.bromic.com/builders/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s119",
+    "url": "https://www.bromic.com/case-studies/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s057",
+    "url": "https://www.bromic.com/ccpa-request/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s044",
+    "url": "https://www.bromic.com/compare-outdoor-heating-systems/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s058",
+    "url": "https://www.bromic.com/contact-technical-support/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s082",
+    "url": "https://www.bromic.com/heating-planning-101/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s068",
+    "url": "https://www.bromic.com/hotels/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s112",
+    "url": "https://www.bromic.com/ibs-2026-offer/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s094",
+    "url": "https://www.bromic.com/instructional-videos/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s045",
+    "url": "https://www.bromic.com/integrated-outdoor-heating-solutions/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s073",
+    "url": "https://www.bromic.com/outdoor-heaters/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s070",
+    "url": "https://www.bromic.com/outdoor-heating-101/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 13,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": [
+     "og/front-matter image: https://pim.bromic.com/wp-content/uploads/2022/09/Sydney-Residential-Platinum-Electric-White-1600x1019.jpg",
+     "schema thumbnailUrl/ImageObject on pim.bromic.com (3)"
+    ]
+   },
+   {
+    "id": "s067",
+    "url": "https://www.bromic.com/patio-to-living-space/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s042",
+    "url": "https://www.bromic.com/privacy-policy/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s016",
+    "url": "https://www.bromic.com/product/cantilever-mounting-arm/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s031",
+    "url": "https://www.bromic.com/product/eclipse-24-inch-straight-pole/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s023",
+    "url": "https://www.bromic.com/product/eclipse-24-inch-twin-pole/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s030",
+    "url": "https://www.bromic.com/product/eclipse-48-inch-straight-pole/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s032",
+    "url": "https://www.bromic.com/product/eclipse-8-inch-straight-pole/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s035",
+    "url": "https://www.bromic.com/product/eclipse-curved-pole/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s010",
+    "url": "https://www.bromic.com/product/eclipse-smart-heat-electric/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 12,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s009",
+    "url": "https://www.bromic.com/product/eclipse-smart-heat-freestanding/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s034",
+    "url": "https://www.bromic.com/product/eclipse-wall-mount-pole/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s014",
+    "url": "https://www.bromic.com/product/mounting-bracket/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 12,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s018",
+    "url": "https://www.bromic.com/product/platinum-electric-low-clearance-recess-kit/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s029",
+    "url": "https://www.bromic.com/product/platinum-electric-mounting-poles/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 13,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s026",
+    "url": "https://www.bromic.com/product/platinum-electric-recess-kit/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s024",
+    "url": "https://www.bromic.com/product/platinum-electric-wall-mounting-bracket/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s007",
+    "url": "https://www.bromic.com/product/platinum-smart-heat-electric-marine/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s003",
+    "url": "https://www.bromic.com/product/platinum-smart-heat-electric/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s008",
+    "url": "https://www.bromic.com/product/platinum-smart-heat-gas/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s027",
+    "url": "https://www.bromic.com/product/tungsten-electric-mounting-poles/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s021",
+    "url": "https://www.bromic.com/product/tungsten-electric-wall-mounting-bracket/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s020",
+    "url": "https://www.bromic.com/product/tungsten-freestanding-cover/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s025",
+    "url": "https://www.bromic.com/product/tungsten-gas-heat-deflector/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s012",
+    "url": "https://www.bromic.com/product/tungsten-select-coastal-decorative-fascias/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 11,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s004",
+    "url": "https://www.bromic.com/product/tungsten-smart-heat-gas/",
+    "type": "product",
+    "schema": true,
+    "schema_n": 12,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s039",
+    "url": "https://www.bromic.com/products/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": [
+     "og/front-matter image: https://us.pim-stg.454.agency/wp-content/uploads/sites/2/2023/08/heater-eclipse-1536x1536-1.jpg"
+    ]
+   },
+   {
+    "id": "s090",
+    "url": "https://www.bromic.com/professionals/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s105",
+    "url": "https://www.bromic.com/restaurants/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s107",
+    "url": "https://www.bromic.com/smart-controls/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 13,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": [
+     "og/front-matter image: https://pim.bromic.com/wp-content/uploads/2024/09/Bromic-HT-App_Setting-up-Scenes.gif",
+     "schema thumbnailUrl/ImageObject on pim.bromic.com (3)"
+    ]
+   },
+   {
+    "id": "s109",
+    "url": "https://www.bromic.com/super-yacht-cruise-ships/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s043",
+    "url": "https://www.bromic.com/warranty-registration/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   },
+   {
+    "id": "s116",
+    "url": "https://www.bromic.com/warranty/",
+    "type": "page",
+    "schema": true,
+    "schema_n": 10,
+    "links": [],
+    "pim_dead": 0,
+    "staging_files": 0,
+    "imgs": 0,
+    "other": []
+   }
+  ]
  }
 }
