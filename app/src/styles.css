@@ -1507,3 +1507,8 @@ main:has(.home-glow) { position: relative; isolation: isolate; }
 .wb-e { border-top: 1px solid var(--ink); padding-top: 10px; } .wb-e h3 { margin: 4px 0 6px; font-size: 18px; } .wb-e p { margin: 0; font-size: 14px; line-height: 1.5; color: var(--ink-2); }
 .wb-m ul { padding-left: 18px; font-size: 13px; color: var(--ink-2); }
 @media (max-width: 760px) { .wb-cols { grid-template-columns: 1fr; } }
+.wb-bar { position: sticky; top: 112px; z-index: 5; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; background: var(--paper); border-bottom: 1px solid var(--line); padding: 10px 0; font-size: 14px; }
+.wb-bar b { font-size: 18px; } .wb-sp { flex: 1; }
+.wb-ck { width: 18px; height: 18px; accent-color: var(--flame); margin: 2px 8px 0 0; cursor: pointer; flex: none; }
+.wb-t tr.wb-on td { background: var(--flame-wash); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

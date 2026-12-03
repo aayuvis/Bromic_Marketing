@@ -1639,18 +1639,38 @@
   // old bromic.com), for SEO, AEO and the US buyer; errors and conflicting facts; what to fix and what to add.
   // Data: data/website-benchmark.json.
   let wbF = { sev: '', area: '' };
+  // Ticked findings (owner, 3 Dec 2026: "check mark your findings one by one and then export selected issues for web team to fix").
+  // Kept in this browser only; the export is what reaches the web team.
+  let wbSel = new Set(); try { wbSel = new Set(JSON.parse(localStorage.getItem('bromic-hub-web-sel-v1') || '[]')); } catch {}
+  const wbKeep = () => { try { localStorage.setItem('bromic-hub-web-sel-v1', JSON.stringify([...wbSel])); } catch {} };
+  const wbRows = () => { const B = HUB.webBench || {}; return [...(B.priorities || []).map((r) => ({ id: r.id, kind: 'Priority', severity: r.impact, area: r.owner, finding: r.title, evidence: r.why, fix: r.fix, url: (r.urls || []).join(' ') })), ...(B.errors || []).map((e) => ({ id: e.id, kind: 'Finding', severity: e.severity, area: e.area, finding: e.finding, evidence: e.evidence, fix: e.fix, url: [].concat(e.url || '').join(' ') }))]; };
+  function wbExport(how) {
+    const rows = wbRows().filter((r) => wbSel.has(r.id)); if (!rows.length) { toast('Tick the findings to send first.'); return; }
+    if (how === 'csv') {
+      const q = (v) => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"';
+      const csv = [['ID', 'Type', 'Severity or impact', 'Area or owner', 'Finding', 'Evidence', 'Fix', 'Page'].map(q).join(','), ...rows.map((r) => [r.id, r.kind, r.severity, r.area, r.finding, r.evidence, r.fix, r.url].map(q).join(','))].join('\r\n');
+      const blob = new Blob(['\ufeff' + csv], { type: 'text/csv;charset=utf-8' }), u = URL.createObjectURL(blob), l = document.createElement('a');
+      l.href = u; l.download = 'bromic-website-fixes-' + new Date().toISOString().slice(0, 10) + '.csv'; document.body.append(l); l.click(); l.remove(); setTimeout(() => URL.revokeObjectURL(u), 1000);
+      toast(rows.length + ' findings exported.'); return;
+    }
+    const txt = 'bromic.com: fixes for the web team (' + rows.length + ')\n\n' + rows.map((r, i) => `${i + 1}. [${String(r.severity).toUpperCase()}] ${r.finding}\n   Page: ${r.url || 'sitewide'}\n   Seen: ${r.evidence}\n   Fix: ${r.fix}`).join('\n\n');
+    try { navigator.clipboard.writeText(txt); toast(rows.length + ' findings copied. Paste them into an email or ticket.'); } catch { toast('Copy failed: use Export CSV.'); }
+  }
   function websitePage() {
     const B = HUB.webBench; if (!B) return '<div class="empty">The website benchmark is being written.</div>';
     const SEV = { high: 'High', medium: 'Medium', low: 'Low' };
     const pill = (t, c) => `<span class="wb-pill wb-${c}">${esc(t)}</span>`;
     const dots = (n) => `<span class="wb-dots" aria-label="${n} of 5">${[1, 2, 3, 4, 5].map((k) => `<i class="${k <= n ? 'on' : ''}"></i>`).join('')}</span>`;
-    const links = (u) => (u || []).map((x) => `<a href="${esc(x)}" target="_blank" rel="noopener">${esc(x.replace(/^https?:\/\/(www\.)?/, ''))}</a>`).join(' ');
+    const links = (u) => (u || []).flatMap((x) => String(x).split(/\s*;\s*|,\s+(?=\/|https?:)/)).filter(Boolean).map((x) => /^(https?:)?\//.test(x) ? `<a href="${esc(x.startsWith('/') ? 'https://www.bromic.com' + x : x)}" target="_blank" rel="noopener">${esc(x.replace(/^https?:\/\/(www\.)?/, ''))}</a>` : `<span>${esc(x)}</span>`).join(' ');
     const errs = (B.errors || []).filter((e) => (!wbF.sev || e.severity === wbF.sev) && (!wbF.area || e.area === wbF.area));
     const areasE = [...new Set((B.errors || []).map((e) => e.area))];
     const cnt = (sv) => (B.errors || []).filter((e) => e.severity === sv).length;
+    const tick = (id) => `<input type="checkbox" class="wb-ck" data-wbck="${id}" ${wbSel.has(id) ? 'checked' : ''} aria-label="Select ${id} for the web team">`;
+    const bar = `<div class="wb-bar"><b>${wbSel.size}</b> selected<span class="wb-sp"></span><button type="button" class="btn" data-wbsel="shown">Select all shown</button><button type="button" class="btn" data-wbsel="clear">Clear</button><button type="button" class="btn primary" data-wbexp="csv">Export CSV</button><button type="button" class="btn" data-wbexp="copy">Copy for email</button></div>`;
     return `<div class="wb">
       <div class="ph"><div><span class="label">bromic.com · Website Benchmark</span><h1>${esc(B.title || 'The New bromic.com, Old Against New')}</h1>
         <p>${esc(B.intro || '')}</p></div>${rvBadge(B)}</div>
+      ${bar}
       <section class="wb-sum"><div class="wb-head"><span class="label">The Short Version</span><h2>${esc((B.summary || {}).headline || '')}</h2></div>
         <ul class="wb-bul">${((B.summary || {}).bullets || []).map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
         <div class="wb-kpi">${[['high', 'High'], ['medium', 'Medium'], ['low', 'Low']].map(([k, t]) => `<a href="#/website" data-wbsev="${k}" class="wb-k wb-${k}"><b>${cnt(k)}</b><span>${t}-severity errors and issues</span></a>`).join('')}<div class="wb-k"><b>${(B.priorities || []).length}</b><span>Priority fixes</span></div><div class="wb-k"><b>${(B.enhancements || []).length}</b><span>Further enhancements</span></div></div>
@@ -1659,12 +1679,12 @@
         <div class="wb-tw"><table class="wb-t"><thead><tr><th>Area</th><th>Old site</th><th>New bromic.com</th><th>What changed</th></tr></thead><tbody>
         ${(B.scorecard || []).map((r) => `<tr><th scope="row">${esc(r.area)}</th><td>${dots(r.old)}</td><td>${dots(r.new)}</td><td>${esc(r.note || '')}</td></tr>`).join('')}</tbody></table></div></section>
       <section><div class="wb-head"><span class="label">Fix First</span><h2>Priority Improvements</h2></div>
-        <ol class="wb-pri">${(B.priorities || []).map((r) => `<li><div class="wb-pt"><b>${esc(r.title)}</b>${pill(r.impact + ' impact', r.impact === 'High' ? 'high' : r.impact === 'Medium' ? 'medium' : 'low')}${pill(r.effort + ' effort', 'n')}${r.owner ? pill(r.owner, 'n') : ''}</div><p>${esc(r.why || '')}</p><p><b>Do:</b> ${esc(r.fix || '')}</p>${(r.urls || []).length ? `<p class="wb-u">${links(r.urls)}</p>` : ''}</li>`).join('')}</ol></section>
+        <ol class="wb-pri">${(B.priorities || []).map((r) => `<li><div class="wb-pt">${tick(r.id)}<b>${esc(r.title)}</b>${pill(r.impact + ' impact', r.impact === 'High' ? 'high' : r.impact === 'Medium' ? 'medium' : 'low')}${pill(r.effort + ' effort', 'n')}${r.owner ? pill(r.owner, 'n') : ''}</div><p>${esc(r.why || '')}</p><p><b>Do:</b> ${esc(r.fix || '')}</p>${(r.urls || []).length ? `<p class="wb-u">${links(r.urls)}</p>` : ''}</li>`).join('')}</ol></section>
       <section><div class="wb-head"><span class="label">Errors And Conflicts</span><h2>What Is Wrong Or Contradicts Itself</h2></div>
         <div class="wb-f"><label>Severity <select data-wbf="sev"><option value="">All</option>${Object.entries(SEV).map(([k, t]) => `<option value="${k}" ${wbF.sev === k ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
         <label>Area <select data-wbf="area"><option value="">All</option>${areasE.map((a) => `<option value="${esc(a)}" ${wbF.area === a ? 'selected' : ''}>${esc(a)}</option>`).join('')}</select></label><span class="muted">${errs.length} shown</span></div>
-        <div class="wb-tw"><table class="wb-t wb-err"><thead><tr><th>Severity</th><th>Area</th><th>Finding</th><th>Evidence</th><th>Fix</th></tr></thead><tbody>
-        ${errs.map((e) => `<tr><td>${pill(SEV[e.severity] || e.severity, e.severity)}</td><td>${esc(e.area)}</td><td><b>${esc(e.finding)}</b>${e.url ? `<br><span class="wb-u">${links([].concat(e.url))}</span>` : ''}</td><td>${esc(e.evidence || '')}</td><td>${esc(e.fix || '')}</td></tr>`).join('')}</tbody></table></div></section>
+        <div class="wb-tw"><table class="wb-t wb-err"><thead><tr><th><span class="sr-only">Select</span></th><th>Severity</th><th>Area</th><th>Finding</th><th>Evidence</th><th>Fix</th></tr></thead><tbody>
+        ${errs.map((e) => `<tr class="${wbSel.has(e.id) ? 'wb-on' : ''}"><td>${tick(e.id)}</td><td>${pill(SEV[e.severity] || e.severity, e.severity)}</td><td>${esc(e.area)}</td><td><b>${esc(e.finding)}</b>${e.url ? `<br><span class="wb-u">${links([].concat(e.url))}</span>` : ''}</td><td>${esc(e.evidence || '')}</td><td>${esc(e.fix || '')}</td></tr>`).join('')}</tbody></table></div></section>
       ${(B.areas || []).map((a) => `<section class="wb-area"><div class="wb-head"><span class="label">${esc(a.kicker || 'Deep Dive')}</span><h2>${esc(a.name)}</h2>${a.lede ? `<p class="muted">${esc(a.lede)}</p>` : ''}</div>
         <div class="wb-cols"><div><h3>Old site</h3><ul>${(a.old || []).map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div><div><h3>New bromic.com</h3><ul>${(a.new || []).map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div><div class="wb-do"><h3>Improve</h3><ul>${(a.improve || []).map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div></div></section>`).join('')}
       <section><div class="wb-head"><span class="label">Beyond The Fixes</span><h2>Further Enhancements</h2></div>
@@ -1781,6 +1801,8 @@
     }
     const lb = e.target.closest('[data-aplb]'); if (lb && !e.metaKey && !e.ctrlKey) { e.preventDefault(); apLightbox(lb.dataset.aplb); return; }
     if (e.target.closest('[data-rtprint]')) { document.body.classList.add('rt-print'); window.print(); setTimeout(() => document.body.classList.remove('rt-print'), 500); return; }
+    const wbx = e.target.closest('[data-wbexp]'); if (wbx) { wbExport(wbx.dataset.wbexp); return; }
+    const wbl = e.target.closest('[data-wbsel]'); if (wbl) { if (wbl.dataset.wbsel === 'clear') wbSel.clear(); else view.querySelectorAll('[data-wbck]').forEach((c) => wbSel.add(c.dataset.wbck)); wbKeep(); route.keepScroll = true; route(); return; }
     const wbs = e.target.closest('[data-wbsev]'); if (wbs) { e.preventDefault(); wbF.sev = wbF.sev === wbs.dataset.wbsev ? '' : wbs.dataset.wbsev; route.keepScroll = true; route(); return; }
     const pt = e.target.closest('[data-pmtab]'); if (pt) { pmTab = pt.dataset.pmtab; route.keepScroll = true; route(); return; }
     const kt = e.target.closest('[data-kht]'); if (kt) { e.preventDefault(); khT = kt.dataset.kht; location.hash = khT ? '#/knowledge/' + khT : '#/knowledge'; route(); return; }
@@ -1846,6 +1868,7 @@
     if (e.target.dataset.cskind !== undefined) { csKind = e.target.value; view.innerHTML = casesPage(); return; }
     if (e.target.dataset.csrev !== undefined) { csRev = e.target.value; view.innerHTML = casesPage(); return; }
     if (e.target.dataset.wsf) { wsF[e.target.dataset.wsf] = e.target.value; view.innerHTML = casesPage(); return; }
+    if (e.target.dataset.wbck) { const id = e.target.dataset.wbck; e.target.checked ? wbSel.add(id) : wbSel.delete(id); wbKeep(); const b = view.querySelector('.wb-bar b'); if (b) b.textContent = wbSel.size; const tr = e.target.closest('tr'); if (tr) tr.classList.toggle('wb-on', e.target.checked); return; }
     if (e.target.dataset.wbf) { wbF[e.target.dataset.wbf] = e.target.value; route.keepScroll = true; route(); return; }
     if (e.target.dataset.sitef) { const k = e.target.dataset.sitef; siteF[k] = e.target.type === 'checkbox' ? (e.target.checked ? '1' : '') : e.target.value; view.innerHTML = sitePage(); }
   });
