@@ -257,6 +257,9 @@ const pm = fs.existsSync(PMDIR) ? fs.readdirSync(PMDIR).filter((f) => f.endsWith
 const portfolio = fs.existsSync(path.join(ROOT, 'data', 'portfolio.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'portfolio.json'), 'utf8')).items : [];
 const CMDIR = path.join(ROOT, 'data', 'campaigns');
 const campaigns = fs.existsSync(CMDIR) ? fs.readdirSync(CMDIR).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(fs.readFileSync(path.join(CMDIR, f), 'utf8'))) : [];
+// The website benchmark (owner, 3 Dec 2026): new bromic.com against the old site, for the Website tab
+const WBF = path.join(ROOT, 'data', 'website-benchmark.json');
+const webBench = fs.existsSync(WBF) ? JSON.parse(fs.readFileSync(WBF, 'utf8')) : null;
 const RTF = path.join(ROOT, 'data', 'retail', 'retail.json');
 const retail = fs.existsSync(RTF) ? JSON.parse(fs.readFileSync(RTF, 'utf8')) : null;
 const RKF = path.join(ROOT, 'data', 'retail', 'kit.json');   // the print-ready retail kit (PDFs + covers), published under dist/retail-kit/
@@ -335,6 +338,7 @@ for (const w of wpapers) flag(w, 'paper:' + w.id, 'White papers', false, AI);
 if (trends) for (const r of trends.reports) flag(r, 'trend:' + r.id, 'Trend reports 2027', false, AI);
 for (const g of vguides) flag(g, 'guide:' + g.dir, 'Planning guides 2027', false, AI);
 if (retail) for (const p of retail.pages || []) flag(p, 'retail:' + p.id, 'Retail one-pagers', false, AI);
+if (webBench) flag(webBench, 'web:benchmark', 'Website benchmark', false, AI);
 for (const k of retailKit) flag(k, 'kit:' + (k.id || k.title), 'Retail kit PDFs', false, 'AI-designed brochure');
 for (const e of [...Object.entries(designed.items), ...Object.entries(designed.cases)]) flag(e[1], 'designed:' + e[0], 'Designed editions', false, 'AI-designed edition');
 if (training) for (const t of training.tracks) for (const c of t.courses) flag(c, 'course:' + c.id, 'Training courses', false, 'AI-built training deck');
@@ -353,7 +357,7 @@ const notReviewedPieces = Object.entries(RV_COUNT).filter(([t]) => !IMG_TYPES(t)
   + cs.records.filter((r) => r.kind === 'web-find' && !r.reviewed && !r.case_study_item).length;
 const reviewSummary = { byType: RV_COUNT, notReviewedPieces, notReviewedImages: Object.entries(RV_COUNT).filter(([t]) => /^Images|^Image Approvals/.test(t)).reduce((n, [, c]) => n + c.not, 0) };
 
-const HUB = { built: new Date().toISOString(), commit, repo, regions, roles, langsAvailable: Object.fromEntries(Object.entries(tr).map(([l, m]) => [l, Object.keys(m).length])), matrix, assets, facts, images, usage, tools, site, cs, blogPlan, pm, campaigns, portfolio, retail, retailKit, trends, vguides, wpapers, training, designed, review, rv: RV, reviewSummary, openQuestions: [...extraReviews, ...openQuestions], types: TYPES, items };
+const HUB = { built: new Date().toISOString(), commit, repo, regions, roles, langsAvailable: Object.fromEntries(Object.entries(tr).map(([l, m]) => [l, Object.keys(m).length])), matrix, assets, facts, images, usage, tools, site, cs, blogPlan, pm, campaigns, portfolio, retail, retailKit, webBench, trends, vguides, wpapers, training, designed, review, rv: RV, reviewSummary, openQuestions: [...extraReviews, ...openQuestions], types: TYPES, items };
 
 console.log('review  ' + Object.entries(RV_COUNT).map(([t, c]) => `${t} ${c.reviewed}/${c.reviewed + c.not}`).join(' · ') + ` · not reviewed pieces ${notReviewedPieces}`);
 console.log(`items ${items.length} · tools ${tools.length} · images ${images.length} · site pages ${site.length} · errors ${errors.length} · warnings ${warn.length}`);
