@@ -10,7 +10,7 @@ pres.theme = { headFontFace: 'Yu Mincho', bodyFontFace: 'Yu Gothic' };
 const INK = '231F20', DARK = '383838', FLAME = 'EF4123', CARD = 'F6F2EE', BODY = '3A3A3A', STEEL = '8A8A8A';
 const s = pres.addSlide(); s.background = { color: 'FFFFFF' };
 const T = (t, o) => s.addText(t, { isTextBox: true, margin: 0, valign: 'top', fontFace: 'Yu Gothic', color: BODY, ...o });
-T('実証データ：キャンペーンを支える4つの数字', { x: 0.5, y: 0.38, w: 9, h: 0.6, fontSize: 26, fontFace: 'Yu Mincho', color: INK });
+T('Bromic Platinum 対 Heatstrip', { x: 0.5, y: 0.38, w: 9, h: 0.6, fontSize: 26, fontFace: 'Yu Mincho', color: INK });
 const C = [
   ['+33%', '暖房面積が広い', 'Platinum 3.4 kW と Heatstrip Enhance・Classic 3.2 kW の比較（外気温＋2℃の範囲）', true],
   ['2倍', '立ち上がりが速い', '5分後の温度上昇：7.96℃（Heatstrip Classic 3.2 kW は 3.85℃）'],
