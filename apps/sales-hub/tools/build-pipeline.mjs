@@ -23,7 +23,13 @@ const yearOf = (s) => {
 };
 // Corrections (tools/corrections.json): wrong architects, operators and websites found by later passes, each with its source.
 const FIX = JSON.parse(fs.readFileSync(path.join(HERE, 'corrections.json')));
-let fixed = 0;
+// FIXES=<dir of <group>-fixes.json> (from the contacts researchers) adds to them; corrections.json wins on a clash.
+if (process.env.FIXES && fs.existsSync(process.env.FIXES)) for (const f of fs.readdirSync(process.env.FIXES).filter((x) => x.endsWith('-fixes.json'))) {
+  let d; try { d = JSON.parse(fs.readFileSync(path.join(process.env.FIXES, f))); } catch (e) { console.log('warn: unreadable fixes', f); continue; }
+  for (const [id, v] of Object.entries(d.projects || {})) FIX.projects[id] = { ...v, ...(FIX.projects[id] || {}) };
+  for (const [n, v] of Object.entries(d.firms || {})) { const k = norm(n); FIX.firms[k] = { ...v, ...(FIX.firms[k] || {}) }; }
+}
+let fixed = 0, dropped = 0;
 const byCity = new Map();
 for (const dir of dirs) for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json') && !x.startsWith('_'))) {
   let d; try { d = JSON.parse(fs.readFileSync(path.join(dir, f))); } catch (e) { console.log('warn: unreadable', dir, f); continue; }
@@ -62,9 +68,10 @@ for (const d of byCity.values()) {
     if (!p.src.length) { warn.push(`${id}: ${p.n} has no source, dropped`); continue; }
     let pid = (p.id || norm(p.n).replace(/ /g, '-')).toLowerCase().replace(/[^a-z0-9-]/g, '-').replace(/-+/g, '-').slice(0, 60);
     pid = id.split('-')[0] + '-' + pid.replace(new RegExp('^' + id.split('-')[0] + '-'), ''); if (seen.has(pid)) pid += '-2'; seen.add(pid);
-    const ph = PH.find((x) => String(p.ph || '').toLowerCase().startsWith(x.toLowerCase().slice(0, 6))) || p.ph || 'Design';
     const fx = FIX.projects[pid];
-    if (fx) { fixed++; p.team = { ...(p.team || {}), ...(fx.team || {}) }; Object.assign(p, fx.set || {}); if (fx.fact) p.facts = [...(p.facts || []), fx.fact]; if (fx.verify) p.verify = fx.verify; }
+    if (fx && fx.drop && fx.drop !== pid) { dropped++; continue; }
+    if (fx) { fixed++; p.team = { ...(p.team || {}), ...(fx.team || {}) }; Object.assign(p, fx.set || {}); if (fx.fact) p.facts = [fx.fact, ...(p.facts || [])]; if (fx.verify) p.verify = fx.verify; }
+    const ph = PH.find((x) => String(p.ph || '').toLowerCase().startsWith(x.toLowerCase().slice(0, 6))) || p.ph || 'Design';
     const team = p.team || {};
     const firms = [];
     for (const [role, v] of Object.entries(team)) for (const n of split(v)) {
@@ -95,7 +102,7 @@ out.firms = [...firmMap.values()].map((r) => { const c = CON.firms[r.k] || {}; r
   phone: c.phone || '', email: mails(c.email)[0] || '', emails: mails(c.email), address: c.address || '', csrc: c.src || '', people: (c.people || []).filter(person).map(clean) }; })
   .sort((a, b) => b.projects.length - a.projects.length || b.cities.length - a.cities.length || a.n.localeCompare(b.n));
 for (const f of out.firms) { const fx = FIX.firms[f.k]; if (!fx) continue; fixed++; if ('web' in fx) f.web = fx.web; if (fx.n) f.n = fx.n; }
-console.log('corrections applied', fixed, 'of', Object.keys(FIX.projects).length + Object.keys(FIX.firms).length);
+console.log('corrections applied', fixed, 'duplicates dropped', dropped, 'of', Object.keys(FIX.projects).length + Object.keys(FIX.firms).length);
 // Key accounts (owner, 7 Dec 2026: "the key commercial architects and commercial end users… with their contacts and active
 // projects"). ACCOUNTS=<dir of <market>-<kind>.json>. An account matches a firm by name; its projects match pipeline projects by
 // name in the same market (then the firm is linked to the project); the rest stay on the account as other active projects.
