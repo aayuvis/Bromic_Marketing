@@ -1551,6 +1551,13 @@
 
 
   // Training Hub (owner, 28 Nov 2026): the curriculum by track, each course a Bromic deck to download.
+  // Spec Rep Desk (owner, 7 Dec 2026): a spec rep's account one-pagers and deep dives; sample accounts, AI concepts.
+  function specDeskPage() {
+    return `<div class="tool-bar"><nav class="crumbs"><span>Spec Rep Desk</span></nav>${rvBadge({ reviewed: false }, 'rvb-head')}
+      <div class="tool-bar-r"><a class="btn sm" href="apps/spec-desk/index.html" target="_blank" rel="noopener">${ic.ext}Full page</a></div></div>
+      <iframe class="tool-frame" style="min-height:1400px" src="apps/spec-desk/index.html" title="Spec Rep Desk"></iframe>`;
+  }
+
   function trainingPage() {
     const T = HUB.training; if (!T) return '<div class="empty">No training yet.</div>';
     const course = (c) => `<article class="tr-c${c.ready ? '' : ' next'}">
@@ -1783,7 +1790,7 @@
     document.querySelectorAll('.tabs a').forEach((x) => x.toggleAttribute('aria-current', false) || (x.dataset.tab === tab && x.setAttribute('aria-current', 'page')));
     document.querySelectorAll('.tabs .mega').forEach((m) => { m.open = false; m.toggleAttribute('data-on', m.dataset.tab === tab); });
     const html = p === '' ? home() : p === 'library' ? library() : p === 'item' ? item(decodeURIComponent(a || '')) : p === 'journey' ? journey(a) : p === 'assets' ? assets(a)
-      : p === 'tools' ? tools() : p === 'tool' ? tool(a) : p === 'images' ? images() : p === 'sources' ? sources() : p === 'review' ? review() : p === 'site' ? sitePage() : p === 'cases' ? casesPage(a) : p === 'blog' ? blogPage() : p === 'whitepapers' ? whitepapersPage() : p === 'todo' ? todo() : p === 'pm' ? pmPage(a) : p === 'campaigns' ? campaignsPage(a) : p === 'knowledge' ? knowledgePage(a) : p === 'retail' ? retailPage(a) : p === 'training' ? trainingPage() : p === 'trends' ? trendsPage() : p === 'guides' ? guidesPage() : p === 'approvals' ? approvalsPage() : p === 'icons' ? iconsPage() : p === 'website' ? websitePage(a) : '<div class="empty">Not found. <a href="#/home">Overview</a></div>';
+      : p === 'tools' ? tools() : p === 'tool' ? tool(a) : p === 'images' ? images() : p === 'sources' ? sources() : p === 'review' ? review() : p === 'site' ? sitePage() : p === 'cases' ? casesPage(a) : p === 'blog' ? blogPage() : p === 'whitepapers' ? whitepapersPage() : p === 'todo' ? todo() : p === 'pm' ? pmPage(a) : p === 'campaigns' ? campaignsPage(a) : p === 'knowledge' ? knowledgePage(a) : p === 'retail' ? retailPage(a) : p === 'training' ? trainingPage() : p === 'trends' ? trendsPage() : p === 'guides' ? guidesPage() : p === 'approvals' ? approvalsPage() : p === 'icons' ? iconsPage() : p === 'website' ? websitePage(a) : p === 'specdesk' ? specDeskPage() : '<div class="empty">Not found. <a href="#/home">Overview</a></div>';
     view.innerHTML = html;
     document.querySelector('.cs-modal')?.remove(); document.body.classList.remove('cs-locked');
     if (p === 'cases' && a && CSR[a]) csModal(CSR[a]);
