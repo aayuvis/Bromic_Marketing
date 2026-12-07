@@ -324,6 +324,11 @@ and an at-a-glance strip (opening, spec window, zones, people, stage) and a stic
 (`#/f/<key>`). **Leader view** (`#/lead`): windows opening by quarter (capacity), coverage by market and city (share of active
 projects with a confirmed person), top key accounts to give an owner, and priority-A projects still without a person.
 **Deep research, plans and key accounts (owner, 7 Dec 2026: "each US and Australia city must be researched very deeply"; "key commercial architects and commercial end users… projects with plans in the public domain… must be linked"):** `build-pipeline.mjs` merges several research dirs by city (first pass, deep passes; a project already seen by name is skipped), carries each project's `plans` (planning application, permit record, drawings, open-data API record: only links a researcher opened) and, with `ACCOUNTS=<dir of <market>-<kind>.json>`, merges researched key accounts (architects and owners/operators: why, fit 1–5, people, their active projects; a project that matches the pipeline links the firm to it, the rest stay on the account). Shown as the "Plans public" chip, the lead report's "Plans in the public domain", the Key accounts tab (`#/pipe/<scope>/keys`) and each account's "Other active projects" on its firm page.
+Four passes are merged in order (`pipe`, `deep`, `deep2` = third pass on every US and AU city, `deep3` = one dedicated researcher
+per key city: LA + Orange County, NYC, Toronto, Vancouver, London, Melbourne, Chicago, Miami, SF Bay). Main sources that scale:
+city permit open data (Socrata/ArcGIS), Texas TDLR TABS, the London Planning Datahub, City of Melbourne's Development Activity
+Monitor, NSW planning panels, YIMBY feeds. **Firm pages are grouped by market** (the market the rep came from first; a person is
+placed by the project they were found on), and a call button never dials a firm line from another country (`localLine`).
 **Names (owner, 7 Dec 2026: "there is no such rule of no names for the sales hub"):** the Sales Hub names the architects and other
 contacts on each project, with published work contact details (title, firm main line, published work email, public LinkedIn),
 each with the source where the name and title were seen and a status (confirmed · firm lead · likely). Never personal or home
