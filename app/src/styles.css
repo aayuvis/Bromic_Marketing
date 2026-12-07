@@ -1537,3 +1537,8 @@ main:has(.home-glow) { position: relative; isolation: isolate; }
 @media (max-width: 760px) { .wb-waves { grid-template-columns: 1fr; } .wb-gh { grid-template-columns: auto auto 1fr; } .wb-gs { grid-column: 1 / -1; align-items: flex-start; } .wb-gd { grid-template-columns: 1fr; } }
 @media (min-width: 900px) { .wb-bar { position: sticky; top: 112px; } }
 .wb-cols ol { padding-left: 18px; margin: 0; } .wb-cols ol li { margin: 6px 0; line-height: 1.45; font-size: 14px; } .wb-t details summary { cursor: pointer; color: var(--flame-ink); font-size: 12px; }
+
+/* Sales Hub switch (owner, 7 Dec 2026): a logo in the tab row that changes the whole instance to the Sales Hub */
+.tabs a.sales-switch { display: inline-flex; align-items: center; gap: 7px; align-self: center; padding: 6px 12px 6px 9px; border: 1px solid var(--ink); border-radius: 999px; color: var(--ink); letter-spacing: .18em; }
+.tabs a.sales-switch svg { width: 18px; height: 18px; flex: none; }
+.tabs a.sales-switch:hover { background: var(--ink); color: var(--paper); }

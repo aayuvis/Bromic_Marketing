@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bromic Sales Hub</title>
+<link rel="icon" href="logo-mark.svg">
+<style>
+@font-face{font-family:"Bromic Didot";src:local("Didot"),url("../../fonts/gfs-didot-latin.woff2") format("woff2");font-display:swap}
+:root{--paper:#fff;--paper-2:#F5F5F4;--card:#fff;--ink:#231F20;--ink-2:#4A4546;--steel:#71777D;--line:#E3E3E1;--line-2:#C9C9C6;--flame:#EF4123;--flame-ink:#C7321A;--flame-wash:#FCE7E2;--sea:#EEF3F6;--land:#E4E4E2;
+ --t1:#EF4123;--t2:#F4A07E;--t3:#4A4546;--t4:#A9AEB3;--serif:Didot,"Bromic Didot","Bodoni 72","Bodoni MT",serif;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#131112;--paper-2:#1B1819;--card:#1E1B1C;--ink:#F1EDE7;--ink-2:#CFC8BF;--steel:#A0A5AA;--line:#2F2B2B;--line-2:#403B3A;--flame-ink:#FF6A4D;--flame-wash:#3A1B14;--sea:#171C20;--land:#2A2727;--t3:#CFC8BF;--t4:#6B6F73;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#131112;--paper-2:#1B1819;--card:#1E1B1C;--ink:#F1EDE7;--ink-2:#CFC8BF;--steel:#A0A5AA;--line:#2F2B2B;--line-2:#403B3A;--flame-ink:#FF6A4D;--flame-wash:#3A1B14;--sea:#171C20;--land:#2A2727;--t3:#CFC8BF;--t4:#6B6F73;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--paper);color:var(--ink);font:300 16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}button{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;line-height:1.08}
+.top{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:5}
+.top-in{max-width:1320px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand img{height:30px;display:block}.brand .lt{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand .dk{display:none}:root:not([data-theme="light"]) .brand .lt{display:block}}
+:root[data-theme="dark"] .brand .dk{display:none}:root[data-theme="dark"] .brand .lt{display:block}
+.rule{width:1px;height:28px;background:var(--line-2)}
+.lockup{display:flex;align-items:center;gap:8px;font:600 10px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--ink)}
+.lockup svg{width:22px;height:22px}
+.sp{flex:1}
+.sw{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-2);border-radius:999px;padding:8px 14px;font:600 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--ink);background:var(--card)}
+.sw:hover{border-color:var(--ink)}
+.wrap{max-width:1320px;margin:0 auto;padding:28px 24px 60px}
+.lbl{font:600 11px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--flame-ink)}
+.sub{color:var(--steel);font-size:15px}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line-2);border-radius:999px;background:var(--card);padding:8px 14px;font:600 13px/1 var(--sans);cursor:pointer;text-decoration:none;min-height:38px}
+.btn:hover{border-color:var(--ink)}.btn.pri{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.seg{display:inline-flex;border:1px solid var(--line-2);border-radius:999px;overflow:hidden}
+.seg a{padding:9px 16px;font:600 13px/1 var(--sans);text-decoration:none}.seg a[aria-current]{background:var(--ink);color:var(--paper)}
+.head{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-end;justify-content:space-between;margin-bottom:22px}
+.stats{display:flex;flex-wrap:wrap;gap:26px}.stats div{min-width:90px}.stats b{display:block;font:400 34px/1 var(--serif)}.stats span{font-size:13px;color:var(--steel)}
+/* home grid */
+.grid{display:grid;grid-template-columns:minmax(150px,1.1fr) repeat(2,minmax(0,2fr));border-top:1px solid var(--ink)}
+.grid>div{border-bottom:1px solid var(--line);padding:14px 12px}
+.gh{font:600 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--steel);padding-top:16px!important}
+.mk{display:flex;align-items:center;gap:12px}.mk svg{width:56px;height:36px;flex:none}.mk b{font:400 22px/1.1 var(--serif)}.mk small{display:block;color:var(--steel);font-size:12px;margin-top:3px}
+.cell{display:block;text-decoration:none;border:1px solid var(--line);border-radius:3px;padding:12px 14px;background:var(--card);transition:border-color .15s,transform .15s;height:100%}
+.cell:hover{border-color:var(--ink);transform:translateY(-1px)}
+.cell .row{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.chip{display:inline-block;font:600 10px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:6px 8px;border-radius:2px;border:1px solid var(--line-2);color:var(--steel);white-space:nowrap}
+.chip.live{background:var(--flame);border-color:var(--flame);color:#fff}.chip.done{border-color:var(--ink);color:var(--ink)}.chip.part{border-color:var(--flame);color:var(--flame-ink)}
+.cell .nums{display:flex;gap:16px;margin-top:10px;font-size:13px;color:var(--steel)}.cell .nums b{color:var(--ink);font:400 20px/1 var(--serif);margin-right:4px}
+.cell .top3{margin-top:8px;font-size:13px;color:var(--ink-2)}
+.note{font-size:13px;color:var(--steel);margin-top:14px;max-width:900px}
+/* market */
+.mlay{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr);gap:28px;align-items:start}
+.map{background:var(--sea);border:1px solid var(--line);border-radius:3px;position:relative}
+.map svg{display:block;width:100%;height:auto}
+.map .bg{fill:var(--land)}
+.map .st{stroke:var(--paper);stroke-width:1;cursor:pointer;transition:opacity .15s}
+.map .st:hover{opacity:.85}
+.map .pin circle{fill:var(--ink);stroke:var(--paper);stroke-width:2.5}.map .pin.p1 circle{fill:var(--flame)}
+.map .pin text{font:600 13px var(--sans);fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.map .pin{cursor:pointer}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.legend button{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-2);border-radius:999px;background:var(--card);padding:7px 12px;font:600 13px/1 var(--sans);cursor:pointer}
+.legend button[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.legend i{width:12px;height:12px;border-radius:2px;display:inline-block}
+.tcard{border-top:1px solid var(--ink);padding-top:14px}
+.tcard h2{font-size:30px}
+.city{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:12px 2px;cursor:pointer;text-decoration:none}
+.city:hover b{text-decoration:underline}
+.pr{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:600 12px var(--sans);border:1px solid var(--line-2)}.pr.p1{background:var(--flame);border-color:var(--flame);color:#fff}.pr.p2{border-color:var(--ink)}
+.city b{font:400 20px/1.15 var(--serif)}.city .m{display:block;font-size:13px;color:var(--steel)}.city .n{font-size:13px;color:var(--steel);text-align:right}
+/* city */
+.facts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border:1px solid var(--line);margin:18px 0}
+.facts>div{padding:14px;border-right:1px solid var(--line)}.facts>div:last-child{border-right:0}
+.facts .k{font-size:12px;color:var(--steel);margin-bottom:6px}.facts .v{font-weight:600;font-size:15px;line-height:1.35}
+.why{font-size:17px;max-width:900px;margin:0 0 8px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px;margin-top:26px}
+section h3{font-size:24px;border-top:1px solid var(--ink);padding-top:12px;margin-bottom:12px;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+section h3 .l{font:600 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--flame-ink)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.tags span{border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:13px}
+.acc{display:grid;grid-template-columns:42px minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--paper-2);border:1px solid var(--line);font:400 16px var(--serif)}
+.acc b{font-weight:600}.acc .t{font-size:13px;color:var(--steel)}.acc .h{font-size:14px}
+.src{font-size:12px;color:var(--steel);word-break:break-word}.src a{color:var(--steel)}
+.spec{background:var(--paper-2);border-left:2px solid var(--flame);padding:12px 14px;font-size:15px;margin-top:10px}
+.sum{font-size:13px;color:var(--steel);margin-top:6px}
+.steps{display:grid;gap:8px}.step{display:grid;grid-template-columns:84px minmax(0,1fr);gap:10px;font-size:15px}.step .w{font-weight:600}.step .w span{display:block;font-weight:300;font-size:12px;color:var(--steel)}
+.reg{border-left:2px solid var(--ink);padding:6px 12px;margin-bottom:10px;font-size:15px}
+ol.ag{margin:6px 0 0;padding-left:20px}ol.ag li{margin-bottom:4px}
+.empty{color:var(--steel);font-size:15px}
+@media (max-width:980px){.mlay,.g2{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(3,minmax(0,1fr))}.facts>div:nth-child(3){border-right:0}.facts>div:nth-child(-n+3){border-bottom:1px solid var(--line)}}
+@media (max-width:640px){.top-in{padding:12px 16px;gap:10px}.rule,.brand img{height:24px}.sw .x{display:none}.wrap{padding:20px 16px 50px}.sw.sd{display:none}.cell{padding:10px}.cell .nums{flex-wrap:wrap;gap:4px 12px}
+ .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.grid .gm{grid-column:1/-1;border-bottom:0;padding-bottom:0}.grid .gh0{display:none}
+ .facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts>div{border-bottom:1px solid var(--line)}.facts>div:nth-child(2n){border-right:0}.facts>div:nth-child(3){border-right:1px solid var(--line)}
+ .stats b{font-size:28px}h1{font-size:34px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="#/" aria-label="Bromic Sales Hub, home"><img class="dk" src="../../images/portfolio/bromic-logo.png" alt="Bromic Heating"><img class="lt" src="../../images/portfolio/bromic-logo-white.png" alt="" aria-hidden="true"><span class="rule" aria-hidden="true"></span><span class="lockup"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mark"/></svg>Sales Hub</span></a>
+  <span class="sp"></span>
+  <a class="sw sd" href="../../#/specdesk">Spec Desk</a>
+  <a class="sw" href="../../#/home" title="Switch to the Content Hub"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h13M13 3l4 4-4 4M20 17H7M11 13l-4 4 4 4"/></svg><span class="x">Content Hub</span></a>
+</div></header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="mark" viewBox="0 0 24 24"><path d="M12 22s-7-6.4-7-12a7 7 0 0114 0c0 5.6-7 12-7 12z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.6 10.4a3.6 3.6 0 016.8 0" fill="none" stroke="#EF4123" stroke-width="1.6" stroke-linecap="round"/><path d="M10.3 11.3a1.9 1.9 0 013.4 0" fill="none" stroke="#EF4123" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="13.2" r="1.3" fill="#EF4123"/></symbol>
+</defs></svg>
+<main class="wrap" id="view" tabindex="-1"></main>
+<script src="data.js"></script>
+<script src="../spec-desk/au-accounts.js"></script>
+<script>
+{
+const SH = window.SH, AU = window.AU_ACC || [];
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return 'source'; } };
+const lnk = (u, t) => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t || host(u))}</a>` : '';
+const SEGS = [['commercial', 'Commercial'], ['residential', 'Residential']];
+const TC = ['var(--t1)', 'var(--t3)', 'var(--t2)', 'var(--t4)'];
+const M = (id) => SH.markets.find((m) => m.id === id);
+const citiesOf = (m, t) => SH.cities.filter((c) => c.m === m && (!t || c.t === t)).sort((a, b) => a.priority - b.priority || a.city.localeCompare(b.city));
+// Australian commercial accounts come from the Spec Desk (each a real, sourced account); matched to a city by name.
+const AUCITY = { sydney: ['Sydney'], brisbane: ['Brisbane'], 'gold-coast': ['Gold Coast'], canberra: ['Canberra'], melbourne: ['Melbourne'], adelaide: ['Adelaide'], perth: ['Perth', 'Fremantle'], hobart: ['Hobart'] };
+const auFor = (c) => { const k = Object.keys(AUCITY).find((x) => c.id.includes(x)); if (!k) return []; return AU.map((a, i) => ({ ...a, sid: 1000 + i })).filter((a) => AUCITY[k].some((n) => (a.city || '').includes(n))).sort((a, b) => b.fit - a.fit); };
+const accOf = (c, seg) => seg === 'commercial' && c.m === 'au' ? auFor(c).map((a) => ({ n: a.name, type: a.type, why: a.why, src: a.sources[0], sid: a.sid, fit: a.fit })) : ((c[seg] || {}).accounts || []);
+const status = (m, seg) => {
+  const cs = citiesOf(m); if (!cs.length) return ['To research', ''];
+  if (m === 'au' && seg === 'commercial') return ['Live desk', 'live'];
+  const ok = cs.filter((c) => accOf(c, seg).length).length;
+  return ok === cs.length ? ['Cities assessed', 'done'] : ok ? ['In research', 'part'] : ['To research', ''];
+};
+const mini = (id) => { const mp = SH.maps[id]; return `<svg viewBox="0 0 ${mp.w} ${mp.h}" aria-hidden="true">${mp.shapes.map((s) => `<path d="${s.d}" fill="${TC[M(id).terr.findIndex((t) => t[0] === s.t)] || 'var(--line-2)'}"/>`).join('')}</svg>`; };
+const segNav = (base, seg) => `<span class="seg" role="group" aria-label="Segment">${SEGS.map(([k, n]) => `<a href="${base}/${k}" ${k === seg ? 'aria-current="page"' : ''}>${n}</a>`).join('')}</span>`;
+const homeBtn = `<a class="btn" href="#/"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10"/></svg>Back home</a>`;
+
+function home() {
+  const nAcc = SH.cities.reduce((s, c) => s + accOf(c, 'commercial').length + accOf(c, 'residential').length, 0);
+  const nT = SH.markets.reduce((s, m) => s + m.terr.length, 0);
+  return `<div class="head"><div><div class="lbl">Bromic Heating · Global sales</div><h1 style="font-size:clamp(34px,4.4vw,52px)">Markets &amp; Segments</h1><div class="sub">Every market by segment, its territories and its priority cities. Open a cell to plan it.</div></div>
+  <div class="stats"><div><b>${SH.markets.length}</b><span>markets</span></div><div><b>${nT}</b><span>territories</span></div><div><b>${SH.cities.length}</b><span>priority cities</span></div><div><b>${nAcc}</b><span>named accounts</span></div></div></div>
+  <div class="grid" role="table" aria-label="Markets by segment"><div class="gh gh0" role="columnheader">Market</div>${SEGS.map(([, n]) => `<div class="gh" role="columnheader">${n}</div>`).join('')}
+  ${SH.markets.map((m) => { const cs = citiesOf(m.id); return `<div class="gm" role="rowheader"><div class="mk">${mini(m.id)}<div><b>${esc(m.n)}</b><small>${m.terr.length} territor${m.terr.length > 1 ? 'ies' : 'y'} · ${cs.length} cities</small></div></div></div>`
+    + SEGS.map(([k]) => { const [st, cls] = status(m.id, k), acc = cs.reduce((s, c) => s + accOf(c, k).length, 0), p1 = cs.filter((c) => c.priority === 1).map((c) => c.city);
+      return `<div role="cell"><a class="cell" href="#/m/${m.id}/${k}"><div class="row"><span class="chip ${cls}">${st}</span><span class="sub" style="font-size:13px">Open →</span></div><div class="nums"><span><b>${cs.length}</b>cities</span><span><b>${acc}</b>accounts</span></div>${p1.length ? `<div class="top3">Start: ${esc(p1.slice(0, 3).join(', '))}</div>` : ''}</a></div>`; }).join(''); }).join('')}
+  </div>
+  <p class="note">Status shows what the Sales Hub holds today: <b>Live desk</b>, account desk built (Australia commercial: the Spec Desk's 100 researched accounts); <b>Cities assessed</b>, every priority city has a sourced assessment and named accounts; <b>In research</b>, some cities still need accounts. Territories are proposed, to confirm with Sales leadership. Research from public sources, Dec 2026: check before use. Not reviewed.</p>`;
+}
+
+function mapSvg(m, seg, selT) {
+  const mp = SH.maps[m], mk = M(m), cs = citiesOf(m);
+  const col = (t) => { const i = mk.terr.findIndex((x) => x[0] === t); return TC[i] || 'var(--line-2)'; };
+  return `<svg viewBox="0 0 ${mp.w} ${mp.h}" role="img" aria-label="Map of ${esc(mk.n)} by territory">${(mp.bg || []).map((d) => `<path class="bg" d="${d}"/>`).join('')}
+   ${mp.shapes.map((s) => `<path class="st" data-t="${s.t}" d="${s.d}" fill="${col(s.t)}" opacity="${!selT || selT === s.t ? 1 : .28}"><title>${esc(s.n)}: ${esc((mk.terr.find((x) => x[0] === s.t) || [, ''])[1])}</title></path>`).join('')}
+   ${cs.filter((c) => c.x != null && (!selT || c.t === selT)).map((c) => `<g class="pin p${c.priority}" data-c="${c.id}" transform="translate(${c.x},${c.y})"><circle r="${c.priority === 1 ? 8 : 6}"/><text x="11" y="5">${esc(c.city.replace(/ (Bay Area|area)$/i, ''))}</text></g>`).join('')}</svg>`;
+}
+function market(m, seg, t) {
+  const mk = M(m); if (!mk) return home();
+  const multi = mk.terr.length > 1, selT = multi ? t : mk.terr[0][0];
+  const list = citiesOf(m, selT);
+  const tName = selT ? mk.terr.find((x) => x[0] === selT)[1] : 'All territories';
+  return `<div class="crumbs">${homeBtn}${multi && t ? `<a class="btn" href="#/m/${m}/${seg}">All of ${esc(mk.n)}</a>` : ''}</div>
+  <div class="head"><div><div class="lbl">${esc(mk.n)} · ${seg === 'commercial' ? 'Commercial' : 'Residential'}</div><h1 style="font-size:clamp(32px,4vw,48px)">${esc(multi && t ? tName : mk.n)}</h1><div class="sub">${multi ? `${mk.terr.length} territories (proposed). ${t ? 'Its priority cities, in order.' : 'Choose a territory on the map.'}` : 'One territory. Its priority cities, in order.'}</div></div>${segNav(`#/m/${m}`, seg)}</div>
+  <div class="mlay"><div><div class="map" id="map">${mapSvg(m, seg, t)}</div>
+   ${multi ? `<div class="legend">${mk.terr.map(([k, n], i) => `<button data-t="${k}" aria-pressed="${t === k}"><i style="background:${TC[i]}"></i>${esc(n)} · ${citiesOf(m, k).length} cities</button>`).join('')}</div>` : ''}</div>
+   <div>${multi && !t ? mk.terr.map(([k, n], i) => { const cs = citiesOf(m, k); return `<div class="tcard" style="margin-bottom:22px"><a href="#/m/${m}/${seg}/${k}" style="text-decoration:none"><div class="lbl" style="color:var(--steel)"><i style="display:inline-block;width:10px;height:10px;background:${TC[i]};margin-right:6px"></i>Territory</div><h2>${esc(n)}</h2></a><div class="sub" style="font-size:14px">${cs.length} priority cities · ${cs.reduce((s, c) => s + accOf(c, seg).length, 0)} named ${seg} accounts</div>${cityRows(cs, seg)}</div>`; }).join('')
+     : `<div class="tcard"><div class="lbl" style="color:var(--steel)">Priority cities</div>${cityRows(list, seg)}</div>`}</div></div>`;
+}
+function cityRows(cs, seg) {
+  return cs.map((c) => `<a class="city" href="#/c/${c.id}/${seg}"><span class="pr p${c.priority}" title="Priority ${c.priority}">${c.priority}</span><span><b>${esc(c.city)}</b><span class="m">${esc(c.season ? 'Heat season ' + c.season : '')}${c.population ? ' · ' + esc(c.population.text.split('(')[0].trim()) : ''}</span></span><span class="n">${accOf(c, seg).length} accounts →</span></a>`).join('') || '<p class="empty">No cities yet.</p>';
+}
+
+// Sizing (templates/calculation-model.md): 20 ft² a seat; heaters = area ÷ (coverage × cover × climate). Coverage from Bromic product data (US);
+// other markets' ranges and coverage to confirm with Product.
+const CLIM = { mild: ['Mild', 1], cool: ['Cool', .85], cold: ['Cold', .7] };
+const sizing = (c, seg) => {
+  const imp = M(c.m).units === 'imperial', cl = CLIM[c.clim || 'cool'];
+  const com = seg === 'commercial', cov = com ? 130 : 100, w = com ? '4000W' : '3000W', cover = com ? ['partly covered', 1] : ['covered', 1.1];
+  const area = com ? 60 * 20 : 320, n = Math.ceil(area / (cov * cover[1] * cl[1]));
+  const a = (ft) => imp ? `${ft} ft²` : `${Math.round(ft * .0929)} m²`;
+  return `<div class="spec"><b>${com ? 'A 60-seat terrace' : `A ${imp ? '16 × 20 ft' : '5 × 6 m'} covered patio`}:</b> ${n} × Tungsten Smart-Heat Electric ${w}, with an Affinity Smart-Heat Dimmer ${n > 4 ? 'in ' + Math.ceil(n / 4) + ' zones' : ''} and the Bromic Smart-Heat app. Wi-Fi and app features need compatible Affinity controls, sold separately.
+   <div class="sum">${com ? '60 seats × ' + (imp ? '20 ft²' : '1.86 m²') + ' = ' : ''}${a(area)} ÷ (${a(cov)} × ${cover[0]} ${cover[1]} × ${cl[0].toLowerCase()} ${cl[1]}) = ${n}</div>
+   <div class="sum">${imp ? '' : 'Coverage converted from Bromic US product data; the range and coverage for this market to confirm with Product. '}Installed by a licensed electrician to the local electrical code.</div></div>`;
+};
+const PLAN = {
+  commercial: [['Week 1', 'Map', 'Shortlist the hospitality projects in the precincts above; match each to its architect or operator.'], ['Week 2', 'Email', 'To the project architect of the strongest live job, with a first heater layout and the controls schedule.'], ['Week 3', 'Lunch & learn', 'For two studios: designing heat into outdoor rooms, from pre-wire to Affinity controls.'], ['Week 5', 'Site', 'Walk a venue with the operator; size it live and leave the spec kit.']],
+  residential: [['Week 1', 'Map', 'List the builders and designers above; check which build in the affluent areas named.'], ['Week 2', 'Call', 'Offer the builder a showhome or display install, with controls, to sell from.'], ['Week 3', 'Event', 'A trade evening for builders, landscape designers and electricians: sizing, pre-wire, controls.'], ['Week 6', 'Follow up', 'Quote the first homes with heaters, Affinity controls and the app on every line.']],
+};
+function city(id, seg) {
+  const c = SH.cities.find((x) => x.id === id); if (!c) return home();
+  const mk = M(c.m), tn = mk.terr.find((x) => x[0] === c.t)[1], S = c[seg] || {}, acc = accOf(c, seg), multi = mk.terr.length > 1;
+  const srcs = [...new Set([c.population?.src, c.climate?.src, ...(c.regs || []).map((r) => r.src), ...(S.src || []), ...acc.map((a) => a.src)].filter(Boolean))];
+  const ini = (n) => n.replace(/[^A-Za-z ]/g, ' ').split(' ').filter(Boolean).slice(0, 2).map((x) => x[0].toUpperCase()).join('');
+  return `<div class="crumbs">${homeBtn}<a class="btn" href="#/m/${c.m}/${seg}${multi ? '/' + c.t : ''}">← ${esc(multi ? tn : mk.n)}</a></div>
+  <div class="head"><div><div class="lbl">${esc(mk.n)} · ${esc(tn)} · ${seg === 'commercial' ? 'Commercial' : 'Residential'}</div><h1 style="font-size:clamp(34px,4.4vw,52px)">${esc(c.city)}</h1></div>${segNav(`#/c/${c.id}`, seg)}</div>
+  <div class="facts"><div><div class="k">Priority</div><div class="v">${c.priority} of 3</div></div><div><div class="k">Population</div><div class="v">${esc(c.population ? c.population.text : 'To find')}</div></div><div><div class="k">Heat season</div><div class="v">${esc(c.season || 'To confirm')}</div></div><div><div class="k">Climate (sizing)</div><div class="v">${CLIM[c.clim || 'cool'][0]}</div></div><div><div class="k">Named accounts</div><div class="v">${acc.length}</div></div><div><div class="k">Heater rules found</div><div class="v">${(c.regs || []).length || 'None found'}</div></div></div>
+  <p class="why"><b>Why ${esc(c.city)}:</b> ${esc(c.why)}</p>${c.climate ? `<p class="sub" style="margin:0">${esc(c.climate.text)} ${lnk(c.climate.src)}</p>` : ''}
+  <div class="g2">
+   <section><h3>The ${seg === 'commercial' ? 'hospitality scene' : 'outdoor-living market'} <span class="l">${seg}</span></h3><p style="margin:0">${esc(S.scene || 'To research.')}</p>
+    ${(seg === 'commercial' ? S.hotspots : S.areas)?.length ? `<div class="tags">${(seg === 'commercial' ? S.hotspots : S.areas).map((h) => `<span>${esc(h)}</span>`).join('')}</div>` : ''}
+    ${seg === 'residential' && S.channel?.length ? `<p style="margin:8px 0 0;font-size:15px"><b>Who decides:</b> ${esc(S.channel.join(', '))}</p>` : ''}
+    <div class="src">${(S.src || []).map((u) => lnk(u)).join(' · ')}</div>
+    <h3 style="margin-top:26px">Rules on outdoor heat <span class="l">${(c.regs || []).length} found</span></h3>${(c.regs || []).length ? c.regs.map((r) => `<div class="reg">${esc(r.text)} <span class="src">${lnk(r.src)}</span></div>`).join('') + '<p class="sub" style="font-size:14px;margin:6px 0 0">Where gas heaters are restricted, lead with electric: Tungsten and Platinum Smart-Heat with Affinity controls.</p>' : '<p class="empty">No heater-specific rule found in public sources. Confirm with the local council before quoting.</p>'}
+   </section>
+   <section><h3>Who to call <span class="l">${acc.length} accounts</span></h3>${acc.length ? acc.map((a) => `<div class="acc"><div class="av">${esc(ini(a.n))}</div><div><b>${esc(a.n)}</b> <span class="t">· ${esc(a.type || '')}</span><div class="h">${esc(a.why || '')}</div><div class="src">${lnk(a.src)}${a.sid ? ` · <a href="../../#/specdesk" data-sd="${a.sid}">Open in the Spec Desk</a>` : ''}</div></div></div>`).join('') : '<p class="empty">No named accounts yet.</p>'}
+    <p class="sub" style="font-size:13px">Names of people: from each firm's team page or LinkedIn, never stored here.</p></section>
+  </div>
+  <div class="g2">
+   <section><h3>Sizing example <span class="l">first pass</span></h3>${sizing(c, seg)}</section>
+   <section><h3>Plan <span class="l">${PLAN[seg].length} steps</span></h3><div class="steps">${PLAN[seg].map(([w, k, t]) => `<div class="step"><div class="w">${w}<span>${k}</span></div><div>${esc(t)}</div></div>`).join('')}</div></section>
+  </div>
+  <section style="margin-top:26px"><h3>Sources <span class="l">${srcs.length}</span></h3><div class="src" style="columns:2;column-gap:28px">${srcs.map((u) => `<div style="margin-bottom:4px">${lnk(u, u.replace(/^https?:\/\/(www\.)?/, '').slice(0, 90))}</div>`).join('')}</div><p class="note">Researched Dec 2026 from public sources; check before use. Not reviewed.</p></section>`;
+}
+
+const view = document.getElementById('view');
+function route() {
+  const h = (location.hash || '#/').slice(2).split('/');
+  let html;
+  if (h[0] === 'm') html = market(h[1], h[2] === 'residential' ? 'residential' : 'commercial', h[3]);
+  else if (h[0] === 'c') html = city(h[1], h[2] === 'residential' ? 'residential' : 'commercial');
+  else html = home();
+  view.innerHTML = html; window.scrollTo(0, 0);
+  document.title = (h[0] === 'c' ? (SH.cities.find((x) => x.id === h[1]) || {}).city + ' · ' : h[0] === 'm' ? (M(h[1]) || {}).n + ' · ' : '') + 'Bromic Sales Hub';
+}
+view.addEventListener('click', (e) => {
+  const sd = e.target.closest('[data-sd]'); if (sd) { e.preventDefault(); location.href = '../spec-desk/index.html#deep-' + sd.dataset.sd; return; }
+  const b = e.target.closest('.legend [data-t]'), st = e.target.closest('.map .st'), pin = e.target.closest('.map .pin');
+  const h = (location.hash || '#/').slice(2).split('/'), seg = h[2] === 'residential' ? 'residential' : 'commercial';
+  if (pin) { location.hash = `#/c/${pin.dataset.c}/${seg}`; return; }
+  const t = (b || st)?.dataset.t; if (t && h[0] === 'm' && M(h[1]).terr.length > 1) location.hash = `#/m/${h[1]}/${seg}/${h[3] === t ? '' : t}`.replace(/\/$/, '');
+});
+addEventListener('hashchange', route); route();
+}
+</script>
+</body>
+</html>
