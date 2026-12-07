@@ -13,7 +13,7 @@ const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-
   .replace(/[^a-z0-9]+/g, ' ').trim();
 const known = (v) => v && !/^(unknown|not published|n\/a|none|tbc|tbd)|not (yet )?(named|published|known|appointed|confirmed)|to be (named|appointed|confirmed)/i.test(String(v).trim());
 // One team field can hold several firms: "Snøhetta and Hassell; Arup". Keep "Skidmore, Owings & Merrill" whole (an ampersand joins one name).
-const split = (v) => (known(v) ? String(v).replace(/\(.*?\)/g, '').split(/&/.test(v) ? /;|\s\/\s/ : /;|\s\/\s|\s+and\s+|,\s+(?=[A-Z])/).map((x) => x.trim()).filter((x) => known(x) && x.length > 2) : []);
+const split = (v) => (known(v) ? String(v).replace(/\(.*?\)/g, '').split(/&|Warren and Mahoney|and (Partners|Associates|Co\b|Sons)/i.test(v) ? /;|\s\/\s/ : /;|\s\/\s|\s+and\s+|,\s+(?=[A-Z])/).map((x) => x.trim()).filter((x) => known(x) && x.length > 2) : []);
 const yearOf = (s) => {
   const m = String(s || '').match(/(?:(Q[1-4])|(H[12])|(spring|summer|autumn|fall|winter|early|mid|late|end))?[\s-]*(20[2-3]\d)/i);
   if (!m) return null; const y = +m[4];
