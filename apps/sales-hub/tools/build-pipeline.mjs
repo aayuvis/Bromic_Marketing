@@ -54,7 +54,9 @@ for (const d of byCity.values()) {
   for (const fm of d.firms || []) addFirm(fm, id);
   const seen = new Set();
   for (const p of d.projects || []) {
-    if (!p.src || !p.src.length) { warn.push(`${id}: ${p.n} has no source, dropped`); continue; }
+    // A source may arrive as one URL string or a list; keep only real URLs.
+    p.src = (Array.isArray(p.src) ? p.src : [p.src]).flatMap((u) => String(u || '').split(/\s+/)).filter((u) => /^https?:\/\//.test(u));
+    if (!p.src.length) { warn.push(`${id}: ${p.n} has no source, dropped`); continue; }
     let pid = (p.id || norm(p.n).replace(/ /g, '-')).toLowerCase().replace(/[^a-z0-9-]/g, '-').replace(/-+/g, '-').slice(0, 60);
     pid = id.split('-')[0] + '-' + pid.replace(new RegExp('^' + id.split('-')[0] + '-'), ''); if (seen.has(pid)) pid += '-2'; seen.add(pid);
     const ph = PH.find((x) => String(p.ph || '').toLowerCase().startsWith(x.toLowerCase().slice(0, 6))) || p.ph || 'Design';
@@ -97,7 +99,7 @@ if (process.env.ACCOUNTS && fs.existsSync(process.env.ACCOUNTS)) {
     let d; try { d = JSON.parse(fs.readFileSync(path.join(process.env.ACCOUNTS, f))); } catch (e) { warn.push('accounts file unreadable: ' + f); continue; }
     const m = d.market || f.split('-')[0], kind = /end/.test(d.kind || f) ? 'end-user' : 'architect';
     for (const a of d.accounts || []) {
-      const k = norm(a.n); if (!k || !(a.src || []).length) { warn.push('account without name or source: ' + (a.n || '?')); continue; }
+      a.src = (Array.isArray(a.src) ? a.src : [a.src]).filter((u) => /^https?:\/\//.test(String(u || ''))); const k = norm(a.n); if (!k || !a.src.length) { warn.push('account without name or source: ' + (a.n || '?')); continue; }
       let r = fk.get(k);
       if (!r) { r = { k, n: a.n, kind: [], loc: {}, web: '', focus: '', roles: '', src: [], cities: [], projects: [], phone: '', email: '', emails: [], address: '', csrc: '', people: [] }; fk.set(k, r); out.firms.push(r); }
       const role = kind === 'architect' ? 'Architect' : 'Operator'; if (!r.kind.includes(role)) r.kind.push(role);
@@ -112,7 +114,8 @@ if (process.env.ACCOUNTS && fs.existsSync(process.env.ACCOUNTS)) {
       key.offices = [...new Set([...key.offices, ...(Array.isArray(a.offices) ? a.offices : String(a.offices || '').split(/[;,]/)).map((x) => String(x).trim()).filter(Boolean)])];
       key.why = key.why || String(a.why || ''); key.fit = Math.max(key.fit, Math.min(5, +a.fit || 0)); key.src = [...new Set([...key.src, ...a.src])];
       for (const q of a.projects || []) {
-        if (!q.n || !(q.src || []).length) continue;
+        q.src = (Array.isArray(q.src) ? q.src : [q.src]).filter((u) => /^https?:\/\//.test(String(u || '')));
+        if (!q.n || !q.src.length) continue;
         const hit = pk.get(m + '|' + norm(q.n));
         if (hit) { if (!r.projects.includes(hit.id)) r.projects.push(hit.id); if (!r.cities.includes(hit.city)) r.cities.push(hit.city);
           if (!hit.firms.some(([, x]) => x === k)) hit.firms.push([kind === 'architect' ? 'arch' : 'operator', k]);
