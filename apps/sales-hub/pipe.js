@@ -58,8 +58,11 @@ const chip = (p) => { const [t, c] = VERDICT(p); return `<span class="vchip ${c}
 const badge = (p) => `<span class="sc s${p.s}" title="${p.s === 'R' ? 'Opened: retrofit' : 'Priority ' + p.s}">${p.s}</span>`;
 const teamLine = (p) => { const t = p.team || {}, rows = [['Arch', t.arch], ['Interiors', t.interiors], ['Landscape', t.landscape], ['Developer', t.developer], ['Operator', t.operator], ['GC', t.gc]].filter(([, v]) => v && !/^unknown/i.test(v)); return rows.length ? rows.map(([k, v]) => `<b>${k}</b> ${esc(v)}`).join(' · ') : '<b>Team</b> not published yet'; };
 // One card per project: when, why, who to call (with one-tap call and email), the report and the stage.
+// A firm's main line is only offered for a project in the same country (a Denver number is no use on a Munich job).
+const CC = { us: '1', ca: '1', au: '61', nz: '64', jp: '81', uk: '44', de: '49', it: '39', bnl: '3[12]|352', ne: '4[5-7]|358' };
+const localLine = (ph, m) => { const d = String(ph || '').replace(/[^\d+]/g, ''); if (!d) return false; if (!d.startsWith('+')) return true; return new RegExp('^\\+(' + (CC[m] || '\\d+') + ')').test(d); };
 const reach = (p) => {
-  const c = lead(p), fs = p.firms.map(([r, k]) => [r, FIRM.get(k)]).filter(([, f]) => f), cf = c && fs.find(([, f]) => norm2(f.n) === norm2(c.firm));
+  const c = lead(p), fs = p.firms.map(([r, k]) => [r, FIRM.get(k)]).filter(([, f]) => f).map(([r, f]) => [r, localLine(f.phone, p.m) ? f : { ...f, phone: '' }]), cf = c && fs.find(([, f]) => norm2(f.n) === norm2(c.firm));
   const ff = (fs.find(([r, f]) => r === 'arch' && f.phone) || fs.find(([, f]) => f.phone) || fs.find(([, f]) => f.email) || [])[1];
   return { c, phone: c ? c.phone || (cf && cf[1].phone) || '' : ff ? ff.phone : '', phoneFirm: !!(c ? !c.phone && cf && cf[1].phone : ff && ff.phone),
     email: c ? c.email || '' : ff ? ff.email || '' : '', firm: c ? null : ff || (fs[0] || [])[1] };
@@ -82,6 +85,7 @@ const norm2 = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '').sli
 // ---------- pipeline ----------
 const TABS = [['hot', 'Hot list'], ['projects', 'Projects'], ['retrofit', 'Retrofit'], ['keys', 'Key accounts'], ['firms', 'Firm roll-up'], ['windows', 'Windows'], ['contacts', 'Contacts'], ['tracker', 'My pipeline'], ['method', 'Method & gaps']];
 let F = { q: '', cat: 'all', s: 'all' };
+let LASTM = ''; // the market the rep came from (a pipeline scope or a lead report)
 const isKey = (f) => !!f.key || f.cities.length > 1;
 // A researched key account is in scope when it works there: a pipeline job, an other active project, or the market itself.
 const keyIn = (f, scope) => !!f.key && (scope === 'all' || f.key.markets.includes(scope) || f.key.active.some((a) => inScope(a, scope)) || f.projects.some((id) => inScope(PJ(id) || {}, scope)));
@@ -98,6 +102,7 @@ const scopeSel = (scope, tab) => {
   return `<select id="scope" aria-label="Scope" data-tab="${tab}"><option value="all">All markets</option>${ms.map((m) => `<optgroup label="${esc(m.n)}"><option value="${m.id}" ${scope === m.id ? 'selected' : ''}>All of ${esc(m.n)}</option>${m.terr.length > 1 ? m.terr.map(([k, n]) => `<option value="${m.id}:${k}" ${scope === m.id + ':' + k ? 'selected' : ''}>${esc(n)} territory</option>`).join('') : ''}${Object.keys(P.cities).filter((c) => CITY(c).m === m.id).map((c) => `<option value="${c}" ${scope === c ? 'selected' : ''}>${esc(CITY(c).city)}</option>`).join('')}</optgroup>`).join('')}</select>`;
 };
 function pipe(scope = 'all', tab = 'hot') {
+  LASTM = scope === 'all' ? '' : (P.cities[scope] ? CITY(scope).m : scope.split(':')[0]);
   if (!TABS.some((t) => t[0] === tab)) tab = 'hot';
   const A = active().filter((p) => inScope(p, scope)), R = retro().filter((p) => inScope(p, scope));
   const firms = P.firms.filter((f) => f.projects.some((id) => inScope(PJ(id) || {}, scope)) || keyIn(f, scope)), keys = P.firms.filter((f) => keyIn(f, scope));
@@ -281,6 +286,7 @@ Kind regards,
 const email = (p) => { const r = reach(p); return `${r.email ? 'To: ' + r.email + '\n' : ''}Subject: ${subj(p)}\n\n${body(p)}`; };
 function spr(id) {
   const p = PJ(id); if (!p) return '<p class="empty">Project not found.</p>' + homeBtn;
+  if (p) LASTM = p.m;
   const c = CITY(p.city), mk = M(p.m), [vt, vc] = VERDICT(p), st = trk(p.id), zname = (P.cities[p.city]?.zones || {})[p.z] || '';
   const others = P.projects.filter((q) => q.id !== p.id && q.firms.some((f) => p.firms.some((g) => g[1] === f[1]))).slice(0, 6);
   const r = reach(p), [wt, wcl] = wstat(p), nConf = (p.contacts || []).filter((x) => x.status === 'confirmed').length;
@@ -341,6 +347,7 @@ function bind(rerender) {
     const hm = e.target.closest('[data-hm]'); if (hm) { try { localStorage.setItem(MK, hm.dataset.hm); } catch (_) { /* not kept */ } rerender(); return; }
     const kf = e.target.closest('[data-kf]'); if (kf) { const [a, b] = kf.dataset.kf.split(':'); if (a === 's') { F.s = b; F.cat = 'all'; F.q = ''; } if (a === 'fk') FK = b; const h = kf.getAttribute('href'); if (location.hash === h) { e.preventDefault(); rerender(); } return; }
     const c = e.target.closest('[data-cat]'); if (c) { F.cat = c.dataset.cat; rerender(); return; }
+    const jp = e.target.closest('[data-jump]'); if (jp) { e.preventDefault(); const el = document.getElementById(jp.dataset.jump); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
     const kk = e.target.closest('[data-kk]'); if (kk) { KK = kk.dataset.kk; rerender(); return; }
     const k = e.target.closest('[data-fk]'); if (k) { FK = k.dataset.fk; rerender(); return; }
     const x = e.target.closest('[data-export]'); if (x) { csv(x.dataset.export); return; }
@@ -386,18 +393,37 @@ function search(q) {
 }
 const searchBox = (auto) => `<div class="gsearch">${IC.srch}<input id="gq" type="search" placeholder="Search a project, person, firm or city" aria-label="Search the Sales Hub" autocomplete="off"${auto ? ' autofocus' : ''}></div><div id="gres" class="gres" aria-live="polite"></div>`;
 // ---------- Firm page: one relationship, every job ----------
+// A firm page puts the market the rep came from first.
+// Which market a person belongs to: the project they were found on, else a city named in their title or note.
+const CNAMES = SH.cities.map((c) => [c.city.toLowerCase().split(/[\s-]+/)[0], c.m]).filter(([n]) => n.length > 3);
+const mOfText = (t) => { t = String(t || '').toLowerCase(); const hit = CNAMES.find(([n]) => t.includes(n)); return hit ? hit[1] : ''; };
 function firm(k) {
   const f = FIRM.get(decodeURIComponent(k)); if (!f) return `<div class="crumbs">${homeBtn}</div><p class="empty">Firm not found.</p>`;
   const ps = f.projects.map(PJ).filter(Boolean).sort((a, b) => score(b) - score(a)), ka = isKey(f), K = f.key;
-  const ppl = [...(f.people || []).map((c) => ({ ...c, status: c.status || 'firm lead' })), ...ps.flatMap((p) => (p.contacts || []).filter((c) => norm2(c.firm) === norm2(f.n)).map((c) => ({ ...c, note: (c.note ? c.note.replace(/[.\s]*$/, '. ') : '') + 'On ' + p.n + '.' })))].filter((c, i, a) => a.findIndex((x) => x.name === c.name) === i).sort((a, b) => (ST[a.status] ?? 3) - (ST[b.status] ?? 3));
-  return `<div class="crumbs">${homeBtn}<a class="btn" href="#/pipe/all/firms">← Firm roll-up</a></div>
+  const ppl = [...(f.people || []).map((c) => ({ ...c, status: c.status || 'firm lead', m: mOfText(c.title + ' ' + c.note + ' ' + c.firm) })), ...ps.flatMap((p) => (p.contacts || []).filter((c) => norm2(c.firm) === norm2(f.n)).map((c) => ({ ...c, m: p.m, note: (c.note ? c.note.replace(/[.\s]*$/, '. ') : '') + 'On ' + p.n + '.' })))].filter((c, i, a) => a.findIndex((x) => x.name === c.name) === i).sort((a, b) => (ST[a.status] ?? 3) - (ST[b.status] ?? 3));
+  const act = K ? K.active : [];
+  // One section per market, the rep's own market first; people with no office named sit under "Firm-wide".
+  const mk = [...new Set([...ps.map((p) => p.m), ...act.map((a) => a.m).filter(Boolean), ...ppl.map((c) => c.m).filter(Boolean)])]
+    .sort((a, b) => (b === LASTM) - (a === LASTM) || ps.filter((p) => p.m === b).length - ps.filter((p) => p.m === a).length);
+  const mName = (m) => (M(m) || {}).n || m.toUpperCase();
+  const wide = ppl.filter((c) => !c.m);
+  const actTable = (l) => `<div class="tw"><table class="ros lt"><thead><tr><th>Project</th><th>Where</th><th>Phase</th><th>Opens</th><th>Plans and sources</th></tr></thead><tbody>${l.slice().sort((a, b) => (a.yr || 9999) - (b.yr || 9999)).map((a) => `<tr><td><b>${esc(a.n)}</b>${a.c ? ` <span class="t">${esc(CAT[a.c] || '')}</span>` : ''}${a.o ? `<div class="t">${esc(a.o)}</div>` : ''}</td><td>${esc(a.city ? CITY(a.city).city : a.place)}</td><td>${esc(a.ph)}</td><td>${esc(a.open)}</td><td>${a.plans.length ? plansList(a.plans) : ''}<div class="src">${a.src.map((u) => lnk(u)).join(' · ')}</div></td></tr>`).join('')}</tbody></table></div>`;
+  const offLine = (c, l) => /^out of market/i.test(l) ? `<b>${esc(CITY(c).city)}</b> job · run from ${esc(l.replace(/^out of market:?\s*/i, '') || 'another office')}` : `<b>${esc(CITY(c).city)}</b> · ${esc(l)}`;
+  const sec = (m) => { const P1 = ps.filter((p) => p.m === m), A1 = act.filter((a) => a.m === m), C1 = ppl.filter((c) => c.m === m), offs = Object.entries(f.loc).filter(([c]) => CITY(c).m === m);
+    return `<section class="sg mkt"><h2>${esc(mName(m))} <small>${P1.length} project${P1.length === 1 ? '' : 's'}${A1.length ? ` · ${A1.length} more active` : ''} · ${C1.length} ${C1.length === 1 ? 'person' : 'people'}</small></h2>
+     ${offs.length ? `<p class="sub" style="font-size:14px;margin:0 0 10px">${offs.map(([c, l]) => offLine(c, l)).join(' &nbsp;·&nbsp; ')}</p>` : ''}
+     <h3>People</h3>${C1.length ? `<div class="pgrid">${C1.map((c) => pcard(c, false)).join('')}</div>` : `<p class="empty">No one named for ${esc(mName(m))} yet. ${wide.length ? 'Start with the firm-wide contacts below and ask for the person who runs this market.' : 'Ask the main line for the person who leads hospitality or outdoor work here.'}</p>`}
+     ${P1.length ? `<h3>Projects in the pipeline</h3><div class="plist">${P1.map((p) => row(p)).join('')}</div>` : ''}
+     ${A1.length ? `<h3>Other active projects <span class="l">not yet in the pipeline</span></h3>${actTable(A1)}` : ''}</section>`; };
+  const keyMk = K ? K.markets.map(mName) : [], also = mk.filter((m) => !(K && K.markets.includes(m))).map(mName);
+  return `<div class="crumbs">${homeBtn}<a class="btn" href="#/pipe/${LASTM || 'all'}/firms">← Firm roll-up</a></div>
   <div class="head"><div><div class="lbl">${esc(f.kind.join(' · ') || 'Firm')}${ka ? ' · key account' : ''}</div><h1 style="font-size:clamp(32px,4vw,48px)">${esc(f.n)}</h1><div class="sub">${esc(f.focus || '')}</div>${firmLine(f) ? `<div class="cl" style="margin-top:8px;font-size:15px">${firmLine(f)}</div>` : ''}</div>
-   <div class="stats"><div><b>${ps.length}</b><span>projects</span></div><div><b>${f.cities.length}</b><span>cities</span></div><div><b>${ppl.length}</b><span>people</span></div></div></div>
-  ${K ? `<div class="spec" style="margin-bottom:18px"><b>Key account${K.kind === 'architect' ? ' (architect / designer)' : ' (owner / operator)'}.</b> ${fit(K.fit)} ${esc(K.why || '')}${K.seg ? ` <span class="t">Work: ${esc(K.seg)}.</span>` : ''}${K.hq ? ` <span class="t">HQ ${esc(K.hq)}${K.offices.length ? '; offices ' + esc(K.offices.join(', ')) : ''}.</span>` : ''}</div>` : ka ? `<div class="spec" style="margin-bottom:18px"><b>Key account.</b> ${ps.length} jobs in ${f.cities.length} cities: one owner, one pitch, a single standard for outdoor heat across the portfolio.</div>` : ''}
-  <section class="sg"><h3>People <span class="l">${ppl.length}</span></h3>${ppl.length ? `<div class="pgrid">${ppl.map((c) => pcard(c, false)).join('')}</div>` : '<p class="empty">No one named yet. Ask the main line for the person who leads hospitality or outdoor work.</p>'}</section>
-  <section class="sg"><h3>Projects <span class="l">${ps.length}</span></h3><div class="plist">${ps.map((p) => row(p)).join('')}</div></section>
-  ${K && K.active.length ? `<section class="sg"><h3>Other active projects <span class="l">${K.active.length}, not yet in the pipeline</span></h3><div class="tw"><table class="ros lt"><thead><tr><th>Project</th><th>Where</th><th>Phase</th><th>Opens</th><th>Plans and sources</th></tr></thead><tbody>${K.active.slice().sort((a, b) => (a.yr || 9999) - (b.yr || 9999)).map((a) => `<tr><td><b>${esc(a.n)}</b>${a.c ? ` <span class="t">${esc(CAT[a.c] || '')}</span>` : ''}${a.o ? `<div class="t">${esc(a.o)}</div>` : ''}</td><td>${esc(a.city ? CITY(a.city).city : a.place)}</td><td>${esc(a.ph)}</td><td>${esc(a.open)}</td><td>${a.plans.length ? plansList(a.plans) : ''}<div class="src">${a.src.map((u) => lnk(u)).join(' · ')}</div></td></tr>`).join('')}</tbody></table></div></section>` : ''}
-  <section class="sg"><h3>Offices</h3>${Object.entries(f.loc).map(([c, l]) => `<p><b>${esc(CITY(c).city)}</b> · ${esc(l)}</p>`).join('') || '<p class="empty">Not recorded.</p>'}<div class="src">${[...f.src, ...(K ? K.src : [])].filter((u, i, a) => a.indexOf(u) === i).map((u) => lnk(u)).join(' · ')}${f.csrc ? ' · ' + lnk(f.csrc, 'contact source') : ''}</div></section>`;
+   <div class="stats"><div><b>${ps.length + act.length}</b><span>projects</span></div><div><b>${mk.length}</b><span>market${mk.length === 1 ? '' : 's'}</span></div><div><b>${ppl.length}</b><span>people</span></div></div></div>
+  ${K ? `<div class="spec" style="margin-bottom:18px"><b>Key account in ${esc(keyMk.join(', '))}${K.kind === 'architect' ? ' (architect / designer)' : ' (owner / operator)'}.</b> ${fit(K.fit)} ${esc(K.why || '')}${K.seg ? ` <span class="t">Work: ${esc(K.seg)}.</span>` : ''}${K.hq ? ` <span class="t">HQ ${esc(K.hq)}${K.offices.length ? '; offices ' + esc(K.offices.join(', ')) : ''}.</span>` : ''}${also.length ? ` <span class="t">Also on jobs in ${esc(also.join(', '))}: each market below has its own office and people.</span>` : ''}</div>` : ka ? `<div class="spec" style="margin-bottom:18px"><b>Key account.</b> ${ps.length} jobs in ${f.cities.length} cities${mk.length > 1 ? ` across ${mk.length} markets` : ''}: one owner, one pitch, a single standard for outdoor heat across the portfolio. Each market below has its own office and people.</div>` : ''}
+  ${mk.length > 1 ? `<div class="fbar"><span class="cats">${mk.map((m) => `<a class="cat" href="#mk-${m}" data-jump="mk-${m}">${esc(mName(m))}</a>`).join('')}</span></div>` : ''}
+  ${mk.map((m) => sec(m).replace('<section class="sg mkt">', `<section class="sg mkt" id="mk-${m}">`)).join('')}
+  ${wide.length ? `<section class="sg"><h3>Firm-wide <span class="l">no office named in the source</span></h3><div class="pgrid">${wide.map((c) => pcard(c, false)).join('')}</div></section>` : ''}
+  <div class="src">${[...f.src, ...(K ? K.src : [])].filter((u, i, a) => a.indexOf(u) === i).map((u) => lnk(u)).join(' · ')}${f.csrc ? ' · ' + lnk(f.csrc, 'contact source') : ''}</div>`;
 }
 // ---------- Leader view: where the pipeline is, when the windows open, where coverage is thin ----------
 function leader() {
