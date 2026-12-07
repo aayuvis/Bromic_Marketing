@@ -1542,3 +1542,11 @@ main:has(.home-glow) { position: relative; isolation: isolate; }
 .tabs a.sales-switch { display: inline-flex; align-items: center; gap: 7px; align-self: center; padding: 6px 12px 6px 9px; border: 1px solid var(--ink); border-radius: 999px; color: var(--ink); letter-spacing: .18em; }
 .tabs a.sales-switch svg { width: 18px; height: 18px; flex: none; }
 .tabs a.sales-switch:hover { background: var(--ink); color: var(--paper); }
+
+/* Sales Hub beside the Content Hub lockup (owner, 7 Dec 2026) */
+.brand-sub { color: var(--ink); font-weight: 600; }
+.hub-switch { display: inline-flex; align-items: center; gap: 7px; flex: none; margin-left: -2px; padding: 7px 13px 7px 10px; border: 1px solid var(--line-2); border-radius: 999px;
+  font: 600 10px/1 var(--sans); letter-spacing: .22em; text-transform: uppercase; color: var(--steel); text-decoration: none; }
+.hub-switch svg { width: 17px; height: 17px; flex: none; color: var(--ink); }
+.hub-switch:hover { border-color: var(--ink); color: var(--ink); }
+@media (max-width: 760px) { .hub-switch span { display: none; } .hub-switch { padding: 7px; } }
