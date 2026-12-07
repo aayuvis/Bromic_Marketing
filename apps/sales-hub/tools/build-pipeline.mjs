@@ -21,6 +21,9 @@ const yearOf = (s) => {
   const q = m[1] ? +m[1][1] : m[2] ? (m[2][1] === '1' ? 1.5 : 3.5) : m[3] ? ({ spring: 2, summer: 3, autumn: 4, fall: 4, winter: 1, early: 1.5, mid: 2.5, late: 4, end: 4 })[m[3].toLowerCase()] : 2.5;
   return +(y + (q - 1) / 4).toFixed(2);
 };
+// Corrections (tools/corrections.json): wrong architects, operators and websites found by later passes, each with its source.
+const FIX = JSON.parse(fs.readFileSync(path.join(HERE, 'corrections.json')));
+let fixed = 0;
 const byCity = new Map();
 for (const dir of dirs) for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json') && !x.startsWith('_'))) {
   let d; try { d = JSON.parse(fs.readFileSync(path.join(dir, f))); } catch (e) { console.log('warn: unreadable', dir, f); continue; }
@@ -60,6 +63,8 @@ for (const d of byCity.values()) {
     let pid = (p.id || norm(p.n).replace(/ /g, '-')).toLowerCase().replace(/[^a-z0-9-]/g, '-').replace(/-+/g, '-').slice(0, 60);
     pid = id.split('-')[0] + '-' + pid.replace(new RegExp('^' + id.split('-')[0] + '-'), ''); if (seen.has(pid)) pid += '-2'; seen.add(pid);
     const ph = PH.find((x) => String(p.ph || '').toLowerCase().startsWith(x.toLowerCase().slice(0, 6))) || p.ph || 'Design';
+    const fx = FIX.projects[pid];
+    if (fx) { fixed++; p.team = { ...(p.team || {}), ...(fx.team || {}) }; Object.assign(p, fx.set || {}); if (fx.fact) p.facts = [...(p.facts || []), fx.fact]; if (fx.verify) p.verify = fx.verify; }
     const team = p.team || {};
     const firms = [];
     for (const [role, v] of Object.entries(team)) for (const n of split(v)) {
@@ -89,6 +94,8 @@ for (const p of out.projects) p.contacts = (CON.projects[p.id] || []).filter(per
 out.firms = [...firmMap.values()].map((r) => { const c = CON.firms[r.k] || {}; return { k: r.k, n: r.n, kind: [...r.kind], loc: r.loc, web: r.web || (/\./.test(c.web || '') ? String(c.web) : '').replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''), focus: r.focus, roles: r.roles, src: [...r.src], cities: [...r.cities], projects: [...r.projects],
   phone: c.phone || '', email: mails(c.email)[0] || '', emails: mails(c.email), address: c.address || '', csrc: c.src || '', people: (c.people || []).filter(person).map(clean) }; })
   .sort((a, b) => b.projects.length - a.projects.length || b.cities.length - a.cities.length || a.n.localeCompare(b.n));
+for (const f of out.firms) { const fx = FIX.firms[f.k]; if (!fx) continue; fixed++; if ('web' in fx) f.web = fx.web; if (fx.n) f.n = fx.n; }
+console.log('corrections applied', fixed, 'of', Object.keys(FIX.projects).length + Object.keys(FIX.firms).length);
 // Key accounts (owner, 7 Dec 2026: "the key commercial architects and commercial end users… with their contacts and active
 // projects"). ACCOUNTS=<dir of <market>-<kind>.json>. An account matches a firm by name; its projects match pipeline projects by
 // name in the same market (then the firm is linked to the project); the rest stay on the account as other active projects.

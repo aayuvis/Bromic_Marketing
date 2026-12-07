@@ -1,0 +1,124 @@
+{
+  "_about": "Corrections to researched projects and firms, applied by build-pipeline.mjs after the research files merge. Each carries its source. Project keys are pipeline ids; team values replace that role; set changes plain fields; fact adds a dated fact; verify replaces the verify line. Firm web values replace a wrong website ('' clears it).",
+  "projects": {
+    "sydney-55-pitt-street": {
+      "team": {
+        "arch": "Woods Bagot; SHoP Architects"
+      },
+      "fact": {
+        "k": "Architects",
+        "v": "Woods Bagot with SHoP Architects (the 2020 planning proposal was by fjmt)",
+        "src": "https://www.bvn.com.au/article/world-s-tallest-hybrid-timber-tower-reaches-full-height-in-sydney"
+      }
+    },
+    "london-beatrix-chelsea-gaumont": {
+      "team": {
+        "operator": "Alux Hospitality",
+        "interiors": "The Nanu Group"
+      },
+      "fact": {
+        "k": "Operator",
+        "v": "Alux Hospitality opens Beatrix; The Nanu Group did the interiors",
+        "src": "https://www.restaurantonline.co.uk/Article/2026/10/20/alux-hospitality-to-open-british-brasserie-beatrix-on-chelseas-kings-road/"
+      }
+    },
+    "london-custom-house-hotel": {
+      "team": {
+        "arch": "Orms"
+      },
+      "fact": {
+        "k": "Architect",
+        "v": "Orms",
+        "src": "https://www.e-architect.com/london/custom-house-city-of-london"
+      }
+    },
+    "vancouver-deecorp-717-davie": {
+      "team": {
+        "arch": "Musson Cattell Mackey Partnership"
+      },
+      "fact": {
+        "k": "Architect",
+        "v": "Musson Cattell Mackey Partnership (project page)",
+        "src": "https://www.mcmparchitects.com/projects/717-davie/"
+      }
+    },
+    "sydney-waldorf-astoria-sydney": {
+      "team": {
+        "landscape": "McGregor Coxall"
+      },
+      "fact": {
+        "k": "Landscape",
+        "v": "McGregor Coxall (credited on the architect's project page)",
+        "src": "https://kkaa.co.jp/en/project/one-circular-quay/"
+      }
+    },
+    "tokyo-nohga-shinjuku-gyoen": {
+      "team": {
+        "developer": "Nomura Real Estate Development"
+      },
+      "fact": {
+        "k": "Developer",
+        "v": "Nomura Real Estate Development (company release)",
+        "src": "https://www.nomura-re.co.jp/creleases/n2025110506446.pdf"
+      }
+    },
+    "seattle-kemper-the-bellevue": {
+      "set": {
+        "s": "B"
+      },
+      "fact": {
+        "k": "Owner exploring a sale (Aug 2026)",
+        "v": "The owning family began exploring a sale of the Bellevue Collection; the expansion's status was not stated",
+        "src": "https://www.fox13seattle.com/news/bellevue-collection-up-for-sale"
+      },
+      "verify": "Ask Kemper Development whether the expansion is on hold while the Bellevue Collection sale is explored."
+    },
+    "hobart-macquarie-point-stadium": {
+      "verify": "BESIX Watpac was reported as the named builder in Oct 2026, with earthworks to mid-2027: confirm the builder's project manager."
+    },
+    "hobart-kangaroo-bay-hotel": {
+      "verify": "A Supreme Court hearing over the land is listed for April 2027: confirm the start date with Chambroad after it."
+    },
+    "hobart-st-davids-hotel-masonic": {
+      "verify": "Reported as a $15m conversion, approved, due by 2028: confirm the developer and operator."
+    }
+  },
+  "firms": {
+    "mays construction": {
+      "n": "A.R. Mays Construction",
+      "web": "armays.com",
+      "src": "https://www.armays.com/leadership"
+    },
+    "grec": {
+      "n": "GREC Architects (closed; its people formed Offset Architecture)",
+      "web": "offsetarch.com",
+      "src": "https://offsetarch.com/studio/"
+    },
+    "michael hsu office of": {
+      "web": "hsuoffice.com",
+      "src": "https://hsuoffice.com/contact/"
+    },
+    "rule joy trammell rubio": {
+      "web": "rjtrdesign.com",
+      "src": "https://rjtrdesign.com/contact-us/"
+    },
+    "lamar johnson collaborative": {
+      "web": "theljc.com"
+    },
+    "ljc": {
+      "web": ""
+    },
+    "sherman": {
+      "web": ""
+    },
+    "diversified": {
+      "web": ""
+    },
+    "mayse and": {
+      "web": ""
+    },
+    "civicgroup": {
+      "web": ""
+    }
+  }
+}
