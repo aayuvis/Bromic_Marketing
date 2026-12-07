@@ -42,6 +42,10 @@ const addFirm = (f, city) => {
   if (f.focus && f.focus.length > r.focus.length) r.focus = f.focus; if (f.roles && !r.roles) r.roles = f.roles;
   if (f.src) r.src.add(f.src); r.cities.add(city); return r;
 };
+// Plans in the public domain (owner, 7 Dec 2026): planning/DA pages, permit records, design-review packets, open-data API records.
+const PK = ['planning', 'permit', 'drawings', 'api'];
+const plansOf = (v) => (Array.isArray(v) ? v : []).filter((x) => x && /^https?:\/\/[^\s]+\.[^\s]+/.test(x.url || '')).slice(0, 8)
+  .map((x) => ({ label: String(x.label || 'Public record').slice(0, 120), url: x.url, kind: PK.includes(x.kind) ? x.kind : 'planning' }));
 const ROLE = { arch: 'Architect', interiors: 'Interiors', landscape: 'Landscape', local: 'Architect', developer: 'Developer', operator: 'Operator', gc: 'Contractor' };
 for (const d of byCity.values()) {
   const id = d.city, c = SH.cities.find((x) => x.id === id);
@@ -63,7 +67,7 @@ for (const d of byCity.values()) {
     out.projects.push({ id: pid, city: id, m: c.m, t: c.t, n: p.n, a: p.a || '', z: p.z || '', c: CAT.includes(p.c) ? p.c : 'H', ph,
       open: p.open || '', yr: yearOf(p.open), s: ph === 'Opened' ? 'R' : (['A', 'B', 'C'].includes(p.s) ? p.s : 'B'), wc: !!p.wc && ph !== 'Opened', hot: p.hot || null, rv: !!p.rv,
       d: p.d || '', o: p.o || '', zones: (p.zones || []).slice(0, 6).map((z, i) => ({ k: 'ABCDEF'[i], label: z.label, type: z.type || 'terrace', cover: ['open', 'partly', 'covered'].includes(z.cover) ? z.cover : 'partly', area: typeof z.area_m2 === 'number' ? z.area_m2 : null, basis: z.basis || 'assumed', note: z.note || '' })),
-      team, firms, facts: (p.facts || []).slice(0, 8), timeline: p.timeline || [], why: p.why || '', angle: p.angle || '', first: p.first || '', verify: p.verify || '', src: p.src });
+      team, firms, facts: (p.facts || []).slice(0, 8), timeline: p.timeline || [], why: p.why || '', angle: p.angle || '', first: p.first || '', verify: p.verify || '', src: p.src, plans: plansOf(p.plans) });
   }
 }
 // Contacts (owner, 7 Dec 2026: "we need names of architect and other contacts and their contact info"): published, professional
@@ -83,7 +87,46 @@ for (const p of out.projects) p.contacts = (CON.projects[p.id] || []).filter(per
 out.firms = [...firmMap.values()].map((r) => { const c = CON.firms[r.k] || {}; return { k: r.k, n: r.n, kind: [...r.kind], loc: r.loc, web: r.web || (/\./.test(c.web || '') ? String(c.web) : '').replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''), focus: r.focus, roles: r.roles, src: [...r.src], cities: [...r.cities], projects: [...r.projects],
   phone: c.phone || '', email: mails(c.email)[0] || '', emails: mails(c.email), address: c.address || '', csrc: c.src || '', people: (c.people || []).filter(person).map(clean) }; })
   .sort((a, b) => b.projects.length - a.projects.length || b.cities.length - a.cities.length || a.n.localeCompare(b.n));
+// Key accounts (owner, 7 Dec 2026: "the key commercial architects and commercial end users… with their contacts and active
+// projects"). ACCOUNTS=<dir of <market>-<kind>.json>. An account matches a firm by name; its projects match pipeline projects by
+// name in the same market (then the firm is linked to the project); the rest stay on the account as other active projects.
+if (process.env.ACCOUNTS && fs.existsSync(process.env.ACCOUNTS)) {
+  const fk = new Map(out.firms.map((f) => [f.k, f])), pk = new Map(out.projects.map((p) => [p.m + '|' + norm(p.n), p]));
+  const cityId = (m, v) => { const t = norm(v); return (SH.cities.find((c) => c.m === m && (norm(c.city) === t || c.id === t.replace(/ /g, '-') || t.includes(norm(c.city)) || norm(c.city).includes(t))) || {}).id || ''; };
+  for (const f of fs.readdirSync(process.env.ACCOUNTS).filter((x) => x.endsWith('.json'))) {
+    let d; try { d = JSON.parse(fs.readFileSync(path.join(process.env.ACCOUNTS, f))); } catch (e) { warn.push('accounts file unreadable: ' + f); continue; }
+    const m = d.market || f.split('-')[0], kind = /end/.test(d.kind || f) ? 'end-user' : 'architect';
+    for (const a of d.accounts || []) {
+      const k = norm(a.n); if (!k || !(a.src || []).length) { warn.push('account without name or source: ' + (a.n || '?')); continue; }
+      let r = fk.get(k);
+      if (!r) { r = { k, n: a.n, kind: [], loc: {}, web: '', focus: '', roles: '', src: [], cities: [], projects: [], phone: '', email: '', emails: [], address: '', csrc: '', people: [] }; fk.set(k, r); out.firms.push(r); }
+      const role = kind === 'architect' ? 'Architect' : 'Operator'; if (!r.kind.includes(role)) r.kind.push(role);
+      if (!r.web && /\./.test(a.web || '')) r.web = String(a.web).replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+      if (!r.phone && a.phone) r.phone = String(a.phone); if (!r.emails.length && mails(a.email).length) { r.emails = mails(a.email); r.email = r.emails[0]; }
+      if (!r.focus && a.seg) r.focus = Array.isArray(a.seg) ? a.seg.join(', ') : String(a.seg);
+      const have = new Set(r.people.map((x) => norm(x.name)));
+      for (const c of (a.people || []).filter(person).map(clean)) if (!have.has(norm(c.name))) { have.add(norm(c.name)); r.people.push({ ...c, firm: c.firm || a.n }); }
+      const key = (r.key = r.key || { markets: [], kind, seg: '', hq: '', offices: [], why: '', fit: 0, src: [], active: [] });
+      if (!key.markets.includes(m)) key.markets.push(m);
+      key.seg = key.seg || (Array.isArray(a.seg) ? a.seg.join(', ') : String(a.seg || '')); key.hq = key.hq || String(a.hq || '');
+      key.offices = [...new Set([...key.offices, ...(Array.isArray(a.offices) ? a.offices : String(a.offices || '').split(/[;,]/)).map((x) => String(x).trim()).filter(Boolean)])];
+      key.why = key.why || String(a.why || ''); key.fit = Math.max(key.fit, Math.min(5, +a.fit || 0)); key.src = [...new Set([...key.src, ...a.src])];
+      for (const q of a.projects || []) {
+        if (!q.n || !(q.src || []).length) continue;
+        const hit = pk.get(m + '|' + norm(q.n));
+        if (hit) { if (!r.projects.includes(hit.id)) r.projects.push(hit.id); if (!r.cities.includes(hit.city)) r.cities.push(hit.city);
+          if (!hit.firms.some(([, x]) => x === k)) hit.firms.push([kind === 'architect' ? 'arch' : 'operator', k]);
+          const pl = plansOf(q.plans).filter((x) => !hit.plans.some((y) => y.url === x.url)); hit.plans.push(...pl); continue; }
+        const city = cityId(m, q.city);
+        key.active.push({ n: q.n, m, city, t: city ? (SH.cities.find((c) => c.id === city) || {}).t || '' : '', place: String(q.city || ''), ph: q.ph || '', open: q.open || '', yr: yearOf(q.open), c: CAT.includes(q.c) ? q.c : '', o: q.o || '', src: q.src, plans: plansOf(q.plans) });
+        if (city && !r.cities.includes(city)) r.cities.push(city);
+      }
+    }
+  }
+  out.keys = out.firms.filter((f) => f.key).length;
+}
 fs.writeFileSync(path.join(HERE, '..', 'pipeline.js'), '// Sales Hub spec pipeline: real projects and firms researched Dec 2026 from public sources (each project linked to its sources).\n// Generated by tools/build-pipeline.mjs. Contacts: published professional details only, each with its source.\nwindow.PIPE = ' + JSON.stringify(out) + ';\n');
 console.log('contacts', out.projects.reduce((n, p) => n + p.contacts.length, 0), 'firm people', out.firms.reduce((n, f) => n + f.people.length, 0), 'firms with phone', out.firms.filter((f) => f.phone).length);
+console.log('plans on projects', out.projects.filter((p) => p.plans.length).length, 'key accounts', out.keys || 0, 'their other active projects', out.firms.reduce((n, f) => n + ((f.key && f.key.active.length) || 0), 0));
 console.log('cities', Object.keys(out.cities).length, 'projects', out.projects.length, 'firms', out.firms.length, 'multi-city firms', out.firms.filter((f) => f.cities.length > 1).length);
 warn.forEach((w) => console.log('warn:', w));

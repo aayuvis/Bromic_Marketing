@@ -4,6 +4,7 @@
 (function () {
 const X = window.SHX, P = window.PIPE || { projects: [], firms: [], cities: {} }, SH = window.SH;
 const { esc, lnk, M, CLIM, homeBtn } = X;
+const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return 'source'; } };
 const CAT = { H: 'Hospitality', R: 'Restaurants', M: 'Multifamily', S: 'Senior living', W: 'Workplace', C: 'Clubs', V: 'Venues & food halls', P: 'Mixed-use' };
 const CITY = (id) => SH.cities.find((c) => c.id === id) || { city: id };
 const PJ = (id) => P.projects.find((p) => p.id === id);
@@ -73,14 +74,19 @@ const row = (p, rank) => { const [wt, wcl] = wstat(p);
   return `<article class="prow${p.wc ? ' wc' : ''}">
   <div class="pl">${badge(p)}${rank ? `<div class="rk">#${rank}</div>` : ''}</div>
   <div class="pb"><a class="pn" href="#/p/${p.id}">${esc(p.n)}</a><div class="pa">${esc(CITY(p.city).city)} · ${esc((P.cities[p.city]?.zones || {})[p.z] || p.a)}</div>
-   <div class="ptags"><span class="t-when" title="${esc(p.open || '')}">${esc(when(p))}</span><span class="t-w ${wcl}">${esc(wt)}</span><span>${CAT[p.c]}</span><span>${esc(p.ph)}</span>${p.rv ? '<span>Renovation</span>' : ''}${p.zones.length ? `<span>${p.zones.length} outdoor zone${p.zones.length > 1 ? 's' : ''}</span>` : ''}</div>
+   <div class="ptags"><span class="t-when" title="${esc(p.open || '')}">${esc(when(p))}</span><span class="t-w ${wcl}">${esc(wt)}</span><span>${CAT[p.c]}</span><span>${esc(p.ph)}</span>${p.rv ? '<span>Renovation</span>' : ''}${p.zones.length ? `<span>${p.zones.length} outdoor zone${p.zones.length > 1 ? 's' : ''}</span>` : ''}${(p.plans || []).length ? `<a class="t-pl" href="#/p/${p.id}" title="Plans or permit records are public">Plans public</a>` : ''}</div>
    ${p.why ? `<div class="pw">${esc(p.why)}</div>` : ''}<div class="pt">${teamLine(p)}</div></div>
   <div class="pr2">${who(p)}<div class="pact"><a class="btn pri" href="#/p/${p.id}">${IC.doc} Lead report</a>${stageSel(p.id)}</div></div></article>`; };
 
 const norm2 = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 12);
 // ---------- pipeline ----------
-const TABS = [['hot', 'Hot list'], ['projects', 'Projects'], ['retrofit', 'Retrofit'], ['firms', 'Firm roll-up'], ['windows', 'Windows'], ['contacts', 'Contacts'], ['tracker', 'My pipeline'], ['method', 'Method & gaps']];
+const TABS = [['hot', 'Hot list'], ['projects', 'Projects'], ['retrofit', 'Retrofit'], ['keys', 'Key accounts'], ['firms', 'Firm roll-up'], ['windows', 'Windows'], ['contacts', 'Contacts'], ['tracker', 'My pipeline'], ['method', 'Method & gaps']];
 let F = { q: '', cat: 'all', s: 'all' };
+const isKey = (f) => !!f.key || f.cities.length > 1;
+// A researched key account is in scope when it works there: a pipeline job, an other active project, or the market itself.
+const keyIn = (f, scope) => !!f.key && (scope === 'all' || f.key.markets.includes(scope) || f.key.active.some((a) => inScope(a, scope)) || f.projects.some((id) => inScope(PJ(id) || {}, scope)));
+const PLK = { planning: 'Planning application', permit: 'Permit record', drawings: 'Drawings', api: 'Open-data record' };
+const plansList = (l) => `<ul class="plans">${l.map((x) => `<li><span class="pk ${x.kind}">${PLK[x.kind] || 'Record'}</span> <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a> <span class="t">${esc(host(x.url))}</span></li>`).join('')}</ul>`;
 const inScope = (p, scope) => scope === 'all' || p.m === scope || p.city === scope || `${p.m}:${p.t}` === scope;
 const scopeName = (scope) => scope === 'all' ? 'All markets' : M(scope) ? M(scope).n : scope.includes(':') ? `${M(scope.split(':')[0]).n} · ${M(scope.split(':')[0]).terr.find((t) => t[0] === scope.split(':')[1])[1]}` : CITY(scope).city;
 const filt = (l) => { const q = F.q.toLowerCase(); return l.filter((p) => (F.cat === 'all' || p.c === F.cat) && (F.s === 'all' || (F.s === 'wc' ? p.wc : p.s === F.s)) && (!q || JSON.stringify(p).toLowerCase().includes(q))); };
@@ -94,11 +100,11 @@ const scopeSel = (scope, tab) => {
 function pipe(scope = 'all', tab = 'hot') {
   if (!TABS.some((t) => t[0] === tab)) tab = 'hot';
   const A = active().filter((p) => inScope(p, scope)), R = retro().filter((p) => inScope(p, scope));
-  const firms = P.firms.filter((f) => f.projects.some((id) => inScope(PJ(id) || {}, scope)));
+  const firms = P.firms.filter((f) => f.projects.some((id) => inScope(PJ(id) || {}, scope)) || keyIn(f, scope)), keys = P.firms.filter((f) => keyIn(f, scope));
   const isCity = !!P.cities[scope];
   const nCon = P.projects.filter((p) => inScope(p, scope)).reduce((n, p) => n + (p.contacts || []).length, 0);
-  const stats = [[A.length, 'active projects', 'projects', 's:all'], [A.filter((p) => p.s === 'A').length, 'priority A', 'projects', 's:A'], [A.filter((p) => p.wc).length, 'window closing', 'projects', 's:wc'], [R.length, 'retrofit', 'retrofit', ''], [firms.filter((f) => f.cities.length > 1).length, 'key accounts', 'firms', 'fk:key'], [nCon, 'people named', 'contacts', '']];
-  const body = { hot: () => vHot(A, scope), projects: () => vProjects(A), retrofit: () => vRetro(R), firms: () => vFirms(firms, scope), windows: () => vWindows(A), tracker: () => vTracker(scope), contacts: () => vContacts(A.concat(R), scope), method: () => vMethod(scope) }[tab]();
+  const stats = [[A.length, 'active projects', 'projects', 's:all'], [A.filter((p) => p.s === 'A').length, 'priority A', 'projects', 's:A'], [A.filter((p) => p.wc).length, 'window closing', 'projects', 's:wc'], [R.length, 'retrofit', 'retrofit', ''], [keys.length || firms.filter(isKey).length, 'key accounts', keys.length ? 'keys' : 'firms', keys.length ? '' : 'fk:key'], [nCon, 'people named', 'contacts', '']];
+  const body = { hot: () => vHot(A, scope), projects: () => vProjects(A), retrofit: () => vRetro(R), keys: () => vKeys(keys, scope), firms: () => vFirms(firms, scope), windows: () => vWindows(A), tracker: () => vTracker(scope), contacts: () => vContacts(A.concat(R), scope), method: () => vMethod(scope) }[tab]();
   return `<div class="crumbs">${homeBtn}${isCity ? `<a class="btn" href="#/c/${scope}/commercial">← ${esc(CITY(scope).city)} assessment</a>` : ''}</div>
   <div class="head ph"><div><div class="lbl">Spec pipeline · ${esc(scopeName(scope))}</div><h1>${isCity ? esc(CITY(scope).city) + ' Pipeline' : 'Spec Pipeline'}</h1>
    <div class="sub">Real projects where heat can still be specified. Researched ${esc(P.built || 'Dec 2026')} from public sources.</div></div><div class="phr">${scopeSel(scope, tab)}<a class="btn" href="#/lead">Leader view</a></div></div>
@@ -120,13 +126,31 @@ function vRetro(R) {
   const l = filt(R);
   return `<p class="intro">Opened since January 2025. These are retrofit and add-on conversations with the owner or operator: a terrace that empties when the evening turns cool is the opening line.</p>${fbar(false)}<div class="plist">${l.map((p) => row(p)).join('') || '<p class="empty">No retrofit properties here yet.</p>'}</div>`;
 }
+let KK = 'all';
+const fit = (n) => `<span class="fit" title="Fit for outdoor heat: ${n} of 5">${[1, 2, 3, 4, 5].map((i) => `<i${i <= n ? ' class="on"' : ''}></i>`).join('')}</span>`;
+function vKeys(keys, scope) {
+  const l = keys.filter((f) => KK === 'all' || f.key.kind === KK).sort((a, b) => b.key.fit - a.key.fit || (b.projects.length + b.key.active.length) - (a.projects.length + a.key.active.length));
+  const nA = keys.filter((f) => f.key.kind === 'architect').length, nE = keys.length - nA;
+  if (!keys.length) return '<p class="empty">No researched key accounts in this scope yet. The firm roll-up shows firms working in two or more cities.</p>';
+  return `<p class="intro">The commercial architects and the owners and operators who decide outdoor heat across many jobs. Each has its people, the jobs in this pipeline and their other active projects, with plans linked where they are public. Give each one an owner.</p>
+  <div class="fbar"><span class="cats">${[['all', 'All', keys.length], ['architect', 'Architects and designers', nA], ['end-user', 'Owners and operators', nE]].map(([k, n, c]) => `<button class="cat" data-kk="${k}" aria-pressed="${KK === k}">${n} <small>${c}</small></button>`).join('')}</span></div>
+  <div class="frm">${l.map((f) => { const ps = f.projects.map(PJ).filter(Boolean), ac = f.key.active, npl = ps.reduce((n, p) => n + (p.plans || []).length, 0) + ac.reduce((n, a) => n + a.plans.length, 0);
+    const ppl = [...(f.people || []), ...ps.flatMap((p) => (p.contacts || []).filter((c) => norm2(c.firm) === norm2(f.n)))].filter((c, i, a) => a.findIndex((x) => x.name === c.name) === i).sort((a, b) => (ST[a.status] ?? 3) - (ST[b.status] ?? 3));
+    return `<article class="fcard ka"><div class="fh"><a href="#/f/${encodeURIComponent(f.k)}"><b>${esc(f.n)}</b></a>${fit(f.key.fit)}</div>
+     <div class="fm">${f.key.kind === 'architect' ? 'Architect / designer' : 'Owner / operator'}${f.key.seg ? ' · ' + esc(f.key.seg) : ''}${f.key.hq ? ' · HQ ' + esc(f.key.hq) : ''}</div>
+     ${f.key.why ? `<div class="fx">${esc(f.key.why)}</div>` : ''}${firmLine(f) ? `<div class="fx cl">${firmLine(f)}</div>` : ''}
+     ${ppl.length ? `<div class="fpp">${ppl.slice(0, 3).map((c) => pcard(c, false)).join('')}</div>` : ''}
+     <div class="kn"><span><b>${ps.length}</b> in this pipeline</span><span><b>${ac.length}</b> other active</span><span><b>${npl}</b> plans linked</span><span><b>${ppl.length}</b> people</span></div>
+     ${ps.length || ac.length ? `<div class="fps">${ps.slice(0, 6).map((p) => `<a href="#/p/${p.id}">${badge(p)} ${esc(p.n)}</a>`).join('')}${ac.slice(0, Math.max(0, 6 - ps.length)).map((a) => `<a href="#/f/${encodeURIComponent(f.k)}">${esc(a.n)} · ${esc(a.city ? CITY(a.city).city : a.place)}</a>`).join('')}</div>` : ''}
+     <a class="btn" href="#/f/${encodeURIComponent(f.k)}">Account page →</a></article>`; }).join('')}</div>`;
+}
 let FK = 'all';
 function vFirms(firms, scope) {
   const kinds = ['all', 'key', 'Architect', 'Interiors', 'Landscape', 'Developer', 'Operator', 'Contractor', 'Restaurant group'];
-  const l = firms.filter((f) => FK === 'all' || (FK === 'key' ? f.cities.length > 1 : f.kind.includes(FK)));
+  const l = firms.filter((f) => FK === 'all' || (FK === 'key' ? isKey(f) : f.kind.includes(FK)));
   return `<p class="intro">Every firm on a researched project, rolled up across cities and markets, so one relationship covers several jobs. A firm working in two or more cities is a <b>key account</b>: one owner, one pitch, every studio.</p>
   <div class="fbar"><span class="cats">${kinds.map((k) => `<button class="cat" data-fk="${k}" aria-pressed="${FK === k}">${k === 'all' ? 'All firms' : k === 'key' ? 'Key accounts' : k}</button>`).join('')}</span></div>
-  <div class="frm">${l.map((f) => { const ps = f.projects.map(PJ).filter(Boolean), ka = f.cities.length > 1, mk = [...new Set(f.cities.map((c) => CITY(c).m))];
+  <div class="frm">${l.map((f) => { const ps = f.projects.map(PJ).filter(Boolean), ka = isKey(f), mk = [...new Set(f.cities.map((c) => CITY(c).m))];
     return `<article class="fcard${ka ? ' ka' : ''}"><div class="fh"><a href="#/f/${encodeURIComponent(f.k)}"><b>${esc(f.n)}</b></a>${ka ? '<span class="vchip now">Key account</span>' : ''}</div>
      <div class="fm">${esc(f.kind.join(', ') || 'Firm')} · ${ps.length} project${ps.length === 1 ? '' : 's'} · ${f.cities.map((c) => esc(CITY(c).city)).join(', ')}${mk.length > 1 ? ` · ${mk.length} markets` : ''}</div>
      ${Object.values(f.loc)[0] ? `<div class="fm">${esc(Object.values(f.loc)[0])}${f.web ? ' · ' + lnk('https://' + f.web, f.web) : ''}</div>` : f.web ? `<div class="fm">${lnk('https://' + f.web, f.web)}</div>` : ''}
@@ -279,6 +303,7 @@ function spr(id) {
   <div class="g2 sg"><section><h3>Project intel</h3>${p.facts.length ? `<div class="kpis">${p.facts.map((f) => `<div><b>${esc(f.k)}</b><span>${esc(f.v || '')} ${f.src ? lnk(f.src) : ''}</span></div>`).join('')}</div>` : '<p class="empty">No figures published.</p>'}</section>
    <section><h3>Timeline</h3>${p.timeline.length ? `<ul class="tlv">${p.timeline.map((t) => `<li><b>${esc(t.d)}</b> ${esc(t.e)} ${t.src ? lnk(t.src) : ''}</li>`).join('')}${p.yr ? `<li class="win"><b>${(p.yr - 1.5).toFixed(0) === (p.yr - .5).toFixed(0) ? Math.floor(p.yr - 1) : Math.floor(p.yr - 1.5) + '–' + Math.floor(p.yr - .5)}</b> Spec window (assumed: 18 to 6 months before opening). ${NOW >= p.yr - 1.5 ? 'Open now.' : 'Not yet open.'}</li>` : ''}</ul>` : '<p class="empty">No dated milestones published.</p>'}</section></div>
   ${p.angle ? `<section class="sg"><h3>Design and revenue angle</h3><p>${esc(p.angle)}</p><p class="sub" style="font-size:14px">${c.climate ? esc(c.climate.text) + ' ' + lnk(c.climate.src) : ''}</p></section>` : ''}
+  <section class="sg"><h3>Plans in the public domain <span class="l">${(p.plans || []).length || 'none found yet'}</span></h3>${(p.plans || []).length ? plansList(p.plans) + '<p class="sub" style="font-size:13px">Drawings and applications show where the terraces and roofs are: size the heat from them before the first call.</p>' : `<p class="empty">No planning application, permit or open-data record was found for this project in the research pass. Ask the architect for the current outdoor plans, or search ${esc(c.city)}'s planning portal.</p>`}</section>
   <section class="sg"><h3>Order of operations <span class="l">${p.zones.length ? 'zones ' + p.zones.map((z) => z.k).join(', ') : ''}</span></h3>${steps(p)}</section>
   ${others.length ? `<section class="sg noprint"><h3>Same firms, other jobs <span class="l">${others.length}</span></h3><div class="fps">${others.map((q) => `<a href="#/p/${q.id}">${badge(q)} ${esc(q.n)} · ${esc(CITY(q.city).city)}</a>`).join('')}</div></section>` : ''}
   ${p.verify ? `<section class="sg"><h3>To verify</h3><p>${esc(p.verify)}</p></section>` : ''}
@@ -316,6 +341,7 @@ function bind(rerender) {
     const hm = e.target.closest('[data-hm]'); if (hm) { try { localStorage.setItem(MK, hm.dataset.hm); } catch (_) { /* not kept */ } rerender(); return; }
     const kf = e.target.closest('[data-kf]'); if (kf) { const [a, b] = kf.dataset.kf.split(':'); if (a === 's') { F.s = b; F.cat = 'all'; F.q = ''; } if (a === 'fk') FK = b; const h = kf.getAttribute('href'); if (location.hash === h) { e.preventDefault(); rerender(); } return; }
     const c = e.target.closest('[data-cat]'); if (c) { F.cat = c.dataset.cat; rerender(); return; }
+    const kk = e.target.closest('[data-kk]'); if (kk) { KK = kk.dataset.kk; rerender(); return; }
     const k = e.target.closest('[data-fk]'); if (k) { FK = k.dataset.fk; rerender(); return; }
     const x = e.target.closest('[data-export]'); if (x) { csv(x.dataset.export); return; }
     const cx = e.target.closest('[data-cexport]'); if (cx) { ccsv(cx.dataset.cexport); return; }
@@ -362,15 +388,16 @@ const searchBox = (auto) => `<div class="gsearch">${IC.srch}<input id="gq" type=
 // ---------- Firm page: one relationship, every job ----------
 function firm(k) {
   const f = FIRM.get(decodeURIComponent(k)); if (!f) return `<div class="crumbs">${homeBtn}</div><p class="empty">Firm not found.</p>`;
-  const ps = f.projects.map(PJ).filter(Boolean).sort((a, b) => score(b) - score(a)), ka = f.cities.length > 1;
+  const ps = f.projects.map(PJ).filter(Boolean).sort((a, b) => score(b) - score(a)), ka = isKey(f), K = f.key;
   const ppl = [...(f.people || []).map((c) => ({ ...c, status: c.status || 'firm lead' })), ...ps.flatMap((p) => (p.contacts || []).filter((c) => norm2(c.firm) === norm2(f.n)).map((c) => ({ ...c, note: (c.note ? c.note.replace(/[.\s]*$/, '. ') : '') + 'On ' + p.n + '.' })))].filter((c, i, a) => a.findIndex((x) => x.name === c.name) === i).sort((a, b) => (ST[a.status] ?? 3) - (ST[b.status] ?? 3));
   return `<div class="crumbs">${homeBtn}<a class="btn" href="#/pipe/all/firms">← Firm roll-up</a></div>
   <div class="head"><div><div class="lbl">${esc(f.kind.join(' · ') || 'Firm')}${ka ? ' · key account' : ''}</div><h1 style="font-size:clamp(32px,4vw,48px)">${esc(f.n)}</h1><div class="sub">${esc(f.focus || '')}</div>${firmLine(f) ? `<div class="cl" style="margin-top:8px;font-size:15px">${firmLine(f)}</div>` : ''}</div>
    <div class="stats"><div><b>${ps.length}</b><span>projects</span></div><div><b>${f.cities.length}</b><span>cities</span></div><div><b>${ppl.length}</b><span>people</span></div></div></div>
-  ${ka ? `<div class="spec" style="margin-bottom:18px"><b>Key account.</b> ${ps.length} jobs in ${f.cities.length} cities: one owner, one pitch, a single standard for outdoor heat across the portfolio.</div>` : ''}
+  ${K ? `<div class="spec" style="margin-bottom:18px"><b>Key account${K.kind === 'architect' ? ' (architect / designer)' : ' (owner / operator)'}.</b> ${fit(K.fit)} ${esc(K.why || '')}${K.seg ? ` <span class="t">Work: ${esc(K.seg)}.</span>` : ''}${K.hq ? ` <span class="t">HQ ${esc(K.hq)}${K.offices.length ? '; offices ' + esc(K.offices.join(', ')) : ''}.</span>` : ''}</div>` : ka ? `<div class="spec" style="margin-bottom:18px"><b>Key account.</b> ${ps.length} jobs in ${f.cities.length} cities: one owner, one pitch, a single standard for outdoor heat across the portfolio.</div>` : ''}
   <section class="sg"><h3>People <span class="l">${ppl.length}</span></h3>${ppl.length ? `<div class="pgrid">${ppl.map((c) => pcard(c, false)).join('')}</div>` : '<p class="empty">No one named yet. Ask the main line for the person who leads hospitality or outdoor work.</p>'}</section>
   <section class="sg"><h3>Projects <span class="l">${ps.length}</span></h3><div class="plist">${ps.map((p) => row(p)).join('')}</div></section>
-  <section class="sg"><h3>Offices</h3>${Object.entries(f.loc).map(([c, l]) => `<p><b>${esc(CITY(c).city)}</b> · ${esc(l)}</p>`).join('') || '<p class="empty">Not recorded.</p>'}<div class="src">${f.src.map((u) => lnk(u)).join(' · ')}${f.csrc ? ' · ' + lnk(f.csrc, 'contact source') : ''}</div></section>`;
+  ${K && K.active.length ? `<section class="sg"><h3>Other active projects <span class="l">${K.active.length}, not yet in the pipeline</span></h3><div class="tw"><table class="ros lt"><thead><tr><th>Project</th><th>Where</th><th>Phase</th><th>Opens</th><th>Plans and sources</th></tr></thead><tbody>${K.active.slice().sort((a, b) => (a.yr || 9999) - (b.yr || 9999)).map((a) => `<tr><td><b>${esc(a.n)}</b>${a.c ? ` <span class="t">${esc(CAT[a.c] || '')}</span>` : ''}${a.o ? `<div class="t">${esc(a.o)}</div>` : ''}</td><td>${esc(a.city ? CITY(a.city).city : a.place)}</td><td>${esc(a.ph)}</td><td>${esc(a.open)}</td><td>${a.plans.length ? plansList(a.plans) : ''}<div class="src">${a.src.map((u) => lnk(u)).join(' · ')}</div></td></tr>`).join('')}</tbody></table></div></section>` : ''}
+  <section class="sg"><h3>Offices</h3>${Object.entries(f.loc).map(([c, l]) => `<p><b>${esc(CITY(c).city)}</b> · ${esc(l)}</p>`).join('') || '<p class="empty">Not recorded.</p>'}<div class="src">${[...f.src, ...(K ? K.src : [])].filter((u, i, a) => a.indexOf(u) === i).map((u) => lnk(u)).join(' · ')}${f.csrc ? ' · ' + lnk(f.csrc, 'contact source') : ''}</div></section>`;
 }
 // ---------- Leader view: where the pipeline is, when the windows open, where coverage is thin ----------
 function leader() {
@@ -383,12 +410,12 @@ function leader() {
     return [A.length, A.filter((p) => p.s === 'A').length, A.filter((p) => p.wc).length, l.filter((p) => p.s === 'R').length, A.length ? Math.round(named / A.length * 100) : 0, l.filter((p) => t[p.id] && t[p.id].stage !== 'New').length]; };
   const all = rowM(P.projects), mx = Math.max(...qs.map((x) => P.projects.filter((p) => winQ(p) === x).length), 1);
   const cities = Object.keys(P.cities).map((c) => [c, P.projects.filter((p) => p.city === c)]).map(([c, l]) => [c, l, rowM(l)]).sort((a, b) => b[2][1] - a[2][1]);
-  const ka = P.firms.filter((f) => f.cities.length > 1).sort((a, b) => b.projects.length - a.projects.length).slice(0, 12);
+  const ka = P.firms.filter(isKey).sort((a, b) => (b.key ? b.key.fit : 0) - (a.key ? a.key.fit : 0) || (b.projects.length + (b.key ? b.key.active.length : 0)) - (a.projects.length + (a.key ? a.key.active.length : 0))).slice(0, 12);
   const thin = active().filter((p) => p.s === 'A' && !(p.contacts || []).length).sort((a, b) => score(b) - score(a));
   const bar = (v) => `<span class="pbar"><i style="width:${v}%"></i></span>${v}%`;
   return `<div class="crumbs">${homeBtn}<a class="btn" href="#/pipe/all/hot">Pipeline</a></div>
   <div class="head"><div><div class="lbl">Sales leadership</div><h1 style="font-size:clamp(32px,4vw,48px)">Leader View</h1><div class="sub">Where the specifiable work is, when its windows open, and where the team still needs a name to call. Researched ${esc(P.built || 'Dec 2026')} from public sources.</div></div></div>
-  <div class="kstrip big">${[[all[0], 'active projects'], [all[1], 'priority A'], [all[2], 'window closing now'], [all[3], 'opened: retrofit'], [all[4] + '%', 'of active projects with a confirmed person'], [P.firms.filter((f) => f.cities.length > 1).length, 'key accounts across cities']].map(([n, l]) => `<div><b>${n}</b><span>${l}</span></div>`).join('')}</div>
+  <div class="kstrip big">${[[all[0], 'active projects'], [all[1], 'priority A'], [all[2], 'window closing now'], [all[3], 'opened: retrofit'], [all[4] + '%', 'of active projects with a confirmed person'], [P.projects.filter((p) => (p.plans || []).length).length, 'projects with public plans linked'], [P.firms.filter(isKey).length, 'key accounts']].map(([n, l]) => `<div><b>${n}</b><span>${l}</span></div>`).join('')}</div>
   <section class="sg"><h3>Spec windows opening by quarter <span class="l">capacity plan</span></h3><p class="sub" style="font-size:14px;margin-top:0">Each bar counts projects whose spec window (18 months before opening) starts that quarter, split by priority. Plan rep time and design-team layouts against it.</p>
    <div class="qbars">${qs.map((x) => { const l = P.projects.filter((p) => winQ(p) === x), a = l.filter((p) => p.s === 'A').length, b = l.length - a;
      return `<div class="qb${x <= NOW && NOW < x + .25 ? ' now' : ''}"><div class="qc"><i class="a" style="height:${a / mx * 100}%" title="${a} priority A"></i><i class="b" style="height:${b / mx * 100}%" title="${b} B or C"></i></div><b>${l.length}</b><span>${q(x)}</span></div>`; }).join('')}</div>
@@ -398,7 +425,7 @@ function leader() {
    <p class="sub" style="font-size:13px">"Worked here" counts projects moved past New in this browser's tracker; each rep's tracker lives on their own device, so ask the team to export theirs (My pipeline → Export CSV) for a team roll-up.</p></section>
   <section class="sg"><h3>By city <span class="l">${cities.length} researched</span></h3><div class="tw"><table class="ros lt"><thead><tr><th>City</th><th>Active</th><th>A</th><th>Closing</th><th>Retrofit</th><th>Confirmed person</th><th></th></tr></thead><tbody>
    ${cities.map(([c, , r]) => `<tr><td>${esc(CITY(c).city)} <span class="t">${esc(M(CITY(c).m).n)}</span></td><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${bar(r[4])}</td><td><a href="#/pipe/${c}/hot">Pipeline →</a></td></tr>`).join('')}</tbody></table></div></section>
-  <div class="g2 sg"><section><h3>Key accounts <span class="l">top ${ka.length}</span></h3><div class="kal">${ka.map((f) => `<a href="#/f/${encodeURIComponent(f.k)}"><b>${esc(f.n)}</b><span>${esc(f.kind[0] || 'Firm')} · ${f.projects.length} projects · ${f.cities.length} cities</span><em>${(f.people || []).length + P.projects.filter((p) => f.projects.includes(p.id)).reduce((n, p) => n + (p.contacts || []).filter((c) => norm2(c.firm) === norm2(f.n)).length, 0)} people</em></a>`).join('')}</div><p class="sub" style="font-size:13px">Give each one an owner: one pitch and a portfolio standard for outdoor heat.</p></section>
+  <div class="g2 sg"><section><h3>Key accounts <span class="l">top ${ka.length}</span></h3><div class="kal">${ka.map((f) => `<a href="#/f/${encodeURIComponent(f.k)}"><b>${esc(f.n)}</b><span>${esc(f.key ? (f.key.kind === 'architect' ? 'Architect' : 'Owner / operator') : f.kind[0] || 'Firm')} · ${f.projects.length + (f.key ? f.key.active.length : 0)} active projects · ${f.cities.length} cities</span><em>${(f.people || []).length + P.projects.filter((p) => f.projects.includes(p.id)).reduce((n, p) => n + (p.contacts || []).filter((c) => norm2(c.firm) === norm2(f.n)).length, 0)} people</em></a>`).join('')}</div><p class="sub" style="font-size:13px">Give each one an owner: one pitch and a portfolio standard for outdoor heat.</p></section>
    <section><h3>Priority A with no person yet <span class="l">${thin.length}</span></h3>${thin.length ? `<div class="kal">${thin.slice(0, 12).map((p) => `<a href="#/p/${p.id}"><b>${esc(p.n)}</b><span>${esc(CITY(p.city).city)} · ${esc(when(p))}</span><em>${esc((() => { const t = p.team || {}, ok = (v) => v && !/^(unknown|not )/i.test(v); const v = ok(t.arch) ? t.arch : ok(t.developer) ? t.developer : 'No firm named'; return v.replace(/\s*\(.*$/, '').slice(0, 40); })())}</em></a>`).join('')}</div><p class="sub" style="font-size:13px">Next research pass: find the project architect or the developer's project manager on these first.</p>` : '<p class="empty">Every priority-A project has a named person.</p>'}</section></div>`;
 }
 // City page: the city's pipeline in brief
