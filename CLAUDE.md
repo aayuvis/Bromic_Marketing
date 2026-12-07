@@ -316,6 +316,13 @@ team and contacts, timeline, order of operations with lines, first email, source
 areas) lives in the browser only (`localStorage`), exported as CSV. **Sales training** moved here from the Content Hub
 (owner, 7 Dec 2026): `#/training` (`train.js`, data written by the Hub build as `dist/apps/sales-hub/training.js`; decks served
 from `dist/training`); the Hub's `#/training` redirects.
+**Built for reps and leaders (owner, 7 Dec 2026: "better visually and for sales people… and from sales leaders' pov"):** Home is a
+cockpit: global search (projects, people, firms, cities; also `#/s`), "My market" (kept in the browser), clickable counts, six
+"Calls that can change a spec" cards (when it opens, a spec-window meter, why, who to call with one-tap Call and an Email draft) and
+my follow-ups; the markets grid follows. Every project card carries its call-first person; each lead report opens with that person
+and an at-a-glance strip (opening, spec window, zones, people, stage) and a sticky call bar (bottom on phones). Firms have pages
+(`#/f/<key>`). **Leader view** (`#/lead`): windows opening by quarter (capacity), coverage by market and city (share of active
+projects with a confirmed person), top key accounts to give an owner, and priority-A projects still without a person.
 **Names (owner, 7 Dec 2026: "there is no such rule of no names for the sales hub"):** the Sales Hub names the architects and other
 contacts on each project, with published work contact details (title, firm main line, published work email, public LinkedIn),
 each with the source where the name and title were seen and a status (confirmed · firm lead · likely). Never personal or home

@@ -173,6 +173,84 @@ ol.ag{margin:6px 0 0;padding-left:20px}ol.ag li{margin-bottom:4px}
 @media (max-width:640px){.prow{grid-template-columns:32px minmax(0,1fr)}.pr2{grid-column:2;flex-direction:row;flex-wrap:wrap}.pn{font-size:19px}.kpis{grid-template-columns:minmax(0,1fr)}
  .ros thead{display:none}.ros tr{display:block;border-bottom:1px solid var(--line);padding:8px 0}.ros td{display:block;border:0;padding:2px 0}.funnel{grid-template-columns:repeat(2,minmax(0,1fr))}.top .sw.pp .x{display:inline}}
 @media print{.top,.noprint,.trk{display:none!important}.wrap{padding:0}.sg{break-inside:avoid}body{font-size:12px}.spr{max-width:none}a{text-decoration:none}}
+
+/* ---- sales UX (Dec 2026): today, call-first cards, search, sticky bars, leader view ---- */
+.top .sw[aria-current]{border-color:var(--ink);background:var(--ink);color:var(--paper)}
+.hhero{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,520px);gap:24px;align-items:end;margin-bottom:18px;position:relative}
+.hhero h1{font-size:clamp(36px,4.6vw,56px);margin:4px 0 2px}.h2b{font-size:clamp(28px,3vw,38px);margin:4px 0}
+.gsearch{position:relative;display:flex;align-items:center}.gsearch svg{position:absolute;left:14px;color:var(--steel)}
+.gsearch input{width:100%;font:400 16px var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--ink);border-radius:999px;padding:13px 18px 13px 42px}
+.gsearch input:focus{outline:2px solid var(--flame);outline-offset:1px}
+.gres:empty{display:none}.gres{grid-column:1/-1;border:1px solid var(--line);background:var(--card);padding:6px 14px 12px;margin-top:-6px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:4px 24px;box-shadow:0 12px 30px rgba(0,0,0,.08)}
+.sg2{padding-top:8px}.sg2 .lbl small{color:var(--flame-ink);margin-left:4px}
+.sr{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}.sr:last-child{border-bottom:0}
+.sr>span:not(.sact){flex:1;min-width:0}.sr b{font-weight:600;font-size:15px}.sr small{display:block;color:var(--steel);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sr .av{width:32px;height:32px;font-size:13px;flex:none}
+a.sr:hover b,.sr a:hover b{text-decoration:underline}.sact{display:flex;gap:6px}.sact .ib{padding:7px}
+.mchips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 14px}.mchips .lbl{margin-right:6px}
+.kstrip{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));border:1px solid var(--line);margin:0 0 18px;background:var(--card)}
+.kstrip>*{padding:12px 14px;border-right:1px solid var(--line);text-decoration:none;color:inherit;display:block}.kstrip>*:last-child{border-right:0}
+.kstrip a:hover{background:var(--paper-2)}.kstrip a[aria-current]{box-shadow:inset 0 -3px 0 var(--flame)}
+.kstrip b{display:block;font:400 30px/1 var(--serif)}.kstrip span{font-size:12px;color:var(--steel);display:block;margin-top:4px}
+.kstrip.big b{font-size:38px}
+.today{margin-top:22px}.th{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;border-top:1px solid var(--ink);padding-top:12px;margin-bottom:14px}.th h2{font-size:clamp(24px,2.6vw,32px);margin:2px 0 0}
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.cc{border:1px solid var(--line);border-top:3px solid var(--line-2);background:var(--card);padding:14px 16px 12px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.cc.wc{border-top-color:var(--flame)}.cch{display:flex;align-items:center;gap:8px}
+.ccn{font:400 22px/1.15 var(--serif);text-decoration:none;color:var(--ink)}.ccn:hover{text-decoration:underline}
+.ccw{font-size:14px;color:var(--ink-2);margin:2px 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ccr{font:600 13px var(--sans);text-decoration:none;margin-top:auto;padding-top:6px;color:var(--flame-ink)}
+.cc .who{margin-top:4px}
+.t-w{font:600 10px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:5px 7px;border-radius:2px;border:1px solid var(--line-2);color:var(--steel)}
+.t-w.now{border-color:var(--flame);color:var(--flame-ink);background:var(--flame-wash)}.t-w.ret{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.ptags .t-when{border-color:var(--ink);color:var(--ink);font-weight:600}.ptags .t-w{border-radius:999px;font:600 12px/1 var(--sans);letter-spacing:0;text-transform:none;padding:4px 9px}
+.mtr{position:relative;height:6px;background:var(--paper-2);border-radius:3px;margin-top:6px}.mtr i{position:absolute;top:0;bottom:0;display:block}
+.mtr .w{background:var(--flame);opacity:.85;border-radius:3px}.mtr .o{right:0;width:6px;background:var(--ink);border-radius:3px}
+.mtr .n{width:2px;top:-4px;bottom:-4px;background:var(--ink);margin-left:-1px}.mtr .n:after{content:"Today";position:absolute;top:-15px;left:-14px;font:600 9px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.mtl{display:flex;justify-content:space-between;font-size:10px;color:var(--steel);letter-spacing:.06em;text-transform:uppercase;margin-top:3px}
+.mtr{margin-top:20px}
+.who{background:var(--paper-2);border-left:2px solid var(--flame);padding:10px 12px;display:grid;gap:8px;min-width:0}
+.who .wl{color:var(--steel);font-size:10px}.wp{display:flex;gap:10px;align-items:center;min-width:0}.wp>div:last-child{min-width:0}
+.wp .av{width:36px;height:36px;font-size:14px;flex:none;background:var(--card)}.av.fa{border-radius:6px}
+.wp b{font-weight:600}.wp .t{font-size:12px;color:var(--steel);overflow:hidden;text-overflow:ellipsis}
+.acts{display:flex;flex-wrap:wrap;gap:6px}
+.ib{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line-2);border-radius:999px;padding:7px 12px;font:600 13px/1 var(--sans);text-decoration:none;background:var(--card);color:var(--ink);cursor:pointer}
+.ib:hover{border-color:var(--ink)}.ib.call{background:var(--flame);border-color:var(--flame);color:#fff}.ib.call:hover{background:var(--flame-ink);border-color:var(--flame-ink)}
+.who.big{padding:16px;border-left-width:3px}.who.big .wp .av{width:52px;height:52px;font-size:19px}.who.big .wp b{font:400 22px/1.15 var(--serif)}.who.big .wp .t{font-size:13px;white-space:normal}
+.prow{grid-template-columns:44px minmax(0,1fr) 300px}.pr2{display:flex;flex-direction:column;gap:8px;min-width:0}.pact{display:flex;gap:6px}.pact .btn{flex:1;justify-content:center;white-space:nowrap}.pact .stg{max-width:130px}
+.pt{font-size:13px;color:var(--steel);margin-top:6px}.pw{color:var(--ink)}
+.btn svg{vertical-align:-2px}
+.due{display:grid;gap:0;border-top:1px solid var(--line)}.due a{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:12px;padding:10px 4px;border-bottom:1px solid var(--line);text-decoration:none;align-items:baseline}
+.due a span{font-weight:600}.due a em{font-style:normal;color:var(--steel);font-size:13px}.due a.late b{color:#fff;background:var(--flame);padding:2px 6px;border-radius:2px}
+.ph h1{font-size:clamp(30px,3.6vw,44px);margin:4px 0}.phr{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ptabs{position:sticky;top:var(--hh,63px);background:var(--paper);z-index:4}
+.sprh{grid-template-columns:minmax(0,1fr) 380px}.why.big{font:400 20px/1.4 var(--serif);margin:14px 0 0;max-width:720px}
+.glance{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border:1px solid var(--line);margin:22px 0 0;background:var(--card)}
+.glance>div{padding:12px 14px;border-right:1px solid var(--line);min-width:0}.glance>div:last-child{border-right:0}
+.glance span{display:block;font:600 10px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--steel)}.glance b{display:block;font:400 21px/1.2 var(--serif);margin:4px 0 2px}.glance b.hot{color:var(--flame-ink)}
+.glance small{display:block;font-size:12px;color:var(--steel);line-height:1.35}.glance .stg{width:100%;margin:4px 0}
+.sbar{position:fixed;left:0;right:0;top:var(--hh,63px);z-index:4;display:flex;align-items:center;gap:10px;background:var(--paper);border-bottom:1px solid var(--line);padding:10px max(24px,calc((100vw - 1272px) / 2));box-shadow:0 8px 20px rgba(0,0,0,.06);transform:translateY(-140%);visibility:hidden;transition:transform .2s,visibility .2s}.sbar.on{transform:none;visibility:visible}
+.sbar>b{font:400 18px/1.2 var(--serif);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40%}.sbar .t{font-size:13px;color:var(--steel);white-space:nowrap}.sbar .stg{max-width:150px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:4px 24px}
+.qbars{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:8px;align-items:end;border-bottom:1px solid var(--ink);padding-top:10px}
+.qb{text-align:center;font-size:12px;color:var(--steel)}.qb b{display:block;font:400 20px var(--serif);color:var(--ink)}.qb.now span{color:var(--flame-ink);font-weight:600}
+.qc{height:150px;display:flex;flex-direction:column-reverse;gap:2px}.qc i{display:block;border-radius:2px 2px 0 0}.qc .a{background:var(--flame)}.qc .b{background:var(--flame-wash);border:1px solid var(--line-2)}
+.tw{overflow-x:auto}.ros.lt td:first-child{font-weight:600}.ros.lt td{white-space:nowrap}
+.pbar{display:inline-block;width:80px;height:6px;background:var(--paper-2);border-radius:3px;margin-right:8px;vertical-align:middle;overflow:hidden}.pbar i{display:block;height:100%;background:var(--ink)}
+.kal{display:grid;border-top:1px solid var(--line)}.kal a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.kal b{font-weight:600}.kal span{grid-column:1;font-size:13px;color:var(--steel)}.kal em{grid-row:1/3;grid-column:2;align-self:center;font-style:normal;font:600 12px var(--sans);color:var(--flame-ink)}
+@media (max-width:1100px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.prow{grid-template-columns:44px minmax(0,1fr) 260px}.glance{grid-template-columns:repeat(3,minmax(0,1fr))}.glance>div{border-bottom:1px solid var(--line)}}
+@media (max-width:980px){.hhero{grid-template-columns:minmax(0,1fr)}.sprh{grid-template-columns:minmax(0,1fr)}.prow{grid-template-columns:44px minmax(0,1fr)}.pr2{grid-column:2}.qbars{gap:4px}.qb span{font-size:10px}}
+@media (max-width:640px){.cgrid{grid-template-columns:minmax(0,1fr)}.kstrip{display:flex;overflow-x:auto;scrollbar-width:none}.kstrip>*{flex:0 0 auto;min-width:112px}.kstrip b{font-size:24px}
+ .ptabs{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+ .glance{grid-template-columns:repeat(2,minmax(0,1fr))}.glance>div:nth-child(2n){border-right:0}
+ .sbar{position:fixed;top:auto;bottom:0;left:0;right:0;margin:0;transform:none;visibility:visible;padding:10px 16px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line-2);border-bottom:0;box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+ .sbar>b,.sbar>.t,.sbar>.sp{display:none}.sbar .acts{flex:1;flex-wrap:nowrap}.sbar .ib{flex:1;justify-content:center}.sbar .stg{max-width:120px}
+ body.onspr .wrap{padding-bottom:90px}.due a{grid-template-columns:minmax(0,1fr)}.due a em{font-size:12px}
+ .hhero h1{font-size:36px}.qbars{grid-template-columns:repeat(11,minmax(26px,1fr));overflow-x:auto}.pact .stg{max-width:none;flex:1}
+ .top .sw.sq .x,.top .sw.pp .x{display:none}.top .sw{padding:8px 10px}.mchips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-16px;padding-right:16px}.mchips .cat{flex:none}.ph .phr{width:100%}.ph #scope{flex:1}}
+@media print{.sbar,.who .acts,.glance .noprint{display:none!important}.glance{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.sr .sc{flex:none}.sr a{text-decoration:none}
+.wp b,.who.big .wp b,.glance b,.ccn,.pn,.sr b{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -180,6 +258,8 @@ ol.ag{margin:6px 0 0;padding-left:20px}ol.ag li{margin-bottom:4px}
   <a class="brand" href="#/" aria-label="Bromic Sales Hub, home"><img class="dk" src="../../images/portfolio/bromic-logo.png" alt="Bromic Heating"><img class="lt" src="../../images/portfolio/bromic-logo-white.png" alt="" aria-hidden="true"><span class="rule" aria-hidden="true"></span><span class="lockup"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mark"/></svg>Sales Hub</span></a>
   <span class="sp"></span>
   <a class="sw pp" href="#/pipe/all/hot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg><span class="x">Pipeline</span></a>
+  <a class="sw sq" href="#/s" aria-label="Search"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span class="x">Search</span></a>
+  <a class="sw sd" href="#/lead">Leader view</a>
   <a class="sw sd" href="#/training">Training</a>
   <a class="sw sd" href="../../#/specdesk">Spec Desk</a>
   <a class="sw" href="../../#/home" title="Switch to the Content Hub"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h13M13 3l4 4-4 4M20 17H7M11 13l-4 4 4 4"/></svg><span class="x">Content Hub</span></a>
@@ -220,9 +300,9 @@ const homeBtn = `<a class="btn" href="#/"><svg viewBox="0 0 24 24" width="14" he
 function home() {
   const nAcc = SH.cities.reduce((s, c) => s + accOf(c, 'commercial').length + accOf(c, 'residential').length, 0);
   const nT = SH.markets.reduce((s, m) => s + m.terr.length, 0);
-  return `<div class="head"><div><div class="lbl">Bromic Heating · Global sales</div><h1 style="font-size:clamp(34px,4.4vw,52px)">Markets &amp; Segments</h1><div class="sub">Every market by segment, its territories and its priority cities. Open a cell to plan it.</div></div>
+  return `${window.PV ? `<div class="hhero"><div><div class="lbl">Bromic Heating · Global sales</div><h1>Sales Hub</h1><div class="sub">Who to call this week, what to say, and every market's plan.</div></div>${PV.searchBox()}</div>${PV.today()}` : ''}
+  <div class="head" style="margin-top:34px"><div><div class="lbl">Plan</div><h2 class="h2b">Markets &amp; Segments</h2><div class="sub">Every market by segment, its territories and its priority cities. Open a cell to plan it.</div></div>
   <div class="stats"><div><b>${SH.markets.length}</b><span>markets</span></div><div><b>${nT}</b><span>territories</span></div><div><b>${SH.cities.length}</b><span>priority cities</span></div><div><b>${nAcc}</b><span>named accounts</span></div></div></div>
-  ${window.PIPE ? `<div class="band"><div><div class="lbl">Spec pipeline</div><h2>${window.PIPE.projects.length} real projects in ${Object.keys(window.PIPE.cities).length} cities</h2><div class="sub">${window.PIPE.projects.filter((p) => p.s === 'A').length} priority A · ${window.PIPE.projects.filter((p) => p.wc).length} with the window closing · ${window.PIPE.firms.filter((f) => f.cities.length > 1).length} firms working in more than one city. A lead report for every project.</div></div><div class="crumbs" style="margin:0"><a class="btn pri" href="#/pipe/all/hot">Hot list</a><a class="btn" href="#/pipe/all/firms">Key accounts</a><a class="btn" href="#/pipe/all/windows">Windows</a><a class="btn" href="#/training">Sales training</a></div></div>` : ''}
   <div class="grid" role="table" aria-label="Markets by segment"><div class="gh gh0" role="columnheader">Market</div>${SEGS.map(([, n]) => `<div class="gh" role="columnheader">${n}</div>`).join('')}
   ${SH.markets.map((m) => { const cs = citiesOf(m.id); return `<div class="gm" role="rowheader"><div class="mk">${mini(m.id)}<div><b>${esc(m.n)}</b><small>${m.terr.length} territor${m.terr.length > 1 ? 'ies' : 'y'} · ${cs.length} cities</small></div></div></div>`
     + SEGS.map(([k]) => { const [st, cls] = status(m.id, k), acc = cs.reduce((s, c) => s + accOf(c, k).length, 0), p1 = cs.filter((c) => c.priority === 1).map((c) => c.city);
@@ -287,7 +367,7 @@ function city(id, seg) {
     <h3 style="margin-top:26px">Rules on outdoor heat <span class="l">${(c.regs || []).length} found</span></h3>${(c.regs || []).length ? c.regs.map((r) => `<div class="reg">${esc(r.text)} <span class="src">${lnk(r.src)}</span></div>`).join('') + '<p class="sub" style="font-size:14px;margin:6px 0 0">Where gas heaters are restricted, lead with electric: Tungsten and Platinum Smart-Heat with Affinity controls.</p>' : '<p class="empty">No heater-specific rule found in public sources. Confirm with the local council before quoting.</p>'}
    </section>
    <section><h3>Who to call <span class="l">${acc.length} accounts</span></h3>${acc.length ? acc.map((a) => `<div class="acc"><div class="av">${esc(ini(a.n))}</div><div><b>${esc(a.n)}</b> <span class="t">· ${esc(a.type || '')}</span><div class="h">${esc(a.why || '')}</div><div class="src">${lnk(a.src)}${a.sid ? ` · <a href="../../#/specdesk" data-sd="${a.sid}">Open in the Spec Desk</a>` : ''}</div></div></div>`).join('') : '<p class="empty">No named accounts yet.</p>'}
-    <p class="sub" style="font-size:13px">Names of people: from each firm's team page or LinkedIn, never stored here.</p></section>
+    <p class="sub" style="font-size:13px">Named people, with their work numbers, are on each project's lead report below.</p></section>
   </div>
   <div class="g2">
    <section><h3>Sizing example <span class="l">first pass</span></h3>${sizing(c, seg)}</section>
@@ -307,11 +387,19 @@ function route() {
   if (h[0] === 'training' && window.TV) html = TV.page();
   else if (h[0] === 'pipe' && PVx) html = PVx.pipe(h[1] || 'all', h[2] || 'hot');
   else if (h[0] === 'p' && PVx) html = PVx.spr(h[1]);
+  else if (h[0] === 'f' && PVx) html = PVx.firm(h[1]);
+  else if (h[0] === 'lead' && PVx) html = PVx.leader();
+  else if (h[0] === 's' && PVx) html = `<div class="crumbs">${homeBtn}</div><div class="head"><div><div class="lbl">Search</div><h1 style="font-size:clamp(32px,4vw,48px)">Find anyone, anything</h1><div class="sub">Projects, people, firms and cities across every market.</div></div></div>${PVx.searchBox(true)}`;
   else if (h[0] === 'm') html = market(h[1], h[2] === 'residential' ? 'residential' : 'commercial', h[3]);
   else if (h[0] === 'c') html = city(h[1], h[2] === 'residential' ? 'residential' : 'commercial');
   else html = home();
   const same = route.last === location.hash; route.last = location.hash; view.innerHTML = html; if (!same) window.scrollTo(0, 0);
-  document.title = (h[0] === 'p' && window.PIPE ? 'SPR: ' + ((window.PIPE.projects.find((x) => x.id === h[1]) || {}).n || '') + ' · ' : h[0] === 'pipe' ? 'Spec Pipeline · ' : '') + (h[0] === 'c' ? (SH.cities.find((x) => x.id === h[1]) || {}).city + ' · ' : h[0] === 'm' ? (M(h[1]) || {}).n + ' · ' : '') + 'Bromic Sales Hub';
+  document.documentElement.style.setProperty('--hh', document.querySelector('.top').offsetHeight + 'px');
+  document.body.classList.toggle('onspr', h[0] === 'p');
+  const pp = document.querySelector('.sw.pp'); if (pp && PVx) pp.href = `#/pipe/${PVx.myMkt()}/hot`;
+  document.querySelectorAll('.top .sw').forEach((a) => a.toggleAttribute('aria-current', a.getAttribute('href') === '#/' + h[0] || (h[0] === 'pipe' && a.classList.contains('pp'))));
+  if (h[0] === 's') { const g = document.getElementById('gq'); if (g) g.focus(); }
+  document.title = (h[0] === 'p' && window.PIPE ? 'Lead report: ' + ((window.PIPE.projects.find((x) => x.id === h[1]) || {}).n || '') + ' · ' : h[0] === 'pipe' ? 'Spec Pipeline · ' : '') + (h[0] === 'c' ? (SH.cities.find((x) => x.id === h[1]) || {}).city + ' · ' : h[0] === 'm' ? (M(h[1]) || {}).n + ' · ' : '') + 'Bromic Sales Hub';
 }
 view.addEventListener('click', (e) => {
   const sd = e.target.closest('[data-sd]'); if (sd) { e.preventDefault(); location.href = '../spec-desk/index.html#deep-' + sd.dataset.sd; return; }
