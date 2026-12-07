@@ -294,3 +294,11 @@ npm run build    # app/dist — the Content Hub, self-contained
 ## Commit trailer
 
 Never put a model identifier in commits or files.
+
+## Spec Rep Desk (owner, 7 Dec 2026)
+
+`#/specdesk` (tab "Spec Desk", `specDeskPage()` in app.js) embeds `apps/spec-desk/index.html`, copied to the build by `build.mjs`.
+A spec rep's desk: an account one-pager (snapshot, roles to call, past projects, pipeline, sizing with controls, outreach plan,
+email) and a deep dive per account. **Australia: 100 real accounts** in `apps/spec-desk/au-accounts.js` (researched Dec 2026,
+every project linked to its source, roles only, no names; seats are the rep's to enter; metric sizing; AU coverage `[[VERIFY]]`).
+**US: fictional sample data**, labelled. Mock-up images in `apps/spec-desk/mock/` (AI concepts, not for publication). Not reviewed.
