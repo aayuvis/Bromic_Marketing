@@ -1,0 +1,65 @@
+// Builds apps/sales-hub/pipeline.js from the researched city files (one JSON per city, see the research brief):
+//   node apps/sales-hub/tools/build-pipeline.mjs <dir with <city-id>.json>
+// Joins each project to its city, market and territory; rolls firms up across cities (one relationship, many jobs);
+// parses the opening year for the window timeline; refuses a project without a source.
+import fs from 'node:fs';
+import path from 'node:path';
+const HERE = path.dirname(new URL(import.meta.url).pathname);
+const dir = process.argv[2]; if (!dir) throw new Error('usage: build-pipeline.mjs <dir>');
+globalThis.window = {}; await import(path.join(HERE, '..', 'data.js')); const SH = globalThis.window.SH;
+const CAT = 'HRMSWCVP', PH = ['Design', 'Approved', 'Under construction', 'Fit-out', 'Opened'];
+const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\(.*?\)/g, ' ')
+  .replace(/&/g, ' and ').replace(/\b(the|inc|llc|ltd|limited|pty|gmbh|ag|bv|ab|as|spa|s\.p\.a|co|company|group|studio|studios|architects?|architecture|arquitectos|design|associates|partners|international|landscape)\b/g, ' ')
+  .replace(/[^a-z0-9]+/g, ' ').trim();
+const known = (v) => v && !/^(unknown|not published|n\/a|none|tbc|tbd)|not (yet )?(named|published|known|appointed|confirmed)|to be (named|appointed|confirmed)/i.test(String(v).trim());
+// One team field can hold several firms: "Snøhetta and Hassell; Arup". Keep "Skidmore, Owings & Merrill" whole (an ampersand joins one name).
+const split = (v) => (known(v) ? String(v).replace(/\(.*?\)/g, '').split(/&/.test(v) ? /;|\s\/\s/ : /;|\s\/\s|\s+and\s+|,\s+(?=[A-Z])/).map((x) => x.trim()).filter((x) => known(x) && x.length > 2) : []);
+const yearOf = (s) => {
+  const m = String(s || '').match(/(?:(Q[1-4])|(H[12])|(spring|summer|autumn|fall|winter|early|mid|late|end))?[\s-]*(20[2-3]\d)/i);
+  if (!m) return null; const y = +m[4];
+  const q = m[1] ? +m[1][1] : m[2] ? (m[2][1] === '1' ? 1.5 : 3.5) : m[3] ? ({ spring: 2, summer: 3, autumn: 4, fall: 4, winter: 1, early: 1.5, mid: 2.5, late: 4, end: 4 })[m[3].toLowerCase()] : 2.5;
+  return +(y + (q - 1) / 4).toFixed(2);
+};
+const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json') && !f.startsWith('_'));
+const out = { built: new Date().toISOString().slice(0, 10), cities: {}, projects: [], firms: [] };
+const firmMap = new Map(), warn = [];
+const addFirm = (f, city) => {
+  const k = norm(f.n); if (!k) return null;
+  let r = firmMap.get(k);
+  if (!r) { r = { k, n: f.n.replace(/\s*\(.*?\)\s*$/, ''), kind: new Set(), loc: {}, web: '', focus: '', roles: '', src: new Set(), cities: new Set(), projects: new Set() }; firmMap.set(k, r); }
+  if (f.kind) String(f.kind).split(/[,/|]/).map((x) => x.trim()).filter(Boolean).forEach((x) => r.kind.add(x));
+  if (f.loc) r.loc[city] = f.loc; if (f.web && !r.web) r.web = String(f.web).replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+  if (f.focus && f.focus.length > r.focus.length) r.focus = f.focus; if (f.roles && !r.roles) r.roles = f.roles;
+  if (f.src) r.src.add(f.src); r.cities.add(city); return r;
+};
+const ROLE = { arch: 'Architect', interiors: 'Interiors', landscape: 'Landscape', local: 'Architect', developer: 'Developer', operator: 'Operator', gc: 'Contractor' };
+for (const f of files) {
+  const d = JSON.parse(fs.readFileSync(path.join(dir, f)));
+  const id = d.city || f.replace(/\.json$/, ''), c = SH.cities.find((x) => x.id === id);
+  if (!c) { warn.push('no city ' + id); continue; }
+  out.cities[id] = { zones: d.zones || {}, gaps: d.gaps || [] };
+  for (const fm of d.firms || []) addFirm(fm, id);
+  const seen = new Set();
+  for (const p of d.projects || []) {
+    if (!p.src || !p.src.length) { warn.push(`${id}: ${p.n} has no source, dropped`); continue; }
+    let pid = (p.id || norm(p.n).replace(/ /g, '-')).toLowerCase().replace(/[^a-z0-9-]/g, '-').replace(/-+/g, '-').slice(0, 60);
+    pid = id.split('-')[0] + '-' + pid.replace(new RegExp('^' + id.split('-')[0] + '-'), ''); if (seen.has(pid)) pid += '-2'; seen.add(pid);
+    const ph = PH.find((x) => String(p.ph || '').toLowerCase().startsWith(x.toLowerCase().slice(0, 6))) || p.ph || 'Design';
+    const team = p.team || {};
+    const firms = [];
+    for (const [role, v] of Object.entries(team)) for (const n of split(v)) {
+      if (role === 'other') continue;
+      const r = addFirm({ n, kind: ROLE[role] }, id); if (r) { r.projects.add(pid); firms.push([role, r.k]); }
+    }
+    out.projects.push({ id: pid, city: id, m: c.m, t: c.t, n: p.n, a: p.a || '', z: p.z || '', c: CAT.includes(p.c) ? p.c : 'H', ph,
+      open: p.open || '', yr: yearOf(p.open), s: ph === 'Opened' ? 'R' : (['A', 'B', 'C'].includes(p.s) ? p.s : 'B'), wc: !!p.wc && ph !== 'Opened', hot: p.hot || null, rv: !!p.rv,
+      d: p.d || '', o: p.o || '', zones: (p.zones || []).slice(0, 6).map((z, i) => ({ k: 'ABCDEF'[i], label: z.label, type: z.type || 'terrace', cover: ['open', 'partly', 'covered'].includes(z.cover) ? z.cover : 'partly', area: typeof z.area_m2 === 'number' ? z.area_m2 : null, basis: z.basis || 'assumed', note: z.note || '' })),
+      team, firms, facts: (p.facts || []).slice(0, 8), timeline: p.timeline || [], why: p.why || '', angle: p.angle || '', first: p.first || '', verify: p.verify || '', src: p.src });
+  }
+}
+// Firms a project names but the city list did not describe still get a row; firms with no project stay as city accounts.
+out.firms = [...firmMap.values()].map((r) => ({ k: r.k, n: r.n, kind: [...r.kind], loc: r.loc, web: r.web, focus: r.focus, roles: r.roles, src: [...r.src], cities: [...r.cities], projects: [...r.projects] }))
+  .sort((a, b) => b.projects.length - a.projects.length || b.cities.length - a.cities.length || a.n.localeCompare(b.n));
+fs.writeFileSync(path.join(HERE, '..', 'pipeline.js'), '// Sales Hub spec pipeline: real projects and firms researched Dec 2026 from public sources (each project linked to its sources).\n// Generated by tools/build-pipeline.mjs. Firms and roles only: no individual is named.\nwindow.PIPE = ' + JSON.stringify(out) + ';\n');
+console.log('cities', Object.keys(out.cities).length, 'projects', out.projects.length, 'firms', out.firms.length, 'multi-city firms', out.firms.filter((f) => f.cities.length > 1).length);
+warn.forEach((w) => console.log('warn:', w));
