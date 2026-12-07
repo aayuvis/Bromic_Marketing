@@ -15,6 +15,23 @@ def low_c(t):
     if not n or not u: return None
     v = float(n.group(2)) * (-1 if n.group(1) else 1)
     return (v - 32) * 5 / 9 if u.group(1) == 'F' else v
+# Fill-in passes (_fill*.json): add accounts to a city's segment (deduped by name) and fill an empty scene.
+for f in sorted(glob.glob(os.path.join(src, '_fill*.json'))):
+    for p in json.load(open(f)):
+        c = next((x for x in cities if x['id'] == p['id']), None)
+        if not c: print('fill: no city', p['id']); continue
+        for seg in ('commercial', 'residential'):
+            s = c.setdefault(seg, {}); add = p.get(seg) or {}
+            names = {a['n'].lower() for a in s.get('accounts') or []}
+            s['accounts'] = (s.get('accounts') or []) + [a for a in add.get('accounts', []) if a['n'].lower() not in names]
+            for k in ('scene', 'areas', 'channel', 'hotspots'):
+                if not s.get(k) and add.get(k): s[k] = add[k]
+            s['src'] = list(dict.fromkeys((s.get('src') or []) + (add.get('src') or [])))
+        c['regs'] = (c.get('regs') or []) + [r for r in p.get('regs', []) if r['src'] not in {x['src'] for x in c.get('regs') or []}]
+# Australia keeps the Spec Desk's climate classes (VIC and SA cool, ACT and TAS cold)
+AUCL = {'melbourne': 'cool', 'adelaide': 'cool', 'canberra': 'cold', 'hobart': 'cold'}
+for c in cities:
+    if c['id'] in AUCL: c['clim'] = AUCL[c['id']]
 seen = set()
 for c in cities:
     assert c['id'] not in seen, c['id']; seen.add(c['id'])
