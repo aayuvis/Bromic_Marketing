@@ -329,6 +329,10 @@ per key city: LA + Orange County, NYC, Toronto, Vancouver, London, Melbourne, Ch
 city permit open data (Socrata/ArcGIS), Texas TDLR TABS, the London Planning Datahub, City of Melbourne's Development Activity
 Monitor, NSW planning panels, YIMBY feeds. **Firm pages are grouped by market** (the market the rep came from first; a person is
 placed by the project they were found on), and a call button never dials a firm line from another country (`localLine`).
+**Corrections** live in `apps/sales-hub/tools/corrections.json` (owner, 7 Dec 2026: "do the corrections"), applied at every build:
+per project id `team` (replaces a role), `set` (phase, opening, score), `fact` (shown first, with its source), `verify`, `drop`
+(a sourced duplicate); per firm key `web` ('' clears a wrong site). Every change carries a source; an unsourced doubt is a `verify`
+line only. Researchers can hand in `<group>-fixes.json` (read with `FIXES=<dir>`); fold them into corrections.json so they persist.
 **Names (owner, 7 Dec 2026: "there is no such rule of no names for the sales hub"):** the Sales Hub names the architects and other
 contacts on each project, with published work contact details (title, firm main line, published work email, public LinkedIn),
 each with the source where the name and title were seen and a status (confirmed · firm lead · likely). Never personal or home
