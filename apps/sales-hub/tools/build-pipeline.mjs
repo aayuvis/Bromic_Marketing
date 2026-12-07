@@ -1,11 +1,12 @@
 // Builds apps/sales-hub/pipeline.js from the researched city files (one JSON per city, see the research brief):
-//   node apps/sales-hub/tools/build-pipeline.mjs <dir with <city-id>.json>
+//   node apps/sales-hub/tools/build-pipeline.mjs <dir with <city-id>.json> [<more dirs>...]
+// Several dirs merge by city (a deeper research pass adds projects); a project already seen by name is skipped.
 // Joins each project to its city, market and territory; rolls firms up across cities (one relationship, many jobs);
 // parses the opening year for the window timeline; refuses a project without a source.
 import fs from 'node:fs';
 import path from 'node:path';
 const HERE = path.dirname(new URL(import.meta.url).pathname);
-const dir = process.argv[2]; if (!dir) throw new Error('usage: build-pipeline.mjs <dir>');
+const dirs = process.argv.slice(2); if (!dirs.length) throw new Error('usage: build-pipeline.mjs <dir> [<dir>...]');
 globalThis.window = {}; await import(path.join(HERE, '..', 'data.js')); const SH = globalThis.window.SH;
 const CAT = 'HRMSWCVP', PH = ['Design', 'Approved', 'Under construction', 'Fit-out', 'Opened'];
 const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\(.*?\)/g, ' ')
@@ -20,7 +21,16 @@ const yearOf = (s) => {
   const q = m[1] ? +m[1][1] : m[2] ? (m[2][1] === '1' ? 1.5 : 3.5) : m[3] ? ({ spring: 2, summer: 3, autumn: 4, fall: 4, winter: 1, early: 1.5, mid: 2.5, late: 4, end: 4 })[m[3].toLowerCase()] : 2.5;
   return +(y + (q - 1) / 4).toFixed(2);
 };
-const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json') && !f.startsWith('_'));
+const byCity = new Map();
+for (const dir of dirs) for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json') && !x.startsWith('_'))) {
+  let d; try { d = JSON.parse(fs.readFileSync(path.join(dir, f))); } catch (e) { console.log('warn: unreadable', dir, f); continue; }
+  const id = d.city || f.replace(/\.json$/, ''), m = byCity.get(id);
+  if (!m) { byCity.set(id, { city: id, zones: { ...(d.zones || {}) }, projects: [...(d.projects || [])], firms: [...(d.firms || [])], gaps: [...(d.gaps || [])] }); continue; }
+  Object.entries(d.zones || {}).forEach(([k, v]) => { if (!m.zones[k]) m.zones[k] = v; });
+  const have = new Set(m.projects.map((p) => norm(p.n)));
+  for (const p of d.projects || []) if (!have.has(norm(p.n))) { have.add(norm(p.n)); m.projects.push(p); }
+  m.firms.push(...(d.firms || [])); m.gaps.push(...(d.gaps || []));
+}
 const out = { built: new Date().toISOString().slice(0, 10), cities: {}, projects: [], firms: [] };
 const firmMap = new Map(), warn = [];
 const addFirm = (f, city) => {
@@ -33,9 +43,8 @@ const addFirm = (f, city) => {
   if (f.src) r.src.add(f.src); r.cities.add(city); return r;
 };
 const ROLE = { arch: 'Architect', interiors: 'Interiors', landscape: 'Landscape', local: 'Architect', developer: 'Developer', operator: 'Operator', gc: 'Contractor' };
-for (const f of files) {
-  const d = JSON.parse(fs.readFileSync(path.join(dir, f)));
-  const id = d.city || f.replace(/\.json$/, ''), c = SH.cities.find((x) => x.id === id);
+for (const d of byCity.values()) {
+  const id = d.city, c = SH.cities.find((x) => x.id === id);
   if (!c) { warn.push('no city ' + id); continue; }
   out.cities[id] = { zones: d.zones || {}, gaps: d.gaps || [] };
   for (const fm of d.firms || []) addFirm(fm, id);
