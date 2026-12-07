@@ -100,9 +100,9 @@ function vFirms(firms, scope) {
      <div class="src">${f.src.slice(0, 2).map((u) => lnk(u)).join(' · ')}</div></article>`; }).join('') || '<p class="empty">No firms here yet.</p>'}</div>`;
 }
 function vWindows(A) {
-  const l = A.filter((p) => p.yr).sort((a, b) => a.yr - b.yr), x0 = 2026, x1 = 2030.5, W = 1000, L = 300, rh = 26, H = l.length * rh + 40;
+  const l = A.filter((p) => p.yr && p.yr >= NOW).sort((a, b) => a.yr - b.yr), past = A.filter((p) => p.yr && p.yr < NOW), x0 = 2026.5, x1 = 2030.5, W = 1000, L = 300, rh = 26, H = l.length * rh + 40;
   const X = (y) => L + (Math.min(Math.max(y, x0), x1) - x0) / (x1 - x0) * (W - L - 10);
-  const yrs = []; for (let y = x0; y <= 2030; y++) yrs.push(y);
+  const yrs = []; for (let y = 2027; y <= 2030; y++) yrs.push(y);
   const none = A.length - l.length;
   return `<p class="intro">When each project opens, and the window when heat is decided: assumed here as 18 to 6 months before opening (design development to the FF&amp;E and electrical packages). Projects whose shaded window has already started are the ones to call now.</p>
   <div class="tl"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Opening dates and spec windows">
@@ -112,6 +112,7 @@ function vWindows(A) {
      return `<a href="#/p/${p.id}"><text x="${L - 10}" y="${y + 13}" text-anchor="end" class="tn">${esc(p.n.length > 40 ? p.n.slice(0, 38) + '…' : p.n)}</text>
       <rect x="${a}" y="${y + 3}" width="${Math.max(b - a, 2)}" height="14" rx="2" class="${open ? 'win on' : 'win'}"/><circle cx="${X(p.yr)}" cy="${y + 10}" r="5" class="od s${p.s}"/></a>`; }).join('')}
   </svg></div><div class="lgd"><span><i class="sw1"></i>spec window, open now</span><span><i class="sw2"></i>spec window, later</span><span><i class="sw3"></i>opening</span></div>
+  ${past.length ? `<section class="pgrp"><h2>Published date already passed <small>${past.length}</small></h2><p class="intro">The date a source gave has passed while the project is still listed as not open: it slipped, or it is opening now. Confirm before calling; if it has opened, it is a retrofit lead.</p><div class="fps">${past.map((p) => `<a href="#/p/${p.id}">${badge(p)} ${esc(p.n)} · ${esc(CITY(p.city).city)} · ${esc(p.open)}</a>`).join('')}</div></section>` : ''}
   ${none ? `<p class="note">${none} project${none === 1 ? ' has' : 's have'} no published opening date and ${none === 1 ? 'is' : 'are'} left off the chart.</p>` : ''}`;
 }
 function vTracker(scope) {
