@@ -101,7 +101,7 @@ if (process.env.ACCOUNTS && fs.existsSync(process.env.ACCOUNTS)) {
     for (const a of d.accounts || []) {
       a.src = (Array.isArray(a.src) ? a.src : [a.src]).filter((u) => /^https?:\/\//.test(String(u || ''))); const k = norm(a.n); if (!k || !a.src.length) { warn.push('account without name or source: ' + (a.n || '?')); continue; }
       let r = fk.get(k);
-      if (!r) { r = { k, n: a.n, kind: [], loc: {}, web: '', focus: '', roles: '', src: [], cities: [], projects: [], phone: '', email: '', emails: [], address: '', csrc: '', people: [] }; fk.set(k, r); out.firms.push(r); }
+      if (!r) { const c = CON.firms[k] || {}; r = { k, n: a.n, kind: [], loc: {}, web: '', focus: '', roles: '', src: [], cities: [], projects: [], phone: c.phone || '', email: mails(c.email)[0] || '', emails: mails(c.email), address: c.address || '', csrc: c.src || '', people: (c.people || []).filter(person).map(clean) }; fk.set(k, r); out.firms.push(r); }
       const role = kind === 'architect' ? 'Architect' : 'Operator'; if (!r.kind.includes(role)) r.kind.push(role);
       if (!r.web && /\./.test(a.web || '')) r.web = String(a.web).replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
       if (!r.phone && a.phone) r.phone = String(a.phone); if (!r.emails.length && mails(a.email).length) { r.emails = mails(a.email); r.email = r.emails[0]; }
