@@ -154,7 +154,7 @@ Type is the Lookbook 2026's: **Didot** headlines (GFS Didot bundled in `app/src/
 pages, ink and steel, flame `#EF4123` on small labels and rules only. Never Georgia, never an ivory page. The Hub, the tools and the PDFs
 share this system (`app/src/styles.css`, `tools/_shared/brand.css`, `app/scripts/pdf.mjs`). No screen, PDF, button or code comment
 shown to a user says "Claude": feedback and edits go "to the content team".
-**No people's names in the Hub or what it generates** (owner, 15 Nov 2026): owners, reviewers and `[[VERIFY: … — team]]` notes
+**No people's names in the Hub or what it generates** (owner, 15 Nov 2026; the Sales Hub is the exception, see below): owners, reviewers and `[[VERIFY: … — team]]` notes
 name a team from `data/team-roles.json` (`python3 scripts/roles.py` replaces names). Public spokespeople quoted in Bromic's own
 published posts keep their attribution; homeowners are never named.
 
@@ -302,3 +302,21 @@ A spec rep's desk: an account one-pager (snapshot, roles to call, past projects,
 email) and a deep dive per account. **Australia: 100 real accounts** in `apps/spec-desk/au-accounts.js` (researched Dec 2026,
 every project linked to its source, roles only, no names; seats are the rep's to enter; metric sizing; AU coverage `[[VERIFY]]`).
 **US: fictional sample data**, labelled. Mock-up images in `apps/spec-desk/mock/` (AI concepts, not for publication). Not reviewed.
+
+## Sales Hub (owner, 7 Dec 2026)
+
+`apps/sales-hub/index.html`, opened from the "Sales Hub" pill in the Hub's tab row (`#/sales` redirects there); it replaces the
+whole page and switches back with "Content Hub". Home: 10 markets × Commercial/Residential with a status per cell; each opens a
+market map with its territories (US 4, Canada 2, Australia 2, the rest 1: proposed, `tools/build-data.mjs`) and priority cities,
+each with a sourced assessment (`data.js`, from `tools/merge.py`). **Spec pipeline** (`#/pipe/<scope>/<tab>`, `pipe.js`,
+data `pipeline.js` from `tools/build-pipeline.mjs <city files>` with `CONTACTS=<dir>`): real projects per priority city
+(hot list, projects, retrofit, firm roll-up across cities, windows, contacts, my pipeline, method), and a **Spec lead report**
+for every project (`#/p/<id>`): verdict, zone schematic, sizing per zone with the calculation model and Affinity controls,
+team and contacts, timeline, order of operations with lines, first email, sources, print. The tracker (stage, next step, notes,
+areas) lives in the browser only (`localStorage`), exported as CSV. **Sales training** moved here from the Content Hub
+(owner, 7 Dec 2026): `#/training` (`train.js`, data written by the Hub build as `dist/apps/sales-hub/training.js`; decks served
+from `dist/training`); the Hub's `#/training` redirects.
+**Names (owner, 7 Dec 2026: "there is no such rule of no names for the sales hub"):** the Sales Hub names the architects and other
+contacts on each project, with published work contact details (title, firm main line, published work email, public LinkedIn),
+each with the source where the name and title were seen and a status (confirmed · firm lead · likely). Never personal or home
+details, never a guessed email. The Content Hub's no-names rule still holds everywhere else. Not reviewed.
