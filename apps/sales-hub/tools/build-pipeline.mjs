@@ -13,8 +13,12 @@ const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-
   .replace(/&/g, ' and ').replace(/\b(the|inc|llc|ltd|limited|pty|gmbh|ag|bv|ab|as|spa|s\.p\.a|co|company|group|studio|studios|architects?|architecture|arquitectos|design|associates|partners|international|landscape)\b/g, ' ')
   .replace(/[^a-z0-9]+/g, ' ').trim();
 const known = (v) => v && !/^(unknown|not published|n\/a|none|tbc|tbd)|not (yet )?(named|published|known|appointed|confirmed)|to be (named|appointed|confirmed)/i.test(String(v).trim());
+// A bare word such as "Development" or "Group" is not an account (it would merge unrelated firms).
+const GENERIC = /^(the )?(development|developments|developer|group|holdings|partners|associates|architects?|design|studio|hospitality|hotels?|resorts?|residences|construction|builders?|landscape|interiors?|operator|owner|private|council|city|trust|ltd|llc|inc)\.?$/i;
 // One team field can hold several firms: "Snøhetta and Hassell; Arup". Keep "Skidmore, Owings & Merrill" whole (an ampersand joins one name).
-const split = (v) => (known(v) ? String(v).replace(/\(.*?\)/g, '').split(/&|Warren and Mahoney|and (Partners|Associates|Co\b|Sons)/i.test(v) ? /;|\s\/\s/ : /;|\s\/\s|\s+and\s+|,\s+(?=[A-Z])/).map((x) => x.trim()).filter((x) => known(x) && x.length > 2) : []);
+// "Four Seasons Hotels and Resorts" is one firm, never "Four Seasons Hotels" plus "Resorts".
+const KEEP = /\b(Hotels?|Resorts?|Inns?|Parks|Residences|Restaurants?|Spas?|Suites|Bars?|Casinos?|Clubs?)\s+(and|&)\s+(Resorts?|Residences|Spas?|Suites|Hotels?|Casinos?|Restaurants?|Bars?|Clubs?|Hospitality|Entertainment|Golf)\b/gi;
+const split = (v) => (known(v) ? String(v).replace(/\(.*?\)/g, '').replace(KEEP, '$1\u00a7$3').split(/&|Warren and Mahoney|and (Partners|Associates|Co\b|Sons)/i.test(v) ? /;|\s\/\s/ : /;|\s\/\s|\s+and\s+|,\s+(?=[A-Z])/).map((x) => x.replace(/\u00a7/g, ' and ').trim()).filter((x) => known(x) && x.length > 2 && !GENERIC.test(x)) : []);
 const yearOf = (s) => {
   const m = String(s || '').match(/(?:(Q[1-4])|(H[12])|(spring|summer|autumn|fall|winter|early|mid|late|end))?[\s-]*(20[2-3]\d)/i);
   if (!m) return null; const y = +m[4];
