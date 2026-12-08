@@ -88,7 +88,12 @@ for (const d of byCity.values()) {
 // details only, each with the source where the name and title were seen. CONTACTS=<dir of *-contacts.json>.
 const CON = { projects: {}, firms: {} };
 if (process.env.CONTACTS && fs.existsSync(process.env.CONTACTS)) for (const f of fs.readdirSync(process.env.CONTACTS).filter((x) => x.endsWith('-contacts.json'))) {
-  try { const d = JSON.parse(fs.readFileSync(path.join(process.env.CONTACTS, f))); Object.assign(CON.projects, d.projects || {}); for (const [n, v] of Object.entries(d.firms || {})) CON.firms[norm(n)] = v; }
+  try { const d = JSON.parse(fs.readFileSync(path.join(process.env.CONTACTS, f)));
+    // Later passes add to earlier ones: people joined by name, a firm's blank fields filled, never overwritten.
+    const byName = (a, b) => { const m = new Map(); for (const c of [...(a || []), ...(b || [])]) { const k = String(c.name || '').toLowerCase().trim(); if (!m.has(k)) m.set(k, c); } return [...m.values()]; };
+    for (const [id, v] of Object.entries(d.projects || {})) if (Array.isArray(v)) CON.projects[id] = byName(CON.projects[id], v);
+    for (const [n, v] of Object.entries(d.firms || {})) { const k = norm(n), o = CON.firms[k]; if (!o) { CON.firms[k] = v; continue; }
+      for (const [f, x] of Object.entries(v)) if (f === 'people') o.people = byName(o.people, x); else if (x && !o[f]) o[f] = x; } }
   catch (e) { warn.push('contacts file unreadable: ' + f); }
 }
 const EM = /[A-Z0-9._%+'-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi, mails = (v) => [...new Set((String(v || '').match(EM) || []).map((x) => x.toLowerCase()))];
