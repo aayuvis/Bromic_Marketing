@@ -309,6 +309,13 @@ body.ondesk .wrap#view{max-width:none;padding:0}
 .acc .ar{font-size:12px;color:var(--steel)}.acc .an b{font-size:15px}.acc .an a{color:var(--ink);text-decoration:none}.acc small{display:block;font-size:11px;color:var(--steel);line-height:1.3}.acc .anum b{font-size:18px;font-family:var(--serif,inherit)}.acc .anum.hot b{color:var(--flame)}.acc .aopp b,.acc .awho b{font-size:13px}
 .acb{padding:0 12px 12px;border-top:1px solid var(--line)}.acb .plist{margin-top:8px}
 @media (max-width:760px){.acc summary{grid-template-columns:22px minmax(0,1fr) repeat(3,48px)}.acc .aopp,.acc .awho{grid-column:2/-1}.asort{margin-left:0}}
+.mcrumb{font-size:13px;color:var(--steel);margin:4px 0 10px}.mcrumb a{color:var(--ink)}
+.mav{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--ink);color:var(--paper);font-size:13px;letter-spacing:.04em;font-family:inherit;flex:none}.mav.big{width:52px;height:52px;font-size:17px;margin-right:14px;vertical-align:middle}
+.morg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 8px;position:relative;padding-top:18px;border-top:2px solid var(--ink)}
+.mcard{display:block;border:1px solid var(--line);border-radius:8px;padding:16px;color:var(--ink);text-decoration:none;background:var(--card)}.mcard:hover{border-color:var(--ink)}
+.mcard .mh{display:flex;gap:10px;align-items:center}.mcard .mh b{font-size:17px}.mcard small{display:block;color:var(--steel);font-size:12px}.mcard .mm{font-size:12px;color:var(--steel);margin:8px 0}
+.mcard .mn{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.mcard .mn span{font-size:11px;color:var(--steel)}.mcard .mn b{display:block;font-size:20px;color:var(--ink);font-weight:400}.mcard .go{margin-top:10px;font-size:12px;color:var(--flame-ink);letter-spacing:.06em;text-transform:uppercase}
+@media (max-width:900px){.morg{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -318,6 +325,7 @@ body.ondesk .wrap#view{max-width:none;padding:0}
   <span class="sp"></span>
   <a class="sw pp" href="#/pipe/all/hot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg><span class="x">Pipeline</span></a>
   <a class="sw sq" href="#/s" aria-label="Search"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span class="x">Search</span></a>
+  <a class="sw sd" href="#/mgr">Manager view</a>
   <a class="sw sd" href="#/lead">Leader view</a>
   <a class="sw sd" href="#/training">Training</a>
   <a class="sw sd" href="#/desk">Spec Desk</a>
@@ -387,7 +395,7 @@ function home() {
   }
   // The map sits under My market and the counts, above the calls (owner, 8 Dec 2026).
   const td = window.PV ? PV.today() : '', ti = td.indexOf('<section class="today">'), tTop = ti < 0 ? td : td.slice(0, ti), tRest = ti < 0 ? '' : td.slice(ti);
-  return `${window.PV ? `<div class="hhero"><div><div class="lbl">Bromic Heating · Global sales</div><h1>Sales Hub</h1><div class="sub">Who to call this week, what to say, and every market's plan.</div><nav class="qlinks" aria-label="More"><a href="#/desk">Spec Desk</a><a href="#/lead">Leader view</a><a href="#/training">Training</a></nav></div>${PV.searchBox()}</div>${tTop}` : ''}
+  return `${window.PV ? `<div class="hhero"><div><div class="lbl">Bromic Heating · Global sales</div><h1>Sales Hub</h1><div class="sub">Who to call this week, what to say, and every market's plan.</div><nav class="qlinks" aria-label="More"><a href="#/mgr">Manager view</a><a href="#/desk">Spec Desk</a><a href="#/lead">Leader view</a><a href="#/training">Training</a></nav></div>${PV.searchBox()}</div>${tTop}` : ''}
   <div class="head mshead"><div><div class="lbl">Plan${mk ? ' · ' + esc(mk.n) : ' · All markets'}</div><h2 class="h2b">Markets &amp; Segments</h2><div class="sub">${mk ? `${esc(mk.n)}: ${terrTxt(mk)}, its segments and its priority cities. <button class="linkb" data-hm="all">See all markets</button>` : 'Ten markets by segment. Choose a market on the map or in the list.'}</div></div>${stats}</div>
   ${body}
   ${tRest}
@@ -487,6 +495,7 @@ function route() {
   else if (h[0] === 'p' && PVx) html = PVx.spr(h[1]);
   else if (h[0] === 'f' && PVx) html = PVx.firm(h[1]);
   else if (h[0] === 'lead' && PVx) html = PVx.leader();
+  else if (h[0] === 'mgr' && PVx) html = PVx.manager(h[1], h[2]);
   else if (h[0] === 's' && PVx) html = `<div class="crumbs">${homeBtn}</div><div class="head"><div><div class="lbl">Search</div><h1 style="font-size:clamp(32px,4vw,48px)">Find anyone, anything</h1><div class="sub">Projects, people, firms and cities across every market.</div></div></div>${PVx.searchBox(true)}`;
   else if (h[0] === 'm') html = market(h[1], h[2] === 'residential' ? 'residential' : 'commercial', h[3]);
   else if (h[0] === 'c') html = city(h[1], h[2] === 'residential' ? 'residential' : 'commercial');

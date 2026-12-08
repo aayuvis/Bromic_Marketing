@@ -509,11 +509,69 @@ function leader() {
   <div class="g2 sg"><section><h3>Key accounts <span class="l">top ${ka.length}</span></h3><div class="kal">${ka.map((f) => `<a href="#/f/${encodeURIComponent(f.k)}"><b>${esc(f.n)}</b><span>${esc(f.key ? (f.key.kind === 'architect' ? 'Architect' : 'Owner / operator') : f.kind[0] || 'Firm')} · ${f.projects.length + (f.key ? f.key.active.length : 0)} active projects · ${f.cities.length} cities</span><em>${(f.people || []).length + P.projects.filter((p) => f.projects.includes(p.id)).reduce((n, p) => n + (p.contacts || []).filter((c) => norm2(c.firm) === norm2(f.n)).length, 0)} people</em></a>`).join('')}</div><p class="sub" style="font-size:13px">Give each one an owner: one pitch and a portfolio standard for outdoor heat.</p></section>
    <section><h3>Priority A with no person yet <span class="l">${thin.length}</span></h3>${thin.length ? `<div class="kal">${thin.slice(0, 12).map((p) => `<a href="#/p/${p.id}"><b>${esc(p.n)}</b><span>${esc(CITY(p.city).city)} · ${esc(when(p))}</span><em>${esc((() => { const t = p.team || {}, ok = (v) => v && !/^(unknown|not )/i.test(v); const v = ok(t.arch) ? t.arch : ok(t.developer) ? t.developer : 'No firm named'; return v.replace(/\s*\(.*$/, '').slice(0, 40); })())}</em></a>`).join('')}</div><p class="sub" style="font-size:13px">Next research pass: find the project architect or the developer's project manager on these first.</p>` : '<p class="empty">Every priority-A project has a named person.</p>'}</section></div>`;
 }
+// ---------- Manager's view (owner, 8 Dec 2026): the owner over three regional managers, drill down to market and city ----------
+// Counts both segments (commercial and residential), whatever the switch says, and splits them.
+const ORG = { n: 'Aayush Vishnoi', t: 'President, Global Heating',
+  teams: [{ id: 'us', n: 'US Spec', mgr: 'Shaughn Ritchie', m: ['us'] }, { id: 'anzjp', n: 'ANZJP', mgr: 'Lukasz Jakobik', m: ['au', 'nz', 'jp'] }, { id: 'eu', n: 'EU', mgr: 'Jody Santamaria', m: ['uk', 'bnl', 'de', 'it', 'ne'] }] };
+const TEAM = (id) => ORG.teams.find((t) => t.id === id);
+function mstats(l) {
+  const A = l.filter((p) => p.s !== 'R'), t = tload(), q2 = NOW + .5;
+  const usd = A.reduce((s, p) => s + usdOf(p), 0), firms = new Set(A.flatMap((p) => (p.firms || []).map((f) => f[1])));
+  return { act: A.length, a: A.filter((p) => p.s === 'A').length, wc: A.filter((p) => p.wc).length, r: l.length - A.length, res: A.filter((p) => segOf(p) === 'res').length,
+    conf: A.length ? Math.round(A.filter((p) => (p.contacts || []).some((c) => c.status === 'confirmed')).length / A.length * 100) : 0,
+    usd, plans: A.filter((p) => oppOf(p)).length, acc: firms.size, soon: A.filter((p) => p.yr && p.yr - 1.5 >= NOW - .25 && p.yr - 1.5 < q2).length,
+    thin: A.filter((p) => p.s === 'A' && !(p.contacts || []).length).length, worked: l.filter((p) => t[p.id] && t[p.id].stage !== 'New').length };
+}
+const usdTxt = (v) => v ? `US$${v >= 1e6 ? (v / 1e6).toFixed(1) + 'M' : Math.round(v / 1e3) + 'k'}` : '–';
+const ini2 = (n) => n.split(/\s+/).map((x) => x[0]).join('').slice(0, 2);
+const mKpi = (st) => `<div class="kstrip">${[[st.act, 'active projects'], [st.a, 'priority A'], [st.wc, 'window closing'], [st.soon, 'windows opening in 6 mo'], [st.acc, 'accounts'], [st.conf + '%', 'with a confirmed person'], [usdTxt(st.usd), `read from ${st.plans} plans`]].map(([n, l]) => `<div><b>${n}</b><span>${l}</span></div>`).join('')}</div>`;
+const mTable = (rows, first) => `<div class="tw"><table class="ros lt"><thead><tr><th>${first}</th><th>Active</th><th>A</th><th>Closing</th><th>Opening 6 mo</th><th>Residential</th><th>Accounts</th><th>Confirmed person</th><th>A, no person</th><th>From plans</th><th></th></tr></thead><tbody>
+  ${rows.map(([name, st, href, go]) => `<tr><td>${name}</td><td>${st.act}</td><td>${st.a}</td><td>${st.wc}</td><td>${st.soon}</td><td>${st.res}</td><td>${st.acc}</td><td><span class="pbar"><i style="width:${st.conf}%"></i></span>${st.conf}%</td><td>${st.thin}</td><td>${usdTxt(st.usd)}</td><td><a href="${href}">${go} →</a></td></tr>`).join('')}</tbody></table></div>`;
+const mCrumb = (team, m) => `<nav class="mcrumb" aria-label="Manager levels"><a href="#/mgr">${esc(ORG.n)}</a>${team ? ` › <a href="#/mgr/${team.id}">${esc(team.mgr)} · ${esc(team.n)}</a>` : ''}${m ? ` › <span>${esc(M(m).n)}</span>` : ''}</nav>`;
+const mTop = (l, n) => l.filter((p) => p.s !== 'R').sort((a, b) => score(b) - score(a)).slice(0, n);
+const mAcc = (l, n) => accountsOf(l.filter((p) => p.s !== 'R')).sort((a, b) => b.sc - a.sc).slice(0, n);
+const mAccList = (l) => `<div class="kal">${mAcc(l, 10).map((a) => `<a href="#/f/${encodeURIComponent(a.f.k)}"><b>${esc(a.f.n)}</b><span>${esc(a.f.kind.join(', ') || 'Firm')} · ${a.ps.length} projects · ${a.nA} A${a.nWc ? ` · ${a.nWc} closing` : ''}</span><em>${esc([...a.cs].slice(0, 3).map((c) => CITY(c).city).join(', '))}</em></a>`).join('') || '<p class="empty">No accounts yet.</p>'}</div>`;
+const mThin = (l) => { const t = l.filter((p) => p.s === 'A' && !(p.contacts || []).length).sort((a, b) => score(b) - score(a)).slice(0, 10);
+  return `<div class="kal">${t.map((p) => `<a href="#/p/${p.id}"><b>${esc(p.n)}</b><span>${esc(CITY(p.city).city)} · ${esc(when(p))}</span><em>${esc(p.first || 'find the design team')}</em></a>`).join('') || '<p class="empty">Every priority A project has a person.</p>'}</div>`; };
+function manager(teamId, mId) {
+  const team = teamId && TEAM(teamId), inT = (t) => (p) => t.m.includes(p.m);
+  if (mId && team && team.m.includes(mId)) {
+    const l = ALL.filter((p) => p.m === mId), cs = [...new Set(l.map((p) => p.city))].map((c) => [c, l.filter((p) => p.city === c)]).sort((a, b) => mstats(b[1]).a - mstats(a[1]).a);
+    return `<div class="crumbs">${homeBtn}</div>${mCrumb(team, mId)}
+    <div class="head"><div><div class="lbl">Manager's view · ${esc(team.mgr)}</div><h1 style="font-size:clamp(32px,4vw,48px)">${esc(M(mId).n)}</h1><div class="sub">${cs.length} researched cities. Commercial and residential together; the pipeline follows the switch at the top.</div></div><div class="phr"><a class="btn" href="#/pipe/${mId}/hot">Pipeline</a><a class="btn" href="#/pipe/${mId}/accounts">By account</a></div></div>
+    ${mKpi(mstats(l))}
+    <section class="sg"><h3>By city <span class="l">${cs.length}</span></h3>${mTable(cs.map(([c, x]) => [esc(CITY(c).city), mstats(x), `#/pipe/${c}/hot`, 'Pipeline']), 'City')}</section>
+    <section class="sg"><h3>Calls that can change a spec <span class="l">top 8</span></h3><div class="plist">${mTop(l, 8).map((p, i) => row(p, i + 1)).join('')}</div></section>
+    <div class="g2 sg"><section><h3>Accounts to own <span class="l">top 10</span></h3>${mAccList(l)}</section><section><h3>Priority A with no person yet</h3>${mThin(l)}</section></div>`;
+  }
+  if (team) {
+    const l = ALL.filter(inT(team)), st = mstats(l);
+    return `<div class="crumbs">${homeBtn}</div>${mCrumb(team)}
+    <div class="head"><div><div class="lbl">Manager's view · ${esc(team.n)}</div><h1 style="font-size:clamp(32px,4vw,48px)"><span class="mav big">${esc(ini2(team.mgr))}</span>${esc(team.mgr)}</h1><div class="sub">Manager, ${esc(team.n)}: ${team.m.map((m) => esc(M(m).n)).join(', ')}. Reports to ${esc(ORG.n)}.</div></div><div class="phr">${team.m.length === 1 ? `<a class="btn" href="#/pipe/${team.m[0]}/hot">Pipeline</a><a class="btn" href="#/pipe/${team.m[0]}/accounts">By account</a>` : ''}</div></div>
+    ${mKpi(st)}
+    <section class="sg"><h3>By market <span class="l">drill down</span></h3>${mTable(team.m.map((m) => [`<a href="#/mgr/${team.id}/${m}"><b>${esc(M(m).n)}</b></a>`, mstats(ALL.filter((p) => p.m === m)), `#/mgr/${team.id}/${m}`, 'Open']), 'Market')}</section>
+    ${team.m.length === 1 ? `<section class="sg"><h3>By city <span class="l">drill down</span></h3>${mTable([...new Set(l.map((p) => p.city))].map((c) => [esc(CITY(c).city), mstats(l.filter((p) => p.city === c)), `#/pipe/${c}/hot`, 'Pipeline']).sort((a, b) => b[1].a - a[1].a), 'City')}</section>` : ''}
+    <section class="sg"><h3>Calls that can change a spec <span class="l">top 10</span></h3><div class="plist">${mTop(l, 10).map((p, i) => row(p, i + 1)).join('')}</div></section>
+    <div class="g2 sg"><section><h3>Accounts to own <span class="l">top 10</span></h3>${mAccList(l)}</section><section><h3>Priority A with no person yet <span class="l">${st.thin}</span></h3>${mThin(l)}</section></div>`;
+  }
+  const g = mstats(ALL), un = SH.markets.filter((m) => !ORG.teams.some((t) => t.m.includes(m.id)) && ALL.some((p) => p.m === m.id));
+  const card = (t) => { const st = mstats(ALL.filter(inT(t)));
+    return `<a class="mcard" href="#/mgr/${t.id}"><div class="mh"><span class="mav">${esc(ini2(t.mgr))}</span><div><b>${esc(t.mgr)}</b><small>Manager, ${esc(t.n)}</small></div></div>
+     <div class="mm">${t.m.map((m) => esc(M(m).n)).join(' · ')}</div>
+     <div class="mn">${[[st.act, 'active'], [st.a, 'priority A'], [st.wc, 'closing'], [st.soon, 'opening 6 mo'], [usdTxt(st.usd), 'from plans'], [st.conf + '%', 'confirmed person']].map(([n, l]) => `<span><b>${n}</b>${l}</span>`).join('')}</div><div class="go">Drill down →</div></a>`; };
+  return `<div class="crumbs">${homeBtn}<a class="btn" href="#/lead">Leader view</a></div>${mCrumb()}
+  <div class="head"><div><div class="lbl">Manager's view</div><h1 style="font-size:clamp(32px,4vw,48px)"><span class="mav big">${esc(ini2(ORG.n))}</span>${esc(ORG.n)}</h1><div class="sub">${esc(ORG.t)}. Three regional managers; open a region, then a market, then a city.</div></div></div>
+  ${mKpi(g)}
+  <div class="morg">${ORG.teams.map(card).join('')}</div>
+  ${un.length ? `<p class="note">Reporting to ${esc(ORG.n)} directly, no regional manager named yet: ${un.map((m) => `<a href="#/pipe/${m.id}/hot">${esc(M(m.id).n)}</a> (${mstats(ALL.filter((p) => p.m === m.id)).act} active)`).join(', ')}.</p>` : ''}
+  <section class="sg"><h3>Regions side by side</h3>${mTable([...ORG.teams.map((t) => [`<b>${esc(t.n)}</b> <span class="t">${esc(t.mgr)}</span>`, mstats(ALL.filter(inT(t))), `#/mgr/${t.id}`, 'Open']), ...un.map((m) => [`<b>${esc(M(m.id).n)}</b> <span class="t">no manager named</span>`, mstats(ALL.filter((p) => p.m === m.id)), `#/pipe/${m.id}/hot`, 'Pipeline'])], 'Region')}
+   <p class="sub" style="font-size:13px">"From plans" is the opportunity read from public drawings, converted to US dollars at rough rates for ranking only. Tracker progress lives on each rep's own device and is not rolled up here.</p></section>`;
+}
 // City page: the city's pipeline in brief
 function cityBlock(cityId) {
   const l = P.projects.filter((p) => p.city === cityId); if (!l.length) return '';
   const top = l.filter((p) => p.s !== 'R').sort((a, b) => score(b) - score(a)).slice(0, 5);
   return `<section style="margin-top:26px"><h3>Spec pipeline <span class="l">${l.length} projects</span></h3><div class="plist">${top.map((p, i) => row(p, i + 1)).join('')}</div><div class="crumbs" style="margin-top:12px"><a class="btn pri" href="#/pipe/${cityId}/hot">Open the ${esc(CITY(cityId).city)} pipeline</a><a class="btn" href="#/pipe/${cityId}/firms">Firm roll-up</a></div></section>`;
 }
-window.PV = { seg, setSeg, oppOf, money, pipe, spr, bind, cityBlock, today, search, searchBox, firm, leader, myMkt, count: (f) => P.projects.filter(f).length, has: (c) => !!P.cities[c] };
+window.PV = { manager, seg, setSeg, oppOf, money, pipe, spr, bind, cityBlock, today, search, searchBox, firm, leader, myMkt, count: (f) => P.projects.filter(f).length, has: (c) => !!P.cities[c] };
 })();
