@@ -5,9 +5,16 @@
 const X = window.SHX, P = window.PIPE || { projects: [], firms: [], cities: {} }, SH = window.SH;
 const { esc, lnk, M, CLIM, homeBtn } = X;
 const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return 'source'; } };
-const CAT = { H: 'Hospitality', R: 'Restaurants', M: 'Multifamily', S: 'Senior living', W: 'Workplace', C: 'Clubs', V: 'Venues & food halls', P: 'Mixed-use' };
+const CAT = { H: 'Hospitality', R: 'Restaurants', M: 'Multifamily', S: 'Senior living', W: 'Workplace', C: 'Clubs', V: 'Venues & food halls', P: 'Mixed-use', L: 'Luxury residential' };
 const CITY = (id) => SH.cities.find((c) => c.id === id) || { city: id };
-const PJ = (id) => P.projects.find((p) => p.id === id);
+// Commercial / Residential (owner, 8 Dec 2026: "a switch tab up top for residential and commercial"). The switch lives in the
+// browser; every list, count and search follows it. A lead report opens whichever segment it is in.
+const ALL = P.projects.slice(), SEGK = 'bromic-sh-seg', segOf = (p) => (p.c === 'L' ? 'res' : 'com');
+const seg = () => { try { return localStorage.getItem(SEGK) === 'res' ? 'res' : 'com'; } catch (e) { return 'com'; } };
+const applySeg = () => { const g = seg(); P.projects = ALL.filter((p) => segOf(p) === g); };
+const setSeg = (g) => { try { localStorage.setItem(SEGK, g); } catch (e) { /* private window: this visit only */ } applySeg(); };
+applySeg();
+const PJ = (id) => ALL.find((p) => p.id === id);
 const FIRM = new Map(P.firms.map((f) => [f.k, f]));
 const NOW = 2026.93; // Dec 2026
 const VERDICT = (p) => p.s === 'R' ? ['Retrofit', 'ret'] : p.s === 'A' ? (p.wc ? ['Pursue now · window closing', 'now'] : ['Pursue now', 'now']) : p.s === 'B' ? ['Nurture', 'nur'] : ['Watch', 'wat'];
@@ -41,17 +48,31 @@ const tsave = (o) => { try { localStorage.setItem(TK, JSON.stringify(o)); } catc
 const trk = (id) => tload()[id] || { stage: 'New', next: '', due: '', note: '' };
 const stageSel = (id) => `<select class="stg" data-trk="${id}" data-f="stage" aria-label="Stage">${STAGES.map((s) => `<option ${trk(id).stage === s ? 'selected' : ''}>${s}</option>`).join('')}</select>`;
 
-// ---------- sizing (templates/calculation-model.md) ----------
+// ---------- heater plan and opportunity (owner, 8 Dec 2026: "look at the floor plans and recommend heater placement… how many
+// and an estimated opportunity size in local currency"). Read from the public drawings by a researcher; priced in tools/prices.json.
 const COVER = { open: ['Open', .85], partly: ['Partly covered', 1], covered: ['Covered', 1.1] };
-const PICK = (z) => z.cover === 'open'
-  ? { n: 'Platinum Smart-Heat Electric 4500W', cov: 143, kw: 4.5, ctl: 'Affinity Smart-Heat Dimmer', mount: 'wall, beam or pole mounted, angled onto the seats' }
-  : { n: 'Tungsten Smart-Heat Electric 4000W', cov: 130, kw: 4, ctl: 'Affinity Smart-Heat Dimmer', mount: z.cover === 'covered' ? 'recessed into the soffit or ceiling (Series II: dual fan-ventilated recess, no box to build)' : 'recessed or surface mounted in the canopy, pergola or shade structure' };
-const units = (p) => M(p.m).units === 'imperial';
-const cityClim = (p) => CLIM[CITY(p.city).clim || 'cool'];
-const size = (p, z, areaIn) => {
-  if (!areaIn) return null; const imp = units(p), ft2 = imp ? areaIn : areaIn * 10.764, pk = PICK(z), cl = cityClim(p), cv = COVER[z.cover];
-  const n = Math.ceil(ft2 / (pk.cov * cv[1] * cl[1])); return { n, kw: +(n * pk.kw).toFixed(1), seats: Math.round(ft2 / 20), pk };
-};
+const KEYN = (k) => { const [r, a, b] = k.split('-'); if (r === 'affinity') return { dimmer: 'Affinity Smart-Heat Dimmer', onoff: 'Affinity Smart-Heat On/Off controller', eclipse: 'Affinity Eclipse controller' }[a] || k;
+  const R = { tungsten: 'Tungsten', platinum: 'Platinum', eclipse: 'Eclipse' }[r] || r, w = +b || +a;
+  if (a === 'gas') return `${R} Smart-Heat Gas ${b ? (+b).toLocaleString('en') + ' BTU' : 'Freestanding'}`;
+  const tier = { select: ' Select', coastal: ' Coastal', classic: ' Classic', marine: ' Marine', freestanding: ' Freestanding', electric: '' }[a] ?? '';
+  return `${R}${tier} Smart-Heat Electric${w ? ' ' + (w >= 1000 && w % 1000 === 0 ? w / 1000 + ' kW' : w + ' W') : ''}`; };
+// Rough rates to USD, used only to rank opportunities across markets, never shown as a value.
+const FX = { USD: 1, CAD: .72, AUD: .65, NZD: .59, GBP: 1.27, EUR: 1.08, SEK: .095, NOK: .093, DKK: .145, JPY: .0066 };
+const money = (o, v) => `${o.sym}${Math.round(v).toLocaleString('en')}`;
+const oppOf = (p) => p.hp && p.hp.opp && p.hp.opp.total ? p.hp.opp : null;
+const oppChip = (p) => { const o = oppOf(p); return o ? `<span class="t-opp" title="Estimated opportunity at local list prices: ${o.heaters} heaters with controls">${money(o, o.total)}</span>` : ''; };
+function hpSec(p) {
+  const h = p.hp;
+  if (!h) return `<section class="sg"><h3>Heater plan and opportunity</h3><p class="sub" style="font-size:14px">${(p.plans || []).length ? 'The public plans are listed under Plans in the public domain; they have not been read into a heater plan yet.' : 'No floor plans are public yet. Ask the architect for the outdoor level plans and sections; the heater plan follows from them.'}</p></section>`;
+  const o = h.opp || {}, cf = { high: 'ok', medium: 'nur', low: 'wat' }[h.confidence] || 'wat';
+  const line = (it) => { const pr = o.lines && o.lines.find((l) => l.key === it.key); return `<li><b>${it.qty} ×</b> ${esc(KEYN(it.key))}${pr && pr.price ? ` <span class="t">· ${money(o, pr.price)} each = ${money(o, pr.price * it.qty)}</span>` : ''}</li>`; };
+  return `<section class="sg"><h3>Heater plan and opportunity <span class="l">from the ${esc(h.basis === 'description' ? 'published description' : h.basis || 'plans')}</span></h3>
+   ${o.total ? `<div class="oppb"><div><div class="lbl">Estimated opportunity</div><b>${money(o, o.total)}</b><span class="t">${esc(o.cur)} at local list prices${o.tax ? ', ' + esc(o.tax) : ''}</span></div><div><div class="lbl">Heaters</div><b>${o.heaters}</b><span class="t">${o.kw ? o.kw + ' kW electric' : ''}${o.gas ? (o.kw ? ' · ' : '') + o.gas + ' gas' : ''}</span></div><div><div class="lbl">Controllers</div><b>${o.ctl}</b><span class="t">Affinity, one channel a zone</span></div></div>` : ''}
+   <div class="hpz">${(h.zones || []).map((z, i) => `<div class="zrow"><div class="zk2">${'ABCDEFGHIJ'[i] || i + 1}</div><div><b>${esc(z.label)}</b> <span class="t">· ${esc(z.size || '')}${z.area_m2 ? ` · ${z.area_m2} m²` : ''}${z.est ? ' (estimate)' : ''} · ${esc((COVER[z.cover] || ['', 0])[0].toLowerCase())}${z.mount ? ' · ' + esc(z.mount) : ''}</span>
+     <div class="zp">${esc(z.placement || '')}</div><ul class="hpi">${(z.items || []).map(line).join('')}</ul></div></div>`).join('')}</div>
+   ${o.missing && o.missing.length ? `<p class="t" style="margin:8px 0 0">No local list price found for ${o.missing.map((k) => esc(KEYN(k))).join(', ')}; left out of the total.</p>` : ''}
+   <p class="sub" style="font-size:13px;margin:10px 0 0"><span class="vchip ${cf}">${esc(h.confidence || 'low')} confidence</span> ${esc(h.read || '')} ${h.plan_src ? lnk(h.plan_src) : ''}${h.notes ? '<br>' + esc(h.notes) : ''}<br>Every zone runs on Affinity Smart-Heat controls with the Bromic Smart-Heat app (Wi-Fi and app features need compatible Affinity controls, sold separately). An estimate from public drawings: confirm sizes, mounting and loads with the architect, and installation by a licensed electrician or gas fitter to local code.${o.prices ? ' Prices: ' + o.prices.map((u) => lnk(u)).join(' · ') : ''}</p></section>`;
+}
 
 // ---------- shared bits ----------
 const chip = (p) => { const [t, c] = VERDICT(p); return `<span class="vchip ${c}">${t}</span>`; };
@@ -77,7 +98,7 @@ const row = (p, rank) => { const [wt, wcl] = wstat(p);
   return `<article class="prow${p.wc ? ' wc' : ''}">
   <div class="pl">${badge(p)}${rank ? `<div class="rk">#${rank}</div>` : ''}</div>
   <div class="pb"><a class="pn" href="#/p/${p.id}">${esc(p.n)}</a><div class="pa">${esc(CITY(p.city).city)} · ${esc((P.cities[p.city]?.zones || {})[p.z] || p.a)}</div>
-   <div class="ptags"><span class="t-when" title="${esc(p.open || '')}">${esc(when(p))}</span><span class="t-w ${wcl}">${esc(wt)}</span><span>${CAT[p.c]}</span><span>${esc(p.ph)}</span>${p.rv ? '<span>Renovation</span>' : ''}${p.zones.length ? `<span>${p.zones.length} outdoor zone${p.zones.length > 1 ? 's' : ''}</span>` : ''}${(p.plans || []).length ? `<a class="t-pl" href="#/p/${p.id}" title="Plans or permit records are public">Plans public</a>` : ''}</div>
+   <div class="ptags"><span class="t-when" title="${esc(p.open || '')}">${esc(when(p))}</span><span class="t-w ${wcl}">${esc(wt)}</span>${oppChip(p)}<span>${CAT[p.c]}</span><span>${esc(p.ph)}</span>${p.rv ? '<span>Renovation</span>' : ''}${p.zones.length ? `<span>${p.zones.length} outdoor zone${p.zones.length > 1 ? 's' : ''}</span>` : ''}${(p.plans || []).length ? `<a class="t-pl" href="#/p/${p.id}" title="Plans or permit records are public">Plans public</a>` : ''}</div>
    ${p.why ? `<div class="pw">${esc(p.why)}</div>` : ''}<div class="pt">${teamLine(p)}</div></div>
   <div class="pr2">${who(p)}<div class="pact"><a class="btn pri" href="#/p/${p.id}">${IC.doc} Lead report</a>${stageSel(p.id)}</div></div></article>`; };
 
@@ -91,7 +112,7 @@ const isKey = (f) => !!f.key || f.cities.length > 1;
 const keyIn = (f, scope) => !!f.key && (scope === 'all' || f.key.markets.includes(scope) || f.key.active.some((a) => inScope(a, scope)) || f.projects.some((id) => inScope(PJ(id) || {}, scope)));
 const PLK = { planning: 'Planning application', permit: 'Permit record', drawings: 'Drawings', api: 'Open-data record' };
 const plansList = (l) => `<ul class="plans">${l.map((x) => `<li><span class="pk ${x.kind}">${PLK[x.kind] || 'Record'}</span> <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a> <span class="t">${esc(host(x.url))}</span></li>`).join('')}</ul>`;
-const inScope = (p, scope) => scope === 'all' || p.m === scope || p.city === scope || `${p.m}:${p.t}` === scope;
+const inScope = (p, scope) => segOf(p) === seg() && (scope === 'all' || p.m === scope || p.city === scope || `${p.m}:${p.t}` === scope);
 const scopeName = (scope) => scope === 'all' ? 'All markets' : M(scope) ? M(scope).n : scope.includes(':') ? `${M(scope.split(':')[0]).n} · ${M(scope.split(':')[0]).terr.find((t) => t[0] === scope.split(':')[1])[1]}` : CITY(scope).city;
 const filt = (l) => { const q = F.q.toLowerCase(); return l.filter((p) => (F.cat === 'all' || p.c === F.cat) && (F.s === 'all' || (F.s === 'wc' ? p.wc : p.s === F.s)) && (!q || JSON.stringify(p).toLowerCase().includes(q))); };
 const fbar = (withS) => `<div class="fbar"><input id="pq" type="search" placeholder="Search projects, firms, streets" value="${esc(F.q)}" aria-label="Search">
@@ -226,21 +247,6 @@ function schematic(p) {
      <text x="${cx + 44}" y="${cy + 22}" class="zl">${esc(q.label.length > 34 ? q.label.slice(0, 32) + '…' : q.label)}</text><text x="${cx + 44}" y="${cy + 38}" class="zs">${COVER[q.cover][0]}${q.area ? ' · ' + q.area + ' m²' : ''}${q.basis === 'assumed' ? ' · assumed' : ''}</text></g>`; }).join('')}
    <text x="${W - 20}" y="${H - 6}" text-anchor="end" class="ax">Schematic · not to scale · flame arcs mark proposed heat</text></svg>`;
 }
-function zonesTable(p) {
-  const imp = units(p), u = imp ? 'ft²' : 'm²', st = tload()[p.id] || {}, areas = st.areas || {};
-  return `<div class="ztab">${p.zones.map((z) => { const pk = PICK(z), aIn = areas[z.k] || (z.area ? (imp ? Math.round(z.area * 10.764) : z.area) : ''), s = size(p, z, +aIn);
-    return `<div class="zrow"><div class="zk2">${z.k}</div><div><b>${esc(z.label)}</b> <span class="t">· ${esc(z.type)} · ${COVER[z.cover][0].toLowerCase()}${z.basis === 'assumed' ? ' (assumed)' : ''}</span>${z.note ? `<div class="t">${esc(z.note)}</div>` : ''}
-      <div class="zp"><b>${pk.n}</b>, ${pk.mount}, on an <b>${pk.ctl}</b> with the Bromic Smart-Heat app.</div>
-      <div class="zc"><label>Seating area <input type="number" min="0" step="1" inputmode="numeric" data-area="${p.id}" data-z="${z.k}" value="${esc(aIn)}" placeholder="${u}"> ${u}</label>
-       <span class="zo" data-out="${z.k}">${s ? `= about ${s.seats} seats → <b>${s.n} × ${pk.n.replace('Smart-Heat Electric ', '')}</b> · ${s.kw} kW` : `Enter the area to size it (${pk.cov} ft² a heater before factors)`}</span></div></div></div>`; }).join('')}
-   <div class="ztot" id="ztot">${totals(p)}</div>
-   <p class="sub" style="font-size:13px;margin:8px 0 0">Heaters = area ÷ (coverage × cover × ${cityClim(p)[0].toLowerCase()} climate ${cityClim(p)[1]}). ${imp ? '' : 'Coverage is from Bromic US product data; the range, voltage and coverage for this market are to confirm with Product. '}Wi-Fi and app features need compatible Affinity controls, sold separately. Installed by a licensed electrician to the local electrical code. Areas you enter stay in this browser.</p></div>`;
-}
-function totals(p) {
-  const imp = units(p), areas = (tload()[p.id] || {}).areas || {}; let n = 0, kw = 0, k = 0;
-  p.zones.forEach((z) => { const a = +(areas[z.k] || (z.area ? (imp ? Math.round(z.area * 10.764) : z.area) : 0)); const s = size(p, z, a); if (s) { n += s.n; kw += s.kw; k++; } });
-  return k ? `<b>${n} heaters · ${kw.toFixed(1)} kW connected</b> across ${k} of ${p.zones.length} zones, each zone on its own Affinity Smart-Heat Dimmer, with the Bromic Smart-Heat app. Share the kW with the electrical engineer before rough-in.` : 'Enter the zone areas to total the heaters and the electrical load.';
-}
 const ROLES = [['arch', 'Lead architect', 'Director of interior design, project director or project architect for the amenity levels'], ['local', 'Local architect', 'Project architect of record'], ['interiors', 'Interior designer', 'Hospitality design director or the FF&E lead'], ['landscape', 'Landscape architect', 'Principal or project landscape architect for the terraces and decks'], ['developer', 'Developer / owner', 'Development or project manager'], ['operator', 'Operator / brand', 'Technical services or design review for the brand'], ['gc', 'General contractor', 'Project manager; ask who holds the electrical package']];
 // ---------- contacts (owner, 7 Dec 2026): published work details, each with its source ----------
 const RO = { arch: 0, local: 1, interiors: 2, landscape: 3, developer: 4, operator: 5, gc: 6 }, ST = { confirmed: 0, 'firm lead': 1, likely: 2 };
@@ -298,13 +304,13 @@ function spr(id) {
    ${who(p, true)}</div>
   <div class="glance"><div><span>Opening</span><b>${esc(when(p))}</b><small>${esc(p.open || 'not published')}</small>${meter(p)}</div>
    <div><span>Spec window</span><b class="${wcl === 'now' ? 'hot' : ''}">${esc(wt)}</b><small>Heat is decided 18 to 6 months before opening</small></div>
-   <div><span>Outdoor zones</span><b>${p.zones.length || 'None'} ${p.zones.length ? '' : 'published'}</b><small>${esc([...new Set(p.zones.map((z) => z.type))].join(', ') || 'ask for the outdoor plans')}</small></div>
+   ${oppOf(p) ? `<div><span>Opportunity</span><b class="hot">${money(oppOf(p), oppOf(p).total)}</b><small>${oppOf(p).heaters} heaters with Affinity controls · from the ${esc(p.hp.basis === 'description' ? 'description' : 'plans')}</small></div>` : `<div><span>Outdoor zones</span><b>${p.zones.length || 'None'} ${p.zones.length ? '' : 'published'}</b><small>${esc([...new Set(p.zones.map((z) => z.type))].join(', ') || 'ask for the outdoor plans')}</small></div>`}
    <div><span>People named</span><b>${(p.contacts || []).length}</b><small>${nConf} confirmed on this project</small></div>
    <div class="noprint"><span>My stage</span>${stageSel(p.id)}<small>${st.due ? 'Next: ' + esc(st.due) : 'Kept in this browser'}</small></div></div>
   <div class="sbar noprint"><b>${esc(p.n)}</b>${r.c ? `<span class="t">${esc(r.c.name)}</span>` : ''}<span class="sp"></span>${acts(p, r, false)}${stageSel(p.id)}</div>
   <div class="g2 sg"><section><h3>Verdict <span class="l">${vt}</span></h3>${p.d ? `<p>${esc(p.d)}</p>` : ''}${p.o ? `<p><b>Outdoor programme:</b> ${esc(p.o)}</p>` : ''}${p.first ? `<div class="spec"><b>Who to call and why.</b> ${esc(p.first)}</div>` : ''}</section>
    <section><h3>Outdoor zones <span class="l">${p.zones.length}</span></h3>${schematic(p)}</section></div>
-  ${p.zones.length ? `<section class="sg"><h3>Heating options and sizing <span class="l">with controls</span></h3>${zonesTable(p)}</section>` : ''}
+  ${hpSec(p)}
   <section class="sg"><h3>Project team <span class="l">${(p.contacts || []).length} people named</span></h3>${roster(p)}<p class="sub" style="font-size:13px">Published work contacts, each linked to where the name and title were found. <b>Confirmed</b>: a source ties the person to this project; <b>firm lead</b>: a principal or director, the best way in; <b>likely</b>: the right role at the firm. Titles and people move: check before calling.</p></section>
   <div class="g2 sg"><section><h3>Project intel</h3>${p.facts.length ? `<div class="kpis">${p.facts.map((f) => `<div><b>${esc(f.k)}</b><span>${esc(f.v || '')} ${f.src ? lnk(f.src) : ''}</span></div>`).join('')}</div>` : '<p class="empty">No figures published.</p>'}</section>
    <section><h3>Timeline</h3>${p.timeline.length ? `<ul class="tlv">${p.timeline.map((t) => `<li><b>${esc(t.d)}</b> ${esc(t.e)} ${t.src ? lnk(t.src) : ''}</li>`).join('')}${p.yr ? `<li class="win"><b>${(p.yr - 1.5).toFixed(0) === (p.yr - .5).toFixed(0) ? Math.floor(p.yr - 1) : Math.floor(p.yr - 1.5) + '–' + Math.floor(p.yr - .5)}</b> Spec window (assumed: 18 to 6 months before opening). ${NOW >= p.yr - 1.5 ? 'Open now.' : 'Not yet open.'}</li>` : ''}</ul>` : '<p class="empty">No dated milestones published.</p>'}</section></div>
@@ -330,9 +336,6 @@ function bind(rerender) {
   const v = document.getElementById('view');
   addEventListener('scroll', () => { const b = document.querySelector('.sbar'), g = document.querySelector('.glance'); if (b && g) b.classList.toggle('on', g.getBoundingClientRect().bottom < 0); }, { passive: true });
   v.addEventListener('input', (e) => {
-    const a = e.target.closest('[data-area]'); if (a) { const o = tload(), r = o[a.dataset.area] = o[a.dataset.area] || { stage: 'New', next: '', due: '', note: '' }; r.areas = r.areas || {}; r.areas[a.dataset.z] = a.value; tsave(o);
-      const p = PJ(a.dataset.area), z = p.zones.find((x) => x.k === a.dataset.z), s = size(p, z, +a.value), out = v.querySelector(`[data-out="${z.k}"]`);
-      if (out) out.innerHTML = s ? `= about ${s.seats} seats → <b>${s.n} × ${s.pk.n.replace('Smart-Heat Electric ', '')}</b> · ${s.kw} kW` : `Enter the area to size it (${PICK(z).cov} ft² a heater before factors)`; const tt = document.getElementById('ztot'); if (tt) tt.innerHTML = totals(p); return; }
     const t = e.target.closest('[data-trk]'); if (t && t.tagName !== 'SELECT') { const o = tload(), r = o[t.dataset.trk] = o[t.dataset.trk] || { stage: 'New', next: '', due: '', note: '' }; r[t.dataset.f] = t.value; tsave(o); }
     if (e.target.id === 'gq') { const r = document.getElementById('gres'); if (r) r.innerHTML = search(e.target.value); return; }
     if (e.target.id === 'cq') { CQ = e.target.value; const pos = e.target.selectionStart; rerender(); const n = document.getElementById('cq'); if (n) { n.focus(); n.setSelectionRange(pos, pos); } return; }
@@ -446,11 +449,12 @@ function leader() {
    <div class="qbars">${qs.map((x) => { const l = P.projects.filter((p) => winQ(p) === x), a = l.filter((p) => p.s === 'A').length, b = l.length - a;
      return `<div class="qb${x <= NOW && NOW < x + .25 ? ' now' : ''}"><div class="qc"><i class="a" style="height:${a / mx * 100}%" title="${a} priority A"></i><i class="b" style="height:${b / mx * 100}%" title="${b} B or C"></i></div><b>${l.length}</b><span>${q(x)}</span></div>`; }).join('')}</div>
    <div class="lgd" style="margin-top:8px"><span><i class="sw1"></i>priority A</span><span><i class="sw2"></i>B or C</span><span>Earlier windows already open: ${P.projects.filter((p) => winQ(p) != null && winQ(p) < qs[0]).length} projects</span></div></section>
-  <section class="sg"><h3>By market <span class="l">${ms.length} markets</span></h3><div class="tw"><table class="ros lt"><thead><tr><th>Market</th><th>Active</th><th>A</th><th>Closing</th><th>Retrofit</th><th>Confirmed person</th><th>Worked here</th><th></th></tr></thead><tbody>
-   ${ms.map((m) => { const r = rowM(P.projects.filter((p) => p.m === m.id)); return `<tr><td>${esc(m.n)}</td><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${bar(r[4])}</td><td>${r[5]}</td><td><a href="#/pipe/${m.id}/hot">Pipeline →</a></td></tr>`; }).join('')}</tbody></table></div>
+  <section class="sg"><h3>By market <span class="l">${ms.length} markets</span></h3><div class="tw"><table class="ros lt"><thead><tr><th>Market</th><th>Active</th><th>A</th><th>Closing</th><th>Retrofit</th><th>Confirmed person</th><th>Worked here</th><th>Opportunity read from plans</th><th></th></tr></thead><tbody>
+   ${ms.map((m) => { const r = rowM(P.projects.filter((p) => p.m === m.id)); return `<tr><td>${esc(m.n)}</td><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${bar(r[4])}</td><td>${r[5]}</td><td>${(() => { const l = P.projects.filter((p) => p.m === m.id && p.s !== 'R' && oppOf(p)); return l.length ? `<b>${money(oppOf(l[0]), l.reduce((n, p) => n + oppOf(p).total, 0))}</b> <span class="t">${l.length} projects</span>` : '<span class="t">none read yet</span>'; })()}</td><td><a href="#/pipe/${m.id}/hot">Pipeline →</a></td></tr>`; }).join('')}</tbody></table></div>
    <p class="sub" style="font-size:13px">"Worked here" counts projects moved past New in this browser's tracker; each rep's tracker lives on their own device, so ask the team to export theirs (My pipeline → Export CSV) for a team roll-up.</p></section>
   <section class="sg"><h3>By city <span class="l">${cities.length} researched</span></h3><div class="tw"><table class="ros lt"><thead><tr><th>City</th><th>Active</th><th>A</th><th>Closing</th><th>Retrofit</th><th>Confirmed person</th><th></th></tr></thead><tbody>
    ${cities.map(([c, , r]) => `<tr><td>${esc(CITY(c).city)} <span class="t">${esc(M(CITY(c).m).n)}</span></td><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${bar(r[4])}</td><td><a href="#/pipe/${c}/hot">Pipeline →</a></td></tr>`).join('')}</tbody></table></div></section>
+  ${(() => { const l = active().filter((p) => oppOf(p)).sort((a, b) => oppOf(b).total / (FX[oppOf(b).cur] || 1) - oppOf(a).total / (FX[oppOf(a).cur] || 1)).slice(0, 12); return l.length ? `<section class="sg"><h3>Biggest opportunities read from plans <span class="l">top ${l.length}</span></h3><div class="kal">${l.map((p) => `<a href="#/p/${p.id}"><b>${esc(p.n)}</b><span>${esc(CITY(p.city).city)} · ${esc(when(p))} · ${oppOf(p).heaters} heaters</span><em>${money(oppOf(p), oppOf(p).total)}</em></a>`).join('')}</div><p class="sub" style="font-size:13px">Ranked across markets on rough exchange rates (ranking only; every value shows in its own currency at local list prices).</p></section>` : ''; })()}
   <div class="g2 sg"><section><h3>Key accounts <span class="l">top ${ka.length}</span></h3><div class="kal">${ka.map((f) => `<a href="#/f/${encodeURIComponent(f.k)}"><b>${esc(f.n)}</b><span>${esc(f.key ? (f.key.kind === 'architect' ? 'Architect' : 'Owner / operator') : f.kind[0] || 'Firm')} · ${f.projects.length + (f.key ? f.key.active.length : 0)} active projects · ${f.cities.length} cities</span><em>${(f.people || []).length + P.projects.filter((p) => f.projects.includes(p.id)).reduce((n, p) => n + (p.contacts || []).filter((c) => norm2(c.firm) === norm2(f.n)).length, 0)} people</em></a>`).join('')}</div><p class="sub" style="font-size:13px">Give each one an owner: one pitch and a portfolio standard for outdoor heat.</p></section>
    <section><h3>Priority A with no person yet <span class="l">${thin.length}</span></h3>${thin.length ? `<div class="kal">${thin.slice(0, 12).map((p) => `<a href="#/p/${p.id}"><b>${esc(p.n)}</b><span>${esc(CITY(p.city).city)} · ${esc(when(p))}</span><em>${esc((() => { const t = p.team || {}, ok = (v) => v && !/^(unknown|not )/i.test(v); const v = ok(t.arch) ? t.arch : ok(t.developer) ? t.developer : 'No firm named'; return v.replace(/\s*\(.*$/, '').slice(0, 40); })())}</em></a>`).join('')}</div><p class="sub" style="font-size:13px">Next research pass: find the project architect or the developer's project manager on these first.</p>` : '<p class="empty">Every priority-A project has a named person.</p>'}</section></div>`;
 }
@@ -460,5 +464,5 @@ function cityBlock(cityId) {
   const top = l.filter((p) => p.s !== 'R').sort((a, b) => score(b) - score(a)).slice(0, 5);
   return `<section style="margin-top:26px"><h3>Spec pipeline <span class="l">${l.length} projects</span></h3><div class="plist">${top.map((p, i) => row(p, i + 1)).join('')}</div><div class="crumbs" style="margin-top:12px"><a class="btn pri" href="#/pipe/${cityId}/hot">Open the ${esc(CITY(cityId).city)} pipeline</a><a class="btn" href="#/pipe/${cityId}/firms">Firm roll-up</a></div></section>`;
 }
-window.PV = { pipe, spr, bind, cityBlock, today, search, searchBox, firm, leader, myMkt, count: (f) => P.projects.filter(f).length, has: (c) => !!P.cities[c] };
+window.PV = { seg, setSeg, oppOf, money, pipe, spr, bind, cityBlock, today, search, searchBox, firm, leader, myMkt, count: (f) => P.projects.filter(f).length, has: (c) => !!P.cities[c] };
 })();
