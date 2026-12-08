@@ -259,6 +259,32 @@ a.sr:hover b,.sr a:hover b{text-decoration:underline}.sact{display:flex;gap:6px}
 @media print{.sbar,.who .acts,.glance .noprint{display:none!important}.glance{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .sr .sc{flex:none}.sr a{text-decoration:none}
 .wp b,.who.big .wp b,.glance b,.ccn,.pn,.sr b{overflow-wrap:anywhere}
+/* Markets & Segments: world (all markets) or one market */
+.mshead{margin-top:38px;align-items:end}.linkb{border:0;background:none;padding:0;font:inherit;color:var(--flame-ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.wlay{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(300px,1fr);gap:28px;align-items:start;margin-top:8px}
+.wmap{background:var(--sea);border:1px solid var(--line);border-radius:3px;padding:10px 10px 6px}.wmap svg{display:block;width:100%;height:auto}
+.wl{fill:var(--land);stroke:var(--sea);stroke-width:.5}
+.wm{stroke:var(--paper);stroke-width:.6;cursor:pointer;transition:opacity .15s;fill:var(--steel)}.wm.live{fill:var(--flame)}.wm.done{fill:var(--ink-2)}.wm.part{fill:var(--t2)}.wm:hover{opacity:.78}
+.wp{fill:var(--paper);stroke:var(--ink);stroke-width:1.1}.wp.p1{fill:var(--flame);stroke:var(--paper);stroke-width:.9}
+.wkey{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--steel);padding:8px 4px 2px}.wkey span{display:inline-flex;align-items:center;gap:6px}
+.wkey .k{width:11px;height:11px;border-radius:2px;display:inline-block}.k.live{background:var(--flame)}.k.done{background:var(--ink-2)}.k.part{background:var(--t2)}.k.pin{border-radius:50%;background:var(--flame);width:8px;height:8px}
+.mlist{border-top:1px solid var(--ink)}
+.mrow{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding:8px 0}
+.mname{display:flex;align-items:center;gap:10px;border:0;background:none;padding:0;text-align:left;color:var(--ink);cursor:pointer;min-width:0}.mname:hover b{color:var(--flame-ink)}
+.mname svg{width:42px;height:28px;flex:none}.mname b{display:block;font:400 18px/1.1 var(--serif)}.mname small{display:block;color:var(--steel);font-size:12px;margin-top:2px}
+.mseg{display:flex;flex-direction:column;gap:4px;align-items:flex-end}.mseg .chip{text-decoration:none;font-size:9px;padding:5px 7px}
+.segs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:22px}
+.segc{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:3px;padding:12px 14px;background:var(--card);transition:border-color .15s}.segc:hover{border-color:var(--ink)}
+.segc .row{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}.segc .nums{display:flex;gap:14px;margin-top:10px;font-size:13px;color:var(--steel);flex-wrap:wrap}.segc .nums b{color:var(--ink);font:400 20px/1 var(--serif);margin-right:4px}
+.deskb{margin:-8px 0 22px;display:inline-flex}.segc .go{font-size:13px;color:var(--flame-ink);margin-top:8px}
+.legend .lg{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-2);border-radius:999px;background:var(--card);padding:7px 12px;font:600 13px/1 var(--sans);text-decoration:none;color:var(--ink)}.legend .lg:hover{border-color:var(--ink)}
+@media (max-width:980px){.wlay{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.segs{grid-template-columns:minmax(0,1fr)}.mshead .stats{gap:16px}.mshead .stats b{font-size:26px}}
+.qlinks{display:none}
+@media (max-width:640px){.qlinks{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}.qlinks a{border:1px solid var(--line-2);border-radius:999px;padding:7px 12px;font:600 12px/1 var(--sans);color:var(--ink);text-decoration:none}}
+/* Spec Desk, inside the Sales Hub */
+body.ondesk .wrap#view{max-width:none;padding:0}
+.deskf{display:block;width:100%;border:0;height:calc(100vh - var(--hh, 64px));height:calc(100dvh - var(--hh, 64px));background:var(--paper)}
 </style>
 </head>
 <body>
@@ -269,7 +295,7 @@ a.sr:hover b,.sr a:hover b{text-decoration:underline}.sact{display:flex;gap:6px}
   <a class="sw sq" href="#/s" aria-label="Search"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span class="x">Search</span></a>
   <a class="sw sd" href="#/lead">Leader view</a>
   <a class="sw sd" href="#/training">Training</a>
-  <a class="sw sd" href="../../#/specdesk">Spec Desk</a>
+  <a class="sw sd" href="#/desk">Spec Desk</a>
 </div></header>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
   <symbol id="mark" viewBox="0 0 24 24"><path d="M12 22s-7-6.4-7-12a7 7 0 0114 0c0 5.6-7 12-7 12z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.6 10.4a3.6 3.6 0 016.8 0" fill="none" stroke="#EF4123" stroke-width="1.6" stroke-linecap="round"/><path d="M10.3 11.3a1.9 1.9 0 013.4 0" fill="none" stroke="#EF4123" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="13.2" r="1.3" fill="#EF4123"/></symbol>
@@ -278,6 +304,7 @@ a.sr:hover b,.sr a:hover b{text-decoration:underline}.sact{display:flex;gap:6px}
 <script src="data.js"></script>
 <script src="../spec-desk/au-accounts.js"></script>
 <script src="pipeline.js"></script>
+<script src="world.js"></script>
 <script src="training.js"></script>
 <script src="train.js"></script>
 <script>
@@ -304,19 +331,41 @@ const mini = (id) => { const mp = SH.maps[id]; return `<svg viewBox="0 0 ${mp.w}
 const segNav = (base, seg) => `<span class="seg" role="group" aria-label="Segment">${SEGS.map(([k, n]) => `<a href="${base}/${k}" ${k === seg ? 'aria-current="page"' : ''}>${n}</a>`).join('')}</span>`;
 const homeBtn = `<a class="btn" href="#/"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10"/></svg>Back home</a>`;
 
-function home() {
-  const nAcc = SH.cities.reduce((s, c) => s + accOf(c, 'commercial').length + accOf(c, 'residential').length, 0);
-  const nT = SH.markets.reduce((s, m) => s + m.terr.length, 0);
-  return `${window.PV ? `<div class="hhero"><div><div class="lbl">Bromic Heating · Global sales</div><h1>Sales Hub</h1><div class="sub">Who to call this week, what to say, and every market's plan.</div></div>${PV.searchBox()}</div>${PV.today()}` : ''}
-  <div class="head" style="margin-top:34px"><div><div class="lbl">Plan</div><h2 class="h2b">Markets &amp; Segments</h2><div class="sub">Every market by segment, its territories and its priority cities. Open a cell to plan it.</div></div>
-  <div class="stats"><div><b>${SH.markets.length}</b><span>markets</span></div><div><b>${nT}</b><span>territories</span></div><div><b>${SH.cities.length}</b><span>priority cities</span></div><div><b>${nAcc}</b><span>named accounts</span></div></div></div>
-  <div class="grid" role="table" aria-label="Markets by segment"><div class="gh gh0" role="columnheader">Market</div>${SEGS.map(([, n]) => `<div class="gh" role="columnheader">${n}</div>`).join('')}
-  ${SH.markets.map((m) => { const cs = citiesOf(m.id); return `<div class="gm" role="rowheader"><div class="mk">${mini(m.id)}<div><b>${esc(m.n)}</b><small>${m.terr.length} territor${m.terr.length > 1 ? 'ies' : 'y'} · ${cs.length} cities</small></div></div></div>`
-    + SEGS.map(([k]) => { const [st, cls] = status(m.id, k), acc = cs.reduce((s, c) => s + accOf(c, k).length, 0), p1 = cs.filter((c) => c.priority === 1).map((c) => c.city);
-      return `<div role="cell"><a class="cell" href="#/m/${m.id}/${k}"><div class="row"><span class="chip ${cls}">${st}</span><span class="sub" style="font-size:13px">Open →</span></div><div class="nums"><span><b>${cs.length}</b>cities</span><span><b>${acc}</b>accounts</span></div>${p1.length ? `<div class="top3">Start: ${esc(p1.slice(0, 3).join(', '))}</div>` : ''}</a></div>`; }).join(''); }).join('')}
-  </div>
-  <p class="note">Status shows what the Sales Hub holds today: <b>Live desk</b>, account desk built (Australia commercial: the Spec Desk's 100 researched accounts); <b>Cities assessed</b>, every priority city has a sourced assessment and named accounts; <b>In research</b>, some cities still need accounts. Territories are proposed, to confirm with Sales leadership. Research from public sources, Dec 2026: check before use. Not reviewed.</p>`;
+// Markets & Segments follows "My market" (pipe.js chips): all markets → the world, one market → its own map, segments and cities.
+const projOf = (m) => window.PIPE ? window.PIPE.projects.filter((p) => (SH.cities.find((c) => c.id === p.city) || {}).m === m).length : 0;
+function worldSvg() {
+  const W = window.WORLD; if (!W) return '';
+  return `<svg viewBox="0 0 ${W.w} ${W.h}" role="img" aria-label="World map of the ten Bromic markets"><path class="wl" d="${W.land}"/>
+   ${SH.markets.map((m) => W.mk[m.id] ? `<path class="wm ${status(m.id, 'commercial')[1] || 'todo'}" data-hm="${m.id}" d="${W.mk[m.id]}"><title>${esc(m.n)}: ${citiesOf(m.id).length} priority cities</title></path>` : '').join('')}
+   ${W.pins.map((p) => { const c = SH.cities.find((x) => x.id === p.id); return c ? `<a href="#/c/${c.id}/commercial"><circle class="wp p${c.priority}" cx="${p.x}" cy="${p.y}" r="${c.priority === 1 ? 3.6 : 2.6}"><title>${esc(c.city)}</title></circle></a>` : ''; }).join('')}</svg>`;
 }
+function home() {
+  const sel = window.PV ? PV.myMkt() : 'all', mk = sel !== 'all' && M(sel);
+  const ms = mk ? [mk] : SH.markets, cs = SH.cities.filter((c) => ms.some((m) => m.id === c.m));
+  const nAcc = cs.reduce((s, c) => s + accOf(c, 'commercial').length + accOf(c, 'residential').length, 0);
+  const nT = ms.reduce((s, m) => s + m.terr.length, 0), nP = ms.reduce((s, m) => s + projOf(m.id), 0);
+  const stats = `<div class="stats">${mk ? '' : `<div><b>${ms.length}</b><span>markets</span></div>`}<div><b>${nT}</b><span>territor${nT > 1 ? 'ies' : 'y'}</span></div><div><b>${cs.length}</b><span>priority cities</span></div><div><b>${nAcc}</b><span>named accounts</span></div><div><b>${nP.toLocaleString()}</b><span>pipeline projects</span></div></div>`;
+  const chip = (id, k) => { const [st, cls] = status(id, k); return `<a class="chip ${cls}" href="#/m/${id}/${k}" title="${k === 'commercial' ? 'Commercial' : 'Residential'}: ${st}">${k === 'commercial' ? 'Com' : 'Res'} · ${st}</a>`; };
+  let body;
+  if (!mk) {
+    body = `<div class="wlay"><div class="wmap">${worldSvg()}<div class="wkey"><span><i class="k live"></i>Live desk</span><span><i class="k done"></i>Cities assessed</span><span><i class="k part"></i>In research</span><span><i class="k pin"></i>Priority city</span></div></div>
+     <div class="mlist">${SH.markets.map((m) => `<div class="mrow"><button class="mname" data-hm="${m.id}">${mini(m.id)}<span><b>${esc(m.n)}</b><small>${citiesOf(m.id).length} cities · ${projOf(m.id)} projects</small></span></button><span class="mseg">${chip(m.id, 'commercial')}${chip(m.id, 'residential')}</span></div>`).join('')}</div></div>`;
+  } else {
+    const multi = mk.terr.length > 1, list = citiesOf(mk.id);
+    const seg = (k, n) => { const [st, cls] = status(mk.id, k), acc = list.reduce((s, c) => s + accOf(c, k).length, 0);
+      return `<a class="segc" href="#/m/${mk.id}/${k}"><div class="row"><span class="lbl" style="color:var(--steel)">${n}</span><span class="chip ${cls}">${st}</span></div><div class="nums"><span><b>${list.length}</b>cities</span><span><b>${acc}</b>accounts</span>${k === 'commercial' ? `<span><b>${projOf(mk.id)}</b>projects</span>` : ''}</div><div class="go">Open the ${n.toLowerCase()} plan →</div></a>`; };
+    body = `<div class="mlay"><div><div class="map">${mapSvg(mk.id, 'commercial')}</div>
+      ${multi ? `<div class="legend">${mk.terr.map(([k, n], i) => `<a class="lg" href="#/m/${mk.id}/commercial/${k}"><i style="background:${TC[i]}"></i>${esc(n)} · ${citiesOf(mk.id, k).length} cities</a>`).join('')}</div>` : ''}</div>
+      <div><div class="segs">${seg('commercial', 'Commercial')}${seg('residential', 'Residential')}</div>
+      ${mk.id === 'au' ? `<a class="btn deskb" href="#/desk">Open the Spec Desk · ${AU.length} researched accounts →</a>` : ''}
+      <div class="tcard"><div class="lbl" style="color:var(--steel)">Priority cities</div>${cityRows(list, 'commercial')}</div></div></div>`;
+  }
+  return `${window.PV ? `<div class="hhero"><div><div class="lbl">Bromic Heating · Global sales</div><h1>Sales Hub</h1><div class="sub">Who to call this week, what to say, and every market's plan.</div><nav class="qlinks" aria-label="More"><a href="#/desk">Spec Desk</a><a href="#/lead">Leader view</a><a href="#/training">Training</a></nav></div>${PV.searchBox()}</div>${PV.today()}` : ''}
+  <div class="head mshead"><div><div class="lbl">Plan${mk ? ' · ' + esc(mk.n) : ' · All markets'}</div><h2 class="h2b">Markets &amp; Segments</h2><div class="sub">${mk ? `${esc(mk.n)}: ${terrTxt(mk)}, its segments and its priority cities. <button class="linkb" data-hm="all">See all markets</button>` : 'Ten markets by segment. Choose a market on the map or in the list.'}</div></div>${stats}</div>
+  ${body}
+  <p class="note">Status: <b>Live desk</b>, account desk built (Australia commercial: the Spec Desk's 100 researched accounts); <b>Cities assessed</b>, every priority city has a sourced assessment and named accounts; <b>In research</b>, some cities still need accounts. Territories are proposed, to confirm with Sales leadership. Map: Natural Earth. Research from public sources, Dec 2026: check before use. Not reviewed.</p>`;
+}
+const terrTxt = (mk) => mk.terr.length > 1 ? `${mk.terr.length} territories (proposed)` : 'one territory';
 
 function mapSvg(m, seg, selT) {
   const mp = SH.maps[m], mk = M(m), cs = citiesOf(m);
@@ -373,7 +422,7 @@ function city(id, seg) {
     <div class="src">${(S.src || []).map((u) => lnk(u)).join(' · ')}</div>
     <h3 style="margin-top:26px">Rules on outdoor heat <span class="l">${(c.regs || []).length} found</span></h3>${(c.regs || []).length ? c.regs.map((r) => `<div class="reg">${esc(r.text)} <span class="src">${lnk(r.src)}</span></div>`).join('') + '<p class="sub" style="font-size:14px;margin:6px 0 0">Where gas heaters are restricted, lead with electric: Tungsten and Platinum Smart-Heat with Affinity controls.</p>' : '<p class="empty">No heater-specific rule found in public sources. Confirm with the local council before quoting.</p>'}
    </section>
-   <section><h3>Who to call <span class="l">${acc.length} accounts</span></h3>${acc.length ? acc.map((a) => `<div class="acc"><div class="av">${esc(ini(a.n))}</div><div><b>${esc(a.n)}</b> <span class="t">· ${esc(a.type || '')}</span><div class="h">${esc(a.why || '')}</div><div class="src">${lnk(a.src)}${a.sid ? ` · <a href="../../#/specdesk" data-sd="${a.sid}">Open in the Spec Desk</a>` : ''}</div></div></div>`).join('') : '<p class="empty">No named accounts yet.</p>'}
+   <section><h3>Who to call <span class="l">${acc.length} accounts</span></h3>${acc.length ? acc.map((a) => `<div class="acc"><div class="av">${esc(ini(a.n))}</div><div><b>${esc(a.n)}</b> <span class="t">· ${esc(a.type || '')}</span><div class="h">${esc(a.why || '')}</div><div class="src">${lnk(a.src)}${a.sid ? ` · <a href="#/desk/deep-${a.sid}" data-sd="${a.sid}">Open in the Spec Desk</a>` : ''}</div></div></div>`).join('') : '<p class="empty">No named accounts yet.</p>'}
     <p class="sub" style="font-size:13px">Named people, with their work numbers, are on each project's lead report below.</p></section>
   </div>
   <div class="g2">
@@ -391,6 +440,18 @@ function route() {
   const h = (location.hash || '#/').slice(2).split('/');
   let html;
   const PVx = window.PV;
+  // The Spec Desk runs inside the Sales Hub: one bar, one URL (#/desk/acc-<id> or #/desk/deep-<id>), kept in step by the desk.
+  if (h[0] === 'desk') {
+    const want = '../spec-desk/index.html?embed=1' + (h[1] ? '#' + h[1] : ''), f = view.querySelector('iframe.deskf');
+    document.body.classList.add('ondesk'); route.last = location.hash;
+    if (f && f.dataset.k === (h[1] || '')) return;
+    if (f && f.contentWindow && f.contentWindow.SDgo && h[1]) { f.dataset.k = h[1]; f.contentWindow.SDgo(h[1]); return; }
+    view.innerHTML = `<iframe class="deskf" data-k="${esc(h[1] || '')}" src="${want}" title="Spec Rep Desk"></iframe>`;
+    document.documentElement.style.setProperty('--hh', document.querySelector('.top').offsetHeight + 'px');
+    document.querySelectorAll('.top .sw').forEach((a) => a.toggleAttribute('aria-current', a.getAttribute('href') === '#/desk'));
+    document.title = 'Spec Desk · Bromic Sales Hub'; window.scrollTo(0, 0); return;
+  }
+  document.body.classList.remove('ondesk');
   if (h[0] === 'training' && window.TV) html = TV.page();
   else if (h[0] === 'pipe' && PVx) html = PVx.pipe(h[1] || 'all', h[2] || 'hot');
   else if (h[0] === 'p' && PVx) html = PVx.spr(h[1]);
@@ -409,7 +470,7 @@ function route() {
   document.title = (h[0] === 'p' && window.PIPE ? 'Lead report: ' + ((window.PIPE.projects.find((x) => x.id === h[1]) || {}).n || '') + ' · ' : h[0] === 'pipe' ? 'Spec Pipeline · ' : '') + (h[0] === 'c' ? (SH.cities.find((x) => x.id === h[1]) || {}).city + ' · ' : h[0] === 'm' ? (M(h[1]) || {}).n + ' · ' : '') + 'Bromic Sales Hub';
 }
 view.addEventListener('click', (e) => {
-  const sd = e.target.closest('[data-sd]'); if (sd) { e.preventDefault(); location.href = '../spec-desk/index.html#deep-' + sd.dataset.sd; return; }
+  const sd = e.target.closest('[data-sd]'); if (sd) { e.preventDefault(); location.hash = '#/desk/deep-' + sd.dataset.sd; return; }
   const b = e.target.closest('.legend [data-t]'), st = e.target.closest('.map .st'), pin = e.target.closest('.map .pin');
   const h = (location.hash || '#/').slice(2).split('/'), seg = h[2] === 'residential' ? 'residential' : 'commercial';
   if (pin) { location.hash = `#/c/${pin.dataset.c}/${seg}`; return; }

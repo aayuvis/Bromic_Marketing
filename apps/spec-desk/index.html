@@ -83,6 +83,8 @@ ol.ag{margin:0;padding-left:20px}ol.ag li{margin-bottom:6px}
 @media(max-width:760px){header{grid-template-columns:minmax(0,1fr)}.desk{grid-template-columns:minmax(0,1fr)}.drawer{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);display:block}
  .list{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;padding:0 16px 6px}.acc{flex:0 0 230px;scroll-snap-align:start;border:1px solid var(--line);border-left-width:3px}
  .top{grid-template-columns:minmax(0,1fr)}.lnl{grid-template-columns:minmax(0,1fr)}.step{grid-template-columns:70px minmax(0,1fr)}}
+.embed header{padding-block:16px 12px;align-items:center}.embed header h1{font-size:clamp(26px,2.6vw,34px)}.embed header>div>.sub{display:none}
+@media(max-width:760px){.embed .goals{gap:14px;flex-wrap:nowrap}.embed .goal .n{font-size:24px}.embed .goal .bar{width:auto}.embed .goal .t{font-size:12px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 
@@ -105,6 +107,14 @@ ol.ag{margin:0;padding-left:20px}ol.ag li{margin-bottom:6px}
 <script src="au-accounts.js"></script>
 <script>
 {
+const EMBED=/[?&]embed=1/.test(location.search);if(EMBED)document.documentElement.classList.add('embed');
+// Inside the Sales Hub: its firm and city pages, matched by the pipeline's own firm key.
+const HUB=(()=>{try{return EMBED&&parent.PIPE?parent:null}catch(e){return null}})();
+const fkey=(s)=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\(.*?\)/g,' ').replace(/&/g,' and ').replace(/\b(the|inc|llc|ltd|limited|pty|gmbh|ag|bv|ab|as|spa|s\.p\.a|co|company|group|studio|studios|architects?|architecture|arquitectos|design|associates|partners|international|landscape)\b/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
+const HUBCITY={Sydney:'sydney',Brisbane:'brisbane','Gold Coast':'gold-coast',Canberra:'canberra',Melbourne:'melbourne',Adelaide:'adelaide',Perth:'perth',Fremantle:'perth',Hobart:'hobart'};
+const hubLinks=(a)=>{if(!HUB)return'';const f=HUB.PIPE.firms.find((x)=>x.k===fkey(a.name.split('·')[0]));const ck=Object.keys(HUBCITY).find((n)=>(a.city||'').includes(n));const c=ck&&HUB.SH&&HUB.SH.cities.find((x)=>x.id.includes(HUBCITY[ck]));
+  return (f?`<a class="btn" target="_top" href="../sales-hub/index.html#/f/${esc(f.k)}">${f.projects.length} pipeline project${f.projects.length===1?'':'s'}</a>`:'')+(c?`<a class="btn" target="_top" href="../sales-hub/index.html#/c/${esc(c.id)}/commercial">${esc(c.city)} plan</a>`:'');};
+const setH=(x)=>{try{history.replaceState(null,'','#'+x);}catch(e){}if(EMBED)try{const f=parent.document.querySelector('iframe.deskf');if(f)f.dataset.k=x;parent.history.replaceState(null,'',parent.location.pathname+'#/desk/'+x);}catch(e){}};
 const esc=(s)=>String(s).replace(/[&<>"']/g,(c)=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;const pick=(a)=>a[Math.floor(rnd()*a.length)];
 const HEAT={tung4:{n:'Tungsten Smart-Heat Electric Series II, 4000W',cov:130,ctl:'Affinity Smart-Heat Dimmer'},tung6:{n:'Tungsten Smart-Heat Electric Series II, 6000W',cov:160,ctl:'Affinity Smart-Heat Dimmer'},plat:{n:'Platinum Smart-Heat Electric, 4500W',cov:143,ctl:'Affinity Smart-Heat Dimmer'}};
@@ -242,7 +252,7 @@ const drawAU=(a)=>{const old=a.past[0],pp=a.pipe[0],tgt=pp||old,seats=SEATS[a.id
   const mail=`Subject: Heat for ${tgt?tgt.n:'your next outdoor room'}\n\nHi [first name],\n\n${pp?`I saw ${pp.n} is at ${pp.stage.toLowerCase()} stage.`:old?`I've been looking at ${old.n}.`:`I've been looking at your hospitality work.`} With ${CLIM[a.clim][0].toLowerCase()} evenings in ${a.city}, heating is easiest to plan while the structure and the electrical are still on the drawings.\n\nI've sketched a first layout for about ${seats} outdoor seats: ${z.n} Tungsten Smart-Heat Electric heaters with Affinity Smart-Heat dimmer controls, zoned by area and run from the Bromic Smart-Heat app. Fifteen minutes on a call and I'll send the CAD and spec section to match your set.\n\nYour name\nBromic Heating`;
   document.getElementById('main').innerHTML=`
   <div class="top"><div><div class="lbl">${esc(a.type)} · ${esc(where)}</div><h2 style="font-size:clamp(28px,3.4vw,40px)">${esc(a.name)}</h2></div>
-  <div class="acts"><button class="btn" data-tab="deep">Deep dive</button>${a.website?`<a class="btn" href="${esc(a.website)}" target="_blank" rel="noopener">Website</a>`:''}<button class="btn pri" id="b-next">${a.status==='New'||a.status==='Researched'?'Mark contacted':'Log next touch'}</button></div></div>
+  <div class="acts"><button class="btn" data-tab="deep">Deep dive</button>${hubLinks(a)}${a.website?`<a class="btn" href="${esc(a.website)}" target="_blank" rel="noopener">Website</a>`:''}<button class="btn pri" id="b-next">${a.status==='New'||a.status==='Researched'?'Mark contacted':'Log next touch'}</button></div></div>
   <div class="prog">Researched Dec 2026 from ${a.sources.length} public source${a.sources.length===1?'':'s'}. Check before you call.</div>
   <div class="facts"><div><div class="k">Fit score</div><div class="v">${a.fit} / 100</div></div><div><div class="k">Size</div><div class="v">${a.size?a.size+(a.type==='Developer'?'':' people'):'Not published'}</div></div><div><div class="k">Outdoor work found</div><div class="v">${a.past.length} projects</div></div><div><div class="k">Live pipeline</div><div class="v">${a.pipe.length?a.pipe.length+' found':'None public'}</div></div><div><div class="k">Status</div><div class="v">${esc(a.status)}</div></div><div><div class="k">Last touch</div><div class="v">${esc(a.last)}</div></div></div>
   <p class="why"><b>Why them:</b> ${esc(a.why)} ${esc(a.focus||'')}</p>
@@ -297,10 +307,11 @@ const deepAU=(a)=>{const pp=a.pipe[0],old=a.past[0],tgt=pp||old,seats=SEATS[a.id
   </div>`;};
 
 const all=()=>{goals();drawFilters();drawList();draw();};
+window.SDgo=(h)=>{const m=String(h).match(/^(acc|deep)-(\d+)$/);if(!m)return;if(AUACC.length&&(+m[2]>=1000)!==(REG==='au'))setReg(+m[2]>=1000?'au':'us');if(ACC.some((a)=>a.id==+m[2])){sel=+m[2];tab=m[1]==='deep'?'deep':'desk';}all();};
 all();
-document.getElementById('tabs').addEventListener('click',(e)=>{const b=e.target.closest('[data-tab]');if(!b)return;tab=b.dataset.tab;try{history.replaceState(null,'','#'+(tab==='deep'?'deep':'acc')+'-'+sel);}catch(x){}draw();});
-document.getElementById('filters').addEventListener('click',(e)=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.r){setReg(b.dataset.r);tab='desk';try{history.replaceState(null,'','#acc-'+sel);}catch(x){}all();return;}filt=b.dataset.f;drawFilters();drawList();});
-document.getElementById('list').addEventListener('click',(e)=>{const b=e.target.closest('.acc');if(!b)return;sel=+b.dataset.id;try{history.replaceState(null,'','#acc-'+sel);}catch(x){}drawList();draw();document.getElementById('main').scrollIntoView({block:'start',behavior:'smooth'});});
+document.getElementById('tabs').addEventListener('click',(e)=>{const b=e.target.closest('[data-tab]');if(!b)return;tab=b.dataset.tab;setH((tab==='deep'?'deep':'acc')+'-'+sel);draw();});
+document.getElementById('filters').addEventListener('click',(e)=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.r){setReg(b.dataset.r);tab='desk';setH('acc-'+sel);all();return;}filt=b.dataset.f;drawFilters();drawList();});
+document.getElementById('list').addEventListener('click',(e)=>{const b=e.target.closest('.acc');if(!b)return;sel=+b.dataset.id;setH('acc-'+sel);drawList();draw();document.getElementById('main').scrollIntoView({block:'start',behavior:'smooth'});});
 document.getElementById('main').addEventListener('click',(e)=>{const a=ACC.find((x)=>x.id===sel);const t=e.target.closest('button');if(!t)return;
   if(t.dataset.tab){tab=t.dataset.tab;draw();window.scrollTo(0,0);return;}
   if(t.dataset.v){view=t.dataset.v;draw();return;}

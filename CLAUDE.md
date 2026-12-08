@@ -297,7 +297,7 @@ Never put a model identifier in commits or files.
 
 ## Spec Rep Desk (owner, 7 Dec 2026)
 
-`#/specdesk` (tab "Spec Desk", `specDeskPage()` in app.js) embeds `apps/spec-desk/index.html`, copied to the build by `build.mjs`.
+Lives inside the Sales Hub (owner, 8 Dec 2026: "should merge with sales hub… an integrated experience"): `#/desk` (and `#/desk/acc-<id>`, `#/desk/deep-<id>`) frames `apps/spec-desk/index.html?embed=1` under the Sales Hub bar; in embed mode the desk drops its own title, keeps the parent URL in step with the account open (`setH`), and gives each AU account buttons to its firm page and city plan in the Sales Hub (matched by the pipeline's firm key). The Content Hub's `#/specdesk` redirects there.
 A spec rep's desk: an account one-pager (snapshot, roles to call, past projects, pipeline, sizing with controls, outreach plan,
 email) and a deep dive per account. **Australia: 100 real accounts** in `apps/spec-desk/au-accounts.js` (researched Dec 2026,
 every project linked to its source, roles only, no names; seats are the rep's to enter; metric sizing; AU coverage `[[VERIFY]]`).
@@ -316,6 +316,7 @@ team and contacts, timeline, order of operations with lines, first email, source
 areas) lives in the browser only (`localStorage`), exported as CSV. **Sales training** moved here from the Content Hub
 (owner, 7 Dec 2026): `#/training` (`train.js`, data written by the Hub build as `dist/apps/sales-hub/training.js`; decks served
 from `dist/training`); the Hub's `#/training` redirects.
+**Home's Markets & Segments follows "My market"** (owner, 8 Dec 2026): All shows the world (`world.js`, Natural Earth 1:110m, built by `tools/build-world.mjs`; markets coloured by status, city pins) beside a compact market list; one market shows its territory map, Commercial and Residential cards and its priority cities (Australia adds the Spec Desk). Clicking a market on the map or list sets My market.
 **Built for reps and leaders (owner, 7 Dec 2026: "better visually and for sales people… and from sales leaders' pov"):** Home is a
 cockpit: global search (projects, people, firms, cities; also `#/s`), "My market" (kept in the browser), clickable counts, six
 "Calls that can change a spec" cards (when it opens, a spec-window meter, why, who to call with one-tap Call and an Email draft) and
