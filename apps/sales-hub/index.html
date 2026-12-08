@@ -378,9 +378,12 @@ function home() {
       ${mk.id === 'au' ? `<a class="btn deskb" href="#/desk">Open the Spec Desk · ${AU.length} researched accounts →</a>` : ''}
       <div class="tcard"><div class="lbl" style="color:var(--steel)">Priority cities</div>${cityRows(list, 'commercial')}</div></div></div>`;
   }
-  return `${window.PV ? `<div class="hhero"><div><div class="lbl">Bromic Heating · Global sales</div><h1>Sales Hub</h1><div class="sub">Who to call this week, what to say, and every market's plan.</div><nav class="qlinks" aria-label="More"><a href="#/desk">Spec Desk</a><a href="#/lead">Leader view</a><a href="#/training">Training</a></nav></div>${PV.searchBox()}</div>${PV.today()}` : ''}
+  // The map sits under My market and the counts, above the calls (owner, 8 Dec 2026).
+  const td = window.PV ? PV.today() : '', ti = td.indexOf('<section class="today">'), tTop = ti < 0 ? td : td.slice(0, ti), tRest = ti < 0 ? '' : td.slice(ti);
+  return `${window.PV ? `<div class="hhero"><div><div class="lbl">Bromic Heating · Global sales</div><h1>Sales Hub</h1><div class="sub">Who to call this week, what to say, and every market's plan.</div><nav class="qlinks" aria-label="More"><a href="#/desk">Spec Desk</a><a href="#/lead">Leader view</a><a href="#/training">Training</a></nav></div>${PV.searchBox()}</div>${tTop}` : ''}
   <div class="head mshead"><div><div class="lbl">Plan${mk ? ' · ' + esc(mk.n) : ' · All markets'}</div><h2 class="h2b">Markets &amp; Segments</h2><div class="sub">${mk ? `${esc(mk.n)}: ${terrTxt(mk)}, its segments and its priority cities. <button class="linkb" data-hm="all">See all markets</button>` : 'Ten markets by segment. Choose a market on the map or in the list.'}</div></div>${stats}</div>
   ${body}
+  ${tRest}
   <p class="note">Status: <b>Live desk</b>, account desk built (Australia commercial: the Spec Desk's 100 researched accounts); <b>Cities assessed</b>, every priority city has a sourced assessment and named accounts; <b>In research</b>, some cities still need accounts. Territories are proposed, to confirm with Sales leadership. Map: Natural Earth. Research from public sources, Dec 2026: check before use. Not reviewed.</p>`;
 }
 const terrTxt = (mk) => mk.terr.length > 1 ? `${mk.terr.length} territories (proposed)` : 'one territory';
