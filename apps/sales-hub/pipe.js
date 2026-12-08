@@ -51,7 +51,7 @@ const stageSel = (id) => `<select class="stg" data-trk="${id}" data-f="stage" ar
 // ---------- heater plan and opportunity (owner, 8 Dec 2026: "look at the floor plans and recommend heater placement… how many
 // and an estimated opportunity size in local currency"). Read from the public drawings by a researcher; priced in tools/prices.json.
 const COVER = { open: ['Open', .85], partly: ['Partly covered', 1], covered: ['Covered', 1.1] };
-const KEYN = (k) => { const [r, a, b] = k.split('-'); if (a === 's1') return `Tungsten Smart-Heat Electric ${+b / 1000} kW (Series I)`; if (r === 'affinity') return { dimmer: 'Affinity Smart-Heat Dimmer', onoff: 'Affinity Smart-Heat On/Off controller', eclipse: 'Affinity Eclipse controller' }[a] || k;
+const KEYN = (k) => { const [r, a, b] = k.split('-'); if (a === 's1') return `Tungsten Smart-Heat Electric ${+b / 1000} kW (Series I)`; if (r === 'affinity') return ({ dimmer: 'Affinity Smart-Heat Dimmer', onoff: 'Affinity Smart-Heat On/Off controller', eclipse: 'Affinity Eclipse controller' }[a] || k) + (/^\d+ch$/.test(b || '') ? `, ${parseInt(b)}-channel` : ', 1-channel');
   const R = { tungsten: 'Tungsten', platinum: 'Platinum', eclipse: 'Eclipse' }[r] || r, w = +b || +a;
   if (a === 'gas') return `${R} Smart-Heat Gas ${b ? (+b).toLocaleString('en') + ' BTU' : 'Freestanding'}`;
   const tier = { select: ' Select', coastal: ' Coastal', classic: ' Classic', marine: ' Marine', freestanding: ' Freestanding', electric: '' }[a] ?? '';
