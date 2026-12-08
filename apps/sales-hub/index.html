@@ -316,6 +316,12 @@ body.ondesk .wrap#view{max-width:none;padding:0}
 .mcard .mh{display:flex;gap:10px;align-items:center}.mcard .mh b{font-size:17px}.mcard small{display:block;color:var(--steel);font-size:12px}.mcard .mm{font-size:12px;color:var(--steel);margin:8px 0}
 .mcard .mn{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.mcard .mn span{font-size:11px;color:var(--steel)}.mcard .mn b{display:block;font-size:20px;color:var(--ink);font-weight:400}.mcard .go{margin-top:10px;font-size:12px;color:var(--flame-ink);letter-spacing:.06em;text-transform:uppercase}
 @media (max-width:900px){.morg{grid-template-columns:minmax(0,1fr)}}
+.t-own{background:var(--ink)!important;color:var(--paper)!important;border-color:var(--ink)!important}
+.abar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;border:1px solid var(--flame);padding:10px 12px;margin:8px 0 14px;font-size:13px}.abar .sp{flex:1}
+.areps{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 16px}.arep{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-width:230px;position:relative;background:var(--card)}.arep a{color:var(--ink);text-decoration:none}.arep small{display:block;font-size:11px;color:var(--steel)}.arep .x{position:absolute;top:4px;right:6px;border:0;background:none;color:var(--steel);font-size:16px;cursor:pointer}
+.aadd{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.aadd input{padding:8px 10px;border:1px solid var(--line-2);border-radius:6px;font:inherit;font-size:13px;background:var(--card);color:var(--ink)}
+.atab select{max-width:220px}.atab tr.aterr td{border-top:1px solid var(--ink)}.atab tr.acity td:first-child{padding-left:22px;color:var(--ink-2)}
+.glance select{display:block;margin:4px 0;padding:6px 8px;font:inherit;font-size:13px;max-width:100%}
 </style>
 </head>
 <body>
@@ -495,7 +501,7 @@ function route() {
   else if (h[0] === 'p' && PVx) html = PVx.spr(h[1]);
   else if (h[0] === 'f' && PVx) html = PVx.firm(h[1]);
   else if (h[0] === 'lead' && PVx) html = PVx.leader();
-  else if (h[0] === 'mgr' && PVx) html = PVx.manager(h[1], h[2]);
+  else if (h[0] === 'mgr' && PVx) html = PVx.manager(h[1], h[2], h[3]);
   else if (h[0] === 's' && PVx) html = `<div class="crumbs">${homeBtn}</div><div class="head"><div><div class="lbl">Search</div><h1 style="font-size:clamp(32px,4vw,48px)">Find anyone, anything</h1><div class="sub">Projects, people, firms and cities across every market.</div></div></div>${PVx.searchBox(true)}`;
   else if (h[0] === 'm') html = market(h[1], h[2] === 'residential' ? 'residential' : 'commercial', h[3]);
   else if (h[0] === 'c') html = city(h[1], h[2] === 'residential' ? 'residential' : 'commercial');

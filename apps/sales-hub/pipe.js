@@ -113,7 +113,7 @@ const row = (p, rank) => { const [wt, wcl] = wstat(p);
   return `<article class="prow${p.wc ? ' wc' : ''}">
   <div class="pl">${badge(p)}${rank ? `<div class="rk">#${rank}</div>` : ''}</div>
   <div class="pb"><a class="pn" href="#/p/${p.id}">${esc(p.n)}</a><div class="pa">${esc(CITY(p.city).city)} · ${esc((P.cities[p.city]?.zones || {})[p.z] || p.a)}</div>
-   <div class="ptags"><span class="t-when" title="${esc(p.open || '')}">${esc(when(p))}</span><span class="t-w ${wcl}">${esc(wt)}</span>${oppChip(p)}<span>${CAT[p.c]}</span><span>${esc(p.ph)}</span>${p.rv ? '<span>Renovation</span>' : ''}${p.zones.length ? `<span>${p.zones.length} outdoor zone${p.zones.length > 1 ? 's' : ''}</span>` : ''}${(p.plans || []).length ? `<a class="t-pl" href="#/p/${p.id}" title="Plans or permit records are public">Plans public</a>` : ''}</div>
+   <div class="ptags">${ownChip(p)}<span class="t-when" title="${esc(p.open || '')}">${esc(when(p))}</span><span class="t-w ${wcl}">${esc(wt)}</span>${oppChip(p)}<span>${CAT[p.c]}</span><span>${esc(p.ph)}</span>${p.rv ? '<span>Renovation</span>' : ''}${p.zones.length ? `<span>${p.zones.length} outdoor zone${p.zones.length > 1 ? 's' : ''}</span>` : ''}${(p.plans || []).length ? `<a class="t-pl" href="#/p/${p.id}" title="Plans or permit records are public">Plans public</a>` : ''}</div>
    ${p.why ? `<div class="pw">${esc(p.why)}</div>` : ''}<div class="pt">${teamLine(p)}</div></div>
   <div class="pr2">${who(p)}<div class="pact"><a class="btn pri" href="#/p/${p.id}">${IC.doc} Lead report</a>${stageSel(p.id)}</div></div></article>`; };
 
@@ -353,6 +353,7 @@ function spr(id) {
    ${who(p, true)}</div>
   <div class="glance"><div><span>Opening</span><b>${esc(when(p))}</b><small>${esc(p.open || 'not published')}</small>${meter(p)}</div>
    <div><span>Spec window</span><b class="${wcl === 'now' ? 'hot' : ''}">${esc(wt)}</b><small>Heat is decided 18 to 6 months before opening</small></div>
+   ${ownSel(p)}
    ${oppOf(p) ? `<div><span>Opportunity</span><b class="hot">${money(oppOf(p), oppOf(p).total)}</b><small>${oppOf(p).heaters} heaters with Affinity controls · from the ${esc(p.hp.basis === 'description' ? 'description' : 'plans')}</small></div>` : `<div><span>Outdoor zones</span><b>${p.zones.length || 'None'} ${p.zones.length ? '' : 'published'}</b><small>${esc([...new Set(p.zones.map((z) => z.type))].join(', ') || 'ask for the outdoor plans')}</small></div>`}
    <div><span>People named</span><b>${(p.contacts || []).length}</b><small>${nConf} confirmed on this project</small></div>
    <div class="noprint"><span>My stage</span>${stageSel(p.id)}<small>${st.due ? 'Next: ' + esc(st.due) : 'Kept in this browser'}</small></div></div>
@@ -384,6 +385,8 @@ const toast = (m) => { let el = document.getElementById('toast'); if (!el) { el 
 function bind(rerender) {
   const v = document.getElementById('view');
   addEventListener('scroll', () => { const b = document.querySelector('.sbar'), g = document.querySelector('.glance'); if (b && g) b.classList.toggle('on', g.getBoundingClientRect().bottom < 0); }, { passive: true });
+  v.addEventListener('submit', (e) => { const f = e.target.closest('form[data-asg-add]'); if (!f) return; e.preventDefault(); const n = f.n.value.trim(); if (!n) return; let id = slug(n), i = 2; while (REP(id)) id = slug(n) + '-' + i++; ASG.reps.push({ id, name: n, title: f.t.value.trim(), team: f.dataset.asgAdd }); aKeep(); rerender(); toast(n + ' added. Assign territories or opportunities below.'); });
+  aLoad(rerender);
   v.addEventListener('input', (e) => {
     const t = e.target.closest('[data-trk]'); if (t && t.tagName !== 'SELECT') { const o = tload(), r = o[t.dataset.trk] = o[t.dataset.trk] || { stage: 'New', next: '', due: '', note: '' }; r[t.dataset.f] = t.value; tsave(o); }
     if (e.target.id === 'gq') { const r = document.getElementById('gres'); if (r) r.innerHTML = search(e.target.value); return; }
@@ -395,6 +398,7 @@ function bind(rerender) {
     if (e.target.id === 'scope') location.hash = `#/pipe/${e.target.value}/${e.target.dataset.tab}`;
     if (e.target.id === 'ps') { F.s = e.target.value; rerender(); }
     if (e.target.matches('select[data-as]')) { AS = e.target.value; rerender(); }
+    const ap = e.target.closest('select[data-asg-p],select[data-asg-t],select[data-asg-c]'); if (ap) { const [bag, k] = ap.dataset.asgP ? ['proj', ap.dataset.asgP] : ap.dataset.asgT ? ['terr', ap.dataset.asgT] : ['city', ap.dataset.asgC]; if (ap.value) ASG[bag][k] = ap.value; else delete ASG[bag][k]; aKeep(); const y = scrollY; rerender(); scrollTo(0, y); toast('Assigned. Publish to share with the team.'); }
   });
   v.addEventListener('click', async (e) => {
     const hm = e.target.closest('[data-hm]'); if (hm) { try { localStorage.setItem(MK, hm.dataset.hm); } catch (_) { /* not kept */ } rerender(); return; }
@@ -404,6 +408,8 @@ function bind(rerender) {
     const kk = e.target.closest('[data-kk]'); if (kk) { KK = kk.dataset.kk; rerender(); return; }
     const k = e.target.closest('[data-fk]'); if (k) { FK = k.dataset.fk; rerender(); return; }
     const ak = e.target.closest('[data-ak]'); if (ak) { AK = ak.dataset.ak; rerender(); return; }
+    const ad = e.target.closest('[data-asg-del]'); if (ad) { const id = ad.dataset.asgDel, r = REP(id); if (r && confirm('Remove ' + r.name + '? Their territories and opportunities become unassigned.')) { ASG.reps = ASG.reps.filter((x) => x.id !== id); ['terr', 'city', 'proj'].forEach((b) => Object.keys(ASG[b]).forEach((k) => { if (ASG[b][k] === id) delete ASG[b][k]; })); aKeep(); rerender(); } return; }
+    const ab = e.target.closest('[data-asg]'); if (ab) { const a = ab.dataset.asg; if (a === 'publish') aPublish(rerender); if (a === 'csv') aCsv(); if (a === 'discard' && confirm('Discard the changes not yet published?')) { ASGD = false; try { localStorage.removeItem(ASK); } catch (_) { /* none */ } ASG = aEmpty(); aLoad(rerender); rerender(); } return; }
     const x = e.target.closest('[data-export]'); if (x) { csv(x.dataset.export); return; }
     const cx = e.target.closest('[data-cexport]'); if (cx) { ccsv(cx.dataset.cexport); return; }
     const m = e.target.closest('[data-copyemail]'); if (m) { const t = email(PJ(m.dataset.copyemail)); try { await navigator.clipboard.writeText(t); toast('Email copied with the greeting and the address where published.'); } catch (_) { toast('Copy blocked by the browser.'); } }
@@ -533,8 +539,9 @@ const mAcc = (l, n) => accountsOf(l.filter((p) => p.s !== 'R')).sort((a, b) => b
 const mAccList = (l) => `<div class="kal">${mAcc(l, 10).map((a) => `<a href="#/f/${encodeURIComponent(a.f.k)}"><b>${esc(a.f.n)}</b><span>${esc(a.f.kind.join(', ') || 'Firm')} · ${a.ps.length} projects · ${a.nA} A${a.nWc ? ` · ${a.nWc} closing` : ''}</span><em>${esc([...a.cs].slice(0, 3).map((c) => CITY(c).city).join(', '))}</em></a>`).join('') || '<p class="empty">No accounts yet.</p>'}</div>`;
 const mThin = (l) => { const t = l.filter((p) => p.s === 'A' && !(p.contacts || []).length).sort((a, b) => score(b) - score(a)).slice(0, 10);
   return `<div class="kal">${t.map((p) => `<a href="#/p/${p.id}"><b>${esc(p.n)}</b><span>${esc(CITY(p.city).city)} · ${esc(when(p))}</span><em>${esc(p.first || 'find the design team')}</em></a>`).join('') || '<p class="empty">Every priority A project has a person.</p>'}</div>`; };
-function manager(teamId, mId) {
+function manager(teamId, mId, repId) {
   const team = teamId && TEAM(teamId), inT = (t) => (p) => t.m.includes(p.m);
+  if (team && mId === 'rep') return aRep(team, repId);
   if (mId && team && team.m.includes(mId)) {
     const l = ALL.filter((p) => p.m === mId), cs = [...new Set(l.map((p) => p.city))].map((c) => [c, l.filter((p) => p.city === c)]).sort((a, b) => mstats(b[1]).a - mstats(a[1]).a);
     return `<div class="crumbs">${homeBtn}</div>${mCrumb(team, mId)}
@@ -549,6 +556,7 @@ function manager(teamId, mId) {
     return `<div class="crumbs">${homeBtn}</div>${mCrumb(team)}
     <div class="head"><div><div class="lbl">Manager's view · ${esc(team.n)}</div><h1 style="font-size:clamp(32px,4vw,48px)"><span class="mav big">${esc(ini2(team.mgr))}</span>${esc(team.mgr)}</h1><div class="sub">Manager, ${esc(team.n)}: ${team.m.map((m) => esc(M(m).n)).join(', ')}. Reports to ${esc(ORG.n)}.</div></div><div class="phr">${team.m.length === 1 ? `<a class="btn" href="#/pipe/${team.m[0]}/hot">Pipeline</a><a class="btn" href="#/pipe/${team.m[0]}/accounts">By account</a>` : ''}</div></div>
     ${mKpi(st)}
+    ${aTeam(team)}
     <section class="sg"><h3>By market <span class="l">drill down</span></h3>${mTable(team.m.map((m) => [`<a href="#/mgr/${team.id}/${m}"><b>${esc(M(m).n)}</b></a>`, mstats(ALL.filter((p) => p.m === m)), `#/mgr/${team.id}/${m}`, 'Open']), 'Market')}</section>
     ${team.m.length === 1 ? `<section class="sg"><h3>By city <span class="l">drill down</span></h3>${mTable([...new Set(l.map((p) => p.city))].map((c) => [esc(CITY(c).city), mstats(l.filter((p) => p.city === c)), `#/pipe/${c}/hot`, 'Pipeline']).sort((a, b) => b[1].a - a[1].a), 'City')}</section>` : ''}
     <section class="sg"><h3>Calls that can change a spec <span class="l">top 10</span></h3><div class="plist">${mTop(l, 10).map((p, i) => row(p, i + 1)).join('')}</div></section>
@@ -558,7 +566,7 @@ function manager(teamId, mId) {
   const card = (t) => { const st = mstats(ALL.filter(inT(t)));
     return `<a class="mcard" href="#/mgr/${t.id}"><div class="mh"><span class="mav">${esc(ini2(t.mgr))}</span><div><b>${esc(t.mgr)}</b><small>Manager, ${esc(t.n)}</small></div></div>
      <div class="mm">${t.m.map((m) => esc(M(m).n)).join(' · ')}</div>
-     <div class="mn">${[[st.act, 'active'], [st.a, 'priority A'], [st.wc, 'closing'], [st.soon, 'opening 6 mo'], [usdTxt(st.usd), 'from plans'], [st.conf + '%', 'confirmed person']].map(([n, l]) => `<span><b>${n}</b>${l}</span>`).join('')}</div><div class="go">Drill down →</div></a>`; };
+     <div class="mn">${[[st.act, 'active'], [st.a, 'priority A'], [st.wc, 'closing'], [st.soon, 'opening 6 mo'], [usdTxt(st.usd), 'from plans'], [st.conf + '%', 'confirmed person']].map(([n, l]) => `<span><b>${n}</b>${l}</span>`).join('')}</div><div class="mm">${repsOf(t.id).length - 1} rep${repsOf(t.id).length === 2 ? "" : "s"} · ${ALL.filter((p) => t.m.includes(p.m) && p.s === 'A' && !ownerOf(p)).length} priority A with no owner</div><div class="go">Drill down and assign →</div></a>`; };
   return `<div class="crumbs">${homeBtn}<a class="btn" href="#/lead">Leader view</a></div>${mCrumb()}
   <div class="head"><div><div class="lbl">Manager's view</div><h1 style="font-size:clamp(32px,4vw,48px)"><span class="mav big">${esc(ini2(ORG.n))}</span>${esc(ORG.n)}</h1><div class="sub">${esc(ORG.t)}. Three regional managers; open a region, then a market, then a city.</div></div></div>
   ${mKpi(g)}
@@ -566,6 +574,85 @@ function manager(teamId, mId) {
   ${un.length ? `<p class="note">Reporting to ${esc(ORG.n)} directly, no regional manager named yet: ${un.map((m) => `<a href="#/pipe/${m.id}/hot">${esc(M(m.id).n)}</a> (${mstats(ALL.filter((p) => p.m === m.id)).act} active)`).join(', ')}.</p>` : ''}
   <section class="sg"><h3>Regions side by side</h3>${mTable([...ORG.teams.map((t) => [`<b>${esc(t.n)}</b> <span class="t">${esc(t.mgr)}</span>`, mstats(ALL.filter(inT(t))), `#/mgr/${t.id}`, 'Open']), ...un.map((m) => [`<b>${esc(M(m.id).n)}</b> <span class="t">no manager named</span>`, mstats(ALL.filter((p) => p.m === m.id)), `#/pipe/${m.id}/hot`, 'Pipeline'])], 'Region')}
    <p class="sub" style="font-size:13px">"From plans" is the opportunity read from public drawings, converted to US dollars at rough rates for ranking only. Tracker progress lives on each rep's own device and is not rolled up here.</p></section>`;
+}
+// ---------- Assignments (owner, 8 Dec 2026: "ability to assign territories/opportunities to sales reps") ----------
+// One shared file, apps/sales-hub/assign.json: reps per team, territory and city owners, and opportunity owners.
+// An opportunity's owner wins over its city's, the city's over its territory's. Edits are kept in this browser until a
+// manager publishes them (a commit with the Hub editor's GitHub token, as Image Approvals saves; otherwise an issue).
+const ASK = 'bromic-sh-assign-v1', GHR = { owner: 'aayuvis', name: 'Bromic_Marketing', branch: 'claude/dreamy-euler-xxi5g7', path: 'apps/sales-hub/assign.json' };
+let ASG = { reps: [], terr: {}, city: {}, proj: {}, updated: '' }, ASGD = false;
+const aEmpty = () => ({ reps: [], terr: {}, city: {}, proj: {}, updated: '' });
+(() => { try { const d = JSON.parse(localStorage.getItem(ASK) || 'null'); if (d && d.dirty) { ASG = { ...aEmpty(), ...d.doc }; ASGD = true; } } catch (e) { /* none kept */ } })();
+const aKeep = () => { ASGD = true; try { localStorage.setItem(ASK, JSON.stringify({ dirty: true, doc: ASG })); } catch (e) { /* not kept */ } };
+const aLoad = (after) => fetch('assign.json', { cache: 'no-store' }).then((r) => r.ok ? r.json() : null).then((d) => { if (d && !ASGD) { ASG = { ...aEmpty(), ...d }; after && after(); } }).catch(() => {});
+const slug = (s) => String(s).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const mgrRep = (t) => ({ id: 'mgr-' + t.id, name: t.mgr, title: 'Manager, ' + t.n, team: t.id });
+const repsOf = (tid) => { const t = TEAM(tid); return t ? [mgrRep(t), ...ASG.reps.filter((r) => r.team === tid)] : []; };
+const REP = (id) => { if (!id) return null; const t = ORG.teams.find((x) => 'mgr-' + x.id === id); return t ? mgrRep(t) : ASG.reps.find((r) => r.id === id) || null; };
+const teamOfM = (m) => ORG.teams.find((t) => t.m.includes(m));
+const ownerOf = (p) => { const c = CITY(p.city), tk = p.m + ':' + (c.t || (M(p.m).terr[0] || [''])[0]);
+  if (ASG.proj[p.id] && REP(ASG.proj[p.id])) return { r: REP(ASG.proj[p.id]), via: 'opportunity' };
+  if (ASG.city[p.city] && REP(ASG.city[p.city])) return { r: REP(ASG.city[p.city]), via: 'city' };
+  if (ASG.terr[tk] && REP(ASG.terr[tk])) return { r: REP(ASG.terr[tk]), via: 'territory' }; return null; };
+const ownChip = (p) => { const o = ownerOf(p); return o ? `<span class="t-own" title="Assigned by ${o.via}">${esc(o.r.name)}</span>` : ''; };
+const repOpts = (tid, cur, none) => `<option value="">${none}</option>${repsOf(tid).map((r) => `<option value="${esc(r.id)}" ${cur === r.id ? 'selected' : ''}>${esc(r.name)}</option>`).join('')}`;
+const ownSel = (p) => { const t = teamOfM(p.m); if (!t) return ''; const o = ownerOf(p);
+  return `<div><span>Owner</span><select data-asg-p="${p.id}" aria-label="Assign this opportunity">${repOpts(t.id, ASG.proj[p.id] || '', o && o.via !== 'opportunity' ? `${esc(o.r.name)} (by ${o.via})` : 'Unassigned')}</select><small>${o ? 'Assigned by ' + o.via : 'Set in the Manager view or here'}</small></div>`; };
+function aBar() {
+  if (!ASGD) return ASG.updated ? `<p class="note">Assignments published ${esc(ASG.updated.slice(0, 10))}.</p>` : '';
+  return `<div class="abar"><b>Assignment changes not yet published to the team.</b><span class="sp"></span><button class="btn pri" data-asg="publish">Publish to team</button><button class="btn" data-asg="csv">Export CSV</button><button class="btn" data-asg="discard">Discard</button></div>`;
+}
+function aTeam(team) {
+  const l = ALL.filter((p) => team.m.includes(p.m) && p.s !== 'R'), reps = repsOf(team.id);
+  const mine = (r) => l.filter((p) => { const o = ownerOf(p); return o && o.r.id === r.id; });
+  const unA = l.filter((p) => p.s === 'A' && !ownerOf(p)).sort((a, b) => score(b) - score(a));
+  const terrRows = team.m.flatMap((m) => { const mk = M(m); return mk.terr.map(([k, n]) => { const cs = SH.cities.filter((c) => c.m === m && (c.t || mk.terr[0][0]) === k && ALL.some((p) => p.city === c.id));
+    const tl = l.filter((p) => p.m === m && cs.some((c) => c.id === p.city));
+    return `<tr class="aterr"><td><b>${esc(mk.n)}${mk.terr.length > 1 ? ' · ' + esc(n) : ''}</b></td><td>${tl.length}</td><td>${tl.filter((p) => p.s === 'A').length}</td><td><select data-asg-t="${m}:${k}" aria-label="Owner of ${esc(n)}">${repOpts(team.id, ASG.terr[m + ':' + k] || '', 'Unassigned')}</select></td></tr>`
+      + cs.map((c) => { const cl = l.filter((p) => p.city === c.id); return `<tr class="acity"><td>${esc(c.city)}</td><td>${cl.length}</td><td>${cl.filter((p) => p.s === 'A').length}</td><td><select data-asg-c="${c.id}" aria-label="Owner of ${esc(c.city)}">${repOpts(team.id, ASG.city[c.id] || '', 'Territory owner')}</select></td></tr>`; }).join(''); }); });
+  return `<section class="sg" id="assign"><h3>Reps, territories and opportunities <span class="l">assign</span></h3>
+   ${aBar()}
+   <div class="areps">${reps.map((r) => { const ml = mine(r); return `<div class="arep"><span class="mav">${esc(ini2(r.name))}</span><div><a href="#/mgr/${team.id}/rep/${esc(r.id)}"><b>${esc(r.name)}</b></a><small>${esc(r.title || 'Sales rep')}</small><small>${ml.length} opportunities · ${ml.filter((p) => p.s === 'A').length} A · ${ml.filter((p) => p.wc).length} closing</small></div>${r.id.startsWith('mgr-') ? '' : `<button class="x" data-asg-del="${esc(r.id)}" aria-label="Remove ${esc(r.name)}">×</button>`}</div>`; }).join('')}
+    <form class="aadd" data-asg-add="${team.id}"><input name="n" placeholder="Rep's name" aria-label="Rep's name" required><input name="t" placeholder="Title or patch (optional)" aria-label="Title"><button class="btn" type="submit">Add rep</button></form></div>
+   <div class="tw"><table class="ros lt atab"><thead><tr><th>Territory and city</th><th>Active</th><th>A</th><th>Owner</th></tr></thead><tbody>${terrRows.join('')}</tbody></table></div>
+   <h3 style="margin-top:22px">Priority A with no owner <span class="l">${unA.length}</span></h3>
+   ${unA.length ? `<div class="tw"><table class="ros lt atab"><thead><tr><th>Opportunity</th><th>City</th><th>Window</th><th>Assign</th></tr></thead><tbody>${unA.slice(0, 30).map((p) => `<tr><td><a href="#/p/${p.id}">${esc(p.n)}</a></td><td>${esc(CITY(p.city).city)}</td><td>${esc(wstat(p)[0])}</td><td><select data-asg-p="${p.id}" aria-label="Assign ${esc(p.n)}">${repOpts(team.id, '', 'Unassigned')}</select></td></tr>`).join('')}</tbody></table></div>${unA.length > 30 ? `<p class="note">The first 30 by score; assign a territory or city to cover the rest.</p>` : ''}` : '<p class="empty">Every priority A opportunity has an owner.</p>'}
+  </section>`;
+}
+function aRep(team, id) {
+  const r = REP(id); if (!r) return `<p class="empty">No such rep. <a href="#/mgr/${team.id}">Back to ${esc(team.mgr)}</a></p>`;
+  const l = ALL.filter((p) => { const o = ownerOf(p); return o && o.r.id === r.id; }), A = l.filter((p) => p.s !== 'R');
+  const ts = Object.entries(ASG.terr).filter(([, v]) => v === r.id).map(([k]) => { const [m, t] = k.split(':'), mk = M(m); return mk.n + (mk.terr.length > 1 ? ' · ' + (mk.terr.find((x) => x[0] === t) || [, t])[1] : ''); });
+  const cs = Object.entries(ASG.city).filter(([, v]) => v === r.id).map(([c]) => CITY(c).city);
+  return `<div class="crumbs">${homeBtn}</div><nav class="mcrumb" aria-label="Manager levels"><a href="#/mgr">${esc(ORG.n)}</a> › <a href="#/mgr/${team.id}">${esc(team.mgr)} · ${esc(team.n)}</a> › <span>${esc(r.name)}</span></nav>
+  <div class="head"><div><div class="lbl">Rep · ${esc(team.n)}</div><h1 style="font-size:clamp(32px,4vw,48px)"><span class="mav big">${esc(ini2(r.name))}</span>${esc(r.name)}</h1><div class="sub">${esc(r.title || 'Sales rep')}. Territories: ${esc(ts.join(', ') || 'none')}. Cities: ${esc(cs.join(', ') || 'none')}. Plus ${Object.values(ASG.proj).filter((v) => v === r.id).length} opportunities assigned one by one.</div></div></div>
+  ${mKpi(mstats(l))}
+  <section class="sg"><h3>Opportunities <span class="l">${A.length}, best to call first</span></h3><div class="plist">${A.sort((a, b) => score(b) - score(a)).slice(0, 60).map((p, i) => row(p, i + 1)).join('') || '<p class="empty">Nothing assigned yet.</p>'}</div>${A.length > 60 ? `<p class="note">The first 60 of ${A.length}.</p>` : ''}</section>`;
+}
+function aCsv() {
+  const q = (v) => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"', rows = [['Kind', 'Key', 'Name', 'Owner', 'Team']];
+  Object.entries(ASG.terr).forEach(([k, v]) => rows.push(['Territory', k, k, (REP(v) || {}).name, (REP(v) || {}).team]));
+  Object.entries(ASG.city).forEach(([k, v]) => rows.push(['City', k, CITY(k).city, (REP(v) || {}).name, (REP(v) || {}).team]));
+  Object.entries(ASG.proj).forEach(([k, v]) => rows.push(['Opportunity', k, (PJ(k) || {}).n, (REP(v) || {}).name, (REP(v) || {}).team]));
+  const b = new Blob(['﻿' + rows.map((r) => r.map(q).join(',')).join('\r\n')], { type: 'text/csv' }), u = URL.createObjectURL(b), a = document.createElement('a');
+  a.href = u; a.download = 'bromic-assignments-' + new Date().toISOString().slice(0, 10) + '.csv'; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 1000);
+}
+async function aPublish(rerender) {
+  ASG.updated = new Date().toISOString(); const txt = JSON.stringify(ASG, null, 1) + '\n';
+  let tok = null; try { tok = JSON.parse(localStorage.getItem('bromic-hub-gh') || sessionStorage.getItem('bromic-hub-gh') || 'null'); } catch (e) { tok = null; }
+  if (tok) {
+    try {
+      const api = `https://api.github.com/repos/${GHR.owner}/${GHR.name}/contents/${GHR.path}`, h = { Authorization: `Bearer ${tok}`, Accept: 'application/vnd.github+json' };
+      const g = await fetch(`${api}?ref=${encodeURIComponent(GHR.branch)}`, { headers: h }), cur = g.ok ? await g.json() : null;
+      const u = new TextEncoder().encode(txt); let bin = ''; for (let i = 0; i < u.length; i += 0x8000) bin += String.fromCharCode(...u.subarray(i, i + 0x8000));
+      const p = await fetch(api, { method: 'PUT', headers: { ...h, 'Content-Type': 'application/json' }, body: JSON.stringify({ message: 'Sales Hub: assignments', content: btoa(bin), ...(cur && cur.sha ? { sha: cur.sha } : {}), branch: GHR.branch }) });
+      if (!p.ok) throw new Error('GitHub said ' + p.status);
+      ASGD = false; try { localStorage.removeItem(ASK); } catch (e) { /* none */ } toast('Published. The team sees it in about three minutes.'); rerender(); return;
+    } catch (err) { toast(String(err.message || err) + ': opening an issue instead.'); }
+  }
+  try { navigator.clipboard && navigator.clipboard.writeText(txt); } catch (e) { /* no clipboard */ }
+  window.open(`https://github.com/${GHR.owner}/${GHR.name}/issues/new?labels=edit&title=${encodeURIComponent('[Assignments] Sales Hub')}&body=${encodeURIComponent('Replace apps/sales-hub/assign.json with the JSON on your clipboard (paste it below).\n\n')}`, '_blank', 'noopener');
+  toast('Copied. Paste it into the issue that opened; kept in this browser until it is published.');
 }
 // City page: the city's pipeline in brief
 function cityBlock(cityId) {
