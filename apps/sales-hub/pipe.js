@@ -61,6 +61,19 @@ const FX = { USD: 1, CAD: .72, AUD: .65, NZD: .59, GBP: 1.27, EUR: 1.08, SEK: .0
 const money = (o, v) => `${o.sym}${Math.round(v).toLocaleString('en')}`;
 const oppOf = (p) => p.hp && p.hp.opp && p.hp.opp.total ? p.hp.opp : null;
 const oppChip = (p) => { const o = oppOf(p); return o ? `<span class="t-opp" title="Estimated opportunity at local list prices: ${o.heaters} heaters with controls">${money(o, o.total)}</span>` : ''; };
+// The project's own drawing with the heat plan drawn on it: zones outlined, each heater at its mounting point with its coverage.
+const ZC = ['#EF4123', '#E8A33D', '#2F7FBF', '#4C9A5B', '#8E5BB5', '#C2477A'];
+function planSvg(p, h, sh, si) {
+  const W = sh.w, H = sh.h, id = `pl${si}`, n = sh.heaters.length;
+  return `<figure class="plan"><div class="planbox"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(sh.title)} with ${n} proposed heaters marked">
+   <defs><radialGradient id="${id}g"><stop offset="0" stop-color="#EF4123" stop-opacity=".42"/><stop offset=".7" stop-color="#EF4123" stop-opacity=".16"/><stop offset="1" stop-color="#EF4123" stop-opacity="0"/></radialGradient></defs>
+   <image href="${esc(sh.img)}" x="0" y="0" width="${W}" height="${H}"/>
+   ${sh.zones.map((z) => `<polygon points="${z.poly.map(([x, y]) => `${(x * W).toFixed(1)},${(y * H).toFixed(1)}`).join(' ')}" fill="${ZC[z.z % 6]}" fill-opacity=".08" stroke="${ZC[z.z % 6]}" stroke-width="${W / 400}" stroke-dasharray="${W / 120} ${W / 200}"/>`).join('')}
+   ${sh.heaters.map((q) => `<circle cx="${q.x * W}" cy="${q.y * H}" r="${q.r * W}" fill="url(#${id}g)"/>`).join('')}
+   ${sh.heaters.map((q, i) => { const s = W / 90, x = q.x * W, y = q.y * H; return `<g transform="translate(${x.toFixed(1)},${y.toFixed(1)}) rotate(${q.rot})"><rect x="${-s * 1.6}" y="${-s * .45}" width="${s * 3.2}" height="${s * .9}" rx="${s * .2}" fill="#1b1b1b" stroke="#fff" stroke-width="${s * .15}"/><rect x="${-s * 1.3}" y="${-s * .2}" width="${s * 2.6}" height="${s * .4}" fill="#EF4123"/></g><text x="${x.toFixed(1)}" y="${(y - s * 1.1).toFixed(1)}" text-anchor="middle" font-size="${s * 1.1}" font-weight="700" fill="#1b1b1b" stroke="#fff" stroke-width="${s * .25}" paint-order="stroke">${i + 1}</text><title>Heater ${i + 1}: ${esc(KEYN(q.key))}${h.zones[q.z] ? ' · ' + esc(h.zones[q.z].label) : ''}</title>`; }).join('')}
+  </svg></div><figcaption><b>${esc(sh.title)}</b> · ${n} heaters proposed${sh.scale === 'estimated' ? ' · coverage drawn to an estimated scale' : ' · coverage drawn to the sheet scale'}<br><span class="t">Drawing: ${esc(sh.credit || 'project team')}, from the public record${sh.page ? ', page ' + sh.page : ''} ${sh.src ? lnk(sh.src) : ''}. Heat plan drawn by Bromic on the public drawing for discussion with the design team; not a construction document.</span>
+  <div class="plk">${h.zones.map((z, i) => sh.heaters.some((q) => q.z === i) ? `<span><i style="border-color:${ZC[i % 6]}"></i>${esc(z.label)}: ${sh.heaters.filter((q) => q.z === i).length}</span>` : '').join('')}</div></figcaption></figure>`;
+}
 function hpSec(p) {
   const h = p.hp;
   if (!h) return `<section class="sg"><h3>Heater plan and opportunity</h3><p class="sub" style="font-size:14px">${(p.plans || []).length ? 'The public plans are listed under Plans in the public domain; they have not been read into a heater plan yet.' : 'No floor plans are public yet. Ask the architect for the outdoor level plans and sections; the heater plan follows from them.'}</p></section>`;
@@ -68,6 +81,7 @@ function hpSec(p) {
   const line = (it) => { const pr = o.lines && o.lines.find((l) => l.key === it.key); return `<li><b>${it.qty} ×</b> ${esc(KEYN(it.key))}${pr && pr.price ? ` <span class="t">· ${money(o, pr.price)} each = ${money(o, pr.price * it.qty)}</span>` : ''}</li>`; };
   return `<section class="sg"><h3>Heater plan and opportunity <span class="l">from the ${esc(h.basis === 'description' ? 'published description' : h.basis || 'plans')}</span></h3>
    ${o.total ? `<div class="oppb"><div><div class="lbl">Estimated opportunity</div><b>${money(o, o.total)}</b><span class="t">${esc(o.cur)} at local list prices${o.tax ? ', ' + esc(o.tax) : ''}</span></div><div><div class="lbl">Heaters</div><b>${o.heaters}</b><span class="t">${o.kw ? o.kw + ' kW electric' : ''}${o.gas ? (o.kw ? ' · ' : '') + o.gas + ' gas' : ''}</span></div><div><div class="lbl">Controllers</div><b>${o.ctl}</b><span class="t">Affinity, one channel a zone</span></div></div>` : ''}
+   ${(h.sheets || []).map((sh, si) => planSvg(p, h, sh, si)).join('')}
    <div class="hpz">${(h.zones || []).map((z, i) => `<div class="zrow"><div class="zk2">${'ABCDEFGHIJ'[i] || i + 1}</div><div><b>${esc(z.label)}</b> <span class="t">· ${esc(z.size || '')}${z.area_m2 ? ` · ${z.area_m2} m²` : ''}${z.est ? ' (estimate)' : ''} · ${esc((COVER[z.cover] || ['', 0])[0].toLowerCase())}${z.mount ? ' · ' + esc(z.mount) : ''}</span>
      <div class="zp">${esc(z.placement || '')}</div><ul class="hpi">${(z.items || []).map(line).join('')}</ul></div></div>`).join('')}</div>
    ${o.missing && o.missing.length ? `<p class="t" style="margin:8px 0 0">No local list price found for ${o.missing.map((k) => esc(KEYN(k))).join(', ')}; left out of the total.</p>` : ''}

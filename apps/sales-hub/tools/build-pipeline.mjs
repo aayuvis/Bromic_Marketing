@@ -164,6 +164,11 @@ for (const p of out.projects) {
   const heaters = lines.filter((l) => !l.key.startsWith('affinity')).reduce((n, l) => n + l.qty, 0);
   const total = lines.reduce((n, l) => n + (l.price ? l.price * l.qty : 0), 0);
   p.hp = { basis: h.basis || 'description', plan_src: /^https?:/.test(h.plan_src || '') ? h.plan_src : '', read: h.read || '', notes: h.notes || '', confidence: h.confidence || 'low',
+    // The real drawing with the heat plan on it (owner, 8 Dec 2026): only sheets whose image is in plans/, never a private home.
+    sheets: p.c === 'L' ? [] : (h.sheets || []).filter((sh) => sh && /^plans\/[\w.-]+\.webp$/.test(sh.img || '') && fs.existsSync(path.join(HERE, '..', sh.img)) && sh.w > 0 && sh.h > 0).slice(0, 4).map((sh) => ({
+      img: sh.img, w: +sh.w, h: +sh.h, title: sh.title || '', credit: sh.credit || '', src: /^https?:/.test(sh.src || '') ? sh.src : '', page: sh.page || null, scale: sh.scale === 'read' ? 'read' : 'estimated',
+      zones: (sh.zones || []).filter((z) => Array.isArray(z.poly) && z.poly.length > 2).map((z) => ({ z: +z.z || 0, poly: z.poly.map(([x, y]) => [+(+x).toFixed(4), +(+y).toFixed(4)]) })),
+      heaters: (sh.heaters || []).filter((q) => q && q.x >= 0 && q.x <= 1 && q.y >= 0 && q.y <= 1).map((q) => ({ z: +q.z || 0, key: q.key || '', x: +(+q.x).toFixed(4), y: +(+q.y).toFixed(4), r: Math.min(.4, Math.max(.005, +q.r || .04)), rot: +q.rot || 0 })) })),
     zones: h.zones.slice(0, 10).map((z) => ({ label: z.label || '', size: z.size || '', area_m2: typeof z.area_m2 === 'number' ? z.area_m2 : null, est: !!z.est, cover: z.cover || 'partly', mount: z.mount || '', placement: z.placement || '', items: (z.items || []).filter((it) => it && it.key && +it.qty > 0) })),
     opp: { cur: pm.cur || '', sym: pm.sym || '', tax: pm.tax || '', total: Math.round(total), heaters, ctl: lines.filter((l) => l.key.startsWith('affinity')).reduce((n, l) => n + l.qty, 0),
       kw: +lines.reduce((n, l) => n + kwOf(l.key) * l.qty, 0).toFixed(1), gas: lines.filter((l) => /-gas/.test(l.key)).reduce((n, l) => n + l.qty, 0), lines,
