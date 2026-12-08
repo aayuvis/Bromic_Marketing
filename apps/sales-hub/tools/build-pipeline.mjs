@@ -30,14 +30,17 @@ if (process.env.FIXES && fs.existsSync(process.env.FIXES)) for (const f of fs.re
   for (const [n, v] of Object.entries(d.firms || {})) { const k = norm(n); FIX.firms[k] = { ...v, ...(FIX.firms[k] || {}) }; }
 }
 let fixed = 0, dropped = 0;
+// A project already seen by name is skipped, except a home: its name is generic ("New dwelling, Remuera") and only its
+// consent number tells two apart, so a home is keyed on its full name.
+const dkey = (p) => (p.c === 'L' ? 'L:' + String(p.n || '').toLowerCase().trim() : norm(p.n));
 const byCity = new Map();
 for (const dir of dirs) for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json') && !x.startsWith('_'))) {
   let d; try { d = JSON.parse(fs.readFileSync(path.join(dir, f))); } catch (e) { console.log('warn: unreadable', dir, f); continue; }
   const id = d.city || f.replace(/\.json$/, ''), m = byCity.get(id);
   if (!m) { byCity.set(id, { city: id, zones: { ...(d.zones || {}) }, projects: [...(d.projects || [])], firms: [...(d.firms || [])], gaps: [...(d.gaps || [])] }); continue; }
   Object.entries(d.zones || {}).forEach(([k, v]) => { if (!m.zones[k]) m.zones[k] = v; });
-  const have = new Set(m.projects.map((p) => norm(p.n)));
-  for (const p of d.projects || []) if (!have.has(norm(p.n))) { have.add(norm(p.n)); m.projects.push(p); }
+  const have = new Set(m.projects.map(dkey));
+  for (const p of d.projects || []) if (!have.has(dkey(p))) { have.add(dkey(p)); m.projects.push(p); }
   m.firms.push(...(d.firms || [])); m.gaps.push(...(d.gaps || []));
 }
 const out = { built: new Date().toISOString().slice(0, 10), cities: {}, projects: [], firms: [] };
