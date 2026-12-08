@@ -1,0 +1,792 @@
+{
+ "_readme": "Bromic price list per market in LOCAL currency, read from local websites on 2026-12-08 for Sales Hub opportunity estimates. Prices as shown (no currency conversion, nothing estimated); a key with no local price is left out. Base variant: black, 220-240 V (US Series II: 240 V black) unless the note says otherwise. Retail/list prices, not dealer cost or project pricing. Extra keys tungsten-s1-2000|3000|4000|6000 = Tungsten Smart-Heat Electric Series I ('legacy'), still the Tungsten sold in AU, NZ, UK and BNL where Select/Coastal are not yet listed; they are NOT Classic (Classic launches Jan 2027 and has no price anywhere yet). www.bromic.com and bromic.com.au were not used (Cloudflare). shop.bromic.com is Bromic's own Shopify store with separate AU, NZ and CA markets; each price is what that market's storefront shows. Price comparison sites for DE, IT, Nordics (idealo, trovaprezzi, prisjakt, pricerunner) and Amazon returned bot challenges and were not used. No local listing was found for Italy, the Nordics or Japan.",
+ "us": {
+  "cur": "USD",
+  "sym": "$",
+  "tax": "excl. sales tax (MSRP)",
+  "items": {
+   "tungsten-select-2000": {
+    "price": 923,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "Series II Select 2000W 240V black (BR-TESE2-240-BL)"
+   },
+   "tungsten-select-3000": {
+    "price": 996,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "Select 3000W 240V black"
+   },
+   "tungsten-select-4000": {
+    "price": 1032,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "Select 4000W 240V black; white 1109, graphite 1119, 208/277V black 1091"
+   },
+   "tungsten-select-6000": {
+    "price": 1170,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "Select 6000W 240V black; white 1233, graphite 1238, 208/277V black 1238"
+   },
+   "tungsten-coastal-4000": {
+    "price": 1195,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "Coastal 4000W 240V black; white 1218"
+   },
+   "tungsten-coastal-6000": {
+    "price": 1321,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "Coastal 6000W 240V black; white 1400"
+   },
+   "platinum-electric-2300": {
+    "price": 1527,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "220-240V black; white 1658"
+   },
+   "platinum-electric-3400": {
+    "price": 2194,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "220-240V black; white 2379"
+   },
+   "platinum-electric-4500": {
+    "price": 2761,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "220-240V black; white 2936"
+   },
+   "platinum-marine-2300": {
+    "price": 3645,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "316 marine grade, black"
+   },
+   "platinum-marine-3400": {
+    "price": 4792,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "316 marine grade, black"
+   },
+   "platinum-marine-4500": {
+    "price": 5786,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "316 marine grade, black"
+   },
+   "eclipse-electric-2900": {
+    "price": 2849,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "Eclipse pendant + 24in twin pole, 220-240V or 208V"
+   },
+   "eclipse-freestanding-2900": {
+    "price": 5149,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "Eclipse portable freestanding + dimmer control"
+   },
+   "platinum-gas-23600": {
+    "price": 2367,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "Platinum gas 3 burner, LP or NG (list says 23,700 BTU)"
+   },
+   "platinum-gas-39800": {
+    "price": 2657,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "Platinum gas 5 burner, LP or NG"
+   },
+   "tungsten-gas-26000": {
+    "price": 1828,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "Tungsten gas 3 burner, LP or NG"
+   },
+   "tungsten-gas-43000": {
+    "price": 2087,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "Tungsten gas 5 burner, LP or NG"
+   },
+   "tungsten-gas-freestanding": {
+    "price": 2431,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "Tungsten Portable, LP or NG"
+   },
+   "affinity-dimmer": {
+    "price": 785,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "1 channel (BR-WDAF-1CH); 2 ch 1233, 5 ch 3399"
+   },
+   "affinity-onoff": {
+    "price": 370,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "1 channel (BR-WRAF-1CH); 2 ch 567, 5 ch 1599"
+   },
+   "affinity-eclipse": {
+    "price": 839,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "Affinity control 1 channel for Eclipse pendant (BR-ECPAF-1CH); 5 ch 4760"
+   },
+   "tungsten-s1-2000": {
+    "price": 798,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "Series I 2000W 220-240V black"
+   },
+   "tungsten-s1-3000": {
+    "price": 958,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "Series I 3000W 220-240V black"
+   },
+   "tungsten-s1-4000": {
+    "price": 991,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "Series I 4000W 220-240V black"
+   },
+   "tungsten-s1-6000": {
+    "price": 1161,
+    "seller": "Bromic MSRP price list BRLP-1226 (effective 1 Dec 2026), published by Rasmussen Iron Works (Bromic distributor)",
+    "src": "https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/direct/1794532297330/Bromic%20MSRP%20Prices_Item_Price%20Only_BRLP-1226.xlsx",
+    "seen": "2026-12-08",
+    "note": "Series I 6000W 220-240V black"
+   }
+  }
+ },
+ "ca": {
+  "cur": "CAD",
+  "sym": "C$",
+  "tax": "excl. GST/HST/PST (added at checkout)",
+  "items": {
+   "tungsten-select-4000": {
+    "price": 1468.95,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Canada",
+    "src": "https://shop.bromic.com/en-ca/products/tungsten-smart-heat-electric-select-ca",
+    "seen": "2026-12-08",
+    "note": "4000W 240V, all colours; 208V same"
+   },
+   "tungsten-select-6000": {
+    "price": 1626.45,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Canada",
+    "src": "https://shop.bromic.com/en-ca/products/tungsten-smart-heat-electric-select-ca",
+    "seen": "2026-12-08",
+    "note": "6000W 240V, all colours"
+   },
+   "tungsten-coastal-4000": {
+    "price": 1783.95,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Canada",
+    "src": "https://shop.bromic.com/en-ca/products/tungsten-smart-heat-electric-coastal-ca",
+    "seen": "2026-12-08",
+    "note": "4000W 240V black or white"
+   },
+   "tungsten-coastal-6000": {
+    "price": 1993.95,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Canada",
+    "src": "https://shop.bromic.com/en-ca/products/tungsten-smart-heat-electric-coastal-ca",
+    "seen": "2026-12-08",
+    "note": "6000W 240V black or white"
+   },
+   "platinum-electric-3400": {
+    "price": 2642,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Canada",
+    "src": "https://shop.bromic.com/en-ca/products/platinum-smart-heat%E2%84%A2-electric-bh3622000",
+    "seen": "2026-12-08",
+    "note": "3400W black; white 2831"
+   },
+   "platinum-electric-4500": {
+    "price": 3620,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Canada",
+    "src": "https://shop.bromic.com/en-ca/products/platinum-smart-heat%E2%84%A2-electric-bh3622000",
+    "seen": "2026-12-08",
+    "note": "4500W black; white 3853"
+   },
+   "eclipse-electric-2900": {
+    "price": 3686,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Canada",
+    "src": "https://shop.bromic.com/en-ca/products/eclipse-smart-heat%E2%84%A2-electric-ca",
+    "seen": "2026-12-08",
+    "note": ""
+   },
+   "eclipse-freestanding-2900": {
+    "price": 5741,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Canada",
+    "src": "https://shop.bromic.com/en-ca/products/eclipse-smart-heat-freestanding-affinity-controller",
+    "seen": "2026-12-08",
+    "note": "listed with Affinity controller"
+   },
+   "platinum-gas-39800": {
+    "price": 3553,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Canada",
+    "src": "https://shop.bromic.com/en-ca/products/platinum-gas-heater-bh0110004-1",
+    "seen": "2026-12-08",
+    "note": "Platinum gas 500 (BH0110003-1 NG / BH0110004-1 LPG); Barbecues Galore CA 3374.99"
+   },
+   "tungsten-gas-43000": {
+    "price": 2753,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Canada",
+    "src": "https://shop.bromic.com/en-ca/products/tungsten-gas-heater-bh0210004-1",
+    "seen": "2026-12-08",
+    "note": "Tungsten gas 500; Barbecues Galore CA 2614.99 (NG)"
+   },
+   "tungsten-gas-freestanding": {
+    "price": 3309,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Canada",
+    "src": "https://shop.bromic.com/en-ca/products/tungsten-smart-heat-freestanding",
+    "seen": "2026-12-08",
+    "note": "NG or LPG; Barbecues Galore CA 3144.99"
+   },
+   "affinity-dimmer": {
+    "price": 1088,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Canada",
+    "src": "https://shop.bromic.com/en-ca/products/affinity-dimmer-controller",
+    "seen": "2026-12-08",
+    "note": "1 channel; 2 ch 1698, 5 ch 5796"
+   },
+   "affinity-onoff": {
+    "price": 521,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Canada",
+    "src": "https://shop.bromic.com/en-ca/products/affinity-on-off-controller",
+    "seen": "2026-12-08",
+    "note": "1 channel; Barbecues Galore CA 494.99"
+   },
+   "tungsten-s1-3000": {
+    "price": 1244.99,
+    "seller": "Barbecues Galore (Canada)",
+    "src": "https://barbecuesgalore.ca/products/bromic-tungsten-smart-heat-3000w-electric-240v",
+    "seen": "2026-12-08",
+    "note": "Series I 3000W 240V (BH0420031)"
+   },
+   "tungsten-s1-4000": {
+    "price": 1289.99,
+    "seller": "Barbecues Galore (Canada)",
+    "src": "https://barbecuesgalore.ca/products/bromic-tungsten-smart-heat-4000w-electric-240v",
+    "seen": "2026-12-08",
+    "note": "Series I 4000W 240V black (BH0420032)"
+   },
+   "tungsten-s1-6000": {
+    "price": 1499.99,
+    "seller": "Barbecues Galore (Canada)",
+    "src": "https://barbecuesgalore.ca/products/bromic-tungsten-smart-heat-6000w-electric-240v",
+    "seen": "2026-12-08",
+    "note": "Series I 6000W 240V black (BH0420033)"
+   }
+  }
+ },
+ "au": {
+  "cur": "AUD",
+  "sym": "A$",
+  "tax": "incl. GST 10%",
+  "items": {
+   "platinum-electric-2300": {
+    "price": 1796,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Australia",
+    "src": "https://shop.bromic.com/products/platinum-smart-heat-electric",
+    "seen": "2026-12-08",
+    "note": "black or white"
+   },
+   "platinum-electric-3400": {
+    "price": 2523,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Australia",
+    "src": "https://shop.bromic.com/products/platinum-smart-heat-electric",
+    "seen": "2026-12-08",
+    "note": "black or white"
+   },
+   "platinum-electric-4500": {
+    "price": 3243,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Australia",
+    "src": "https://shop.bromic.com/products/platinum-smart-heat-electric",
+    "seen": "2026-12-08",
+    "note": "black or white"
+   },
+   "platinum-marine-2300": {
+    "price": 4426,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Australia",
+    "src": "https://shop.bromic.com/products/platinum-smart-heat-electric-marine",
+    "seen": "2026-12-08",
+    "note": ""
+   },
+   "platinum-marine-3400": {
+    "price": 5664,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Australia",
+    "src": "https://shop.bromic.com/products/platinum-smart-heat-electric-marine",
+    "seen": "2026-12-08",
+    "note": ""
+   },
+   "platinum-marine-4500": {
+    "price": 6799,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Australia",
+    "src": "https://shop.bromic.com/products/platinum-smart-heat-electric-marine",
+    "seen": "2026-12-08",
+    "note": ""
+   },
+   "eclipse-electric-2900": {
+    "price": 3526,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Australia",
+    "src": "https://shop.bromic.com/products/eclipse-smart-heat-electric",
+    "seen": "2026-12-08",
+    "note": "listed 'FREE Control Included'; heater head alone 3702"
+   },
+   "eclipse-freestanding-2900": {
+    "price": 5267,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Australia",
+    "src": "https://shop.bromic.com/products/eclipse-smart-heat-freestanding",
+    "seen": "2026-12-08",
+    "note": ""
+   },
+   "platinum-gas-23600": {
+    "price": 3758,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Australia",
+    "src": "https://shop.bromic.com/products/platinum-gas",
+    "seen": "2026-12-08",
+    "note": "Platinum gas 300 head (AU model)"
+   },
+   "platinum-gas-39800": {
+    "price": 4481,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Australia",
+    "src": "https://shop.bromic.com/products/platinum-gas",
+    "seen": "2026-12-08",
+    "note": "Platinum gas 500 head (AU model)"
+   },
+   "tungsten-gas-26000": {
+    "price": 2479,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Australia",
+    "src": "https://shop.bromic.com/products/tungsten-gas-heater",
+    "seen": "2026-12-08",
+    "note": "Tungsten gas 300 (AU model)"
+   },
+   "tungsten-gas-43000": {
+    "price": 3194,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Australia",
+    "src": "https://shop.bromic.com/products/tungsten-gas-heater",
+    "seen": "2026-12-08",
+    "note": "Tungsten gas 500 (AU model)"
+   },
+   "tungsten-gas-freestanding": {
+    "price": 2038,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Australia",
+    "src": "https://shop.bromic.com/products/tungsten-smart-heat-freestanding-heater",
+    "seen": "2026-12-08",
+    "note": ""
+   },
+   "affinity-dimmer": {
+    "price": 1151,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Australia",
+    "src": "https://shop.bromic.com/products/affinity-dimmer-controller",
+    "seen": "2026-12-08",
+    "note": "1 channel; 2 ch 1815, 5 ch 6204"
+   },
+   "affinity-onoff": {
+    "price": 547,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Australia",
+    "src": "https://shop.bromic.com/products/affinity-on-off-controller",
+    "seen": "2026-12-08",
+    "note": "1 channel; 2 ch 836, 5 ch 3102"
+   },
+   "affinity-eclipse": {
+    "price": 1224,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Australia",
+    "src": "https://shop.bromic.com/products/affinity-eclipse-controller",
+    "seen": "2026-12-08",
+    "note": "1 channel"
+   },
+   "tungsten-s1-2000": {
+    "price": 1040,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Australia",
+    "src": "https://shop.bromic.com/products/tungsten-smart-heat-electric",
+    "seen": "2026-12-08",
+    "note": "Series I (SKU 2620262-2)"
+   },
+   "tungsten-s1-3000": {
+    "price": 1321,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Australia",
+    "src": "https://shop.bromic.com/products/tungsten-smart-heat-electric",
+    "seen": "2026-12-08",
+    "note": "Series I"
+   },
+   "tungsten-s1-4000": {
+    "price": 1377,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Australia",
+    "src": "https://shop.bromic.com/products/tungsten-smart-heat-electric",
+    "seen": "2026-12-08",
+    "note": "Series I"
+   },
+   "tungsten-s1-6000": {
+    "price": 1516,
+    "seller": "Bromic Heating online shop (shop.bromic.com), Australia",
+    "src": "https://shop.bromic.com/products/tungsten-smart-heat-electric",
+    "seen": "2026-12-08",
+    "note": "Series I"
+   }
+  }
+ },
+ "nz": {
+  "cur": "NZD",
+  "sym": "NZ$",
+  "tax": "incl. GST 15% (NZ consumer pricing)",
+  "items": {
+   "platinum-electric-2300": {
+    "price": 2221,
+    "seller": "Bromic Heating online shop (shop.bromic.com), New Zealand",
+    "src": "https://shop.bromic.com/en-nz/products/platinum-smart-heat-electric",
+    "seen": "2026-12-08",
+    "note": "black or white; Turfrey 2053"
+   },
+   "platinum-electric-3400": {
+    "price": 3120,
+    "seller": "Bromic Heating online shop (shop.bromic.com), New Zealand",
+    "src": "https://shop.bromic.com/en-nz/products/platinum-smart-heat-electric",
+    "seen": "2026-12-08",
+    "note": "black or white; Turfrey 2884"
+   },
+   "platinum-electric-4500": {
+    "price": 3732,
+    "seller": "Bromic Heating online shop (shop.bromic.com), New Zealand",
+    "src": "https://shop.bromic.com/en-nz/products/platinum-smart-heat-electric",
+    "seen": "2026-12-08",
+    "note": "black; white 3948"
+   },
+   "platinum-marine-2300": {
+    "price": 5474,
+    "seller": "Bromic Heating online shop (shop.bromic.com), New Zealand",
+    "src": "https://shop.bromic.com/en-nz/products/platinum-smart-heat-electric-marine",
+    "seen": "2026-12-08",
+    "note": ""
+   },
+   "platinum-marine-3400": {
+    "price": 7006,
+    "seller": "Bromic Heating online shop (shop.bromic.com), New Zealand",
+    "src": "https://shop.bromic.com/en-nz/products/platinum-smart-heat-electric-marine",
+    "seen": "2026-12-08",
+    "note": ""
+   },
+   "platinum-marine-4500": {
+    "price": 7895,
+    "seller": "Bromic Heating online shop (shop.bromic.com), New Zealand",
+    "src": "https://shop.bromic.com/en-nz/products/platinum-smart-heat-electric-marine",
+    "seen": "2026-12-08",
+    "note": ""
+   },
+   "eclipse-electric-2900": {
+    "price": 4116,
+    "seller": "Bromic Heating online shop (shop.bromic.com), New Zealand",
+    "src": "https://shop.bromic.com/en-nz/products/eclipse-smart-heat-electric",
+    "seen": "2026-12-08",
+    "note": "Turfrey 3920.01 (with twin pole and control)"
+   },
+   "eclipse-freestanding-2900": {
+    "price": 6412,
+    "seller": "Bromic Heating online shop (shop.bromic.com), New Zealand",
+    "src": "https://shop.bromic.com/en-nz/products/eclipse-smart-heat-freestanding",
+    "seen": "2026-12-08",
+    "note": "Turfrey 7213 (incl. dimmer control)"
+   },
+   "tungsten-gas-freestanding": {
+    "price": 2520,
+    "seller": "Bromic Heating online shop (shop.bromic.com), New Zealand",
+    "src": "https://shop.bromic.com/en-nz/products/tungsten-smart-heat-freestanding-heater",
+    "seen": "2026-12-08",
+    "note": ""
+   },
+   "platinum-gas-23600": {
+    "price": 4233,
+    "seller": "Turfrey (Bromic dealer, NZ)",
+    "src": "https://turfrey.co.nz/products/bromic-platinum-smart-heat-gas-heater",
+    "seen": "2026-12-08",
+    "note": "Platinum gas 300, NG or LPG"
+   },
+   "platinum-gas-39800": {
+    "price": 5048.01,
+    "seller": "Turfrey (Bromic dealer, NZ)",
+    "src": "https://turfrey.co.nz/products/bromic-platinum-smart-heat-gas-heater",
+    "seen": "2026-12-08",
+    "note": "Platinum gas 500, NG or LPG"
+   },
+   "tungsten-gas-26000": {
+    "price": 2920,
+    "seller": "Turfrey (Bromic dealer, NZ)",
+    "src": "https://turfrey.co.nz/products/bromic-tungsten-smart-heat-gas-heater",
+    "seen": "2026-12-08",
+    "note": "Tungsten gas 300, NG or LPG"
+   },
+   "tungsten-gas-43000": {
+    "price": 3763,
+    "seller": "Turfrey (Bromic dealer, NZ)",
+    "src": "https://turfrey.co.nz/products/bromic-tungsten-smart-heat-gas-heater",
+    "seen": "2026-12-08",
+    "note": "Tungsten gas 500, NG or LPG"
+   },
+   "affinity-dimmer": {
+    "price": 1324,
+    "seller": "Bromic Heating online shop (shop.bromic.com), New Zealand",
+    "src": "https://shop.bromic.com/en-nz/products/affinity-dimmer-controller",
+    "seen": "2026-12-08",
+    "note": "1 channel; The Lighting Outlet NZ 1871"
+   },
+   "affinity-onoff": {
+    "price": 629,
+    "seller": "Bromic Heating online shop (shop.bromic.com), New Zealand",
+    "src": "https://shop.bromic.com/en-nz/products/affinity-on-off-controller",
+    "seen": "2026-12-08",
+    "note": "1 channel; The Lighting Outlet NZ 890"
+   },
+   "affinity-eclipse": {
+    "price": 1408,
+    "seller": "Bromic Heating online shop (shop.bromic.com), New Zealand",
+    "src": "https://shop.bromic.com/en-nz/products/affinity-eclipse-controller",
+    "seen": "2026-12-08",
+    "note": "1 channel; The Lighting Outlet NZ 1990"
+   },
+   "tungsten-s1-2000": {
+    "price": 1350,
+    "seller": "Bromic Heating online shop (shop.bromic.com), New Zealand",
+    "src": "https://shop.bromic.com/en-nz/products/tungsten-smart-heat-electric",
+    "seen": "2026-12-08",
+    "note": "Series I; Turfrey 1286"
+   },
+   "tungsten-s1-3000": {
+    "price": 1633,
+    "seller": "Bromic Heating online shop (shop.bromic.com), New Zealand",
+    "src": "https://shop.bromic.com/en-nz/products/tungsten-smart-heat-electric",
+    "seen": "2026-12-08",
+    "note": "Series I; Turfrey 1555"
+   },
+   "tungsten-s1-4000": {
+    "price": 1701,
+    "seller": "Bromic Heating online shop (shop.bromic.com), New Zealand",
+    "src": "https://shop.bromic.com/en-nz/products/tungsten-smart-heat-electric",
+    "seen": "2026-12-08",
+    "note": "Series I; Turfrey 1620.01"
+   },
+   "tungsten-s1-6000": {
+    "price": 1874,
+    "seller": "Bromic Heating online shop (shop.bromic.com), New Zealand",
+    "src": "https://shop.bromic.com/en-nz/products/tungsten-smart-heat-electric",
+    "seen": "2026-12-08",
+    "note": "Series I; Turfrey 1785"
+   }
+  }
+ },
+ "uk": {
+  "cur": "GBP",
+  "sym": "£",
+  "tax": "incl. VAT 20% (consumer prices; Harbour Lifestyle does not state VAT on the page, National Heater Shops shows inc-VAT figures)",
+  "items": {
+   "platinum-electric-2300": {
+    "price": 1273.23,
+    "seller": "Harbour Lifestyle (UK)",
+    "src": "https://www.harbourlifestyle.co.uk/products/platinum-smart-heat-electric-2300w-black",
+    "seen": "2026-12-08",
+    "note": "black (BH0320004); white 1390.26"
+   },
+   "platinum-electric-3400": {
+    "price": 1778.19,
+    "seller": "Harbour Lifestyle (UK)",
+    "src": "https://www.harbourlifestyle.co.uk/products/platinum-smart-heat-electric-3400w-black",
+    "seen": "2026-12-08",
+    "note": "black (BH0320006); white 1942.89"
+   },
+   "eclipse-electric-2900": {
+    "price": 2452,
+    "seller": "Harbour Lifestyle (UK)",
+    "src": "https://www.harbourlifestyle.co.uk/products/eclipse-600mm-twin-pole",
+    "seen": "2026-12-08",
+    "note": "Eclipse with 600mm twin pole (BH0920011)"
+   },
+   "eclipse-freestanding-2900": {
+    "price": 3969,
+    "seller": "Harbour Lifestyle (UK)",
+    "src": "https://www.harbourlifestyle.co.uk/products/eclipse-smart-heat-portable",
+    "seen": "2026-12-08",
+    "note": "BH0820011"
+   },
+   "tungsten-gas-freestanding": {
+    "price": 1935,
+    "seller": "Harbour Lifestyle (UK)",
+    "src": "https://www.harbourlifestyle.co.uk/products/tungsten-smart-heat-portable",
+    "seen": "2026-12-08",
+    "note": "BH0510003; National Heater Shops £1,739 ex VAT"
+   },
+   "tungsten-gas-26000": {
+    "price": 1626,
+    "seller": "National Heater Shops (UK)",
+    "src": "https://nationalheatershops.co.uk/p/bromic-tungsten-smart-heat-gas-heater",
+    "seen": "2026-12-08",
+    "note": "Tungsten gas 300 (BH0210005-1), £1,355 ex VAT; 500 not priced"
+   },
+   "platinum-gas-23600": {
+    "price": 1987.2,
+    "seller": "National Heater Shops (UK)",
+    "src": "https://nationalheatershops.co.uk/p/bromic-platinum-smart-heat-gas-heater",
+    "seen": "2026-12-08",
+    "note": "Platinum gas 300 (BH0110009-1), £1,656 ex VAT; 500 not priced"
+   },
+   "tungsten-s1-2000": {
+    "price": 912,
+    "seller": "Harbour Lifestyle (UK)",
+    "src": "https://www.harbourlifestyle.co.uk/products/tungsten-smart-heat-electric-2000w-black",
+    "seen": "2026-12-08",
+    "note": "Series I black (BH0420022-1)"
+   },
+   "tungsten-s1-3000": {
+    "price": 1168,
+    "seller": "Harbour Lifestyle (UK)",
+    "src": "https://www.harbourlifestyle.co.uk/products/tungsten-smart-heat-electric-3000w-black",
+    "seen": "2026-12-08",
+    "note": "Series I black"
+   },
+   "tungsten-s1-4000": {
+    "price": 1250,
+    "seller": "Harbour Lifestyle (UK)",
+    "src": "https://www.harbourlifestyle.co.uk/products/tungsten-smart-heat-electric-4000w-black",
+    "seen": "2026-12-08",
+    "note": "Series I black"
+   },
+   "tungsten-s1-6000": {
+    "price": 1431.44,
+    "seller": "Harbour Lifestyle (UK)",
+    "src": "https://www.harbourlifestyle.co.uk/products/tungsten-smart-heat-electric-6000w-black",
+    "seen": "2026-12-08",
+    "note": "Series I black"
+   }
+  }
+ },
+ "de": {
+  "cur": "EUR",
+  "sym": "€",
+  "tax": "incl. MwSt. 19%",
+  "items": {
+   "eclipse-freestanding-2900": {
+    "price": 4577,
+    "seller": "SPA Deluxe (Germany)",
+    "src": "https://spadeluxe.de/heizstrahler/bromic-heating/eclipse-smart-heat-portable/",
+    "seen": "2026-12-08",
+    "note": "'Unser Preis 4.577 € inkl. MwSt.' Other German listings not readable; the Dutch dealer Uit Holland also sells in German (see bnl)"
+   }
+  }
+ },
+ "it": {
+  "cur": "EUR",
+  "sym": "€",
+  "tax": "incl. IVA 22%",
+  "items": {}
+ },
+ "bnl": {
+  "cur": "EUR",
+  "sym": "€",
+  "tax": "incl. BTW 21% (Dutch consumer site; VAT wording not shown on the page)",
+  "items": {
+   "platinum-electric-2300": {
+    "price": 1549,
+    "seller": "Uit Holland (Bromic dealer, NL)",
+    "src": "https://uitholland.eu/buitenleven/producten/bromic-platinum-smart-heat-electric-2300w-zwart/",
+    "seen": "2026-12-08",
+    "note": "black or white"
+   },
+   "platinum-electric-3400": {
+    "price": 2080,
+    "seller": "Uit Holland (Bromic dealer, NL)",
+    "src": "https://uitholland.eu/buitenleven/producten/bromic-platinum-smart-heat-electric-3400w-zwart/",
+    "seen": "2026-12-08",
+    "note": "black"
+   },
+   "platinum-electric-4500": {
+    "price": 2608,
+    "seller": "Uit Holland (Bromic dealer, NL)",
+    "src": "https://uitholland.eu/buitenleven/producten/bromic-platinum-smart-heat-electric-4500w-zwart/",
+    "seen": "2026-12-08",
+    "note": "black; white 2525"
+   },
+   "eclipse-freestanding-2900": {
+    "price": 3995,
+    "seller": "Uit Holland (Bromic dealer, NL)",
+    "src": "https://uitholland.eu/product/bromic-eclipse-smart-heat-portable/",
+    "seen": "2026-12-08",
+    "note": "Eclipse Smart-Heat Portable"
+   },
+   "affinity-dimmer": {
+    "price": 785.96,
+    "seller": "Uit Holland (Bromic dealer, NL)",
+    "src": "https://uitholland.eu/buitenleven/producten/bromic-affinity-dimmer-controller-1-kanaals/",
+    "seen": "2026-12-08",
+    "note": "1 channel; 2 ch 1227.03, 5 ch 4230.02"
+   },
+   "affinity-onoff": {
+    "price": 525,
+    "seller": "Uit Holland (Bromic dealer, NL)",
+    "src": "https://uitholland.eu/buitenleven/producten/bromic-affinity-aan-uit-controller-1-kanaals/",
+    "seen": "2026-12-08",
+    "note": "1 channel; 2 ch 558.45, 5 ch 2115.54"
+   },
+   "tungsten-s1-3000": {
+    "price": 1304.32,
+    "seller": "Uit Holland (Bromic dealer, NL)",
+    "src": "https://uitholland.eu/buitenleven/producten/bromic-tungsten-smart-heat-electric-black-3000w/",
+    "seen": "2026-12-08",
+    "note": "Series I black"
+   },
+   "tungsten-s1-4000": {
+    "price": 1396.28,
+    "seller": "Uit Holland (Bromic dealer, NL)",
+    "src": "https://uitholland.eu/buitenleven/producten/bromic-tungsten-smart-heat-electric-black-4000w/",
+    "seen": "2026-12-08",
+    "note": "Series I black (a second, unlabelled 4000W listing shows 1018.77)"
+   },
+   "tungsten-s1-6000": {
+    "price": 1598.34,
+    "seller": "Uit Holland (Bromic dealer, NL)",
+    "src": "https://uitholland.eu/buitenleven/producten/bromic-tungsten-smart-heat-electric-black-6000w/",
+    "seen": "2026-12-08",
+    "note": "Series I black"
+   }
+  }
+ },
+ "ne": {
+  "cur": "SEK",
+  "sym": "kr",
+  "tax": "incl. moms 25%",
+  "note": "Main currency SEK (Sweden, largest Nordic market); NOK/DKK not used. No Nordic listing found: prisjakt and pricerunner returned bot challenges.",
+  "items": {}
+ },
+ "jp": {
+  "cur": "JPY",
+  "sym": "¥",
+  "tax": "incl. consumption tax 10%",
+  "items": {}
+ }
+}

@@ -160,7 +160,11 @@ for (const p of out.projects) {
   const h = HPS[p.id]; if (!h || !Array.isArray(h.zones) || !h.zones.length) continue;
   const pm = PRICES[p.m] || {}, items = pm.items || {}, sum = {};
   for (const z of h.zones) for (const it of z.items || []) if (it && it.key && +it.qty > 0) sum[it.key] = (sum[it.key] || 0) + +it.qty;
-  const lines = Object.entries(sum).map(([key, qty]) => ({ key, qty, price: items[key] ? +items[key].price : null, src: items[key] ? items[key].src : '' }));
+  // Where Tungsten Series II is not listed locally yet (AU, NZ, UK, BNL sell Series I), price it at the local Series I model of the same
+  // wattage and say so on the report.
+  const priceOf = (k) => { if (items[k]) return [items[k], ''];
+    const m = /^tungsten-(select|coastal|classic)-(\d+)$/.exec(k); if (m && items['tungsten-s1-' + m[2]]) return [items['tungsten-s1-' + m[2]], 'tungsten-s1-' + m[2]]; return [null, '']; };
+  const lines = Object.entries(sum).map(([key, qty]) => { const [it, sub] = priceOf(key); return { key, qty, price: it ? +it.price : null, src: it ? it.src : '', sub }; });
   const heaters = lines.filter((l) => !l.key.startsWith('affinity')).reduce((n, l) => n + l.qty, 0);
   const total = lines.reduce((n, l) => n + (l.price ? l.price * l.qty : 0), 0);
   p.hp = { basis: h.basis || 'description', plan_src: /^https?:/.test(h.plan_src || '') ? h.plan_src : '', read: h.read || '', notes: h.notes || '', confidence: h.confidence || 'low',

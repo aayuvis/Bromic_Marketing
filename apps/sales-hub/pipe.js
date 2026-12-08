@@ -51,7 +51,7 @@ const stageSel = (id) => `<select class="stg" data-trk="${id}" data-f="stage" ar
 // ---------- heater plan and opportunity (owner, 8 Dec 2026: "look at the floor plans and recommend heater placement… how many
 // and an estimated opportunity size in local currency"). Read from the public drawings by a researcher; priced in tools/prices.json.
 const COVER = { open: ['Open', .85], partly: ['Partly covered', 1], covered: ['Covered', 1.1] };
-const KEYN = (k) => { const [r, a, b] = k.split('-'); if (r === 'affinity') return { dimmer: 'Affinity Smart-Heat Dimmer', onoff: 'Affinity Smart-Heat On/Off controller', eclipse: 'Affinity Eclipse controller' }[a] || k;
+const KEYN = (k) => { const [r, a, b] = k.split('-'); if (a === 's1') return `Tungsten Smart-Heat Electric ${+b / 1000} kW (Series I)`; if (r === 'affinity') return { dimmer: 'Affinity Smart-Heat Dimmer', onoff: 'Affinity Smart-Heat On/Off controller', eclipse: 'Affinity Eclipse controller' }[a] || k;
   const R = { tungsten: 'Tungsten', platinum: 'Platinum', eclipse: 'Eclipse' }[r] || r, w = +b || +a;
   if (a === 'gas') return `${R} Smart-Heat Gas ${b ? (+b).toLocaleString('en') + ' BTU' : 'Freestanding'}`;
   const tier = { select: ' Select', coastal: ' Coastal', classic: ' Classic', marine: ' Marine', freestanding: ' Freestanding', electric: '' }[a] ?? '';
@@ -78,7 +78,7 @@ function hpSec(p) {
   const h = p.hp;
   if (!h) return `<section class="sg"><h3>Heater plan and opportunity</h3><p class="sub" style="font-size:14px">${(p.plans || []).length ? 'The public plans are listed under Plans in the public domain; they have not been read into a heater plan yet.' : 'No floor plans are public yet. Ask the architect for the outdoor level plans and sections; the heater plan follows from them.'}</p></section>`;
   const o = h.opp || {}, cf = { high: 'ok', medium: 'nur', low: 'wat' }[h.confidence] || 'wat';
-  const line = (it) => { const pr = o.lines && o.lines.find((l) => l.key === it.key); return `<li><b>${it.qty} ×</b> ${esc(KEYN(it.key))}${pr && pr.price ? ` <span class="t">· ${money(o, pr.price)} each = ${money(o, pr.price * it.qty)}</span>` : ''}</li>`; };
+  const line = (it) => { const pr = o.lines && o.lines.find((l) => l.key === it.key); return `<li><b>${it.qty} ×</b> ${esc(KEYN(it.key))}${pr && pr.price ? ` <span class="t">· ${money(o, pr.price)} each = ${money(o, pr.price * it.qty)}${pr.sub ? ' (priced at the local Series I model; Series II not listed here yet)' : ''}</span>` : ''}</li>`; };
   return `<section class="sg"><h3>Heater plan and opportunity <span class="l">from the ${esc(h.basis === 'description' ? 'published description' : h.basis || 'plans')}</span></h3>
    ${o.total ? `<div class="oppb"><div><div class="lbl">Estimated opportunity</div><b>${money(o, o.total)}</b><span class="t">${esc(o.cur)} at local list prices${o.tax ? ', ' + esc(o.tax) : ''}</span></div><div><div class="lbl">Heaters</div><b>${o.heaters}</b><span class="t">${o.kw ? o.kw + ' kW electric' : ''}${o.gas ? (o.kw ? ' · ' : '') + o.gas + ' gas' : ''}</span></div><div><div class="lbl">Controllers</div><b>${o.ctl}</b><span class="t">Affinity, one channel a zone</span></div></div>` : ''}
    ${(h.sheets || []).length ? `<p class="plnote noprint">${IC.print} The project's own drawing${h.sheets.length > 1 ? 's' : ''} with this heat plan drawn on ${h.sheets.length > 1 ? 'them prints' : 'it prints'} with the report: <button class="btn" onclick="print()">Print or PDF</button> and send it to the design team.</p>` : ''}
