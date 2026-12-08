@@ -9,7 +9,7 @@ const CAT = { H: 'Hospitality', R: 'Restaurants', M: 'Multifamily', S: 'Senior l
 const CITY = (id) => SH.cities.find((c) => c.id === id) || { city: id };
 // Commercial / Residential (owner, 8 Dec 2026: "a switch tab up top for residential and commercial"). The switch lives in the
 // browser; every list, count and search follows it. A lead report opens whichever segment it is in.
-const ALL = P.projects.slice(), SEGK = 'bromic-sh-seg', segOf = (p) => (p.c === 'L' ? 'res' : 'com');
+const ALL = P.projects.slice(), SEGK = 'bromic-sh-seg', segOf = (p) => (p.c === 'L' || p.c === 'M' ? 'res' : 'com'); // homes and apartments/branded residences (owner, 8 Dec 2026)
 const seg = () => { try { return localStorage.getItem(SEGK) === 'res' ? 'res' : 'com'; } catch (e) { return 'com'; } };
 const applySeg = () => { const g = seg(); P.projects = ALL.filter((p) => segOf(p) === g); };
 const setSeg = (g) => { try { localStorage.setItem(SEGK, g); } catch (e) { /* private window: this visit only */ } applySeg(); };
