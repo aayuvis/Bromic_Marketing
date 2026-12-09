@@ -1575,6 +1575,10 @@
     },
     "san-sd-brant-encinitas": {
       "verify": "Opening was targeted for late Jul to Aug 2026 but no source confirms it opened; check status (rooftop bar could be a retrofit lead)."
+    },
+    "byron-nsw-byron-bay-new-10-2023-465-1": {
+      "drop": "not a private home: a 24-dwelling development (AUD 9M), per the Byron Shire DA tracker",
+      "src": "https://datracker.byron.nsw.gov.au/MasterViewUI-External/"
     }
   },
   "firms": {
