@@ -92,7 +92,7 @@ for (const d of byCity.values()) {
     out.projects.push({ id: pid, city: id, m: c.m, t: c.t, n: p.n, a: p.a || '', z: p.z || '', c: CAT.includes(p.c) ? p.c : 'H', ph,
       open: p.open || '', yr: yearOf(p.open), s: ph === 'Opened' ? 'R' : (['A', 'B', 'C'].includes(p.s) ? p.s : 'B'), wc: !!p.wc && ph !== 'Opened', hot: p.hot || null, rv: !!p.rv,
       d: p.d || '', o: p.o || '', zones: (p.zones || []).slice(0, 6).map((z, i) => ({ k: 'ABCDEF'[i], label: z.label, type: z.type || 'terrace', cover: ['open', 'partly', 'covered'].includes(z.cover) ? z.cover : 'partly', area: typeof z.area_m2 === 'number' ? z.area_m2 : null, basis: z.basis || 'assumed', note: z.note || '' })),
-      team, firms, facts: (p.facts || []).slice(0, 8), timeline: p.timeline || [], why: p.why || '', angle: p.angle || '', first: p.first || '', verify: p.verify || '', src: p.src, plans: plansOf(p.plans), da: (FIRST[pid] = FIRST[pid] || p._da || out.built) });
+      team, firms, facts: (p.facts || []).slice(0, 8), timeline: p.timeline || [], why: p.why || '', angle: p.angle || '', first: p.first || '', verify: p.verify || '', src: p.src, plans: plansOf(p.plans), ...(+p.cost > 0 ? { cost: Math.round(+p.cost) } : {}), ...(p.matched ? { mt: true } : {}), da: (FIRST[pid] = FIRST[pid] || p._da || out.built) });
   }
 }
 // Contacts (owner, 7 Dec 2026: "we need names of architect and other contacts and their contact info"): published, professional
@@ -190,6 +190,38 @@ for (const p of out.projects) {
       missing: lines.filter((l) => !l.price).map((l) => l.key), prices: [...new Set(lines.map((l) => l.src).filter(Boolean))].slice(0, 6) } };
   hpN++; if (total) hpPriced++;
 }
+
+// Heat fit, 1-10 (owner, 9 Dec 2026: "rank all projects... on their propensity to put luxury outdoor heating"). A transparent
+// points model over what each record says; every point it gives is listed in `hfw`, so a rep can see why.
+const LUX = /\b(aman|rosewood|four seasons|ritz[- ]carlton|mandarin oriental|six senses|park hyatt|st\.? regis|waldorf|bulgari|raffles|capella|edition|one ?& ?only|oetker|belmond|cheval blanc|peninsula|faena|bvlgari|banyan tree|auberge|rocco forte|maybourne|jumeirah|chedi|como |nobu|soho house|zannier|airelles|kempinski|fairmont|sofitel legend|six-star|5-star|five[- ]star|5\*|palace|ultra[- ]?luxury|luxury)\b/i;
+const UPS = /\b(boutique|upscale|premium|design hotel|rooftop bar|members'? club|beach club|kimpton|hoxton|ace hotel|w hotel|conrad|intercontinental|jw marriott|autograph|tribute|curio|mgallery|hyatt|marriott|hilton|canopy|mondrian|andaz|thompson|1 hotel|equinox|penthouse|branded residences?|signature|waterfront|harbour|sky ?bar)\b/i;
+const OUTZ = new Set(['rooftop', 'roof terrace', 'terrace', 'pool deck', 'pool_deck', 'courtyard', 'beach club', 'winter garden', 'patio', 'garden', 'deck', 'pavilion', 'verandah', 'pergola', 'balcony', 'canopy', 'marina', 'beer_garden', 'laneway', 'streetside', 'sidewalk cafe', 'event lawn', 'event_lawn', 'plaza']);
+const BASE = { H: 3, R: 3, C: 2.5, L: 3, V: 2, P: 1.5, M: 1.5, W: 1.5, S: 1 };
+const RULE = { paris: [-1, 'Open-air heat banned on French public land: private terraces only'], cannes: [-1, 'French public-land ban'], 'saint-tropez': [-1, 'French public-land ban'], nice: [-1, 'French public-land ban'], provence: [-1, 'French public-land ban'], bordeaux: [-1, 'French public-land ban'], biarritz: [-1, 'French public-land ban'],
+  zurich: [-2, 'Zürich: electric outdoor heaters not allowed'], geneva: [-2, 'Geneva: direct electric outdoor heat banned'], lucerne: [-2, 'Lucerne: outdoor heating not allowed'], 'lausanne-montreux': [-1, 'Vaud: renewable-only (solar + battery route)'],
+  'valais-ski': [-1.5, 'Valais: renewable-only outdoor heat'], 'graubunden-ski': [-1, 'Graubünden: renewable-only fixed heaters'], 'bernese-ski': [-1, 'Bern: renewable-only outdoor heat'], vienna: [0.5, 'Vienna: gas banned, electric allowed with controls'] };
+const CLIMP = { cold: [1.5, 'Cold climate: long heat season'], cool: [1, 'Cool evenings most of the year'], mild: [0.3, 'Mild climate: shoulder-season and evening heat'] };
+const PHP = { Design: [1.5, 'In design: heat can go into the drawings'], Approved: [1.5, 'Approved: spec window open'], 'Under construction': [1, 'Under construction: pre-wire still possible'], 'Fit-out': [0.5, 'Fit-out: late, retrofit-style'], Opened: [0.5, 'Opened: retrofit conversation'] };
+for (const p of out.projects) {
+  const c = SH.cities.find((x) => x.id === p.city) || {}, w = [];
+  let v = BASE[p.c] || 1.5; w.push([v, { H: 'Hospitality', R: 'Restaurant or bar', C: 'Club', L: 'Luxury home', V: 'Venue', P: 'Mixed-use', M: 'Multifamily', W: 'Workplace', S: 'Senior living' }[p.c] || 'Project']);
+  const txt = [p.n, p.d, p.o, p.why, p.team && p.team.operator, p.team && p.team.arch].join(' ');
+  if (LUX.test(txt)) w.push([2, 'Luxury brand or five-star positioning']); else if (UPS.test(txt)) w.push([1, 'Upscale or boutique positioning']);
+  if (p.cost) { if (p.cost >= 5e6) w.push([2, 'Cost of works ' + (p.cost / 1e6).toFixed(1) + 'M']); else if (p.cost >= 2e6) w.push([1.5, 'Cost of works ' + (p.cost / 1e6).toFixed(1) + 'M']); else if (p.cost >= 1e6) w.push([1, 'Cost of works ' + (p.cost / 1e6).toFixed(1) + 'M']); }
+  const oz = p.zones.filter((z) => OUTZ.has(String(z.type).toLowerCase())), pub = oz.filter((z) => z.basis !== 'assumed');
+  if (oz.length) w.push([Math.min(2, 0.75 + 0.5 * oz.length) - (pub.length ? 0 : 0.5), `${oz.length} outdoor zone${oz.length > 1 ? 's' : ''}${pub.length ? '' : ' (inferred)'}`]);
+  if (oz.some((z) => /rooftop|roof terrace|pool|winter garden|beach club/i.test(z.type))) w.push([0.75, 'Rooftop, pool deck or winter garden']);
+  if (oz.some((z) => z.cover === 'partly' || z.cover === 'covered')) w.push([0.5, 'Covered or part-covered: heaters can mount']);
+  if (c.clim && CLIMP[c.clim]) w.push(CLIMP[c.clim]);
+  if (c.ski) w.push([1, 'Ski resort: après-ski terraces']);
+  if (PHP[p.ph]) w.push(PHP[p.ph]);
+  if (p.hp && p.hp.opp && p.hp.opp.total) w.push([0.75, 'Heater plan sized from its drawings']);
+  if (RULE[p.city]) w.push(RULE[p.city]);
+  v = w.reduce((n, [x]) => n + x, 0);
+  p.hf = Math.max(1, Math.min(10, Math.round(1 + (v - 4) * 9 / 7.5)));
+  p.hfw = w.filter(([x]) => x).map(([x, t]) => (x > 0 ? '+' : '') + (+x.toFixed(2)) + ' ' + t);
+}
+{ const h = {}; out.projects.forEach((p) => { h[p.hf] = (h[p.hf] || 0) + 1; }); console.log('heat fit', JSON.stringify(h)); }
 fs.writeFileSync(SEENF, JSON.stringify(Object.fromEntries(Object.entries(FIRST).sort()), null, 0).replace(/,"/g, ',\n"') + '\n');
 fs.writeFileSync(path.join(HERE, '..', 'pipeline.js'), '// Sales Hub spec pipeline: real projects and firms researched Dec 2026 from public sources (each project linked to its sources).\n// Generated by tools/build-pipeline.mjs. Contacts: published professional details only, each with its source.\nwindow.PIPE = ' + JSON.stringify(out) + ';\n');
 console.log('contacts', out.projects.reduce((n, p) => n + p.contacts.length, 0), 'firm people', out.firms.reduce((n, f) => n + f.people.length, 0), 'firms with phone', out.firms.filter((f) => f.phone).length);

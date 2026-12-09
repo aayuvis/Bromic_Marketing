@@ -93,6 +93,7 @@ function hpSec(p) {
 
 // ---------- shared bits ----------
 const chip = (p) => { const [t, c] = VERDICT(p); return `<span class="vchip ${c}">${t}</span>`; };
+const hfChip = (p) => p.hf ? `<span class="t-hf h${p.hf >= 8 ? 'hi' : p.hf >= 6 ? 'md' : 'lo'}" title="Heat fit ${p.hf}/10: ${esc((p.hfw || []).join('; '))}">Heat fit ${p.hf}/10</span>` : '';
 const badge = (p) => `<span class="sc s${p.s}" title="${p.s === 'R' ? 'Opened: retrofit' : 'Priority ' + p.s}">${p.s}</span>`;
 const teamLine = (p) => { const t = p.team || {}, rows = [['Arch', t.arch], ['Interiors', t.interiors], ['Landscape', t.landscape], ['Developer', t.developer], ['Operator', t.operator], ['GC', t.gc]].filter(([, v]) => v && !/^unknown/i.test(v)); return rows.length ? rows.map(([k, v]) => `<b>${k}</b> ${esc(v)}`).join(' · ') : '<b>Team</b> not published yet'; };
 // One card per project: when, why, who to call (with one-tap call and email), the report and the stage.
@@ -115,14 +116,14 @@ const row = (p, rank) => { const [wt, wcl] = wstat(p);
   return `<article class="prow${p.wc ? ' wc' : ''}">
   <div class="pl">${badge(p)}${rank ? `<div class="rk">#${rank}</div>` : ''}</div>
   <div class="pb"><a class="pn" href="#/p/${p.id}">${esc(p.n)}</a><div class="pa">${esc(CITY(p.city).city)} · ${esc((P.cities[p.city]?.zones || {})[p.z] || p.a)}</div>
-   <div class="ptags">${ownChip(p)}${p.da ? `<span class="t-da${p.da >= dAgo(7) ? ' new' : ''}" title="Date added to the pipeline">Added ${esc(daTxt(p.da))}</span>` : ''}<span class="t-when" title="${esc(p.open || '')}">${esc(when(p))}</span><span class="t-w ${wcl}">${esc(wt)}</span>${oppChip(p)}<span>${CAT[p.c]}</span><span>${esc(p.ph)}</span>${p.rv ? '<span>Renovation</span>' : ''}${p.zones.length ? `<span>${p.zones.length} outdoor zone${p.zones.length > 1 ? 's' : ''}</span>` : ''}${(p.plans || []).length ? `<a class="t-pl" href="#/p/${p.id}" title="Plans or permit records are public">Plans public</a>` : ''}</div>
+   <div class="ptags">${hfChip(p)}${ownChip(p)}${p.da ? `<span class="t-da${p.da >= dAgo(7) ? ' new' : ''}" title="Date added to the pipeline">Added ${esc(daTxt(p.da))}</span>` : ''}<span class="t-when" title="${esc(p.open || '')}">${esc(when(p))}</span><span class="t-w ${wcl}">${esc(wt)}</span>${oppChip(p)}<span>${CAT[p.c]}</span><span>${esc(p.ph)}</span>${p.rv ? '<span>Renovation</span>' : ''}${p.zones.length ? `<span>${p.zones.length} outdoor zone${p.zones.length > 1 ? 's' : ''}</span>` : ''}${(p.plans || []).length ? `<a class="t-pl" href="#/p/${p.id}" title="Plans or permit records are public">Plans public</a>` : ''}</div>
    ${p.why ? `<div class="pw">${esc(p.why)}</div>` : ''}<div class="pt">${teamLine(p)}</div></div>
   <div class="pr2">${who(p)}<div class="pact"><a class="btn pri" href="#/p/${p.id}">${IC.doc} Lead report</a>${stageSel(p.id)}</div></div></article>`; };
 
 const norm2 = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 12);
 // ---------- pipeline ----------
 const TABS = [['hot', 'Hot list'], ['projects', 'Projects'], ['accounts', 'Accounts'], ['retrofit', 'Retrofit'], ['firms', 'Firm roll-up'], ['windows', 'Windows'], ['contacts', 'Contacts'], ['tracker', 'My pipeline'], ['method', 'Method & gaps']];
-let F = { q: '', cat: 'all', s: 'all', o: 'score', da: 'all', ph: 'all', pl: false, pe: false };
+let F = { q: '', cat: 'all', s: 'all', hf: 0, o: 'score', da: 'all', ph: 'all', pl: false, pe: false };
 let LASTM = ''; // the market the rep came from (a pipeline scope or a lead report)
 const isKey = (f) => !!f.key || f.cities.length > 1;
 // A researched key account is in scope when it works there: a pipeline job, an other active project, or the market itself.
@@ -136,17 +137,18 @@ const scopeName = (scope) => scope === 'all' ? 'All markets' : M(scope) ? M(scop
 const TODAY = new Date().toISOString().slice(0, 10), dAgo = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
 const daOk = (p) => F.da === 'all' || (F.da === '7' ? p.da >= dAgo(7) : F.da === '30' ? p.da >= dAgo(30) : p.da === F.da);
 const daTxt = (d) => { if (!d) return ''; const x = new Date(d + 'T12:00:00'); return x.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: x.getFullYear() === new Date().getFullYear() ? undefined : 'numeric' }); };
-const SORTS = [['score', 'Best to call first'], ['da', 'Date added, newest'], ['da1', 'Date added, oldest'], ['open', 'Opening, soonest'], ['s', 'Priority A → C'], ['n', 'Name A–Z'], ['city', 'City A–Z'], ['ppl', 'Most people named']];
+const SORTS = [['score', 'Best to call first'], ['hf', 'Heat fit, highest'], ['da', 'Date added, newest'], ['da1', 'Date added, oldest'], ['open', 'Opening, soonest'], ['s', 'Priority A → C'], ['n', 'Name A–Z'], ['city', 'City A–Z'], ['ppl', 'Most people named']];
 const sortL = (l) => { const k = F.o, yr = (p) => p.yr == null ? 9999 : p.yr;
-  const f = { score: (a, b) => score(b) - score(a), da: (a, b) => (b.da || '').localeCompare(a.da || '') || score(b) - score(a), da1: (a, b) => (a.da || '').localeCompare(b.da || '') || score(b) - score(a),
+  const f = { score: (a, b) => score(b) - score(a), hf: (a, b) => (b.hf || 0) - (a.hf || 0) || score(b) - score(a), da: (a, b) => (b.da || '').localeCompare(a.da || '') || score(b) - score(a), da1: (a, b) => (a.da || '').localeCompare(b.da || '') || score(b) - score(a),
     open: (a, b) => yr(a) - yr(b) || score(b) - score(a), s: (a, b) => a.s.localeCompare(b.s) || score(b) - score(a), n: (a, b) => a.n.localeCompare(b.n), city: (a, b) => CITY(a.city).city.localeCompare(CITY(b.city).city) || score(b) - score(a),
     ppl: (a, b) => (b.contacts || []).length - (a.contacts || []).length || score(b) - score(a) }[k] || ((a, b) => score(b) - score(a));
   return l.slice().sort(f); };
-const filt = (l) => { const q = F.q.toLowerCase(); return l.filter((p) => (F.cat === 'all' || p.c === F.cat) && (F.s === 'all' || (F.s === 'wc' ? p.wc : p.s === F.s)) && daOk(p) && (F.ph === 'all' || p.ph === F.ph) && (!F.pl || (p.plans || []).length) && (!F.pe || (p.contacts || []).length) && (!q || JSON.stringify(p).toLowerCase().includes(q))); };
+const filt = (l) => { const q = F.q.toLowerCase(); return l.filter((p) => (F.cat === 'all' || p.c === F.cat) && (F.s === 'all' || (F.s === 'wc' ? p.wc : p.s === F.s)) && daOk(p) && (!F.hf || (p.hf || 0) >= F.hf) && (F.ph === 'all' || p.ph === F.ph) && (!F.pl || (p.plans || []).length) && (!F.pe || (p.contacts || []).length) && (!q || JSON.stringify(p).toLowerCase().includes(q))); };
 const fbar = (withS, l0) => { const ds = {}; (l0 || []).forEach((p) => { if (p.da) ds[p.da] = (ds[p.da] || 0) + 1; }); const n = (f) => (l0 || []).filter(f).length;
   return `<div class="fbar"><input id="pq" type="search" placeholder="Search projects, firms, streets" value="${esc(F.q)}" aria-label="Search">
   <select id="po" aria-label="Sort">${SORTS.map(([k, t]) => `<option value="${k}" ${F.o === k ? 'selected' : ''}>Sort: ${t}</option>`).join('')}</select>
   <select id="pda" aria-label="Date added"><option value="all">Added: any date</option><option value="7" ${F.da === '7' ? 'selected' : ''}>Added in the last 7 days (${n((p) => p.da >= dAgo(7))})</option><option value="30" ${F.da === '30' ? 'selected' : ''}>Added in the last 30 days (${n((p) => p.da >= dAgo(30))})</option>${Object.keys(ds).sort().reverse().map((d) => `<option value="${d}" ${F.da === d ? 'selected' : ''}>Added ${daTxt(d)} (${ds[d]})</option>`).join('')}</select>
+  <select id="phf" aria-label="Heat fit"><option value="0">Heat fit: any</option>${[9, 8, 7, 6, 5].map((k) => `<option value="${k}" ${F.hf === k ? 'selected' : ''}>Heat fit ${k}+ (${n((p) => (p.hf || 0) >= k)})</option>`).join('')}</select>
   <select id="pph" aria-label="Phase"><option value="all">Any phase</option>${['Design', 'Approved', 'Under construction', 'Fit-out', 'Opened'].filter((x) => n((p) => p.ph === x)).map((x) => `<option ${F.ph === x ? 'selected' : ''}>${x}</option>`).join('')}</select>
   <label class="tg"><input type="checkbox" id="ppl" ${F.pl ? 'checked' : ''}> Plans public</label><label class="tg"><input type="checkbox" id="ppe" ${F.pe ? 'checked' : ''}> People named</label>
   ${withS ? `<select id="ps" aria-label="Priority"><option value="all">All priorities</option>${['A', 'B', 'C'].map((s) => `<option value="${s}" ${F.s === s ? 'selected' : ''}>${s} only</option>`).join('')}<option value="wc" ${F.s === 'wc' ? 'selected' : ''}>Window closing</option></select>` : ''}
@@ -401,7 +403,7 @@ function spr(id) {
    <div class="ptags" style="margin-top:10px"><span class="vchip ${vc}">${vt}</span><span>${CAT[p.c]}</span><span>${esc(p.ph)}</span>${p.rv ? '<span>Renovation</span>' : ''}</div>
    <p class="why big">${esc(p.why)}</p></div>
    ${who(p, true)}</div>
-  <div class="glance"><div><span>Added</span><b>${esc(daTxt(p.da) || '—')}</b><small>to the pipeline</small></div><div><span>Opening</span><b>${esc(when(p))}</b><small>${esc(p.open || 'not published')}</small>${meter(p)}</div>
+  <div class="glance"><div><span>Heat fit</span><b>${p.hf || '—'}/10</b><small>propensity for luxury outdoor heat</small></div><div><span>Added</span><b>${esc(daTxt(p.da) || '—')}</b><small>to the pipeline</small></div><div><span>Opening</span><b>${esc(when(p))}</b><small>${esc(p.open || 'not published')}</small>${meter(p)}</div>
    <div><span>Spec window</span><b class="${wcl === 'now' ? 'hot' : ''}">${esc(wt)}</b><small>Heat is decided 18 to 6 months before opening</small></div>
    ${ownSel(p)}
    ${oppOf(p) ? `<div><span>Opportunity</span><b class="hot">${money(oppOf(p), oppOf(p).total)}</b><small>${oppOf(p).heaters} heaters with Affinity controls · from the ${esc(p.hp.basis === 'description' ? 'description' : 'plans')}</small></div>` : `<div><span>Outdoor zones</span><b>${p.zones.length || 'None'} ${p.zones.length ? '' : 'published'}</b><small>${esc([...new Set(p.zones.map((z) => z.type))].join(', ') || 'ask for the outdoor plans')}</small></div>`}
@@ -414,6 +416,7 @@ function spr(id) {
   <section class="sg"><h3>Project team <span class="l">${(p.contacts || []).length} people named</span></h3>${roster(p)}<p class="sub" style="font-size:13px">Published work contacts, each linked to where the name and title were found. <b>Confirmed</b>: a source ties the person to this project; <b>firm lead</b>: a principal or director, the best way in; <b>likely</b>: the right role at the firm. Titles and people move: check before calling.</p></section>
   <div class="g2 sg"><section><h3>Project intel</h3>${p.facts.length ? `<div class="kpis">${p.facts.map((f) => `<div><b>${esc(f.k)}</b><span>${esc(f.v || '')} ${f.src ? lnk(f.src) : ''}</span></div>`).join('')}</div>` : '<p class="empty">No figures published.</p>'}</section>
    <section><h3>Timeline</h3>${p.timeline.length ? `<ul class="tlv">${p.timeline.map((t) => `<li><b>${esc(t.d)}</b> ${esc(t.e)} ${t.src ? lnk(t.src) : ''}</li>`).join('')}${p.yr ? `<li class="win"><b>${(p.yr - 1.5).toFixed(0) === (p.yr - .5).toFixed(0) ? Math.floor(p.yr - 1) : Math.floor(p.yr - 1.5) + '–' + Math.floor(p.yr - .5)}</b> Spec window (assumed: 18 to 6 months before opening). ${NOW >= p.yr - 1.5 ? 'Open now.' : 'Not yet open.'}</li>` : ''}</ul>` : '<p class="empty">No dated milestones published.</p>'}</section></div>
+  ${p.hf ? `<section class="sg"><h3>Heat fit <span class="l">${p.hf}/10</span></h3><p class="sub" style="font-size:14px;margin:0 0 6px">How likely this project is to put in luxury outdoor heat, from what the record says. Each point:</p><ul class="hfl">${(p.hfw || []).map((x) => `<li class="${x[0] === '-' ? 'neg' : ''}">${esc(x)}</li>`).join('')}</ul></section>` : ''}
   ${p.angle ? `<section class="sg"><h3>Design and revenue angle</h3><p>${esc(p.angle)}</p><p class="sub" style="font-size:14px">${c.climate ? esc(c.climate.text) + ' ' + lnk(c.climate.src) : ''}</p></section>` : ''}
   <section class="sg"><h3>Plans in the public domain <span class="l">${(p.plans || []).length || 'none found yet'}</span></h3>${(p.plans || []).length ? plansList(p.plans) + '<p class="sub" style="font-size:13px">Drawings and applications show where the terraces and roofs are: size the heat from them before the first call.</p>' : `<p class="empty">No planning application, permit or open-data record was found for this project in the research pass. Ask the architect for the current outdoor plans, or search ${esc(c.city)}'s planning portal.</p>`}</section>
   <section class="sg"><h3>Order of operations <span class="l">${p.zones.length ? 'zones ' + p.zones.map((z) => z.k).join(', ') : ''}</span></h3>${steps(p)}</section>
@@ -447,7 +450,7 @@ function bind(rerender) {
     const t = e.target.closest('select[data-trk]'); if (t) { const o = tload(), r = o[t.dataset.trk] = o[t.dataset.trk] || { stage: 'New', next: '', due: '', note: '' }; r.stage = t.value; tsave(o); v.querySelectorAll(`select[data-trk="${t.dataset.trk}"]`).forEach((x) => { x.value = t.value; }); toast(`Stage set: ${t.value}. It is in My pipeline.`); return; }
     if (e.target.id === 'scope') location.hash = `#/pipe/${e.target.value}/${e.target.dataset.tab}`;
     if (e.target.id === 'ps') { F.s = e.target.value; rerender(); }
-    if (e.target.id === 'po') { F.o = e.target.value; rerender(); } if (e.target.id === 'pda') { F.da = e.target.value; rerender(); } if (e.target.id === 'pph') { F.ph = e.target.value; rerender(); }
+    if (e.target.id === 'po') { F.o = e.target.value; rerender(); } if (e.target.id === 'pda') { F.da = e.target.value; rerender(); } if (e.target.id === 'pph') { F.ph = e.target.value; rerender(); } if (e.target.id === 'phf') { F.hf = +e.target.value; rerender(); }
     if (e.target.id === 'ppl') { F.pl = e.target.checked; rerender(); } if (e.target.id === 'ppe') { F.pe = e.target.checked; rerender(); }
     if (e.target.matches('select[data-as]')) { AS = e.target.value; rerender(); }
     const ap = e.target.closest('select[data-asg-p],select[data-asg-t],select[data-asg-c]'); if (ap) { const [bag, k] = ap.dataset.asgP ? ['proj', ap.dataset.asgP] : ap.dataset.asgT ? ['terr', ap.dataset.asgT] : ['city', ap.dataset.asgC]; if (ap.value) ASG[bag][k] = ap.value; else delete ASG[bag][k]; aKeep(); const y = scrollY; rerender(); scrollTo(0, y); toast('Assigned. Publish to share with the team.'); }
@@ -710,8 +713,8 @@ function cityBlock(cityId) {
 // Country PDF (owner, 9 Dec 2026: "export the entire country details in pdf"): every city's projects, teams and people, printed from ALL segments.
 const ROLE = { arch: 'Architect', interiors: 'Interiors', landscape: 'Landscape', local: 'Local architect', developer: 'Developer', operator: 'Operator', gc: 'Builder', other: 'Other' };
 function pdfCity(cityId) {
-  const l = ALL.filter((p) => p.city === cityId && p.s !== 'R').sort((a, b) => score(b) - score(a)); if (!l.length) return '';
-  return `<section class="xp"><h3>Spec pipeline <span class="l">${l.length} projects</span></h3>${l.map((p) => `<div class="xpr"><div class="xh"><b>${esc(p.n)}</b><span class="xs s${p.s}">${p.s}</span><span>${esc([p.ph, p.open].filter(Boolean).join(' · '))}</span></div>
+  const l = ALL.filter((p) => p.city === cityId && p.s !== 'R').sort((a, b) => (b.hf || 0) - (a.hf || 0) || score(b) - score(a)); if (!l.length) return '';
+  return `<section class="xp"><h3>Spec pipeline <span class="l">${l.length} projects</span></h3>${l.map((p) => `<div class="xpr"><div class="xh"><b>${esc(p.n)}</b><span class="xs s${p.s}">${p.s}</span><span>${esc([p.hf ? 'Heat fit ' + p.hf + '/10' : '', p.ph, p.open, p.da ? 'added ' + p.da : ''].filter(Boolean).join(' · '))}</span></div>
    <div>${esc(p.d || '')}${p.o ? ` <i>Outdoors:</i> ${esc(p.o)}` : ''}</div>${p.angle ? `<div><i>Angle:</i> ${esc(p.angle)}</div>` : ''}
    <div class="xt">${Object.entries(p.team || {}).filter(([, v]) => v && v !== 'unknown').map(([k, v]) => `<span><i>${ROLE[k] || k}:</i> ${esc(v)}</span>`).join('')}</div>
    ${(p.contacts || []).length ? `<div class="xc">${p.contacts.map((c) => `<span><b>${esc(c.name)}</b>${c.title ? ', ' + esc(c.title) : ''}${c.firm ? ' · ' + esc(c.firm) : ''} <small>(${esc(c.status || '')})</small>${c.phone ? ' · ' + esc(c.phone) : ''}${c.email ? ' · ' + esc(c.email) : ''}</span>`).join('')}</div>` : ''}</div>`).join('')}</section>`;
