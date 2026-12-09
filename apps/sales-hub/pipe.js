@@ -12,7 +12,8 @@ const CITY = (id) => SH.cities.find((c) => c.id === id) || { city: id };
 const ALL = P.projects.slice(), SEGK = 'bromic-sh-seg', SKI = new Set((window.SH ? SH.cities : []).filter((c) => c.ski).map((c) => c.id)),
   segOf = (p) => (SKI.has(p.city) ? 'ski' : p.c === 'L' || p.c === 'M' ? 'res' : 'com'); // homes and apartments/branded residences (owner, 8 Dec 2026); ski resorts their own segment (9 Dec)
 const seg = () => { try { const v = localStorage.getItem(SEGK); return v === 'res' || v === 'ski' ? v : 'com'; } catch (e) { return 'com'; } };
-const applySeg = () => { const g = seg(); P.projects = ALL.filter((p) => segOf(p) === g); };
+const segIn = (p, g) => (g === 'res' ? segOf(p) === 'res' : g === 'ski' ? segOf(p) === 'ski' : segOf(p) !== 'res'); // ski resorts sit under Commercial (owner, 9 Dec 2026)
+const applySeg = () => { const g = seg(); P.projects = ALL.filter((p) => segIn(p, g)); };
 const setSeg = (g) => { try { localStorage.setItem(SEGK, g); } catch (e) { /* private window: this visit only */ } applySeg(); };
 applySeg();
 const PJ = (id) => ALL.find((p) => p.id === id);
@@ -114,26 +115,42 @@ const row = (p, rank) => { const [wt, wcl] = wstat(p);
   return `<article class="prow${p.wc ? ' wc' : ''}">
   <div class="pl">${badge(p)}${rank ? `<div class="rk">#${rank}</div>` : ''}</div>
   <div class="pb"><a class="pn" href="#/p/${p.id}">${esc(p.n)}</a><div class="pa">${esc(CITY(p.city).city)} · ${esc((P.cities[p.city]?.zones || {})[p.z] || p.a)}</div>
-   <div class="ptags">${ownChip(p)}<span class="t-when" title="${esc(p.open || '')}">${esc(when(p))}</span><span class="t-w ${wcl}">${esc(wt)}</span>${oppChip(p)}<span>${CAT[p.c]}</span><span>${esc(p.ph)}</span>${p.rv ? '<span>Renovation</span>' : ''}${p.zones.length ? `<span>${p.zones.length} outdoor zone${p.zones.length > 1 ? 's' : ''}</span>` : ''}${(p.plans || []).length ? `<a class="t-pl" href="#/p/${p.id}" title="Plans or permit records are public">Plans public</a>` : ''}</div>
+   <div class="ptags">${ownChip(p)}${p.da ? `<span class="t-da${p.da >= dAgo(7) ? ' new' : ''}" title="Date added to the pipeline">Added ${esc(daTxt(p.da))}</span>` : ''}<span class="t-when" title="${esc(p.open || '')}">${esc(when(p))}</span><span class="t-w ${wcl}">${esc(wt)}</span>${oppChip(p)}<span>${CAT[p.c]}</span><span>${esc(p.ph)}</span>${p.rv ? '<span>Renovation</span>' : ''}${p.zones.length ? `<span>${p.zones.length} outdoor zone${p.zones.length > 1 ? 's' : ''}</span>` : ''}${(p.plans || []).length ? `<a class="t-pl" href="#/p/${p.id}" title="Plans or permit records are public">Plans public</a>` : ''}</div>
    ${p.why ? `<div class="pw">${esc(p.why)}</div>` : ''}<div class="pt">${teamLine(p)}</div></div>
   <div class="pr2">${who(p)}<div class="pact"><a class="btn pri" href="#/p/${p.id}">${IC.doc} Lead report</a>${stageSel(p.id)}</div></div></article>`; };
 
 const norm2 = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 12);
 // ---------- pipeline ----------
 const TABS = [['hot', 'Hot list'], ['projects', 'Projects'], ['accounts', 'Accounts'], ['retrofit', 'Retrofit'], ['firms', 'Firm roll-up'], ['windows', 'Windows'], ['contacts', 'Contacts'], ['tracker', 'My pipeline'], ['method', 'Method & gaps']];
-let F = { q: '', cat: 'all', s: 'all' };
+let F = { q: '', cat: 'all', s: 'all', o: 'score', da: 'all', ph: 'all', pl: false, pe: false };
 let LASTM = ''; // the market the rep came from (a pipeline scope or a lead report)
 const isKey = (f) => !!f.key || f.cities.length > 1;
 // A researched key account is in scope when it works there: a pipeline job, an other active project, or the market itself.
 const keyIn = (f, scope) => !!f.key && (scope === 'all' || f.key.markets.includes(scope) || f.key.active.some((a) => inScope(a, scope)) || f.projects.some((id) => inScope(PJ(id) || {}, scope)));
 const PLK = { planning: 'Planning application', permit: 'Permit record', drawings: 'Drawings', api: 'Open-data record' };
 const plansList = (l) => `<ul class="plans">${l.map((x) => `<li><span class="pk ${x.kind}">${PLK[x.kind] || 'Record'}</span> <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a> <span class="t">${esc(host(x.url))}</span></li>`).join('')}</ul>`;
-const inScope = (p, scope) => segOf(p) === seg() && (scope === 'all' || p.m === scope || p.city === scope || `${p.m}:${p.t}` === scope);
+const inScopeM = (p, scope) => scope === 'all' || p.m === scope || p.city === scope || `${p.m}:${p.t}` === scope;
+const inScope = (p, scope) => segIn(p, seg()) && (scope === 'all' || p.m === scope || p.city === scope || `${p.m}:${p.t}` === scope);
 const scopeName = (scope) => scope === 'all' ? 'All markets' : M(scope) ? M(scope).n : scope.includes(':') ? `${M(scope.split(':')[0]).n} · ${M(scope.split(':')[0]).terr.find((t) => t[0] === scope.split(':')[1])[1]}` : CITY(scope).city;
-const filt = (l) => { const q = F.q.toLowerCase(); return l.filter((p) => (F.cat === 'all' || p.c === F.cat) && (F.s === 'all' || (F.s === 'wc' ? p.wc : p.s === F.s)) && (!q || JSON.stringify(p).toLowerCase().includes(q))); };
-const fbar = (withS) => `<div class="fbar"><input id="pq" type="search" placeholder="Search projects, firms, streets" value="${esc(F.q)}" aria-label="Search">
+// Date added, phase, plans and people filters, and the sort (owner, 9 Dec 2026: "filtering/sorting by different parameters including dates added").
+const TODAY = new Date().toISOString().slice(0, 10), dAgo = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
+const daOk = (p) => F.da === 'all' || (F.da === '7' ? p.da >= dAgo(7) : F.da === '30' ? p.da >= dAgo(30) : p.da === F.da);
+const daTxt = (d) => { if (!d) return ''; const x = new Date(d + 'T12:00:00'); return x.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: x.getFullYear() === new Date().getFullYear() ? undefined : 'numeric' }); };
+const SORTS = [['score', 'Best to call first'], ['da', 'Date added, newest'], ['da1', 'Date added, oldest'], ['open', 'Opening, soonest'], ['s', 'Priority A → C'], ['n', 'Name A–Z'], ['city', 'City A–Z'], ['ppl', 'Most people named']];
+const sortL = (l) => { const k = F.o, yr = (p) => p.yr == null ? 9999 : p.yr;
+  const f = { score: (a, b) => score(b) - score(a), da: (a, b) => (b.da || '').localeCompare(a.da || '') || score(b) - score(a), da1: (a, b) => (a.da || '').localeCompare(b.da || '') || score(b) - score(a),
+    open: (a, b) => yr(a) - yr(b) || score(b) - score(a), s: (a, b) => a.s.localeCompare(b.s) || score(b) - score(a), n: (a, b) => a.n.localeCompare(b.n), city: (a, b) => CITY(a.city).city.localeCompare(CITY(b.city).city) || score(b) - score(a),
+    ppl: (a, b) => (b.contacts || []).length - (a.contacts || []).length || score(b) - score(a) }[k] || ((a, b) => score(b) - score(a));
+  return l.slice().sort(f); };
+const filt = (l) => { const q = F.q.toLowerCase(); return l.filter((p) => (F.cat === 'all' || p.c === F.cat) && (F.s === 'all' || (F.s === 'wc' ? p.wc : p.s === F.s)) && daOk(p) && (F.ph === 'all' || p.ph === F.ph) && (!F.pl || (p.plans || []).length) && (!F.pe || (p.contacts || []).length) && (!q || JSON.stringify(p).toLowerCase().includes(q))); };
+const fbar = (withS, l0) => { const ds = {}; (l0 || []).forEach((p) => { if (p.da) ds[p.da] = (ds[p.da] || 0) + 1; }); const n = (f) => (l0 || []).filter(f).length;
+  return `<div class="fbar"><input id="pq" type="search" placeholder="Search projects, firms, streets" value="${esc(F.q)}" aria-label="Search">
+  <select id="po" aria-label="Sort">${SORTS.map(([k, t]) => `<option value="${k}" ${F.o === k ? 'selected' : ''}>Sort: ${t}</option>`).join('')}</select>
+  <select id="pda" aria-label="Date added"><option value="all">Added: any date</option><option value="7" ${F.da === '7' ? 'selected' : ''}>Added in the last 7 days (${n((p) => p.da >= dAgo(7))})</option><option value="30" ${F.da === '30' ? 'selected' : ''}>Added in the last 30 days (${n((p) => p.da >= dAgo(30))})</option>${Object.keys(ds).sort().reverse().map((d) => `<option value="${d}" ${F.da === d ? 'selected' : ''}>Added ${daTxt(d)} (${ds[d]})</option>`).join('')}</select>
+  <select id="pph" aria-label="Phase"><option value="all">Any phase</option>${['Design', 'Approved', 'Under construction', 'Fit-out', 'Opened'].filter((x) => n((p) => p.ph === x)).map((x) => `<option ${F.ph === x ? 'selected' : ''}>${x}</option>`).join('')}</select>
+  <label class="tg"><input type="checkbox" id="ppl" ${F.pl ? 'checked' : ''}> Plans public</label><label class="tg"><input type="checkbox" id="ppe" ${F.pe ? 'checked' : ''}> People named</label>
   ${withS ? `<select id="ps" aria-label="Priority"><option value="all">All priorities</option>${['A', 'B', 'C'].map((s) => `<option value="${s}" ${F.s === s ? 'selected' : ''}>${s} only</option>`).join('')}<option value="wc" ${F.s === 'wc' ? 'selected' : ''}>Window closing</option></select>` : ''}
-  <span class="cats">${['all', ...Object.keys(CAT)].map((k) => `<button class="cat" data-cat="${k}" aria-pressed="${F.cat === k}">${k === 'all' ? 'All' : CAT[k]}</button>`).join('')}</span></div>`;
+  <span class="cats">${['all', ...Object.keys(CAT)].map((k) => `<button class="cat" data-cat="${k}" aria-pressed="${F.cat === k}">${k === 'all' ? 'All' : CAT[k]}</button>`).join('')}</span></div>`; };
 const scopeSel = (scope, tab) => {
   const ms = SH.markets.filter((m) => P.projects.some((p) => p.m === m.id));
   return `<select id="scope" aria-label="Scope" data-tab="${tab}"><option value="all">All markets</option>${ms.map((m) => `<optgroup label="${esc(m.n)}"><option value="${m.id}" ${scope === m.id ? 'selected' : ''}>All of ${esc(m.n)}</option>${m.terr.length > 1 ? m.terr.map(([k, n]) => `<option value="${m.id}:${k}" ${scope === m.id + ':' + k ? 'selected' : ''}>${esc(n)} territory</option>`).join('') : ''}${Object.keys(P.cities).filter((c) => CITY(c).m === m.id).map((c) => `<option value="${c}" ${scope === c ? 'selected' : ''}>${esc(CITY(c).city)}</option>`).join('')}</optgroup>`).join('')}</select>`;
@@ -152,6 +169,7 @@ function pipe(scope = 'all', tab = 'hot') {
   <div class="head ph"><div><div class="lbl">Spec pipeline · ${esc(scopeName(scope))}</div><h1>${isCity ? esc(CITY(scope).city) + ' Pipeline' : 'Spec Pipeline'}</h1>
    <div class="sub">Real projects where heat can still be specified. Researched ${esc(P.built || 'Dec 2026')} from public sources.</div></div><div class="phr">${scopeSel(scope, tab)}<a class="btn" href="#/mgr">Manager view</a></div></div>
   <div class="kstrip">${stats.map(([n, l, tb, kf]) => `<a href="#/pipe/${scope}/${tb}"${kf ? ` data-kf="${kf}"` : ''}${tb === tab && (!kf || kf === 's:' + F.s || kf === 'fk:' + FK || kf === 'ak:' + AK) ? ' aria-current="true"' : ''}><b>${n}</b><span>${l}</span></a>`).join('')}</div>
+  ${seg() !== 'res' && ALL.some((p) => SKI.has(p.city) && inScopeM(p, scope)) ? `<nav class="subseg" aria-label="Commercial"><button data-subseg="com" ${seg() === 'com' ? 'aria-current="page"' : ''}>All commercial</button><button data-subseg="ski" ${seg() === 'ski' ? 'aria-current="page"' : ''}>Ski resorts <small>${ALL.filter((p) => SKI.has(p.city) && inScopeM(p, scope)).length}</small></button></nav>` : ''}
   <div class="vsw" role="group" aria-label="View by"><a href="#/pipe/${scope}/hot" ${tab !== 'accounts' ? 'aria-current="true"' : ''}>By project</a><a href="#/pipe/${scope}/accounts" ${tab === 'accounts' ? 'aria-current="true"' : ''}>By account</a></div>
   <nav class="ptabs" aria-label="Pipeline views">${TABS.map(([k, n]) => `<a href="#/pipe/${scope}/${k}" ${k === tab ? 'aria-current="page"' : ''}>${n}${k === 'tracker' ? ` <small>${Object.keys(tload()).filter((id) => PJ(id) && inScope(PJ(id), scope)).length}</small>` : ''}</a>`).join('')}</nav>
   <div id="pbody">${body}</div>`;
@@ -163,12 +181,12 @@ function vHot(A, scope) {
   <div class="plist">${l.map((p, i) => row(p, i + 1)).join('') || '<p class="empty">No projects researched here yet.</p>'}</div>`;
 }
 function vProjects(A) {
-  const l = filt(A).sort((a, b) => score(b) - score(a)), g = Object.keys(CAT).map((k) => [k, l.filter((p) => p.c === k)]).filter(([, x]) => x.length);
-  return fbar(true) + (g.length ? g.map(([k, x]) => `<section class="pgrp"><h2>${CAT[k]} <small>${x.length}${x.filter((p) => p.rv).length ? ' · ' + x.filter((p) => p.rv).length + ' renovation' : ''}</small></h2><div class="plist">${x.map((p) => row(p)).join('')}</div></section>`).join('') : '<p class="empty">No projects match. Clear the search or pick All.</p>');
+  const l = sortL(filt(A)), g = F.o === 'score' ? Object.keys(CAT).map((k) => [k, l.filter((p) => p.c === k)]).filter(([, x]) => x.length) : l.length ? [['', l]] : [];
+  return fbar(true, A) + `<p class="cnt">${l.length} of ${A.length} projects${F.o !== 'score' ? ' · ' + SORTS.find((x) => x[0] === F.o)[1].toLowerCase() : ''}</p>` + (g.length ? g.map(([k, x]) => !k ? `<div class="plist">${x.map((p) => row(p)).join('')}</div>` : `<section class="pgrp"><h2>${CAT[k]} <small>${x.length}${x.filter((p) => p.rv).length ? ' · ' + x.filter((p) => p.rv).length + ' renovation' : ''}</small></h2><div class="plist">${x.map((p) => row(p)).join('')}</div></section>`).join('') : '<p class="empty">No projects match. Clear the search or pick All.</p>');
 }
 function vRetro(R) {
-  const l = filt(R);
-  return `<p class="intro">Opened since January 2025. These are retrofit and add-on conversations with the owner or operator: a terrace that empties when the evening turns cool is the opening line.</p>${fbar(false)}<div class="plist">${l.map((p) => row(p)).join('') || '<p class="empty">No retrofit properties here yet.</p>'}</div>`;
+  const l = sortL(filt(R));
+  return `<p class="intro">Opened since January 2025. These are retrofit and add-on conversations with the owner or operator: a terrace that empties when the evening turns cool is the opening line.</p>${fbar(false, R)}<div class="plist">${l.map((p) => row(p)).join('') || '<p class="empty">No retrofit properties here yet.</p>'}</div>`;
 }
 let KK = 'all';
 const fit = (n) => `<span class="fit" title="Fit for outdoor heat: ${n} of 5">${[1, 2, 3, 4, 5].map((i) => `<i${i <= n ? ' class="on"' : ''}></i>`).join('')}</span>`;
@@ -383,7 +401,7 @@ function spr(id) {
    <div class="ptags" style="margin-top:10px"><span class="vchip ${vc}">${vt}</span><span>${CAT[p.c]}</span><span>${esc(p.ph)}</span>${p.rv ? '<span>Renovation</span>' : ''}</div>
    <p class="why big">${esc(p.why)}</p></div>
    ${who(p, true)}</div>
-  <div class="glance"><div><span>Opening</span><b>${esc(when(p))}</b><small>${esc(p.open || 'not published')}</small>${meter(p)}</div>
+  <div class="glance"><div><span>Added</span><b>${esc(daTxt(p.da) || '—')}</b><small>to the pipeline</small></div><div><span>Opening</span><b>${esc(when(p))}</b><small>${esc(p.open || 'not published')}</small>${meter(p)}</div>
    <div><span>Spec window</span><b class="${wcl === 'now' ? 'hot' : ''}">${esc(wt)}</b><small>Heat is decided 18 to 6 months before opening</small></div>
    ${ownSel(p)}
    ${oppOf(p) ? `<div><span>Opportunity</span><b class="hot">${money(oppOf(p), oppOf(p).total)}</b><small>${oppOf(p).heaters} heaters with Affinity controls · from the ${esc(p.hp.basis === 'description' ? 'description' : 'plans')}</small></div>` : `<div><span>Outdoor zones</span><b>${p.zones.length || 'None'} ${p.zones.length ? '' : 'published'}</b><small>${esc([...new Set(p.zones.map((z) => z.type))].join(', ') || 'ask for the outdoor plans')}</small></div>`}
@@ -429,12 +447,15 @@ function bind(rerender) {
     const t = e.target.closest('select[data-trk]'); if (t) { const o = tload(), r = o[t.dataset.trk] = o[t.dataset.trk] || { stage: 'New', next: '', due: '', note: '' }; r.stage = t.value; tsave(o); v.querySelectorAll(`select[data-trk="${t.dataset.trk}"]`).forEach((x) => { x.value = t.value; }); toast(`Stage set: ${t.value}. It is in My pipeline.`); return; }
     if (e.target.id === 'scope') location.hash = `#/pipe/${e.target.value}/${e.target.dataset.tab}`;
     if (e.target.id === 'ps') { F.s = e.target.value; rerender(); }
+    if (e.target.id === 'po') { F.o = e.target.value; rerender(); } if (e.target.id === 'pda') { F.da = e.target.value; rerender(); } if (e.target.id === 'pph') { F.ph = e.target.value; rerender(); }
+    if (e.target.id === 'ppl') { F.pl = e.target.checked; rerender(); } if (e.target.id === 'ppe') { F.pe = e.target.checked; rerender(); }
     if (e.target.matches('select[data-as]')) { AS = e.target.value; rerender(); }
     const ap = e.target.closest('select[data-asg-p],select[data-asg-t],select[data-asg-c]'); if (ap) { const [bag, k] = ap.dataset.asgP ? ['proj', ap.dataset.asgP] : ap.dataset.asgT ? ['terr', ap.dataset.asgT] : ['city', ap.dataset.asgC]; if (ap.value) ASG[bag][k] = ap.value; else delete ASG[bag][k]; aKeep(); const y = scrollY; rerender(); scrollTo(0, y); toast('Assigned. Publish to share with the team.'); }
   });
   v.addEventListener('click', async (e) => {
     const hm = e.target.closest('[data-hm]'); if (hm) { try { localStorage.setItem(MK, hm.dataset.hm); } catch (_) { /* not kept */ } rerender(); return; }
     const kf = e.target.closest('[data-kf]'); if (kf) { const [a, b] = kf.dataset.kf.split(':'); if (a === 's') { F.s = b; F.cat = 'all'; F.q = ''; } if (a === 'fk') FK = b; if (a === 'ak') { AK = b; AN = 60; } const h = kf.getAttribute('href'); if (location.hash === h) { e.preventDefault(); rerender(); } return; }
+    const sb = e.target.closest('[data-subseg]'); if (sb) { setSeg(sb.dataset.subseg); rerender(); return; }
     const c = e.target.closest('[data-cat]'); if (c) { F.cat = c.dataset.cat; rerender(); return; }
     const jp = e.target.closest('[data-jump]'); if (jp) { e.preventDefault(); const el = document.getElementById(jp.dataset.jump); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
     const kk = e.target.closest('[data-kk]'); if (kk) { KK = kk.dataset.kk; rerender(); return; }
