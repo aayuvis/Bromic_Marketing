@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Bromic Sales Hub</title>
+<title>Bromic Business Development Hub</title>
 <link rel="icon" href="logo-mark.svg">
 <style>
 @font-face{font-family:"Bromic Didot";src:local("Didot"),url("../../fonts/gfs-didot-latin.woff2") format("woff2");font-display:swap}
@@ -359,7 +359,7 @@ body.ondesk .wrap#view{max-width:none;padding:0}
 </head>
 <body>
 <header class="top"><div class="top-in">
-  <a class="brand" href="#/" aria-label="Bromic Sales Hub, home"><img class="dk" src="../../images/portfolio/bromic-logo.png" alt="Bromic Heating"><img class="lt" src="../../images/portfolio/bromic-logo-white.png" alt="" aria-hidden="true"><span class="rule" aria-hidden="true"></span><span class="lockup"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mark"/></svg>Sales Hub</span></a><a class="hub-switch" href="../../#/home" aria-label="Back to the Marketing Content Hub" title="Back to the Marketing Content Hub"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 18l-6-6 6-6"/></svg><span>Content Hub</span></a>
+  <a class="brand" href="#/" aria-label="Bromic Business Development Hub, home"><img class="dk" src="../../images/portfolio/bromic-logo.png" alt="Bromic Heating"><img class="lt" src="../../images/portfolio/bromic-logo-white.png" alt="" aria-hidden="true"><span class="rule" aria-hidden="true"></span><span class="lockup"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mark"/></svg>Business Development Hub</span></a><a class="hub-switch" href="../../#/home" aria-label="Back to the Marketing Content Hub" title="Back to the Marketing Content Hub"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 18l-6-6 6-6"/></svg><span>Content Hub</span></a>
   <span class="segsw" role="group" aria-label="Segment"><button type="button" data-seg="com">Commercial</button><button type="button" data-seg="res">Residential</button></span>
   <span class="sp"></span>
   <a class="sw pp" href="#/pipe/all/hot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg><span class="x">Pipeline</span></a>
@@ -437,7 +437,7 @@ function home() {
   }
   // The map sits under My market and the counts, above the calls (owner, 8 Dec 2026).
   const td = window.PV ? PV.today() : '', ti = td.indexOf('<section class="today">'), tTop = ti < 0 ? td : td.slice(0, ti), tRest = ti < 0 ? '' : td.slice(ti);
-  return `${window.PV ? `<div class="hhero"><div><div class="lbl">Bromic Heating · Global sales</div><h1>Sales Hub</h1><div class="sub">Who to call this week, what to say, and every market's plan.</div><nav class="qlinks" aria-label="More"><a href="#/mgr">Manager view</a><a href="#/pipe/au/accounts">Accounts</a><a href="#/training">Training</a></nav></div>${PV.searchBox()}</div>${tTop}` : ''}
+  return `${window.PV ? `<div class="hhero"><div><div class="lbl">Bromic Heating · Global business development</div><h1>Business Development Hub</h1><div class="sub">Who to call this week, what to say, and every market's plan.</div><nav class="qlinks" aria-label="More"><a href="#/mgr">Manager view</a><a href="#/pipe/au/accounts">Accounts</a><a href="#/training">Training</a></nav></div>${PV.searchBox()}</div>${tTop}` : ''}
   <div class="head mshead"><div><div class="lbl">Plan${mk ? ' · ' + esc(mk.n) : ' · All markets'}</div><h2 class="h2b">Markets &amp; Segments</h2><div class="sub">${mk ? `${esc(mk.n)}: ${terrTxt(mk)}, its segments and its priority cities. <button class="linkb" data-hm="all">See all markets</button>` : 'Ten markets by segment. Choose a market on the map or in the list.'}</div></div>${stats}</div>
   ${body}
   ${tRest}
@@ -527,7 +527,7 @@ function countryPdf(m) {
     ${window.PV ? PV.pdfCity(c.id) : ''}</article>`; };
   setTimeout(() => { try { window.print(); } catch (e) { /* none */ } }, 600);
   return `<div class="crumbs noprint">${homeBtn}<a class="btn" href="#/m/${m}/commercial">← ${esc(mk.n)}</a><button class="btn pri" onclick="window.print()">Print or save as PDF</button></div>
-  <div class="xdoc"><div class="xcover"><div class="lbl">Bromic Heating · Sales Hub · Market plan</div><h1>${esc(mk.n)}</h1><p class="sub">${terrTxt(mk)} · ${cs.length} cities${hasSki(m) ? ` (${cs.filter((c) => c.ski).length} ski resorts)` : ''} · ${nP} pipeline projects · ${new Date().toISOString().slice(0, 10)}</p>
+  <div class="xdoc"><div class="xcover"><div class="lbl">Bromic Business Development Hub · Market plan</div><h1>${esc(mk.n)}</h1><p class="sub">${terrTxt(mk)} · ${cs.length} cities${hasSki(m) ? ` (${cs.filter((c) => c.ski).length} ski resorts)` : ''} · ${nP} pipeline projects · ${new Date().toISOString().slice(0, 10)}</p>
    <div class="map">${mapSvg(m, null)}</div>
    <div class="xwrap"><table class="xtab"><thead><tr><th>City</th><th>Territory</th><th>Priority</th><th>Accounts</th><th>Projects</th></tr></thead><tbody>${cs.map((c) => `<tr><td>${esc(c.city)}${c.ski ? ' <small>ski</small>' : ''}</td><td>${esc(mk.terr.find((x) => x[0] === c.t)[1])}</td><td>${c.priority}</td><td>${accOf(c, c.ski ? 'ski' : 'commercial').length + (c.ski ? 0 : accOf(c, 'residential').length)}</td><td>${window.PIPE ? ((window.PV && PV.ALL) || window.PIPE.projects).filter((p) => p.city === c.id).length : 0}</td></tr>`).join('')}</tbody></table></div>
    ${window.PV ? `<h3>Firms across ${esc(mk.n)}</h3>${PV.pdfFirms(m)}` : ''}</div>
@@ -553,7 +553,7 @@ function route() {
     view.innerHTML = `<div class="dcrumb"><a href="#/pipe/au/accounts">← Accounts</a><span>Researched account · Australia</span></div><iframe class="deskf" data-k="${esc(h[1] || '')}" src="${want}" title="Spec Rep Desk"></iframe>`;
     document.documentElement.style.setProperty('--hh', document.querySelector('.top').offsetHeight + 'px');
     document.querySelectorAll('.top .sw').forEach((a) => a.removeAttribute('aria-current'));
-    document.title = 'Account · Bromic Sales Hub'; window.scrollTo(0, 0); return;
+    document.title = 'Account · Bromic Business Development Hub'; window.scrollTo(0, 0); return;
   }
   document.body.classList.remove('ondesk');
   if (PVx && (h[0] === 'm' || h[0] === 'c') && h[1]) { const cc = h[0] === 'c' && SH.cities.find((x) => x.id === h[1]); const g = h[2] === 'residential' ? 'res' : h[2] === 'ski' || (cc && cc.ski) ? 'ski' : 'com'; if (PVx.seg() !== g) PVx.setSeg(g); }
@@ -575,7 +575,7 @@ function route() {
   const pp = document.querySelector('.sw.pp'); if (pp && PVx) pp.href = `#/pipe/${PVx.myMkt()}/hot`;
   document.querySelectorAll('.top .sw').forEach((a) => a.toggleAttribute('aria-current', a.getAttribute('href') === '#/' + h[0] || (h[0] === 'pipe' && a.classList.contains('pp'))));
   if (h[0] === 's') { const g = document.getElementById('gq'); if (g) g.focus(); }
-  document.title = (h[0] === 'p' && window.PIPE ? 'Lead report: ' + ((window.PIPE.projects.find((x) => x.id === h[1]) || {}).n || '') + ' · ' : h[0] === 'pipe' ? 'Spec Pipeline · ' : '') + (h[0] === 'c' ? (SH.cities.find((x) => x.id === h[1]) || {}).city + ' · ' : h[0] === 'm' ? (M(h[1]) || {}).n + ' · ' : '') + 'Bromic Sales Hub';
+  document.title = (h[0] === 'p' && window.PIPE ? 'Lead report: ' + ((window.PIPE.projects.find((x) => x.id === h[1]) || {}).n || '') + ' · ' : h[0] === 'pipe' ? 'Spec Pipeline · ' : '') + (h[0] === 'c' ? (SH.cities.find((x) => x.id === h[1]) || {}).city + ' · ' : h[0] === 'm' ? (M(h[1]) || {}).n + ' · ' : '') + 'Bromic Business Development Hub';
 }
 document.querySelector('.segsw').addEventListener('click', (e) => {
   const b = e.target.closest('[data-seg]'); if (!b || !window.PV) return; PV.setSeg(b.dataset.seg);

@@ -5,7 +5,7 @@ const R = '../../training/', esc = (s) => window.SHX.esc(s); let X;
 const rv = (c) => c && c.reviewed ? '<span class="vchip ok">Reviewed</span>' : '<span class="vchip wat">Not reviewed</span>';
 function page() {
   X = window.SHX; const T = window.TRAIN;
-  if (!T) return `<div class="crumbs">${X.homeBtn}</div><p class="empty">The training courses load from the published Hub. Open the Sales Hub from the live site to see them.</p>`;
+  if (!T) return `<div class="crumbs">${X.homeBtn}</div><p class="empty">The training courses load from the published Hub. Open the Business Development Hub from the live site to see them.</p>`;
   const all = T.tracks.flatMap((t) => t.courses), ready = all.filter((c) => c.ready);
   const course = (c) => `<article class="trc${c.ready ? '' : ' next'}">
     ${c.ready && c.coverReady ? `<a class="trv" href="${R}${esc(c.file)}.pdf" target="_blank" rel="noopener"${c.slides ? ` data-deck="${esc(c.file)}" data-n="${c.slides}" data-title="${esc(c.title)}"` : ''}><img src="${R}${esc(c.file)}-cover.jpg" alt="Cover of ${esc(c.title)}" loading="lazy"></a>` : `<div class="trv ph"><span>${c.ready ? '' : 'Coming next'}</span></div>`}
