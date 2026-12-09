@@ -10,7 +10,7 @@ const CITY = (id) => SH.cities.find((c) => c.id === id) || { city: id };
 // Commercial / Residential (owner, 8 Dec 2026: "a switch tab up top for residential and commercial"). The switch lives in the
 // browser; every list, count and search follows it. A lead report opens whichever segment it is in.
 const ALL = P.projects.slice(), SEGK = 'bromic-sh-seg', SKI = new Set((window.SH ? SH.cities : []).filter((c) => c.ski).map((c) => c.id)),
-  segOf = (p) => (SKI.has(p.city) ? 'ski' : p.c === 'L' || p.c === 'M' ? 'res' : 'com'); // homes and apartments/branded residences (owner, 8 Dec 2026); ski resorts their own segment (9 Dec)
+  segOf = (p) => (SKI.has(p.city) ? 'ski' : p.c === 'L' || p.c === 'M' ? 'res' : 'com'); // homes and apartments/branded residences (owner, 8 Dec 2026); ski resorts a sub-segment of Commercial (9 Dec)
 // Ski resorts are a filter inside the pipeline only, held for this page and never saved: a saved 'ski' once narrowed Home's
 // markets to the three with resorts (owner, 9 Dec 2026). A 'ski' left in a browser from before reads as Commercial.
 let SKION = false;
@@ -521,7 +521,7 @@ function search(q) {
 // Search by segment (owner, 9 Dec 2026): All · Commercial · Residential · Ski resorts, across every market, whatever the
 // header's switch says. Typing a segment's word (hotels, clubs, homes, ski) also finds its projects.
 let SSEG = 'all';
-const SSEGS = [['all', 'All'], ['com', 'Commercial'], ['res', 'Residential'], ['ski', 'Ski resorts']];
+const SSEGS = [['all', 'All'], ['com', 'Commercial'], ['res', 'Residential'], ['ski', 'Commercial · Ski resorts']];
 const sChips = () => `<div class="sseg" role="group" aria-label="Search in">${SSEGS.map(([k, n]) => `<button type="button" class="cat" data-sseg="${k}" aria-pressed="${SSEG === k}">${n}</button>`).join('')}</div>`;
 const SEGW = { H: 'hotel hotels hospitality resort', R: 'restaurant restaurants dining', M: 'multifamily apartments residences branded', S: 'senior living aged care', W: 'workplace office offices', C: 'club clubs golf', V: 'venue venues food hall', P: 'mixed-use mixed use', L: 'luxury home homes house residential' };
 const searchBox = (auto) => `<div class="gsearch">${IC.srch}<input id="gq" type="search" placeholder="Search a project, person, firm or city" aria-label="Search the BD Hub" autocomplete="off"${auto ? ' autofocus' : ''}></div>${sChips()}<div id="gres" class="gres" aria-live="polite"></div>`;
