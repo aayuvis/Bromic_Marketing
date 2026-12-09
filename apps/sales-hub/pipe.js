@@ -464,6 +464,7 @@ function bind(rerender) {
   v.addEventListener('click', async (e) => {
     const hm = e.target.closest('[data-hm]'); if (hm) { try { localStorage.setItem(MK, hm.dataset.hm); } catch (_) { /* not kept */ } rerender(); return; }
     const kf = e.target.closest('[data-kf]'); if (kf) { const [a, b] = kf.dataset.kf.split(':'); if (a === 's') { F.s = b; F.cat = 'all'; F.q = ''; } if (a === 'fk') FK = b; if (a === 'ak') { AK = b; AN = 60; } const h = kf.getAttribute('href'); if (location.hash === h) { e.preventDefault(); rerender(); } return; }
+    const ss = e.target.closest('[data-sseg]'); if (ss) { SSEG = ss.dataset.sseg; v.querySelectorAll('[data-sseg]').forEach((x) => x.setAttribute('aria-pressed', x === ss)); const r = document.getElementById('gres'), g = document.getElementById('gq'); if (r && g) r.innerHTML = search(g.value); if (g) g.focus(); return; }
     const sb = e.target.closest('[data-subseg]'); if (sb) { setSeg(sb.dataset.subseg); rerender(); return; }
     const c = e.target.closest('[data-cat]'); if (c) { F.cat = c.dataset.cat; rerender(); return; }
     const jp = e.target.closest('[data-jump]'); if (jp) { e.preventDefault(); const el = document.getElementById(jp.dataset.jump); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
@@ -503,19 +504,27 @@ function today() {
 function search(q) {
   q = String(q || '').trim().toLowerCase(); if (q.length < 2) return '';
   const has = (...x) => x.join(' ').toLowerCase().includes(q);
-  const pr = P.projects.filter((p) => has(p.n, CITY(p.city).city, p.a, ...Object.values(p.team || {}))).sort((a, b) => score(b) - score(a)).slice(0, 8);
+  const SP = ALL.filter((p) => SSEG === 'all' || segIn(p, SSEG));
+  const prAll = SP.filter((p) => has(p.n, CITY(p.city).city, p.a, CAT[p.c], SEGW[p.c], segOf(p) === 'ski' ? 'ski resort' : '', ...Object.values(p.team || {}))).sort((a, b) => score(b) - score(a)), pr = prAll.slice(0, 8);
   const seen = new Set(), ppl = [];
-  P.projects.forEach((p) => (p.contacts || []).forEach((c) => { if (has(c.name, c.firm, c.title) && !seen.has(c.name)) { seen.add(c.name); ppl.push({ c, p }); } }));
-  P.firms.forEach((f) => (f.people || []).forEach((c) => { if (has(c.name, f.n, c.title) && !seen.has(c.name)) { seen.add(c.name); ppl.push({ c: { ...c, firm: c.firm || f.n }, f }); } }));
-  const fs = P.firms.filter((f) => has(f.n)).slice(0, 6), cs = SH.cities.filter((c) => has(c.city)).slice(0, 4);
+  SP.forEach((p) => (p.contacts || []).forEach((c) => { if (has(c.name, c.firm, c.title) && !seen.has(c.name)) { seen.add(c.name); ppl.push({ c, p }); } }));
+  const inSP = SSEG === 'all' ? null : new Set(SP.map((p) => p.id)), fIn = (f) => !inSP || (f.projects || []).some((id) => inSP.has(id));
+  P.firms.filter(fIn).forEach((f) => (f.people || []).forEach((c) => { if (has(c.name, f.n, c.title) && !seen.has(c.name)) { seen.add(c.name); ppl.push({ c: { ...c, firm: c.firm || f.n }, f }); } }));
+  const fs = P.firms.filter((f) => fIn(f) && has(f.n)).slice(0, 6), cs = SH.cities.filter((c) => (SSEG !== 'ski' || c.ski) && has(c.city)).slice(0, 4);
   const g = (t, n, h) => n ? `<div class="sg2"><div class="lbl" style="color:var(--steel)">${t} <small>${n}</small></div>${h}</div>` : '';
-  const out = g('Projects', pr.length, pr.map((p) => `<a class="sr" href="#/p/${p.id}">${badge(p)}<span><b>${esc(p.n)}</b><small>${esc(CITY(p.city).city)} · ${esc(when(p))}</small></span></a>`).join(''))
+  const out = g('Projects', prAll.length, pr.map((p) => `<a class="sr" href="#/p/${p.id}">${badge(p)}<span><b>${esc(p.n)}</b><small>${esc(CITY(p.city).city)} · ${segOf(p) === 'ski' ? 'Ski resort · ' : ''}${esc(CAT[p.c] || '')} · ${esc(when(p))}</small></span></a>`).join(''))
     + g('People', ppl.length, ppl.slice(0, 10).map(({ c, p, f }) => `<div class="sr"><div class="av">${esc(ini(c.name))}</div><span><a href="${p ? '#/p/' + p.id : '#/f/' + encodeURIComponent(f.k)}"><b>${esc(c.name)}</b></a><small>${[c.title, c.firm, p && p.n].filter(Boolean).map(esc).join(' · ')}</small></span><span class="sact">${c.phone ? `<a class="ib call" href="tel:${esc(c.phone.replace(/[^+\d]/g, ''))}" aria-label="Call ${esc(c.name)}">${IC.tel}</a>` : ''}${c.email ? `<a class="ib" href="mailto:${esc(c.email)}" aria-label="Email ${esc(c.name)}">${IC.mail}</a>` : ''}</span></div>`).join(''))
     + g('Firms', fs.length, fs.map((f) => `<a class="sr" href="#/f/${encodeURIComponent(f.k)}"><div class="av fa">${esc(ini(f.n))}</div><span><b>${esc(f.n)}</b><small>${esc(f.kind.join(', ') || 'Firm')} · ${f.projects.length} project${f.projects.length === 1 ? '' : 's'} · ${f.cities.map((c) => esc(CITY(c).city)).join(', ')}</small></span></a>`).join(''))
-    + g('Cities', cs.length, cs.map((c) => `<a class="sr" href="#/c/${c.id}/commercial"><span><b>${esc(c.city)}</b><small>${esc(M(c.m).n)}${P.cities[c.id] ? ' · ' + P.projects.filter((p) => p.city === c.id).length + ' projects' : ''}</small></span></a>`).join(''));
-  return out || `<p class="empty">Nothing matches "${esc(q)}".</p>`;
+    + g('Cities', cs.length, cs.map((c) => `<a class="sr" href="#/c/${c.id}/${SSEG === 'res' ? 'residential' : 'commercial'}"><span><b>${esc(c.city)}</b><small>${esc(M(c.m).n)}${P.cities[c.id] ? ' · ' + SP.filter((p) => p.city === c.id).length + ' projects' : ''}</small></span></a>`).join(''));
+  return out || `<p class="empty">Nothing matches "${esc(q)}"${SSEG === 'all' ? '' : ' in ' + SSEGS.find((x) => x[0] === SSEG)[1].toLowerCase()}.</p>`;
 }
-const searchBox = (auto) => `<div class="gsearch">${IC.srch}<input id="gq" type="search" placeholder="Search a project, person, firm or city" aria-label="Search the BD Hub" autocomplete="off"${auto ? ' autofocus' : ''}></div><div id="gres" class="gres" aria-live="polite"></div>`;
+// Search by segment (owner, 9 Dec 2026): All · Commercial · Residential · Ski resorts, across every market, whatever the
+// header's switch says. Typing a segment's word (hotels, clubs, homes, ski) also finds its projects.
+let SSEG = 'all';
+const SSEGS = [['all', 'All'], ['com', 'Commercial'], ['res', 'Residential'], ['ski', 'Ski resorts']];
+const sChips = () => `<div class="sseg" role="group" aria-label="Search in">${SSEGS.map(([k, n]) => `<button type="button" class="cat" data-sseg="${k}" aria-pressed="${SSEG === k}">${n}</button>`).join('')}</div>`;
+const SEGW = { H: 'hotel hotels hospitality resort', R: 'restaurant restaurants dining', M: 'multifamily apartments residences branded', S: 'senior living aged care', W: 'workplace office offices', C: 'club clubs golf', V: 'venue venues food hall', P: 'mixed-use mixed use', L: 'luxury home homes house residential' };
+const searchBox = (auto) => `<div class="gsearch">${IC.srch}<input id="gq" type="search" placeholder="Search a project, person, firm or city" aria-label="Search the BD Hub" autocomplete="off"${auto ? ' autofocus' : ''}></div>${sChips()}<div id="gres" class="gres" aria-live="polite"></div>`;
 // ---------- Firm page: one relationship, every job ----------
 // A firm page puts the market the rep came from first.
 // Which market a person belongs to: the project they were found on, else a city named in their title or note.
