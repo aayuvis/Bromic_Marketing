@@ -508,7 +508,7 @@ function search(q) {
     + g('Cities', cs.length, cs.map((c) => `<a class="sr" href="#/c/${c.id}/commercial"><span><b>${esc(c.city)}</b><small>${esc(M(c.m).n)}${P.cities[c.id] ? ' · ' + P.projects.filter((p) => p.city === c.id).length + ' projects' : ''}</small></span></a>`).join(''));
   return out || `<p class="empty">Nothing matches "${esc(q)}".</p>`;
 }
-const searchBox = (auto) => `<div class="gsearch">${IC.srch}<input id="gq" type="search" placeholder="Search a project, person, firm or city" aria-label="Search the Business Development Hub" autocomplete="off"${auto ? ' autofocus' : ''}></div><div id="gres" class="gres" aria-live="polite"></div>`;
+const searchBox = (auto) => `<div class="gsearch">${IC.srch}<input id="gq" type="search" placeholder="Search a project, person, firm or city" aria-label="Search the BD Hub" autocomplete="off"${auto ? ' autofocus' : ''}></div><div id="gres" class="gres" aria-live="polite"></div>`;
 // ---------- Firm page: one relationship, every job ----------
 // A firm page puts the market the rep came from first.
 // Which market a person belongs to: the project they were found on, else a city named in their title or note.
@@ -700,7 +700,7 @@ async function aPublish(rerender) {
     } catch (err) { toast(String(err.message || err) + ': opening an issue instead.'); }
   }
   try { navigator.clipboard && navigator.clipboard.writeText(txt); } catch (e) { /* no clipboard */ }
-  window.open(`https://github.com/${GHR.owner}/${GHR.name}/issues/new?labels=edit&title=${encodeURIComponent('[Assignments] Business Development Hub')}&body=${encodeURIComponent('Replace apps/sales-hub/assign.json with the JSON on your clipboard (paste it below).\n\n')}`, '_blank', 'noopener');
+  window.open(`https://github.com/${GHR.owner}/${GHR.name}/issues/new?labels=edit&title=${encodeURIComponent('[Assignments] BD Hub')}&body=${encodeURIComponent('Replace apps/sales-hub/assign.json with the JSON on your clipboard (paste it below).\n\n')}`, '_blank', 'noopener');
   toast('Copied. Paste it into the issue that opened; kept in this browser until it is published.');
 }
 // City page: the city's pipeline in brief

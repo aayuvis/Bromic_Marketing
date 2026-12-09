@@ -303,7 +303,7 @@ email) and a deep dive per account. **Australia: 100 real accounts** in `apps/sp
 every project linked to its source, roles only, no names; seats are the rep's to enter; metric sizing; AU coverage `[[VERIFY]]`).
 **US: fictional sample data**, labelled. Mock-up images in `apps/spec-desk/mock/` (AI concepts, not for publication). Not reviewed.
 
-## Business Development Hub (was "Sales Hub"; renamed by the owner, 9 Dec 2026; code path stays apps/sales-hub)
+## BD Hub (was "Sales Hub"; renamed by the owner, 9 Dec 2026: "BD Hub" on every screen; code path stays apps/sales-hub)
 
 ## Sales Hub (owner, 7 Dec 2026)
 
