@@ -388,23 +388,28 @@ body.ondesk .wrap#view{max-width:none;padding:0}
 .omap .bub circle{fill-opacity:.82;stroke:#fff;stroke-width:1.5;transition:transform .15s}.omap a:hover circle{fill-opacity:1;stroke:var(--ink)}.omap text{font:600 12px var(--sans);fill:var(--ink);text-anchor:middle;paint-order:stroke;stroke:var(--sea);stroke-width:4px}
 .omleg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11.5px;color:var(--ink-2);padding:8px 2px 0}.omleg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
 .tmap{display:block;width:100%;height:auto}.tmap .tk{font:600 12px var(--sans);letter-spacing:.04em}.tmap .tk.sm{font-size:11px}.tmap .tv{font:400 24px var(--serif)}
-.ovnet{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:20px;align-items:start}
-.ovnetc{position:relative;background:#141112;border-radius:4px;overflow:hidden;color:#EDE7DF}
-.ovtip{position:absolute;left:14px;top:12px;font-size:11.5px;color:#9B958E;pointer-events:none;z-index:1}
-.ovzoom{position:absolute;right:12px;top:10px;display:flex;gap:4px;z-index:1}.ovzoom button{width:30px;height:30px;border:1px solid #3A3536;background:#1E1A1B;color:#EDE7DF;border-radius:50%;cursor:pointer;font-size:15px;line-height:1}.ovzoom button:hover{border-color:#EDE7DF}
-svg.net{display:block;width:100%;height:auto;touch-action:none;cursor:grab;background:radial-gradient(ellipse at 50% 45%,#221D1E 0%,#141112 70%)}svg.net.panning{cursor:grabbing}
+.ovnet{display:block}
+.ovnetc{position:relative;background:#fff;border:1px solid var(--line-2);border-radius:6px;overflow:hidden;color:var(--ink);box-shadow:0 12px 36px rgba(35,31,32,.08)}
+.ovnetc:fullscreen{border-radius:0;display:flex;flex-direction:column;justify-content:center}.ovnetc:fullscreen svg.net{max-height:calc(100vh - 50px)}
+.ovtip{position:absolute;left:68px;top:18px;font-size:12px;color:#7A7476;pointer-events:none;z-index:1}
+.ovzoom{position:absolute;left:18px;top:14px;display:flex;flex-direction:column;gap:6px;z-index:2}.ovzoom button{width:34px;height:34px;border:1px solid var(--line-2);background:rgba(255,255,255,.95);color:var(--ink);border-radius:50%;cursor:pointer;font-size:16px;line-height:1;box-shadow:0 2px 8px rgba(35,31,32,.08)}.ovzoom button:hover{border-color:var(--ink)}
+.ovdrawer{position:absolute;right:14px;top:14px;bottom:58px;width:360px;max-width:calc(100% - 28px);overflow:auto;z-index:3;background:var(--card);color:var(--ink);border:0;border-radius:6px;padding:16px 18px;border:1px solid var(--line-2);box-shadow:0 14px 40px rgba(35,31,32,.16)}
+.ovdrawer .ovback{position:absolute;right:10px;top:8px;width:30px;height:30px;border-radius:50%;border:1px solid var(--line-2);background:var(--card);cursor:pointer;font-size:18px;line-height:1}
+.ovhov{position:absolute;z-index:4;pointer-events:none;background:#231F20;color:#fff;border-radius:4px;padding:8px 10px;font-size:12.5px;max-width:260px;box-shadow:0 8px 24px rgba(35,31,32,.25)}.ovhov b{display:block;font-weight:600}.ovhov span{display:block;font:600 10px/1.6 var(--sans);letter-spacing:.1em;text-transform:uppercase}.ovhov small{color:#C9C2B9}
+.ovhubs{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:0 28px}
+svg.net{display:block;width:100%;height:auto;touch-action:none;cursor:grab;background:radial-gradient(ellipse at 50% 45%,#FFFFFF 0%,#F6F4F1 80%)}svg.net.panning{cursor:grabbing}
 svg.net .ed{cursor:pointer;outline:none}svg.net .ed .hit{fill:none;stroke:transparent;stroke-width:12}svg.net .ed .ln{fill:none;stroke-linecap:round;transition:opacity .15s}
-svg.net .ed.w1 .ln{opacity:.28}svg.net .ed.w2 .ln{opacity:.6}svg.net .ed.w3 .ln{opacity:.95}
-svg.net .ed:hover .ln,svg.net .ed:focus .ln{opacity:1;stroke:#fff}
-svg.net .nd{cursor:pointer;outline:none}svg.net .nd .halo{opacity:.28}svg.net .nd .dot{stroke:#141112;stroke-width:1.5}svg.net .nd .ring{fill:none;stroke-width:1.2;opacity:.8}
-svg.net .nd:hover .dot,svg.net .nd:focus .dot,svg.net .nd.me .dot{stroke:#fff;stroke-width:2.5}
-svg.net text{font:600 11px var(--sans);fill:#EDE7DF;text-anchor:middle;paint-order:stroke;stroke:#141112;stroke-width:4px;pointer-events:none}
-svg.net.foc .ed .ln{opacity:.05}svg.net.foc .ed.on .ln{opacity:.95}svg.net.foc .ed.sel .ln{stroke:#fff;opacity:1}
-svg.net.foc .nd{opacity:.2}svg.net.foc .nd.on{opacity:1}
-.ovleg{display:flex;flex-wrap:wrap;gap:6px 14px;padding:10px 14px;border-top:1px solid #2A2526;font-size:12px;color:#C9C2B9}
-.ovleg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}.ovleg i.rg{background:none;border:1.5px solid #C9C2B9}
-.ovleg .ovlw i{width:22px;height:0;border-radius:0;border-top:2px solid #EDE7DF;vertical-align:3px}.ovleg .ovlw i.w1{opacity:.3}.ovleg .ovlw i.w2{opacity:.6;border-top-width:3.5px}.ovleg .ovlw i.w3{border-top-width:5px}
-.ovside{border-top:1px solid var(--ink);padding-top:10px;max-height:760px;overflow:auto}.ovside h4{font:400 22px/1.2 var(--serif);margin:4px 0 0}
+svg.net .ed.w1 .ln{opacity:.35}svg.net .ed.w2 .ln{opacity:.65}svg.net .ed.w3 .ln{opacity:.95}
+svg.net .ed:hover .ln,svg.net .ed:focus .ln{opacity:1;stroke:#231F20}
+svg.net .nd{cursor:pointer;outline:none}svg.net .nd .halo{opacity:.18}svg.net .nd .dot{stroke:#fff;stroke-width:2}svg.net .nd .ring{fill:none;stroke-width:1.2;opacity:.8}
+svg.net .nd:hover .dot,svg.net .nd:focus .dot,svg.net .nd.me .dot{stroke:#231F20;stroke-width:3}
+svg.net text{font:600 14px var(--sans);fill:#231F20;text-anchor:middle;paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round;pointer-events:none}
+svg.net.foc .ed .ln{opacity:.07}svg.net.foc .ed.on .ln{opacity:.95}svg.net.foc .ed.sel .ln{stroke:#231F20;opacity:1}
+svg.net.foc .nd{opacity:.18}svg.net.foc .nd.on{opacity:1}
+.ovleg{display:flex;flex-wrap:wrap;gap:6px 14px;padding:10px 14px;border-top:1px solid var(--line-2);font-size:12px;color:#4A4546;background:#FAF9F7}
+.ovleg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}.ovleg i.rg{background:none;border:1.5px solid #4A4546}
+.ovleg .ovlw i{width:22px;height:0;border-radius:0;border-top:2px solid #231F20;vertical-align:3px}.ovleg .ovlw i.w1{opacity:.3}.ovleg .ovlw i.w2{opacity:.6;border-top-width:3.5px}.ovleg .ovlw i.w3{border-top-width:5px}
+.ovside h4{padding-right:30px}.ovside h4{font:400 22px/1.2 var(--serif);margin:4px 0 0}
 .ovhub{display:grid;grid-template-columns:10px 1fr 46px 22px;gap:8px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:8px 0;cursor:pointer}
 .ovhub:hover b{color:var(--flame-ink)}.ovhub>i{width:10px;height:10px;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.15)}.ovhub b{display:block;font-weight:600;font-size:13.5px;line-height:1.25}.ovhub small{display:block;font-size:11.5px;color:var(--steel)}
 .ovhub .bar{height:6px;background:var(--paper-2)}.ovhub .bar i{display:block;height:100%;background:var(--ink)}.ovhub em{font-style:normal;font-variant-numeric:tabular-nums;text-align:right;font-size:13px}.ovhub.p{grid-template-columns:10px 1fr 22px}
@@ -418,6 +423,7 @@ svg.net.foc .nd{opacity:.2}svg.net.foc .nd.on{opacity:1}
 .ovpair .f{font-weight:600}.ovpair .f.r{text-align:right}.ovpair:hover .f{color:var(--flame-ink)}.ovpair .f i{display:inline-block;width:9px;height:9px;border-radius:50%;margin:0 6px}
 .ovpair .link{text-align:center}.ovpair .link .bar{display:block;height:4px;background:var(--paper-2)}.ovpair .link .bar i{display:block;height:100%;background:var(--ink);margin:0 auto}.ovpair .s3 .bar i{background:var(--flame)}.ovpair small{font-size:11px;color:var(--steel)}
 .ovfoot{margin-top:34px;font-size:13px;border-top:1px solid var(--line);padding-top:12px}
+.ovnetc{min-height:0}@media (max-width:900px){.ovdrawer{position:static;width:auto;max-width:none;margin:0;border-radius:0;box-shadow:none;border:0;border-top:1px solid var(--line-2)}.ovtip{display:none}.ovzoom{top:12px;left:12px}}
 @media (max-width:980px){.ovnet,.ovcols,.ovwhere,.ovtr,.ovtr.one,.ovpairs{grid-template-columns:minmax(0,1fr)}.ovnums{grid-template-columns:repeat(3,minmax(0,1fr))}.ovside{max-height:none}}
 @media (max-width:640px){.ovpair{grid-template-columns:1fr;gap:2px}.ovpair a:last-child{text-align:left}.ovpair .link{text-align:left}.ovb{grid-template-columns:minmax(90px,120px) 1fr 44px}}
 </style>
