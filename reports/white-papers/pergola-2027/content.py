@@ -99,7 +99,7 @@ PAGES.append(dict(type='exec', kicker='Executive Summary', h2='The Pergola Is No
     ('h4', 'So what'),
     ('ul', [
       '**Tungsten Series II:** 14% narrower, a third lighter, one post.',
-      '**Coastal:** built for salt air.',
+      '**Tungsten Coastal and Platinum Marine:** built for salt air.',
       '**Affinity:** one app, voice and home systems.',
       '**A portfolio for every budget:** Classic, Select, Platinum, Eclipse.',
     ]),

@@ -140,30 +140,66 @@ after5 = pg('before', 'Extend The Moment', 'Before 5 PM. After 5 PM.',
   ('p', 'After 5 pm: an illustration made from the daytime photograph of this Bromic installation.'))
 
 
-# Recessing, Affinity and Classic vs Select come from the base edition's v5 pages (sales feedback, 1 Dec 2026), found by title.
-PAGES = [cover, hook,
-  ren('The Pergola Is Now The Outdoor Room', 'Make Every Pergola A Four-Season Room'),
-  after5, script1, script2,
-  find('Homeowners Are Building Roofs'), find('Then Wiring Them'),
+# The portfolio by application leads (owner, 9 Dec 2026: "the entire portfolio as the first page with application").
+APPS = [
+    ('w-connecticut-privateresidence-tungstenelectri-3', 'Covered Patio', 'Tungsten Select'),
+    ('w-240619-yorba-linda-ca-dc-64', 'Pergola', 'Tungsten Select · single post'),
+    ('w-dsc05737-courtney-saib', 'Pitched Porch', 'Tungsten + pitched adaptor'),
+    ('w-platinumelectricflushmountedw-lowclearancere', 'Flush Ceiling', 'Platinum or Tungsten, recessed'),
+    ('l-010-071', 'Design-Led Room', 'Platinum Electric'),
+    ('l-013-102', 'Over The Table', 'Eclipse pendant'),
+    ('l-005-022', 'By The Water', 'Tungsten Coastal · Platinum Marine'),
+    ('l-018-151', 'Lawn And Pool', 'Eclipse Freestanding · Tungsten Gas tower'),
+    ('w-tungsten-gas-500-fiddler-sydney-2-1', 'Restaurant And Bar', 'Tungsten Gas · Platinum Gas'),
+]
+glance = pg('glance', 'The Portfolio', 'Every Outdoor Room, One Family',
+  ('html', '<div class="gl">' + ''.join(f'<figure><div class="gli">{img(i, t)}</div><figcaption><b>{t}</b><span>{h}</span></figcaption></figure>' for i, t, h in APPS) + '</div>'),
+  ('p', 'Every mounted heater is quoted with its control: Affinity On/Off or Dimmer for Tungsten and Platinum, the Affinity Eclipse controller for Eclipse, and the Bromic Smart-Heat app. App features need compatible Affinity controls, sold separately.'))
+
+# The four-season page carries the after-5 pm picture (owner, 9 Dec 2026); the before/after page is gone.
+_ex = find('The Pergola Is Now The Outdoor Room')
+four = dict(_ex, h2='Make Every Pergola A Four-Season Room', blocks=[b for b in _ex['blocks'] if b[0] != 'photo'] + [
+  ('photo', 'rv-pg-yorba-linda-after-5pm', 230, 'After 5 pm: the same pergola, heaters on. An illustration made from the daytime photograph of this Bromic installation.', '50% 60%')])
+
+brand = dict(ren('Every Fuel, Every Setting, Every Mount', 'One Brand For The Whole Backyard'), kicker='The Range')
+brand = dict(brand, blocks=[(b[0], b[1].replace('(page 18)', '(see Plan The Power Once)')) if b[0] == 'p' else b for b in brand['blocks']])
+
+# One market page: homes first, then a couple of US commercial figures (owner, 9 Dec 2026: about 80% of the market is residential).
+_g['S']('nra26', 'National Restaurant Association, State of the Restaurant Industry 2026 (report as published by WTOP, Feb 2026). wtop.com/wp-content/uploads/2026/02/SOI-2026-Report-Watermarked.pdf')
+_S1, _S2 = _g['S1'], _g['S2']
+_tb = next(x for x in _S2 if x[0] == '81%')
+market = pg('trends', 'The Market', 'Homeowners Are Building Roofs, Then Wiring Them',
+  ('stats', _S1[:4]),
+  ('h4', 'Hospitality, too'),
+  ('stats', [_tb, ('85%', f'Full-service restaurant operators in the U.S. who say building their on-premises business is more important in 2026 [{_g["c"]("nra26")}].', 'National Restaurant Association, State of the Restaurant Industry 2026')]),
+  ('photo', 'w-strx-230222-bromic-dc-1', 190, 'Tungsten Electric on a louvered pergola.', '50% 40%'))
+
+world = pg('case', 'Pergola Stories · Around The World', 'From Madrid To Brisbane',
+  ('html', '<div class="cs4">' +
+   cs('w-kion-sui-madrid-spain-tungsten-electric-5', 'Kion & Sui, Madrid', 'Spain · Restaurant', 'Tungsten Electric along the beams of an opening louvered roof turns the terrace into the restaurant\'s best room, in every season.') +
+   cs('v-predator-ridge-range-1', 'Predator Ridge, Vernon', 'Canada · Golf resort', 'A retractable-roof pergola over the patio and fourteen Bromic 6000 W electric heaters turned it into a three-season dining room.') +
+   cs('w-calilehero-2', 'The Calile Hotel, Brisbane', 'Australia · Hotel', 'A Platinum Electric heater in each of seven poolside cabanas, controlled by guests from inside.') +
+   cs('v-skyview-livonia-1', 'Private home, Livonia', 'United States · Residence', 'Bromic heaters built into a StruXure louvered roof, with solar screens, for a room used all year.') + '</div>'),
+  ('p', 'Photos of third-party projects: permission to publish to be confirmed.'))
+
+# v6 (owner, 9 Dec 2026): portfolio first, the four-season page with the after-5 pm picture, one brand pulled up, one market page
+# with US commercial figures, Selling Heat at the end; Classic vs Select, the before/after page, Lighter On The Beam, Nothing On Show
+# and Where The Heat Lands cut, and two story pages joined: 34 pages to 27.
+PAGES = [cover, glance, hook, four, brand, market,
   ren("Built In On The World's Leading Pergolas", 'Built In. Talked About.'),
   research(),
   hero2,
-  ren('A Slimmer Heater For A Slim Beam', 'Lighter On The Beam, Lighter On The Eye'),
-  see, lookup,
   find('Built For Salt Air'),
   find('One App For Every Heater'), find('Zones, Smart Home And What To Quote'),
-  ren('One Post, Wiring Inside, Nothing On Show', 'Nothing On Show'),
   colour(),
-  ren('Every Fuel, Every Setting, Every Mount', 'One Brand For The Whole Backyard'),
-  find('Tungsten Classic Or Tungsten Select'),
   ren('Where Bromic Fits On Every Structure', 'Every Structure, Warmed'),
   ren('How Tungsten And Platinum Mount To Any Beam', 'Any Beam, One Plate'),
   find('Where You Can Recess On A Pergola'), find('Recessed On Real Projects'),
-
-  case1, case2, case3,
+  case1, world,
   dict(find('Built For The Pergola. Ahead Where It Counts.'), blocks=find('Built For The Pergola. Ahead Where It Counts.')['blocks'][:2]),
   place(),
   find('How Many Heaters'),
   ren('Circuits, Controls And Gas', 'Plan The Power Once'),
   close,
+  script1, script2,
   P[-1]]
