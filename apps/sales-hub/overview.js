@@ -241,6 +241,13 @@
     const pos = new Map(nodes.map((n) => { const m = /translate\(([-\d.]+),([-\d.]+)\)/.exec(n.getAttribute('transform')); return [n.dataset.k, { x: +m[1], y: +m[2], el: n }]; }));
     const allEdges = (k) => net.allE.filter((e) => e.a === k || e.b === k);
     const clear = () => { svg.classList.remove('foc'); edges.forEach((l) => l.classList.remove('on', 'sel')); nodes.forEach((n) => n.classList.remove('on', 'me')); };
+    // The drawer opens with its heading in view: never under the sticky bar (owner, 9 Dec 2026).
+    const reveal = () => {
+      side.scrollTop = 0;
+      if (window.innerWidth < 900) { side.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
+      const hh = (document.querySelector('.top') || {}).offsetHeight || 64, t = side.getBoundingClientRect().top;
+      if (t < hh + 8) window.scrollBy({ top: t - hh - 14, behavior: 'smooth' });
+    };
     const showFirm = (k) => {
       clear(); if (!k) { side.hidden = true; side.innerHTML = ''; return; } side.hidden = false;
       svg.classList.add('foc'); const nb = new Set([k]);
@@ -250,6 +257,7 @@
       const ps = allEdges(k).map((e) => ({ o: net.all.get(e.a === k ? e.b : e.a), e })).sort((a, b) => b.e.w - a.e.w);
       const cats = Object.entries(f.cats).sort((a, b) => b[1] - a[1]).map(([c, v]) => `${CAT[c] || c} ${v}`).join(' · ');
       side.innerHTML = `<button class="ovback" type="button" aria-label="Close">×</button><div class="lbl" style="color:${RC[f.r]};margin-top:12px">${RN[f.r]}</div><h4>${esc(f.n)}</h4><p class="sub" style="margin:4px 0 10px">${f.p} projects · ${ps.length} partners${f.cities.size > 1 ? ' · ' + f.cities.size + ' cities' : ''}<br>${esc(cats)}</p>${f.fk ? `<a class="btn" href="#/f/${encodeURIComponent(f.fk)}">Open firm page →</a>` : ''}<div class="lbl" style="color:var(--steel);margin:16px 0 6px">Works with · tap to see the projects</div>${ps.slice(0, 16).map((x) => `<button class="ovhub p" data-a="${esc(x.e.a)}" data-b="${esc(x.e.b)}"><i style="background:${RC[x.o.r]}"></i><span><b>${esc(x.o.n)}</b><small>${RN[x.o.r]} · ${strength(x.e.w)[1].toLowerCase()}</small></span><em>${x.e.w}</em></button>`).join('')}`;
+      reveal();
     };
     const showEdge = (a, b) => {
       const [x, y] = [a, b].sort(), e = net.allE.find((q) => q.a === x && q.b === y); if (!e) return;
@@ -259,7 +267,7 @@
       const A = net.all.get(x), B = net.all.get(y), [s, sl] = strength(e.w);
       const ids = ALLP().filter((p) => { const ks = new Set(); for (const [f, v] of Object.entries(p.team || {})) if (v && FROLE[f]) split(v).forEach((n) => ks.add(norm(n))); return ks.has(x) && ks.has(y); }).map((p) => p.id);
       side.innerHTML = `<button class="ovback" type="button" aria-label="Close">×</button><div class="lbl" style="margin-top:12px">${s} relationship</div><h4><span style="color:${RC[A.r]}">●</span> ${esc(A.n)}<br><span style="color:${RC[B.r]}">●</span> ${esc(B.n)}</h4><p class="sub" style="margin:6px 0 10px">${esc(RN[A.r])} with ${esc(RN[B.r].toLowerCase())}. ${esc(sl)}${ids.length > e.w ? ` (${ids.length} across all markets)` : ''}.</p><div class="lbl" style="color:var(--steel);margin:12px 0 6px">The projects they share</div>${ids.slice(0, 20).map(projRow).join('') || '<p class="sub">Not listed.</p>'}<div class="ovpp">${A.fk ? `<a class="btn" href="#/f/${encodeURIComponent(A.fk)}">${esc(A.n)} →</a>` : ''}${B.fk ? `<a class="btn" href="#/f/${encodeURIComponent(B.fk)}">${esc(B.n)} →</a>` : ''}</div>`;
-      if (window.innerWidth < 900) side.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      reveal();
     };
     // Pan, zoom and drag.
     const VB0 = svg.getAttribute('viewBox').split(' ').map(Number); let vb = VB0.slice();
