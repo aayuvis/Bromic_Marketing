@@ -95,7 +95,7 @@ const badge = (p) => `<span class="sc s${p.s}" title="${p.s === 'R' ? 'Opened: r
 const teamLine = (p) => { const t = p.team || {}, rows = [['Arch', t.arch], ['Interiors', t.interiors], ['Landscape', t.landscape], ['Developer', t.developer], ['Operator', t.operator], ['GC', t.gc]].filter(([, v]) => v && !/^unknown/i.test(v)); return rows.length ? rows.map(([k, v]) => `<b>${k}</b> ${esc(v)}`).join(' · ') : '<b>Team</b> not published yet'; };
 // One card per project: when, why, who to call (with one-tap call and email), the report and the stage.
 // A firm's main line is only offered for a project in the same country (a Denver number is no use on a Munich job).
-const CC = { us: '1', ca: '1', au: '61', nz: '64', jp: '81', uk: '44', de: '49', it: '39', bnl: '3[12]|352', ne: '4[5-7]|358' };
+const CC = { us: '1', ca: '1', au: '61', nz: '64', jp: '81', uk: '44', de: '49', it: '39', bnl: '3[12]|352', ne: '4[5-7]|358', fr: '33|377' };
 const localLine = (ph, m) => { const d = String(ph || '').replace(/[^\d+]/g, ''); if (!d) return false; if (!d.startsWith('+')) return true; return new RegExp('^\\+(' + (CC[m] || '\\d+') + ')').test(d); };
 const reach = (p) => {
   const c = lead(p), fs = p.firms.map(([r, k]) => [r, FIRM.get(k)]).filter(([, f]) => f).map(([r, f]) => [r, localLine(f.phone, p.m) ? f : { ...f, phone: '' }]), cf = c && fs.find(([, f]) => norm2(f.n) === norm2(c.firm));
@@ -536,7 +536,7 @@ function mBigOpps(l0, n = 10) {
 // ---------- Manager's view (owner, 8 Dec 2026): the owner over three regional managers, drill down to market and city ----------
 // Counts both segments (commercial and residential), whatever the switch says, and splits them.
 const ORG = { n: 'Aayush Vishnoi', t: 'President, Global Heating',
-  teams: [{ id: 'us', n: 'US Spec', mgr: 'Shaughn Ritchie', m: ['us'] }, { id: 'anzjp', n: 'ANZJP', mgr: 'Lukasz Jakobik', m: ['au', 'nz', 'jp'] }, { id: 'eu', n: 'EU', mgr: 'Jody Santamaria', m: ['uk', 'bnl', 'de', 'it', 'ne'] }] };
+  teams: [{ id: 'us', n: 'US Spec', mgr: 'Shaughn Ritchie', m: ['us'] }, { id: 'anzjp', n: 'ANZJP', mgr: 'Lukasz Jakobik', m: ['au', 'nz', 'jp'] }, { id: 'eu', n: 'EU', mgr: 'Jody Santamaria', m: ['uk', 'bnl', 'fr', 'de', 'it', 'ne'] }] };
 const TEAM = (id) => ORG.teams.find((t) => t.id === id);
 function mstats(l) {
   const A = l.filter((p) => p.s !== 'R'), t = tload(), q2 = NOW + .5;

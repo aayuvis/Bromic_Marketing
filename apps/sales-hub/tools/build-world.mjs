@@ -11,7 +11,7 @@ const d3 = require('d3-geo');
 const HERE = path.dirname(new URL(import.meta.url).pathname);
 globalThis.window = {}; await import(path.join(HERE, '..', 'data.js')); const SH = globalThis.window.SH;
 const MK = { us: ['United States of America'], ca: ['Canada'], au: ['Australia'], nz: ['New Zealand'], jp: ['Japan'], uk: ['United Kingdom'],
-  bnl: ['Netherlands', 'Belgium', 'Luxembourg'], de: ['Germany'], it: ['Italy'], ne: ['Sweden', 'Denmark', 'Norway', 'Finland'] };
+  bnl: ['Netherlands', 'Belgium', 'Luxembourg'], de: ['Germany'], it: ['Italy'], ne: ['Sweden', 'Denmark', 'Norway', 'Finland'], fr: ['France'] };
 const all = feature(topo, topo.objects.countries).features.filter((f) => f.properties.name !== 'Antarctica');
 const W = 1000, H = 470;
 const proj = d3.geoEqualEarth().rotate([-10, 0]).fitExtent([[4, 4], [W - 4, H - 4]], { type: 'FeatureCollection', features: all });
