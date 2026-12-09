@@ -9,8 +9,9 @@ const CAT = { H: 'Hospitality', R: 'Restaurants', M: 'Multifamily', S: 'Senior l
 const CITY = (id) => SH.cities.find((c) => c.id === id) || { city: id };
 // Commercial / Residential (owner, 8 Dec 2026: "a switch tab up top for residential and commercial"). The switch lives in the
 // browser; every list, count and search follows it. A lead report opens whichever segment it is in.
-const ALL = P.projects.slice(), SEGK = 'bromic-sh-seg', segOf = (p) => (p.c === 'L' || p.c === 'M' ? 'res' : 'com'); // homes and apartments/branded residences (owner, 8 Dec 2026)
-const seg = () => { try { return localStorage.getItem(SEGK) === 'res' ? 'res' : 'com'; } catch (e) { return 'com'; } };
+const ALL = P.projects.slice(), SEGK = 'bromic-sh-seg', SKI = new Set((window.SH ? SH.cities : []).filter((c) => c.ski).map((c) => c.id)),
+  segOf = (p) => (SKI.has(p.city) ? 'ski' : p.c === 'L' || p.c === 'M' ? 'res' : 'com'); // homes and apartments/branded residences (owner, 8 Dec 2026); ski resorts their own segment (9 Dec)
+const seg = () => { try { const v = localStorage.getItem(SEGK); return v === 'res' || v === 'ski' ? v : 'com'; } catch (e) { return 'com'; } };
 const applySeg = () => { const g = seg(); P.projects = ALL.filter((p) => segOf(p) === g); };
 const setSeg = (g) => { try { localStorage.setItem(SEGK, g); } catch (e) { /* private window: this visit only */ } applySeg(); };
 applySeg();
@@ -684,5 +685,20 @@ function cityBlock(cityId) {
   const top = l.filter((p) => p.s !== 'R').sort((a, b) => score(b) - score(a)).slice(0, 5);
   return `<section style="margin-top:26px"><h3>Spec pipeline <span class="l">${l.length} projects</span></h3><div class="plist">${top.map((p, i) => row(p, i + 1)).join('')}</div><div class="crumbs" style="margin-top:12px"><a class="btn pri" href="#/pipe/${cityId}/hot">Open the ${esc(CITY(cityId).city)} pipeline</a><a class="btn" href="#/pipe/${cityId}/firms">Firm roll-up</a></div></section>`;
 }
-window.PV = { manager, seg, setSeg, oppOf, money, pipe, spr, bind, cityBlock, today, search, searchBox, firm, myMkt, count: (f) => P.projects.filter(f).length, has: (c) => !!P.cities[c] };
+
+// Country PDF (owner, 9 Dec 2026: "export the entire country details in pdf"): every city's projects, teams and people, printed from ALL segments.
+const ROLE = { arch: 'Architect', interiors: 'Interiors', landscape: 'Landscape', local: 'Local architect', developer: 'Developer', operator: 'Operator', gc: 'Builder', other: 'Other' };
+function pdfCity(cityId) {
+  const l = ALL.filter((p) => p.city === cityId && p.s !== 'R').sort((a, b) => score(b) - score(a)); if (!l.length) return '';
+  return `<section class="xp"><h3>Spec pipeline <span class="l">${l.length} projects</span></h3>${l.map((p) => `<div class="xpr"><div class="xh"><b>${esc(p.n)}</b><span class="xs s${p.s}">${p.s}</span><span>${esc([p.ph, p.open].filter(Boolean).join(' · '))}</span></div>
+   <div>${esc(p.d || '')}${p.o ? ` <i>Outdoors:</i> ${esc(p.o)}` : ''}</div>${p.angle ? `<div><i>Angle:</i> ${esc(p.angle)}</div>` : ''}
+   <div class="xt">${Object.entries(p.team || {}).filter(([, v]) => v && v !== 'unknown').map(([k, v]) => `<span><i>${ROLE[k] || k}:</i> ${esc(v)}</span>`).join('')}</div>
+   ${(p.contacts || []).length ? `<div class="xc">${p.contacts.map((c) => `<span><b>${esc(c.name)}</b>${c.title ? ', ' + esc(c.title) : ''}${c.firm ? ' · ' + esc(c.firm) : ''} <small>(${esc(c.status || '')})</small>${c.phone ? ' · ' + esc(c.phone) : ''}${c.email ? ' · ' + esc(c.email) : ''}</span>`).join('')}</div>` : ''}</div>`).join('')}</section>`;
+}
+function pdfFirms(m) {
+  const n = {}; ALL.filter((p) => p.m === m).forEach((p) => (p.firms || []).forEach(([, k]) => { n[k] = (n[k] || 0) + 1; }));
+  const fs = P.firms.filter((f) => n[f.k]).sort((a, b) => (b.key ? 1 : 0) - (a.key ? 1 : 0) || n[b.k] - n[a.k]).slice(0, 30);
+  return fs.length ? `<div class="xwrap"><table class="xtab"><thead><tr><th>Firm</th><th>Kind</th><th>Projects</th><th>Contact</th></tr></thead><tbody>${fs.map((f) => `<tr><td><b>${esc(f.n)}</b>${f.key ? ' <small>key account</small>' : ''}</td><td>${esc((f.kind || []).join(', '))}</td><td>${n[f.k]}</td><td>${esc([f.phone, f.web].filter(Boolean).join(' · '))}</td></tr>`).join('')}</tbody></table></div>` : '';
+}
+window.PV = { ALL, pdfCity, pdfFirms, manager, seg, setSeg, oppOf, money, pipe, spr, bind, cityBlock, today, search, searchBox, firm, myMkt, count: (f) => P.projects.filter(f).length, has: (c) => !!P.cities[c] };
 })();

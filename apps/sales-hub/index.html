@@ -273,6 +273,13 @@ a.sr:hover b,.sr a:hover b{text-decoration:underline}.sact{display:flex;gap:6px}
 .mname{display:flex;align-items:center;gap:10px;border:0;background:none;padding:0;text-align:left;color:var(--ink);cursor:pointer;min-width:0}.mname:hover b{color:var(--flame-ink)}
 .mname svg{width:42px;height:28px;flex:none}.mname b{display:block;font:400 18px/1.1 var(--serif)}.mname small{display:block;color:var(--steel);font-size:12px;margin-top:2px}
 .mseg{display:flex;flex-direction:column;gap:4px;align-items:flex-end}.mseg .chip{text-decoration:none;font-size:9px;padding:5px 7px}
+.segs.s3{grid-template-columns:repeat(3,minmax(0,1fr))}.pdfb{margin:-8px 0 18px}.phr{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.map .pin.ski circle{fill:#2b6cb0}
+.xdoc h2{font-size:30px;margin:0 0 6px}.xcity{border-top:2px solid var(--ink);padding-top:16px;margin-top:30px}.xcity h3{margin:16px 0 6px}.xa{font-size:14px;margin:4px 0}
+.xwrap{overflow-x:auto;max-width:100%}.xdoc{min-width:0;overflow-wrap:anywhere}.xtab{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0}.xtab th,.xtab td{border-bottom:1px solid var(--line-2);padding:5px 6px;text-align:left;vertical-align:top}.xtab th{font-weight:600}
+.xpr{border-bottom:1px solid var(--line-2);padding:8px 0;font-size:13px}.xh{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.xs{font-weight:700;padding:0 6px;border:1px solid var(--ink)}.xs.sA{background:var(--flame);color:#fff;border-color:var(--flame)}
+.xt,.xc{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:3px}.xc{color:var(--ink-2)}.xcover .map{max-width:640px}
+@media print{.xcity{break-before:page}.xpr{break-inside:avoid}.crumbs,.sbar,.top,.sh-top,header{display:none!important}}
+@media (max-width:640px){.segs.s3{grid-template-columns:minmax(0,1fr)}}
 .segs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:22px}
 .segc{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:3px;padding:12px 14px;background:var(--card);transition:border-color .15s}.segc:hover{border-color:var(--ink)}
 .segc .row{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}.segc .nums{display:flex;gap:14px;margin-top:10px;font-size:13px;color:var(--steel);flex-wrap:wrap}.segc .nums b{color:var(--ink);font:400 20px/1 var(--serif);margin-right:4px}
@@ -349,7 +356,7 @@ body.ondesk .wrap#view{max-width:none;padding:0}
 <body>
 <header class="top"><div class="top-in">
   <a class="brand" href="#/" aria-label="Bromic Sales Hub, home"><img class="dk" src="../../images/portfolio/bromic-logo.png" alt="Bromic Heating"><img class="lt" src="../../images/portfolio/bromic-logo-white.png" alt="" aria-hidden="true"><span class="rule" aria-hidden="true"></span><span class="lockup"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mark"/></svg>Sales Hub</span></a><a class="hub-switch" href="../../#/home" aria-label="Back to the Marketing Content Hub" title="Back to the Marketing Content Hub"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 18l-6-6 6-6"/></svg><span>Content Hub</span></a>
-  <span class="segsw" role="group" aria-label="Segment"><button type="button" data-seg="com">Commercial</button><button type="button" data-seg="res">Residential</button></span>
+  <span class="segsw" role="group" aria-label="Segment"><button type="button" data-seg="com">Commercial</button><button type="button" data-seg="res">Residential</button><button type="button" data-seg="ski">Ski</button></span>
   <span class="sp"></span>
   <a class="sw pp" href="#/pipe/all/hot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg><span class="x">Pipeline</span></a>
   <a class="sw sq" href="#/s" aria-label="Search"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span class="x">Search</span></a>
@@ -372,26 +379,29 @@ const SH = window.SH, AU = window.AU_ACC || [];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return 'source'; } };
 const lnk = (u, t) => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t || host(u))}</a>` : '';
-const SEGS = [['commercial', 'Commercial'], ['residential', 'Residential']];
+// Ski resorts are a segment of their own where a market has them (owner, 9 Dec 2026: "map ski resorts as a separate segment in DACH, Japan").
+const SEGS = [['commercial', 'Commercial'], ['residential', 'Residential'], ['ski', 'Ski resorts']], SEGN = Object.fromEntries(SEGS);
+const hasSki = (m) => SH.cities.some((c) => c.m === m && c.ski);
+const segsOf = (m) => SEGS.filter(([k]) => k !== 'ski' || hasSki(m));
 const TC = ['var(--t1)', 'var(--t3)', 'var(--t2)', 'var(--t4)'];
 const M = (id) => SH.markets.find((m) => m.id === id);
-const citiesOf = (m, t) => SH.cities.filter((c) => c.m === m && (!t || c.t === t)).sort((a, b) => a.priority - b.priority || a.city.localeCompare(b.city));
+const citiesOf = (m, t, seg) => SH.cities.filter((c) => c.m === m && (!t || c.t === t) && (!seg || (seg === 'ski') === !!c.ski)).sort((a, b) => a.priority - b.priority || a.city.localeCompare(b.city));
 // Australian commercial accounts come from the Spec Desk (each a real, sourced account); matched to a city by name.
 const AUCITY = { sydney: ['Sydney'], brisbane: ['Brisbane'], 'gold-coast': ['Gold Coast'], canberra: ['Canberra'], melbourne: ['Melbourne'], adelaide: ['Adelaide'], perth: ['Perth', 'Fremantle'], hobart: ['Hobart'] };
 const auFor = (c) => { const k = Object.keys(AUCITY).find((x) => c.id.includes(x)); if (!k) return []; return AU.map((a, i) => ({ ...a, sid: 1000 + i })).filter((a) => AUCITY[k].some((n) => (a.city || '').includes(n))).sort((a, b) => b.fit - a.fit); };
-const accOf = (c, seg) => seg === 'commercial' && c.m === 'au' ? auFor(c).map((a) => ({ n: a.name, type: a.type, why: a.why, src: a.sources[0], sid: a.sid, fit: a.fit })) : ((c[seg] || {}).accounts || []);
+const accOf = (c, seg0) => { const seg = seg0 === 'ski' ? 'commercial' : seg0; return seg === 'commercial' && c.m === 'au' ? auFor(c).map((a) => ({ n: a.name, type: a.type, why: a.why, src: a.sources[0], sid: a.sid, fit: a.fit })) : ((c[seg] || {}).accounts || []); };
 const status = (m, seg) => {
-  const cs = citiesOf(m); if (!cs.length) return ['To research', ''];
+  const cs = citiesOf(m, null, seg); if (!cs.length) return ['To research', ''];
   if (m === 'au' && seg === 'commercial') return ['Accounts live', 'live'];
   const ok = cs.filter((c) => accOf(c, seg).length).length;
   return ok === cs.length ? ['Cities assessed', 'done'] : ok ? ['In research', 'part'] : ['To research', ''];
 };
 const mini = (id) => { const mp = SH.maps[id]; return `<svg viewBox="0 0 ${mp.w} ${mp.h}" aria-hidden="true">${mp.shapes.map((s) => `<path d="${s.d}" fill="${TC[M(id).terr.findIndex((t) => t[0] === s.t)] || 'var(--line-2)'}"/>`).join('')}</svg>`; };
-const segNav = (base, seg) => `<span class="seg" role="group" aria-label="Segment">${SEGS.map(([k, n]) => `<a href="${base}/${k}" ${k === seg ? 'aria-current="page"' : ''}>${n}</a>`).join('')}</span>`;
+const segNav = (base, seg, m) => `<span class="seg" role="group" aria-label="Segment">${segsOf(m).map(([k, n]) => `<a href="${base}/${k}" ${k === seg ? 'aria-current="page"' : ''}>${n}</a>`).join('')}</span>`;
 const homeBtn = `<a class="btn" href="#/"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10"/></svg>Back home</a>`;
 
 // Markets & Segments follows "My market" (pipe.js chips): all markets → the world, one market → its own map, segments and cities.
-const projOf = (m) => window.PIPE ? window.PIPE.projects.filter((p) => (SH.cities.find((c) => c.id === p.city) || {}).m === m).length : 0;
+const projOf = (m, ski) => window.PIPE ? ((window.PV && PV.ALL) || window.PIPE.projects).filter((p) => { const c = SH.cities.find((x) => x.id === p.city) || {}; return c.m === m && (ski == null || !!c.ski === ski); }).length : 0;
 function worldSvg() {
   const W = window.WORLD; if (!W) return '';
   return `<svg viewBox="0 0 ${W.w} ${W.h}" role="img" aria-label="World map of the ten Bromic markets"><path class="wl" d="${W.land}"/>
@@ -410,12 +420,12 @@ function home() {
     body = `<div class="wlay"><div class="wmap">${worldSvg()}<div class="wkey"><span><i class="k live"></i>Accounts live</span><span><i class="k done"></i>Cities assessed</span><span><i class="k part"></i>In research</span><span><i class="k pin"></i>Priority city</span></div></div>
      <div class="mlist">${SH.markets.map((m) => `<div class="mrow"><button class="mname" data-hm="${m.id}">${mini(m.id)}<span><b>${esc(m.n)}</b><small>${citiesOf(m.id).length} cities · ${projOf(m.id)} projects</small></span></button><span class="mseg">${chip(m.id, 'commercial')}${chip(m.id, 'residential')}</span></div>`).join('')}</div></div>`;
   } else {
-    const multi = mk.terr.length > 1, list = citiesOf(mk.id);
-    const seg = (k, n) => { const [st, cls] = status(mk.id, k), acc = list.reduce((s, c) => s + accOf(c, k).length, 0);
-      return `<a class="segc" href="#/m/${mk.id}/${k}"><div class="row"><span class="lbl" style="color:var(--steel)">${n}</span><span class="chip ${cls}">${st}</span></div><div class="nums"><span><b>${list.length}</b>cities</span><span><b>${acc}</b>accounts</span>${k === 'commercial' ? `<span><b>${projOf(mk.id)}</b>projects</span>` : ''}</div><div class="go">Open the ${n.toLowerCase()} plan →</div></a>`; };
+    const multi = mk.terr.length > 1, list = citiesOf(mk.id, null, 'commercial');
+    const seg = (k, n) => { const [st, cls] = status(mk.id, k), cl = citiesOf(mk.id, null, k), acc = cl.reduce((s, c) => s + accOf(c, k).length, 0), np = k === 'residential' ? 0 : projOf(mk.id, k === 'ski');
+      return `<a class="segc" href="#/m/${mk.id}/${k}"><div class="row"><span class="lbl" style="color:var(--steel)">${n}</span><span class="chip ${cls}">${st}</span></div><div class="nums"><span><b>${cl.length}</b>${k === 'ski' ? 'resorts' : 'cities'}</span><span><b>${acc}</b>accounts</span>${np ? `<span><b>${np}</b>projects</span>` : ''}</div><div class="go">Open the ${n.toLowerCase()} plan →</div></a>`; };
     body = `<div class="mlay"><div><div class="map">${mapSvg(mk.id, 'commercial')}</div>
       ${multi ? `<div class="legend">${mk.terr.map(([k, n], i) => `<a class="lg" href="#/m/${mk.id}/commercial/${k}"><i style="background:${TC[i]}"></i>${esc(n)} · ${citiesOf(mk.id, k).length} cities</a>`).join('')}</div>` : ''}</div>
-      <div><div class="segs">${seg('commercial', 'Commercial')}${seg('residential', 'Residential')}</div>
+      <div><div class="segs${hasSki(mk.id) ? ' s3' : ''}">${segsOf(mk.id).map(([k, n]) => seg(k, n)).join('')}</div><a class="btn pdfb" href="#/x/${mk.id}">Export ${esc(mk.n)} as PDF</a>
       ${mk.id === 'au' ? `<a class="btn deskb" href="#/pipe/au/accounts">Accounts · ${AU.length} researched →</a>` : ''}
       <div class="tcard"><div class="lbl" style="color:var(--steel)">Priority cities</div>${cityRows(list, 'commercial')}</div></div></div>`;
   }
@@ -430,26 +440,26 @@ function home() {
 const terrTxt = (mk) => mk.terr.length > 1 ? `${mk.terr.length} territories (proposed)` : 'one territory';
 
 function mapSvg(m, seg, selT) {
-  const mp = SH.maps[m], mk = M(m), cs = citiesOf(m);
+  const mp = SH.maps[m], mk = M(m), cs = citiesOf(m, null, seg);
   const col = (t) => { const i = mk.terr.findIndex((x) => x[0] === t); return TC[i] || 'var(--line-2)'; };
   return `<svg viewBox="0 0 ${mp.w} ${mp.h}" role="img" aria-label="Map of ${esc(mk.n)} by territory">${(mp.bg || []).map((d) => `<path class="bg" d="${d}"/>`).join('')}
    ${mp.shapes.map((s) => `<path class="st" data-t="${s.t}" d="${s.d}" fill="${col(s.t)}" opacity="${!selT || selT === s.t ? 1 : .28}"><title>${esc(s.n)}: ${esc((mk.terr.find((x) => x[0] === s.t) || [, ''])[1])}</title></path>`).join('')}
-   ${cs.filter((c) => c.x != null && (!selT || c.t === selT)).map((c) => `<g class="pin p${c.priority}" data-c="${c.id}" transform="translate(${c.x},${c.y})"><circle r="${c.priority === 1 ? 8 : 6}"/><text x="11" y="5">${esc(c.city.replace(/ (Bay Area|area)$/i, ''))}</text></g>`).join('')}</svg>`;
+   ${cs.filter((c) => c.x != null && (!selT || c.t === selT)).map((c) => `<g class="pin p${c.priority}${c.ski ? ' ski' : ''}" data-c="${c.id}" transform="translate(${c.x},${c.y})"><circle r="${c.priority === 1 ? 8 : 6}"/><text x="11" y="5">${esc(c.city.replace(/ (Bay Area|area)$/i, ''))}</text></g>`).join('')}</svg>`;
 }
 function market(m, seg, t) {
   const mk = M(m); if (!mk) return home();
   const multi = mk.terr.length > 1, selT = multi ? t : mk.terr[0][0];
-  const list = citiesOf(m, selT);
+  const list = citiesOf(m, selT, seg);
   const tName = selT ? mk.terr.find((x) => x[0] === selT)[1] : 'All territories';
   return `<div class="crumbs">${homeBtn}${multi && t ? `<a class="btn" href="#/m/${m}/${seg}">All of ${esc(mk.n)}</a>` : ''}</div>
-  <div class="head"><div><div class="lbl">${esc(mk.n)} · ${seg === 'commercial' ? 'Commercial' : 'Residential'}</div><h1 style="font-size:clamp(32px,4vw,48px)">${esc(multi && t ? tName : mk.n)}</h1><div class="sub">${multi ? `${mk.terr.length} territories (proposed). ${t ? 'Its priority cities, in order.' : 'Choose a territory on the map.'}` : 'One territory. Its priority cities, in order.'}</div></div>${segNav(`#/m/${m}`, seg)}</div>
+  <div class="head"><div><div class="lbl">${esc(mk.n)} · ${SEGN[seg]}</div><h1 style="font-size:clamp(32px,4vw,48px)">${esc(multi && t ? tName : mk.n)}</h1><div class="sub">${multi ? `${mk.terr.length} territories (proposed). ${t ? 'Its priority cities, in order.' : 'Choose a territory on the map.'}` : 'One territory. Its priority cities, in order.'}</div></div><div class="phr">${segNav(`#/m/${m}`, seg, m)}<a class="btn" href="#/x/${m}">Export PDF</a></div></div>
   <div class="mlay"><div><div class="map" id="map">${mapSvg(m, seg, t)}</div>
-   ${multi ? `<div class="legend">${mk.terr.map(([k, n], i) => `<button data-t="${k}" aria-pressed="${t === k}"><i style="background:${TC[i]}"></i>${esc(n)} · ${citiesOf(m, k).length} cities</button>`).join('')}</div>` : ''}</div>
-   <div>${multi && !t ? mk.terr.map(([k, n], i) => { const cs = citiesOf(m, k); return `<div class="tcard" style="margin-bottom:22px"><a href="#/m/${m}/${seg}/${k}" style="text-decoration:none"><div class="lbl" style="color:var(--steel)"><i style="display:inline-block;width:10px;height:10px;background:${TC[i]};margin-right:6px"></i>Territory</div><h2>${esc(n)}</h2></a><div class="sub" style="font-size:14px">${cs.length} priority cities · ${cs.reduce((s, c) => s + accOf(c, seg).length, 0)} named ${seg} accounts</div>${cityRows(cs, seg)}</div>`; }).join('')
-     : `<div class="tcard"><div class="lbl" style="color:var(--steel)">Priority cities</div>${cityRows(list, seg)}</div>`}</div></div>`;
+   ${multi ? `<div class="legend">${mk.terr.map(([k, n], i) => `<button data-t="${k}" aria-pressed="${t === k}"><i style="background:${TC[i]}"></i>${esc(n)} · ${citiesOf(m, k, seg).length} cities</button>`).join('')}</div>` : ''}</div>
+   <div>${multi && !t ? mk.terr.map(([k, n], i) => { const cs = citiesOf(m, k, seg); return `<div class="tcard" style="margin-bottom:22px"><a href="#/m/${m}/${seg}/${k}" style="text-decoration:none"><div class="lbl" style="color:var(--steel)"><i style="display:inline-block;width:10px;height:10px;background:${TC[i]};margin-right:6px"></i>Territory</div><h2>${esc(n)}</h2></a><div class="sub" style="font-size:14px">${cs.length} priority cities · ${cs.reduce((s, c) => s + accOf(c, seg).length, 0)} named ${seg} accounts</div>${cityRows(cs, seg)}</div>`; }).join('')
+     : `<div class="tcard"><div class="lbl" style="color:var(--steel)">${seg === 'ski' ? 'Ski resorts' : 'Priority cities'}</div>${cityRows(list, seg)}</div>`}</div></div>`;
 }
 function cityRows(cs, seg) {
-  return cs.map((c) => `<a class="city" href="#/c/${c.id}/${seg}"><span class="pr p${c.priority}" title="Priority ${c.priority}">${c.priority}</span><span><b>${esc(c.city)}</b><span class="m">${esc(c.season ? 'Heat season ' + c.season : '')}${c.population ? ' · ' + esc(c.population.text.split('(')[0].trim()) : ''}</span></span><span class="n">${accOf(c, seg).length} accounts${seg === 'commercial' && window.PIPE && window.PIPE.cities[c.id] ? ' · ' + window.PIPE.projects.filter((p) => p.city === c.id).length + ' projects' : ''} →</span></a>`).join('') || '<p class="empty">No cities yet.</p>';
+  return cs.map((c) => `<a class="city" href="#/c/${c.id}/${seg}"><span class="pr p${c.priority}" title="Priority ${c.priority}">${c.priority}</span><span><b>${esc(c.city)}</b><span class="m">${esc(c.season ? 'Heat season ' + c.season : '')}${c.population ? ' · ' + esc(c.population.text.split('(')[0].trim()) : ''}</span></span><span class="n">${accOf(c, seg).length} accounts${seg !== 'residential' && window.PIPE && window.PIPE.cities[c.id] ? ' · ' + window.PIPE.projects.filter((p) => p.city === c.id).length + ' projects' : ''} →</span></a>`).join('') || '<p class="empty">No cities yet.</p>';
 }
 
 // Sizing (templates/calculation-model.md): 20 ft² a seat; heaters = area ÷ (coverage × cover × climate). Coverage from Bromic product data (US);
@@ -470,29 +480,53 @@ const PLAN = {
 };
 function city(id, seg) {
   const c = SH.cities.find((x) => x.id === id); if (!c) return home();
-  const mk = M(c.m), tn = mk.terr.find((x) => x[0] === c.t)[1], S = c[seg] || {}, acc = accOf(c, seg), multi = mk.terr.length > 1;
-  const srcs = [...new Set([c.population?.src, c.climate?.src, ...(c.regs || []).map((r) => r.src), ...(S.src || []), ...acc.map((a) => a.src)].filter(Boolean))];
+  if (c.ski && seg === 'commercial') seg = 'ski'; if (!c.ski && seg === 'ski') seg = 'commercial';
+  const mk = M(c.m), tn = mk.terr.find((x) => x[0] === c.t)[1], S = c[seg === 'ski' ? 'commercial' : seg] || {}, acc = accOf(c, seg), multi = mk.terr.length > 1, sk = seg === 'ski' ? 'commercial' : seg;
+  const srcs = [...new Set([c.population?.src, c.climate?.src, ...(c.regs || []).map((r) => r.src), ...[].concat(S.src || []), ...acc.map((a) => a.src)].filter(Boolean))];
   const ini = (n) => n.replace(/[^A-Za-z ]/g, ' ').split(' ').filter(Boolean).slice(0, 2).map((x) => x[0].toUpperCase()).join('');
   return `<div class="crumbs">${homeBtn}<a class="btn" href="#/m/${c.m}/${seg}${multi ? '/' + c.t : ''}">← ${esc(multi ? tn : mk.n)}</a></div>
-  <div class="head"><div><div class="lbl">${esc(mk.n)} · ${esc(tn)} · ${seg === 'commercial' ? 'Commercial' : 'Residential'}</div><h1 style="font-size:clamp(34px,4.4vw,52px)">${esc(c.city)}</h1></div>${segNav(`#/c/${c.id}`, seg)}</div>
+  <div class="head"><div><div class="lbl">${esc(mk.n)} · ${esc(tn)} · ${SEGN[seg]}</div><h1 style="font-size:clamp(34px,4.4vw,52px)">${esc(c.city)}</h1></div>${c.ski ? '' : segNav(`#/c/${c.id}`, seg, 'none')}</div>
   <div class="facts"><div><div class="k">Priority</div><div class="v">${c.priority} of 3</div></div><div><div class="k">Population</div><div class="v">${esc(c.population ? c.population.text : 'To find')}</div></div><div><div class="k">Heat season</div><div class="v">${esc(c.season || 'To confirm')}</div></div><div><div class="k">Climate (sizing)</div><div class="v">${CLIM[c.clim || 'cool'][0]}</div></div><div><div class="k">Named accounts</div><div class="v">${acc.length}</div></div><div><div class="k">Heater rules found</div><div class="v">${(c.regs || []).length || 'None found'}</div></div></div>
   <p class="why"><b>Why ${esc(c.city)}:</b> ${esc(c.why)}</p>${c.climate ? `<p class="sub" style="margin:0">${esc(c.climate.text)} ${lnk(c.climate.src)}</p>` : ''}
   <div class="g2">
-   <section><h3>The ${seg === 'commercial' ? 'hospitality scene' : 'outdoor-living market'} <span class="l">${seg}</span></h3><p style="margin:0">${esc(S.scene || 'To research.')}</p>
-    ${(seg === 'commercial' ? S.hotspots : S.areas)?.length ? `<div class="tags">${(seg === 'commercial' ? S.hotspots : S.areas).map((h) => `<span>${esc(h)}</span>`).join('')}</div>` : ''}
+   <section><h3>The ${seg === 'residential' ? 'outdoor-living market' : seg === 'ski' ? 'mountain hospitality scene' : 'hospitality scene'} <span class="l">${SEGN[seg].toLowerCase()}</span></h3><p style="margin:0">${esc(S.scene || 'To research.')}</p>
+    ${(sk === 'commercial' ? S.hotspots : S.areas)?.length ? `<div class="tags">${(sk === 'commercial' ? S.hotspots : S.areas).map((h) => `<span>${esc(h)}</span>`).join('')}</div>` : ''}
     ${seg === 'residential' && S.channel?.length ? `<p style="margin:8px 0 0;font-size:15px"><b>Who decides:</b> ${esc(S.channel.join(', '))}</p>` : ''}
-    <div class="src">${(S.src || []).map((u) => lnk(u)).join(' · ')}</div>
+    <div class="src">${[].concat(S.src || []).map((u) => lnk(u)).join(' · ')}</div>
     <h3 style="margin-top:26px">Rules on outdoor heat <span class="l">${(c.regs || []).length} found</span></h3>${(c.regs || []).length ? c.regs.map((r) => `<div class="reg">${esc(r.text)} <span class="src">${lnk(r.src)}</span></div>`).join('') + '<p class="sub" style="font-size:14px;margin:6px 0 0">Where gas heaters are restricted, lead with electric: Tungsten and Platinum Smart-Heat with Affinity controls.</p>' : '<p class="empty">No heater-specific rule found in public sources. Confirm with the local council before quoting.</p>'}
    </section>
    <section><h3>Who to call <span class="l">${acc.length} accounts</span></h3>${acc.length ? acc.map((a) => `<div class="acc"><div class="av">${esc(ini(a.n))}</div><div><b>${esc(a.n)}</b> <span class="t">· ${esc(a.type || '')}</span><div class="h">${esc(a.why || '')}</div><div class="src">${lnk(a.src)}${a.sid ? ` · <a href="#/desk/deep-${a.sid}" data-sd="${a.sid}">Account one-pager</a>` : ''}</div></div></div>`).join('') : '<p class="empty">No named accounts yet.</p>'}
     <p class="sub" style="font-size:13px">Named people, with their work numbers, are on each project's lead report below.</p></section>
   </div>
   <div class="g2">
-   <section><h3>Sizing example <span class="l">first pass</span></h3>${sizing(c, seg)}</section>
-   <section><h3>Plan <span class="l">${PLAN[seg].length} steps</span></h3><div class="steps">${PLAN[seg].map(([w, k, t]) => `<div class="step"><div class="w">${w}<span>${k}</span></div><div>${esc(t)}</div></div>`).join('')}</div></section>
+   <section><h3>Sizing example <span class="l">first pass</span></h3>${sizing(c, sk)}</section>
+   <section><h3>Plan <span class="l">${PLAN[sk].length} steps</span></h3><div class="steps">${PLAN[sk].map(([w, k, t]) => `<div class="step"><div class="w">${w}<span>${k}</span></div><div>${esc(t)}</div></div>`).join('')}</div></section>
   </div>
-  ${seg === 'commercial' && window.PV ? PV.cityBlock(c.id) : ''}
+  ${sk === 'commercial' && window.PV ? PV.cityBlock(c.id) : ''}
   <section style="margin-top:26px"><h3>Sources <span class="l">${srcs.length}</span></h3><div class="src" style="columns:2;column-gap:28px">${srcs.map((u) => `<div style="margin-bottom:4px">${lnk(u, u.replace(/^https?:\/\/(www\.)?/, '').slice(0, 90))}</div>`).join('')}</div><p class="note">Researched Dec 2026 from public sources; check before use. Not reviewed.</p></section>`;
+}
+
+// Country PDF: one print view of a market, every segment and city, then the browser's print dialog (Save as PDF).
+function countryPdf(m) {
+  const mk = M(m); if (!mk) return home();
+  const cs = citiesOf(m), nP = projOf(m);
+  const one = (c) => { const sk = c.ski ? 'ski' : 'commercial', C = c.commercial || {}, R = c.residential || {};
+    return `<article class="xcity"><div class="lbl">${esc(mk.n)} · ${esc(mk.terr.find((x) => x[0] === c.t)[1])}${c.ski ? ' · Ski resort' : ''} · Priority ${c.priority}</div><h2>${esc(c.city)}</h2>
+    <p><b>Why:</b> ${esc(c.why || '')}</p><p class="sub">${esc([c.population && c.population.text, c.season && 'Heat season ' + c.season, c.climate && c.climate.text].filter(Boolean).join(' · '))}</p>
+    ${(c.regs || []).length ? `<h3>Rules on outdoor heat</h3>${c.regs.map((r) => `<div class="reg">${esc(r.text)}</div>`).join('')}` : ''}
+    <div class="g2"><section><h3>${c.ski ? 'Mountain hospitality' : 'Commercial'}</h3><p>${esc(C.scene || 'To research.')}</p>${(C.hotspots || []).length ? `<p class="sub">${esc(C.hotspots.join(' · '))}</p>` : ''}
+     ${accOf(c, sk).map((a) => `<div class="xa"><b>${esc(a.n)}</b> · ${esc(a.type || '')}: ${esc(a.why || '')}</div>`).join('')}</section>
+     ${c.ski ? '' : `<section><h3>Residential</h3><p>${esc(R.scene || 'To research.')}</p>${(R.areas || []).length ? `<p class="sub">${esc(R.areas.join(' · '))}</p>` : ''}${accOf(c, 'residential').map((a) => `<div class="xa"><b>${esc(a.n)}</b> · ${esc(a.type || '')}: ${esc(a.why || '')}</div>`).join('')}</section>`}</div>
+    <h3>Sizing example</h3>${sizing(c, 'commercial')}
+    ${window.PV ? PV.pdfCity(c.id) : ''}</article>`; };
+  setTimeout(() => { try { window.print(); } catch (e) { /* none */ } }, 600);
+  return `<div class="crumbs noprint">${homeBtn}<a class="btn" href="#/m/${m}/commercial">← ${esc(mk.n)}</a><button class="btn pri" onclick="window.print()">Print or save as PDF</button></div>
+  <div class="xdoc"><div class="xcover"><div class="lbl">Bromic Heating · Sales Hub · Market plan</div><h1>${esc(mk.n)}</h1><p class="sub">${terrTxt(mk)} · ${cs.length} cities${hasSki(m) ? ` (${cs.filter((c) => c.ski).length} ski resorts)` : ''} · ${nP} pipeline projects · ${new Date().toISOString().slice(0, 10)}</p>
+   <div class="map">${mapSvg(m, null)}</div>
+   <div class="xwrap"><table class="xtab"><thead><tr><th>City</th><th>Territory</th><th>Priority</th><th>Accounts</th><th>Projects</th></tr></thead><tbody>${cs.map((c) => `<tr><td>${esc(c.city)}${c.ski ? ' <small>ski</small>' : ''}</td><td>${esc(mk.terr.find((x) => x[0] === c.t)[1])}</td><td>${c.priority}</td><td>${accOf(c, c.ski ? 'ski' : 'commercial').length + (c.ski ? 0 : accOf(c, 'residential').length)}</td><td>${window.PIPE ? ((window.PV && PV.ALL) || window.PIPE.projects).filter((p) => p.city === c.id).length : 0}</td></tr>`).join('')}</tbody></table></div>
+   ${window.PV ? `<h3>Firms across ${esc(mk.n)}</h3>${PV.pdfFirms(m)}` : ''}</div>
+  ${cs.map(one).join('')}
+  <p class="note">Every heater with Affinity Smart-Heat controls and the Bromic Smart-Heat app. Researched from public sources, Dec 2026; check before use. Named people from published professional pages only. Not reviewed.</p></div>`;
 }
 
 window.SHX = { esc, lnk, host, M, CLIM, homeBtn, citiesOf };
@@ -516,7 +550,7 @@ function route() {
     document.title = 'Account · Bromic Sales Hub'; window.scrollTo(0, 0); return;
   }
   document.body.classList.remove('ondesk');
-  if (PVx && (h[0] === 'm' || h[0] === 'c') && h[1]) { const g = h[2] === 'residential' ? 'res' : 'com'; if (PVx.seg() !== g) PVx.setSeg(g); }
+  if (PVx && (h[0] === 'm' || h[0] === 'c') && h[1]) { const cc = h[0] === 'c' && SH.cities.find((x) => x.id === h[1]); const g = h[2] === 'residential' ? 'res' : h[2] === 'ski' || (cc && cc.ski) ? 'ski' : 'com'; if (PVx.seg() !== g) PVx.setSeg(g); }
   document.querySelectorAll('.segsw [data-seg]').forEach((b) => b.setAttribute('aria-pressed', String(!!PVx && PVx.seg() === b.dataset.seg)));
   if (h[0] === 'training' && window.TV) html = TV.page();
   else if (h[0] === 'pipe' && PVx) html = PVx.pipe(h[1] || 'all', h[2] || 'hot');
@@ -525,8 +559,9 @@ function route() {
   else if (h[0] === 'lead' && PVx) html = PVx.leader();
   else if (h[0] === 'mgr' && PVx) html = PVx.manager(h[1], h[2], h[3]);
   else if (h[0] === 's' && PVx) html = `<div class="crumbs">${homeBtn}</div><div class="head"><div><div class="lbl">Search</div><h1 style="font-size:clamp(32px,4vw,48px)">Find anyone, anything</h1><div class="sub">Projects, people, firms and cities across every market.</div></div></div>${PVx.searchBox(true)}`;
-  else if (h[0] === 'm') html = market(h[1], h[2] === 'residential' ? 'residential' : 'commercial', h[3]);
-  else if (h[0] === 'c') html = city(h[1], h[2] === 'residential' ? 'residential' : 'commercial');
+  else if (h[0] === 'm') html = market(h[1], ['residential', 'ski'].includes(h[2]) ? h[2] : 'commercial', h[3]);
+  else if (h[0] === 'c') html = city(h[1], ['residential', 'ski'].includes(h[2]) ? h[2] : 'commercial');
+  else if (h[0] === 'x') html = countryPdf(h[1]);
   else html = home();
   const same = route.last === location.hash; route.last = location.hash; view.innerHTML = html; if (!same) window.scrollTo(0, 0);
   document.documentElement.style.setProperty('--hh', document.querySelector('.top').offsetHeight + 'px');
@@ -538,7 +573,7 @@ function route() {
 }
 document.querySelector('.segsw').addEventListener('click', (e) => {
   const b = e.target.closest('[data-seg]'); if (!b || !window.PV) return; PV.setSeg(b.dataset.seg);
-  const h = (location.hash || '#/').slice(2).split('/'), want = b.dataset.seg === 'res' ? 'residential' : 'commercial';
+  const h = (location.hash || '#/').slice(2).split('/'), want = b.dataset.seg === 'res' ? 'residential' : b.dataset.seg === 'ski' ? 'ski' : 'commercial';
   if ((h[0] === 'm' || h[0] === 'c') && h[1]) { const n = '#/' + h[0] + '/' + h[1] + '/' + want + (h[3] ? '/' + h[3] : ''); if (location.hash !== n) { location.hash = n; return; } }
   route.last = null; route();
 });

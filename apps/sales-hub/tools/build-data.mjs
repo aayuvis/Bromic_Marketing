@@ -18,7 +18,7 @@ export const MARKETS = [
   { id: 'jp', n: 'Japan', units: 'metric', terr: [['jp', 'Japan']] },
   { id: 'uk', n: 'United Kingdom', units: 'metric', terr: [['uk', 'United Kingdom']] },
   { id: 'bnl', n: 'Benelux', units: 'metric', terr: [['bnl', 'Benelux']] },
-  { id: 'de', n: 'Germany', units: 'metric', terr: [['de', 'Germany']] },
+  { id: 'de', n: 'DACH', units: 'metric', terr: [['de', 'DACH']] },
   { id: 'it', n: 'Italy', units: 'metric', terr: [['it', 'Italy']] },
   { id: 'ne', n: 'Northern Europe', units: 'metric', terr: [['ne', 'Northern Europe']] },
   { id: 'fr', n: 'France & Monaco', units: 'metric', terr: [['fr', 'France & Monaco']] },
@@ -69,8 +69,8 @@ const fromAdmin = (id, name, T, proj) => {
 fromAdmin('ca', 'Canada', CA_T, d3.geoConicConformal().parallels([49, 77]).rotate([96, 0]));
 fromAdmin('au', 'Australia', AU_T, d3.geoConicEqualArea().parallels([-18, -36]).rotate([-134, 0]));
 // One-territory markets: the country outlines (world-atlas, ISO numeric ids)
-const ONE = { nz: ['554'], jp: ['392'], uk: ['826'], bnl: ['528', '056', '442'], de: ['276'], it: ['380'], ne: ['752', '208', '578', '246'], fr: ['250', '492'], cee: ['616', '203', '703', '348', '642', '100', '688', '191', '705', '070', '499', '807', '008', '300'] };
-const CLIP = { nz: [[165, -48], [179, -34]], bnl: [[2.4, 49.4], [7.3, 53.6]], ne: [[4, 54], [32, 71.5]], fr: [[-5.2, 42.2], [8.4, 51.2]], cee: [[12.5, 34.6], [30.5, 55]] }; // mainland views (no Svalbard, no Chathams)
+const ONE = { nz: ['554'], jp: ['392'], uk: ['826'], bnl: ['528', '056', '442'], de: ['276', '040', '756', '438'], it: ['380'], ne: ['752', '208', '578', '246'], fr: ['250', '492'], cee: ['616', '203', '703', '348', '642', '100', '688', '191', '705', '070', '499', '807', '008', '300'] };
+const CLIP = { nz: [[165, -48], [179, -34]], bnl: [[2.4, 49.4], [7.3, 53.6]], ne: [[4, 54], [32, 71.5]], fr: [[-5.2, 42.2], [8.4, 51.2]], cee: [[12.5, 34.6], [30.5, 55]], de: [[5.5, 45.6], [17.3, 55.2]] }; // mainland views (no Svalbard, no Chathams)
 for (const [id, ids] of Object.entries(ONE)) {
   const fs_ = countries.filter((f) => ids.includes(f.id));
   const proj = d3.geoMercator();
@@ -84,7 +84,7 @@ for (const [id, ids] of Object.entries(ONE)) {
 // Cities
 const cities = JSON.parse(fs.readFileSync(process.env.CITIES));
 const TERR = { 'United States': { West: 'west', Central: 'central', Northeast: 'northeast', Southeast: 'southeast' }, Canada: { West: 'west', East: 'east' }, Australia: { East: 'east', 'South & West': 'southwest' } };
-const MKT = { 'United States': 'us', USA: 'us', Canada: 'ca', Australia: 'au', 'New Zealand': 'nz', Japan: 'jp', 'United Kingdom': 'uk', UK: 'uk', Netherlands: 'bnl', Belgium: 'bnl', Luxembourg: 'bnl', Germany: 'de', Italy: 'it', Sweden: 'ne', Denmark: 'ne', Norway: 'ne', Finland: 'ne', France: 'fr', Monaco: 'fr', Poland: 'cee', Czechia: 'cee', 'Czech Republic': 'cee', Slovakia: 'cee', Hungary: 'cee', Romania: 'cee', Bulgaria: 'cee', Serbia: 'cee', Croatia: 'cee', Slovenia: 'cee', 'Bosnia and Herzegovina': 'cee', Montenegro: 'cee', 'North Macedonia': 'cee', Albania: 'cee', Greece: 'cee' };
+const MKT = { 'United States': 'us', USA: 'us', Canada: 'ca', Australia: 'au', 'New Zealand': 'nz', Japan: 'jp', 'United Kingdom': 'uk', UK: 'uk', Netherlands: 'bnl', Belgium: 'bnl', Luxembourg: 'bnl', Germany: 'de', Austria: 'de', Switzerland: 'de', Liechtenstein: 'de', Italy: 'it', Sweden: 'ne', Denmark: 'ne', Norway: 'ne', Finland: 'ne', France: 'fr', Monaco: 'fr', Poland: 'cee', Czechia: 'cee', 'Czech Republic': 'cee', Slovakia: 'cee', Hungary: 'cee', Romania: 'cee', Bulgaria: 'cee', Serbia: 'cee', Croatia: 'cee', Slovenia: 'cee', 'Bosnia and Herzegovina': 'cee', Montenegro: 'cee', 'North Macedonia': 'cee', Albania: 'cee', Greece: 'cee' };
 const out = cities.map((c) => {
   const m = MKT[c.country]; if (!m) throw new Error('no market for ' + c.country);
   const t = TERR[c.country] ? TERR[c.country][c.territory] : MARKETS.find((x) => x.id === m).terr[0][0];

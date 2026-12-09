@@ -18,7 +18,7 @@ const bg = (() => { // neighbouring land for context, as build-data.mjs draws it
   proj.clipExtent([[0, 0], [W, H]]); const q = d3.geoPath(proj).digits(0);
   return inside.map((f) => (q.area(f) > 30 && q.area(f) < W * H * 0.8 ? q(f) : null)).filter(Boolean); })();
 SH.maps[id] = { w: W, h: H, bg, shapes: fs_.map((f) => ({ id: f.id, n: f.properties.name, t: id, d: p(f) })) };
-if (!SH.markets.some((m) => m.id === id)) SH.markets.push({ id, n: name, units: 'metric', terr: [[id, name]] });
+{ const mk = SH.markets.find((m) => m.id === id); if (!mk) SH.markets.push({ id, n: name, units: 'metric', terr: [[id, name]] }); else { mk.n = name; if (mk.terr.length === 1) mk.terr[0][1] = name; } }
 if (citiesFile) for (const c of JSON.parse(fs.readFileSync(citiesFile, 'utf8'))) {
   const xy = proj([c.lon, c.lat]); const r = { ...c, m: id, t: id, x: Math.round(xy[0]), y: Math.round(xy[1]) };
   const k = SH.cities.findIndex((x) => x.id === r.id); if (k >= 0) SH.cities[k] = r; else SH.cities.push(r); }
