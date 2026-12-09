@@ -464,7 +464,10 @@ const hasSki = (m) => SH.cities.some((c) => c.m === m && c.ski);
 const segsOf = (m) => SEGS.filter(([k]) => k !== 'ski' || hasSki(m));
 const TC = ['var(--t1)', 'var(--t3)', 'var(--t2)', 'var(--t4)'];
 const M = (id) => SH.markets.find((m) => m.id === id);
-const citiesOf = (m, t, seg) => SH.cities.filter((c) => c.m === m && (!t || c.t === t) && (!seg || (seg === 'ski') === !!c.ski)).sort((a, b) => a.priority - b.priority || a.city.localeCompare(b.city));
+// Cities are listed by the projects we track in them, most first (owner, 9 Dec 2026: "order cities by number of projects"),
+// then by priority and name, so a city with no projects yet sits at the foot of its list.
+let NPC; const nProj = (id, seg) => { if (!NPC) { NPC = {}; const all = (window.PV && PV.ALL) || (window.PIPE ? PIPE.projects : []); for (const p of all) { const r = p.c === 'L' || p.c === 'M' ? 'res' : 'com', o = NPC[p.city] || (NPC[p.city] = { res: 0, com: 0 }); o[r]++; } } const o = NPC[id] || { res: 0, com: 0 }; return seg === 'residential' ? o.res : seg ? o.com : o.res + o.com; };
+const citiesOf = (m, t, seg) => SH.cities.filter((c) => c.m === m && (!t || c.t === t) && (!seg || (seg === 'ski') === !!c.ski)).sort((a, b) => nProj(b.id, seg) - nProj(a.id, seg) || a.priority - b.priority || a.city.localeCompare(b.city));
 // Australian commercial accounts come from the Spec Desk (each a real, sourced account); matched to a city by name.
 const AUCITY = { sydney: ['Sydney'], brisbane: ['Brisbane'], 'gold-coast': ['Gold Coast'], canberra: ['Canberra'], melbourne: ['Melbourne'], adelaide: ['Adelaide'], perth: ['Perth', 'Fremantle'], hobart: ['Hobart'] };
 const auFor = (c) => { const k = Object.keys(AUCITY).find((x) => c.id.includes(x)); if (!k) return []; return AU.map((a, i) => ({ ...a, sid: 1000 + i })).filter((a) => AUCITY[k].some((n) => (a.city || '').includes(n))).sort((a, b) => b.fit - a.fit); };
@@ -540,7 +543,7 @@ function market(m, seg, t) {
      : `<div class="tcard"><div class="lbl" style="color:var(--steel)">${seg === 'ski' ? 'Ski resorts' : 'Priority cities'}</div>${cityRows(list, seg)}</div>`}</div></div>`;
 }
 function cityRows(cs, seg) {
-  return cs.map((c) => `<a class="city" href="#/c/${c.id}/${seg}"><span class="pr p${c.priority}" title="Priority ${c.priority}">${c.priority}</span><span><b>${esc(c.city)}</b><span class="m">${esc(c.season ? 'Heat season ' + c.season : '')}${c.population ? ' · ' + esc(c.population.text.split('(')[0].trim()) : ''}</span></span><span class="n">${accOf(c, seg).length} accounts${seg !== 'residential' && window.PIPE && window.PIPE.cities[c.id] ? ' · ' + window.PIPE.projects.filter((p) => p.city === c.id).length + ' projects' : ''} →</span></a>`).join('') || '<p class="empty">No cities yet.</p>';
+  return cs.map((c) => `<a class="city" href="#/c/${c.id}/${seg}"><span class="pr p${c.priority}" title="Priority ${c.priority}">${c.priority}</span><span><b>${esc(c.city)}</b><span class="m">${esc(c.season ? 'Heat season ' + c.season : '')}${c.population ? ' · ' + esc(c.population.text.split('(')[0].trim()) : ''}</span></span><span class="n">${accOf(c, seg).length} accounts · ${nProj(c.id, seg).toLocaleString()} project${nProj(c.id, seg) === 1 ? '' : 's'} →</span></a>`).join('') || '<p class="empty">No cities yet.</p>';
 }
 
 // Sizing (templates/calculation-model.md): 20 ft² a seat; heaters = area ÷ (coverage × cover × climate). Coverage from Bromic product data (US);
