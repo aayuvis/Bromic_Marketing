@@ -11,10 +11,16 @@ const CITY = (id) => SH.cities.find((c) => c.id === id) || { city: id };
 // browser; every list, count and search follows it. A lead report opens whichever segment it is in.
 const ALL = P.projects.slice(), SEGK = 'bromic-sh-seg', SKI = new Set((window.SH ? SH.cities : []).filter((c) => c.ski).map((c) => c.id)),
   segOf = (p) => (SKI.has(p.city) ? 'ski' : p.c === 'L' || p.c === 'M' ? 'res' : 'com'); // homes and apartments/branded residences (owner, 8 Dec 2026); ski resorts their own segment (9 Dec)
-const seg = () => { try { const v = localStorage.getItem(SEGK); return v === 'res' || v === 'ski' ? v : 'com'; } catch (e) { return 'com'; } };
+// Ski resorts are a filter inside the pipeline only, held for this page and never saved: a saved 'ski' once narrowed Home's
+// markets to the three with resorts (owner, 9 Dec 2026). A 'ski' left in a browser from before reads as Commercial.
+let SKION = false;
+const onPipe = () => /^#\/pipe\//.test(location.hash);
+const seg = () => { if (SKION && onPipe()) return 'ski'; try { return localStorage.getItem(SEGK) === 'res' ? 'res' : 'com'; } catch (e) { return 'com'; } };
 const segIn = (p, g) => (g === 'res' ? segOf(p) === 'res' : g === 'ski' ? segOf(p) === 'ski' : segOf(p) !== 'res'); // ski resorts sit under Commercial (owner, 9 Dec 2026)
 const applySeg = () => { const g = seg(); P.projects = ALL.filter((p) => segIn(p, g)); };
-const setSeg = (g) => { try { localStorage.setItem(SEGK, g); } catch (e) { /* private window: this visit only */ } applySeg(); };
+const setSeg = (g) => { SKION = g === 'ski'; if (!SKION) { try { localStorage.setItem(SEGK, g); } catch (e) { /* private window: this visit only */ } } applySeg(); };
+// Leaving the pipeline drops the ski filter before anything else renders.
+const skiCheck = () => { if (SKION && !onPipe()) { SKION = false; applySeg(); } };
 applySeg();
 const PJ = (id) => ALL.find((p) => p.id === id);
 const FIRM = new Map(P.firms.map((f) => [f.k, f]));
@@ -481,6 +487,7 @@ const cc = (p) => { const [wt, wcl] = wstat(p);
    <a class="ccn" href="#/p/${p.id}">${esc(p.n)}</a><div class="pa">${esc(CITY(p.city).city)} · ${CAT[p.c]} · ${esc(when(p))}</div>${meter(p)}
    ${p.why ? `<p class="ccw">${esc(p.why)}</p>` : ''}${who(p)}<a class="ccr" href="#/p/${p.id}">Lead report →</a></article>`; };
 function today() {
+  skiCheck();
   const mk = myMkt(), ms = SH.markets.filter((m) => P.projects.some((p) => p.m === m.id)), inM = (p) => mk === 'all' || p.m === mk;
   const top = active().filter(inM).sort((a, b) => score(b) - score(a)).slice(0, 6);
   const t = tload(), fol = Object.keys(t).filter((id) => PJ(id) && inM(PJ(id)) && t[id].due && !['Won', 'Lost'].includes(t[id].stage)).sort((a, b) => t[a].due.localeCompare(t[b].due)).slice(0, 6);
@@ -724,5 +731,5 @@ function pdfFirms(m) {
   const fs = P.firms.filter((f) => n[f.k]).sort((a, b) => (b.key ? 1 : 0) - (a.key ? 1 : 0) || n[b.k] - n[a.k]).slice(0, 30);
   return fs.length ? `<div class="xwrap"><table class="xtab"><thead><tr><th>Firm</th><th>Kind</th><th>Projects</th><th>Contact</th></tr></thead><tbody>${fs.map((f) => `<tr><td><b>${esc(f.n)}</b>${f.key ? ' <small>key account</small>' : ''}</td><td>${esc((f.kind || []).join(', '))}</td><td>${n[f.k]}</td><td>${esc([f.phone, f.web].filter(Boolean).join(' · '))}</td></tr>`).join('')}</tbody></table></div>` : '';
 }
-window.PV = { ALL, pdfCity, pdfFirms, manager, seg, setSeg, oppOf, money, pipe, spr, bind, cityBlock, today, search, searchBox, firm, myMkt, count: (f) => P.projects.filter(f).length, has: (c) => !!P.cities[c] };
+window.PV = { ALL, skiCheck, pdfCity, pdfFirms, manager, seg, setSeg, oppOf, money, pipe, spr, bind, cityBlock, today, search, searchBox, firm, myMkt, count: (f) => P.projects.filter(f).length, has: (c) => !!P.cities[c] };
 })();

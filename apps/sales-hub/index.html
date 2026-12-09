@@ -613,6 +613,7 @@ window.SHX = { esc, lnk, host, M, CLIM, homeBtn, citiesOf };
 const s1 = document.createElement('script'); s1.src = 'pipe.js'; s1.onload = () => { PV.bind(route); route(); }; document.body.appendChild(s1);
 const view = document.getElementById('view');
 function route() {
+  if (window.PV && PV.skiCheck) PV.skiCheck(); // the ski filter lives in the pipeline only
   const h = (location.hash || '#/').slice(2).split('/');
   let html;
   const PVx = window.PV;
