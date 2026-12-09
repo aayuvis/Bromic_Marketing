@@ -183,6 +183,7 @@ ol.ag{margin:6px 0 0;padding-left:20px}ol.ag li{margin-bottom:4px}
 .gsearch input{width:100%;font:400 16px var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--ink);border-radius:999px;padding:13px 18px 13px 42px}
 .gsearch input:focus{outline:2px solid var(--flame);outline-offset:1px}
 .gres:empty{display:none}.gres{grid-column:1/-1;border:1px solid var(--line);background:var(--card);padding:6px 14px 12px;margin-top:-6px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:4px 24px;box-shadow:0 12px 30px rgba(0,0,0,.08)}
+.tterr{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-bottom:16px}.tterr a{display:block;border:1px solid var(--line);background:var(--card);padding:12px 14px;text-decoration:none;color:inherit}.tterr a:hover{border-color:var(--ink)}.tterr i,.tdot{display:inline-block;width:10px;height:10px;margin-right:6px;vertical-align:0}.tterr b{font-weight:600}.tterr small{display:block;color:var(--steel);font-size:12px;margin-top:2px}
 .sseg{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.sseg .cat{font-size:13px;padding:5px 12px}
 .sg2{padding-top:8px}.sg2 .lbl small{color:var(--flame-ink);margin-left:4px}
 .sr{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}.sr:last-child{border-bottom:0}
@@ -513,7 +514,7 @@ function home() {
       ${multi ? `<div class="legend">${mk.terr.map(([k, n], i) => `<a class="lg" href="#/m/${mk.id}/commercial/${k}"><i style="background:${TC[i]}"></i>${esc(n)} · ${citiesOf(mk.id, k).length} cities</a>`).join('')}</div>` : ''}</div>
       <div><div class="segs">${seg('commercial', 'Commercial')}${seg('residential', 'Residential')}</div>${hasSki(mk.id) ? `<a class="skil" href="#/m/${mk.id}/ski">Commercial · Ski resorts: ${citiesOf(mk.id, null, 'ski').length} resorts, ${projOf(mk.id, true)} projects →</a>` : ''}<a class="btn pdfb" href="#/x/${mk.id}">Export ${esc(mk.n)} as PDF</a>
       ${mk.id === 'au' ? `<a class="btn deskb" href="#/pipe/au/accounts">Accounts · ${AU.length} researched →</a>` : ''}
-      <div class="tcard"><div class="lbl" style="color:var(--steel)">Priority cities</div>${cityRows(list, 'commercial')}</div></div></div>`;
+      <div class="tcard"><div class="lbl" style="color:var(--steel)">Priority cities</div>${cityRows(list, 'commercial', mk)}</div></div></div>`;
   }
   // The map sits under My market and the counts, above the calls (owner, 8 Dec 2026).
   const td = window.PV ? PV.today() : '', ti = td.indexOf('<section class="today">'), tTop = ti < 0 ? td : td.slice(0, ti), tRest = ti < 0 ? '' : td.slice(ti);
@@ -541,11 +542,13 @@ function market(m, seg, t) {
   <div class="head"><div><div class="lbl">${esc(mk.n)} · ${seg === 'ski' ? 'Commercial · Ski resorts' : SEGN[seg]}</div><h1 style="font-size:clamp(32px,4vw,48px)">${esc(multi && t ? tName : mk.n)}</h1><div class="sub">${multi ? `${mk.terr.length} territories (proposed). ${t ? 'Its priority cities, in order.' : 'Choose a territory on the map.'}` : (seg === 'ski' ? 'Its ski resorts, in order.' : 'One territory. Its priority cities, in order.')}</div></div><div class="phr">${segNav(`#/m/${m}`, seg, m)}<a class="btn" href="#/x/${m}">Export PDF</a></div></div>${window.OVV ? OVV.tabs(OVV.parse(multi && t ? m + '--' + t : m), seg === 'residential' ? 'res' : 'com') : ''}${subNav(m, seg)}
   <div class="mlay"><div><div class="map" id="map">${mapSvg(m, seg, t)}</div>
    ${multi ? `<div class="legend">${mk.terr.map(([k, n], i) => `<button data-t="${k}" aria-pressed="${t === k}"><i style="background:${TC[i]}"></i>${esc(n)} · ${citiesOf(m, k, seg).length} cities</button>`).join('')}</div>` : ''}</div>
-   <div>${multi && !t ? mk.terr.map(([k, n], i) => { const cs = citiesOf(m, k, seg); return `<div class="tcard" style="margin-bottom:22px"><a href="#/m/${m}/${seg}/${k}" style="text-decoration:none"><div class="lbl" style="color:var(--steel)"><i style="display:inline-block;width:10px;height:10px;background:${TC[i]};margin-right:6px"></i>Territory</div><h2>${esc(n)}</h2></a><div class="sub" style="font-size:14px">${cs.length} priority cities · ${cs.reduce((s, c) => s + accOf(c, seg).length, 0)} named ${seg} accounts</div>${cityRows(cs, seg)}</div>`; }).join('')
+   <div>${multi && !t ? `<div class="tterr">${mk.terr.map(([k, n], i) => { const cs = citiesOf(m, k, seg); return `<a href="#/m/${m}/${seg}/${k}"><i style="background:${TC[i]}"></i><b>${esc(n)}</b><small>${cs.length} cities · ${cs.reduce((s, c) => s + nProj(c.id, seg), 0).toLocaleString()} projects</small></a>`; }).join('')}</div><div class="tcard"><div class="lbl" style="color:var(--steel)">${seg === 'ski' ? 'Ski resorts' : 'Priority cities'} · most projects first</div>${cityRows(citiesOf(m, null, seg), seg, mk)}</div>`
      : `<div class="tcard"><div class="lbl" style="color:var(--steel)">${seg === 'ski' ? 'Ski resorts' : 'Priority cities'}</div>${cityRows(list, seg)}</div>`}</div></div>`;
 }
-function cityRows(cs, seg) {
-  return cs.map((c) => `<a class="city" href="#/c/${c.id}/${seg}"><span class="pr p${c.priority}" title="Priority ${c.priority}">${c.priority}</span><span><b>${esc(c.city)}</b><span class="m">${esc(c.season ? 'Heat season ' + c.season : '')}${c.population ? ' · ' + esc(c.population.text.split('(')[0].trim()) : ''}</span></span><span class="n">${accOf(c, seg).length} accounts · ${nProj(c.id, seg).toLocaleString()} project${nProj(c.id, seg) === 1 ? '' : 's'} →</span></a>`).join('') || '<p class="empty">No cities yet.</p>';
+function cityRows(cs, seg, mk) {
+  // With a market's territories in one list, each row names its territory (owner, 9 Dec 2026: one order, most projects first).
+  const tn = (c) => { if (!mk || mk.terr.length < 2) return ''; const i = mk.terr.findIndex((x) => x[0] === c.t); return i < 0 ? '' : `<i class="tdot" style="background:${TC[i]}" title="${esc(mk.terr[i][1])}"></i>${esc(mk.terr[i][1])} · `; };
+  return cs.map((c) => `<a class="city" href="#/c/${c.id}/${seg}"><span class="pr p${c.priority}" title="Priority ${c.priority}">${c.priority}</span><span><b>${esc(c.city)}</b><span class="m">${tn(c)}${esc(c.season ? 'Heat season ' + c.season : '')}${c.population ? ' · ' + esc(c.population.text.split('(')[0].trim()) : ''}</span></span><span class="n">${accOf(c, seg).length} accounts · ${nProj(c.id, seg).toLocaleString()} project${nProj(c.id, seg) === 1 ? '' : 's'} →</span></a>`).join('') || '<p class="empty">No cities yet.</p>';
 }
 
 // Sizing (templates/calculation-model.md): 20 ft² a seat; heaters = area ÷ (coverage × cover × climate). Coverage from Bromic product data (US);
