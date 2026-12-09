@@ -467,6 +467,8 @@ const M = (id) => SH.markets.find((m) => m.id === id);
 // Cities are listed by the projects we track in them, most first (owner, 9 Dec 2026: "order cities by number of projects"),
 // then by priority and name, so a city with no projects yet sits at the foot of its list.
 let NPC; const nProj = (id, seg) => { if (!NPC) { NPC = {}; const all = (window.PV && PV.ALL) || (window.PIPE ? PIPE.projects : []); for (const p of all) { const r = p.c === 'L' || p.c === 'M' ? 'res' : 'com', o = NPC[p.city] || (NPC[p.city] = { res: 0, com: 0 }); o[r]++; } } const o = NPC[id] || { res: 0, com: 0 }; return seg === 'residential' ? o.res : seg ? o.com : o.res + o.com; };
+// Every other list of cities follows the same order: most projects first (all segments), then priority.
+if (window.SH) SH.cities.sort((a, b) => nProj(b.id) - nProj(a.id) || a.priority - b.priority || a.city.localeCompare(b.city));
 const citiesOf = (m, t, seg) => SH.cities.filter((c) => c.m === m && (!t || c.t === t) && (!seg || (seg === 'ski') === !!c.ski)).sort((a, b) => nProj(b.id, seg) - nProj(a.id, seg) || a.priority - b.priority || a.city.localeCompare(b.city));
 // Australian commercial accounts come from the Spec Desk (each a real, sourced account); matched to a city by name.
 const AUCITY = { sydney: ['Sydney'], brisbane: ['Brisbane'], 'gold-coast': ['Gold Coast'], canberra: ['Canberra'], melbourne: ['Melbourne'], adelaide: ['Adelaide'], perth: ['Perth', 'Fremantle'], hobart: ['Hobart'] };
