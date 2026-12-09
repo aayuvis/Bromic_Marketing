@@ -355,6 +355,58 @@ body.ondesk .wrap#view{max-width:none;padding:0}
 .aadd{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.aadd input{padding:8px 10px;border:1px solid var(--line-2);border-radius:6px;font:inherit;font-size:13px;background:var(--card);color:var(--ink)}
 .atab select{max-width:220px}.atab tr.aterr td{border-top:1px solid var(--ink)}.atab tr.acity td:first-child{padding-left:22px;color:var(--ink-2)}
 .glance select{display:block;margin:4px 0;padding:6px 8px;font:inherit;font-size:13px;max-width:100%}
+
+/* Market overview (owner, 9 Dec 2026) */
+.ovns{display:inline-flex;gap:2px;border:1px solid var(--line-2);border-radius:999px;padding:3px;margin:0 0 12px}.ovns a{padding:6px 12px;border-radius:999px;font:600 10px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--steel)}.ovns a[aria-current]{background:var(--ink);color:var(--paper)}
+.ovtabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin:6px 0 18px;overflow-x:auto;scrollbar-width:none}
+.ovtabs a{padding:10px 14px;font:600 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--steel);border-bottom:2px solid transparent;white-space:nowrap}
+.ovtabs a:hover{color:var(--ink)}.ovtabs a[aria-current]{color:var(--ink);border-bottom-color:var(--flame)}
+.ovh{max-width:860px;font-size:18px;color:var(--ink-2)}
+.ovsec{margin-top:34px}
+.ovsize{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line);margin-bottom:18px}
+.ovsize>div{padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ovsize .k{font:600 10px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--steel)}
+.ovsize .v{font-family:var(--serif);font-size:22px;line-height:1.2;margin:6px 0 4px}
+.ovs{font-size:11px;color:var(--steel);text-decoration:none;border-bottom:1px dotted var(--line-2);white-space:nowrap}.ovs:hover{color:var(--flame-ink)}
+.ovv{font:600 10px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--flame-ink);border:1px solid var(--flame);padding:3px 6px}
+.ovnums{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:8px 0 22px}
+.ovnums div{border-top:2px solid var(--ink);padding-top:8px}.ovnums b{display:block;font:400 30px/1 var(--serif)}.ovnums span{font-size:12px;color:var(--steel)}
+.ovcols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.ovbars{display:grid;gap:7px}.ovb{display:grid;grid-template-columns:minmax(110px,170px) 1fr 54px;gap:10px;align-items:center;font-size:14px;text-decoration:none}
+.ovb .bar{height:10px;background:var(--paper-2)}.ovb .bar i{display:block;height:100%;background:var(--ink)}a.ovb:hover .bar i{background:var(--flame)}
+.ovb .v{text-align:right;font-variant-numeric:tabular-nums;color:var(--ink-2)}.ovb small{color:var(--steel);font-size:11px}
+.ovwhere{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 30px}
+.ovwhere>div{display:grid;grid-template-columns:38px 1fr;gap:10px;border-top:1px solid var(--line);padding-top:12px}
+.ovwhere .n{font:400 26px/1 var(--serif);color:var(--flame)}.ovwhere p{margin:4px 0 0;font-size:15px}
+.ovseg{margin-left:8px;font:600 9px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:3px 6px;border:1px solid var(--line-2);color:var(--steel);vertical-align:2px}
+.ovseg.res{border-color:#2F6690;color:#2F6690}.ovseg.com{border-color:var(--flame);color:var(--flame-ink)}
+.ovtr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.ovtr.one{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ovtr .lbl{margin-bottom:6px}.ovt{border-top:1px solid var(--line);padding:10px 0}.ovt b{font-weight:600}.ovt p{margin:4px 0 0;font-size:14.5px;color:var(--ink-2)}
+.ovseason{margin:18px 0 0;padding:12px 16px;background:var(--paper-2);font-size:15px}
+.ovnet{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;align-items:start}
+.ovnetc{border:1px solid var(--line);background:var(--card)}
+svg.net{display:block;width:100%;height:auto}
+svg.net line{stroke:var(--ink);stroke-linecap:round;transition:opacity .15s}svg.net line.w1{opacity:.16}svg.net line.w2{opacity:.38}svg.net line.w3{opacity:.7;stroke:var(--flame)}
+svg.net .nd{cursor:pointer;outline:none}svg.net .nd circle{stroke:var(--card);stroke-width:1.5;transition:opacity .15s}
+svg.net .nd:focus circle,svg.net .nd.me circle{stroke:var(--ink);stroke-width:3}
+svg.net text{font:600 10.5px var(--sans);fill:var(--ink);text-anchor:middle;paint-order:stroke;stroke:var(--card);stroke-width:3.5px;pointer-events:none}
+svg.net.hov line{opacity:.06}svg.net.hov line.hl{opacity:.95;stroke:var(--flame)}
+svg.net.foc line{opacity:.04}svg.net.foc line.on{opacity:.95;stroke:var(--flame)}svg.net.foc .nd circle{opacity:.18}svg.net.foc .nd text{opacity:.25}svg.net.foc .nd.on circle,svg.net.foc .nd.on text{opacity:1}
+.ovleg{display:flex;flex-wrap:wrap;gap:6px 14px;padding:10px 14px;border-top:1px solid var(--line);font-size:12px;color:var(--ink-2)}
+.ovleg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.ovleg .ovlw i{width:22px;height:0;border-radius:0;border-top:2px solid var(--ink);vertical-align:3px}.ovleg .ovlw i.w1{opacity:.25}.ovleg .ovlw i.w2{opacity:.5;border-top-width:3px}.ovleg .ovlw i.w3{border-top:4px solid var(--flame)}
+.ovside{border-top:1px solid var(--ink);padding-top:10px;max-height:720px;overflow:auto}.ovside h4{font:400 24px/1.15 var(--serif);margin:4px 0 0}
+.ovhub{display:grid;grid-template-columns:10px 1fr 46px 22px;gap:8px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:8px 0;cursor:pointer}
+.ovhub:hover b{color:var(--flame-ink)}.ovhub>i{width:10px;height:10px;border-radius:50%}.ovhub b{display:block;font-weight:600;font-size:13.5px;line-height:1.25}.ovhub small{display:block;font-size:11.5px;color:var(--steel)}
+.ovhub .bar{height:6px;background:var(--paper-2)}.ovhub .bar i{display:block;height:100%;background:var(--ink)}.ovhub em{font-style:normal;font-variant-numeric:tabular-nums;text-align:right;font-size:13px}
+.ovhub.p{grid-template-columns:10px 1fr 22px}
+.ovpairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 30px}
+.ovpair{display:grid;grid-template-columns:1fr 130px 1fr;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding:8px 0;font-size:13.5px}
+.ovpair a{text-decoration:none;font-weight:600}.ovpair a:last-child{text-align:right}.ovpair a:hover{color:var(--flame-ink)}.ovpair a i{display:inline-block;width:9px;height:9px;border-radius:50%;margin:0 6px}
+.ovpair .link{text-align:center}.ovpair .link .bar{display:block;height:4px;background:var(--paper-2)}.ovpair .link .bar i{display:block;height:100%;background:var(--ink);margin:0 auto}.ovpair .s3 .bar i{background:var(--flame)}.ovpair small{font-size:11px;color:var(--steel)}
+.ovfoot{margin-top:34px;font-size:13px;border-top:1px solid var(--line);padding-top:12px}
+@media (max-width:980px){.ovnet,.ovcols,.ovwhere,.ovtr,.ovtr.one,.ovpairs{grid-template-columns:minmax(0,1fr)}.ovnums{grid-template-columns:repeat(3,minmax(0,1fr))}.ovside{max-height:none}}
+@media (max-width:640px){.ovpair{grid-template-columns:1fr;gap:2px}.ovpair a:last-child{text-align:left}.ovpair .link{text-align:left}.ovb{grid-template-columns:minmax(90px,120px) 1fr 44px}}
 </style>
 </head>
 <body>
@@ -377,6 +429,8 @@ body.ondesk .wrap#view{max-width:none;padding:0}
 <script src="world.js"></script>
 <script src="training.js"></script>
 <script src="train.js"></script>
+<script src="overviews.js"></script>
+<script src="overview.js"></script>
 <script>
 {
 const SH = window.SH, AU = window.AU_ACC || [];
@@ -458,7 +512,7 @@ function market(m, seg, t) {
   const list = citiesOf(m, selT, seg);
   const tName = selT ? mk.terr.find((x) => x[0] === selT)[1] : 'All territories';
   return `<div class="crumbs">${homeBtn}${multi && t ? `<a class="btn" href="#/m/${m}/${seg}">All of ${esc(mk.n)}</a>` : ''}</div>
-  <div class="head"><div><div class="lbl">${esc(mk.n)} · ${seg === 'ski' ? 'Commercial · Ski resorts' : SEGN[seg]}</div><h1 style="font-size:clamp(32px,4vw,48px)">${esc(multi && t ? tName : mk.n)}</h1><div class="sub">${multi ? `${mk.terr.length} territories (proposed). ${t ? 'Its priority cities, in order.' : 'Choose a territory on the map.'}` : (seg === 'ski' ? 'Its ski resorts, in order.' : 'One territory. Its priority cities, in order.')}</div></div><div class="phr">${segNav(`#/m/${m}`, seg, m)}<a class="btn" href="#/x/${m}">Export PDF</a></div></div>${subNav(m, seg)}
+  <div class="head"><div><div class="lbl">${esc(mk.n)} · ${seg === 'ski' ? 'Commercial · Ski resorts' : SEGN[seg]}</div><h1 style="font-size:clamp(32px,4vw,48px)">${esc(multi && t ? tName : mk.n)}</h1><div class="sub">${multi ? `${mk.terr.length} territories (proposed). ${t ? 'Its priority cities, in order.' : 'Choose a territory on the map.'}` : (seg === 'ski' ? 'Its ski resorts, in order.' : 'One territory. Its priority cities, in order.')}</div></div><div class="phr">${segNav(`#/m/${m}`, seg, m)}<a class="btn" href="#/x/${m}">Export PDF</a></div></div>${window.OVV ? OVV.tabs(OVV.parse(multi && t ? m + '--' + t : m), seg === 'residential' ? 'res' : 'com') : ''}${subNav(m, seg)}
   <div class="mlay"><div><div class="map" id="map">${mapSvg(m, seg, t)}</div>
    ${multi ? `<div class="legend">${mk.terr.map(([k, n], i) => `<button data-t="${k}" aria-pressed="${t === k}"><i style="background:${TC[i]}"></i>${esc(n)} · ${citiesOf(m, k, seg).length} cities</button>`).join('')}</div>` : ''}</div>
    <div>${multi && !t ? mk.terr.map(([k, n], i) => { const cs = citiesOf(m, k, seg); return `<div class="tcard" style="margin-bottom:22px"><a href="#/m/${m}/${seg}/${k}" style="text-decoration:none"><div class="lbl" style="color:var(--steel)"><i style="display:inline-block;width:10px;height:10px;background:${TC[i]};margin-right:6px"></i>Territory</div><h2>${esc(n)}</h2></a><div class="sub" style="font-size:14px">${cs.length} priority cities · ${cs.reduce((s, c) => s + accOf(c, seg).length, 0)} named ${seg} accounts</div>${cityRows(cs, seg)}</div>`; }).join('')
@@ -492,7 +546,7 @@ function city(id, seg) {
   const ini = (n) => n.replace(/[^A-Za-z ]/g, ' ').split(' ').filter(Boolean).slice(0, 2).map((x) => x[0].toUpperCase()).join('');
   return `<div class="crumbs">${homeBtn}<a class="btn" href="#/m/${c.m}/${seg}${multi ? '/' + c.t : ''}">← ${esc(multi ? tn : mk.n)}</a></div>
   <div class="head"><div><div class="lbl">${esc(mk.n)} · ${esc(tn)} · ${seg === 'ski' ? 'Commercial · Ski resort' : SEGN[seg]}</div><h1 style="font-size:clamp(34px,4.4vw,52px)">${esc(c.city)}</h1></div>${c.ski ? '' : segNav(`#/c/${c.id}`, seg, 'none')}</div>
-  <div class="facts"><div><div class="k">Priority</div><div class="v">${c.priority} of 3</div></div><div><div class="k">Population</div><div class="v">${esc(c.population ? c.population.text : 'To find')}</div></div><div><div class="k">Heat season</div><div class="v">${esc(c.season || 'To confirm')}</div></div><div><div class="k">Climate (sizing)</div><div class="v">${CLIM[c.clim || 'cool'][0]}</div></div><div><div class="k">Named accounts</div><div class="v">${acc.length}</div></div><div><div class="k">Heater rules found</div><div class="v">${(c.regs || []).length || 'None found'}</div></div></div>
+  ${window.OVV ? OVV.tabs(OVV.parse(c.id), seg === 'residential' ? 'res' : 'com') : ''}<div class="facts"><div><div class="k">Priority</div><div class="v">${c.priority} of 3</div></div><div><div class="k">Population</div><div class="v">${esc(c.population ? c.population.text : 'To find')}</div></div><div><div class="k">Heat season</div><div class="v">${esc(c.season || 'To confirm')}</div></div><div><div class="k">Climate (sizing)</div><div class="v">${CLIM[c.clim || 'cool'][0]}</div></div><div><div class="k">Named accounts</div><div class="v">${acc.length}</div></div><div><div class="k">Heater rules found</div><div class="v">${(c.regs || []).length || 'None found'}</div></div></div>
   <p class="why"><b>Why ${esc(c.city)}:</b> ${esc(c.why)}</p>${c.climate ? `<p class="sub" style="margin:0">${esc(c.climate.text)} ${lnk(c.climate.src)}</p>` : ''}
   <div class="g2">
    <section><h3>The ${seg === 'residential' ? 'outdoor-living market' : seg === 'ski' ? 'mountain hospitality scene' : 'hospitality scene'} <span class="l">${SEGN[seg].toLowerCase()}</span></h3><p style="margin:0">${esc(S.scene || 'To research.')}</p>
@@ -565,17 +619,19 @@ function route() {
   else if (h[0] === 'lead' && PVx) html = PVx.leader();
   else if (h[0] === 'mgr' && PVx) html = PVx.manager(h[1], h[2], h[3]);
   else if (h[0] === 's' && PVx) html = `<div class="crumbs">${homeBtn}</div><div class="head"><div><div class="lbl">Search</div><h1 style="font-size:clamp(32px,4vw,48px)">Find anyone, anything</h1><div class="sub">Projects, people, firms and cities across every market.</div></div></div>${PVx.searchBox(true)}`;
+  else if (h[0] === 'o' && window.OVV) html = OVV.page(h[1] || 'au', h[2]);
   else if (h[0] === 'm') html = market(h[1], ['residential', 'ski'].includes(h[2]) ? h[2] : 'commercial', h[3]);
   else if (h[0] === 'c') html = city(h[1], ['residential', 'ski'].includes(h[2]) ? h[2] : 'commercial');
   else if (h[0] === 'x') html = countryPdf(h[1]);
   else html = home();
-  const same = route.last === location.hash; route.last = location.hash; view.innerHTML = html; if (!same) window.scrollTo(0, 0);
+  const same = route.last === location.hash || (h[0] === 'o' && (route.last || '').split('/').slice(0, 3).join('/') === location.hash.split('/').slice(0, 3).join('/')); route.last = location.hash; view.innerHTML = html; if (!same) window.scrollTo(0, 0);
+  if (h[0] === 'o' && window.OVV) OVV.bind(view);
   document.documentElement.style.setProperty('--hh', document.querySelector('.top').offsetHeight + 'px');
   document.body.classList.toggle('onspr', h[0] === 'p');
   const pp = document.querySelector('.sw.pp'); if (pp && PVx) pp.href = `#/pipe/${PVx.myMkt()}/hot`;
   document.querySelectorAll('.top .sw').forEach((a) => a.toggleAttribute('aria-current', a.getAttribute('href') === '#/' + h[0] || (h[0] === 'pipe' && a.classList.contains('pp'))));
   if (h[0] === 's') { const g = document.getElementById('gq'); if (g) g.focus(); }
-  document.title = (h[0] === 'p' && window.PIPE ? 'Lead report: ' + ((window.PIPE.projects.find((x) => x.id === h[1]) || {}).n || '') + ' · ' : h[0] === 'pipe' ? 'Spec Pipeline · ' : '') + (h[0] === 'c' ? (SH.cities.find((x) => x.id === h[1]) || {}).city + ' · ' : h[0] === 'm' ? (M(h[1]) || {}).n + ' · ' : '') + 'Bromic Business Development Hub';
+  document.title = (h[0] === 'p' && window.PIPE ? 'Lead report: ' + ((window.PIPE.projects.find((x) => x.id === h[1]) || {}).n || '') + ' · ' : h[0] === 'pipe' ? 'Spec Pipeline · ' : h[0] === 'o' ? 'Market overview · ' : '') + (h[0] === 'c' ? (SH.cities.find((x) => x.id === h[1]) || {}).city + ' · ' : h[0] === 'm' ? (M(h[1]) || {}).n + ' · ' : '') + 'Bromic Business Development Hub';
 }
 document.querySelector('.segsw').addEventListener('click', (e) => {
   const b = e.target.closest('[data-seg]'); if (!b || !window.PV) return; PV.setSeg(b.dataset.seg);
