@@ -439,6 +439,12 @@ svg.net.foc .nd{opacity:.18}svg.net.foc .nd.on{opacity:1}
 .yt-filt{display:flex;flex-direction:column;gap:10px;margin:0 0 16px}.yt-f{display:flex;gap:6px;flex-wrap:wrap}.yt-f button{border:1px solid var(--line-2);background:var(--card,transparent);color:var(--ink);border-radius:999px;padding:7px 12px;font:500 12px var(--sans);cursor:pointer}.yt-f button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}.yt-f small{color:var(--steel)}.yt-f button[aria-pressed=true] small{color:var(--paper)}#ytq{max-width:420px;padding:10px 12px;border:1px solid var(--line-2);border-radius:8px;font:14px var(--sans);background:var(--paper);color:var(--ink)}
 .yt-seg td{vertical-align:top;font-size:13px}.yt-seg .sub{font-size:11px}.yt-src{font-size:13px;line-height:1.7}.reg{padding:10px 0;border-bottom:1px solid var(--line);font-size:13.5px}
 @media (max-width:900px){.yt-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.yt-fit,.yt-g2{grid-template-columns:minmax(0,1fr)}.yt-bar{grid-template-columns:minmax(80px,110px) 1fr 40px}.yt-bar .s{display:none}}
+.cx-wrap{border:1px solid var(--line);border-radius:10px;padding:10px 12px 4px;margin:14px 0 8px;overflow-x:auto}.cx-wrap svg{display:block;width:100%;min-width:720px;height:auto}.cx-h{display:flex;justify-content:space-between;font:600 10.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--steel);padding:4px 6px 6px;min-width:720px}
+.cx-e{fill:none;stroke:var(--flame);opacity:.32;transition:opacity .15s}.cx.hi .cx-e{opacity:.06}.cx.hi .cx-e.on{opacity:.9}.cx-n circle{fill:var(--ink)}.cx-n .cx-t{font:600 12.5px var(--sans);fill:var(--ink)}.cx-n .cx-s{font:400 10.5px var(--sans);fill:var(--steel)}.cx.hi .cx-n{opacity:.3}.cx.hi .cx-n.on{opacity:1}.cx a{cursor:pointer}.cx-n:hover .cx-t{text-decoration:underline}
+.cx-kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:6px 0 4px}.cx-kp div{border:1px solid var(--line);border-radius:8px;padding:10px 12px}.cx-kp b{display:block;font:400 26px/1.1 var(--serif,Didot,serif)}.cx-kp span{font-size:12px;color:var(--ink-2)}.cx-h2{font-size:22px;margin:26px 0 8px}.cx-h2 small{font:400 12px var(--sans);color:var(--steel)}.cx-tab td{vertical-align:top;font-size:13px}.cx-tab small{color:var(--steel)}
+.yt-ct td{vertical-align:top;font-size:13px}.yt-ct small{color:var(--steel)}.yt-role{display:inline-block;font:600 10.5px var(--sans);letter-spacing:.04em;padding:3px 7px;border-radius:999px;background:var(--flame-wash);color:var(--flame-ink);white-space:nowrap}
+.mrow.mar .mname small{color:var(--flame-ink)}
+@media (max-width:640px){.cx-kp{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -508,6 +514,9 @@ function worldSvg() {
    ${SH.markets.map((m) => W.mk[m.id] ? `<path class="wm ${status(m.id, 'commercial')[1] || 'todo'}" data-hm="${m.id}" d="${W.mk[m.id]}"><title>${esc(m.n)}: ${citiesOf(m.id).length} priority cities</title></path>` : '').join('')}
    ${W.pins.map((p) => { const c = SH.cities.find((x) => x.id === p.id); return c ? `<a href="#/c/${c.id}/commercial"><circle class="wp p${c.priority}" cx="${p.x}" cy="${p.y}" r="${c.priority === 1 ? 3.6 : 2.6}"><title>${esc(c.city)}</title></circle></a>` : ''; }).join('')}</svg>`;
 }
+// Marine is a global market, listed after Central & Eastern Europe (owner, 10 Dec 2026); it opens the superyacht plan.
+const marineRow = () => { const Y = window.YACHT; if (!Y) return ''; const n = Y.accounts.reduce((s, a) => s + a.people.length, 0);
+  return `<div class="mrow mar"><a class="mname" href="#/y" style="text-decoration:none;color:inherit"><span class="mini" aria-hidden="true" style="display:inline-grid;place-items:center;width:34px;height:24px"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 16l2 4h14l2-4z"/><path d="M6 16V11h9l3 5"/><path d="M9 11V7h4l2 4"/></svg></span><span><b>Marine</b><small>Superyachts, global · ${Y.accounts.length} accounts · ${n} people</small></span></a><span class="mseg"><a class="chip" href="#/y/market">Market</a><a class="chip" href="#/y/contacts">Contacts</a><a class="chip" href="#/y/map">Connectors</a></span></div>`; };
 function home() {
   const sel = window.PV ? PV.myMkt() : 'all', mk = sel !== 'all' && M(sel);
   const ms = mk ? [mk] : SH.markets, cs = SH.cities.filter((c) => ms.some((m) => m.id === c.m));
@@ -518,7 +527,7 @@ function home() {
   let body;
   if (!mk) {
     body = `<div class="wlay"><div class="wmap">${worldSvg()}<div class="wkey"><span><i class="k live"></i>Accounts live</span><span><i class="k done"></i>Cities assessed</span><span><i class="k part"></i>In research</span><span><i class="k pin"></i>Priority city</span></div></div>
-     <div class="mlist">${SH.markets.map((m) => `<div class="mrow"><button class="mname" data-hm="${m.id}">${mini(m.id)}<span><b>${esc(m.n)}</b><small>${citiesOf(m.id).length} cities · ${projOf(m.id)} projects</small></span></button><span class="mseg">${chip(m.id, 'commercial')}${chip(m.id, 'residential')}</span></div>`).join('')}</div></div>`;
+     <div class="mlist">${SH.markets.map((m) => `<div class="mrow"><button class="mname" data-hm="${m.id}">${mini(m.id)}<span><b>${esc(m.n)}</b><small>${citiesOf(m.id).length} cities · ${projOf(m.id)} projects</small></span></button><span class="mseg">${chip(m.id, 'commercial')}${chip(m.id, 'residential')}</span></div>`).join('')}${marineRow()}</div></div>`;
   } else {
     const multi = mk.terr.length > 1, list = citiesOf(mk.id, null, 'commercial');
     const seg = (k, n) => { const [st, cls] = status(mk.id, k), cl = citiesOf(mk.id, null, k), acc = cl.reduce((s, c) => s + accOf(c, k).length, 0), np = k === 'residential' ? 0 : projOf(mk.id, false);
@@ -532,7 +541,7 @@ function home() {
   // The map sits under My market and the counts, above the calls (owner, 8 Dec 2026).
   const td = window.PV ? PV.today() : '', ti = td.indexOf('<section class="today">'), tTop = ti < 0 ? td : td.slice(0, ti), tRest = ti < 0 ? '' : td.slice(ti);
   return `${window.PV ? `<div class="hhero"><div><div class="lbl">Bromic Heating · Global business development</div><h1>BD Hub</h1><div class="sub">Who to call this week, what to say, and every market's plan.</div><nav class="qlinks" aria-label="More"><a href="#/mgr">Manager view</a><a href="#/pipe/au/accounts">Accounts</a><a href="#/y">Superyachts</a><a href="#/training">Training</a></nav></div>${PV.searchBox()}</div>${tTop}` : ''}
-  <div class="head mshead"><div><div class="lbl">Plan${mk ? ' · ' + esc(mk.n) : ' · All markets'}</div><h2 class="h2b">Markets &amp; Segments</h2><div class="sub">${mk ? `${esc(mk.n)}: ${terrTxt(mk)}, its segments and its priority cities. <button class="linkb" data-hm="all">See all markets</button>` : 'Ten markets by segment. Choose a market on the map or in the list.'}</div></div>${stats}</div>
+  <div class="head mshead"><div><div class="lbl">Plan${mk ? ' · ' + esc(mk.n) : ' · All markets'}</div><h2 class="h2b">Markets &amp; Segments</h2><div class="sub">${mk ? `${esc(mk.n)}: ${terrTxt(mk)}, its segments and its priority cities. <button class="linkb" data-hm="all">See all markets</button>` : 'Ten markets by segment, and Marine worldwide. Choose a market on the map or in the list.'}</div></div>${stats}</div>
   ${body}
   ${tRest}
   <p class="note">Status: <b>Accounts live</b>, researched accounts in the Accounts view (Australia commercial: 100); <b>Cities assessed</b>, every priority city has a sourced assessment and named accounts; <b>In research</b>, some cities still need accounts. Territories are proposed, to confirm with Sales leadership. Map: Natural Earth. Research from public sources, Dec 2026: check before use. Not reviewed.</p>`;

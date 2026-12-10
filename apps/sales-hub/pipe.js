@@ -128,7 +128,7 @@ const row = (p, rank) => { const [wt, wcl] = wstat(p);
 
 const norm2 = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 12);
 // ---------- pipeline ----------
-const TABS = [['hot', 'Hot list'], ['projects', 'Projects'], ['accounts', 'Accounts'], ['retrofit', 'Retrofit'], ['firms', 'Firm roll-up'], ['windows', 'Windows'], ['contacts', 'Contacts'], ['tracker', 'My pipeline'], ['method', 'Method & gaps']];
+const TABS = [['hot', 'Hot list'], ['projects', 'Projects'], ['accounts', 'Accounts'], ['retrofit', 'Retrofit'], ['firms', 'Firm roll-up'], ['windows', 'Windows'], ['contacts', 'Contacts'], ['links', 'Connectors'], ['tracker', 'My pipeline'], ['method', 'Method & gaps']];
 let F = { q: '', cat: 'all', s: 'all', hf: 0, o: 'score', da: 'all', ph: 'all', pl: false, pe: false };
 let LASTM = ''; // the market the rep came from (a pipeline scope or a lead report)
 const isKey = (f) => !!f.key || f.cities.length > 1;
@@ -172,7 +172,7 @@ function pipe(scope = 'all', tab = 'hot') {
   const isCity = !!P.cities[scope];
   const nCon = P.projects.filter((p) => inScope(p, scope)).reduce((n, p) => n + (p.contacts || []).length, 0);
   const stats = [[A.length, 'active projects', 'projects', 's:all'], [A.filter((p) => p.s === 'A').length, 'priority A', 'projects', 's:A'], [A.filter((p) => p.wc).length, 'window closing', 'projects', 's:wc'], [R.length, 'retrofit', 'retrofit', ''], [keys.length || firms.filter(isKey).length, 'key accounts', 'accounts', 'ak:key'], [nCon, 'people named', 'contacts', '']];
-  const body = { hot: () => vHot(A, scope), projects: () => vProjects(A), retrofit: () => vRetro(R), keys: () => vAccounts(A, scope, keys), accounts: () => vAccounts(A, scope, keys), firms: () => vFirms(firms, scope), windows: () => vWindows(A), tracker: () => vTracker(scope), contacts: () => vContacts(A.concat(R), scope), method: () => vMethod(scope) }[tab]();
+  const body = { hot: () => vHot(A, scope), projects: () => vProjects(A), retrofit: () => vRetro(R), keys: () => vAccounts(A, scope, keys), accounts: () => vAccounts(A, scope, keys), firms: () => vFirms(firms, scope), windows: () => vWindows(A), tracker: () => vTracker(scope), contacts: () => vContacts(A.concat(R), scope), links: () => vLinks(A.concat(R), scope), method: () => vMethod(scope) }[tab]();
   return `<div class="crumbs">${homeBtn}${isCity ? `<a class="btn" href="#/c/${scope}/commercial">← ${esc(CITY(scope).city)} assessment</a>` : ''}</div>
   <div class="head ph"><div><div class="lbl">Spec pipeline · ${esc(scopeName(scope))}</div><h1>${isCity ? esc(CITY(scope).city) + ' Pipeline' : 'Spec Pipeline'}</h1>
    <div class="sub">Real projects where heat can still be specified. Researched ${esc(P.built || 'Dec 2026')} from public sources.</div></div><div class="phr">${scopeSel(scope, tab)}<a class="btn" href="#/mgr">Manager view</a></div></div>
@@ -228,6 +228,68 @@ function vFirms(firms, scope) {
      ${(() => { const ppl = [...(f.people || []).map((c) => ({ ...c, status: c.status || 'firm lead' })), ...ps.flatMap((p) => (p.contacts || []).filter((c) => norm2(c.firm) === norm2(f.n)))].filter((c, i, a) => a.findIndex((x) => x.name === c.name) === i); return ppl.length ? `<div class="fpp">${ppl.slice(0, 4).map((c) => pcard(c, false)).join('')}</div>` : (f.roles ? `<div class="fx"><b>Ask for:</b> ${esc(f.roles)}</div>` : ''); })()}
      ${ps.length ? `<div class="fps">${ps.map((p) => `<a href="#/p/${p.id}">${badge(p)} ${esc(p.n)}</a>`).join('')}</div>` : ''}
      <div class="src">${f.src.slice(0, 2).map((u) => lnk(u)).join(' · ')}</div></article>`; }).join('') || '<p class="empty">No firms here yet.</p>'}</div>`;
+}
+
+// ---------- Connectors (owner, 10 Dec 2026): who works with whom, built from the firms named on each project and the enriched contacts ----------
+// A connector chart: design firms (architects, interiors, landscape) on the left, the owners, operators and builders they deliver for on the right,
+// one line per pair that shares a project (thicker = more projects). Then the firms that connect most, and the people named on more than one project.
+const cxCut = (t, n) => (t = String(t || '')).length > n ? t.slice(0, n - 1) + '…' : t;
+function cxChart(L, R, E, o = {}) { // L, R: [{k, n, sub, href}] in order; E: [{a, b, w, t}] (a in L, b in R)
+  const rh = 36, n = Math.max(L.length, R.length, 1), H = n * rh + 24, W = 960, x1 = 330, x2 = 630;
+  const pos = (arr) => new Map(arr.map((x, i) => [x.k, 18 + (n - arr.length) * rh / 2 + i * rh + rh / 2]));
+  const yL = pos(L), yR = pos(R), mx = Math.max(1, ...E.map((e) => e.w));
+  const node = (x, side, y) => `<a href="${esc(x.href || '#')}"><g class="cx-n" data-k="${esc(x.k)}"><circle cx="${side ? x2 : x1}" cy="${y}" r="5.5"/>
+    <text x="${side ? x2 + 12 : x1 - 12}" y="${y - 2}" text-anchor="${side ? 'start' : 'end'}" class="cx-t">${esc(cxCut(x.n, 38))}</text>
+    <text x="${side ? x2 + 12 : x1 - 12}" y="${y + 12}" text-anchor="${side ? 'start' : 'end'}" class="cx-s">${esc(cxCut(x.sub, 46))}</text><title>${esc(x.n)}${x.sub ? ' · ' + esc(x.sub) : ''}</title></g></a>`;
+  return `<div class="cx-wrap"><div class="cx-h"><span>${esc(o.left || 'Design')}</span><span>${esc(o.right || 'Delivery')}</span></div>
+  <svg class="cx" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.label || 'Connector chart')}">
+  ${E.filter((e) => yL.has(e.a) && yR.has(e.b)).map((e) => { const a = yL.get(e.a), b = yR.get(e.b), m = (x1 + x2) / 2;
+    return `<path class="cx-e" data-a="${esc(e.a)}" data-b="${esc(e.b)}" d="M${x1},${a} C${m},${a} ${m},${b} ${x2},${b}" stroke-width="${1.2 + 5 * (e.w - 1) / Math.max(1, mx - 1)}"><title>${esc(e.t || '')}</title></path>`; }).join('')}
+  ${L.map((x) => node(x, 0, yL.get(x.k))).join('')}${R.map((x) => node(x, 1, yR.get(x.k))).join('')}</svg></div>`;
+}
+// Orders the right side by the average position of its partners on the left, so lines cross as little as possible.
+const cxOrder = (L, R, E) => { const iL = new Map(L.map((x, i) => [x.k, i])), bc = (k) => { const l = E.filter((e) => e.b === k && iL.has(e.a)); return l.length ? l.reduce((s, e) => s + iL.get(e.a) * e.w, 0) / l.reduce((s, e) => s + e.w, 0) : 1e9; };
+  return R.map((x) => [x, bc(x.k)]).sort((a, b) => a[1] - b[1]).map((x) => x[0]); };
+const DSIDE = new Set(['arch', 'interiors', 'landscape', 'local']), RLN = { arch: 'Architect', local: 'Local architect', interiors: 'Interiors', landscape: 'Landscape', developer: 'Developer', operator: 'Operator', gc: 'Builder' };
+const cxJunk = (n) => /applicant|not in the|not shown|not named|not stated|unknown|undisclosed|confidential|tbc\b/i.test(n || '');
+let LKQ = 'all';
+function vLinks(A, scope) {
+  const nodes = new Map(), pairs = new Map(), ppl = new Map();
+  const peopleOf = (f) => { const s = new Map(); for (const c of f.people || []) if (c.name) s.set(c.name.toLowerCase(), c); return s; };
+  for (const p of A) {
+    const fs = (p.firms || []).map(([r, k]) => [r, FIRM.get(k)]).filter(([, f]) => f && !cxJunk(f.n));
+    for (const [r, f] of fs) { let n = nodes.get(f.k); if (!n) nodes.set(f.k, n = { f, d: 0, o: 0, roles: new Set(), ps: new Set(), partners: new Set(), people: peopleOf(f) }); n.roles.add(r); n.ps.add(p.id); DSIDE.has(r) ? n.d++ : n.o++; }
+    for (const c of p.contacts || []) { if (!c.name) continue; const k = c.name.toLowerCase(); let x = ppl.get(k); if (!x) ppl.set(k, x = { c, ps: [] }); if (!x.ps.includes(p)) x.ps.push(p); if ((ST[c.status] ?? 3) < (ST[x.c.status] ?? 3)) x.c = c;
+      const fn = fs.find(([, f]) => norm2(f.n) === norm2(c.firm)); if (fn) nodes.get(fn[1].k).people.set(k, c); }
+    const Ld = fs.filter(([r]) => DSIDE.has(r)), Ro = fs.filter(([r]) => !DSIDE.has(r));
+    for (const [, a] of Ld) for (const [, b] of Ro) { if (a.k === b.k) continue; const k = a.k + '|' + b.k; let e = pairs.get(k); if (!e) pairs.set(k, e = { a: a.k, b: b.k, ps: [] }); if (!e.ps.includes(p)) e.ps.push(p); nodes.get(a.k).partners.add(b.k); nodes.get(b.k).partners.add(a.k); }
+  }
+  const N = [...nodes.values()], side = (n) => n.d >= n.o ? 'd' : 'o', conf = (n) => [...n.people.values()].filter((c) => c.status === 'confirmed').length;
+  const sc = (n) => n.partners.size * 2 + n.ps.size + Math.min(6, n.people.size) * 0.5;
+  const cap = P.cities[scope] ? 16 : 22;
+  const Lk = N.filter((n) => side(n) === 'd' && n.partners.size).sort((a, b) => sc(b) - sc(a)).slice(0, cap), keep = new Set(Lk.map((n) => n.f.k));
+  const Rk = N.filter((n) => side(n) === 'o' && [...n.partners].some((k) => keep.has(k))).sort((a, b) => sc(b) - sc(a)).slice(0, cap);
+  const E = [...pairs.values()].map((e) => ({ a: e.a, b: e.b, w: e.ps.length, t: `${nodes.get(e.a).f.n} + ${nodes.get(e.b).f.n}: ${e.ps.map((p) => p.n).join('; ')}` }));
+  const nd = (n) => ({ k: n.f.k, n: n.f.n, href: '#/f/' + encodeURIComponent(n.f.k), sub: `${[...n.roles].map((r) => RLN[r] || r).join(', ')} · ${n.ps.size} project${n.ps.size === 1 ? '' : 's'} · ${n.people.size} ${n.people.size === 1 ? 'person' : 'people'}` });
+  const Ln = Lk.map(nd), Rn = cxOrder(Ln, Rk.map(nd), E);
+  const top = N.filter((n) => n.partners.size + n.ps.size > 2).sort((a, b) => sc(b) - sc(a)).slice(0, 40);
+  const best = (n) => [...n.people.values()].sort((a, b) => (ST[a.status] ?? 3) - (ST[b.status] ?? 3) || !!b.phone - !!a.phone)[0];
+  const multi = [...ppl.values()].filter((x) => x.ps.length > 1 && !/\((studio|firm|owner|project mailbox|new business|hotel|no individual)/i.test(x.c.name)).sort((a, b) => b.ps.length - a.ps.length || (ST[a.c.status] ?? 3) - (ST[b.c.status] ?? 3));
+  const nPpl = ppl.size, nConf = [...ppl.values()].filter((x) => x.c.status === 'confirmed').length;
+  const q = LKQ;
+  return `<p class="intro">Who works with whom in ${esc(scopeName(scope))}: ${N.length} firms on ${A.length} projects, ${pairs.size} design-to-delivery pairings, ${nPpl} named people (${nConf} confirmed). One relationship on the left opens every partner it is joined to on the right. Click a firm for its page; hover a line for the projects behind it.</p>
+  <div class="cx-kp"><div><b>${pairs.size}</b><span>pairings</span></div><div><b>${N.filter((n) => n.partners.size > 1).length}</b><span>firms with 2+ partners</span></div><div><b>${multi.length}</b><span>people on 2+ projects</span></div><div><b>${N.filter((n) => n.people.size).length}</b><span>firms with a named person</span></div></div>
+  ${Ln.length ? cxChart(Ln, Rn, E, { left: 'Architects, interiors, landscape', right: 'Developers, operators, builders', label: 'Connector chart: design firms and the owners, operators and builders they work with' }) : '<p class="empty">No project here names both a designer and an owner, operator or builder yet.</p>'}
+  <h2 class="cx-h2">The firms that connect most <small>${top.length}</small></h2>
+  <div class="xwrap"><table class="xtab cx-tab"><thead><tr><th>Firm</th><th>Role</th><th>Projects</th><th>Works with</th><th>People</th><th>Call first</th></tr></thead><tbody>
+  ${top.map((n) => { const b = best(n), pt = [...n.partners].map((k) => nodes.get(k)).sort((x, y) => sc(y) - sc(x));
+    return `<tr><td><a href="#/f/${encodeURIComponent(n.f.k)}"><b>${esc(n.f.n)}</b></a></td><td>${[...n.roles].map((r) => RLN[r] || r).join(', ')}</td><td>${n.ps.size}</td>
+    <td>${pt.slice(0, 4).map((x) => `<a href="#/f/${encodeURIComponent(x.f.k)}">${esc(x.f.n)}</a>`).join(', ')}${pt.length > 4 ? ` +${pt.length - 4}` : ''}</td><td>${n.people.size}${conf(n) ? ` <small>(${conf(n)} confirmed)</small>` : ''}</td>
+    <td>${b ? `<b>${esc(b.name)}</b> <small>${esc(b.title || '')}</small>${b.phone ? `<br><a href="tel:${esc(String(b.phone).replace(/[^\d+]/g, ''))}">${esc(b.phone)}</a>` : n.f.phone ? `<br><a href="tel:${esc(String(n.f.phone).replace(/[^\d+]/g, ''))}">${esc(n.f.phone)}</a> <small>main</small>` : ''}` : n.f.phone ? `<small>Main line</small> <a href="tel:${esc(String(n.f.phone).replace(/[^\d+]/g, ''))}">${esc(n.f.phone)}</a>` : '<small>No one named yet</small>'}</td></tr>`; }).join('')}</tbody></table></div>
+  <h2 class="cx-h2">People named on more than one project <small>${multi.length}</small></h2>
+  ${multi.length ? `<div class="xwrap"><table class="xtab cx-tab"><thead><tr><th>Person</th><th>Firm</th><th>Projects</th><th>Contact</th><th>Status</th></tr></thead><tbody>${multi.slice(0, 80).map((x) => `<tr><td><b>${esc(x.c.name)}</b><br><small>${esc(x.c.title || '')}</small></td><td>${esc(x.c.firm || '')}</td><td>${x.ps.map((p) => `<a href="#/p/${p.id}">${esc(p.n)}</a>`).join('<br>')}</td>
+    <td>${[x.c.phone && `<a href="tel:${esc(String(x.c.phone).replace(/[^\d+]/g, ''))}">${esc(x.c.phone)}</a>`, x.c.email && `<a href="mailto:${esc(x.c.email)}">${esc(x.c.email)}</a>`, x.c.linkedin && `<a href="${esc(x.c.linkedin)}" target="_blank" rel="noopener">LinkedIn</a>`].filter(Boolean).join('<br>')}</td><td>${esc(x.c.status || '')}</td></tr>`).join('')}</tbody></table></div>` : '<p class="empty">No one is named on two projects here yet.</p>'}
+  <p class="note">Built from the firms each researched project names and the contacts found on public pages (project credits, DA documents, firm pages). A line means the two firms are named on the same project; it is not a claim about their contract. Not reviewed.</p>`;
 }
 // ---------- Accounts: the pipeline pivoted from projects to the firms behind them (owner, 8 Dec 2026) ----------
 // One row per firm with live projects in scope: how many, how hot, how big, who to call. Opens to its projects.
@@ -443,6 +505,10 @@ const csv = (scope) => {
 const toast = (m) => { let el = document.getElementById('toast'); if (!el) { el = document.createElement('div'); el.id = 'toast'; document.body.appendChild(el); } el.textContent = m; el.className = 'on'; clearTimeout(toast.t); toast.t = setTimeout(() => (el.className = ''), 2600); };
 function bind(rerender) {
   const v = document.getElementById('view');
+  const cxHi = (e, on) => { const g = e.target.closest && e.target.closest('.cx-n'); if (!g) return; const svg = g.closest('svg'), k = g.dataset.k; svg.classList.toggle('hi', on);
+    svg.querySelectorAll('.cx-e').forEach((p) => p.classList.toggle('on', on && (p.dataset.a === k || p.dataset.b === k)));
+    const ks = new Set([k]); if (on) svg.querySelectorAll('.cx-e.on').forEach((p) => { ks.add(p.dataset.a); ks.add(p.dataset.b); }); svg.querySelectorAll('.cx-n').forEach((n) => n.classList.toggle('on', on && ks.has(n.dataset.k))); };
+  v.addEventListener('mouseover', (e) => cxHi(e, true)); v.addEventListener('mouseout', (e) => cxHi(e, false));
   addEventListener('scroll', () => { const b = document.querySelector('.sbar'), g = document.querySelector('.glance'); if (b && g) b.classList.toggle('on', g.getBoundingClientRect().bottom < 0); }, { passive: true });
   v.addEventListener('submit', (e) => { const f = e.target.closest('form[data-asg-add]'); if (!f) return; e.preventDefault(); const n = f.n.value.trim(); if (!n) return; let id = slug(n), i = 2; while (REP(id)) id = slug(n) + '-' + i++; ASG.reps.push({ id, name: n, title: f.t.value.trim(), team: f.dataset.asgAdd }); aKeep(); rerender(); toast(n + ' added. Assign territories or opportunities below.'); });
   aLoad(rerender);
@@ -493,7 +559,7 @@ function today() {
   const top = active().filter(inM).sort((a, b) => score(b) - score(a)).slice(0, 6);
   const t = tload(), fol = Object.keys(t).filter((id) => PJ(id) && inM(PJ(id)) && t[id].due && !['Won', 'Lost'].includes(t[id].stage)).sort((a, b) => t[a].due.localeCompare(t[b].due)).slice(0, 6);
   const d0 = new Date().toISOString().slice(0, 10), A = active().filter(inM);
-  return `<div class="mchips" role="group" aria-label="My market"><span class="lbl" style="color:var(--steel)">My market</span>${[['all', 'All'], ...ms.map((m) => [m.id, m.n])].map(([k, n]) => `<button class="cat" data-hm="${k}" aria-pressed="${mk === k}">${esc(n)}</button>`).join('')}</div>
+  return `<div class="mchips" role="group" aria-label="My market"><span class="lbl" style="color:var(--steel)">My market</span>${[['all', 'All'], ...ms.map((m) => [m.id, m.n])].map(([k, n]) => `<button class="cat" data-hm="${k}" aria-pressed="${mk === k}">${esc(n)}</button>`).join('')}${window.YACHT ? '<a class="cat" href="#/y" style="text-decoration:none">Marine</a>' : ''}</div>
   <div class="kstrip">${[[A.filter((p) => p.wc).length, 'window closing', `#/pipe/${mk}/projects`, 's:wc'], [A.filter((p) => p.s === 'A').length, 'priority A', `#/pipe/${mk}/projects`, 's:A'], [retro().filter(inM).length, 'retrofit', `#/pipe/${mk}/retrofit`, ''], [P.projects.filter(inM).reduce((n, p) => n + (p.contacts || []).length, 0), 'people to call', `#/pipe/${mk}/contacts`, ''], [Object.keys(t).filter((id) => PJ(id) && inM(PJ(id))).length, 'in my pipeline', `#/pipe/${mk}/tracker`, '']].map(([n, l, h, kf]) => `<a href="${h}"${kf ? ` data-kf="${kf}"` : ''}><b>${n}</b><span>${l}</span></a>`).join('')}</div>
   <section class="today"><div class="th"><div><div class="lbl">This week</div><h2>Calls that can change a spec</h2></div><a class="btn" href="#/pipe/${mk}/hot">Full hot list →</a></div>
    <div class="cgrid">${top.map(cc).join('') || '<p class="empty">No projects researched in this market yet.</p>'}</div></section>
@@ -740,5 +806,5 @@ function pdfFirms(m) {
   const fs = P.firms.filter((f) => n[f.k]).sort((a, b) => (b.key ? 1 : 0) - (a.key ? 1 : 0) || n[b.k] - n[a.k]).slice(0, 30);
   return fs.length ? `<div class="xwrap"><table class="xtab"><thead><tr><th>Firm</th><th>Kind</th><th>Projects</th><th>Contact</th></tr></thead><tbody>${fs.map((f) => `<tr><td><b>${esc(f.n)}</b>${f.key ? ' <small>key account</small>' : ''}</td><td>${esc((f.kind || []).join(', '))}</td><td>${n[f.k]}</td><td>${esc([f.phone, f.web].filter(Boolean).join(' · '))}</td></tr>`).join('')}</tbody></table></div>` : '';
 }
-window.PV = { ALL, skiCheck, pdfCity, pdfFirms, manager, seg, setSeg, oppOf, money, pipe, spr, bind, cityBlock, today, search, searchBox, firm, myMkt, count: (f) => P.projects.filter(f).length, has: (c) => !!P.cities[c] };
+window.PV = { cxChart, cxOrder, ALL, skiCheck, pdfCity, pdfFirms, manager, seg, setSeg, oppOf, money, pipe, spr, bind, cityBlock, today, search, searchBox, firm, myMkt, count: (f) => P.projects.filter(f).length, has: (c) => !!P.cities[c] };
 })();

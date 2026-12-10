@@ -347,7 +347,7 @@ principals, and owners named on a permit stay. The Content Hub's no-names rule s
 ## Superyachts (owner, 10 Dec 2026: "do super yacht globally and segment the market by size and geography. Find key decision makers")
 
 `#/y` in the BD Hub (`apps/sales-hub/yacht.js`, data `yacht-data.js` = `window.YACHT`, built by `node apps/sales-hub/tools/build-yacht.mjs`
-from `apps/sales-hub/research/yacht/*.json`; linked from Home's quick links). Tabs: overview (fleet, order book, deliveries, refits,
+from `apps/sales-hub/research/yacht/*.json`). **Marine is a market** (owner, 10 Dec 2026: "Marine must be next to CEE"): Home's market list and the My market chips show it after Central & Eastern Europe, opening `#/y`. Tabs: overview, **market** (`#/y/market`: order book by size, country, type and builder, deliveries, fleet, refits, charter, trends), **contacts** (`#/y/contacts`: one table of every person by role in the decision, filters, CSV), **connector chart** (`#/y/map`: designers and owner's reps joined to the yards named on the same yacht), accounts; overview (fleet, order book, deliveries, refits,
 cruising grounds, owner nationality, refit hubs, trends; the decision chain), nine segments (size × geography, heaters a yacht
 labelled as estimates), decision makers (104 accounts by kind and region: new-build yards, refit yards, designers, owner reps and
 managers, contractors; each with people), targets and Bromic references, shows and rules (REG Yacht Code: gas limited, catalytic
@@ -355,3 +355,11 @@ banned), sources. The product is **Platinum Smart-Heat Electric Marine** only (L
 Dimmer and the Smart-Heat app; Tungsten is not for marine craft. Marine warranty conflicts between sources: `[[VERIFY]]`. People
 follow the BD Hub names rule (published professional details, a source each, no top executives: the build reuses `EXEC`). Bromic's
 own marine staff are never listed as leads. Not reviewed.
+
+## Connectors (owner, 10 Dec 2026: "connector tab in aus considering new contacts")
+
+`#/pipe/<scope>/links` (`vLinks` in `pipe.js`, every scope; built for Australia's enriched contacts): a connector chart (`cxChart`, shared with
+the superyacht page via `window.PV`) of design firms (architect, interiors, landscape) and the developers, operators and builders named on the
+same project, line weight = shared projects, hover to light a firm's partners; then the firms that connect most (partners, projects, people,
+who to call first) and the people named on more than one project. Placeholder applicants are left out. A line is not a claim about a contract.
+The Content Hub's old Spec Desk tab was removed (10 Dec 2026); `#/specdesk` still redirects to the BD Hub's desk.
