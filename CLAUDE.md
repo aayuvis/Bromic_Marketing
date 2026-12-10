@@ -237,7 +237,9 @@ beside the Content Hub / BD Hub switch. Each piece of content lives in one secti
 - **Website findings are assigned** (owner, 10 Dec 2026): every finding on `#/website` (fix, re-check, phase 2) has an *Assign to*
   select (454 Creative, Mike Clifford, Brian, Ignore: names at the owner's explicit request) and a notes box beneath; the bar filters by
   person and saves the changes to `data/website-assignments.json` (`assign`, `notes`) with the editor's GitHub token, or opens a
-  `[Website assign]` issue. Exports carry the assignee and the note; ignored findings are dimmed and never exported.
+  `[Website assign]` issue. Exports carry the assignee and the note; ignored findings are dimmed and never exported. Every finding
+  (Phase 1 errors and the re-check's new issues) carries a `topic` (p01–p10) in `data/website-benchmark.json` and is shown under that
+  top-10 priority (owner, 10 Dec 2026: "group under top 10"); the severity and area filters sit above the ten topics.
 Every row and item page carries ONE next step in plain words (`nextStep()`). **Approve** on an item page (only when no facts are open)
 writes `status: approved` through the editor (GitHub token) or opens an `[Approve]` issue. Internal research and logs that are not
 Hub pages live outside `content/` (`docs/research/`, `docs/case-study-candidates.md`, `reviews/a01-trends-2026-corrections.md`).
