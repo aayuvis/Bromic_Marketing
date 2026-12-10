@@ -343,3 +343,15 @@ details, never a guessed email. **No top executives** (owner, 10 Dec 2026: "remo
 `build-pipeline.mjs` drops CEOs, chief officers, presidents (not vice presidents), chairs, board members, managing directors and
 Geschäftsführer, executive directors and EVPs at every build; project, design, development and construction leads, studio founders and
 principals, and owners named on a permit stay. The Content Hub's no-names rule still holds everywhere else. Not reviewed.
+
+## Superyachts (owner, 10 Dec 2026: "do super yacht globally and segment the market by size and geography. Find key decision makers")
+
+`#/y` in the BD Hub (`apps/sales-hub/yacht.js`, data `yacht-data.js` = `window.YACHT`, built by `node apps/sales-hub/tools/build-yacht.mjs`
+from `apps/sales-hub/research/yacht/*.json`; linked from Home's quick links). Tabs: overview (fleet, order book, deliveries, refits,
+cruising grounds, owner nationality, refit hubs, trends; the decision chain), nine segments (size × geography, heaters a yacht
+labelled as estimates), decision makers (104 accounts by kind and region: new-build yards, refit yards, designers, owner reps and
+managers, contractors; each with people), targets and Bromic references, shows and rules (REG Yacht Code: gas limited, catalytic
+banned), sources. The product is **Platinum Smart-Heat Electric Marine** only (Lloyd's Register), always with an Affinity On/Off or
+Dimmer and the Smart-Heat app; Tungsten is not for marine craft. Marine warranty conflicts between sources: `[[VERIFY]]`. People
+follow the BD Hub names rule (published professional details, a source each, no top executives: the build reuses `EXEC`). Bromic's
+own marine staff are never listed as leads. Not reviewed.

@@ -1,0 +1,1263 @@
+{
+ "yards": [
+  {
+   "name": "Feadship (Royal Van Lent Shipyard / Koninklijke De Vries Scheepsbouw)",
+   "group": "Feadship (Van Lent and De Vries families)",
+   "country": "Netherlands",
+   "sites": [
+    "Aalsmeer (De Vries)",
+    "Makkum (De Vries)",
+    "Kaag (Royal Van Lent)",
+    "Amsterdam (Royal Van Lent)",
+    "Hoofddorp (Feadship Holland HQ, De Voogt Naval Architects)"
+   ],
+   "size_range_m": "c.45-120+ (custom)",
+   "orderbook_note": "Boat International Global Order Book 2026 (Jan 2026 issue): rank 4 by total length in build, 1,390 m across 18 projects, average 77.2 m (2025 rank 3). Dutch average GT up 15%, partly on big new Feadship orders.",
+   "orderbook_src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "notable_projects": [
+    {
+     "name": "Project 824",
+     "length_m": 100,
+     "year": "launched May 2025",
+     "note": "Royal Van Lent, Kaag; exterior Jarkko Jämsén (Aivan), De Voogt naval architecture; sun deck, Jacuzzi, beach club, main-deck pool, hull balconies extending the beach club.",
+     "src": "https://www.yachtbuyer.com/en/news/feadship-launches-100m-superyacht-project-824"
+    },
+    {
+     "name": "Faith (Project 714)",
+     "length_m": 79.9,
+     "year": "launched Feb 2025, delivered May 2025",
+     "note": "De Vries, Aalsmeer.",
+     "src": "https://boatinternational.com/yachts/news/feadship-project-714-yacht-launch"
+    },
+    {
+     "name": "Stella M (Project 827)",
+     "length_m": 71.76,
+     "year": "delivered 5 Aug 2025",
+     "note": "Amsterdam facility.",
+     "src": "https://www.superyachts.com/news/story/feadship-delivers-72m-superyacht-stella-m-17734/"
+    }
+   ],
+   "bromic_history": "Known Bromic user: Feadship yachts are listed in Bromic's 2022 marine presentation (2-9 heaters per yacht).",
+   "web": "https://www.feadship.nl",
+   "phone": "+31 23 524 7000",
+   "email": "info@feadship.nl",
+   "address": "Capellalaan 21-37, 2132 JK Hoofddorp, Netherlands",
+   "src": "https://www.feadship.nl/contact",
+   "people": [
+    {
+     "name": "(Royal Van Lent yard office)",
+     "title": "Yard contact, Kaag and Amsterdam",
+     "role": "project",
+     "status": "firm lead",
+     "phone": "+31 252 547 123",
+     "email": "info@lentyard.feadship.nl",
+     "linkedin": "",
+     "src": "https://www.feadship.nl/contact"
+    },
+    {
+     "name": "(De Vries yard office)",
+     "title": "Yard contact, Aalsmeer and Makkum",
+     "role": "project",
+     "status": "firm lead",
+     "phone": "+31 297 388 900",
+     "email": "info@vriesyard.feadship.nl",
+     "linkedin": "",
+     "src": "https://www.feadship.nl/contact"
+    },
+    {
+     "name": "Tanno Weeda",
+     "title": "Head of Design, Feadship De Voogt Naval Architects (since 2020; coordinates the yard's in-house creative office)",
+     "role": "design",
+     "status": "confirmed",
+     "phone": "+31 23 524 7000",
+     "email": "info@feadship.nl",
+     "linkedin": "",
+     "src": "https://www.boote-magazin.de/en/boats/shipyards/portrait-lines-for-feadship-studio-de-voogt-realises-owner-s-visions/ (July 2025)"
+    },
+    {
+     "name": "Ronno Schouten",
+     "title": "Head of Design, Feadship De Voogt (quoted in an undated Feadship article; may be an earlier holder)",
+     "role": "design",
+     "status": "likely",
+     "phone": "+31 23 524 7000",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.feadship.nl/news/design-at-feadship-tapping-into"
+    },
+    {
+     "name": "(Feadship Refit & Services)",
+     "title": "Refit department",
+     "role": "refit",
+     "status": "firm lead",
+     "phone": "+31 23 524 7000",
+     "email": "refit@feadship.nl",
+     "linkedin": "",
+     "src": "https://www.feadship.nl/contact"
+    }
+   ]
+  },
+  {
+   "name": "Oceanco",
+   "group": "Oceanco",
+   "country": "Netherlands",
+   "sites": [
+    "Alblasserdam (HQ, outfitting)",
+    "Zwijndrecht (construction and refit)",
+    "Monaco (sales, design, marketing)"
+   ],
+   "size_range_m": "c.80-130+ (custom)",
+   "orderbook_note": "Not in the Boat International GOB 2026 Top 20 by length; the GOB notes big new orders at Oceanco raised the Dutch average GT and mentions Oceanco's record-breaking 130 m full-custom project.",
+   "orderbook_src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "notable_projects": [],
+   "bromic_history": "No Bromic install known.",
+   "web": "https://www.oceancoyacht.com",
+   "phone": "+31 78 699 5399",
+   "email": "info@oceanco.nl",
+   "address": "Marineweg 1 & 5, 2952 BX Alblasserdam, Netherlands",
+   "src": "https://www.oceancoyacht.com/contact",
+   "people": [
+    {
+     "name": "Bas Swanink",
+     "title": "Sales",
+     "role": "sales",
+     "status": "confirmed",
+     "phone": "+31 78 699 5399",
+     "email": "bas.swanink@oceanco.nl",
+     "linkedin": "",
+     "src": "https://www.oceancoyacht.com/contact"
+    },
+    {
+     "name": "Anton Smit",
+     "title": "Life Cycle Support",
+     "role": "refit",
+     "status": "confirmed",
+     "phone": "+31 78 699 5399",
+     "email": "anton.smit@oceanco.nl",
+     "linkedin": "",
+     "src": "https://www.oceancoyacht.com/contact"
+    }
+   ]
+  },
+  {
+   "name": "Heesen Yachts",
+   "group": "Heesen (owner Laurens Last since April 2025)",
+   "country": "Netherlands",
+   "sites": [
+    "Oss (HQ, shipyard)",
+    "Winterswijk (Heesen Interiors)",
+    "Monaco (sales)"
+   ],
+   "size_range_m": "c.40-80 (aluminium and steel semi-custom/custom)",
+   "orderbook_note": "Boat International Global Order Book 2026 (Jan 2026 issue): rank 19 by total length in build, 434 m across 8 projects, average 54.3 m (2025 rank 17).",
+   "orderbook_src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "notable_projects": [],
+   "bromic_history": "No Bromic install known.",
+   "web": "https://www.heesenyachts.com",
+   "phone": "+31 412 66 55 44",
+   "email": "welcome@heesenyachts.com",
+   "address": "Rijnstraat 2, 5347 KL Oss, Netherlands",
+   "src": "https://www.heesenyachts.com/contact",
+   "people": [
+    {
+     "name": "Juan Smit",
+     "title": "Director Procurement & Supply Chain (from Jan 2026; previously General Manager at Heesen from Feb 2024)",
+     "role": "purchasing",
+     "status": "likely",
+     "phone": "+31 412 66 55 44",
+     "email": "",
+     "linkedin": "",
+     "src": "https://village.ai/person/juan-smit-NjY0NDMxMjMw (third-party aggregator snippet; page blocked, not confirmed on Heesen's site)"
+    },
+    {
+     "name": "Henk van Grunsven",
+     "title": "Delivery Manager, Customer Support and After Sales (sea trials, class and flag documents, minor-defects list to delivery)",
+     "role": "project",
+     "status": "confirmed",
+     "phone": "+31 412 66 55 44",
+     "email": "",
+     "linkedin": "",
+     "src": "https://heesenyachts.com/articles/qa-with-henk-van-grunsven-delivery-manager-heesen"
+    },
+    {
+     "name": "Folkert Schoots",
+     "title": "Commercial Director (Heesen Global Sales)",
+     "role": "sales",
+     "status": "confirmed",
+     "phone": "+31 412 66 55 44",
+     "email": "folkert@heesenyachts.com",
+     "linkedin": "",
+     "src": "https://www.heesenyachts.com/contact"
+    },
+    {
+     "name": "Lyam Last",
+     "title": "Sales Manager (Monaco)",
+     "role": "sales",
+     "status": "confirmed",
+     "phone": "",
+     "email": "llast@heesenyachts.com",
+     "linkedin": "",
+     "src": "https://www.heesenyachts.com/contact"
+    },
+    {
+     "name": "(Heesen Interiors)",
+     "title": "Interior outfitting company, Winterswijk",
+     "role": "outfitting",
+     "status": "firm lead",
+     "phone": "+31 543 54 34 34",
+     "email": "info@heeseninteriors.nl",
+     "linkedin": "",
+     "src": "https://www.heesenyachts.com/contact"
+    }
+   ]
+  },
+  {
+   "name": "Damen Yachting (Amels)",
+   "group": "Damen Shipyards Group",
+   "country": "Netherlands",
+   "sites": [
+    "Vlissingen (Amels / Damen Yachting HQ)"
+   ],
+   "size_range_m": "c.55-100 (Amels Limited Editions, SeaXplorer, custom)",
+   "orderbook_note": "Boat International Global Order Book 2026 (Jan 2026 issue): rank 10 by total length in build, 1,021 m across 14 projects, average 72.9 m (2025 rank 10).",
+   "orderbook_src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "notable_projects": [
+    {
+     "name": "Project Tanzanite (Amels 120 custom)",
+     "length_m": 120,
+     "year": "launched 2025, delivery early 2026",
+     "note": "Largest Dutch-built motor yacht; Espen Øino design, Zuretti interiors.",
+     "src": "https://boattest.com/article/largest-superyacht-launches-2025-country"
+    },
+    {
+     "name": "Amels 80 (fourth hull, 8004)",
+     "length_m": 80,
+     "year": "outfitting from June 2025, delivery 2027",
+     "note": "Hull from Galati, Romania; Øino exterior, Sinot interior.",
+     "src": "https://www.yachtbuyer.com/en/news/amels-80-superyacht-arrives-in-vlissingen-for-outfitting-ahead-of-2027-delivery"
+    },
+    {
+     "name": "Amels 60 (tenth hull)",
+     "length_m": 60,
+     "year": "outfitting from July 2025, delivery 2027",
+     "note": "Hull from Gdynia; beach club, extended sundeck; Laura Sessa interior.",
+     "src": "https://www.yachtbuyer.com/en-gb/news/tenth-amels-60-superyacht-begins-outfitting-at-damen-yachting"
+    }
+   ],
+   "bromic_history": "Known Bromic user: Amels yachts are listed in Bromic's 2022 marine presentation.",
+   "web": "https://www.damenyachting.com",
+   "phone": "+31 118 485 002",
+   "email": "",
+   "address": "Koningsweg 2, 4381 NA Vlissingen, Netherlands (PO Box 84, 4380 AB Vlissingen)",
+   "src": "https://www.damenyachting.com/contact",
+   "people": [
+    {
+     "name": "Danker Rijk",
+     "title": "Project Manager, Damen Yachting (Amels 80 hull 4)",
+     "role": "project",
+     "status": "confirmed",
+     "phone": "+31 118 485 002",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.yachtbuyer.com/en/news/amels-80-superyacht-arrives-in-vlissingen-for-outfitting-ahead-of-2027-delivery"
+    },
+    {
+     "name": "Joppe Osté",
+     "title": "Project Manager, Damen Yachting (Amels 60 hull 10)",
+     "role": "project",
+     "status": "confirmed",
+     "phone": "+31 118 485 002",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.yachtbuyer.com/en-gb/news/tenth-amels-60-superyacht-begins-outfitting-at-damen-yachting"
+    }
+   ]
+  },
+  {
+   "name": "Lürssen Yachts",
+   "group": "Lürssen (naval division NVL sold to Rheinmetall; now yachts only)",
+   "country": "Germany",
+   "sites": [
+    "Bremen-Vegesack (HQ)",
+    "Rendsburg",
+    "Lemwerder/Bremen-area halls"
+   ],
+   "size_range_m": "c.60-145+ (custom)",
+   "orderbook_note": "Boat International Global Order Book 2026 (Jan 2026 issue): rank 3 by total length in build, 1,417 m across 13 projects, average 109 m (2025 rank 5). Data partially shared by the yard. Three of the 13 due for imminent delivery. BOATPro (2025/26) separately counts nine superyachts in development plus Project M (125 m+, 2032 delivery).",
+   "orderbook_src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "notable_projects": [
+    {
+     "name": "Project M",
+     "length_m": 125,
+     "year": "sold; delivery 2032",
+     "note": "125 m+ new build to start at Bremen.",
+     "src": "https://www.boatinternational.com/yachts/news/lurssen-superyacht-project-m-sold-2032-delivery"
+    },
+    {
+     "name": "Project Luminance",
+     "length_m": 145,
+     "year": "launched",
+     "note": "Surfaced at the Bremen floating dock.",
+     "src": "https://www.boatinternational.com/yachts/news/lurssen-superyacht-project-luminance"
+    },
+    {
+     "name": "Project Elusive",
+     "length_m": 123,
+     "year": "delivery c.2030",
+     "note": "Sold during build.",
+     "src": "https://www.yachtbuyer.com/en-gb/news/123m-luerssen-project-elusive-superyacht-sold-ahead-of-2030-delivery"
+    },
+    {
+     "name": "Project Deep Blue",
+     "length_m": 134.2,
+     "year": "launched 2025",
+     "note": "9,079 GT; Winch Design exteriors; two pools, helipad.",
+     "src": "https://boattest.com/article/largest-superyacht-launches-2025-country"
+    }
+   ],
+   "bromic_history": "No Bromic install known.",
+   "web": "https://www.lurssen.com",
+   "phone": "+49 421 6604 0",
+   "email": "yachts@lurssen.com",
+   "address": "Zum Alten Speicher 11, 28759 Bremen-Vegesack, Germany",
+   "src": "https://www.lurssen.com/en/contact/",
+   "people": [
+    {
+     "name": "(Procurement Department)",
+     "title": "Supplier relationship management; supplier portal portal.luerssen.de",
+     "role": "purchasing",
+     "status": "firm lead",
+     "phone": "+49 421 6604 0",
+     "email": "srm@lurssen.com",
+     "linkedin": "",
+     "src": "https://www.lurssen.com/en/contact/"
+    },
+    {
+     "name": "(Sales Refit)",
+     "title": "Refit sales",
+     "role": "refit",
+     "status": "firm lead",
+     "phone": "+49 421 6604 159",
+     "email": "refit@lurssen.com",
+     "linkedin": "",
+     "src": "https://www.lurssen.com/en/contact/"
+    },
+    {
+     "name": "Luca Raumland",
+     "title": "Director Sales & Marketing",
+     "role": "sales",
+     "status": "confirmed",
+     "phone": "+49 421 6604 166",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.yachtbuyer.com/en-us/news/luerssen-appoints-luca-raumland-as-director-of-sales-and-marketing"
+    }
+   ]
+  },
+  {
+   "name": "Abeking & Rasmussen",
+   "group": "Abeking & Rasmussen (Schaedla family)",
+   "country": "Germany",
+   "sites": [
+    "Lemwerder (yard)",
+    "Bremen area refit facility"
+   ],
+   "size_range_m": "c.60-100 (custom), plus naval and special vessels",
+   "orderbook_note": "Not in the Boat International GOB 2026 Top 20 by length.",
+   "orderbook_src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "notable_projects": [],
+   "bromic_history": "Known Bromic user: Abeking & Rasmussen yachts are listed in Bromic's 2022 marine presentation.",
+   "web": "https://www.abeking.com",
+   "phone": "+49 421 67 33 0",
+   "email": "info@abeking.com",
+   "address": "Lemwerder, Germany (street address not shown on team page)",
+   "src": "https://www.abeking.com/en/abeking-rasmussen-team/",
+   "people": [
+    {
+     "name": "André Jonker",
+     "title": "Senior Project Manager Yacht Department",
+     "role": "project",
+     "status": "confirmed",
+     "phone": "+49 421 67 33 538",
+     "email": "ajonker@abeking.com",
+     "linkedin": "",
+     "src": "https://www.abeking.com/en/abeking-rasmussen-team/"
+    },
+    {
+     "name": "Carl Ratjen",
+     "title": "Senior Project Manager Yacht Department",
+     "role": "project",
+     "status": "confirmed",
+     "phone": "+49 421 67 33 582",
+     "email": "cratjen@abeking.com",
+     "linkedin": "",
+     "src": "https://www.abeking.com/en/abeking-rasmussen-team/"
+    },
+    {
+     "name": "Jörg Kleymann",
+     "title": "Senior Project Manager Yacht Department",
+     "role": "project",
+     "status": "confirmed",
+     "phone": "+49 421 67 33 537",
+     "email": "jkleymann@abeking.com",
+     "linkedin": "",
+     "src": "https://www.abeking.com/en/abeking-rasmussen-team/"
+    },
+    {
+     "name": "Jan-Dierk Osmer",
+     "title": "Project Manager",
+     "role": "project",
+     "status": "confirmed",
+     "phone": "+49 421 67 33 942",
+     "email": "josmer@abeking.com",
+     "linkedin": "",
+     "src": "https://www.abeking.com/en/abeking-rasmussen-team/"
+    },
+    {
+     "name": "Heiner Täubert",
+     "title": "Project Manager",
+     "role": "project",
+     "status": "confirmed",
+     "phone": "+49 421 67 33 927",
+     "email": "htaeubert@abeking.com",
+     "linkedin": "",
+     "src": "https://www.abeking.com/en/abeking-rasmussen-team/"
+    },
+    {
+     "name": "Theis Müller",
+     "title": "Head of Production Department Structure & System, Director of Production",
+     "role": "technical",
+     "status": "confirmed",
+     "phone": "+49 421 67 33 330",
+     "email": "tmueller@abeking.com",
+     "linkedin": "",
+     "src": "https://www.abeking.com/en/abeking-rasmussen-team/"
+    },
+    {
+     "name": "Christoph Johannesmann",
+     "title": "Senior Production Manager, Vice Director of Production",
+     "role": "technical",
+     "status": "confirmed",
+     "phone": "+49 421 67 33 320",
+     "email": "cjohannesmann@abeking.com",
+     "linkedin": "",
+     "src": "https://www.abeking.com/en/abeking-rasmussen-team/"
+    },
+    {
+     "name": "Thomo Roppel",
+     "title": "Director Refit & Services",
+     "role": "refit",
+     "status": "confirmed",
+     "phone": "+49 421 6733 940",
+     "email": "troppel@abeking.com",
+     "linkedin": "",
+     "src": "https://www.abeking.com/en/abeking-rasmussen-team/"
+    },
+    {
+     "name": "Swen Westerdijk",
+     "title": "Head of Refit",
+     "role": "refit",
+     "status": "confirmed",
+     "phone": "+49 421 94 91 936",
+     "email": "swesterdijk@abeking.com",
+     "linkedin": "",
+     "src": "https://www.abeking.com/en/abeking-rasmussen-team/"
+    },
+    {
+     "name": "Hannes Köhler",
+     "title": "Senior Project Manager Refit",
+     "role": "refit",
+     "status": "confirmed",
+     "phone": "+49 421 94 91 943",
+     "email": "hkoehler@abeking.com",
+     "linkedin": "",
+     "src": "https://www.abeking.com/en/abeking-rasmussen-team/"
+    },
+    {
+     "name": "Till von Krause",
+     "title": "Sales Director Yacht Department",
+     "role": "sales",
+     "status": "confirmed",
+     "phone": "+49 421 67 33 534",
+     "email": "tkrause@abeking.com",
+     "linkedin": "",
+     "src": "https://www.abeking.com/en/abeking-rasmussen-team/"
+    },
+    {
+     "name": "Björn Benecke",
+     "title": "Sales Manager Yacht Department",
+     "role": "sales",
+     "status": "confirmed",
+     "phone": "+49 421 67 33 539",
+     "email": "bbenecke@abeking.com",
+     "linkedin": "",
+     "src": "https://www.abeking.com/en/abeking-rasmussen-team/"
+    }
+   ]
+  },
+  {
+   "name": "Turquoise Yachts",
+   "group": "Turquoise Yachts",
+   "country": "Turkey",
+   "sites": [
+    "Pendik, Istanbul (HQ and yard)",
+    "Kocaeli Free Zone, Başiskele (yard)"
+   ],
+   "size_range_m": "c.50-80 (custom)",
+   "orderbook_note": "Not in the Boat International GOB 2026 Top 20 by length. Turkey is the No.2 builder nation (141 projects in the GOB 2026, 59 started on speculation).",
+   "orderbook_src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "notable_projects": [
+    {
+     "name": "Nympheas (ex Project Toro)",
+     "length_m": 79,
+     "year": "delivered Jan 2025",
+     "note": "Harrison Eidsgaard design.",
+     "src": "https://www.denisonyachtsales.com/2025/04/turquoise-yachts-past-present-and-future/"
+    },
+    {
+     "name": "Project Vento",
+     "length_m": 87,
+     "year": "in build (2025)",
+     "note": "Largest yacht then under construction in Turkey.",
+     "src": "https://www.denisonyachtsales.com/2025/04/turquoise-yachts-past-present-and-future/"
+    },
+    {
+     "name": "Project Arrow",
+     "length_m": 76,
+     "year": "in build",
+     "note": "First diesel-electric hybrid; Team for Design exterior.",
+     "src": "https://www.denisonyachtsales.com/2025/04/turquoise-yachts-past-present-and-future/"
+    },
+    {
+     "name": "Project Rafale",
+     "length_m": 87,
+     "year": "offered, 42 months from contract",
+     "note": "H2 design; private owner's deck.",
+     "src": "https://www.burgessyachts.com/en/editorial/news/turkish-shipyards-new-build"
+    }
+   ],
+   "bromic_history": "Known Bromic user: Turquoise yachts are listed in Bromic's 2022 marine presentation.",
+   "web": "https://www.turquoiseyachts.com",
+   "phone": "+90 216 493 82 48",
+   "email": "info@turquoiseyachts.com",
+   "address": "Güzelyalı Mah. Malkoçoğlu Sok. No: 3/1, 34903 Pendik, Istanbul, Turkey",
+   "src": "https://www.turquoiseyachts.com/contact",
+   "people": [
+    {
+     "name": "Thom Conboy",
+     "title": "US office contact (title not given)",
+     "role": "sales",
+     "status": "firm lead",
+     "phone": "+1 561 441 6131",
+     "email": "tc@turquoiseyachts.com",
+     "linkedin": "",
+     "src": "https://www.turquoiseyachts.com/contact"
+    },
+    {
+     "name": "(Kocaeli shipyard)",
+     "title": "Yard contact",
+     "role": "project",
+     "status": "firm lead",
+     "phone": "+90 262 341 41 46",
+     "email": "info@turquoiseyachts.com",
+     "linkedin": "",
+     "src": "https://www.turquoiseyachts.com/contact"
+    }
+   ]
+  },
+  {
+   "name": "Benetti (Azimut-Benetti Group)",
+   "group": "Azimut-Benetti",
+   "country": "Italy",
+   "sites": [
+    "Viareggio (Benetti, composite and Class lines)",
+    "Livorno (Benetti steel/custom, B.Now)",
+    "Avigliana/Savona/Viareggio (Azimut)",
+    "Lusben refit (Livorno, Viareggio)"
+   ],
+   "size_range_m": "Azimut 24-38; Benetti c.37-110+",
+   "orderbook_note": "Boat International Global Order Book 2026 (Jan 2026 issue): rank 1 by total length in build, 5,924 m across 163 projects, average 36.3 m (2025 rank 1). 26th year at No.1. Press Mare (Dec 2025): 23% share, EUR1.5bn revenue FY to 31 Aug 2025, orderbook to 2029. GOB text: Benetti's own order book comprises 64 projects.",
+   "orderbook_src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "notable_projects": [
+    {
+     "name": "Metis",
+     "length_m": 63,
+     "year": "launched (Livorno)",
+     "note": "Fully custom; Bromic install per Bromic's 2022 marine presentation.",
+     "src": "https://www.yachting-pages.com/articles/benetti-launches-fully-custom-63m-superyacht.html"
+    },
+    {
+     "name": "Iryna (B.Now 67M)",
+     "length_m": 67,
+     "year": "delivered",
+     "note": "Livorno; built in just under three years.",
+     "src": "https://www.boatinternational.com/yachts/news/benetti-b-now-67m-iryna-yacht-delivery"
+    },
+    {
+     "name": "Fortitude1 (Class 44M)",
+     "length_m": 44,
+     "year": "launched June 2025",
+     "note": "Largest fibreglass model built at Viareggio.",
+     "src": "https://benettiyachts.com/news-events/news/benetti-launches-class-44m-m-y-fortitude1/"
+    },
+    {
+     "name": "Lumina (Class 44M)",
+     "length_m": 44,
+     "year": "launched June 2026",
+     "note": "Launched alongside a EUR100m Tuscany investment plan.",
+     "src": "https://www.yachtbuyer.com/en/news/benetti-launches-class-44m-superyacht-lumina-as-azimut-benetti-unveils-euro-100m-tuscany-investment-plan"
+    }
+   ],
+   "bromic_history": "Known Bromic user: Benetti yachts (incl. M/Y Metis) are listed in Bromic's 2022 marine presentation.",
+   "web": "https://www.benettiyachts.com",
+   "phone": "+39 0584 3821",
+   "email": "info@benettiyachts.it",
+   "address": "Via Michele Coppino 104, 55049 Viareggio (LU), Italy; Livorno yard: Via Edda Fagni 1, 57100 Livorno (+39 0586 415600)",
+   "src": "https://www.benettiyachts.com/contacts/",
+   "people": [
+    {
+     "name": "Daniela Petrozzi",
+     "title": "Sales Director",
+     "role": "sales",
+     "status": "confirmed",
+     "phone": "+39 0584 3821",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.benettiyachts.com/contacts/"
+    },
+    {
+     "name": "(Benetti Livorno yard)",
+     "title": "Steel/custom yard switchboard",
+     "role": "project",
+     "status": "firm lead",
+     "phone": "+39 0586 415600",
+     "email": "info@benettiyachts.it",
+     "linkedin": "",
+     "src": "https://www.benettiyachts.com/contacts/"
+    }
+   ]
+  },
+  {
+   "name": "Sanlorenzo (incl. Bluegame, Nautor Swan)",
+   "group": "Sanlorenzo S.p.A.",
+   "country": "Italy",
+   "sites": [
+    "Ameglia (SP)",
+    "La Spezia (superyacht steel/aluminium)",
+    "Viareggio",
+    "Massa"
+   ],
+   "size_range_m": "c.24-73 (SL, SD, SX, SP, Alloy, Steel lines)",
+   "orderbook_note": "Boat International Global Order Book 2026 (Jan 2026 issue): rank 2 by total length in build, 4,698 m across 130 projects, average 36.1 m (2025 rank 2). Includes Sanlorenzo and Nautor Swan. Sanlorenzo was reported (Il Sole 24 Ore) planning a takeover of The Italian Sea Group.",
+   "orderbook_src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "notable_projects": [
+    {
+     "name": "Perla Lunar (58Steel)",
+     "length_m": 58,
+     "year": "delivered Jan 2026",
+     "note": "",
+     "src": "https://www.superyacht24.it/en/tag/consegna/"
+    }
+   ],
+   "bromic_history": "No Bromic install known.",
+   "web": "https://www.sanlorenzoyacht.com",
+   "phone": "+39 0187 6181",
+   "email": "",
+   "address": "Via Armezzone 3, 19031 Ameglia (SP), Italy; La Spezia: Viale San Bartolomeo 362, 19126 (+39 0187 545700)",
+   "src": "https://www.sanlorenzoyacht.com/en/contacts",
+   "people": []
+  },
+  {
+   "name": "The Italian Sea Group (Admiral, Tecnomar, Perini Navi, Picchiotti, NCA Refit)",
+   "group": "The Italian Sea Group",
+   "country": "Italy",
+   "sites": [
+    "Marina di Carrara (HQ, Admiral/Tecnomar)",
+    "La Spezia (Picchiotti/Perini)",
+    "Viareggio (Perini Navi)"
+   ],
+   "size_range_m": "c.35-80+ (Tecnomar to Admiral custom)",
+   "orderbook_note": "Boat International Global Order Book 2026 (Jan 2026 issue): rank 5 by total length in build, 1,337 m across 23 projects, average 58.1 m (2025 rank 4). March 2026 press: Lürssen named among parties interested in TISG.",
+   "orderbook_src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "notable_projects": [
+    {
+     "name": "Amalya (Admiral)",
+     "length_m": 78,
+     "year": "launched 2025",
+     "note": "Italy's largest launch of 2025; Sinot exteriors; 6 m pool, helipad.",
+     "src": "https://boattest.com/article/largest-superyacht-launches-2025-country"
+    }
+   ],
+   "bromic_history": "No Bromic install known.",
+   "web": "https://www.theitalianseagroup.com",
+   "phone": "+39 0585 5062",
+   "email": "",
+   "address": "Viale Cristoforo Colombo 4, 54033 Marina di Carrara (MS), Italy",
+   "src": "https://www.theitalianseagroup.com/en/contacts",
+   "people": []
+  },
+  {
+   "name": "Overmarine Group (Mangusta)",
+   "group": "Overmarine Group",
+   "country": "Italy",
+   "sites": [
+    "Viareggio (2 yards)",
+    "Pisa"
+   ],
+   "size_range_m": "c.30-60 (Mangusta Maxi Open, GranSport, Oceano)",
+   "orderbook_note": "Boat International Global Order Book 2026 (Jan 2026 issue): rank 7 by total length in build, 1,129 m across 26 projects, average 43.4 m (2025 rank 6).",
+   "orderbook_src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "notable_projects": [],
+   "bromic_history": "No Bromic install known.",
+   "web": "https://www.mangustayachts.com",
+   "phone": "+39 0584 389364",
+   "email": "info@mangustayachts.com",
+   "address": "Via Marina di Levante 2, 55049 Viareggio (LU), Italy",
+   "src": "https://www.mangustayachts.com/en/contacts",
+   "people": [
+    {
+     "name": "(Service & Customer Care)",
+     "title": "After-sales service",
+     "role": "refit",
+     "status": "firm lead",
+     "phone": "",
+     "email": "service@mangustayachts.com",
+     "linkedin": "",
+     "src": "https://www.mangustayachts.com/en/contacts"
+    }
+   ]
+  },
+  {
+   "name": "Palumbo Superyachts (Columbus, ISA, Extra, Mondomarine)",
+   "group": "Palumbo Group",
+   "country": "Italy",
+   "sites": [
+    "Ancona",
+    "Savona",
+    "Monaco office"
+   ],
+   "size_range_m": "c.24-100 (Extra to Columbus custom)",
+   "orderbook_note": "Boat International Global Order Book 2026 (Jan 2026 issue): rank 9 by total length in build, 1,057 m across 20 projects, average 52.9 m (2025 rank 14). Up 30% in total length; recently signed a 100 m project (GOB 2026).",
+   "orderbook_src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "notable_projects": [
+    {
+     "name": "Acqua Chiara (Columbus Atlantique 47)",
+     "length_m": 47,
+     "year": "launched Jan 2025",
+     "note": "First of the Atlantique 47 line (length from model name).",
+     "src": "https://www.yachtbuyer.com/en/news/fleet/2025?page=5"
+    }
+   ],
+   "bromic_history": "No Bromic install known.",
+   "web": "https://www.palumbosuperyachts.com",
+   "phone": "+39 071 502191",
+   "email": "info@palumbosuperyachts.com",
+   "address": "Via Enrico Mattei 14, 60125 Ancona, Italy; Savona: Lungomare Matteotti 6 (+39 019 889 5055)",
+   "src": "https://www.palumbosuperyachts.com/contacts",
+   "people": []
+  },
+  {
+   "name": "Baglietto",
+   "group": "Baglietto (Gavio group)",
+   "country": "Italy",
+   "sites": [
+    "La Spezia",
+    "Carrara"
+   ],
+   "size_range_m": "c.40-72 (DOM, T-Line, Fast, custom)",
+   "orderbook_note": "Boat International Global Order Book 2026 (Jan 2026 issue): rank 11 by total length in build, 872 m across 18 projects, average 48.4 m (2025 rank 11).",
+   "orderbook_src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "notable_projects": [],
+   "bromic_history": "No Bromic install known.",
+   "web": "https://www.baglietto.com",
+   "phone": "",
+   "email": "baglietto@baglietto.com",
+   "address": "Viale San Bartolomeo 414, 19126 La Spezia (SP), Italy; Carrara: Viale Domenico Zaccagna 6",
+   "src": "https://www.baglietto.com/en/contacts",
+   "people": [
+    {
+     "name": "(Acquisitions office, via contact form)",
+     "title": "Purchasing office - the yard's contact form offers an 'Acquisitions' office option",
+     "role": "purchasing",
+     "status": "firm lead",
+     "phone": "",
+     "email": "baglietto@baglietto.com",
+     "linkedin": "",
+     "src": "https://www.baglietto.com/en/contacts"
+    }
+   ]
+  },
+  {
+   "name": "Cantiere delle Marche",
+   "group": "Cantiere delle Marche",
+   "country": "Italy",
+   "sites": [
+    "Ancona"
+   ],
+   "size_range_m": "c.30-50 (steel explorers: Darwin, Flexplorer, Nauta Air, RJ)",
+   "orderbook_note": "Boat International Global Order Book 2026 (Jan 2026 issue): rank 17 by total length in build, 607 m across 15 projects, average 40.5 m (2025 rank 13).",
+   "orderbook_src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "notable_projects": [],
+   "bromic_history": "No Bromic install known.",
+   "web": "https://www.cantieredellemarche.it",
+   "phone": "+39 071 206705",
+   "email": "info@cantieredellemarche.it",
+   "address": "Via E. Mattei 36, 60125 Ancona, Italy",
+   "src": "https://www.cantieredellemarche.it/contacts/",
+   "people": [
+    {
+     "name": "Laura Pugnaloni",
+     "title": "Sales & Marketing",
+     "role": "sales",
+     "status": "confirmed",
+     "phone": "+39 071 206705",
+     "email": "lp@cantieredellemarche.it",
+     "linkedin": "",
+     "src": "https://www.cantieredellemarche.it/contacts/"
+    }
+   ]
+  },
+  {
+   "name": "Ferretti Group superyachts (CRN, Custom Line, Riva, Pershing)",
+   "group": "Ferretti Group",
+   "country": "Italy",
+   "sites": [
+    "Ancona (CRN)",
+    "Ancona (Custom Line)",
+    "Sarnico/La Spezia (Riva)",
+    "Mondolfo (Pershing)"
+   ],
+   "size_range_m": "c.24-90 (Riva/Pershing to CRN custom)",
+   "orderbook_note": "Not ranked: the Ferretti Group does not share sales/order figures with Boat International's GOB (GOB 2026). Counted in Italy's ~50% share.",
+   "orderbook_src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "notable_projects": [
+    {
+     "name": "Amor à Vida (CRN)",
+     "length_m": 67,
+     "year": "launched Jan 2025, delivered June 2025",
+     "note": "Ancona.",
+     "src": "https://www.yachtbuyer.com/en/news/fleet/2025?page=5"
+    }
+   ],
+   "bromic_history": "No Bromic install known.",
+   "web": "https://www.ferrettigroup.com",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "people": []
+  },
+  {
+   "name": "Codecasa",
+   "group": "Codecasa",
+   "country": "Italy",
+   "sites": [
+    "Viareggio"
+   ],
+   "size_range_m": "c.35-60 (steel displacement)",
+   "orderbook_note": "Outside GOB 2026 Top 20. Began F82, a 43 m on-spec yacht for 2028; 57 m Legacy 4 delivered 2026; 43 m Gioia delivered May 2025.",
+   "orderbook_src": "https://www.superyacht24.it/en/2026/02/page/10/",
+   "notable_projects": [],
+   "bromic_history": "No Bromic install known.",
+   "web": "https://www.codecasayachts.com",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "src": "https://www.superyacht24.it/en/category/yacht/",
+   "people": []
+  },
+  {
+   "name": "Rossinavi",
+   "group": "Rossinavi",
+   "country": "Italy",
+   "sites": [
+    "Viareggio",
+    "Pisa"
+   ],
+   "size_range_m": "c.40-70 (custom, incl. catamarans and hybrids)",
+   "orderbook_note": "Outside GOB 2026 Top 20. Press Mare (June 2026): order book secured through 2030.",
+   "orderbook_src": "https://www.pressmare.it/en/media/press-mare/2026-06-08/rossinavi-order-book-through-2030-strong-focus-innovation-90562",
+   "notable_projects": [],
+   "bromic_history": "No Bromic install known.",
+   "web": "https://www.rossinavi.com",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "src": "https://www.pressmare.it/en/media/press-mare/2026-06-08/rossinavi-order-book-through-2030-strong-focus-innovation-90562",
+   "people": []
+  },
+  {
+   "name": "Sunseeker International",
+   "group": "Sunseeker (Wanda Group)",
+   "country": "United Kingdom",
+   "sites": [
+    "Poole"
+   ],
+   "size_range_m": "c.20-50 (production; 24 m+ counted in GOB)",
+   "orderbook_note": "Boat International Global Order Book 2026 (Jan 2026 issue): rank 12 by total length in build, 818 m across 30 projects, average 27.3 m (2025 rank 12).",
+   "orderbook_src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "notable_projects": [
+    {
+     "name": "Sunseeker 100 Yacht",
+     "length_m": 29.9,
+     "year": "launched 2025",
+     "note": "UK's largest 2025 launch per BoatTest; flybridge dining and Jacuzzi.",
+     "src": "https://boattest.com/article/largest-superyacht-launches-2025-country"
+    }
+   ],
+   "bromic_history": "No Bromic install known.",
+   "web": "https://www.sunseeker.com",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "people": []
+  },
+  {
+   "name": "Princess Yachts",
+   "group": "Princess Yachts (KKR since 2023 per GOB 2026)",
+   "country": "United Kingdom",
+   "sites": [
+    "Plymouth"
+   ],
+   "size_range_m": "c.20-40 (production; X, Y, S and M-Class)",
+   "orderbook_note": "Boat International Global Order Book 2026 (Jan 2026 issue): rank 16 by total length in build, 629 m across 24 projects, average 26.2 m (2025 rank 7).",
+   "orderbook_src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "notable_projects": [],
+   "bromic_history": "No Bromic install known.",
+   "web": "https://www.princessyachts.com",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "people": [
+    {
+     "name": "(Head of Purchasing - unnamed)",
+     "title": "Head of Purchasing (a Production Buyer vacancy reports to this role); procurement team also hires Category Leads",
+     "role": "purchasing",
+     "status": "firm lead",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://princessyachts.careers.adp.com/vacancy/77172b3e-c434-4378-b3cd-2d6729971da2"
+    }
+   ]
+  },
+  {
+   "name": "Bilgin Yachts",
+   "group": "Bilgin Yachts",
+   "country": "Turkey",
+   "sites": [
+    "West Istanbul Marina (HQ)",
+    "five sites in Turkey, c.1,000 workers (Burgess)"
+   ],
+   "size_range_m": "c.40-86 (semi-custom 52-86 per Burgess)",
+   "orderbook_note": "Boat International Global Order Book 2026 (Jan 2026 issue): rank 13 by total length in build, 814 m across 14 projects, average 58.1 m (2025 rank 15). GOB notes Bilgin significantly expanded hull capacity.",
+   "orderbook_src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "notable_projects": [
+    {
+     "name": "Bilgin 282",
+     "length_m": 86,
+     "year": "in build",
+     "note": "2,150 GT; helipad, two Jacuzzis, pool, full-beam beach club.",
+     "src": "https://www.burgessyachts.com/en/editorial/news/turkish-shipyards-new-build"
+    },
+    {
+     "name": "Bilgin 243",
+     "length_m": 70,
+     "year": "in build",
+     "note": "70 m+ class; 50 sq m beach club, private owner's deck.",
+     "src": "https://www.burgessyachts.com/en/editorial/news/turkish-shipyards-new-build"
+    }
+   ],
+   "bromic_history": "No Bromic install known.",
+   "web": "https://www.bilginyachts.com",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "src": "https://www.burgessyachts.com/en/editorial/news/turkish-shipyards-new-build",
+   "people": []
+  },
+  {
+   "name": "Alia Yachts",
+   "group": "Alia Yachts",
+   "country": "Turkey",
+   "sites": [
+    "Antalya"
+   ],
+   "size_range_m": "custom under 500 GT (c.30-50)",
+   "orderbook_note": "Outside GOB 2026 Top 20. Burgess (2025): seven yachts in build, two due 2025; in-house interior atelier; Project Etesian with Burgess.",
+   "orderbook_src": "https://www.burgessyachts.com/en/editorial/news/turkish-shipyards-new-build",
+   "notable_projects": [],
+   "bromic_history": "No Bromic install known.",
+   "web": "https://www.aliayachts.com",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "src": "https://www.burgessyachts.com/en/editorial/news/turkish-shipyards-new-build",
+   "people": []
+  },
+  {
+   "name": "Nobiskrug",
+   "group": "Nobiskrug",
+   "country": "Germany",
+   "sites": [
+    "Rendsburg"
+   ],
+   "size_range_m": "c.60-140 (custom)",
+   "orderbook_note": "Outside GOB 2026 Top 20. Signed new build 796 'Phoenix', 100 m+ (Yachting Pages, date unclear); also a 120 m+ refit order.",
+   "orderbook_src": "https://www.yachting-pages.com/articles/nobiskrug-signs-new-100m-superyacht.html",
+   "notable_projects": [],
+   "bromic_history": "No Bromic install known.",
+   "web": "https://www.nobiskrug.com",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "src": "https://www.yachting-pages.com/articles/nobiskrug-signs-new-100m-superyacht.html",
+   "people": []
+  },
+  {
+   "name": "Sunreef Yachts",
+   "group": "Sunreef Yachts",
+   "country": "Poland",
+   "sites": [
+    "Gdańsk",
+    "UAE (Ultima 88 production)"
+   ],
+   "size_range_m": "c.24-50 (catamarans)",
+   "orderbook_note": "Boat International Global Order Book 2026 (Jan 2026 issue): rank 6 by total length in build, 1,185 m across 41 projects, average 28.9 m (2025 rank 9). Record sales of large units built in Poland; Ultima 88 starting in the UAE.",
+   "orderbook_src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "notable_projects": [],
+   "bromic_history": "No Bromic install known.",
+   "web": "https://www.sunreef-yachts.com",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "people": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "gob2026",
+   "publisher": "Boat International",
+   "title": "Global Order Book 2026 (opener and Top 20 builders table, January 2026 issue)",
+   "year": "2025-12",
+   "url": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "note": "Top builders by total length in build. Italy ~50% of global production; Turkey 2nd and the Netherlands 3rd builder nations; Turkey 141 projects, 59 started on speculation, orders down 1.5%; Dutch average GT up 15% on new orders at Oceanco and Feadship; total in build down 45 projects (-3.95%) from 2025; average 40.8 m, 551 GT. The Ferretti Group is not ranked because it does not share order figures with the magazine."
+  },
+  {
+   "id": "pressmare-ab",
+   "publisher": "Press Mare",
+   "title": "Azimut-Benetti: 26 years as superyacht market leader",
+   "year": "2025-12-11",
+   "url": "https://pressmare.it/en/media/press-mare/2025-12-11/azimut-benetti-26-years-as-superyacht-market-leader-87444",
+   "note": "163 yachts, 5,924 m, 23% share; EUR1.5bn revenue FY to 31 Aug 2025; orderbook to 2029."
+  },
+  {
+   "id": "feadship-contact",
+   "publisher": "Feadship",
+   "title": "Contact",
+   "year": "2026",
+   "url": "https://www.feadship.nl/contact"
+  },
+  {
+   "id": "heesen-contact",
+   "publisher": "Heesen Yachts",
+   "title": "Contact",
+   "year": "2026",
+   "url": "https://www.heesenyachts.com/contact"
+  },
+  {
+   "id": "oceanco-contact",
+   "publisher": "Oceanco",
+   "title": "Contact",
+   "year": "2026",
+   "url": "https://www.oceancoyacht.com/contact"
+  },
+  {
+   "id": "lurssen-contact",
+   "publisher": "Lürssen",
+   "title": "Contact",
+   "year": "2026",
+   "url": "https://www.lurssen.com/en/contact/"
+  },
+  {
+   "id": "damen-contact",
+   "publisher": "Damen Yachting",
+   "title": "Contact",
+   "year": "2026",
+   "url": "https://www.damenyachting.com/contact"
+  },
+  {
+   "id": "turquoise-contact",
+   "publisher": "Turquoise Yachts",
+   "title": "Contact",
+   "year": "2026",
+   "url": "https://www.turquoiseyachts.com/contact"
+  },
+  {
+   "id": "ar-team",
+   "publisher": "Abeking & Rasmussen",
+   "title": "Abeking & Rasmussen team",
+   "year": "2026",
+   "url": "https://www.abeking.com/en/abeking-rasmussen-team/"
+  },
+  {
+   "id": "heesen-procurement",
+   "publisher": "Heesen Yachts",
+   "title": "Careers: Procurement & Supply Chain (Oss)",
+   "year": "2026",
+   "url": "https://werkenbij.heesenyachts.com/en/oss/procurement-supply-chain/",
+   "note": "Procurement sets purchasing policy; Project and Category Buyers write purchasing plans per project."
+  },
+  {
+   "id": "heesen-vangrunsven",
+   "publisher": "Heesen Yachts",
+   "title": "Q&A with Henk van Grunsven, Delivery Manager",
+   "year": "2025-02-12",
+   "url": "https://heesenyachts.com/articles/qa-with-henk-van-grunsven-delivery-manager-heesen"
+  },
+  {
+   "id": "village-smit",
+   "publisher": "Village.ai (search-result snippet only; page 403)",
+   "title": "Juan Smit profile",
+   "year": "2026",
+   "url": "https://village.ai/person/juan-smit-NjY0NDMxMjMw"
+  },
+  {
+   "id": "yb-824",
+   "publisher": "YachtBuyer",
+   "title": "Feadship launches 100m superyacht Project 824",
+   "year": "2025-05-09",
+   "url": "https://www.yachtbuyer.com/en/news/feadship-launches-100m-superyacht-project-824"
+  },
+  {
+   "id": "boote-devoogt",
+   "publisher": "Boote Magazin",
+   "title": "Portrait Lines for Feadship - Studio De Voogt realises owner's visions",
+   "year": "2025-07",
+   "url": "https://www.boote-magazin.de/en/boats/shipyards/portrait-lines-for-feadship-studio-de-voogt-realises-owner-s-visions/",
+   "note": "De Voogt in Hoofddorp: c.175-180 staff (sources vary)."
+  },
+  {
+   "id": "bromic-marine-2022",
+   "publisher": "Bromic Heating",
+   "title": "Marine presentation (internal)",
+   "year": "2022",
+   "url": "",
+   "note": "Installs on Feadship, Abeking & Rasmussen, Benetti, Turquoise, Amels, Ocean Alexander yachts."
+  },
+  {
+   "id": "benetti-contact",
+   "publisher": "Benetti",
+   "title": "Contacts",
+   "year": "2026",
+   "url": "https://www.benettiyachts.com/contacts/"
+  },
+  {
+   "id": "sanlorenzo-contact",
+   "publisher": "Sanlorenzo",
+   "title": "Contacts",
+   "year": "2026",
+   "url": "https://www.sanlorenzoyacht.com/en/contacts"
+  },
+  {
+   "id": "tisg-contact",
+   "publisher": "The Italian Sea Group",
+   "title": "Contacts",
+   "year": "2026",
+   "url": "https://www.theitalianseagroup.com/en/contacts"
+  },
+  {
+   "id": "mangusta-contact",
+   "publisher": "Overmarine Group / Mangusta",
+   "title": "Contacts",
+   "year": "2026",
+   "url": "https://www.mangustayachts.com/en/contacts"
+  },
+  {
+   "id": "palumbo-contact",
+   "publisher": "Palumbo Superyachts",
+   "title": "Contacts",
+   "year": "2026",
+   "url": "https://www.palumbosuperyachts.com/contacts"
+  },
+  {
+   "id": "baglietto-contact",
+   "publisher": "Baglietto",
+   "title": "Contacts",
+   "year": "2026",
+   "url": "https://www.baglietto.com/en/contacts"
+  },
+  {
+   "id": "cdm-contact",
+   "publisher": "Cantiere delle Marche",
+   "title": "Contacts",
+   "year": "2026",
+   "url": "https://www.cantieredellemarche.it/contacts/"
+  },
+  {
+   "id": "boattest-2025",
+   "publisher": "BoatTest",
+   "title": "Largest superyacht launches of 2025 by country",
+   "year": "2025/26",
+   "url": "https://boattest.com/article/largest-superyacht-launches-2025-country"
+  },
+  {
+   "id": "burgess-turkey",
+   "publisher": "Burgess",
+   "title": "Turkish shipyards: what's new in the new build market",
+   "year": "2025",
+   "url": "https://www.burgessyachts.com/en/editorial/news/turkish-shipyards-new-build"
+  },
+  {
+   "id": "denison-turquoise",
+   "publisher": "Denison Yachting",
+   "title": "Turquoise Yachts: past, present and future",
+   "year": "2025-04",
+   "url": "https://www.denisonyachtsales.com/2025/04/turquoise-yachts-past-present-and-future/"
+  },
+  {
+   "id": "yb-amels80",
+   "publisher": "YachtBuyer",
+   "title": "Amels 80 superyacht arrives in Vlissingen for outfitting ahead of 2027 delivery",
+   "year": "2025-06-27",
+   "url": "https://www.yachtbuyer.com/en/news/amels-80-superyacht-arrives-in-vlissingen-for-outfitting-ahead-of-2027-delivery"
+  },
+  {
+   "id": "yb-amels60",
+   "publisher": "YachtBuyer",
+   "title": "Tenth Amels 60 superyacht begins outfitting at Damen Yachting",
+   "year": "2025-07-11",
+   "url": "https://www.yachtbuyer.com/en-gb/news/tenth-amels-60-superyacht-begins-outfitting-at-damen-yachting"
+  },
+  {
+   "id": "damen-pm-job",
+   "publisher": "Damen careers",
+   "title": "Project Manager Superyachts (Vlissingen)",
+   "year": "2025/26",
+   "url": "https://career.damen.com/jobs/project-manager-superyachts--nl00318-1"
+  },
+  {
+   "id": "princess-jobs",
+   "publisher": "Princess Yachts careers (ADP) and aggregators",
+   "title": "Procurement vacancies: Category Lead; Production Buyer reporting to the Head of Purchasing",
+   "year": "2025/26",
+   "url": "https://princessyachts.careers.adp.com/vacancy/77172b3e-c434-4378-b3cd-2d6729971da2"
+  },
+  {
+   "id": "rossinavi-2026",
+   "publisher": "Press Mare",
+   "title": "Rossinavi: order book secured through 2030",
+   "year": "2026-06-08",
+   "url": "https://www.pressmare.it/en/media/press-mare/2026-06-08/rossinavi-order-book-through-2030-strong-focus-innovation-90562"
+  },
+  {
+   "id": "nobiskrug-796",
+   "publisher": "Yachting Pages",
+   "title": "Nobiskrug signs new 100m+ superyacht",
+   "year": "undated",
+   "url": "https://www.yachting-pages.com/articles/nobiskrug-signs-new-100m-superyacht.html"
+  }
+ ]
+}

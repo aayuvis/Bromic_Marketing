@@ -1,0 +1,769 @@
+{
+ "firms": [
+  {
+   "name": "MCM (Marine Construction Management)",
+   "kind": "owner rep / project management",
+   "base": "Newport, RI, USA",
+   "offices": [
+    "555 Thames St, Newport, RI 02840, USA"
+   ],
+   "what_they_decide": "Owner's representative through design, build and delivery, plus ongoing yacht management; recommends and approves owner-furnished and specification items on new builds and refits (e.g. Heesen Akira 57 m, Feadship Najiba 58 m, Benetti Oasis 34M BO204).",
+   "web": "https://www.mcmnewport.com",
+   "phone": "+1 401 849 3387",
+   "email": "info@mcmnewport.com",
+   "src": "https://www.mcmnewport.com/contact-us/",
+   "people": [
+    {
+     "name": "Jon Jeffreys",
+     "title": "Yacht Manager + Technical",
+     "role": "technical yacht management",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.mcmnewport.com/team"
+    },
+    {
+     "name": "Matt Riley",
+     "title": "Fleet Superintendent",
+     "role": "technical superintendent, managed fleet",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.mcmnewport.com/team"
+    },
+    {
+     "name": "Erika Moore",
+     "title": "Senior Operations Manager",
+     "role": "operations",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.mcmnewport.com/team"
+    },
+    {
+     "name": "Tony Reaper",
+     "title": "Yacht Manager",
+     "role": "yacht management",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.mcmnewport.com/team"
+    },
+    {
+     "name": "Collin Cunningham",
+     "title": "Yacht Manager",
+     "role": "yacht management",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.mcmnewport.com/team"
+    },
+    {
+     "name": "Zach Mueller",
+     "title": "Yacht Manager",
+     "role": "yacht management",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.mcmnewport.com/team"
+    },
+    {
+     "name": "Alex Van Haaren",
+     "title": "Yacht Manager",
+     "role": "yacht management",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.mcmnewport.com/team"
+    },
+    {
+     "name": "Christine Archambault",
+     "title": "Administrative Project Coordinator",
+     "role": "project coordination",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.mcmnewport.com/team"
+    }
+   ]
+  },
+  {
+   "name": "Burgess – Burgess Technical Services (BTS)",
+   "kind": "owner rep / project management",
+   "base": "London, UK",
+   "offices": [
+    "London"
+   ],
+   "what_they_decide": "In-house naval architects and marine/electrical engineers embedded at the yard as the owner's technical team on new builds (54+ yachts with 24+ yards, per Burgess); reviews specification and owner-supplied equipment incl. electrical loads on open-deck items.",
+   "web": "https://www.burgessyachts.com/en/build-a-yacht/technical-services",
+   "phone": "",
+   "email": "",
+   "src": "https://www.burgessyachts.com/en/meet-the-team/technical-services",
+   "people": [
+    {
+     "name": "Sean Bianchi",
+     "title": "Partner – Head of Burgess Technical Services, Naval Architect",
+     "role": "heads the owner's technical team on new builds",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.burgessyachts.com/en/meet-the-team/technical-services"
+    },
+    {
+     "name": "Nathan Durley-Boot",
+     "title": "Deputy Head of Burgess Technical Services, Marine Engineer",
+     "role": "deputy, owner's technical team",
+     "status": "likely",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.burgessyachts.com/en/meet-the-team/technical-services (title seen in search snippet; not on the page as fetched 10 Dec 2026)"
+    },
+    {
+     "name": "Richard Walker",
+     "title": "Marine Electrical Engineer",
+     "role": "electrical review of owner's specification – the person who signs off heater loads and controls",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.burgessyachts.com/en/meet-the-team/technical-services"
+    },
+    {
+     "name": "Neville Harrison",
+     "title": "Partner – Marine Engineer",
+     "role": "marine engineering, new builds",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.burgessyachts.com/en/meet-the-team/technical-services"
+    },
+    {
+     "name": "Barry Gray",
+     "title": "Technical Representative, Italy",
+     "role": "on-site owner's technical rep at Italian yards",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.burgessyachts.com/en/meet-the-team/technical-services"
+    },
+    {
+     "name": "Jake Reid",
+     "title": "Marine Engineer",
+     "role": "new-build engineering",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.burgessyachts.com/en/meet-the-team/technical-services"
+    },
+    {
+     "name": "Helena O'Donoghue",
+     "title": "Naval Architect",
+     "role": "new-build naval architecture",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.burgessyachts.com/en/meet-the-team/technical-services"
+    },
+    {
+     "name": "Russell Dowland",
+     "title": "Naval Architect",
+     "role": "new-build naval architecture",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.burgessyachts.com/en/meet-the-team/technical-services"
+    },
+    {
+     "name": "Rory Boyle",
+     "title": "Partner – Head of New Build Sales, Naval Architect",
+     "role": "new-build sales; describes himself as an owner's representative",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://feat-app.burgessyachts.com/en/meet-the-team/partners/rory-boyle"
+    },
+    {
+     "name": "Madeleine Chivers",
+     "title": "New Build Assistant",
+     "role": "new-build coordination",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.burgessyachts.com/en/meet-the-team/technical-services"
+    }
+   ]
+  },
+  {
+   "name": "Y.CO – Build & Refit",
+   "kind": "owner rep / project management",
+   "base": "Monaco",
+   "offices": [
+    "Monaco +377 93 50 12 12",
+    "London +44 20 7584 1801",
+    "Fort Lauderdale +1 954 278 3970",
+    "Auckland +64 9 281 5133"
+   ],
+   "what_they_decide": "Owner's new-build and refit project management, plus technical management of managed yachts (spec, refit scopes, equipment replacement).",
+   "web": "https://y.co/build-refit",
+   "phone": "+377 93 50 12 12",
+   "email": "info@y.co",
+   "src": "https://y.co/build-refit",
+   "people": [
+    {
+     "name": "Donna Green",
+     "title": "Head of New Build Projects",
+     "role": "leads owner's new-build project management",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://y.co/build-refit"
+    },
+    {
+     "name": "Yoann Petit",
+     "title": "Head of Technical Management",
+     "role": "technical management of the managed fleet (refit and equipment decisions)",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://y.co/build-refit"
+    },
+    {
+     "name": "Umberto De Vido",
+     "title": "Project Coordinator",
+     "role": "build/refit coordination",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://y.co/build-refit"
+    },
+    {
+     "name": "Eve Grisdale",
+     "title": "Financial & Project Coordinator",
+     "role": "project budgets (London)",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://y.co/build-refit"
+    },
+    {
+     "name": "Liezl Mason",
+     "title": "Financial & Project Coordinator",
+     "role": "project budgets (London)",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://y.co/build-refit"
+    }
+   ]
+  },
+  {
+   "name": "Hill Robinson",
+   "kind": "management",
+   "base": "Monaco / Antibes / Isle of Man",
+   "offices": [
+    "Monaco +377 9310 2929",
+    "Antibes +33 4 92 90 59 59",
+    "Isle of Man +44 1624 622 523",
+    "London/Southampton +44 20 7443 5596",
+    "La Spezia +39 344 479 8545",
+    "Palma +34 971 675 888",
+    "Fort Lauderdale / Palm Beach +1 954 792 6112",
+    "Gold Coast +61 755 731 764",
+    "Jeddah +966 12 644 4000",
+    "Nicosia +357 22 430750"
+   ],
+   "what_they_decide": "Yacht management plus new-build and refit project management acting as owner's representative (spec and design review, cost and quality control, on-site supervision); technical managers own refit scopes on the managed fleet.",
+   "web": "https://www.hillrobinson.com",
+   "phone": "+377 9310 2929",
+   "email": "enquire@hillrobinson.com",
+   "src": "https://www.hillrobinson.com/contact",
+   "people": [
+    {
+     "name": "Kevin Laverty",
+     "title": "Director of Projects",
+     "role": "heads new-build/refit project management",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.hillrobinson.com/team"
+    },
+    {
+     "name": "Peter White",
+     "title": "Owners Rep. / Senior Project Manager",
+     "role": "owner's representative, new builds",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.hillrobinson.com/team"
+    },
+    {
+     "name": "Morten Roepstorff",
+     "title": "Project Manager / Owner's Representative",
+     "role": "owner's representative",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.hillrobinson.com/team"
+    },
+    {
+     "name": "Alastair Heane",
+     "title": "Project Manager",
+     "role": "project management",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.hillrobinson.com/team"
+    },
+    {
+     "name": "Pino Di Mora",
+     "title": "Senior Project Manager / General Manager Italy",
+     "role": "project management at Italian yards",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.hillrobinson.com/team"
+    },
+    {
+     "name": "Yannis Zannos",
+     "title": "Head of Technical",
+     "role": "technical management of managed fleet (France)",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.hillrobinson.com/team"
+    },
+    {
+     "name": "Alistair Bendall",
+     "title": "Technical Manager",
+     "role": "technical management (France)",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.hillrobinson.com/team"
+    },
+    {
+     "name": "Chris Wright",
+     "title": "Senior Technical Manager",
+     "role": "technical management (Fort Lauderdale)",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.hillrobinson.com/team"
+    },
+    {
+     "name": "Xavier Perrone",
+     "title": "Technical & Projects Representative",
+     "role": "technical and projects (Monaco)",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.hillrobinson.com/team"
+    },
+    {
+     "name": "Peta Rook",
+     "title": "Project Assistant",
+     "role": "project support (Italy)",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.hillrobinson.com/team"
+    }
+   ]
+  },
+  {
+   "name": "Edmiston – Yacht Management & Project Management",
+   "kind": "management",
+   "base": "London / Monaco",
+   "offices": [
+    "London",
+    "Monte Carlo",
+    "New York",
+    "Miami",
+    "Newport",
+    "Mexico City",
+    "San José del Cabo",
+    "Southampton"
+   ],
+   "what_they_decide": "Expanded refit and new-build project management, warranty oversight and technical surveys (March 2025); owner's rep on builds incl. Tango, Hampshire II, Madame Gu, Halo; technical superintendents and project managers in-house.",
+   "web": "https://www.edmiston.com",
+   "phone": "",
+   "email": "",
+   "src": "https://www.edmiston.com/new-era-of-yacht-management-services/",
+   "people": [
+    {
+     "name": "Chris Andreason",
+     "title": "Director of Yacht Management",
+     "role": "leads yacht management division; former build captain and build project manager",
+     "status": "likely",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.edmiston.com (search snippet; appointment page undated)"
+    },
+    {
+     "name": "Piers Flood",
+     "title": "Head of Fleet Operations",
+     "role": "fleet operations; works with new-build team",
+     "status": "likely",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.edmiston.com (search snippet; undated)"
+    }
+   ]
+  },
+  {
+   "name": "Fraser – New Build & Refit Project Management",
+   "kind": "owner rep / project management",
+   "base": "Monaco",
+   "offices": [
+    "Monaco",
+    "Viareggio",
+    "Taiwan (project manager role advertised)"
+   ],
+   "what_they_decide": "Full-time on-site owner's representative at the yard for new builds and refits; liaises with yards, designers, contractors and class.",
+   "web": "https://www.fraseryachts.com/en/yacht-refit-project-management/",
+   "phone": "",
+   "email": "",
+   "src": "https://www.fraseryachts.com/en/yacht-refit-project-management/",
+   "people": [
+    {
+     "name": "Marco Scaramuccia",
+     "title": "Project Manager (Viareggio; joined Jan 2026)",
+     "role": "superyacht project management across all phases",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.fraseryachts.com/en/offices-and-people/viareggio/yacht-management/project-manager/marco-scaramuccia"
+    }
+   ]
+  },
+  {
+   "name": "Imperial",
+   "kind": "owner rep / project management",
+   "base": "Monaco",
+   "offices": [
+    "Monaco"
+   ],
+   "what_they_decide": "Owner's representative and build supervisor on the largest builds (e.g. 120 m Project Signature at Amels/Damen; 100 m Project Titanium at Admiral; twelve collaborations with Amels/Damen since 2007).",
+   "web": "https://www.imperial-yachts.com",
+   "phone": "",
+   "email": "monaco@imperial-yachts.com",
+   "src": "https://superyachtnews.com/syindex/profile/902018/imperial-yachts",
+   "people": []
+  },
+  {
+   "name": "Wright Maritime Group",
+   "kind": "owner rep / project management",
+   "base": "Fort Lauderdale, FL, USA",
+   "offices": [
+    "800 South Andrews Avenue, Fort Lauderdale"
+   ],
+   "what_they_decide": "Owner representation in new yacht construction (specialists resident at northern European yards) and large-yacht management since 1993.",
+   "web": "https://www.wrightmaritime.com",
+   "phone": "",
+   "email": "",
+   "src": "https://www.wrightmaritime.com/about-us",
+   "people": []
+  },
+  {
+   "name": "Camper & Nicholsons – New Build / Project Coordination",
+   "kind": "charter & brokerage",
+   "base": "Monaco / Italy",
+   "offices": [],
+   "what_they_decide": "New-build project coordination and an in-house exterior design studio.",
+   "web": "https://camperandnicholsons.com/build-a-yacht/project-coordination",
+   "phone": "",
+   "email": "concierge@camperandnicholsons.com",
+   "src": "https://camperandnicholsons.com/build-a-yacht/project-coordination",
+   "people": []
+  },
+  {
+   "name": "BSM Yachting (Bernhard Schulte group)",
+   "kind": "management",
+   "base": "Hamburg, Germany",
+   "offices": [
+    "Hamburg"
+   ],
+   "what_they_decide": "Superyacht technical management (ship-manager model, not an owner's rep firm). Probably the 'BMS?' in the brief.",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "src": "https://superyachtnews.com/business/german-yacht-management-company-founded",
+   "people": []
+  },
+  {
+   "name": "Alewijnse Marine",
+   "kind": "electrical",
+   "base": "Nijmegen, Netherlands",
+   "offices": [
+    "Energieweg 44, 6541 CX Nijmegen",
+    "La Ciotat",
+    "Barcelona",
+    "Palma de Mallorca"
+   ],
+   "what_they_decide": "Complete electrical, Nav-Com and AV-IT outfitting at the yard (six Amels Limited Editions; two AMELS 60s for Damen Yachting Vlissingen; 18-month electrical refit of a 105 m Oceanco); takes heater circuits, breakers and controls into the switchboard design.",
+   "web": "https://www.alewijnse.com",
+   "phone": "+31 24 371 61 00",
+   "email": "info@alewijnse.com (yacht service: yachtsupport@alewijnse.com, +31 24 371 63 42)",
+   "src": "https://www.alewijnse.com/en/contact",
+   "people": []
+  },
+  {
+   "name": "De Wave Group",
+   "kind": "outfitter",
+   "base": "Italy",
+   "offices": [],
+   "what_they_decide": "General contractor for yacht interiors with an electrical unit working on new builds and refits.",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "src": "https://www.superyachttimes.com/companies/de-wave-group",
+   "people": []
+  },
+  {
+   "name": "Piet Brouwer Elektrotechniek",
+   "kind": "electrical",
+   "base": "Netherlands",
+   "offices": [],
+   "what_they_decide": "Complete electrical systems for superyacht new builds and refits; METSTRADE exhibitor.",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "src": "https://www.metstrade.com/exhibitors/piet-brouwer-elektrotechniek",
+   "people": []
+  },
+  {
+   "name": "Arrow Services Monaco",
+   "kind": "outfitter",
+   "base": "Monaco",
+   "offices": [
+    "Monaco"
+   ],
+   "what_they_decide": "Refit contractor that rebuilt 60 m M/Y Just B (ex-OA100, Vripack redesign) and installed four Bromic Platinum Smart-Heat Electric Marine heaters – a proven installer.",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "src": "https://www.bromic.com/wp-content/uploads/2022/06/Bromic_Heating_Presentation_Marine.pdf",
+   "people": []
+  },
+  {
+   "name": "Mivan",
+   "kind": "outfitter",
+   "base": "Northern Ireland, UK",
+   "offices": [],
+   "what_they_decide": "Turn-key interior outfitting incl. project management and onboard installation for yards, designers and owner's reps.",
+   "web": "https://www.mivan.com/superyacht",
+   "phone": "",
+   "email": "",
+   "src": "https://www.mivan.com/superyacht",
+   "people": []
+  },
+  {
+   "name": "F/YACHTING",
+   "kind": "outfitter",
+   "base": "Austria",
+   "offices": [],
+   "what_they_decide": "All-in-one interior and exterior outfitter.",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "src": "https://boatinternational.com/profiles/f-yachting",
+   "people": []
+  },
+  {
+   "name": "Summit Furniture",
+   "kind": "outfitter",
+   "base": "",
+   "offices": [],
+   "what_they_decide": "Exterior (teak) furniture for superyacht decks – e.g. 77.8 m Energy (2022), 90 m Dar (2023) (sponsored source). Shares the open-deck brief with heating.",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "src": "https://www.boatinternational.com/boat-presents/summit-furniture-sustainable-teak-superyacht",
+   "people": []
+  },
+  {
+   "name": "Silverlining Furniture",
+   "kind": "outfitter",
+   "base": "UK",
+   "offices": [],
+   "what_they_decide": "Bespoke furniture; often engaged before a yard or designer is chosen (Burgess).",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "src": "https://www.burgessyachts.com/en/editorial/news/meet-the-makers-silverlining-furniture",
+   "people": []
+  },
+  {
+   "name": "Parkway",
+   "kind": "outfitter",
+   "base": "England",
+   "offices": [],
+   "what_they_decide": "Yacht furniture partner, concept to handover with a dedicated project manager (sponsored source).",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "src": "https://www.boatinternational.com/boat-presents/parkway-yacht-interior-furniture-manufacturer",
+   "people": []
+  },
+  {
+   "name": "US online dealers listing Platinum Smart-Heat Electric Marine (Electric Fireplaces Depot – 'Authorized Dealer'; The Torch Guys – 'Bromic Heating Authorized Dealer'; Ferguson Home; BBQGuys; BBQ Galore; BBQ Generals; Flame Authority; Patio Living; Ray Murray catalog)",
+   "kind": "distributor",
+   "base": "USA",
+   "offices": [],
+   "what_they_decide": "Retail/e-commerce fulfilment of the marine SKUs (BH0320023–26, BH3622007). None is a marine or superyacht specialist; no marine distributor or chandlery listing found in Europe or Australia.",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "src": "https://electricfireplacesdepot.com/collections/bromic-platinum-marine-smart-heat-radiant-electric-heaters/9-14 ; https://thetorchguys.com/products/bromic-platinum-smart-heat-electric-marine-patio-heater ; https://catalog.raymurray.com/category/electric-heaters-and-accessories",
+   "people": []
+  }
+ ],
+ "events": [
+  {
+   "name": "Monaco Yacht Show 2026",
+   "city": "Monaco (Port Hercule)",
+   "dates": "23–26 Sep 2026 (past); yacht.de gives 24–26 Sep. 2027 dates TBC (YachtBuyer)",
+   "why": "Where owner's reps, managers and yards meet; 120 superyachts in 2026",
+   "src": "https://www.boatinternational.com/yachts/editorial-features/key-yacht-and-boat-shows-in-2026 ; https://figaronautisme.meteoconsult.fr/actus-nautisme-bateaux/2026-09-15/92313-monaco-yacht-show-2026-120-superyachts-attendus-pour-une-35e-edition-au-sommet"
+  },
+  {
+   "name": "METSTRADE 2026 (Superyacht Zone/Pavilion, Halls 7–8) + The Superyacht Forum",
+   "city": "Amsterdam (RAI)",
+   "dates": "17–19 Nov 2026 (organiser; Forum 16–17 Nov) – Boat International review says 16–18 Nov; next: 16–18 Nov 2027",
+   "why": "The equipment trade show; yard purchasers, electrical integrators and technical managers source here; Bromic exhibits (stand 07.461)",
+   "src": "https://figaronautisme.meteoconsult.fr/actus-nautisme-bateaux/2026-11-10/94035-metstrade-2026-le-grand-rendez-vous-mondial-des-equipements-nautiques-revient-a-amsterdam-du-17-au-19-novembre ; https://www.boatinternational.com/boat-pro/news/metstrade-2026-the-superyacht-forum-review ; https://www.metstrade.com/exhibitors/bromic-outdoor-heating/products/platinum-marine-electric-heater"
+  },
+  {
+   "name": "Superyacht Design Festival 2027 (BOAT International)",
+   "city": "Kitzbühel, Austria",
+   "dates": "31 Jan – 2 Feb 2027",
+   "why": "Designers, naval architects and owner's reps – those who draw the open decks",
+   "src": "https://www.boatinternational.com/luxury-yacht-events/superyacht-design-festival/everything-you-need-to-know-2027"
+  },
+  {
+   "name": "Palm Beach International Boat Show 2027",
+   "city": "West Palm Beach, FL",
+   "dates": "17–21 Mar 2027 (YachtBuyer; another YachtBuyer listing says TBA; organiser says five days)",
+   "why": "US superyacht brokers, managers and refit yards",
+   "src": "https://www.yachtbuyer.com/en/boat-shows/palm-beach-international-boat-show/2027"
+  },
+  {
+   "name": "Cannes Yachting Festival",
+   "city": "Cannes",
+   "dates": "8–13 Sep 2026 (past); 7–12 Sep 2027",
+   "why": "Series yachts 24–40 m; builders' sales and project teams",
+   "src": "https://www.boatinternational.com/yachts/cannes-yachting-festival ; https://www.yachtbuyer.com/en/boat-shows/europe"
+  },
+  {
+   "name": "Salone Nautico Genova",
+   "city": "Genoa",
+   "dates": "1–6 Oct 2026 (past); 30 Sep – 5 Oct 2027",
+   "why": "Italian yards (Benetti, Sanlorenzo, Azimut, Ferretti) and their supply chain",
+   "src": "https://forbes.es/en/nautik-magazine/1063668/this-boat-show-proves-the-business-of-yachting-runs-through-italy/"
+  },
+  {
+   "name": "Fort Lauderdale International Boat Show (FLIBS)",
+   "city": "Fort Lauderdale",
+   "dates": "28 Oct – 1 Nov 2026 (past); 27–31 Oct 2027 (Worth Avenue Yachts; YachtBuyer TBA)",
+   "why": "Largest US show; US managers (Wright Maritime, Hill Robinson FL, Y.CO FL) and refit yards",
+   "src": "https://www.flibs.com/press/flibs-launches-ticket-sales/ ; https://www.worthavenueyachts.com/event/fort-lauderdale-international-boat-show/fort-lauderdale-international-boat-show-2027/"
+  },
+  {
+   "name": "Dubai International Boat Show",
+   "city": "Dubai Harbour",
+   "dates": "25–29 Nov 2026 (past); 2027: 3–7 Nov (organiser announcement via hidubai) or 25–29 Nov (YachtBuyer) – sources disagree",
+   "why": "Gulf owners and Gulf Craft; winter-use heating demand is low but evening decks",
+   "src": "https://focus.hidubai.com/dubai-international-boat-show-locks-in-november-as-its-permanent-date-after-32nd-edition/ ; https://yachtbuyer.com/en/boat-shows/dubai-international-boat-show/2027"
+  },
+  {
+   "name": "Australian Superyacht Rendezvous",
+   "city": "Gold Coast City Marina",
+   "dates": "No 2026 or 2027 edition found; last dated edition 17–18 May 2024. Superyacht Australia ran Thailand (22–23 Jan 2026), Tahiti (Jun 2026) and Fiji (12–14 Aug 2026) rendezvous instead",
+   "why": "Asia-Pacific fleet; Bromic's home market",
+   "src": "https://www.sail-world.com/news/268173/Australian-Superyacht-Rendezvous-2024 ; https://www.marinebusinessnews.com.au/2026/07/australia-tahiti-rendezvous-2026-levels-up/"
+  }
+ ],
+ "sources": [
+  "https://boatinternational.com/profiles/f-yachting",
+  "https://camperandnicholsons.com/build-a-yacht/project-coordination",
+  "https://electricfireplacesdepot.com/collections/bromic-platinum-marine-smart-heat-radiant-electric-heaters/9-14 ; https://thetorchguys.com/products/bromic-platinum-smart-heat-electric-marine-patio-heater ; https://catalog.raymurray.com/category/electric-heaters-and-accessories",
+  "https://feat-app.burgessyachts.com/en/meet-the-team/partners/rory-boyle",
+  "https://metstrade.com/exhibitors/bromic-outdoor-heating",
+  "https://superyachtnews.com/business/german-yacht-management-company-founded",
+  "https://superyachtnews.com/syindex/profile/902018/imperial-yachts",
+  "https://www.alewijnse.com/en/contact",
+  "https://www.boatinternational.com/boat-presents/parkway-yacht-interior-furniture-manufacturer",
+  "https://www.boatinternational.com/boat-presents/summit-furniture-sustainable-teak-superyacht",
+  "https://www.boatinternational.com/yachts/editorial-features/key-yacht-and-boat-shows-in-2026",
+  "https://www.bromic.com/wp-content/uploads/2022/06/Bromic_Heating_Presentation_Marine.pdf",
+  "https://www.burgessyachts.com/en/editorial/news/meet-the-makers-silverlining-furniture",
+  "https://www.burgessyachts.com/en/meet-the-team/technical-services",
+  "https://www.burgessyachts.com/en/meet-the-team/technical-services (title seen in search snippet; not on the page as fetched 10 Dec 2026)",
+  "https://www.edmiston.com (search snippet; appointment page undated)",
+  "https://www.edmiston.com (search snippet; undated)",
+  "https://www.edmiston.com/new-era-of-yacht-management-services/",
+  "https://www.fraseryachts.com/en/offices-and-people/viareggio/yacht-management/project-manager/marco-scaramuccia",
+  "https://www.fraseryachts.com/en/yacht-refit-project-management/",
+  "https://www.hillrobinson.com/contact",
+  "https://www.hillrobinson.com/team",
+  "https://www.mcmnewport.com/contact-us/",
+  "https://www.mcmnewport.com/team",
+  "https://www.metstrade.com/exhibitors/piet-brouwer-elektrotechniek",
+  "https://www.mivan.com/superyacht",
+  "https://www.superyachttimes.com/companies/de-wave-group",
+  "https://www.wrightmaritime.com/about-us",
+  "https://www.yachtbuyer.com/en/project-managers",
+  "https://y.co/build-refit"
+ ],
+ "route_to_market_notes": [
+  "Bromic sells marine direct: METSTRADE exhibitor (Bromic Outdoor Heating, Newtonlaan 115, 3584 BH Utrecht; stand 07.461, listed under the Superyacht Zone, Halls 7–8). Source: https://metstrade.com/exhibitors/bromic-outdoor-heating ; https://www.metstrade.com/zones/superyacht-zone/bromic-outdoor-heating/products/platinum-marine-electric-heater",
+  "A cruiseandferry.net directory lists Daniel Bruntsch as Bromic's Global Head of Marine (Bromic internal, not a target; profile behind login). Source: https://www.cruiseandferry.net/directory/partners/bromic-heating (search snippet)",
+  "Bromic marine deck (2022) names Arrow Services Monaco as installer (M/Y Just B, 4 heaters), Azure Naval Architects (refit), Ahoy Club (owner/charter of Coral Ocean) and says products are 'represented and installed worldwide'.",
+  "NauticExpo listing says the 5-year warranty does not cover marine installations – check before positioning. Source: https://www.nauticexpo.com/prod/bromic-heating/product-4597332-608441.html",
+  "No marine dealer, chandlery or yacht-supply distributor listing Platinum Electric Marine was found; only US consumer e-commerce and NZ product library eboss (https://eboss.co.nz/library/bromic/platinum-smart-heat-electric-marine)."
+ ],
+ "unverified": [
+  "MCM: Peter Wilson (President) excluded as top executive; Nigel Ingram now Partner Emeritus.",
+  "Y.CO: Charlie Birkett (CEO) and Gary Wright (Chairman) excluded.",
+  "Camper & Nicholsons: only named new-build lead is Daniela Duck, Head of New Build Division and Managing Director C&N Italy – excluded (MD).",
+  "Wright Maritime Group: no named new-build staff on its site; AJ Anderson is CEO (excluded).",
+  "Not checked within the search budget: Northrop & Johnson, Ocean Independence, Moran Yacht & Ship, OceanLink, Master Yachts, Equinox – exist as brokers/managers in trade directories but no technical people verified.",
+  "'Ocean Management GmbH' (Hamburg) could not be confirmed; Hamburg-area owner's reps found instead: Stefan Zucker & Partner GmbH, Schiffbaukontor KJH GmbH (yachting-pages listing, not checked).",
+  "Arrow Services Monaco website could not be reached from this session (host blocked)."
+ ]
+}
