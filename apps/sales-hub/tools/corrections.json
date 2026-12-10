@@ -1695,6 +1695,29 @@
     },
     "o reilly hospitality management": {
       "web": ""
+    },
+    "bda": {
+      "web": "bdaarch.com.au",
+      "src": "https://bdaarch.com.au/"
+    },
+    "mellbye arkitektur interi r": {
+      "web": "mellbye.com",
+      "src": "https://mellbye.com/",
+      "note": "mellbye.no is a plant nursery"
+    },
+    "primestar": {
+      "web": "",
+      "src": "https://primestar-group.com/",
+      "note": "redirects to an unrelated firm"
+    },
+    "red dot": {
+      "web": "",
+      "src": "https://studioreddot.com/",
+      "note": "domain parked"
+    },
+    "mitsubishi jisho sekkei": {
+      "web": "mjd.co.jp",
+      "src": "https://www.mjd.co.jp/"
     }
   }
 }
