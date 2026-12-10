@@ -1577,16 +1577,54 @@
   let wbSel = new Set(); try { wbSel = new Set(JSON.parse(localStorage.getItem('bromic-hub-web-sel-v1') || '[]')); } catch {}
   const wbKeep = () => { try { localStorage.setItem('bromic-hub-web-sel-v1', JSON.stringify([...wbSel])); } catch {} };
   const wbRows = () => { const B = HUB.webBench || {}; return [...(B.priorities || []).map((r) => ({ id: r.id, kind: 'Priority', severity: r.impact, area: r.owner, finding: r.title, evidence: r.why, fix: r.fix, url: (r.urls || []).join(' ') })), ...((B.staging || {}).pages || []).map((r) => ({ id: r.id, kind: 'Staging host (' + (B.staging.checked_on || '') + ')', severity: 'high', area: r.type, finding: 'Points at the staging host: ' + [r.schema ? 'schema (' + r.schema_n + ' values)' : '', r.staging_files ? r.staging_files + ' staging files' : '', r.pim_dead ? r.pim_dead + ' pim.bromic.com links' : '', r.imgs ? r.imgs + ' staging images' : ''].filter(Boolean).join(', '), evidence: r.links.join(' '), fix: 'Point schema at www.bromic.com; move files and images to bromic.com and 301 the staging URLs; replace pim.bromic.com links.', url: r.url })), ...((B.phase2 || {}).items || []).map((x) => ({ id: x.id, kind: 'Phase 2 · ' + x.wave + x.rank, severity: 'Score ' + x.score, area: x.owner, finding: x.title, evidence: x.why, fix: x.what.join(' '), url: x.families.join('; ') })), ...(((B.recheck || {}).new) || []).map((e) => ({ id: e.id, kind: 'New ' + (B.recheck.checked_on || ''), severity: e.severity, area: e.area, finding: e.finding, evidence: e.evidence, fix: e.fix, url: [].concat(e.url || '').join(' ') })), ...(B.errors || []).map((e) => ({ id: e.id, kind: 'Finding', severity: e.severity, area: e.area, finding: e.finding, evidence: e.evidence, fix: e.fix, url: [].concat(e.url || '').join(' ') }))]; };
+  // Assignment (owner, 10 Dec 2026: "add assignment to 454, mike clifford, brian or ignore on the issues"). Published in
+  // data/website-assignments.json; a choice made here is kept in this browser until saved (GitHub token) or sent as an issue.
+  const WB_WHO = () => ((HUB.webAsg || {}).people || []).length ? HUB.webAsg.people : ['454 Creative', 'Mike Clifford', 'Brian', 'Ignore'];
+  let wbAsg = {}; try { wbAsg = JSON.parse(localStorage.getItem('bromic-hub-web-asg-v1') || '{}'); } catch {}
+  let wbAF = '';
+  let wbNote = {}; try { wbNote = JSON.parse(localStorage.getItem('bromic-hub-web-note-v1') || '{}'); } catch {}
+  const wbNoteKeep = () => { try { localStorage.setItem('bromic-hub-web-note-v1', JSON.stringify(wbNote)); } catch {} };
+  const wbNoteOf = (id) => (id in wbNote ? wbNote[id] : ((HUB.webAsg || {}).notes || {})[id]) || '';
+  const wbAsgKeep = () => { try { localStorage.setItem('bromic-hub-web-asg-v1', JSON.stringify(wbAsg)); } catch {} };
+  const wbWho = (id) => (id in wbAsg ? wbAsg[id] : ((HUB.webAsg || {}).assign || {})[id]) || '';
+  const wbUnsaved = () => [...new Set([...Object.keys(wbAsg).filter((id) => (wbAsg[id] || '') !== (((HUB.webAsg || {}).assign || {})[id] || '')), ...Object.keys(wbNote).filter((id) => (wbNote[id] || '') !== (((HUB.webAsg || {}).notes || {})[id] || ''))])];
+  function wbAsgSel(id) { const w = wbWho(id); return `<select class="wb-as${w ? ' on' : ''}${w === 'Ignore' ? ' ig' : ''}" data-wbasg="${esc(id)}" aria-label="Assign ${esc(id)}"><option value="">Assign to</option>${WB_WHO().map((p) => `<option ${w === p ? 'selected' : ''}>${esc(p)}</option>`).join('')}</select><textarea class="wb-nt" data-wbnote="${esc(id)}" rows="1" placeholder="Notes" aria-label="Notes on ${esc(id)}">${esc(wbNoteOf(id))}</textarea>`; }
+  function wbApply() {
+    view.querySelectorAll('[data-wbasg]').forEach((s) => { const w = s.value, r = s.closest('tr, .wb-g, li'); s.className = 'wb-as' + (w ? ' on' : '') + (w === 'Ignore' ? ' ig' : ''); if (!r) return; r.classList.toggle('wb-ig', w === 'Ignore'); r.hidden = !!wbAF && (wbAF === 'none' ? !!w : w !== wbAF); });
+    const c = view.querySelector('.wb-asc'); if (c) c.innerHTML = wbAsgCounts();
+  }
+  function wbAsgCounts() {
+    const ids = wbRows().map((r) => r.id), n = (p) => ids.filter((id) => wbWho(id) === p).length, un = wbUnsaved().length;
+    return `<label>Show <select data-wbaf><option value="">All</option><option value="none" ${wbAF === 'none' ? 'selected' : ''}>Unassigned (${ids.filter((id) => !wbWho(id)).length})</option>${WB_WHO().map((p) => `<option value="${esc(p)}" ${wbAF === p ? 'selected' : ''}>${esc(p)} (${n(p)})</option>`).join('')}</select></label>${un ? `<button type="button" class="btn primary" data-wbasave>Save ${un} change${un > 1 ? 's' : ''}</button>` : '<span class="muted">Assignments saved</span>'}`;
+  }
+  async function wbAsgSave() {
+    const R = HUB.repo, ids = wbUnsaved(); if (!ids.length) return;
+    const tokRaw = (() => { try { return localStorage.getItem('bromic-hub-gh') || sessionStorage.getItem('bromic-hub-gh'); } catch { return null; } })(), tok = tokRaw ? JSON.parse(tokRaw) : null;
+    const apply = (doc) => { doc.assign = doc.assign || {}; doc.notes = doc.notes || {}; ids.forEach((id) => { if (id in wbAsg) { if (wbAsg[id]) doc.assign[id] = wbAsg[id]; else delete doc.assign[id]; } if (id in wbNote) { if (String(wbNote[id] || '').trim()) doc.notes[id] = wbNote[id]; else delete doc.notes[id]; } }); return doc; };
+    if (tok) {
+      try {
+        const api = `https://api.github.com/repos/${R.owner}/${R.name}/contents/data/website-assignments.json`, h = { Authorization: `Bearer ${tok}`, Accept: 'application/vnd.github+json' };
+        const g = await fetch(`${api}?ref=${encodeURIComponent(R.branch)}`, { headers: h }); if (!g.ok) throw new Error('GitHub said ' + g.status);
+        const cur = await g.json(), doc = apply(JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(cur.content.replace(/\n/g, '')), (c) => c.charCodeAt(0)))));
+        const u = new TextEncoder().encode(JSON.stringify(doc, null, 1) + '\n'); let bin = ''; for (let i = 0; i < u.length; i += 0x8000) bin += String.fromCharCode(...u.subarray(i, i + 0x8000));
+        const p = await fetch(api, { method: 'PUT', headers: { ...h, 'Content-Type': 'application/json' }, body: JSON.stringify({ message: `Hub edit: website assignments (${ids.length})`, content: btoa(bin), sha: cur.sha, branch: R.branch }) });
+        if (!p.ok) throw new Error('GitHub said ' + p.status);
+        HUB.webAsg = apply(HUB.webAsg || { people: WB_WHO(), assign: {} }); toast('Saved. Everyone sees them after the next publish, in about three minutes.'); wbApply(); return;
+      } catch (err) { toast(String(err.message || err) + ' Opening an issue instead.'); }
+    }
+    const body = '<!-- bromic-website-assign v1 -->\n' + ids.map((id) => `${id}: ${wbWho(id) || '(unassigned)'}${wbNoteOf(id) ? ' — ' + wbNoteOf(id).replace(/\n/g, ' ') : ''}`).join('\n') + '\n\nApply to data/website-assignments.json.';
+    window.open(`https://github.com/${R.owner}/${R.name}/issues/new?labels=edit&title=${encodeURIComponent('[Website assign] ' + ids.length + ' findings')}&body=${encodeURIComponent(body)}`, '_blank', 'noopener');
+  }
   function wbExport(how) {
-    const rows = wbRows().filter((r) => wbSel.has(r.id)); if (!rows.length) { toast('Tick the findings to send first.'); return; }
+    const rows = wbRows().filter((r) => wbSel.has(r.id) || (wbAF && wbAF !== 'Ignore' && wbAF !== 'none' && wbWho(r.id) === wbAF)).filter((r) => wbWho(r.id) !== 'Ignore').map((r) => ({ ...r, who: wbWho(r.id), note: wbNoteOf(r.id) })); if (!rows.length) { toast('Tick the findings, or show one person\'s list, first.'); return; }
     if (how === 'csv') {
       const q = (v) => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"';
-      const csv = [['ID', 'Type', 'Severity or impact', 'Area or owner', 'Finding', 'Evidence', 'Fix', 'Page'].map(q).join(','), ...rows.map((r) => [r.id, r.kind, r.severity, r.area, r.finding, r.evidence, r.fix, r.url].map(q).join(','))].join('\r\n');
+      const csv = [['ID', 'Assigned to', 'Notes', 'Type', 'Severity or impact', 'Area or owner', 'Finding', 'Evidence', 'Fix', 'Page'].map(q).join(','), ...rows.map((r) => [r.id, r.who, r.note, r.kind, r.severity, r.area, r.finding, r.evidence, r.fix, r.url].map(q).join(','))].join('\r\n');
       const blob = new Blob(['\ufeff' + csv], { type: 'text/csv;charset=utf-8' }), u = URL.createObjectURL(blob), l = document.createElement('a');
       l.href = u; l.download = 'bromic-website-fixes-' + new Date().toISOString().slice(0, 10) + '.csv'; document.body.append(l); l.click(); l.remove(); setTimeout(() => URL.revokeObjectURL(u), 1000);
       toast(rows.length + ' findings exported.'); return;
     }
-    const txt = 'bromic.com: fixes for the web team (' + rows.length + ')\n\n' + rows.map((r, i) => `${i + 1}. [${String(r.severity).toUpperCase()}] ${r.finding}\n   Page: ${r.url || 'sitewide'}\n   Seen: ${r.evidence}\n   Fix: ${r.fix}`).join('\n\n');
+    const txt = 'bromic.com: fixes for the web team (' + rows.length + ')\n\n' + rows.map((r, i) => `${i + 1}. [${String(r.severity).toUpperCase()}]${r.who ? ' (' + r.who + ')' : ''} ${r.finding}\n   Page: ${r.url || 'sitewide'}\n   Seen: ${r.evidence}\n   Fix: ${r.fix}${r.note ? '\n   Note: ' + r.note : ''}`).join('\n\n');
     try { navigator.clipboard.writeText(txt); toast(rows.length + ' findings copied. Paste them into an email or ticket.'); } catch { toast('Copy failed: use Export CSV.'); }
   }
   function websitePage(sub) {
@@ -1602,7 +1640,7 @@
     const errs = (B.errors || []).filter((e) => (!wbF.sev || e.severity === wbF.sev) && (!wbF.area || e.area === wbF.area));
     const areasE = [...new Set((B.errors || []).map((e) => e.area))];
     const cnt = (sv) => (B.errors || []).filter((e) => e.severity === sv).length;
-    const tick = (id) => `<input type="checkbox" class="wb-ck" data-wbck="${id}" ${wbSel.has(id) ? 'checked' : ''} aria-label="Select ${id} for the web team">`;
+    const tick = (id) => `<input type="checkbox" class="wb-ck" data-wbck="${id}" ${wbSel.has(id) ? 'checked' : ''} aria-label="Select ${id} for the web team">${wbAsgSel(id)}`;
     const bar = wbBar();
     return `<div class="wb">
       <div class="ph"><div><span class="label">bromic.com · Website Benchmark</span><h1>${esc(B.title || 'The New bromic.com, Old Against New')}</h1>
@@ -1656,7 +1694,7 @@
   }
   function websiteRC(B, RC, subnav) {
     const pill = (t, c) => `<span class="wb-pill wb-${c}">${esc(t)}</span>`, SEV = { high: 'High', medium: 'Medium', low: 'Low' };
-    const tick = (id) => `<input type="checkbox" class="wb-ck" data-wbck="${id}" ${wbSel.has(id) ? 'checked' : ''} aria-label="Select ${id} for the web team">`;
+    const tick = (id) => `<input type="checkbox" class="wb-ck" data-wbck="${id}" ${wbSel.has(id) ? 'checked' : ''} aria-label="Select ${id} for the web team">${wbAsgSel(id)}`;
     const dots = (n) => n == null || n === '' ? '<span class="muted">not read</span>' : `<span class="wb-dots" aria-label="${n} of 5">${[1, 2, 3, 4, 5].map((k) => `<i class="${k <= n ? 'on' : ''}"></i>`).join('')}</span>`;
     const lk = (u) => [].concat(u || []).flatMap((x) => String(x).split(/\s+/)).filter(Boolean).map((x) => /^(https?:)?\//.test(x) ? `<a href="${esc(x.startsWith('/') ? 'https://www.bromic.com' + x : x)}" target="_blank" rel="noopener">${esc(x.replace(/^https?:\/\/(www\.)?/, ''))}</a>` : esc(x)).join(' ');
     const old = new Map([...(B.errors || []).map((e) => [e.id, { title: e.finding, sev: e.severity, url: e.url, fix: e.fix }]), ...(B.priorities || []).map((r) => [r.id, { title: r.title, sev: r.impact === 'High' ? 'high' : r.impact === 'Medium' ? 'medium' : 'low', url: (r.urls || [])[0], fix: r.fix, pri: true }])]);
@@ -1694,9 +1732,9 @@
       <section class="wb-m"><span class="label">Method And Limits</span><ul>${(RC.method || []).map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>
     </div>`;
   }
-  function wbBar() { return `<div class="wb-bar"><b>${wbSel.size}</b> selected<span class="wb-sp"></span><button type="button" class="btn" data-wbsel="shown">Select all shown</button><button type="button" class="btn" data-wbsel="clear">Clear</button><button type="button" class="btn primary" data-wbexp="csv">Export CSV</button><button type="button" class="btn" data-wbexp="copy">Copy for email</button></div>`; }
+  function wbBar() { return `<div class="wb-bar"><b>${wbSel.size}</b> selected<span class="wb-sp"></span><button type="button" class="btn" data-wbsel="shown">Select all shown</button><button type="button" class="btn" data-wbsel="clear">Clear</button><button type="button" class="btn primary" data-wbexp="csv">Export CSV</button><button type="button" class="btn" data-wbexp="copy">Copy for email</button><span class="wb-asc">${wbAsgCounts()}</span></div>`; }
   function websiteP2(B, P, subnav) {
-    const tick = (id) => `<input type="checkbox" class="wb-ck" data-wbck="${id}" ${wbSel.has(id) ? 'checked' : ''} aria-label="Select ${id} for the web team">`;
+    const tick = (id) => `<input type="checkbox" class="wb-ck" data-wbck="${id}" ${wbSel.has(id) ? 'checked' : ''} aria-label="Select ${id} for the web team">${wbAsgSel(id)}`;
     const dots = (n, l) => `<span class="wb-sc"><small>${l}</small><span class="wb-dots" aria-label="${l} ${n} of 5">${[1, 2, 3, 4, 5].map((k) => `<i class="${k <= n ? 'on' : ''}"></i>`).join('')}</span></span>`;
     const card = (x) => `<article class="wb-g${wbSel.has(x.id) ? ' wb-on' : ''}">
         <header class="wb-gh">${tick(x.id)}<span class="wb-gr">${x.wave}${x.rank}</span><div class="wb-gt"><span class="label">${esc(x.type)} · ${esc(x.owner)}</span><h3>${esc(x.title)}</h3></div>
@@ -1772,6 +1810,7 @@
     const html = teamWrap(p, p === '' ? home() : p === 'library' ? library() : p === 'item' ? item(decodeURIComponent(a || '')) : p === 'journey' ? journey(a) : p === 'assets' ? assets(a)
       : p === 'team' ? teamPage() : p === 'tool' ? tool(a) : p === 'images' ? images() : p === 'sources' ? sources() : p === 'site' ? sitePage() : p === 'cases' ? casesPage(a) : p === 'blog' ? blogPage() : p === 'whitepapers' ? whitepapersPage() : p === 'todo' ? todo() : p === 'pm' ? pmPage(a) : p === 'campaigns' ? campaignsPage(a) : p === 'knowledge' ? knowledgePage(a) : p === 'retail' ? retailPage(a) : p === 'training' ? (location.replace('apps/sales-hub/index.html#/training'), '') : p === 'trends' ? trendsPage() : p === 'guides' ? guidesPage() : p === 'approvals' ? approvalsPage() : p === 'icons' ? iconsPage() : p === 'website' ? websitePage(a) : p === 'specdesk' ? (location.replace('apps/sales-hub/index.html#/desk' + (a ? '/' + a : '')), '') : p === 'sales' ? (location.replace('apps/sales-hub/index.html' + (a ? '#/' + a : '')), '') : '<div class="empty">Not found. <a href="#/home">Overview</a></div>');
     view.innerHTML = html;
+    if (view.querySelector('[data-wbasg]')) wbApply();
     document.querySelector('.cs-modal')?.remove(); document.body.classList.remove('cs-locked');
     if (p === 'cases' && a && CSR[a]) csModal(CSR[a]);
     const it = p === 'item' && ITEM[a];
@@ -1824,6 +1863,7 @@
     const wbj2 = e.target.closest('[data-wbjump2]'); if (wbj2) { e.preventDefault(); const t = document.getElementById(wbj2.dataset.wbjump2); if (t) window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - 170, behavior: 'smooth' }); return; }
     const wbg = e.target.closest('[data-wbgo]'); if (wbg) { e.preventDefault(); const go = () => { const t = document.getElementById(wbg.dataset.wbgo); if (t) window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - 170, behavior: 'smooth' }); }; if (location.hash !== '#/website/recheck') { location.hash = '#/website/recheck'; setTimeout(go, 250); } else go(); return; }
     const wbj = e.target.closest('[data-wbjump]'); if (wbj) { e.preventDefault(); const t = document.getElementById('wb-wave-' + wbj.dataset.wbjump); if (t) window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - 170, behavior: 'smooth' }); return; }
+    if (e.target.closest('[data-wbasave]')) { wbAsgSave(); return; }
     const wbx = e.target.closest('[data-wbexp]'); if (wbx) { wbExport(wbx.dataset.wbexp); return; }
     const wbl = e.target.closest('[data-wbsel]'); if (wbl) { if (wbl.dataset.wbsel === 'clear') wbSel.clear(); else view.querySelectorAll('[data-wbck]').forEach((c) => wbSel.add(c.dataset.wbck)); wbKeep(); route.keepScroll = true; route(); return; }
     const wbs = e.target.closest('[data-wbsev]'); if (wbs) { e.preventDefault(); wbF.sev = wbF.sev === wbs.dataset.wbsev ? '' : wbs.dataset.wbsev; route.keepScroll = true; route(); return; }
@@ -1891,6 +1931,9 @@
     if (e.target.dataset.cskind !== undefined) { csKind = e.target.value; view.innerHTML = casesPage(); return; }
     if (e.target.dataset.csrev !== undefined) { csRev = e.target.value; view.innerHTML = casesPage(); return; }
     if (e.target.dataset.wsf) { wsF[e.target.dataset.wsf] = e.target.value; view.innerHTML = casesPage(); return; }
+    if (e.target.dataset.wbnote) { wbNote[e.target.dataset.wbnote] = e.target.value; wbNoteKeep(); const c = view.querySelector('.wb-asc'); if (c) c.innerHTML = wbAsgCounts(); return; }
+    if (e.target.dataset.wbasg) { wbAsg[e.target.dataset.wbasg] = e.target.value; wbAsgKeep(); wbApply(); return; }
+    if (e.target.matches('[data-wbaf]')) { wbAF = e.target.value; wbApply(); return; }
     if (e.target.dataset.wbck) { const id = e.target.dataset.wbck; e.target.checked ? wbSel.add(id) : wbSel.delete(id); wbKeep(); const b = view.querySelector('.wb-bar b'); if (b) b.textContent = wbSel.size; const tr = e.target.closest('tr, .wb-g'); if (tr) tr.classList.toggle('wb-on', e.target.checked); return; }
     if (e.target.dataset.wbf) { wbF[e.target.dataset.wbf] = e.target.value; route.keepScroll = true; route(); return; }
     if (e.target.dataset.sitef) { const k = e.target.dataset.sitef; siteF[k] = e.target.type === 'checkbox' ? (e.target.checked ? '1' : '') : e.target.value; view.innerHTML = teamWrap('site', sitePage()); }

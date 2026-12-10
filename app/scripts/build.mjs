@@ -260,6 +260,8 @@ const campaigns = fs.existsSync(CMDIR) ? fs.readdirSync(CMDIR).filter((f) => f.e
 // The website benchmark (owner, 3 Dec 2026): new bromic.com against the old site, for the Website tab
 const WBF = path.join(ROOT, 'data', 'website-benchmark.json');
 const webBench = fs.existsSync(WBF) ? JSON.parse(fs.readFileSync(WBF, 'utf8')) : null;
+const WAF = path.join(ROOT, 'data', 'website-assignments.json');   // who fixes each website finding (owner, 10 Dec 2026)
+const webAsg = fs.existsSync(WAF) ? JSON.parse(fs.readFileSync(WAF, 'utf8')) : { people: [], assign: {} };
 const RTF = path.join(ROOT, 'data', 'retail', 'retail.json');
 const retail = fs.existsSync(RTF) ? JSON.parse(fs.readFileSync(RTF, 'utf8')) : null;
 const RKF = path.join(ROOT, 'data', 'retail', 'kit.json');   // the print-ready retail kit (PDFs + covers), published under dist/retail-kit/
@@ -357,7 +359,7 @@ const notReviewedPieces = Object.entries(RV_COUNT).filter(([t]) => !IMG_TYPES(t)
   + cs.records.filter((r) => r.kind === 'web-find' && !r.reviewed && !r.case_study_item).length;
 const reviewSummary = { byType: RV_COUNT, notReviewedPieces, notReviewedImages: Object.entries(RV_COUNT).filter(([t]) => /^Images|^Image Approvals/.test(t)).reduce((n, [, c]) => n + c.not, 0) };
 
-const HUB = { built: new Date().toISOString(), commit, repo, regions, roles, langsAvailable: Object.fromEntries(Object.entries(tr).map(([l, m]) => [l, Object.keys(m).length])), matrix, assets, facts, images, usage, tools, site, cs, blogPlan, pm, campaigns, portfolio, retail, retailKit, webBench, trends, vguides, wpapers, training, designed, review, rv: RV, reviewSummary, openQuestions: [...extraReviews, ...openQuestions], types: TYPES, items };
+const HUB = { built: new Date().toISOString(), commit, repo, regions, roles, langsAvailable: Object.fromEntries(Object.entries(tr).map(([l, m]) => [l, Object.keys(m).length])), matrix, assets, facts, images, usage, tools, site, cs, blogPlan, pm, campaigns, portfolio, retail, retailKit, webBench, webAsg, trends, vguides, wpapers, training, designed, review, rv: RV, reviewSummary, openQuestions: [...extraReviews, ...openQuestions], types: TYPES, items };
 
 console.log('review  ' + Object.entries(RV_COUNT).map(([t, c]) => `${t} ${c.reviewed}/${c.reviewed + c.not}`).join(' · ') + ` · not reviewed pieces ${notReviewedPieces}`);
 console.log(`items ${items.length} · tools ${tools.length} · images ${images.length} · site pages ${site.length} · errors ${errors.length} · warnings ${warn.length}`);

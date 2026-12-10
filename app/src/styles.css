@@ -1573,3 +1573,11 @@ main:has(.home-glow) { position: relative; isolation: isolate; }
 .team-c.mg-l { margin: 0; }
 .wb-sub { flex-wrap: wrap; }
 @media (max-width: 700px) { .wb-sub a { padding: 8px 10px; font-size: 12px; } }
+/* website finding assignment (owner, 10 Dec 2026) */
+.wb-as { font: inherit; font-size: 12px; padding: 3px 6px; border: 1px solid var(--line); background: var(--paper); color: var(--steel); border-radius: 2px; margin: 4px 8px 4px 0; max-width: 140px; }
+.wb-as.on { color: var(--ink); border-color: var(--ink); }
+.wb-as.ig { color: var(--steel); border-style: dashed; }
+tr.wb-ig > td, .wb-g.wb-ig, li.wb-ig { opacity: .45; }
+.wb-asc { display: inline-flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.wb-asc select { font: inherit; font-size: 13px; padding: 4px 6px; border: 1px solid var(--line); background: var(--paper); }
+.wb-nt { display: block; width: 100%; max-width: 260px; min-height: 30px; margin: 2px 0 4px; font: inherit; font-size: 12px; padding: 4px 6px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); resize: vertical; }

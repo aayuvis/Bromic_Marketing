@@ -234,6 +234,10 @@ beside the Content Hub / BD Hub switch. Each piece of content lives in one secti
   (`#/assets`), Sources (`#/sources`), bromic.com with three sub-tabs (Inventory `#/site`, Benchmark `#/website`, Blog plan `#/blog`),
   All content (`#/library`, the filtered list of everything; the old shelves landing page is retired) and the working documents
   (`INTERNAL` in app.js: R-BLOG-AUDIT, R-SEO-AEO, CS-TEMPLATE). Every team page carries the same sub-nav (`teamNav()`).
+- **Website findings are assigned** (owner, 10 Dec 2026): every finding on `#/website` (fix, re-check, phase 2) has an *Assign to*
+  select (454 Creative, Mike Clifford, Brian, Ignore: names at the owner's explicit request) and a notes box beneath; the bar filters by
+  person and saves the changes to `data/website-assignments.json` (`assign`, `notes`) with the editor's GitHub token, or opens a
+  `[Website assign]` issue. Exports carry the assignee and the note; ignored findings are dimmed and never exported.
 Every row and item page carries ONE next step in plain words (`nextStep()`). **Approve** on an item page (only when no facts are open)
 writes `status: approved` through the editor (GitHub token) or opens an `[Approve]` issue. Internal research and logs that are not
 Hub pages live outside `content/` (`docs/research/`, `docs/case-study-candidates.md`, `reviews/a01-trends-2026-corrections.md`).
