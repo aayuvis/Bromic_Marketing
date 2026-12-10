@@ -1686,7 +1686,10 @@
   const wbDay = (d) => { const t = new Date(String(d || '') + 'T12:00:00'); return isNaN(t) ? String(d || '') : t.toLocaleDateString('en-US', { day: 'numeric', month: 'short' }); };
   const wbStOf = (RC, id) => RC && ((RC.items || {})[id] || (RC.priorities || {})[id]);
   const wbSt = (RC, id) => { const r = wbStOf(RC, id); if (!r) return ''; const [t, c] = WB_ST[r.status] || [r.status, 'n'];
-    return ` <span class="wb-pill wb-${c}" title="${esc((r.now || '') + (r.evidence ? ' · Seen: ' + r.evidence : ''))}">${esc(wbDay(RC.checked_on))}: ${esc(t)}</span>`; };
+    const pv = wbPrev(RC, r);
+    return ` <span class="wb-pill wb-${c}" title="${esc((r.now || '') + (r.evidence ? ' · Seen: ' + r.evidence : '') + (pv ? ' · ' + pv : ''))}">${esc(wbDay(RC.checked_on))}: ${esc(t)}</span>${pv ? ` <span class="wb-was">${esc(pv)}</span>` : ''}`; };
+  // The status at the re-check before (owner, 10 Dec 2026: "keep the issues and see if they have been fixed").
+  const wbPrev = (RC, r) => !r || !r.prev || !RC.previous ? '' : wbDay(RC.previous) + ': ' + (r.prev === 'new' ? 'found' : (WB_ST[r.prev] || [r.prev])[0]);
   const wbCount = (RC) => { const c = { fixed: 0, partly: 0, still: 0, changed: 0, cannot_check: 0 }; [...Object.values(RC.items || {}), ...Object.values(RC.priorities || {})].forEach((r) => { c[r.status] = (c[r.status] || 0) + 1; }); return c; };
   function wbStatus(B, RC) {
     const c = wbCount(RC), nw = RC.new || [];
@@ -1704,8 +1707,8 @@
     const grp = (k) => all.filter((x) => x.status === k);
     const c = wbCount(RC), X = RC.compare || {};
     const list = (k, h) => { const l = grp(k); return l.length ? `<section id="wbr-${k}"><div class="wb-head"><span class="label">${esc(WB_ST[k][0])} · ${l.length}</span><h2>${h}</h2></div>
-      <div class="wb-tw"><table class="wb-t wb-err"><thead><tr><th><span class="sr-only">Select</span></th><th>Finding on ${esc(wbDay(B.read_on))}</th><th>What the page shows ${esc(wbDay(RC.checked_on))}</th><th>Seen</th></tr></thead><tbody>
-      ${l.map((x) => `<tr class="${wbSel.has(x.id) ? 'wb-on' : ''}"><td>${tick(x.id)}</td><td>${x.pri ? pill('Priority', 'high') + ' ' : pill(SEV[x.sev] || x.sev || '', x.sev || 'n') + ' '}<b>${esc(x.title)}</b>${x.url ? `<br><span class="wb-u">${lk(x.url)}</span>` : ''}</td><td>${esc(x.now || '')}</td><td>${esc(x.evidence || '')}</td></tr>`).join('')}</tbody></table></div></section>` : ''; };
+      <div class="wb-tw"><table class="wb-t wb-err"><thead><tr><th><span class="sr-only">Select</span></th><th>Finding</th><th>What the page shows ${esc(wbDay(RC.checked_on))}</th><th>Seen</th></tr></thead><tbody>
+      ${l.map((x) => `<tr class="${wbSel.has(x.id) ? 'wb-on' : ''}"><td>${tick(x.id)}</td><td>${x.pri ? pill('Priority', 'high') + ' ' : pill(SEV[x.sev] || x.sev || '', x.sev || 'n') + ' '}<b>${esc(x.title)}</b>${x.url ? `<br><span class="wb-u">${lk(x.url)}</span>` : ''}</td><td>${esc(x.now || '')}${wbPrev(RC, x) ? `<br><span class="wb-was">${esc(wbPrev(RC, x))}</span>` : ''}</td><td>${esc(x.evidence || '')}</td></tr>`).join('')}</tbody></table></div></section>` : ''; };
     const nw = RC.new || [], sevN = (k) => nw.filter((e) => e.severity === k).length;
     return `<div class="wb">
       <div class="ph"><div><span class="label">bromic.com · Website Re-Check</span><h1>${esc(RC.title || 'bromic.com Re-Checked')}</h1><p>${esc(RC.intro || '')}</p></div>${rvBadge(B)}</div>
@@ -1718,12 +1721,12 @@
         <div class="wb-tw"><table class="wb-t"><thead><tr><th>Area</th><th>bromic.com ${esc(wbDay(B.read_on))}</th><th>bromic.com ${esc(wbDay(RC.checked_on))}</th><th>bromic.com.au ${esc(wbDay(RC.checked_on))}</th><th>What it shows</th></tr></thead><tbody>
         ${X.scorecard.map((r) => `<tr><th scope="row">${esc(r.area)}</th><td>${dots(r.com_dec3)}</td><td>${dots(r.com_now)}</td><td>${dots(r.au_now)}</td><td>${esc(r.note || '')}</td></tr>`).join('')}</tbody></table></div>
         ${(X.summary || []).length ? `<ul class="wb-bul">${X.summary.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}</section>` : ''}
-      ${list('fixed', 'Fixed Since ' + esc(wbDay(B.read_on)))}
+      ${list('fixed', 'Fixed Since ' + esc(wbDay(RC.previous || B.read_on)))}
       ${list('partly', 'Partly Fixed')}
       <section id="wbr-new"><div class="wb-head"><span class="label">New Issues · ${nw.length}</span><h2>Found On ${esc(wbDay(RC.checked_on))}</h2></div>
         ${nw.length ? `<div class="wb-tw"><table class="wb-t wb-err"><thead><tr><th><span class="sr-only">Select</span></th><th>Severity</th><th>Area</th><th>Finding</th><th>Evidence</th><th>Fix</th></tr></thead><tbody>
         ${nw.map((e) => `<tr class="${wbSel.has(e.id) ? 'wb-on' : ''}"><td>${tick(e.id)}</td><td>${pill(SEV[e.severity] || e.severity, e.severity)}</td><td>${esc(e.area || '')}</td><td><b>${esc(e.finding)}</b>${e.url ? `<br><span class="wb-u">${lk(e.url)}</span>` : ''}</td><td>${esc(e.evidence || '')}</td><td>${esc(e.fix || '')}</td></tr>`).join('')}</tbody></table></div>` : '<p class="muted">None found.</p>'}</section>
-      ${list('still', 'Still Open From ' + esc(wbDay(B.read_on)))}
+      ${list('still', 'Still Open')}
       ${list('changed', 'The Page Changed')}
       ${(X.au_findings || []).length ? `<section id="wbr-au"><div class="wb-head"><span class="label">bromic.com.au · ${esc(X.au_build === 'new' ? 'On the new build' : X.au_build === 'old' ? 'Still on the old build' : 'Build not confirmed')}</span><h2>The Australian Site Today</h2></div>
         <div class="wb-tw"><table class="wb-t wb-err"><thead><tr><th>Severity</th><th>Area</th><th>Finding</th><th>Evidence</th><th>Fix</th></tr></thead><tbody>

@@ -1583,3 +1583,5 @@ tr.wb-ig > td, .wb-g.wb-ig, li.wb-ig { opacity: .45; }
 .wb-nt { display: block; width: 100%; max-width: 260px; min-height: 30px; margin: 2px 0 4px; font: inherit; font-size: 12px; padding: 4px 6px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); resize: vertical; }
 .wb-tf { margin: 10px 0 4px; } .wb-tf > summary { cursor: pointer; font-size: 13px; font-weight: 700; letter-spacing: .04em; color: var(--ink); padding: 6px 0; }
 .wb-tf .wb-t td:first-child { min-width: 170px; }
+
+.wb-was{display:inline-block;font-size:11px;color:var(--steel,#6b7280);margin-left:4px}
