@@ -17,7 +17,7 @@ images: [l-013-111, l-004-012]
 owner_review: Produktteam
 status: draft
 gated: false
-related: [ARC-IN-01, ARC-CO-KB1, ARC-AW-01]
+related: [ARC-IN-01, ARC-CO-KB3, ARC-AW-01]
 updated: 2026-11-28
 lang: de
 translation_of: ARC-CO-01
@@ -77,7 +77,7 @@ sources:
     publisher: Bromic Heating
     title: "Heat The Pergola · Bromic Planning Guide 2027 (draft white paper; Series II and Platinum low-clearance recess kit manuals; owner height guidance, 27 Nov 2026)"
     year: 2026
-    url: reports/white-papers/pergola-2027/Bromic-Heat-The-Pergola-Planning-Guide-2027.pdf
+    url: reports/white-papers/pergola-2027/content.py
     supports: "Recommended mounting heights: Tungsten 2 and 3 kW 8–9 ft, 4 kW 8–10 ft, 6 kW 8–12 ft; Platinum 2300 and 3400 W 8–9 ft, 4500 W 8–10 ft; Eclipse head 8–9 ft (owner, 27 Nov 2026)"
     verified: true
 ---

@@ -23,7 +23,7 @@ technical_reviewer: Product team
 last_reviewed: 2026-10-29
 status: draft
 gated: false
-related: [ARC-BY-KB1, BLD-PP-01, ARC-CO-KB1, BLD-BY-01]
+related: [ARC-BY-KB1, BLD-PP-01, ARC-CO-KB3, BLD-BY-01]
 updated: 2026-11-16
 sources:
   - id: s1

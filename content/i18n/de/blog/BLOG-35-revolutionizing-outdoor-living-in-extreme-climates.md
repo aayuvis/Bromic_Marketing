@@ -19,7 +19,7 @@ technical_reviewer: Produktteam
 last_reviewed: 2026-10-29
 status: draft
 gated: false
-related: [CS-TEMPLATE, CS-CANDIDATES, RES-AW-01, RES-PP-01]
+related: [CS-TEMPLATE, RES-AW-01, RES-PP-01]
 updated: 2026-11-16
 sources:
   - id: s1

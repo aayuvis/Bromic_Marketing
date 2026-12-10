@@ -44,7 +44,7 @@ sources:
     publisher: Bromic Heating
     title: "Heat The Pergola: Planning Guide 2027, Planning 1 of 2 (citing the Tungsten Smart-Heat Electric owner manual v2.0 USA, Series I, and the Bromic FAQs)"
     year: 2026
-    url: reports/white-papers/pergola-2027/Bromic-Heat-The-Pergola-Planning-Guide-2027.pdf
+    url: reports/white-papers/pergola-2027/content.py
     supports: "Tungsten Electric spacing: at least 20 in between heaters; 12 in from the heater top to the ceiling and to side walls; combustibles 3 ft from the face"
     verified: true
   - id: s4

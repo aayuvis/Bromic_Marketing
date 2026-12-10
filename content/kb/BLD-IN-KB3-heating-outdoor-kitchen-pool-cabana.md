@@ -76,7 +76,7 @@ sources:
     publisher: Bromic Heating
     title: "Heat The Pergola: Planning Guide 2027, Built For Salt Air"
     year: 2026
-    url: reports/white-papers/pergola-2027/Bromic-Heat-The-Pergola-Planning-Guide-2027.pdf
+    url: reports/white-papers/pergola-2027/content.py
     supports: "Platinum Marine: AISI 316 stainless, IPX5 (IP55 on 4500 W); salt and chlorine test every metal by the sea or a pool; manuals ask for salt spray wiped off, a fortnightly clean by the coast and a yearly technician check"
     verified: true
 ---

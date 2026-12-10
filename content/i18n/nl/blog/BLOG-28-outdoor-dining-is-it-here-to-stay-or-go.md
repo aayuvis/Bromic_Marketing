@@ -20,7 +20,7 @@ technical_reviewer: productteam
 last_reviewed: 2026-10-29
 status: draft
 gated: false
-related: [A01c, COM-IN-01, COM-AW-01, COM-PP-01]
+related: [COM-IN-01, COM-AW-01, COM-PP-01]
 updated: 2026-11-16
 lang: nl
 translation_of: BLOG-28

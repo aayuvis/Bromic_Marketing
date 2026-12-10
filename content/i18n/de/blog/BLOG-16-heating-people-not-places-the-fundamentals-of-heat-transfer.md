@@ -19,7 +19,7 @@ technical_reviewer: Produktteam
 last_reviewed: 2026-10-29
 status: draft
 gated: false
-related: [ARC-CO-01, ARC-CO-KB1, ARC-IN-01, ARC-PP-01]
+related: [ARC-CO-01, ARC-CO-KB3, ARC-IN-01, ARC-PP-01]
 updated: 2026-11-16
 sources:
   - id: s1
@@ -116,7 +116,7 @@ Der Leitfaden ordnet die Bereiche nach Anwendung, und die Mittelwelle gehört zu
 
 **Überdachung.** Eine Untersicht oder ein geschlossenes Dach hält eine Wärmewolke, die einen konvektiven Zusatz liefert, während offene Lamellen kaum Wärme halten[^s1]. Wie geschlossen der Raum sein darf, hängt von der Energieart ab: Gas braucht die offenen Wände aus seiner Anleitung[^s7], Elektro verbrennt nichts und kennt keine Offenheitsregel, deshalb heizt es auch Wintergärten, Garagen und Werkstätten, die Warmluft nicht erreicht. [[VERIFY: Zulassung jedes Elektromodells für Innenräume – Produktteam]]
 
-**Höhe.** Wandmontage nicht tiefer als ca. 1,83 m und Deckenmontage nicht tiefer als ca. 2,44 m, je nach Leistung unterschiedlich[^s3]. Eine höhere Montage vergrößert das Wärmefeld und mildert die Intensität beim Gast; siehe [Montagehöhe und Wärmeintensität](item:ARC-CO-KB1). Die Angaben zur Heizfläche hängen von Modell, Montagehöhe, Umgebung und Installation ab[^s4].
+**Höhe.** Wandmontage nicht tiefer als ca. 1,83 m und Deckenmontage nicht tiefer als ca. 2,44 m, je nach Leistung unterschiedlich[^s3]. Eine höhere Montage vergrößert das Wärmefeld und mildert die Intensität beim Gast; siehe [Montagehöhe und Wärmeintensität](item:ARC-CO-KB3). Die Angaben zur Heizfläche hängen von Modell, Montagehöhe, Umgebung und Installation ab[^s4].
 
 **Licht.** Heißere Heizelemente glühen, und Kurzwelle glüht am hellsten [[VERIFY: sichtbares Glühen und Blendung der Kurzwelle — Produktteam]]; die mittelwelligen Bromic Heizstrahler halten das Licht sanft [[VERIFY: Testdaten Mittelwelle zu fehlendem störendem Glühen — Produktteam]]. Wo dieses Glühen für das Gestaltungskonzept wichtig ist, stimmen Sie es rechtzeitig vor der Installation mit der Lichtplanung ab.
 

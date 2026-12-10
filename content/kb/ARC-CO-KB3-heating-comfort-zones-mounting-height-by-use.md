@@ -56,7 +56,7 @@ sources:
     publisher: Bromic Heating
     title: "Heat The Pergola: Planning Guide 2027, Planning 1 of 2 (recommended heights: owner guidance, 27 Nov 2026)"
     year: 2026
-    url: reports/white-papers/pergola-2027/Bromic-Heat-The-Pergola-Planning-Guide-2027.pdf
+    url: reports/white-papers/pergola-2027/content.py
     supports: "Recommended mounting heights, heater to floor: Tungsten 2 and 3 kW 8–9 ft, 4 kW 8–10 ft, 6 kW 8–12 ft; Platinum 2300 and 3400 W 8–9 ft, 4500 W 8–10 ft; Eclipse 2,900 W head 8–9 ft"
     verified: true
   - id: s6

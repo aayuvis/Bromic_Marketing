@@ -18,7 +18,7 @@ images: [t-005-013]
 owner_review: Marketing
 status: draft
 gated: false
-related: [A01-corrections, BLD-AW-01]
+related: [BLD-AW-01]
 updated: 2026-11-16
 sources:
   - id: s1

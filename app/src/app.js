@@ -292,8 +292,7 @@
     PP: 'Remove the last risks: codes, pre-wire, lead times, approvals.',
     BY: 'Set it up well, and turn buyers into references.',
   };
-  const SUPERSEDED = new Set((HUB.trends && HUB.trends.supersedes) || []);  // the 2026 trend reports, replaced by #/trends
-  H.items = H.items.filter((i) => !SUPERSEDED.has(i.id));  // owner, 22 Nov 2026: old white papers removed everywhere; links go to the 2027 reports
+  const SUPERSEDED = new Set((HUB.trends && HUB.trends.supersedes) || []);  // retired 2026 trend report ids (deleted 10 Dec 2026): old links redirect to #/trends
   const FLAGSHIP = ['A02-homeowner', 'A02-pro', 'A03', 'A21', 'A11'];
   const rankFront = (i) => (i.type === 'tool' ? 0 : isGated(i) ? 1 : i.type === 'article' ? 2 : i.type === 'kb' ? 3 : 4);
   const shortTitle = (t) => t.split(/[:—]/)[0].trim();
@@ -304,18 +303,7 @@
   const icon = (name, cls = 'bi') => (HUB.iconSvg && HUB.iconSvg[name] ? `<svg class="${cls}" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke-linecap="square" stroke-linejoin="miter">${HUB.iconSvg[name]}</svg>` : '');
   function tabIcons() { document.querySelectorAll('.tab-ic[data-ic]').forEach((el) => { el.innerHTML = icon(el.dataset.ic, 'ti'); }); }
   const dayOfYear = (d = new Date()) => Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 864e5);
-  const FACTS = () => (H.facts && H.facts.principles || []).filter((p) => p.fact && p.source && !/^Owner/i.test(p.source) && p.fact.length <= 240);
-  let factN = null;
-  function factCard() {
-    const F = FACTS(); if (!F.length) return '';
-    if (factN == null) factN = dayOfYear() % F.length;
-    const f = F[((factN % F.length) + F.length) % F.length];
-    return `<span class="bx-k">Fact Of The Day</span>
-      <p class="fact-t">${esc(f.fact)}</p>
-      <p class="fact-s"><span class="label">Source</span> ${esc(f.source)}</p>
-      <div class="fact-nav"><span class="muted">${(((factN % F.length) + F.length) % F.length) + 1} / ${F.length}</span><button type="button" class="lnk" data-fact="-1" aria-label="Previous fact">Previous</button><button type="button" class="lnk" data-fact="1" aria-label="Next fact">Next</button></div>`;
-  }
-  // The Outdoor Room: Bromic's portfolio-by-space (data/product-marketing/*.json `portfolio`) on one real Bromic installation.
+    // The Outdoor Room: Bromic's portfolio-by-space (data/product-marketing/*.json `portfolio`) on one real Bromic installation.
   const ROOM_IMG = 'w-240619-yorba-linda-ca-dc-64';
   const SPACES = [
     { id: 'pergola', name: 'Pergola', ic: 'pergola', x: 60, y: 13, pf: [['tungsten-electric-series-ii', 'Pergola'], ['eclipse', 'Pergola or large covered patio needing more output']], re: /pergola|louv/i },
@@ -376,7 +364,6 @@
   }
   document.addEventListener('click', (e) => {
     const r = e.target.closest('[data-room]'); if (r) { roomPick(r.dataset.room); return; }
-    const f = e.target.closest('[data-fact]'); if (f) { factN = (factN || 0) + +f.dataset.fact; const c = $('#bx-fact'); if (c) c.innerHTML = factCard(); }
   });
   document.addEventListener('keydown', (e) => {
     const b = e.target.closest && e.target.closest('[data-room]'); if (!b || !['ArrowRight', 'ArrowLeft', 'ArrowDown', 'ArrowUp', 'Home', 'End'].includes(e.key)) return;
@@ -401,20 +388,19 @@
     const maxS = Math.max(1, ...steps.map((s) => s[1]));
     const done = live.filter((i) => ['approved', 'published'].includes(i.status)).length, pct = live.length ? done / live.length : 0;
     const C = 2 * Math.PI * 34;
-    // workspaces: a photo, a count, a progress line and one way in
+    // five sections: a photo, a count, a progress line and one way in
     const arts = H.items.filter((i) => ['article', 'kb'].includes(i.type));
     const ok = (its) => its.filter((i) => ['approved', 'published'].includes(i.status)).length;
     const csItems = H.items.filter((i) => i.type === 'case-study');
-    const courses = ((HUB.training || {}).tracks || []).flatMap((t) => t.courses), cReady = courses.filter((c) => c.ready);
     const papersN = pdfList().length + (HUB.wpapers || []).length + ((HUB.trends || {}).reports || []).length + (HUB.vguides || []).length;
-    const rv = HUB.review || [];
+    const trade = H.items.filter((i) => ['sales-kit', 'spec-kit'].includes(i.type));
+    const awaitN = H.items.filter(awaiting).length;
     const ws = [
       { t: 'Knowledge', ic: 'idea', h: '#/knowledge', pic: img('l-010-070'), n: arts.length, u: 'articles and answers', p: [ok(arts), arts.length, 'approved'], nr: rvCount(arts) },
-      { t: 'White Papers', ic: 'plan', h: '#/whitepapers', pic: img('t-001-000'), n: papersN, u: 'finished PDFs', p: null, nr: rvCount([...pdfList(), ...(HUB.wpapers || []), ...((HUB.trends || {}).reports || []), ...(HUB.vguides || [])]) },
+      { t: 'Downloads', ic: 'plan', h: '#/whitepapers', pic: img('t-001-000'), n: papersN, u: 'finished PDFs', p: null, nr: rvCount([...pdfList(), ...(HUB.wpapers || []), ...((HUB.trends || {}).reports || []), ...(HUB.vguides || [])]) },
       { t: 'Case Studies', ic: 'covered-patio', h: '#/cases', pic: img('l-016-131'), n: (CS.records || []).length, u: 'projects', p: [ok(csItems), csItems.length, 'drafts approved'], nr: rvCount(CS.records || []) },
-      { t: 'Retail', ic: 'dealer', h: '#/retail', pic: img('l-001-000'), n: ((HUB.retail || {}).pages || []).length, u: 'one-pagers', p: null, extra: (HUB.retailKit || []).length ? `${HUB.retailKit.length} print-ready PDFs` : '', nr: rvCount([...((HUB.retail || {}).pages || []), ...(HUB.retailKit || [])]) },
-      { t: 'Training', ic: 'exercise', h: '#/training', pic: img('l-010-075'), n: cReady.length, u: 'courses ready', p: [cReady.length, courses.length, 'courses built'], nr: rvCount(courses) },
-      { t: 'Image Approvals', ic: 'check', h: '#/approvals', pic: rv[0] && rv.find((r) => r.status === 'approved' && r.thumb) ? `<img src="${esc(rv.find((r) => r.status === 'approved' && r.thumb).thumb)}" alt="" loading="lazy">` : img('t2-select-black'), n: imgPending.length, u: 'waiting', p: [rv.length - imgPending.length, rv.length, 'decided'], nr: rvCount(rv) },
+      { t: 'Sales & Retail', ic: 'dealer', h: '#/retail', pic: img('l-001-000'), n: ((HUB.retail || {}).pages || []).length + trade.length, u: 'one-pagers and trade kits', p: null, extra: (HUB.retailKit || []).length ? `${HUB.retailKit.length} print-ready PDFs` : '', nr: rvCount([...((HUB.retail || {}).pages || []), ...(HUB.retailKit || []), ...trade]) },
+      { t: 'Review', ic: 'check', h: '#/todo', pic: img('t2-select-black'), n: awaitN + imgPending.length, u: 'waiting for sign-off', p: null, extra: `${awaitN} pieces · ${imgPending.length} images` },
     ];
     const bar = (a, b) => `<span class="pbar" aria-hidden="true"><i style="--w:${b ? Math.round(100 * a / b) : 0}%"></i></span>`;
     const wsCard = (w) => `<a class="pc ws" href="${w.h}"><span class="pc-pic">${w.pic}</span>
@@ -422,14 +408,7 @@
         <span class="pc-n"><b data-count="${w.n}">${w.n}</b> ${esc(w.u)}</span>
         ${w.p ? `${bar(w.p[0], w.p[1])}<span class="pc-s">${w.p[0]} of ${w.p[1]} ${esc(w.p[2])}</span>` : `<span class="pc-s">${esc(w.extra || '')}</span>`}
         ${w.nr ? `<span class="rvb rvb-no rvb-lt" title="AI-generated, not yet through the review process">${w.nr} Not Reviewed</span>` : ''}<span class="pc-go">Continue ${ic.arrow}</span></span></a>`;
-    // new this week: the newest dates the content itself carries
-    const dOf = (i) => [i.updated, i.last_reviewed].filter(Boolean).sort().pop() || '';
-    const newest = live.map((i) => [dOf(i), i]).filter(([d]) => d).sort((a, b) => b[0].localeCompare(a[0]) || (FLAGSHIP.includes(b[1].id) - FLAGSHIP.includes(a[1].id)));
-    const top = newest[0] ? newest[0][0] : '';
-    const wk = top ? new Date(Date.parse(top) - 6 * 864e5).toISOString().slice(0, 10) : '';
-    const thisWeek = newest.filter(([d]) => d >= wk);
-    const fmtD = (d) => new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
-    return `<section class="bento" aria-label="Today">
+    return `<section class="bento" aria-label="Needs you">
       <div class="bx bx-hello"><span class="bx-k">${esc(now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }))}</span>
         <h2>${hello}</h2>
         <a class="nx-big" href="${next.h}"><b data-count="${next.n}">${next.n}</b><span>${esc(next.t)}</span></a>
@@ -439,13 +418,9 @@
         <svg class="ring" viewBox="0 0 80 80" role="img" aria-label="${Math.round(pct * 100)}% approved or live"><circle cx="40" cy="40" r="34" class="ring-bg"/><circle cx="40" cy="40" r="34" class="ring-fg" style="--c:${C.toFixed(1)};--o:${(C * (1 - pct)).toFixed(1)}"/><text x="40" y="45" text-anchor="middle">${Math.round(pct * 100)}%</text></svg></div>
         <ol class="pipe">${steps.map(([t, n, h]) => `<li><a href="${h}"><span class="pipe-t">${esc(t)}</span><span class="pbar" aria-hidden="true"><i style="--w:${Math.max(n ? 3 : 0, Math.round(100 * n / maxS))}%"></i></span><b data-count="${n}">${n}</b></a></li>`).join('')}</ol>
         <p class="bx-foot">${done} of ${live.length} pieces approved or live</p></div>
-      <div class="bx bx-fact" id="bx-fact">${factCard()}</div>
-      <div class="bx bx-new"><span class="bx-k">New This Week</span><h3><span data-count="${thisWeek.length}">${thisWeek.length}</span> Pieces Updated</h3>
-        <ul class="nw">${thisWeek.slice(0, 5).map(([d, i]) => `<li><a href="#/item/${esc(i.id)}"><span class="nw-t">${esc(shortTitle(i.title))}</span><span class="nw-m">${esc(TYPES[i.type] || i.type)} · ${esc(fmtD(d))}</span>${rvBadge(i)}</a></li>`).join('')}</ul>
-        ${thisWeek.length > 5 ? `<a class="fp-more" href="#/library?shelf=all">See everything ${ic.arrow}</a>` : ''}</div>
       </section>
-      <section class="fp-sec ws-sec" aria-labelledby="ws-h"><div class="fp-h"><span class="fp-k">Workspaces</span><h2 id="ws-h">Pick Up Where You Left Off</h2></div>
-        <div class="ws-grid">${ws.map(wsCard).join('')}</div></section>`;
+      <section class="fp-sec ws-sec" aria-labelledby="ws-h"><div class="fp-h"><span class="fp-k">Sections</span><h2 id="ws-h">Pick Up Where You Left Off</h2></div>
+        <div class="ws-grid ws5">${ws.map(wsCard).join('')}</div></section>`;
   }
   // Counters rise once, cards ease in as they arrive; nothing moves under reduced motion.
   function homeLife() {
@@ -459,17 +434,6 @@
   }
 
   function home() {
-    const gated = H.items.filter(isGated).length;
-    const srcs = H.items.flatMap((i) => i.sources);
-    const ver = srcs.filter((s) => s.verified).length;
-    const verifies = H.items.reduce((n, i) => n + i.verifies.length, 0);
-    const byType = (ts) => H.items.filter((i) => ts.includes(i.type)).length;
-    const p1 = H.assets.filter((a) => a.priority === 'P1');
-    const gaps = p1.filter((a) => !linked(a.id).length).length;
-    const inReview = H.items.filter((i) => i.status === 'in-review').length;
-
-    const flag = FLAGSHIP.map((id) => ITEM[id]).filter(Boolean);
-
     return `
     <div class="home-glow" aria-hidden="true"></div>
     <section class="hero fp-hero">${img('l-022-201', '', false)}
@@ -479,26 +443,13 @@
       </div>
     </section>
     ${bento()}
-    ${outdoorRoom()}
 
     <section class="fp-sec">
       <div class="fp-h"><span class="fp-k">${esc(STR('Start here'))}</span><h2>${esc(STR('Signature Pieces'))}</h2></div>
       <div class="wp-grid sig-grid">${signature()}</div>
-      <p class="fp-note"><a href="#/whitepapers">${esc(STR('All white papers'))} ${ic.arrow}</a></p>
+      <p class="fp-note"><a href="#/whitepapers">All downloads ${ic.arrow}</a></p>
     </section>
-
-    <section class="fp-team" aria-labelledby="fp-team-h">
-      <div class="fp-team-h"><h2 id="fp-team-h">For the content team</h2>
-        <p>Every draft is ready for review, and nothing goes live until its team has signed off.</p></div>
-      <div class="fp-team-stats">
-        <a href="#/library"><b>${H.items.length}</b><span>pieces · ${gated} gated</span></a>
-        <a href="#/review"><b>${inReview}</b><span>in review</span></a>
-        <a href="#/sources"><b>${verifies}</b><span>facts to verify · ${ver}/${srcs.length} sources checked</span></a>
-        <a href="#/assets"><b>${p1.length - gaps}/${p1.length}</b><span>priority assets drafted</span></a>
-        <a href="#/images"><b>${H.images.length}</b><span>images</span></a>
-      </div>
-      <details class="fp-cov"><summary>Coverage map: audience by stage</summary>${matrixGrid()}</details>
-    </section>`;
+    ${outdoorRoom()}`;
   }
 
   function linked(assetId) { return H.items.filter((i) => i.asset === assetId || i.id === assetId || i.id.startsWith(assetId + '-')); }
@@ -506,7 +457,7 @@
   // library state lives in the hash query
   // ---------- shelves, next steps and people: the brand manager's view of the library ----------
   // Every item sits on one shelf named for where it goes, and carries one next step in plain words.
-  const INTERNAL = new Set(['A02-outline', 'A01-corrections', 'R-BLOG-AUDIT', 'R-SEO-AEO', 'CS-CANDIDATES', 'CS-TEMPLATE']);
+  const INTERNAL = new Set(['R-BLOG-AUDIT', 'R-SEO-AEO', 'CS-TEMPLATE']);
   const SHELVES = [
     { id: 'web', name: 'Articles And Answers', use: 'Helpful, beautifully written answers to the questions people ask before they warm their outdoor space.', how: 'Publish on bromic.com', types: ['article', 'kb'] },
     { id: 'lead', name: 'Guides And Reports', use: 'Trend reports and planning guides worth signing up for, each ready as a finished PDF.', how: 'Put behind a form; share the PDF', types: ['report', 'gated-guide', 'stats-page'] },
@@ -550,33 +501,9 @@
       <span class="arow-st"><span class="status ${esc(it.status)}">${esc(PLAIN[it.status] || it.status)}</span></span>
       ${nextBadge(it)}</a>`;
   }
-  function shelvesPage() {
-    const all = H.items;
-    const ready = all.filter((i) => nextStep(i).k === 'approve' && i.status === 'draft').length;
-    const chase = all.filter((i) => nextStep(i).k === 'chase').length;
-    const go = all.filter((i) => nextStep(i).k === 'go').length;
-    return `<div class="ph"><div><span class="label">Assets</span><h1>Everything You Need, Beautifully Organized</h1>
-      <p>Every guide, story and tool in its place, with a clear next step for each one.</p></div>
-      <a class="btn" href="#/todo">${ic.arrow}Open my to-do</a></div>
-      <div class="todo-glance">
-        <a href="#/todo#approve"><b>${ready}</b><span>ready to read and approve</span></a>
-        <a href="#/todo#chase"><b>${chase}</b><span>waiting on a fact or a call</span></a>
-        <a href="#/todo#go"><b>${go}</b><span>approved, ready for 454 Creative</span></a>
-        <a href="#/whitepapers"><b>${pdfList().length}</b><span>PDFs ready to share</span></a>
-      </div>
-      ${SHELVES.map((sh) => {
-        const its = all.filter((i) => shelfOf(i) === sh.id);
-        if (!its.length) return '';
-        const order = (i) => ['go', 'approve', 'chase', 'done', 'info'].indexOf(nextStep(i).k);
-        const top = [...its].sort((a, b) => (FLAGSHIP.includes(b.id) - FLAGSHIP.includes(a.id)) || order(a) - order(b)).slice(0, sh.id === 'internal' ? 3 : 5);
-        if (sh.id === 'internal') return `<details class="shelf-min" id="shelf-internal"><summary>${esc(sh.name)} <span class="muted">${its.length}</span> · ${esc(sh.use)}</summary><div class="arows">${its.map(row).join('')}</div></details>`;
-        return `<section class="shelf" id="shelf-${sh.id}"><div class="shelf-h"><div><h2>${esc(sh.name)} <span class="muted">${its.length}</span></h2><p>${esc(sh.use)}</p></div>
-          <div class="shelf-how"><span class="label">What you do with it</span><b>${esc(sh.how)}</b></div></div>
-          <div class="arows">${top.map(row).join('')}</div>
-          ${its.length > top.length ? `<a class="shelf-more" href="${libHref({ shelf: sh.id })}">See all ${its.length} ${esc(sh.name.toLowerCase())} ${ic.arrow}</a>` : ''}</section>`;
-      }).join('')}
-      <p class="muted" style="font-size:13px">Looking for something specific? Search at the top, or <a href="${libHref({ shelf: 'all' })}">filter everything by audience, stage and type</a>.</p>`;
-  }
+  // Where an item lives in the Hub's sections (owner, 10 Dec 2026: the shelves page is retired; each piece sits under its tab).
+  const homeOf = (it) => shelfOf(it) === 'internal' ? ['Team', '#/team'] : it.type === 'blog' ? ['Knowledge · Blog', '#/knowledge/blog'] : it.type === 'tool' ? ['Knowledge · Design tools', '#/knowledge/tools']
+    : ['article', 'kb'].includes(it.type) ? ['Knowledge', '#/knowledge'] : it.type === 'case-study' ? ['Case Studies', '#/cases'] : ['sales-kit', 'spec-kit'].includes(it.type) ? ['Sales & Retail', '#/retail'] : ['Downloads', '#/whitepapers'];
 
   // ---------- my to-do: what needs a person, grouped by what to do ----------
   function todo() {
@@ -611,7 +538,11 @@
             ${Object.entries(its).map(([id, vs]) => `<div class="chase-it"><a href="#/item/${esc(id)}">${esc(ITEM[id].title)}</a><ol>${vs.map((v) => `<li>${esc(v)}</li>`).join('')}</ol></div>`).join('')}
             <button class="btn" data-copy-chase="${esc(p)}">${ic.copy}Copy as an email</button></details>`;
         }).join('') || '<div class="empty">No open facts.</div>'}</section>
-      <section class="todo-sec" id="partial"><div class="todo-h"><h2>Case studies to finish</h2><p>Found on the web; each needs a call to the venue or installer for controls, photos and consent.</p></div>${list(partial, 'None.')}</section>`;
+      <section class="todo-sec" id="partial"><div class="todo-h"><h2>Case studies to finish</h2><p>Found on the web; each needs a call to the venue or installer for controls, photos and consent.</p></div>${list(partial, 'None.')}</section>
+      <section class="todo-sec" id="feedback"><div class="todo-h"><h2>Feedback</h2><p>Comments sent from any page. <a href="https://github.com/${REPO}/issues?q=%5BFeedback%5D" target="_blank" rel="noopener">All on GitHub ${ic.arrow}</a></p></div>
+        <div class="panel" id="fb-all"><p class="muted" style="margin:0">Loading…</p></div></section>
+      <section class="todo-sec" id="questions"><div class="todo-h"><h2>Open questions</h2><p>Facts and decisions logged for each team, from reviews/open-questions.</p></div>
+        ${H.openQuestions.map((q) => `<details class="oq"><summary>${esc(q.name.replace(/-/g, ' '))}</summary>${q.html}</details>`).join('') || '<div class="empty">No open questions logged.</div>'}</section>`;
   }
 
   function parseQ() { const q = new URLSearchParams((location.hash.split('?')[1]) || ''); return { stage: q.get('stage') || '', aud: q.get('aud') || '', type: q.get('type') || '', status: q.get('status') || '', gated: q.get('gated') || '', shelf: q.get('shelf') || '', review: q.get('review') || '', view: q.get('view') || '', sort: q.get('sort') || 'journey' }; }
@@ -626,7 +557,6 @@
 
   function library() {
     const st = parseQ();
-    if (!searchTerm && !['stage', 'aud', 'type', 'status', 'gated', 'shelf', 'review'].some((k) => st[k])) return shelvesPage();
     const groups = [
       ['shelf', 'Where it goes', SHELVES.map((x) => [x.id, x.name])],
       ['stage', 'Buyer stage', SK.map((k) => [k, STG[k].name])],
@@ -647,8 +577,7 @@
       : st.sort === 'words' ? (a, b) => b.words - a.words : (a, b) => ord(a) - ord(b) || (a.type === 'article' ? -1 : 1));
     const active = Object.entries(st).filter(([k, v]) => v && k !== 'sort' && k !== 'view').length || searchTerm;
     const sh = SHELF[st.shelf];
-    return `<nav class="crumbs"><a href="#/library">Assets</a><span>/</span><span>${esc(sh ? sh.name : 'Filtered')}</span></nav>
-    <div class="ph"><div><span class="label">Assets</span><h1>${esc(sh ? sh.name : 'Every asset')}</h1>${sh ? `<p>${esc(sh.use)} <b>${esc(sh.how)}.</b></p>` : ''}</div>
+    return `<div class="ph"><div><span class="label">All content</span><h1>${esc(sh ? sh.name : 'Every Piece Of Content')}</h1>${sh ? `<p>${esc(sh.use)} <b>${esc(sh.how)}.</b></p>` : ''}</div>
       <span class="btns"><a class="btn${st.view === 'cards' ? '' : ' primary'}" href="${libHref({ ...st, view: '' })}">List</a><a class="btn${st.view === 'cards' ? ' primary' : ''}" href="${libHref({ ...st, view: 'cards' })}">Pictures</a></span></div>
     <div class="lib"><aside class="filters" aria-label="Filters">${f}</aside>
       <section><div class="toolbar"><span class="muted">${list.length} of ${H.items.length}${searchTerm ? ` matching “${esc(searchTerm)}”` : ''}${active ? ` · <button class="clear" data-clear>Clear filters</button>` : ''}</span>
@@ -662,7 +591,7 @@
   function item(id) {
     if (SUPERSEDED.has(id)) { location.replace('#/trends'); return ''; }
     const it = ITEM[id];
-    if (!it) return `<div class="empty">No item “${esc(id)}”. <a href="#/library">Back to the library</a></div>`;
+    if (!it) return `<div class="empty">No item “${esc(id)}”. <a href="#/library">See all content</a></div>`;
     const cell = CELL[it.cell];
     const cta = it.cta;
     const ctaAsset = cta && ASSET[cta.asset];
@@ -670,10 +599,9 @@
     const md = it.meta_description || '';
     const tool = it.type === 'tool' && H.tools.find((t) => t.startsWith(it.asset || it.id));
     const ED = window.HubEditor, hero = ED ? ED.heroId(it) : it.hero;
-    return `<nav class="crumbs"><a href="#/library">Assets</a><span>/</span><a href="${libHref({ shelf: shelfOf(it) })}">${esc(SHELF[shelfOf(it)].name)}</a>${it.cell ? `<span>/</span><a href="#/journey/${esc(it.cell)}">${esc(it.cell)}</a>` : ''}</nav>
+    return `<nav class="crumbs"><a href="${homeOf(it)[1]}">${esc(homeOf(it)[0])}</a>${it.cell ? `<span>/</span><a href="#/journey/${esc(it.cell)}">${esc(it.cell)}</a>` : ''}</nav>
     ${!VG[it.id] && DZ[it.id] ? `<div class="vg-band">${DZ[it.id].thumbHref ? `<img src="${esc(DZ[it.id].thumbHref)}" alt="Cover of the designed edition" loading="lazy">` : ''}<div><span class="label">The designed edition${DZ[it.id].theme ? ' · ' + esc(DZ[it.id].theme) : ''}</span><h3>${esc(DZ[it.id].title || it.title)}</h3><p>${DZ[it.id].pages ? DZ[it.id].pages + ' pages, ' : ''}laid out for print and screen, from this page's own copy and sources.</p><div class="btns"><a class="btn primary" href="${esc(DZ[it.id].href)}" download>${ic.down}PDF · ${DZ[it.id].mb} MB</a><a class="btn" href="${esc(DZ[it.id].href)}" target="_blank" rel="noopener">${ic.ext}View</a></div></div></div>` : ''}
     ${VG[it.id] ? `<div class="vg-band"><img src="${esc(VG[it.id].dir)}/${esc(VG[it.id].cover)}" alt="Cover of ${esc(VG[it.id].title)}" loading="lazy"><div><span class="label">The designed guide · 2027</span><h3>${esc(VG[it.id].title)}</h3><p>The visual edition of this guide: first principles, outdoor layouts and real Bromic installations, in landscape for screens and US Letter for print.</p><div class="btns"><a class="btn primary" href="${esc(VG[it.id].dir)}/${esc(VG[it.id].file)}.pdf" download>${ic.down}Landscape PDF</a><a class="btn" href="${esc(VG[it.id].dir)}/${esc(VG[it.id].file)}-Letter.pdf" download>${ic.down}Letter PDF</a><a class="btn" href="${esc(VG[it.id].dir)}/index.html" target="_blank" rel="noopener">${ic.ext}View</a><a class="btn" href="${esc(VG[it.id].dir)}/letter.html" target="_blank" rel="noopener">${ic.ext}View Letter</a></div></div></div>` : ''}
-    ${SUPERSEDED.has(it.id) ? `<p class="notice" style="background:var(--flame-wash);padding:12px 16px;margin:12px 0"><b>Replaced by Outdoor Living Trends 2027.</b> <a href="#/trends">See the 2027 reports ${ic.arrow}</a></p>` : ''}
     <div class="ed-start">${(it.langs || []).length || hasUnits(it) ? contentBar('#/item/' + encodeURIComponent(it.id), ['en', ...(it.langs || [])], hasUnits(it)) : ''}${it.tr ? `<span class="cx-draft">${it.tr.status === 'machine-draft' ? 'Machine draft · native review pending' : esc(String(it.tr.status).replace(/-/g, ' '))}</span>` : ''}<button type="button" class="btn" data-edit-page>${ic.pen}${esc(STR('Edit this page'))}</button></div>
     ${hero ? `<div class="reader-hero">${img(hero, '', false)}${ED ? ED.heroButton(it) : ''}${it.hero_caption && hero === it.hero ? `<p class="hero-cap">${esc(it.hero_caption)}</p>` : ''}</div>` : ED && ED.active(it.id) ? `<div class="reader-hero ed-nohero">${ED.heroButton(it)}</div>` : ''}
     <div class="reader"><article>
@@ -782,13 +710,12 @@
 
   function tools() {
     const cards = H.items.filter((i) => i.type === 'tool');
-    return `<div class="ph"><div><span class="label">Tools</span><h1>Plan Your Space</h1><p>Result on screen as a teaser; the full report sits behind the lead form. Every assumption lives in the tool's <code>config.json</code>.</p></div></div>
-    <div class="grid">${H.tools.map((t) => { const c = cards.find((i) => t.startsWith(i.asset || '#')) || {}; return `<a class="card" href="#/tool/${esc(t)}"><div class="ph-img">${img(c.hero || 't-009-025')}</div><div class="body"><span class="label">Tool · ${esc(t.split('-')[0])}</span><h3>${esc(c.title || t)}</h3>${c.summary ? `<p>${esc(c.summary)}</p>` : ''}<div class="meta">${rvBadge(rvOf('tool', t))}<span>Open ${ic.arrow.replace('<svg', '<svg width="12" height="12" style="fill:none;stroke:currentColor;stroke-width:1.8;vertical-align:-1px"')}</span></div></div></a>`; }).join('') || '<div class="empty">No tools built yet.</div>'}</div>`;
+    return `<div class="grid">${H.tools.map((t) => { const c = cards.find((i) => t.startsWith(i.asset || '#')) || {}; return `<a class="card" href="#/tool/${esc(t)}"><div class="ph-img">${img(c.hero || 't-009-025')}</div><div class="body"><span class="label">Tool · ${esc(t.split('-')[0])}</span><h3>${esc(c.title || t)}</h3>${c.summary ? `<p>${esc(c.summary)}</p>` : ''}<div class="meta">${rvBadge(rvOf('tool', t))}<span>Open ${ic.arrow.replace('<svg', '<svg width="12" height="12" style="fill:none;stroke:currentColor;stroke-width:1.8;vertical-align:-1px"')}</span></div></div></a>`; }).join('') || '<div class="empty">No tools built yet.</div>'}</div>`;
   }
   function tool(t) {
     const c = H.items.find((i) => i.type === 'tool' && t.startsWith(i.asset || '#'));
     // Compact bar (owner, 29 Nov 2026): the tool carries its own title, so nothing here pushes it below the fold.
-    return `<div class="tool-bar"><nav class="crumbs"><a href="#/tools">Tools</a><span>/</span><span>${esc(c?.title || t)}</span></nav>${rvBadge(rvOf('tool', t), 'rvb-head')}
+    return `<div class="tool-bar"><nav class="crumbs"><a href="#/knowledge/tools">Design tools</a><span>/</span><span>${esc(c?.title || t)}</span></nav>${rvBadge(rvOf('tool', t), 'rvb-head')}
       <div class="tool-bar-r">${contentBar('#/tool/' + encodeURIComponent(t), ['en'], true)}<a class="btn sm" href="tools/${esc(t)}/index.html?region=us&lang=en${cMetric ? '&units=metric' : ''}${FRAMED ? '&framed=1' : ''}" target="_blank" rel="noopener">${ic.ext}Full page</a>${c ? `<a class="btn sm" href="#/item/${esc(c.id)}">About</a>` : ''}</div></div>
       <iframe class="tool-frame" src="tools/${esc(t)}/index.html?embed=1&region=us&lang=en${cMetric ? '&units=metric' : ''}${FRAMED ? '&framed=1' : ''}" title="${esc(c?.title || t)}"></iframe>`;
   }
@@ -836,23 +763,8 @@
       </tbody></table></div>`;
   }
 
-  function review() {
-    const col = (s) => H.items.filter((i) => i.status === s).length;
-    const byOwner = {};
-    for (const it of H.items) (byOwner[it.owner_review || 'Unassigned'] ||= []).push(it);
-    const top = [...H.items].filter((i) => i.verifies.length || unverified(i)).sort((a, b) => (b.verifies.length + unverified(b)) - (a.verifies.length + unverified(a)));
-    return `<div class="ph"><div><span class="label">Review</span><h1>Review At A Glance</h1><p>Each draft is signed off by its team, laid out by 454 Creative and then published on bromic.com.</p></div></div>
-      <div class="kanban">${STATUSES.map((s) => `<a class="col" href="${libHref({ status: s })}" style="text-decoration:none"><span class="label">${s.replace('-', ' ')}</span><b>${col(s)}</b></a>`).join('')}</div>
-      <div class="two"><div><div class="sec-h"><h2>By reviewer</h2></div><ul class="list">${Object.entries(byOwner).sort((a, b) => b[1].length - a[1].length).map(([o, its]) => `<li><span class="row"><span class="t" style="font-size:16px">${esc(o)}</span><span class="muted">${its.length} items · ${its.reduce((n, i) => n + i.verifies.length, 0)} flags</span></span></li>`).join('')}</ul></div>
-      <div><div class="sec-h"><h2>Most to verify</h2></div><ul class="list">${top.slice(0, 12).map((i) => `<li><a href="#/item/${esc(i.id)}"><span class="t" style="font-size:15px">${esc(i.title)}</span><span class="vcount" style="font-size:13px;white-space:nowrap">${i.verifies.length} flags · ${unverified(i)} sources</span></a></li>`).join('')}</ul></div></div>
-      <div class="sec-h"><h2>Feedback</h2><a href="https://github.com/${REPO}/issues?q=%5BFeedback%5D" target="_blank" rel="noopener">All on GitHub →</a></div>
-      <div class="panel" id="fb-all"><p class="muted" style="margin:0">Loading…</p></div>
-      <div class="sec-h"><h2>Open questions</h2></div>
-      ${H.openQuestions.map((q, n) => `<details class="oq" ${n === 0 ? 'open' : ''}><summary>${esc(q.name.replace(/-/g, ' '))}</summary>${q.html}</details>`).join('') || '<div class="empty">No open questions logged.</div>'}`;
-  }
-
   // ---------- downloads: every gated document as a PDF ----------
-  const pdfList = () => H.items.filter((i) => hasPdf(i) && !SUPERSEDED.has(i.id) && !VG[i.id]).sort((a, b) => (a.id.startsWith('A01') ? 0 : 1) - (b.id.startsWith('A01') ? 0 : 1) || a.id.localeCompare(b.id));
+  const pdfList = () => H.items.filter((i) => hasPdf(i) && !VG[i.id]).sort((a, b) => (a.id.startsWith('A01') ? 0 : 1) - (b.id.startsWith('A01') ? 0 : 1) || a.id.localeCompare(b.id));
   const pdfBtn = (it, label = 'Download PDF') => `<a class="btn primary" href="${pdfHref(it)}" download="Bromic-${esc(it.id)}${it.tr && it.lang !== 'en' ? '-' + it.lang : ''}.pdf">${ic.down}${label}</a>`;
   // One page, every white paper as a cover tile (owner, 23 Nov 2026: "white paper should be a button with all white paper").
   function whitepapersPage() {
@@ -869,7 +781,7 @@
     const papers = (HUB.wpapers || []).filter((w) => uniq(w.title)).map((w) => tile(`${w.dir}/letter.html`, pic(`${w.dir}/${w.cover}`, 'Cover of ' + w.title), w.label || 'White paper', w.title, `${w.dir}/${w.file}.pdf`, `${w.dir}/letter.html`, w));
     const total = papers.length + trends.length + guides.length + rest.length;
     const sec = (h, a) => a.length ? `<h2 class="dl-h">${h} <span class="wp-n">${a.length}</span></h2><div class="wp-grid">${a.join('')}</div>` : '';
-    return `<div class="wp-head"><span class="label">White papers</span><h1>White Papers</h1><span class="muted">${total} documents, each a finished PDF</span></div>
+    return `<div class="wp-head"><span class="label">Downloads</span><h1>Downloads</h1><span class="muted">${total} documents, each a finished PDF</span></div>
       ${sec('New: White Papers 2027', papers)}${sec('Outdoor Living Trends 2027', trends)}${sec('Plan Your Outdoor Heat 2027', guides)}${sec('Guides, Kits And Statistics', rest)}`;
   }
 
@@ -904,7 +816,7 @@
     const pill = { post: '<span class="chip solid">New post</span>', merged: '<span class="chip">Merged, 301</span>', article: '<span class="chip ok">Hub article</span>', retired: '<span class="chip warn">Retire / unpublish</span>', todo: '<span class="chip warn">Not yet written</span>' };
     const tgt = (r) => { const id = r.post || r.into || r.article; const it = id && ITEM[id]; return it ? `<a href="#/item/${esc(id)}">${esc(id)} · ${esc(it.title)}</a>${r.into ? ' <span class="muted">(merged into)</span>' : ''} ${rvBadge(it)}<br><span class="muted" style="font-size:12.5px">${esc(it.status)} · ${it.words.toLocaleString()} words${it.verifies.length ? ` · <span class="vcount">${it.verifies.length} to verify</span>` : ''}</span>` : `<span class="muted">${esc(r.why).slice(0, 140)}</span>`; };
     const words = posts.reduce((a, i) => a + i.words, 0);
-    return `<div class="ph"><div><span class="label">Blog</span><h1>The Bromic Blog, Renewed</h1><p>${P.length} live posts become ${after}: each keeps its URL (the SEO plan recovers existing pages rather than adding new ones), merged posts redirect into the strongest one, and every rewrite follows the answer-first template with its controls, sources and one next step.</p></div></div>
+    return `${teamNav('site')}${siteTabs('blog')}<div class="ph"><div><span class="label">Blog plan</span><h1>The Bromic Blog, Renewed</h1><p>${P.length} live posts become ${after}: each keeps its URL (the SEO plan recovers existing pages rather than adding new ones), merged posts redirect into the strongest one, and every rewrite follows the answer-first template with its controls, sources and one next step.</p></div></div>
       <div class="stats"><div class="stat"><span class="label">Live today</span><b>${P.length}</b><span class="sub">posts on bromic.com/blog</span></div>
         <div class="stat"><span class="label">New posts written</span><b>${n('post')}</b><span class="sub">${words.toLocaleString()} words, drafts for review</span></div>
         <div class="stat"><span class="label">Merged</span><b>${n('merged')}</b><span class="sub">301 into a stronger post</span></div>
@@ -1298,8 +1210,7 @@
   function portfolioStrip() {
     const P = HUB.portfolio || []; if (!P.length) return '';
     return `<section class="pf" aria-label="The Bromic portfolio"><a href="images/portfolio/portfolio-banner.jpg" target="_blank" rel="noopener"><img class="pf-banner" src="images/portfolio/portfolio-banner.webp" alt="Bromic heaters, close up" loading="lazy"></a>
-      <p class="muted pf-src">Bromic product photography. <a href="images/portfolio/portfolio-banner.jpg" download>Download the banner</a> (4583 × 1000).</p>
-      <div class="pf-opts"><span class="label">Five more options</span>${'abcde'.split('').map((k) => `<a href="images/portfolio/options/banner-${k}.jpg" target="_blank" rel="noopener"><img src="images/portfolio/options/banner-${k}.webp" alt="Banner option ${k.toUpperCase()}" loading="lazy"><small>Option ${k.toUpperCase()}</small></a>`).join('')}</div></section>`;
+      <p class="muted pf-src">Bromic product photography. <a href="images/portfolio/portfolio-banner.jpg" download>Download the banner</a> (4583 × 1000).</p></section>`;
   }
   function campaignsPage(id) {
     const all = HUB.campaigns || [];
@@ -1389,7 +1300,20 @@
   ];
   const khTopic = (it) => (KH_TOPICS.find((t) => t.re.test(it.title)) || KH_TOPICS[4]).id;
   let khT = '', khA = '', khR = '';
+  const khTabs = (cur) => { const nB = H.items.filter((i) => i.type === 'blog').length, nT = (H.tools || []).length, nA = H.items.filter((i) => ['article', 'kb'].includes(i.type)).length;
+    return `<nav class="wb-sub kh-kind" aria-label="Knowledge sections"><a href="#/knowledge" aria-current="${cur === ''}">Articles And Answers <span>${nA}</span></a><a href="#/knowledge/blog" aria-current="${cur === 'blog'}">Blog <span>${nB}</span></a><a href="#/knowledge/tools" aria-current="${cur === 'tools'}">Design Tools <span>${nT}</span></a></nav>`; };
+  function knowledgeBlog() {
+    const posts = H.items.filter((i) => i.type === 'blog').sort((a, b) => a.id.localeCompare(b.id, 'en', { numeric: true }));
+    const tile = (it) => `<a class="kh-tile" href="#/item/${esc(it.id)}"><span class="kh-pic">${img(it.hero)}</span>
+        <span class="kh-b"><span class="kh-meta"><span class="kh-type blog">Blog rewrite</span>${it.live_url ? `<span>${esc(it.live_url.replace(/^https?:\/\/(www\.)?bromic\.com/, ''))}</span>` : ''}</span>
+        <b>${esc(shortTitle(it.title))}</b><span class="kh-st"><span class="dot ${esc(it.status)}"></span>${esc(PLAIN[it.status] || it.status)}${rvBadge(it)}</span></span></a>`;
+    return `<section class="kh"><header class="kh-hero"><div><span class="label">Knowledge hub</span><h1>The Bromic Blog, Renewed</h1>
+      <p>${posts.length} rewrites of live bromic.com posts. Each keeps its address; the plan for every live post is on the <a href="#/blog">team page</a>.</p></div></header>
+      ${khTabs('blog')}<div class="kh-grid">${posts.map(tile).join('')}</div></section>`;
+  }
   function knowledgePage(sub) {
+    if (sub === 'blog') return knowledgeBlog();
+    if (sub === 'tools') return `<section class="kh"><header class="kh-hero"><div><span class="label">Knowledge hub</span><h1>Design Tools</h1><p>Size a space, compare running costs and show what a warmer patio is worth. The result shows on screen; the full report sits behind the lead form.</p></div></header>${khTabs('tools')}${tools()}</section>`;
     if (sub && KH_TOPICS.some((t) => t.id === sub)) khT = sub;
     const all = H.items.filter((i) => ['article', 'kb'].includes(i.type));
     // one picture per tile: a repeated hero gets the next unused Bromic photo for its audience
@@ -1415,6 +1339,7 @@
     return `<section class="kh">
       <header class="kh-hero"><div><span class="label">Knowledge hub</span><h1>${T ? esc(T.name) : 'Everything Worth Knowing About Outdoor Heat'}</h1>
         <p>${T ? esc(T.line) : `${all.filter((i) => i.type === 'article').length} articles and ${all.filter((i) => i.type === 'kb').length} quick answers, from the first sketch to the last warm evening.`}</p></div></header>
+      ${khTabs('')}
       <nav class="kh-nav" aria-label="Topics"><a href="#/knowledge" data-kht="" aria-current="${!khT}">All topics <span>${all.length}</span></a>${KH_TOPICS.map((t) => `<a href="#/knowledge/${t.id}" data-kht="${t.id}" aria-current="${khT === t.id}">${esc(t.name)} <span>${all.filter((i) => khTopic(i) === t.id).length}</span></a>`).join('')}</nav>
       <div class="kh-aud"><span class="label">For</span>${['', 'RES', 'ARC', 'BLD', 'COM'].map((a) => `<button type="button" data-kha="${a}" aria-pressed="${khA === a}">${a ? esc(audName(a)) : 'Everyone'}</button>`).join('')}<span class="label kh-rl">Review</span>${[['', 'All'], ['yes', 'Reviewed'], ['no', 'Not reviewed']].map(([v, l]) => `<button type="button" data-khr="${v}" aria-pressed="${khR === v}">${l}</button>`).join('')}</div>
       ${!khT && !khA && !khR ? `<div class="kh-topics">${KH_TOPICS.map((t) => `<a class="kh-topic" href="#/knowledge/${t.id}" data-kht="${t.id}"><span class="kh-pic">${img(t.img)}</span><span class="kh-tb"><b>${esc(t.name)}</b><small>${esc(t.line)}</small><span class="kh-n">${all.filter((i) => khTopic(i) === t.id).length} pieces ${ic.arrow}</span></span></a>`).join('')}</div>` : ''}
@@ -1425,7 +1350,7 @@
     </section>`;
   }
 
-  // ---------- navigation: three mega menus ----------
+  // ---------- navigation: Brand ▾ and Review ▾ ----------
   const awaiting = (i) => !['approved', 'rejected', 'published', 'template'].includes(i.status) && shelfOf(i) !== 'internal';
 
 
@@ -1609,19 +1534,26 @@
         <a class="tr-cover" href="trends-2027/${esc(r.id)}/index.html" target="_blank" rel="noopener"><img src="trends-2027/${esc(r.id)}/cover.webp" alt="Cover of ${esc(r.title)}, ${esc(r.region)}" loading="lazy"></a>
         <div class="tr-body"><span class="label">${esc(r.region)}</span>${rvBadge(r)}<h3>${esc(r.title)}</h3><p>${esc(r.summary)}</p>
         <div class="btns">${pdf(r, '', 'Landscape PDF')}${pdf(r, '-Letter', 'Letter PDF')}<a class="btn" href="trends-2027/${esc(r.id)}/index.html" target="_blank" rel="noopener">${ic.ext}View</a><a class="btn" href="trends-2027/${esc(r.id)}/letter.html" target="_blank" rel="noopener">${ic.ext}View Letter</a></div></div></article>`).join('')}</div>
-      <p class="muted" style="margin-top:22px;font-size:13px">These replace the 2026 reports (${[...SUPERSEDED].map((id) => `<a href="#/item/${esc(id)}">${esc(id)}</a>`).join(', ')}), which stay in the library for reference.</p>`;
+`;
   }
 
+  // Trade partners (owner, 10 Dec 2026: Sales & Retail holds the builder program, contractor guide and spec kit, and points to Training).
+  function tradeKits() {
+    const its = H.items.filter((i) => ['sales-kit', 'spec-kit'].includes(i.type) && shelfOf(i) !== 'internal');
+    return `<section class="rk"><div class="rk-h"><span class="label">For Trade Partners</span><h2>Builder, Contractor And Specifier Kits</h2><p class="muted">Hand these to builders, electricians and architects. Sales training lives in the BD Hub: <a href="apps/sales-hub/index.html#/training">open Training ${ic.arrow}</a></p></div>
+      ${its.length ? `<div class="arows">${its.map(row).join('')}</div>` : '<div class="empty">No trade kits yet.</div>'}</section>`;
+  }
   function retailPage(id) {
     const R = HUB.retail; if (!R || !(R.pages || []).length) return '<div class="empty">The retail one-pagers are being written.</div>';
     const pages = R.pages, P = pages.find((p) => p.id === id);
     const heroOf = (p) => p.hero || RT_HERO[p.id] || 'l-001-000';
     const open = (p) => ((JSON.stringify(p).match(/\[\[VERIFY/g) || []).length);
-    if (!P) return `<div class="rt-head"><span class="label">Retail Hub</span><h1>Everything A Retailer Needs To Sell Bromic</h1>
+    if (!P) return `<div class="rt-head"><span class="label">Sales &amp; Retail</span><h1>Everything A Retailer Needs To Sell Bromic</h1>
         <p class="muted">${pages.length} one-pagers to print, send or keep on the shop floor. Each fits one page; facts come from Bromic's product data, and anything not yet confirmed is marked.</p></div>
       ${(HUB.retailKit || []).length ? `<section class="rk"><div class="rk-h"><span class="label">Print-Ready Retail Kit</span><h2>Brochures And Sell Sheets</h2><p class="muted">Designed PDFs to print, email or hand over on the floor. Drafts for review until signed off.</p></div>
         <div class="rk-grid">${HUB.retailKit.map((k) => `<figure class="rk-card"><a href="${esc(k.href)}" target="_blank" rel="noopener"><img loading="lazy" src="${esc(k.thumbHref)}" alt="${esc(k.title)}"></a><figcaption><span class="label">${esc(k.kicker)}</span>${rvBadge(k)}<b>${esc(k.title)}</b><small>${esc(k.desc)}</small><span class="rk-dl"><a class="btn" href="${esc(k.href)}" download>${ic.down}PDF · ${k.mb} MB</a>${k.alt ? `<a href="${esc(k.alt.href)}" download>${esc(k.alt.label)}</a>` : ''}</span></figcaption></figure>`).join('')}</div></section>
         <div class="rk-h"><span class="label">Retail Notes</span><h2>The Twelve One-Pagers</h2></div>` : ''}
+      ${tradeKits()}
       <div class="rt-grid">${pages.map((p, i) => `<a class="rt-card" href="#/retail/${esc(p.id)}"><span class="rt-pic">${img(heroOf(p))}</span><span class="rt-cb"><span class="label">${String(i + 1).padStart(2, '0')} · ${esc(p.kicker || 'One-pager')}</span>${rvBadge(p)}<b>${esc(p.title)}</b><small>${esc(p.summary || '')}</small>${open(p) ? `<em class="rt-open">${open(p)} to confirm</em>` : ''}</span></a>`).join('')}</div>`;
     const i = pages.indexOf(P), prev = pages[i - 1], next = pages[i + 1];
     const sec = (x) => `<section class="rt-sec"><h3>${esc(x.h || '')}</h3>${(x.body || []).map((t) => `<p>${rtText(t)}</p>`).join('')}${x.bullets ? `<ul>${x.bullets.map((t) => `<li>${rtText(t)}</li>`).join('')}</ul>` : ''}${x.table ? `<table class="rt-t"><thead><tr>${x.table.head.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${x.table.rows.map((r) => `<tr>${r.map((c) => `<td>${rtText(String(c))}</td>`).join('')}</tr>`).join('')}</tbody></table>` : ''}</section>`;
@@ -1785,40 +1717,33 @@
     </div>`;
   }
 
+  // ---------- team: the internal working pages (owner, 10 Dec 2026: off the main menu, one place for the content team) ----------
+  const TEAM = [['team', 'Overview', '#/team'], ['journey', 'Journey map', '#/journey'], ['assets', 'Asset backlog', '#/assets'], ['sources', 'Sources', '#/sources'], ['site', 'bromic.com', '#/site']];
+  const teamNav = (cur) => `<nav class="crumbs"><a href="#/todo">Review</a><span>/</span><a href="#/team">Team</a></nav><nav class="wb-sub team-sub" aria-label="Team pages">${TEAM.map(([k, t, h]) => `<a href="${h}" aria-current="${k === cur}">${esc(t)}</a>`).join('')}</nav>`;
+  const teamWrap = (p, html) => p === 'site' ? teamNav('site') + siteTabs('site') + html : p === 'website' ? teamNav('site') + siteTabs('web') + html : ['journey', 'assets', 'sources'].includes(p) ? teamNav(p) + html : html;
+  const siteTabs = (cur) => `<nav class="wb-sub" aria-label="bromic.com"><a href="#/site" aria-current="${cur === 'site'}">Inventory</a><a href="#/website" aria-current="${cur === 'web'}">Benchmark</a><a href="#/blog" aria-current="${cur === 'blog'}">Blog plan</a></nav>`;
+  function teamPage() {
+    const docs = H.items.filter((i) => shelfOf(i) === 'internal');
+    const card = (h, t, d) => `<a class="mg-l team-c" href="${h}"><b>${esc(t)}</b><small>${esc(d)}</small></a>`;
+    return `${teamNav('team')}<div class="ph"><div><span class="label">Team</span><h1>Working Pages</h1><p>For the content team: how the plan is built, where each fact comes from and what bromic.com says today. Not for sharing.</p></div></div>
+      <div class="team-grid">${card('#/journey', 'Buyer Journey Map', 'Each audience by stage: the pain, the question and the asset that converts it')}${card('#/assets', 'Asset Backlog', 'Every planned asset by priority, with its drafts')}${card('#/sources', 'Sources', 'Every source cited, and which are verified')}${card('#/site', 'bromic.com', 'The site inventory, the new-site benchmark and the blog plan')}${card('#/library', 'All Content', 'Every piece, filtered by audience, stage, type and status')}</div>
+      <div class="sec-h"><h2>Working Documents</h2></div><div class="arows">${docs.map(row).join('')}</div>`;
+  }
+
   function megaMenus() {
-    const L = $('#mega-library'), M = $('#mega-marketing'); if (!L) return;
-    const n = (sh) => H.items.filter((i) => shelfOf(i) === sh).length;
+    const B = $('#mega-brand'); if (!B) return;
     const lk = (href, t, d, k, rv) => `<a class="mg-l" href="${href}"><b>${esc(t)}${k != null ? ` <span>${k}</span>` : ''}</b>${d ? `<small>${esc(d)}</small>` : ''}${rv ? rvBadge(rv) : ''}</a>`;
     const vid = (f) => rvOf('video', f) || { reviewed: false, review_basis: 'AI-made film' };
-    L.innerHTML = `<div class="mg-col"><span class="label">Publish on bromic.com</span>
-        ${lk('#/knowledge', 'Knowledge Hub', 'Articles and quick answers, by topic', n('web'))}
-        ${lk('#/blog', 'The Bromic Blog', 'Every live post and what replaces it', n('blog'))}
-        ${lk('#/tools', 'Design Tools', 'Sizing, running cost and return', n('tools'))}</div>
-      <div class="mg-col"><span class="label">Share</span>
-        ${lk(libHref({ shelf: 'trade' }), 'For Our Trade Partners', 'Builder program, contractor guide, spec kit', n('trade'))}
-        ${lk('#/images', 'Image Library', 'Every Bromic photograph and render', H.images.length)}
-        ${(HUB.icons || []).length ? lk('#/icons', 'Icon Library', 'The Bromic icon set, SVG and PNG', HUB.icons.length) : ''}
-        ${lk('#/library', 'All Assets', 'Everything, by where it goes')}</div>
-      <div class="mg-col mg-minor"><span class="label">Working files</span>
-        <a href="#/journey">Buyer journey map</a><a href="#/assets">Asset backlog</a><a href="#/sources">Sources</a><a href="#/site">bromic.com audit</a><a href="#/review">Review numbers</a><a href="${libHref({ shelf: 'internal' })}">Behind the scenes</a></div>`;
-    M.innerHTML = `<div class="mg-col"><span class="label">Product marketing</span>${(H.pm || []).map((x) => lk('#/pm/' + x.id, x.short || x.name, (x.m3 && x.m3.competitors ? 'Against ' + x.m3.competitors.map((c) => c.name.split(/[ (]/)[0]).join(', ') : 'Benefits, claims, matrices and the launch playbook'))).join('')}</div>
-      <div class="mg-col"><span class="label">Brand</span>${lk('#/campaigns', 'Campaigns', 'Get Bromic: films, receipts, concept bank, trade and the audit')}${lk('#/retail', 'Retail Hub', 'One-pagers a retailer needs to sell Bromic', (HUB.retail && HUB.retail.pages || []).length || null)}</div>
-      <div class="mg-col"><span class="label">Video</span>${lk('decks/video/Tungsten-Series-II-Recess-Airflow-3D.mp4', 'Recess Kit Film', 'Tungsten Series II, 77 s, 16:9, US voice', null, vid('Tungsten-Series-II-Recess-Airflow-3D.mp4'))}${lk('decks/video/Tungsten-Series-II-Recess-Airflow-3D-AU.mp4', 'Recess Kit Film · Australia', '77 s, 16:9, Australian voice', null, vid('Tungsten-Series-II-Recess-Airflow-3D-AU.mp4'))}${lk('decks/video/Tungsten-Series-II-Recess-Airflow-3D-Reels.mp4', 'Recess Kit Reels', '32 s, 9:16, US voice', null, vid('Tungsten-Series-II-Recess-Airflow-3D-Reels.mp4'))}${lk('decks/video/Tungsten-Series-II-Recess-Airflow-3D-Reels-AU.mp4', 'Recess Kit Reels · Australia', '32 s, 9:16, Australian voice', null, vid('Tungsten-Series-II-Recess-Airflow-3D-Reels-AU.mp4'))}</div>`;
+    B.innerHTML = `<div class="mg-col"><span class="label">Product marketing</span>${(H.pm || []).map((x) => lk('#/pm/' + x.id, x.short || x.name, (x.m3 && x.m3.competitors ? 'Against ' + x.m3.competitors.map((c) => c.name.split(/[ (]/)[0]).join(', ') : 'Benefits, claims, matrices and the launch playbook'))).join('')}</div>
+      <div class="mg-col"><span class="label">Brand</span>${lk('#/campaigns', 'Campaigns', 'Get Bromic: films, receipts, concept bank, trade and the audit')}${lk('#/images', 'Image Library', 'Every Bromic photograph and render', H.images.length)}${(HUB.icons || []).length ? lk('#/icons', 'Icon Library', 'The Bromic icon set, SVG and PNG', HUB.icons.length) : ''}</div>
+      <div class="mg-col"><span class="label">Films</span>${lk('decks/video/Tungsten-Series-II-Recess-Airflow-3D.mp4', 'Recess Kit Film', 'Tungsten Series II, 77 s, 16:9, US voice', null, vid('Tungsten-Series-II-Recess-Airflow-3D.mp4'))}${lk('decks/video/Tungsten-Series-II-Recess-Airflow-3D-AU.mp4', 'Recess Kit Film · Australia', '77 s, 16:9, Australian voice', null, vid('Tungsten-Series-II-Recess-Airflow-3D-AU.mp4'))}${lk('decks/video/Tungsten-Series-II-Recess-Airflow-3D-Reels.mp4', 'Recess Kit Reels', '32 s, 9:16, US voice', null, vid('Tungsten-Series-II-Recess-Airflow-3D-Reels.mp4'))}${lk('decks/video/Tungsten-Series-II-Recess-Airflow-3D-Reels-AU.mp4', 'Recess Kit Reels · Australia', '32 s, 9:16, Australian voice', null, vid('Tungsten-Series-II-Recess-Airflow-3D-Reels-AU.mp4'))}</div>`;
     const nItems = H.items.filter(awaiting).length, nImg = (HUB.review || []).filter((r) => r.status === 'pending').length;
-    const R = $('#mega-review'); if (R) R.innerHTML = `<div class="mg-col"><span class="label">Review</span>${lk('#/todo', 'Content To Review', 'Case studies and articles awaiting approval, facts to confirm', nItems)}${lk('#/approvals', 'Image Approvals', 'Generated images and videos for sign-off', nImg || null)}</div>`;
+    const R = $('#mega-review'); if (R) R.innerHTML = `<div class="mg-col"><span class="label">Review</span>${lk('#/todo', 'Content To Review', 'Case studies and articles awaiting approval, facts to confirm, feedback', nItems)}${lk('#/approvals', 'Image Approvals', 'Generated images and videos for sign-off', nImg || null)}</div>
+      <div class="mg-col mg-minor"><span class="label">Team</span><a href="#/team">Working pages</a><a href="#/journey">Buyer journey map</a><a href="#/assets">Asset backlog</a><a href="#/sources">Sources</a><a href="#/site">bromic.com</a><a href="#/library">All content</a></div>`;
     const rn = $('#review-n'); if (rn) rn.textContent = nItems + nImg;
   }
   document.addEventListener('click', (e) => { if (!e.target.closest('.tabs .mega')) document.querySelectorAll('.tabs .mega[open]').forEach((m) => (m.open = false)); });
   document.addEventListener('toggle', (e) => { const m = e.target; if (m.classList && m.classList.contains('mega') && m.open) document.querySelectorAll('.tabs .mega[open]').forEach((x) => x !== m && (x.open = false)); }, true);
-
-  // Home ▾: the label goes Home; the caret, or hovering on a desktop, opens the library menu (owner, 23 Nov 2026).
-  (() => {
-    const hm = document.querySelector('.tabs .mega-home'); if (!hm) return;
-    hm.querySelector('.mh-link').addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); hm.open = false; if (location.hash === '#/home') route(); else location.hash = '#/home'; });
-    const fine = matchMedia('(hover: hover) and (pointer: fine)'); let t = 0;
-    hm.addEventListener('mouseenter', () => { if (!fine.matches) return; clearTimeout(t); hm.open = true; });
-    hm.addEventListener('mouseleave', () => { if (!fine.matches) return; clearTimeout(t); t = setTimeout(() => { hm.open = false; }, 220); });
-  })();
 
   // ---------- router ----------
   function route() {
@@ -1830,17 +1755,22 @@
       if (want !== 'en' && !(window.HUB_TR || {})[want]) { loadLang(want).then(route); return; }
       cLang = want; cMetric = want !== 'en' || ((p0 === 'item' || p0 === 'tool') && cq.get('units') === 'metric');
       applyLang(it0 ? it0.id : '', cLang); }
-    // Old white-paper routes land on the one White Papers page.
+    // Old routes keep working (owner, 10 Dec 2026 restructure): white papers → Downloads, the review numbers → Review, tools → Knowledge.
     if (['downloads', 'white-papers', 'papers', 'pdfs'].includes(p0)) { location.replace('#/whitepapers'); return; }
+    if (p0 === 'review') { location.replace('#/todo'); return; }
+    if (p0 === 'tools') { location.replace('#/knowledge/tools'); return; }
+    if (p0 === 'team' && a) { location.replace(a === 'bromic-com' || a === 'site' ? '#/site' : a === 'blog' ? '#/blog' : a === 'website' ? '#/website' : '#/' + a); return; }
     const p = p0 === 'home' ? '' : p0;
     // A case study opens over the grid: moving between #/cases and #/cases/<id> only opens or closes the panel.
     if (p === 'cases' && view.querySelector('.cs-layout') && (!a || CSR[a]) && !raw.includes('?')) { csModal(a ? CSR[a] : null); return; }
-    // The library pages sit under Home ▾ now (owner, 23 Nov 2026), so Home stays lit on them.
-    const tab = { '': 'home', item: (ITEM[decodeURIComponent(a || '')] && ['article', 'kb'].includes(ITEM[decodeURIComponent(a || '')].type)) ? 'knowledge' : (ITEM[decodeURIComponent(a || '')] && hasPdf(ITEM[decodeURIComponent(a || '')]) ? 'papers' : 'home'), library: 'home', icons: 'home', tool: 'home', tools: 'home', blog: 'home', images: 'home', whitepapers: 'papers', trends: 'papers', guides: 'papers', journey: 'home', assets: 'home', sources: 'home', site: 'home', review: 'home', pm: 'marketing', campaigns: 'marketing', approvals: 'todo' }[p] ?? p;
+    // Which tab is lit: Home · Knowledge · Downloads · Case Studies · Sales & Retail · Brand ▾ · Review ▾ (the team pages sit under Review).
+    const itR = p === 'item' && ITEM[decodeURIComponent(a || '')];
+    const itTab = !itR ? '' : shelfOf(itR) === 'internal' ? 'todo' : ['article', 'kb', 'blog', 'tool'].includes(itR.type) ? 'knowledge' : itR.type === 'case-study' ? 'cases' : ['sales-kit', 'spec-kit'].includes(itR.type) ? 'retail' : hasPdf(itR) ? 'papers' : '';
+    const tab = { '': 'home', item: itTab, library: '', tool: 'knowledge', whitepapers: 'papers', trends: 'papers', guides: 'papers', icons: 'brand', images: 'brand', pm: 'brand', campaigns: 'brand', approvals: 'todo', team: 'todo', journey: 'todo', assets: 'todo', sources: 'todo', site: 'todo', website: 'todo', blog: 'todo' }[p] ?? p;
     document.querySelectorAll('.tabs a').forEach((x) => x.toggleAttribute('aria-current', false) || (x.dataset.tab === tab && x.setAttribute('aria-current', 'page')));
     document.querySelectorAll('.tabs .mega').forEach((m) => { m.open = false; m.toggleAttribute('data-on', m.dataset.tab === tab); });
-    const html = p === '' ? home() : p === 'library' ? library() : p === 'item' ? item(decodeURIComponent(a || '')) : p === 'journey' ? journey(a) : p === 'assets' ? assets(a)
-      : p === 'tools' ? tools() : p === 'tool' ? tool(a) : p === 'images' ? images() : p === 'sources' ? sources() : p === 'review' ? review() : p === 'site' ? sitePage() : p === 'cases' ? casesPage(a) : p === 'blog' ? blogPage() : p === 'whitepapers' ? whitepapersPage() : p === 'todo' ? todo() : p === 'pm' ? pmPage(a) : p === 'campaigns' ? campaignsPage(a) : p === 'knowledge' ? knowledgePage(a) : p === 'retail' ? retailPage(a) : p === 'training' ? (location.replace('apps/sales-hub/index.html#/training'), '') : p === 'trends' ? trendsPage() : p === 'guides' ? guidesPage() : p === 'approvals' ? approvalsPage() : p === 'icons' ? iconsPage() : p === 'website' ? websitePage(a) : p === 'specdesk' ? (location.replace('apps/sales-hub/index.html#/desk' + (a ? '/' + a : '')), '') : p === 'sales' ? (location.replace('apps/sales-hub/index.html' + (a ? '#/' + a : '')), '') : '<div class="empty">Not found. <a href="#/home">Overview</a></div>';
+    const html = teamWrap(p, p === '' ? home() : p === 'library' ? library() : p === 'item' ? item(decodeURIComponent(a || '')) : p === 'journey' ? journey(a) : p === 'assets' ? assets(a)
+      : p === 'team' ? teamPage() : p === 'tool' ? tool(a) : p === 'images' ? images() : p === 'sources' ? sources() : p === 'site' ? sitePage() : p === 'cases' ? casesPage(a) : p === 'blog' ? blogPage() : p === 'whitepapers' ? whitepapersPage() : p === 'todo' ? todo() : p === 'pm' ? pmPage(a) : p === 'campaigns' ? campaignsPage(a) : p === 'knowledge' ? knowledgePage(a) : p === 'retail' ? retailPage(a) : p === 'training' ? (location.replace('apps/sales-hub/index.html#/training'), '') : p === 'trends' ? trendsPage() : p === 'guides' ? guidesPage() : p === 'approvals' ? approvalsPage() : p === 'icons' ? iconsPage() : p === 'website' ? websitePage(a) : p === 'specdesk' ? (location.replace('apps/sales-hub/index.html#/desk' + (a ? '/' + a : '')), '') : p === 'sales' ? (location.replace('apps/sales-hub/index.html' + (a ? '#/' + a : '')), '') : '<div class="empty">Not found. <a href="#/home">Overview</a></div>');
     view.innerHTML = html;
     document.querySelector('.cs-modal')?.remove(); document.body.classList.remove('cs-locked');
     if (p === 'cases' && a && CSR[a]) csModal(CSR[a]);
@@ -1942,8 +1872,8 @@
     if (e.target.closest('[data-csclear]')) { csF = {}; csColl = ''; csKind = 'all'; csRev = ''; view.innerHTML = casesPage(); return; }
     const wc = e.target.closest('[data-ws]'); if (wc) { const [sg, m] = wc.dataset.ws.split('|'); const d = $('#wsdetail'); if (d) { d.innerHTML = wsDetail(sg, m); d.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } return; }
     if (e.target.closest('[data-wscsv]')) { download('case-study-whitespace.csv', csCSV()); return; }
-    const sc = e.target.closest('[data-sitecell]'); if (sc) { const [a, s] = sc.dataset.sitecell.split('|'); siteF = { ...siteF, aud: a, stg: s }; route.keepScroll = true; view.innerHTML = sitePage(); return; }
-    const sk = e.target.closest('[data-sitef-kind]'); if (sk) { siteF = { ...siteF, kind: sk.dataset.sitefKind === 'gallery' ? '' : sk.dataset.sitefKind }; if (sk.dataset.sitefKind === 'gallery') { imgFilter.src = 'bromic.com'; location.hash = '#/images'; return; } view.innerHTML = sitePage(); return; }
+    const sc = e.target.closest('[data-sitecell]'); if (sc) { const [a, s] = sc.dataset.sitecell.split('|'); siteF = { ...siteF, aud: a, stg: s }; route.keepScroll = true; view.innerHTML = teamWrap('site', sitePage()); return; }
+    const sk = e.target.closest('[data-sitef-kind]'); if (sk) { siteF = { ...siteF, kind: sk.dataset.sitefKind === 'gallery' ? '' : sk.dataset.sitefKind }; if (sk.dataset.sitefKind === 'gallery') { imgFilter.src = 'bromic.com'; location.hash = '#/images'; return; } view.innerHTML = teamWrap('site', sitePage()); return; }
     const cite = e.target.closest('sup.cite a');
     if (cite) { e.preventDefault(); const el = document.getElementById(cite.getAttribute('href').slice(1)); if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); el.style.background = 'var(--flame-wash)'; setTimeout(() => (el.style.background = ''), 1600); } }
   });
@@ -1963,13 +1893,13 @@
     if (e.target.dataset.wsf) { wsF[e.target.dataset.wsf] = e.target.value; view.innerHTML = casesPage(); return; }
     if (e.target.dataset.wbck) { const id = e.target.dataset.wbck; e.target.checked ? wbSel.add(id) : wbSel.delete(id); wbKeep(); const b = view.querySelector('.wb-bar b'); if (b) b.textContent = wbSel.size; const tr = e.target.closest('tr, .wb-g'); if (tr) tr.classList.toggle('wb-on', e.target.checked); return; }
     if (e.target.dataset.wbf) { wbF[e.target.dataset.wbf] = e.target.value; route.keepScroll = true; route(); return; }
-    if (e.target.dataset.sitef) { const k = e.target.dataset.sitef; siteF[k] = e.target.type === 'checkbox' ? (e.target.checked ? '1' : '') : e.target.value; view.innerHTML = sitePage(); }
+    if (e.target.dataset.sitef) { const k = e.target.dataset.sitef; siteF[k] = e.target.type === 'checkbox' ? (e.target.checked ? '1' : '') : e.target.value; view.innerHTML = teamWrap('site', sitePage()); }
   });
   $('#q').addEventListener('input', (e) => {
     searchTerm = e.target.value.trim().toLowerCase();
     const p = location.hash.replace(/^#\/?/, '').split(/[/?]/)[0];
-    if (p === 'sources') { view.innerHTML = sources(); return; }
-    if (p === 'site') { view.innerHTML = sitePage(); return; }
+    if (p === 'sources') { view.innerHTML = teamWrap('sources', sources()); return; }
+    if (p === 'site') { view.innerHTML = teamWrap('site', sitePage()); return; }
     if (p === 'cases') { view.innerHTML = casesPage(); return; }
     if (p !== 'library') { location.hash = '#/library'; return; }
     route.keepScroll = true; route();
@@ -1991,7 +1921,7 @@
   function cmdkIndex() {
     if (CMDK) return CMDK;
     const r = (kind, t, h, sub, extra = '', rv = null) => ({ kind, t, h, sub, rv, s: (t + ' ' + sub + ' ' + extra).toLowerCase() });
-    const pages = [['Home', '#/home'], ['Knowledge', '#/knowledge'], ['White Papers', '#/whitepapers'], ['Case Studies', '#/cases'], ['Retail Hub', '#/retail'], ['Training', '#/training'], ['Review', '#/todo'], ['Image Approvals', '#/approvals'], ['Image Library', '#/images'], ['Icon Library', '#/icons'], ['Campaigns', '#/campaigns'], ['The Bromic Blog', '#/blog'], ['Design Tools', '#/tools'], ['Outdoor Living Trends 2027', '#/trends'], ['All Assets', '#/library']]
+    const pages = [['Home', '#/home'], ['Knowledge', '#/knowledge'], ['Downloads', '#/whitepapers'], ['Case Studies', '#/cases'], ['Sales & Retail', '#/retail'], ['Training (BD Hub)', '#/training'], ['Content To Review', '#/todo'], ['Image Approvals', '#/approvals'], ['Image Library', '#/images'], ['Icon Library', '#/icons'], ['Campaigns', '#/campaigns'], ['Blog Rewrites', '#/knowledge/blog'], ['Design Tools', '#/knowledge/tools'], ['Outdoor Living Trends 2027', '#/trends'], ['Planning Guides 2027', '#/guides'], ['Team: Working Pages', '#/team'], ['Team: Blog Plan', '#/blog'], ['Team: bromic.com', '#/site'], ['Team: Website Benchmark', '#/website'], ['All Content', '#/library']]
       .map(([t, h]) => r('Page', t, h, ''));
     const items = H.items.filter((i) => shelfOf(i) !== 'internal').map((i) => r(i.type === 'tool' ? 'Tool' : TYPES[i.type] || i.type, i.title, `#/item/${encodeURIComponent(i.id)}`, i.id, (i.primary_keyword || '') + ' ' + (i.summary || ''), i));
     const tools = (H.tools || []).map((t) => { const c = H.items.find((i) => i.type === 'tool' && t.startsWith(i.asset || '#')); return r('Tool', (c ? shortTitle(c.title) : t) + ' · open', `#/tool/${t}`, t, '', rvOf('tool', t)); });

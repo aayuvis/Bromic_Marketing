@@ -19,7 +19,7 @@ technical_reviewer: productteam
 last_reviewed: 2026-10-29
 status: draft
 gated: false
-related: [ARC-CO-01, ARC-CO-KB1, ARC-IN-01, ARC-PP-01]
+related: [ARC-CO-01, ARC-CO-KB3, ARC-IN-01, ARC-PP-01]
 updated: 2026-11-16
 lang: nl
 translation_of: BLOG-16
@@ -116,7 +116,7 @@ Het handboek groepeert de banden naar toepassing, en middengolf hoort bij beide 
 
 **Overkapping.** Een overstek of gesloten dak houdt een warmtewolk vast die een convectieve extra geeft, terwijl open lamellen heel weinig vasthouden[^s1]. Hoe besloten de ruimte mag zijn, hangt af van de energiebron: gas heeft de open wanden uit zijn handleiding nodig[^s7], elektrisch verbrandt niets en kent geen openheidsregel, dus het verwarmt ook serres, garages en werkplaatsen waar warme lucht niet komt. [[VERIFY: binnentoepassing van elk elektrisch model – productteam]]
 
-**Hoogte.** Wandmontage niet lager dan 1,83 m en plafondmontage niet lager dan 2,44 m, afhankelijk van het vermogen[^s3]. Hoger monteren spreidt het stralingspatroon en verzacht de intensiteit bij de gast; zie [montagehoogte en warmte-intensiteit](item:ARC-CO-KB1). Het verwarmd oppervlak varieert met model, montagehoogte, omgeving en installatie[^s4].
+**Hoogte.** Wandmontage niet lager dan 1,83 m en plafondmontage niet lager dan 2,44 m, afhankelijk van het vermogen[^s3]. Hoger monteren spreidt het stralingspatroon en verzacht de intensiteit bij de gast; zie [montagehoogte en warmte-intensiteit](item:ARC-CO-KB3). Het verwarmd oppervlak varieert met model, montagehoogte, omgeving en installatie[^s4].
 
 **Licht.** Hetere elementen gloeien, en korte golf gloeit het felst [[VERIFY: zichtbare gloed en verblinding van kortegolf — productteam]]; de middengolfverwarmers van Bromic houden het licht zacht [[VERIFY: testgegevens middengolf voor geen storende gloed — productteam]]. Waar die gloed telt in het ontwerp, bespreek je hem ruim voor de installatie samen met het lichtontwerp.
 

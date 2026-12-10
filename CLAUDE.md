@@ -87,7 +87,7 @@ optional `m2` against our own range (`m2_label`); `competitive_summary` (wins, p
 
 ## Retail Hub (owner, 20 Nov 2026)
 
-`#/retail` (tab "Retail", also under Marketing): 12 one-pagers a retailer needs, in `data/retail/retail.json` (`retailPage()` in app.js):
+`#/retail` (tab "Sales & Retail"): 12 one-pagers a retailer needs, in `data/retail/retail.json` (`retailPage()` in app.js):
 why stock Bromic, range selector, Tungsten Series II, Platinum Electric, Eclipse, gas, controls, sizing, selling on the floor,
 install and warranty, merchandising, ordering. Facts only from product data; unknowns are `[[VERIFY]]`, shown on the page as
 "To confirm". No prices (owner's dealer guidance). Each prints to one Letter page ("Print or save as PDF"); sources show on
@@ -95,14 +95,14 @@ screen, not in print. Competitor lines live only on the selling page (`needs_app
 
 ## Trends 2027 (owner, 21 Nov 2026)
 
-Four visual trend reports replace the 2026 reports (`A01-v2`, `A01c` stay in the library, marked replaced): North America,
+Four visual trend reports replace the 2026 reports (`A01-v2`, `A01c` and their translations were deleted on 10 Dec 2026; their ids, kept in `supersedes`, redirect to `#/trends`): North America,
 Australia, United Kingdom and global hospitality, each in landscape and US Letter portrait. Storylines in
 `reports/trends-2027/*-storyline.md`; each report's words and images in `reports/trends-2027/<id>/content.py`, its hand-drawn
 charts (rough.js) in `<id>/charts.js`; the shared engine in `reports/trends-2027/engine/` (sketch renderings, layout, print QA).
 `python3 reports/trends-2027/engine/publish.py <id> --shots DIR` builds both formats, runs the print check (`engine/qa.js`: no text
 off a page, no overlapping chart labels or blocks, no missing image) and prints both PDFs. Charts show the year on every
 before/after point and never repeat the source printed under the headline number. The Hub lists them on `#/trends`
-(`data/trends-2027.json`) and in the White Papers menu. The eight PDFs are committed: after changing a report, run `publish.py` and commit its PDFs (the CI browser renders them 5× larger).
+(`data/trends-2027.json`) and on Downloads. The eight PDFs are committed: after changing a report, run `publish.py` and commit its PDFs (the CI browser renders them 5× larger).
 
 ## Image Approvals (owner, 20 Nov 2026)
 
@@ -119,6 +119,9 @@ Each card has a comment box; a rejection needs a reason (saved as `note`, with `
 issues). For every rejection or comment not yet learned, add one concrete, testable rule to §12 "Owner decisions" of the
 requirements doc and the matching check to the QC agent, then set `learned: true` on that item and commit. Approved images
 show what good looks like: note the pattern. Never regenerate a rejected scene the same way.
+**Rejected files are archived** (owner, 22 Nov and 10 Dec 2026): a rejected image's record (note, decided date, `learned: true`,
+`file_deleted: true`) moves from `data/image-review.json` to `data/image-review-archive.json` and its `full/` and `thumb/` files are
+deleted, so nothing rejected is published. The archive is the learning record; never drop a record from it.
 
 ## Reviewed vs not reviewed (owner, 29 Nov 2026)
 
@@ -210,27 +213,33 @@ Bromic-published photo of that project where one exists (21 `m-` images from Bro
 showhome from bromic.com), otherwise a comparable Bromic image with `hero_caption` saying so. `scripts/build_case_studies.py`
 adds the finds to the Cases tab as `kind: web-find` (filter "Found on the web"; counted in the whitespace grid).
 
-## Navigation and white papers (owner, 19 Nov 2026)
+## Navigation (owner, 10 Dec 2026 clean-up: "look at the structure of info and improve it")
 
-Seven tabs: **Home · Knowledge · Library ▾ · White Papers ▾ · Case Studies · Marketing ▾ · Review (count)**. **Knowledge** (`#/knowledge`, `knowledgePage()`) shows every article and quick answer as photo tiles: six topic tiles (`KH_TOPICS`, matched on the title), audience filter, a featured article, then Articles and Quick Answers grids; a repeated hero gets the next unused Bromic photo so no two tiles share a picture. The three ▾ are mega menus built by
-`megaMenus()` in app.js (Library: publish / share / working files, the last in small type; White Papers: every gated PDF as a card;
-Marketing: Product marketing and Campaigns). **Review** (`#/todo`) opens on two clusters, *Case Studies Awaiting Approval* and
-*Knowledge Articles Awaiting Approval*, each split into ready to read / facts to confirm (/ partial). Behind-the-scenes documents
-collapse to one line. **PDFs** (`scripts/pdf.mjs`): 0.5 in margins, full-bleed photo cover with the white logo, two-column body,
-dark table heads, CTA band with the site, fewer section photos, sources in two small columns; nothing internal is printed.
-
-## Navigation for a brand manager (owner, 12 Nov 2026: "no way a brand manager can navigate the asset library")
-
-Five tabs: **Start · Assets · To do · Case studies · Images**, everything else under **More** (PDF downloads, calculators, blog plan,
-buyer journey map, asset backlog, sources, bromic.com audit, review numbers). **Assets** opens on shelves named for where a piece
-goes (`SHELVES` in app.js: website articles and answers, downloads that capture leads, sales and trade kits, calculators, case
-studies, blog rewrites, working documents); filters appear only once a shelf or search is chosen. Every row and every item page
-carries ONE next step in plain words (`nextStep()`: read and approve, answer N open facts and who, call the venue, send to 454
-Creative, live). **To do** (`#/todo`) shows the flow Draft → Facts answered → Approved → 454 Creative → Live, can be filtered to one
-team, groups open `[[VERIFY]]` facts by the team named after the dash (copyable as an email), and lists partial case studies.
-**Approve** on an item page (only when no facts are open) writes `status: approved` through the editor (GitHub token) or opens an
-`[Approve]` issue, which `scripts/feedback.mjs` lists with feedback and edits. Internal documents (audits, outlines, templates) sit on
-the Working documents shelf, never among assets to share. Jargon stays out of the chrome (no MQL/SAL in labels).
+Seven tabs (`app/src/index.html`): **Home · Knowledge · Downloads · Case Studies · Sales & Retail · Brand ▾ · Review ▾ (count)**,
+beside the Content Hub / BD Hub switch. Each piece of content lives in one section (`homeOf()` in app.js sets its breadcrumb and lit tab).
+- **Home** (`home()`/`bento()`): hero; *Needs you* (the next action and the review pipeline ring); five section cards (Knowledge,
+  Downloads, Case Studies, Sales & Retail, Review); Signature Pieces; the Outdoor Room. Nothing else.
+- **Knowledge** (`#/knowledge`, `knowledgePage()`): Articles And Answers (six topic tiles `KH_TOPICS`, audience and review filters, a
+  featured article, Articles and Quick Answers grids; a repeated hero gets the next unused Bromic photo) · **Blog** (`#/knowledge/blog`,
+  the blog rewrites) · **Design Tools** (`#/knowledge/tools`; `#/tool/<id>` opens one). `#/tools` redirects here.
+- **Downloads** (`#/whitepapers`, `whitepapersPage()`): every finished PDF: white papers 2027, Trends 2027 (`#/trends`), Planning
+  guides 2027 (`#/guides`), guides, kits and statistics. `#/downloads`, `#/white-papers`, `#/papers`, `#/pdfs` redirect here.
+- **Case Studies** (`#/cases`): library, whitespace, capture.
+- **Sales & Retail** (`#/retail`, `retailPage()`): the print-ready retail kit, the trade kits (sales and spec kits: builder program,
+  contractor guide, spec kit; `tradeKits()`), a link to Training in the BD Hub, then the twelve one-pagers.
+- **Brand ▾** (`megaMenus()`): Product marketing (`#/pm/<id>`) · Campaigns · Image Library · Icon Library · the recess-kit films.
+- **Review ▾**: Content To Review (`#/todo`: the two clusters, the flow, read and approve, send to 454 Creative, facts to answer by team,
+  case studies to finish, feedback and open questions; `#/review` redirects here) · Image Approvals · **Team**.
+- **Team** (`#/team`, `teamPage()`): internal working pages, never in the main tabs: Buyer journey map (`#/journey`), Asset backlog
+  (`#/assets`), Sources (`#/sources`), bromic.com with three sub-tabs (Inventory `#/site`, Benchmark `#/website`, Blog plan `#/blog`),
+  All content (`#/library`, the filtered list of everything; the old shelves landing page is retired) and the working documents
+  (`INTERNAL` in app.js: R-BLOG-AUDIT, R-SEO-AEO, CS-TEMPLATE). Every team page carries the same sub-nav (`teamNav()`).
+Every row and item page carries ONE next step in plain words (`nextStep()`). **Approve** on an item page (only when no facts are open)
+writes `status: approved` through the editor (GitHub token) or opens an `[Approve]` issue. Internal research and logs that are not
+Hub pages live outside `content/` (`docs/research/`, `docs/case-study-candidates.md`, `reviews/a01-trends-2026-corrections.md`).
+Jargon stays out of the chrome (no MQL/SAL in labels). **PDFs** (`scripts/pdf.mjs`): 0.5 in margins, full-bleed photo cover with the
+white logo, two-column body, dark table heads, CTA band with the site, sources in two small columns; nothing internal is printed.
+English PDFs are not built for items whose download is a designed guide or designed edition (the Hub links that PDF); translations are.
 
 ## Feedback loop (start every session here)
 

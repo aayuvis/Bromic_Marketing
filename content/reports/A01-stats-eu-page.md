@@ -18,7 +18,7 @@ images: [w-the-ivy-london-tungsten-electric, w-residential-belgium-brussels-blac
 owner_review: Marketing
 status: draft
 gated: false
-related: [A01-stats, A01-corrections]
+related: [A01-stats]
 updated: 2026-11-22
 sources:
   - id: s1

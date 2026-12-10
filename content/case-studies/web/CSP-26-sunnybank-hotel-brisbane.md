@@ -19,7 +19,7 @@ origin: web-search
 evidence: snippet-only
 completeness: partial
 gated: false
-related: [CS-TEMPLATE, CS-CANDIDATES]
+related: [CS-TEMPLATE]
 updated: 2026-11-19
 sources:
   - id: s1

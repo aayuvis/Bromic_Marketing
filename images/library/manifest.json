@@ -6507,35 +6507,6 @@
   "notes": "CGI render on bromic.com, not a photograph: label it if used; CGI render"
  },
  {
-  "id": "w-eclipse-freestanding-residential-scene-web-1",
-  "file": "images/library/w-eclipse-freestanding-residential-scene-web-1.webp",
-  "thumb": "images/library/w-eclipse-freestanding-residential-scene-web-1-t.webp",
-  "w": 1600,
-  "h": 1066,
-  "orientation": "landscape",
-  "product": "Eclipse Portable",
-  "setting": "residential terrace",
-  "audiences": [
-   "RES"
-  ],
-  "alt": "Arched freestanding disc heater over a sofa on a terrace overlooking hills and a lake",
-  "source": "bromic.com",
-  "source_file": "https://www.bromic.com/wp-content/uploads/sites/2/2026/01/eclipse_freestanding_residential-scene_web-1600x1066-1.jpg",
-  "source_url": "https://www.bromic.com/wp-content/uploads/sites/2/2026/01/eclipse_freestanding_residential-scene_web-1600x1066-1.jpg",
-  "page_url": "https://www.bromic.com/outdoor-heaters/freestanding/",
-  "used_on": [
-   "https://www.bromic.com/outdoor-heaters/freestanding/",
-   "https://www.bromic.com/patio-to-living-space/",
-   "https://www.bromic.com/blog/what-is-the-difference-between-an-infrared-heater-and-a-radiant-heater/"
-  ],
-  "page": 0,
-  "kind": "render",
-  "install_ok": true,
-  "rights": "Bromic-published (bromic.com); [[VERIFY: photographer credit and usage rights \u2014 Marketing]]",
-  "status": "site-source",
-  "notes": "CGI render on bromic.com, not a photograph: label it if used; CGI render"
- },
- {
   "id": "w-eclipseelectric-oranparkhotel-stevenwoodburn",
   "file": "images/library/w-eclipseelectric-oranparkhotel-stevenwoodburn.webp",
   "thumb": "images/library/w-eclipseelectric-oranparkhotel-stevenwoodburn-t.webp",
@@ -14951,28 +14922,6 @@
   "rights": "Bromic product photography (owner, 12 Nov 2026: \"most of the imagery here is Bromic\"); [[VERIFY: original file and photographer credit from the Bromic asset library \u2014 Marketing]]",
   "status": "owner-supplied",
   "sha1": "777bbc784b84e9cfe7a9703688183e89ed3afba7"
- },
- {
-  "id": "d-eclipse-freestanding-courtyard",
-  "file": "images/library/d-eclipse-freestanding-courtyard.webp",
-  "thumb": "images/library/d-eclipse-freestanding-courtyard-t.webp",
-  "w": 1600,
-  "h": 1067,
-  "orientation": "landscape",
-  "product": "Eclipse Freestanding",
-  "setting": "restaurant courtyard",
-  "audiences": [
-   "COM"
-  ],
-  "alt": "Eclipse freestanding heaters arcing over a courtyard restaurant with timber tables",
-  "source": "Bromic imagery, supplied by the owner from a dealer brochure (Patio Heat and Shade, electrical contractors guide)",
-  "source_file": "owner upload, 12 Nov 2026",
-  "page": 0,
-  "kind": "photo",
-  "install_ok": true,
-  "rights": "Bromic product photography (owner, 12 Nov 2026: \"most of the imagery here is Bromic\"); [[VERIFY: original file and photographer credit from the Bromic asset library \u2014 Marketing]]",
-  "status": "owner-supplied",
-  "sha1": "2a82a9a2fad0ae883524ac2c6195434765d55722"
  },
  {
   "id": "d-recessed-pavilion",

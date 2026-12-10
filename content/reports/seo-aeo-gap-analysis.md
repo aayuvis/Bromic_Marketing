@@ -137,7 +137,7 @@ One row per search family. Paths are on www.bromic.com; the full URL lists are i
 | outdoor living trends and statistics | /outdoor-living-trends/ | education | /outdoor-design-trends/, /blog/outdoor-amenities-shaping-home-design-like-never-before/ | A01-stats, A01-corrections, ARC-AW-01, RES-AW-01 |
 | outdoor design trends for architects | /blog/outdoor-amenities-shaping-home-design-like-never-before/ | education | /outdoor-design-trends/, /architects-designers/ | ARC-AW-01 |
 | outdoor heating planning guide | /outdoor-heating-planning-guide/ | education | /design-guides/, /heating-planning-101/, /restaurant-outdoor-heating-planning-guide/ | A02-homeowner, A02-pro, A02-outline |
-| free outdoor heating design plan | /design-your-space/ | tool | /design-your-space-variant/, /talk-to-sales/ | A03, CS-CANDIDATES, CS-TEMPLATE |
+| free outdoor heating design plan | /design-your-space/ | tool | /design-your-space-variant/, /talk-to-sales/ | A03, CS-TEMPLATE |
 
 ## How each Hub draft is published
 
@@ -166,7 +166,7 @@ One row per search family. Paths are on www.bromic.com; the full URL lists are i
 | RES-IN-01 | article | new | – | /outdoor-heaters/outdoor-electric-heaters/ | low: /blog/gas-or-electric-patio-heaters-which-one-is-right-for-me/ (keep its cost section short and link here) |
 | RES-PP-01 | article | upgrade | /blog/what-are-the-clearances-to-heat-my-covered-patio/ | /outdoor-heaters/ | **high** if new: /blog/what-are-the-clearances-to-heat-my-covered-patio/; low: /outdoor-heaters/wall-mounted/ (lead with placement, link height questions to the installation page) |
 | ARC-BY-KB1 | kb | merge-into | /blog/top-5-considerations-for-installing-ceiling-mounted-outdoor-heaters/ | /outdoor-heaters/ceiling-mounted/ | **high** if new: /blog/top-5-considerations-for-installing-ceiling-mounted-outdoor-heaters/ |
-| ARC-CO-KB1 | kb | merge-into | /outdoor-heaters/wall-mounted/ | /product/tungsten-smart-heat-electric/ | **high** if new: /outdoor-heaters/wall-mounted/ |
+| ARC-CO-KB1 (merged into ARC-CO-KB3) | kb | merge-into | /outdoor-heaters/wall-mounted/ | /product/tungsten-smart-heat-electric/ | **high** if new: /outdoor-heaters/wall-mounted/ |
 | ARC-IN-KB1 | kb | merge-into | /blog/what-should-be-considered-when-installing-recessed-electric-outdoor-heaters/ | /outdoor-heaters/flush-mounted/ | **high** if new: /blog/what-should-be-considered-when-installing-recessed-electric-outdoor-heaters/ |
 | BLD-BY-KB1 | kb | merge-into | /blog/how-should-i-mount-my-outdoor-electric-patio-heater/ | /outdoor-heaters/wall-mounted/ | low: /blog/how-should-i-mount-my-outdoor-electric-patio-heater/ |
 | BLD-IN-KB1 | kb | merge-into | /product/platinum-smart-heat-electric/ | /product/platinum-smart-heat-electric/ | none |
@@ -187,11 +187,8 @@ One row per search family. Paths are on www.bromic.com; the full URL lists are i
 | A15 | sales-kit | new | – | /builders/ | none |
 | A03 | tool | new | – | /design-your-space/ | low: /design-your-space/ (the tool estimates, Design Request designs) |
 | A21 | tool | new | – | /restaurants/ | low: /blog/how-outdoor-heating-can-increase-revenue-profits/ (article explains, tool calculates) |
-| A01-corrections | report | new | – | /outdoor-living-trends/ | none |
-| A02-outline | report | new | – | /outdoor-heating-planning-guide/ | none |
 | R-BLOG-AUDIT | report | new | – | /outdoor-heaters/ | none |
 | R-SEO-AEO | report | new | – | /outdoor-heaters/ | none |
-| CS-CANDIDATES | case-study | new | – | /case-studies/ | none |
 | CS-TEMPLATE | case-study | new | – | /case-studies/ | none |
 
 **Count:** of the 32 web drafts, 11 upgrade, 14 merge and 7 publish new (RES-IN-01, ARC-BY-01, ARC-PP-01, BLD-AW-01, BLD-PP-01, COM-PP-01, and COM-PP-KB1 inside COM-PP-01). Four more items upgrade existing landing pages (three Planning Guide editions and the A01 stats page). Three tools publish new. The rest are gated assets, templates or internal reports, not web pages.
@@ -376,7 +373,7 @@ Computed from the files on 29 Oct 2026. "First paragraph" is the first prose blo
 | RES-IN-01 | article | 65 | yes | 3 | 6 | no | no (frontmatter: Marketing, 2026-10-29) |
 | RES-PP-01 | article | 90 | no | 2 | 6 | placeholder | no (frontmatter: Marketing, 2026-10-29) |
 | ARC-BY-KB1 | kb | 74 | yes | 1 | n/a | no | no (frontmatter: Product team, 2026-10-29) |
-| ARC-CO-KB1 | kb | 56 | yes | 1 | n/a | no | no (frontmatter: Product team, 2026-10-29) |
+| ARC-CO-KB1 (merged into ARC-CO-KB3) | kb | 56 | yes | 1 | n/a | no | no (frontmatter: Product team, 2026-10-29) |
 | ARC-IN-KB1 | kb | 47 | yes | 1 | n/a | no | no (frontmatter: Product team, 2026-10-29) |
 | BLD-BY-KB1 | kb | 77 | yes | 1 | n/a | no | no (frontmatter: Trade sales, 2026-10-29) |
 | BLD-IN-KB1 | kb | 66 | yes | 1 | n/a | no | no (frontmatter: Trade sales, 2026-10-29) |

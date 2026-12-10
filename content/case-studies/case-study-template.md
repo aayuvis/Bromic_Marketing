@@ -13,7 +13,7 @@ hero: l-013-111
 owner_review: Marketing
 status: template
 gated: false
-related: [CS-CANDIDATES, COM-IN-01]
+related: [COM-IN-01]
 updated: 2026-10-29
 ---
 

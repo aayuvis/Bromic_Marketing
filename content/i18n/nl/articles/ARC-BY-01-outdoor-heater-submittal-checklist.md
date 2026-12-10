@@ -63,7 +63,7 @@ sources:
     publisher: Bromic Heating
     title: "Heat The Pergola · Bromic Planning Guide 2027 (draft white paper; Series II and Platinum low-clearance recess kit manuals; owner height guidance, 27 Nov 2026)"
     year: 2026
-    url: reports/white-papers/pergola-2027/Bromic-Heat-The-Pergola-Planning-Guide-2027.pdf
+    url: reports/white-papers/pergola-2027/content.py
     supports: "Platinum low-clearance recess kit: 7.1 in cavity"
     verified: true
 ---

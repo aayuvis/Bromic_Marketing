@@ -2,7 +2,7 @@
 // Renders a branded PDF of every gated asset (reports, guides, kits, sales kits) into app/dist/pdf/<id>.pdf, from the same
 // built content the Hub shows. Run after `node scripts/build.mjs` (deploy.sh does). Needs Chromium (Playwright).
 //   node scripts/pdf.mjs            all gated documents
-//   node scripts/pdf.mjs A01-v2      one item
+//   node scripts/pdf.mjs A11         one item
 // The PDF is the reader-facing final version: internal sections (editor's notes, layout notes, change logs, open questions),
 // [[VERIFY]] flags and draft labels are stripped (they stay visible in the Hub for reviewers), and every section gets a photo.
 import fs from 'node:fs';
@@ -279,7 +279,10 @@ async function print(it, L, lang, file) {
   fs.unlinkSync(tmp); await page.close();
   console.log(`${path.relative(DIST, file)}  ${(fs.statSync(file).size / 1e6).toFixed(1)} MB  ${it.title.slice(0, 60)}`);
 }
-for (const it of items) await print(it, LBL.en, 'en', path.join(OUT, `${it.id}.pdf`));
+// English: skip items whose download is a designed guide or designed edition (the Hub links that PDF instead); translations still print.
+const DESIGNED = new Set([...(HUB.vguides || []).map((g) => g.item), ...Object.keys((HUB.designed || {}).items || {})]);
+const enItems = items.filter((it) => !DESIGNED.has(it.id));
+for (const it of enItems) await print(it, LBL.en, 'en', path.join(OUT, `${it.id}.pdf`));
 // Translations: the same document in German and Dutch, from data-<lang>.js (A4, local labels, marked as a machine draft).
 const langIndex = {};
 for (const lang of Object.keys(LBL).filter((l) => l !== 'en')) {
@@ -296,5 +299,5 @@ for (const lang of Object.keys(LBL).filter((l) => l !== 'en')) {
 }
 await browser.close();
 fs.rmSync(IMGDIR, { recursive: true, force: true });
-fs.writeFileSync(path.join(OUT, 'index.json'), JSON.stringify(items.map((it) => it.id)));
+fs.writeFileSync(path.join(OUT, 'index.json'), JSON.stringify(enItems.map((it) => it.id)));
 fs.writeFileSync(path.join(OUT, 'langs.json'), JSON.stringify(langIndex));

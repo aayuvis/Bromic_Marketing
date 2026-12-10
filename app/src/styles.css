@@ -775,7 +775,7 @@ thead .pm-u { border: 0; background: none; padding: 0; font: 600 11px/1.3 var(--
 .pf-src { font-size: 12px; margin-top: 8px; }
 @media (max-width: 600px) { .pf-card { width: 240px; flex-basis: 240px; } }
 .pf-banner { width: 100%; height: auto; display: block; border: 1px solid var(--line); }
-.pf-opts { display: grid; gap: 14px; margin-top: 18px; } .pf-opts img { width: 100%; height: auto; display: block; border: 1px solid var(--line); } .pf-opts small { font: 600 11px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--steel); }
+
 
 /* ---------- navigation: simplified tabs with mega menus ---------- */
 .tabs { gap: 30px; position: relative; }
@@ -1559,3 +1559,17 @@ main:has(.home-glow) { position: relative; isolation: isolate; }
 
 /* Content Hub | BD Hub toggle (owner, 9 Dec 2026) */
 .hubtg{display:inline-flex;flex:none;padding:3px;border:1px solid var(--line-2);border-radius:999px;background:var(--card,transparent)}.hubtg a{padding:6px 12px;border-radius:999px;font:600 10px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--steel,#6b7178);white-space:nowrap}.hubtg a:hover{color:var(--ink)}.hubtg a[aria-current]{background:var(--ink);color:var(--paper,#fff)}@media (max-width:640px){.hubtg a{padding:6px 9px;letter-spacing:.08em}}
+/* restructure (owner, 10 Dec 2026): five section cards on Home, the Team page, Knowledge sections */
+.ws-grid.ws5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.ws-grid.ws5 .pc:first-child, .ws-grid.ws5 .pc:last-child { grid-column: auto; grid-row: auto; }
+@media (max-width: 1100px) { .ws-grid.ws5 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 700px) { .ws-grid.ws5 { grid-template-columns: 1fr 1fr; } .ws-grid.ws5 .pc:last-child { grid-column: span 2; } }
+.kh-kind { margin: 0 0 18px; }
+.team-sub { margin: 6px 0 18px; }
+.team-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; margin: 8px 0 28px; }
+.team-c { display: flex; flex-direction: column; gap: 6px; padding: 18px; border: 1px solid var(--line); background: var(--card, transparent); text-decoration: none; color: var(--ink); }
+.team-c:hover { border-color: var(--ink); }
+.team-c small { color: var(--steel); font-size: 13px; line-height: 1.45; }
+.team-c.mg-l { margin: 0; }
+.wb-sub { flex-wrap: wrap; }
+@media (max-width: 700px) { .wb-sub a { padding: 8px 10px; font-size: 12px; } }

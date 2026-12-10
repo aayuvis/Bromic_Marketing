@@ -220,11 +220,11 @@
     "https://www.bromic.com/product/tungsten-electric-wall-mounting-bracket/"
    ],
    "hub_items": [
-    "ARC-CO-KB1",
+    "ARC-CO-KB3",
     "BLD-BY-01",
     "BLD-BY-KB1"
    ],
-   "notes": "The page asks \"How high should a wall-mounted outdoor heater be installed?\" and gives no figure; ARC-CO-KB1 supplies the answer block."
+   "notes": "The page asks \"How high should a wall-mounted outdoor heater be installed?\" and gives no figure; ARC-CO-KB3 (which absorbed ARC-CO-KB1; its links 301 here) supplies the answer block."
   },
   {
    "family": "recessed / flush-mounted outdoor heater",
@@ -320,7 +320,7 @@
     "https://www.bromic.com/case-studies/"
    ],
    "hub_items": [],
-   "notes": "No Hub draft targets hotels yet; candidates for case-study upgrades are in CS-CANDIDATES."
+   "notes": "No Hub draft targets hotels yet; candidates for case-study upgrades are in docs/case-study-candidates.md."
   },
   {
    "family": "marine and superyacht heaters",
@@ -579,7 +579,6 @@
    ],
    "hub_items": [
     "A01-stats",
-    "A01-corrections",
     "ARC-AW-01",
     "RES-AW-01"
    ],
@@ -609,8 +608,7 @@
    ],
    "hub_items": [
     "A02-homeowner",
-    "A02-pro",
-    "A02-outline"
+    "A02-pro"
    ],
    "notes": "Landing exists; the 2021 guide behind it is replaced by Planning Guide v2."
   },
@@ -624,7 +622,6 @@
    ],
    "hub_items": [
     "A03",
-    "CS-CANDIDATES",
     "CS-TEMPLATE"
    ],
    "notes": "Primary conversion page for every chain. /design-your-space-variant/ must carry a canonical or noindex."
@@ -810,11 +807,11 @@
    "feeds": "BLOG-04"
   },
   {
-   "id": "ARC-CO-KB1",
+   "id": "ARC-CO-KB3",
    "publish_as": "merge-into",
    "target_url": "https://www.bromic.com/outdoor-heaters/wall-mounted/",
    "owner_link": "https://www.bromic.com/product/tungsten-smart-heat-electric/",
-   "reason": "Supplies the missing mounting-height answer on the installation page (P3 FAQs).",
+   "reason": "Supplies the missing mounting-height answer on the installation page (P3 FAQs). ARC-CO-KB1 was merged into ARC-CO-KB3 (10 Dec 2026); any link to ARC-CO-KB1 301s to it.",
    "cannibalisation_risk": "high if new: https://www.bromic.com/outdoor-heaters/wall-mounted/"
   },
   {
@@ -926,14 +923,6 @@
    "cannibalisation_risk": "none"
   },
   {
-   "id": "A02-outline",
-   "publish_as": "new",
-   "target_url": null,
-   "owner_link": "https://www.bromic.com/outdoor-heating-planning-guide/",
-   "reason": "Internal review outline; not published.",
-   "cannibalisation_risk": "none"
-  },
-  {
    "id": "A12",
    "publish_as": "new",
    "target_url": null,
@@ -974,14 +963,6 @@
    "cannibalisation_risk": "low: https://www.bromic.com/blog/outdoor-amenities-shaping-home-design-like-never-before/"
   },
   {
-   "id": "A01-corrections",
-   "publish_as": "new",
-   "target_url": null,
-   "owner_link": "https://www.bromic.com/outdoor-living-trends/",
-   "reason": "Internal QA report; not published.",
-   "cannibalisation_risk": "none"
-  },
-  {
    "id": "R-BLOG-AUDIT",
    "publish_as": "new",
    "target_url": null,
@@ -1012,14 +993,6 @@
    "owner_link": "https://www.bromic.com/restaurants/",
    "reason": "Replaces the ungated ROI PDF linked from /restaurants/.",
    "cannibalisation_risk": "low: https://www.bromic.com/blog/how-outdoor-heating-can-increase-revenue-profits/ (article explains, tool calculates)"
-  },
-  {
-   "id": "CS-CANDIDATES",
-   "publish_as": "new",
-   "target_url": null,
-   "owner_link": "https://www.bromic.com/case-studies/",
-   "reason": "Internal working sheet; upgrades land on existing /case-study/ URLs.",
-   "cannibalisation_risk": "none"
   },
   {
    "id": "CS-TEMPLATE",

@@ -24,7 +24,7 @@ technical_reviewer: productteam
 last_reviewed: 2026-10-29
 status: draft
 gated: false
-related: [COM-CO-01, RES-CO-KB1, RES-BY-01, CS-CANDIDATES]
+related: [COM-CO-01, RES-CO-KB1, RES-BY-01]
 updated: 2026-11-16
 sources:
   - id: s1

@@ -22,7 +22,7 @@ technical_reviewer: Product team
 last_reviewed: 2026-10-29
 status: draft
 gated: false
-related: [ARC-CO-01, ARC-CO-KB1, ARC-IN-01, ARC-PP-01]
+related: [ARC-CO-01, ARC-CO-KB3, ARC-IN-01, ARC-PP-01]
 updated: 2026-11-16
 sources:
   - id: s1
@@ -115,7 +115,7 @@ The guide groups the bands by application, and medium wave sits in both groups: 
 
 **Cover.** A soffit or closed roof holds a heat cloud that adds a convective boost, while open louvres hold very little[^s1]. How closed the space can be depends on the fuel: gas needs the open walls its manual sets[^s7], while electric burns nothing and carries no openness rule, so it also heats sunrooms, garages and workshops that forced air cannot reach. [[VERIFY: indoor listing for each electric model – Product team]]
 
-**Height.** Wall mounts sit no lower than 72 in and ceiling mounts no lower than 96 in, varying with output[^s3]. Mounting higher spreads the pattern and softens the intensity at the guest; see [mounting height and heat intensity](item:ARC-CO-KB1). Coverage figures vary with model, mounting height, environment and installation[^s4].
+**Height.** Wall mounts sit no lower than 72 in and ceiling mounts no lower than 96 in, varying with output[^s3]. Mounting higher spreads the pattern and softens the intensity at the guest; see [mounting height and heat intensity](item:ARC-CO-KB3). Coverage figures vary with model, mounting height, environment and installation[^s4].
 
 **Light.** Hotter elements glow, and short wave glows brightest [[VERIFY: short wave visible glow and glare — Product team]]; Bromic's medium wave heaters keep the light soft [[VERIFY: medium wave test data for no intrusive visual glow — Product team]]. Where that glow matters to the scheme, review it alongside the lighting design well before installation.
 
