@@ -1705,7 +1705,7 @@
     const c = wbCount(RC), X = RC.compare || {};
     const list = (k, h) => { const l = grp(k); return l.length ? `<section id="wbr-${k}"><div class="wb-head"><span class="label">${esc(WB_ST[k][0])} · ${l.length}</span><h2>${h}</h2></div>
       <div class="wb-tw"><table class="wb-t wb-err"><thead><tr><th><span class="sr-only">Select</span></th><th>Finding on ${esc(wbDay(B.read_on))}</th><th>What the page shows ${esc(wbDay(RC.checked_on))}</th><th>Seen</th></tr></thead><tbody>
-      ${l.map((x) => `<tr class="${wbSel.has(x.id) ? 'wb-on' : ''}"><td>${k === 'fixed' ? '' : tick(x.id)}</td><td>${x.pri ? pill('Priority', 'high') + ' ' : pill(SEV[x.sev] || x.sev || '', x.sev || 'n') + ' '}<b>${esc(x.title)}</b>${x.url ? `<br><span class="wb-u">${lk(x.url)}</span>` : ''}</td><td>${esc(x.now || '')}</td><td>${esc(x.evidence || '')}</td></tr>`).join('')}</tbody></table></div></section>` : ''; };
+      ${l.map((x) => `<tr class="${wbSel.has(x.id) ? 'wb-on' : ''}"><td>${tick(x.id)}</td><td>${x.pri ? pill('Priority', 'high') + ' ' : pill(SEV[x.sev] || x.sev || '', x.sev || 'n') + ' '}<b>${esc(x.title)}</b>${x.url ? `<br><span class="wb-u">${lk(x.url)}</span>` : ''}</td><td>${esc(x.now || '')}</td><td>${esc(x.evidence || '')}</td></tr>`).join('')}</tbody></table></div></section>` : ''; };
     const nw = RC.new || [], sevN = (k) => nw.filter((e) => e.severity === k).length;
     return `<div class="wb">
       <div class="ph"><div><span class="label">bromic.com · Website Re-Check</span><h1>${esc(RC.title || 'bromic.com Re-Checked')}</h1><p>${esc(RC.intro || '')}</p></div>${rvBadge(B)}</div>
