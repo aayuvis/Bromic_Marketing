@@ -215,7 +215,8 @@ adds the finds to the Cases tab as `kind: web-find` (filter "Found on the web"; 
 
 ## Navigation (owner, 10 Dec 2026 clean-up: "look at the structure of info and improve it")
 
-Seven tabs (`app/src/index.html`): **Home · Knowledge · Downloads · Case Studies · Sales & Retail · Brand ▾ · Review ▾ (count)**,
+Eight tabs (`app/src/index.html`): **Home · Knowledge · Downloads · Case Studies · Sales & Retail · Website · Brand ▾ · Review ▾ (count)**
+(Website = `#/website`, the bromic.com task list, owner 10 Dec 2026: "a link up top"; also reachable from Team),
 beside the Content Hub / BD Hub switch. Each piece of content lives in one section (`homeOf()` in app.js sets its breadcrumb and lit tab).
 - **Home** (`home()`/`bento()`): hero; *Needs you* (the next action and the review pipeline ring); five section cards (Knowledge,
   Downloads, Case Studies, Sales & Retail, Review); Signature Pieces; the Outdoor Room. Nothing else.

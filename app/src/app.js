@@ -1804,7 +1804,7 @@
   // ---------- team: the internal working pages (owner, 10 Dec 2026: off the main menu, one place for the content team) ----------
   const TEAM = [['team', 'Overview', '#/team'], ['journey', 'Journey map', '#/journey'], ['assets', 'Asset backlog', '#/assets'], ['sources', 'Sources', '#/sources'], ['site', 'bromic.com', '#/site']];
   const teamNav = (cur) => `<nav class="crumbs"><a href="#/todo">Review</a><span>/</span><a href="#/team">Team</a></nav><nav class="wb-sub team-sub" aria-label="Team pages">${TEAM.map(([k, t, h]) => `<a href="${h}" aria-current="${k === cur}">${esc(t)}</a>`).join('')}</nav>`;
-  const teamWrap = (p, html) => p === 'site' ? teamNav('site') + siteTabs('site') + html : p === 'website' ? teamNav('site') + siteTabs('web') + html : ['journey', 'assets', 'sources'].includes(p) ? teamNav(p) + html : html;
+  const teamWrap = (p, html) => p === 'site' ? teamNav('site') + siteTabs('site') + html : ['journey', 'assets', 'sources'].includes(p) ? teamNav(p) + html : html;
   const siteTabs = (cur) => `<nav class="wb-sub" aria-label="bromic.com"><a href="#/site" aria-current="${cur === 'site'}">Inventory</a><a href="#/website" aria-current="${cur === 'web'}">Benchmark</a><a href="#/blog" aria-current="${cur === 'blog'}">Blog plan</a></nav>`;
   function teamPage() {
     const docs = H.items.filter((i) => shelfOf(i) === 'internal');
@@ -1850,7 +1850,7 @@
     // Which tab is lit: Home · Knowledge · Downloads · Case Studies · Sales & Retail · Brand ▾ · Review ▾ (the team pages sit under Review).
     const itR = p === 'item' && ITEM[decodeURIComponent(a || '')];
     const itTab = !itR ? '' : shelfOf(itR) === 'internal' ? 'todo' : ['article', 'kb', 'blog', 'tool'].includes(itR.type) ? 'knowledge' : itR.type === 'case-study' ? 'cases' : ['sales-kit', 'spec-kit'].includes(itR.type) ? 'retail' : hasPdf(itR) ? 'papers' : '';
-    const tab = { '': 'home', item: itTab, library: '', tool: 'knowledge', whitepapers: 'papers', trends: 'papers', guides: 'papers', icons: 'brand', images: 'brand', pm: 'brand', campaigns: 'brand', approvals: 'todo', team: 'todo', journey: 'todo', assets: 'todo', sources: 'todo', site: 'todo', website: 'todo', blog: 'todo' }[p] ?? p;
+    const tab = { '': 'home', item: itTab, library: '', tool: 'knowledge', whitepapers: 'papers', trends: 'papers', guides: 'papers', icons: 'brand', images: 'brand', pm: 'brand', campaigns: 'brand', approvals: 'todo', team: 'todo', journey: 'todo', assets: 'todo', sources: 'todo', site: 'todo', website: 'website', blog: 'todo' }[p] ?? p;
     document.querySelectorAll('.tabs a').forEach((x) => x.toggleAttribute('aria-current', false) || (x.dataset.tab === tab && x.setAttribute('aria-current', 'page')));
     document.querySelectorAll('.tabs .mega').forEach((m) => { m.open = false; m.toggleAttribute('data-on', m.dataset.tab === tab); });
     const html = teamWrap(p, p === '' ? home() : p === 'library' ? library() : p === 'item' ? item(decodeURIComponent(a || '')) : p === 'journey' ? journey(a) : p === 'assets' ? assets(a)
