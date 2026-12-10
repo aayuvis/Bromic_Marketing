@@ -239,7 +239,7 @@ beside the Content Hub / BD Hub switch. Each piece of content lives in one secti
   person and saves the changes to `data/website-assignments.json` (`assign`, `notes`) with the editor's GitHub token, or opens a
   `[Website assign]` issue. Exports carry the assignee and the note; ignored findings are dimmed and never exported. Every finding
   (Phase 1 errors and the re-check's new issues) carries a `topic` (p01–p10) in `data/website-benchmark.json` and is shown under that
-  top-10 priority (owner, 10 Dec 2026: "group under top 10"); the severity and area filters sit above the ten topics.
+  top-10 priority (owner, 10 Dec 2026: "group under top 10"); the severity and area filters sit above the ten topics. **Re-checks keep the issues** (owner, 10 Dec 2026): each re-check's new issues join `errors` with their ids (`first_seen`), so assignments and notes stay; the previous re-check moves to `recheck_history`; every status carries `prev`, shown beside it ("8 Dec: Still open"). New issues already covered by a tracked finding are not added again.
 Every row and item page carries ONE next step in plain words (`nextStep()`). **Approve** on an item page (only when no facts are open)
 writes `status: approved` through the editor (GitHub token) or opens an `[Approve]` issue. Internal research and logs that are not
 Hub pages live outside `content/` (`docs/research/`, `docs/case-study-candidates.md`, `reviews/a01-trends-2026-corrections.md`).
