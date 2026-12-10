@@ -203,3 +203,85 @@ PAGES = [cover, glance, hook, four, brand, market,
   close,
   script1, script2,
   P[-1]]
+
+
+# ---------- v7 (owner, 10 Dec 2026): shorter, stories after the 23%, the market as icons, salt air side by side,
+# smart home on the app page, competition beside Series II; 27 pages to 20; top lines rewritten.
+hook = dict(hook, n='Only 23%', h2='Of Homeowners Plan Heat From Day One',
+            line='The other 77% remember on the first cold night, once the frame is closed. Put heat on the first drawing, not the last invoice.')
+
+glance = dict(glance, h2='Whatever The Roof, There Is A Bromic For It')
+
+case1 = dict(case1, kicker='Pergola Stories · Irvine, California', h2='The Office Moved Outside')
+
+stories = pg('case', 'Pergola Stories · Around The World', 'Six Pergolas. Six Longer Seasons.',
+  ('html', '<div class="cs6">' +
+   cs('w-kion-sui-madrid-spain-tungsten-electric-5', 'Kion & Sui, Madrid', 'Spain · Restaurant', 'Tungsten Electric along the beams of an opening louvered roof: the terrace is now the best room in the house.') +
+   cs('v-predator-ridge-range-1', 'Predator Ridge, Vernon', 'Canada · Golf resort', 'A retractable-roof pergola and fourteen Bromic 6000 W electric heaters made the patio a three-season dining room.') +
+   cs('w-calilehero-2', 'The Calile Hotel, Brisbane', 'Australia · Hotel', 'A Platinum Electric heater in each of seven poolside cabanas, run by guests from inside.') +
+   cs('v-skyview-livonia-1', 'Private home, Livonia', 'United States · Residence', 'Bromic heaters built into a StruXure louvered roof, with solar screens, for a room used all year.') +
+   cs('w-dsc01766-bearbeitet', 'Pool house, Bellheim', 'Germany · Residence', 'Eclipse on straight poles with the Eclipse Dimmer Controller, planned for a low ceiling.') +
+   cs('v-turtle-bay-pub-1', 'Turtle Bay Pub, Lake Country', 'Canada · Pub', 'A louvred pergola with privacy screens and Bromic gas heaters added about 50 seats for three seasons.') + '</div>'),
+  ('p', 'Photos of third-party projects: permission to publish to be confirmed.'))
+
+# The market as six icons (owner: "make it visual / iconic").
+_IC = {
+ 'arch': '<path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/>',
+ 'shade': '<path d="M3 8h18"/><path d="M5 8v12M19 8v12"/><path d="M3 5h18"/><path d="M8 5v3M12 5v3M16 5v3"/>',
+ 'kitchen': '<rect x="4" y="10" width="16" height="10"/><path d="M4 14h16"/><path d="M3 6h18l-2 4H5z"/>',
+ 'money': '<path d="M12 3v18"/><path d="M17 7H9.5a3 3 0 0 0 0 6h5a3 3 0 0 1 0 6H6"/>',
+ 'table': '<circle cx="12" cy="9" r="5"/><path d="M12 14v6M8 20h8"/>',
+ 'flame': '<path d="M12 21c-4 0-6-3-6-6 0-4 4-6 4-10 3 2 6 5 6 9 1-1 2-2 2-4 1 2 0 11-6 11z"/>'}
+def _icon(k): return f'<svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">{_IC[k]}</svg>'
+MK = [('arch', '51%', 'Net share of US residential architects seeing rising demand for outdoor living rooms', 'AIA Home Design Trends, Q2 2026'),
+      ('flame', '16%', 'Who now see rising demand for heated exterior space, up from 12% a year earlier', 'AIA Home Design Trends, Q2 2026'),
+      ('kitchen', '74%', 'Outdoor kitchens that are fully or partly covered; 68% add power, plumbing or heat', 'Houzz Outdoor Trends Study, 2026'),
+      ('money', '$977M', 'US outdoor living structures market, 2025', 'Global Market Insights, 2026'),
+      ('table', '81%', 'US and Canadian full-service restaurants with patio or outdoor dining', 'TouchBistro and The Harris Poll, 2025'),
+      ('shade', '49%', 'Of peak-season sales a patio can bring in, at most', 'TouchBistro and The Harris Poll, 2025')]
+market = dict(type='raw', cls='mk', html=
+  '<div class="mkbg">' + img('w-strx-230222-bromic-dc-1', 'Tungsten Electric on a louvered pergola') + '</div>'
+  '<div class="mkt"><div class="kick">The Market</div><h2>Outdoor Rooms Are Booming. Heat Is Next.</h2></div>'
+  '<div class="mkg">' + ''.join(f'<div class="mki"><div class="mic">{_icon(k)}</div><div class="mkn">{n if n != "49%" else "Up to 49%"}</div><p>{t}</p><small>{s}</small></div>' for k, n, t, s in MK) + '</div>')
+
+brand = dict(brand, kicker='The Range', h2='Electric Or Gas. Above, Beside Or Built In.')
+words = ren("Built In On The World's Leading Pergolas", 'The Pergola Makers Say It Best')
+res = dict(research(), h2='What Buyers Ask Of Heat')
+hero2 = dict(hero2, h2='Slimmer. Lighter. Made For The Pergola.')
+_cp = find('Built For The Pergola. Ahead Where It Counts.')
+comp = dict(_cp, kicker='Series II Against The Competition', h2='Side By Side, Series II Leads Where It Counts', blocks=_cp['blocks'][:2])
+
+def _side(pf, name, photo, cap, pts):
+    return (f'<div class="sxc"><div class="sxp">{img(pf, name)}</div><h3>{name}</h3><ul class="b">' + ''.join(f'<li>{x}</li>' for x in pts) +
+            f'</ul><figure class="sxi">{img(photo, cap)}</figure><figcaption>{cap}</figcaption></div>')
+salt = pg('issue', 'Life By The Water', 'Built For Salt Air, Twice Over',
+  ('lede', 'Two heaters made for the sea and the pool, in 316 marine-grade stainless.'),
+  ('html', '<div class="sx">' +
+   _side('pf-tungsten-coastal', 'Tungsten Coastal', 'l-005-018', 'Tungsten Coastal in an oceanfront lounge.',
+         ['<b>Two layers:</b> 316 stainless under a high-temperature, corrosion-resistant coating', '<b>4 and 6 kW</b>, 208 and 240 V, black or white', '<b>Recess kit</b> in powder-coated 316 stainless, IPX5', 'For coastal homes and venues']) +
+   _side('pf-platinum-electric', 'Platinum Electric Marine', 'w-bromic-platinum-electric-marine-patio-heater', 'Platinum Electric Marine at a harbourfront home.',
+         ['<b>AISI 316</b> stainless steel', '<b>IPX5</b> (IP55 on 4500 W)', '<b>Lloyd\'s Register</b> listed, for yachts as well as homes', '<b>Warranty</b> 5 years on land-based installs']) + '</div>'),
+  ('box', 'Care by the coast', [('p', 'Stainless is not stain-free: wipe off salt spray, clean every two weeks by the sea, and have a qualified technician check it once a year.')]))
+
+_a1 = find('One App For Every Heater')
+_blk = [b for b in _a1['blocks'] if not (b[0] == 'p')]
+_cols = next(b for b in _blk if b[0] == 'cols')
+_blk[_blk.index(_cols)] = ('cols', [_cols[1][0], [
+    ('box', 'Works with the home they already have', [('ul', [
+       '**Amazon Alexa and Google Assistant:** voice control, no extra hub.',
+       '**Control4, Crestron and Lutron:** where compatible; some need extra hardware.',
+       '**Building management:** Ethernet or 0–10 V on the 5-channel controller.'])], True),
+    ('p', 'App features need compatible Affinity Smart-Heat controls, sold separately.')]])
+app = dict(_a1, kicker='Affinity Smart-Heat', h2='One App. Every Heater. Any Home System.', blocks=_blk)
+
+colour_ = dict(colour(), h2='Black, White Or Graphite: Matched To The Frame')
+count = dict(find('How Many Heaters'), h2='Count The Seats, Then The Heaters')
+script1 = dict(script1, h2='Sell Heat On The First Visit')
+script2 = dict(script2, h2='Every Objection, Answered')
+back = dict(P[-1], kicker='Extend The Moment', h2='You Build The Roof. We Bring The Long Evenings.')
+
+PAGES = [cover, glance, hook, case1, stories, market, brand, words, res,
+         hero2, comp, salt, app, colour_,
+         dict(ren('How Tungsten And Platinum Mount To Any Beam', 'Any Beam, One Plate'), blocks=ren('How Tungsten And Platinum Mount To Any Beam', 'Any Beam, One Plate')['blocks'] + [
+           ('p', '**Recessing:** Tungsten Select and Coastal recess with the low-clearance (LC) kit; Platinum Electric recesses flush with its own kit, in a closed cavity of 7.5 in and 7.1 in. A Series II heater straight in an open-top beam, with no kit, is a possibility for 2 and 3 kW only, to confirm with Bromic against the pergola maker\'s limits; never for 4 and 6 kW.')]),
+         place(), count, script1, script2, back]
