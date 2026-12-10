@@ -1571,12 +1571,12 @@
   // Website (owner, 3 Dec 2026): the redesigned bromic.com against the old site (bromic.com.au, and our 29 Oct read of the
   // old bromic.com), for SEO, AEO and the US buyer; errors and conflicting facts; what to fix and what to add.
   // Data: data/website-benchmark.json.
-  let wbF = { sev: '', area: '' };
+  let wbF = { pri: '', area: '', topic: '', st: '', kind: '' };
   // Ticked findings (owner, 3 Dec 2026: "check mark your findings one by one and then export selected issues for web team to fix").
   // Kept in this browser only; the export is what reaches the web team.
   let wbSel = new Set(); try { wbSel = new Set(JSON.parse(localStorage.getItem('bromic-hub-web-sel-v1') || '[]')); } catch {}
   const wbKeep = () => { try { localStorage.setItem('bromic-hub-web-sel-v1', JSON.stringify([...wbSel])); } catch {} };
-  const wbRows = () => { const B = HUB.webBench || {}; return [...(B.priorities || []).map((r) => ({ id: r.id, kind: 'Priority', severity: r.impact, area: r.owner, finding: r.title, evidence: r.why, fix: r.fix, url: (r.urls || []).join(' ') })), ...((B.staging || {}).pages || []).map((r) => ({ id: r.id, kind: 'Staging host (' + (B.staging.checked_on || '') + ')', severity: 'high', area: r.type, finding: 'Points at the staging host: ' + [r.schema ? 'schema (' + r.schema_n + ' values)' : '', r.staging_files ? r.staging_files + ' staging files' : '', r.pim_dead ? r.pim_dead + ' pim.bromic.com links' : '', r.imgs ? r.imgs + ' staging images' : ''].filter(Boolean).join(', '), evidence: r.links.join(' '), fix: 'Point schema at www.bromic.com; move files and images to bromic.com and 301 the staging URLs; replace pim.bromic.com links.', url: r.url })), ...((B.phase2 || {}).items || []).map((x) => ({ id: x.id, kind: 'Phase 2 · ' + x.wave + x.rank, severity: 'Score ' + x.score, area: x.owner, finding: x.title, evidence: x.why, fix: x.what.join(' '), url: x.families.join('; ') })), ...(((B.recheck || {}).new) || []).map((e) => ({ id: e.id, kind: 'New ' + (B.recheck.checked_on || ''), severity: e.severity, area: e.area, finding: e.finding, evidence: e.evidence, fix: e.fix, url: [].concat(e.url || '').join(' ') })), ...(B.errors || []).map((e) => ({ id: e.id, kind: 'Finding', severity: e.severity, area: e.area, finding: e.finding, evidence: e.evidence, fix: e.fix, url: [].concat(e.url || '').join(' ') }))]; };
+  const wbRows = () => { const B = HUB.webBench || {}; return [...(B.priorities || []).map((r) => ({ id: r.id, kind: 'Priority', severity: r.impact, area: r.owner, finding: r.title, evidence: r.why, fix: r.fix, url: (r.urls || []).join(' ') })), ...((B.staging || {}).pages || []).map((r) => ({ id: r.id, kind: 'Staging host (' + (B.staging.checked_on || '') + ')', severity: 'high', area: r.type, finding: 'Points at the staging host: ' + [r.schema ? 'schema (' + r.schema_n + ' values)' : '', r.staging_files ? r.staging_files + ' staging files' : '', r.pim_dead ? r.pim_dead + ' pim.bromic.com links' : '', r.imgs ? r.imgs + ' staging images' : ''].filter(Boolean).join(', '), evidence: r.links.join(' '), fix: 'Point schema at www.bromic.com; move files and images to bromic.com and 301 the staging URLs; replace pim.bromic.com links.', url: r.url })), ...((B.phase2 || {}).items || []).map((x) => ({ id: x.id, kind: 'Phase 2 · ' + x.wave + x.rank, severity: 'Score ' + x.score, area: x.owner, finding: x.title, evidence: x.why, fix: x.what.join(' '), url: x.families.join('; ') })), ...(((B.recheck || {}).new) || []).map((e) => ({ id: e.id, kind: 'New ' + (B.recheck.checked_on || ''), severity: e.severity, area: e.area, finding: e.finding, evidence: e.evidence, fix: e.fix, url: [].concat(e.url || '').join(' ') })), ...(B.more_tasks || []).map((t) => ({ id: t.id, kind: t.kind, severity: t.severity, area: t.area, finding: t.finding, evidence: t.evidence, fix: t.fix, url: t.url })), ...(B.errors || []).map((e) => ({ id: e.id, kind: 'Finding', severity: e.severity, area: e.area, finding: e.finding, evidence: e.evidence, fix: e.fix, url: [].concat(e.url || '').join(' ') }))]; };
   // Assignment (owner, 10 Dec 2026: "add assignment to 454, mike clifford, brian or ignore on the issues"). Published in
   // data/website-assignments.json; a choice made here is kept in this browser until saved (GitHub token) or sent as an issue.
   const WB_WHO = () => ((HUB.webAsg || {}).people || []).length ? HUB.webAsg.people : ['454 Creative', 'Mike Clifford', 'Brian', 'Ignore'];
@@ -1587,10 +1587,27 @@
   const wbNoteOf = (id) => (id in wbNote ? wbNote[id] : ((HUB.webAsg || {}).notes || {})[id]) || '';
   const wbAsgKeep = () => { try { localStorage.setItem('bromic-hub-web-asg-v1', JSON.stringify(wbAsg)); } catch {} };
   const wbWho = (id) => (id in wbAsg ? wbAsg[id] : ((HUB.webAsg || {}).assign || {})[id]) || '';
-  const wbUnsaved = () => [...new Set([...Object.keys(wbAsg).filter((id) => (wbAsg[id] || '') !== (((HUB.webAsg || {}).assign || {})[id] || '')), ...Object.keys(wbNote).filter((id) => (wbNote[id] || '') !== (((HUB.webAsg || {}).notes || {})[id] || ''))])];
-  function wbAsgSel(id) { const w = wbWho(id); return `<select class="wb-as${w ? ' on' : ''}${w === 'Ignore' ? ' ig' : ''}" data-wbasg="${esc(id)}" aria-label="Assign ${esc(id)}"><option value="">Assign to</option>${WB_WHO().map((p) => `<option ${w === p ? 'selected' : ''}>${esc(p)}</option>`).join('')}</select><textarea class="wb-nt" data-wbnote="${esc(id)}" rows="1" placeholder="Notes" aria-label="Notes on ${esc(id)}">${esc(wbNoteOf(id))}</textarea>`; }
+  // Priority and due date per task, set by hand (owner, 10 Dec 2026: "a manual priority high, medium, low, ignore… add due date").
+  const WB_PRI = ['High', 'Medium', 'Low', 'Ignore'], WB_PRK = { High: 0, Medium: 1, Low: 2, '': 3, Ignore: 4 };
+  let wbPri = {}; try { wbPri = JSON.parse(localStorage.getItem('bromic-hub-web-pri-v1') || '{}'); } catch {}
+  let wbDue = {}; try { wbDue = JSON.parse(localStorage.getItem('bromic-hub-web-due-v1') || '{}'); } catch {}
+  const wbPDKeep = () => { try { localStorage.setItem('bromic-hub-web-pri-v1', JSON.stringify(wbPri)); localStorage.setItem('bromic-hub-web-due-v1', JSON.stringify(wbDue)); } catch {} };
+  const wbPub = (k, id) => (((HUB.webAsg || {})[k] || {})[id]) || '';
+  const wbDefPri = (sev) => ({ high: 'High', medium: 'Medium', low: 'Low' })[String(sev || '').toLowerCase()] || '';
+  const wbPriSet = (id) => (id in wbPri ? wbPri[id] : wbPub('priority', id)) || '';
+  const wbPriOf = (id, def) => wbPriSet(id) || def || '';
+  const wbDueOf = (id) => (id in wbDue ? wbDue[id] : wbPub('due', id)) || '';
+  const wbToday = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+  function wbPriSel(id, def) { const v = wbPriOf(id, def), set = !!wbPriSet(id); return `<select class="wb-pr wb-pr-${(v || 'none').toLowerCase()}${set ? ' set' : ''}" data-wbpri="${esc(id)}" data-def="${esc(def || '')}" aria-label="Priority for ${esc(id)}" title="${set ? 'Priority set by hand' : 'From the audit; change it by hand'}"><option value="">Priority</option>${WB_PRI.map((x) => `<option ${v === x ? 'selected' : ''}>${x}</option>`).join('')}</select>`; }
+  function wbDueIn(id) { const d = wbDueOf(id); return `<input type="date" class="wb-du${d && d < wbToday() ? ' over' : ''}" data-wbdue="${esc(id)}" value="${esc(d)}" aria-label="Due date for ${esc(id)}" title="${d && d < wbToday() ? 'Overdue' : 'Due date'}">`; }
+  const wbChanged = (map, k) => Object.keys(map).filter((id) => (map[id] || '') !== wbPub(k, id));
+  const wbUnsaved = () => [...new Set([...wbChanged(wbAsg, 'assign'), ...wbChanged(wbNote, 'notes'), ...wbChanged(wbPri, 'priority'), ...wbChanged(wbDue, 'due')])];
+  function wbAsgSel(id, def) { return wbAsgOnly(id) + wbPriSel(id, def) + wbDueIn(id); }
+  function wbAsgOnly(id) { const w = wbWho(id); return `<select class="wb-as${w ? ' on' : ''}${w === 'Ignore' ? ' ig' : ''}" data-wbasg="${esc(id)}" aria-label="Assign ${esc(id)}"><option value="">Assign to</option>${WB_WHO().map((p) => `<option ${w === p ? 'selected' : ''}>${esc(p)}</option>`).join('')}</select><textarea class="wb-nt" data-wbnote="${esc(id)}" rows="1" placeholder="Notes" aria-label="Notes on ${esc(id)}">${esc(wbNoteOf(id))}</textarea>`; }
+  // The same task can show in two places (the task list and a detail table): keep every copy of its controls in step.
+  function wbSync(k, el) { view.querySelectorAll(`[data-${k}="${CSS.escape(el.dataset[k])}"]`).forEach((x) => { if (x !== el) x.value = el.value; }); }
   function wbApply() {
-    view.querySelectorAll('[data-wbasg]').forEach((s) => { const w = s.value, r = s.closest('tr, .wb-g, li'); s.className = 'wb-as' + (w ? ' on' : '') + (w === 'Ignore' ? ' ig' : ''); if (!r) return; r.classList.toggle('wb-ig', w === 'Ignore'); r.hidden = !!wbAF && (wbAF === 'none' ? !!w : w !== wbAF); });
+    view.querySelectorAll('[data-wbasg]').forEach((s) => { const w = s.value, r = s.closest('tr, .wb-g, li'); s.className = 'wb-as' + (w ? ' on' : '') + (w === 'Ignore' ? ' ig' : ''); if (!r) return; const pr = r.querySelector('[data-wbpri]'); r.classList.toggle('wb-ig', w === 'Ignore' || (!!pr && pr.value === 'Ignore')); r.hidden = !!wbAF && (wbAF === 'none' ? !!w : w !== wbAF); });
     const c = view.querySelector('.wb-asc'); if (c) c.innerHTML = wbAsgCounts();
   }
   function wbAsgCounts() {
@@ -1600,7 +1617,7 @@
   async function wbAsgSave() {
     const R = HUB.repo, ids = wbUnsaved(); if (!ids.length) return;
     const tokRaw = (() => { try { return localStorage.getItem('bromic-hub-gh') || sessionStorage.getItem('bromic-hub-gh'); } catch { return null; } })(), tok = tokRaw ? JSON.parse(tokRaw) : null;
-    const apply = (doc) => { doc.assign = doc.assign || {}; doc.notes = doc.notes || {}; ids.forEach((id) => { if (id in wbAsg) { if (wbAsg[id]) doc.assign[id] = wbAsg[id]; else delete doc.assign[id]; } if (id in wbNote) { if (String(wbNote[id] || '').trim()) doc.notes[id] = wbNote[id]; else delete doc.notes[id]; } }); return doc; };
+    const apply = (doc) => { [['assign', wbAsg], ['notes', wbNote], ['priority', wbPri], ['due', wbDue]].forEach(([k, m]) => { doc[k] = doc[k] || {}; ids.forEach((id) => { if (id in m) { if (String(m[id] || '').trim()) doc[k][id] = m[id]; else delete doc[k][id]; } }); }); return doc; };
     if (tok) {
       try {
         const api = `https://api.github.com/repos/${R.owner}/${R.name}/contents/data/website-assignments.json`, h = { Authorization: `Bearer ${tok}`, Accept: 'application/vnd.github+json' };
@@ -1612,19 +1629,19 @@
         HUB.webAsg = apply(HUB.webAsg || { people: WB_WHO(), assign: {} }); toast('Saved. Everyone sees them after the next publish, in about three minutes.'); wbApply(); return;
       } catch (err) { toast(String(err.message || err) + ' Opening an issue instead.'); }
     }
-    const body = '<!-- bromic-website-assign v1 -->\n' + ids.map((id) => `${id}: ${wbWho(id) || '(unassigned)'}${wbNoteOf(id) ? ' — ' + wbNoteOf(id).replace(/\n/g, ' ') : ''}`).join('\n') + '\n\nApply to data/website-assignments.json.';
+    const body = '<!-- bromic-website-assign v1 -->\n' + ids.map((id) => `${id}: ${wbWho(id) || '(unassigned)'}${wbPriSet(id) ? ' · priority ' + wbPriSet(id) : ''}${wbDueOf(id) ? ' · due ' + wbDueOf(id) : ''}${wbNoteOf(id) ? ' — ' + wbNoteOf(id).replace(/\n/g, ' ') : ''}`).join('\n') + '\n\nApply to data/website-assignments.json.';
     window.open(`https://github.com/${R.owner}/${R.name}/issues/new?labels=edit&title=${encodeURIComponent('[Website assign] ' + ids.length + ' findings')}&body=${encodeURIComponent(body)}`, '_blank', 'noopener');
   }
   function wbExport(how) {
-    const rows = wbRows().filter((r) => wbSel.has(r.id) || (wbAF && wbAF !== 'Ignore' && wbAF !== 'none' && wbWho(r.id) === wbAF)).filter((r) => wbWho(r.id) !== 'Ignore').map((r) => ({ ...r, who: wbWho(r.id), note: wbNoteOf(r.id) })); if (!rows.length) { toast('Tick the findings, or show one person\'s list, first.'); return; }
+    const rows = wbRows().filter((r) => wbSel.has(r.id) || (wbAF && wbAF !== 'Ignore' && wbAF !== 'none' && wbWho(r.id) === wbAF)).map((r) => ({ ...r, who: wbWho(r.id), note: wbNoteOf(r.id), pri: wbPriOf(r.id, wbDefPri(r.severity)), due: wbDueOf(r.id) })).filter((r) => r.who !== 'Ignore' && r.pri !== 'Ignore').sort((a, b) => WB_PRK[a.pri] - WB_PRK[b.pri] || (a.due || '9').localeCompare(b.due || '9')); if (!rows.length) { toast('Tick the findings, or show one person\'s list, first.'); return; }
     if (how === 'csv') {
       const q = (v) => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"';
-      const csv = [['ID', 'Assigned to', 'Notes', 'Type', 'Severity or impact', 'Area or owner', 'Finding', 'Evidence', 'Fix', 'Page'].map(q).join(','), ...rows.map((r) => [r.id, r.who, r.note, r.kind, r.severity, r.area, r.finding, r.evidence, r.fix, r.url].map(q).join(','))].join('\r\n');
+      const csv = [['ID', 'Priority', 'Due', 'Assigned to', 'Notes', 'Type', 'Severity or impact', 'Area or owner', 'Finding', 'Evidence', 'Fix', 'Page'].map(q).join(','), ...rows.map((r) => [r.id, r.pri, r.due, r.who, r.note, r.kind, r.severity, r.area, r.finding, r.evidence, r.fix, r.url].map(q).join(','))].join('\r\n');
       const blob = new Blob(['\ufeff' + csv], { type: 'text/csv;charset=utf-8' }), u = URL.createObjectURL(blob), l = document.createElement('a');
       l.href = u; l.download = 'bromic-website-fixes-' + new Date().toISOString().slice(0, 10) + '.csv'; document.body.append(l); l.click(); l.remove(); setTimeout(() => URL.revokeObjectURL(u), 1000);
       toast(rows.length + ' findings exported.'); return;
     }
-    const txt = 'bromic.com: fixes for the web team (' + rows.length + ')\n\n' + rows.map((r, i) => `${i + 1}. [${String(r.severity).toUpperCase()}]${r.who ? ' (' + r.who + ')' : ''} ${r.finding}\n   Page: ${r.url || 'sitewide'}\n   Seen: ${r.evidence}\n   Fix: ${r.fix}${r.note ? '\n   Note: ' + r.note : ''}`).join('\n\n');
+    const txt = 'bromic.com: fixes for the web team (' + rows.length + ')\n\n' + rows.map((r, i) => `${i + 1}. [${String(r.pri || r.severity).toUpperCase()}]${r.who ? ' (' + r.who + ')' : ''}${r.due ? ' due ' + r.due : ''} ${r.finding}\n   Page: ${r.url || 'sitewide'}\n   Seen: ${r.evidence}\n   Fix: ${r.fix}${r.note ? '\n   Note: ' + r.note : ''}`).join('\n\n');
     try { navigator.clipboard.writeText(txt); toast(rows.length + ' findings copied. Paste them into an email or ticket.'); } catch { toast('Copy failed: use Export CSV.'); }
   }
   function websitePage(sub) {
@@ -1637,21 +1654,47 @@
     const pill = (t, c) => `<span class="wb-pill wb-${c}">${esc(t)}</span>`;
     const dots = (n) => `<span class="wb-dots" aria-label="${n} of 5">${[1, 2, 3, 4, 5].map((k) => `<i class="${k <= n ? 'on' : ''}"></i>`).join('')}</span>`;
     const links = (u) => (u || []).flatMap((x) => String(x).split(/\s*;\s*|,\s+(?=\/|https?:)/)).filter(Boolean).map((x) => /^(https?:)?\//.test(x) ? `<a href="${esc(x.startsWith('/') ? 'https://www.bromic.com' + x : x)}" target="_blank" rel="noopener">${esc(x.replace(/^https?:\/\/(www\.)?/, ''))}</a>` : `<span>${esc(x)}</span>`).join(' ');
-    const errs = [...(B.errors || []), ...((RC || {}).new || [])].filter((e) => (!wbF.sev || e.severity === wbF.sev) && (!wbF.area || e.area === wbF.area));
-    const areasE = [...new Set((B.errors || []).map((e) => e.area))];
+    const areasE = [...new Set([...(B.errors || []), ...((RC || {}).new || []), ...(B.more_tasks || [])].map((e) => e.area))].sort();
     const cnt = (sv) => (B.errors || []).filter((e) => e.severity === sv).length;
-    const tick = (id) => `<input type="checkbox" class="wb-ck" data-wbck="${id}" ${wbSel.has(id) ? 'checked' : ''} aria-label="Select ${id} for the web team">${wbAsgSel(id)}`;
+    const tick = (id, def) => `<input type="checkbox" class="wb-ck" data-wbck="${id}" ${wbSel.has(id) ? 'checked' : ''} aria-label="Select ${id} for the web team">${wbAsgSel(id, def)}`;
     const bar = wbBar();
-    // Every finding sits under the top-10 topic it belongs to (owner, 10 Dec 2026: "group under top 10"); topic set in the data.
-    const allF = [...(B.errors || []), ...(((RC || {}).new) || []).map((e) => ({ ...e, isNew: true }))];
-    const topicT = (pid) => { const l = allF.filter((e) => e.topic === pid), f = l.filter((e) => (!wbF.sev || e.severity === wbF.sev) && (!wbF.area || e.area === wbF.area)); if (!l.length) return '';
-      return `<details class="wb-tf" open><summary>${f.length}${f.length !== l.length ? ' of ' + l.length : ''} finding${l.length > 1 ? 's' : ''} in this topic</summary>${f.length ? `<div class="wb-tw"><table class="wb-t wb-err"><thead><tr><th>Assign</th><th>Severity</th><th>Finding</th><th>Evidence</th><th>Fix</th></tr></thead><tbody>
-        ${f.map((e) => `<tr class="${wbSel.has(e.id) ? 'wb-on' : ''}"><td>${tick(e.id)}</td><td>${pill(SEV[e.severity] || e.severity, e.severity)}<br><span class="muted" style="font-size:12px">${esc(e.area)}</span></td><td><b>${esc(e.finding)}</b>${e.isNew ? ' ' + pill('New ' + wbDay(RC.checked_on), 'high') : wbSt(RC, e.id)}${e.url ? `<br><span class="wb-u">${links([].concat(e.url))}</span>` : ''}</td><td>${esc(e.evidence || '')}</td><td>${esc(e.fix || '')}</td></tr>`).join('')}</tbody></table></div>` : ''}</details>`; };
+    // Every detailed task in one list at the top (owner, 10 Dec 2026: "ensure all detailed tasks are captured in What Is Wrong Or
+    // Contradicts Itself and this block moves to the top"). Priority starts at the audit's severity; the owner sets it by hand.
+    const PT = new Map((B.priorities || []).map((r, k) => [r.id, { n: k + 1, t: r.title }]));
+    const stOf = (t) => t.isNew ? 'new' : ((wbStOf(RC, t.id) || {}).status || 'unchecked');
+    const G = B.staging || {};
+    const tasks = [
+      ...(B.errors || []).map((e) => ({ ...e, kind: e.first_seen ? 'Found ' + wbDay(e.first_seen) : 'Finding' })),
+      ...(((RC || {}).new) || []).map((e) => ({ ...e, kind: 'Found ' + wbDay(RC.checked_on), isNew: true })),
+      ...(G.pages || []).map((r) => ({ id: r.id, kind: 'Staging host', severity: 'high', area: 'staging host', topic: G.item || 'p01', finding: 'This page points at the staging host: ' + [r.schema ? 'schema (' + r.schema_n + ' values)' : '', r.staging_files ? r.staging_files + ' staging files' : '', r.pim_dead ? r.pim_dead + ' dead pim.bromic.com links' : '', r.imgs ? r.imgs + ' staging images' : ''].filter(Boolean).join(', '), evidence: r.links.slice(0, 3).join(' ') + (r.links.length > 3 ? ` (+${r.links.length - 3} more)` : ''), fix: 'Point the schema at www.bromic.com; move each file and image to www.bromic.com and 301 the staging URL; replace pim.bromic.com links.', url: r.url, stDate: G.checked_on })),
+      ...(B.more_tasks || []).map((t) => ({ ...t })),
+    ].map((t) => ({ ...t, def: wbDefPri(t.severity), pri: wbPriOf(t.id, wbDefPri(t.severity)), due: wbDueOf(t.id) }));
+    const KINDS = [...new Set(tasks.map((t) => t.kind.startsWith('Found') ? 'Found on a re-check' : t.kind))];
+    const kindOf = (t) => t.kind.startsWith('Found') ? 'Found on a re-check' : t.kind;
+    const shown = tasks.filter((t) => (!wbF.pri || (wbF.pri === 'none' ? !wbPriSet(t.id) : t.pri === wbF.pri)) && (!wbF.area || t.area === wbF.area) && (!wbF.topic || t.topic === wbF.topic) && (!wbF.kind || kindOf(t) === wbF.kind) && (!wbF.st || (wbF.st === 'overdue' ? t.due && t.due < wbToday() && stOf(t) !== 'fixed' : wbF.st === 'nodue' ? !t.due : stOf(t) === wbF.st)))
+      .sort((a, b) => WB_PRK[a.pri] - WB_PRK[b.pri] || (a.due || '9').localeCompare(b.due || '9') || String(a.topic).localeCompare(String(b.topic)) || a.id.localeCompare(b.id, 'en', { numeric: true }));
+    const nP = (x) => tasks.filter((t) => t.pri === x).length, over = tasks.filter((t) => t.due && t.due < wbToday() && stOf(t) !== 'fixed').length;
+    const stCell = (t) => t.isNew ? pill('New ' + wbDay(RC.checked_on), 'high') : wbStOf(RC, t.id) ? wbSt(RC, t.id) : t.stDate ? `<span class="wb-was">Checked ${esc(t.stDate)}</span>` : '<span class="wb-was">Not re-checked</span>';
+    const sel = (k, label, opts) => `<label>${label} <select data-wbf="${k}"><option value="">All</option>${opts.map(([v, t]) => `<option value="${esc(v)}" ${wbF[k] === v ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select></label>`;
+    const taskList = `<section id="wb-tasks"><div class="wb-head"><span class="label">Errors And Conflicts · Every Task · ${tasks.length}</span><h2>What Is Wrong Or Contradicts Itself</h2>
+        <p class="muted">${nP('High')} high · ${nP('Medium')} medium · ${nP('Low')} low · ${nP('Ignore')} ignored${over ? ` · <b class="wb-over">${over} overdue</b>` : ''}. Priority starts at the audit's severity: change it, assign it, give it a due date and a note, then Save.</p></div>
+      <div class="wb-f">${sel('pri', 'Priority', [...WB_PRI.map((x) => [x, x + ' (' + nP(x) + ')']), ['none', 'Not set by hand']])}
+        ${sel('topic', 'Topic', (B.priorities || []).map((r, k) => [r.id, (k + 1) + '. ' + r.title]))}
+        ${sel('st', 'Status', [['still', 'Still open'], ['partly', 'Partly fixed'], ['fixed', 'Fixed'], ['new', 'New'], ['unchecked', 'Not re-checked'], ['overdue', 'Overdue'], ['nodue', 'No due date']])}
+        ${sel('kind', 'Type', KINDS.map((k) => [k, k]))}
+        ${sel('area', 'Area', areasE.map((a) => [a, a]))}
+        <span class="muted">${shown.length} of ${tasks.length} shown, highest priority first, then due date</span></div>
+      <div class="wb-tw"><table class="wb-t wb-err wb-tasks"><thead><tr><th>Task</th><th>Priority</th><th>Assign · notes</th><th>Due</th><th>Status</th><th>Topic</th><th>What is wrong</th><th>Evidence</th><th>Fix</th></tr></thead><tbody>
+      ${shown.map((t) => { const pt = PT.get(t.topic); return `<tr class="${wbSel.has(t.id) ? 'wb-on' : ''}${t.pri === 'Ignore' ? ' wb-ig' : ''}"><td><input type="checkbox" class="wb-ck" data-wbck="${t.id}" ${wbSel.has(t.id) ? 'checked' : ''} aria-label="Select ${t.id} for the web team"> <span class="wb-id">${esc(t.id)}</span></td><td>${wbPriSel(t.id, t.def)}<br><span class="wb-was">Audit: ${esc(SEV[t.severity] || t.severity || '–')}</span></td><td>${wbAsgOnly(t.id)}</td><td>${wbDueIn(t.id)}</td><td>${stCell(t)}</td><td>${pt ? `<a href="#/website" data-wbtopic="${t.topic}" title="${esc(pt.t)}">${pt.n}. ${esc(pt.t)}</a>` : ''}</td><td><span class="wb-kind">${esc(t.kind)} · ${esc(t.area || '')}</span><br><b>${esc(t.finding)}</b>${t.url ? `<br><span class="wb-u">${links([].concat(t.url))}</span>` : ''}</td><td>${esc(t.evidence || '')}</td><td>${esc(t.fix || '')}</td></tr>`; }).join('')}</tbody></table></div></section>`;
+    const topicT = (pid) => { const l = tasks.filter((t) => t.topic === pid); if (!l.length) return '';
+      const c = (f) => l.filter(f).length;
+      return `<p class="wb-tc">${l.length} tasks · ${c((t) => t.pri === 'High')} high · ${c((t) => stOf(t) === 'still')} still open · ${c((t) => stOf(t) === 'fixed')} fixed · <a href="#/website" data-wbtopic="${pid}">Show them in the task list</a></p>`; };
     return `<div class="wb">
       <div class="ph"><div><span class="label">bromic.com · Website Benchmark</span><h1>${esc(B.title || 'The New bromic.com, Old Against New')}</h1>
         <p>${esc(B.intro || '')}</p></div>${rvBadge(B)}</div>
       ${subnav}
       ${bar}
+      ${taskList}
       ${RC ? wbStatus(B, RC) : ''}
       <section class="wb-sum"><div class="wb-head"><span class="label">The Short Version</span><h2>${esc((B.summary || {}).headline || '')}</h2></div>
         <ul class="wb-bul">${((B.summary || {}).bullets || []).map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
@@ -1661,14 +1704,12 @@
         <div class="wb-tw"><table class="wb-t"><thead><tr><th>Area</th><th>Old site</th><th>New bromic.com</th><th>What changed</th></tr></thead><tbody>
         ${(B.scorecard || []).map((r) => `<tr><th scope="row">${esc(r.area)}</th><td>${dots(r.old)}</td><td>${dots(r.new)}</td><td>${esc(r.note || '')}</td></tr>`).join('')}</tbody></table></div></section>
       <section><div class="wb-head"><span class="label">Fix First · Top 10 Topics</span><h2>Priority Improvements</h2></div>
-        <div class="wb-f"><label>Severity <select data-wbf="sev"><option value="">All</option>${Object.entries(SEV).map(([k, t]) => `<option value="${k}" ${wbF.sev === k ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
-        <label>Area <select data-wbf="area"><option value="">All</option>${areasE.map((a) => `<option value="${esc(a)}" ${wbF.area === a ? 'selected' : ''}>${esc(a)}</option>`).join('')}</select></label><span class="muted">${errs.length} of ${(B.errors || []).length + ((RC || {}).new || []).length} findings shown, grouped under the ten topics</span></div>
-        <ol class="wb-pri">${(B.priorities || []).map((r) => `<li><div class="wb-pt">${tick(r.id)}<b>${esc(r.title)}</b>${wbSt(RC, r.id)}${B.staging && B.staging.item === r.id ? `<a class="wb-pill wb-high" href="#/website" data-wbjump2="wb-staging">Re-checked ${esc(B.staging.checked_on)}: still live</a>` : ''}${pill(r.impact + ' impact', r.impact === 'High' ? 'high' : r.impact === 'Medium' ? 'medium' : 'low')}${pill(r.effort + ' effort', 'n')}${r.owner ? pill(r.owner, 'n') : ''}</div><p>${esc(r.why || '')}</p><p><b>Do:</b> ${esc(r.fix || '')}</p>${(r.urls || []).length ? `<p class="wb-u">${links(r.urls)}</p>` : ''}${topicT(r.id)}</li>`).join('')}</ol></section>
+        <ol class="wb-pri">${(B.priorities || []).map((r) => `<li><div class="wb-pt">${tick(r.id, wbDefPri(r.impact))}<b>${esc(r.title)}</b>${wbSt(RC, r.id)}${B.staging && B.staging.item === r.id ? `<a class="wb-pill wb-high" href="#/website" data-wbjump2="wb-staging">Re-checked ${esc(B.staging.checked_on)}: still live</a>` : ''}${pill(r.impact + ' impact', r.impact === 'High' ? 'high' : r.impact === 'Medium' ? 'medium' : 'low')}${pill(r.effort + ' effort', 'n')}${r.owner ? pill(r.owner, 'n') : ''}</div><p>${esc(r.why || '')}</p><p><b>Do:</b> ${esc(r.fix || '')}</p>${(r.urls || []).length ? `<p class="wb-u">${links(r.urls)}</p>` : ''}${topicT(r.id)}</li>`).join('')}</ol></section>
       ${B.staging ? (() => { const G = B.staging; return `<section id="wb-staging"><div class="wb-head"><span class="label">Re-Checked ${esc(G.checked_on)} · Priority 1</span><h2>${esc(G.headline)}</h2></div>
         <ul class="wb-bul">${G.summary.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
         <div class="wb-cols wb-cols2"><div class="wb-do"><h3>Fix, in order</h3><ol>${G.fix.map((t) => `<li>${esc(t)}</li>`).join('')}</ol></div><div><h3>The staging hosts today</h3><ul>${G.hosts.map((h) => `<li><span class="wb-u">${esc(h.url)}</span><br>${esc(h.status_or_result)}</li>`).join('')}</ul></div></div>
         <div class="wb-tw"><table class="wb-t wb-err"><thead><tr><th><span class="sr-only">Select</span></th><th>Page</th><th>Type</th><th>Schema</th><th>Staging files</th><th>pim.bromic.com (dead)</th><th>Staging images</th><th>Links found</th></tr></thead><tbody>
-        ${G.pages.map((r) => `<tr class="${wbSel.has(r.id) ? 'wb-on' : ''}"><td>${tick(r.id)}</td><td class="wb-u">${links([r.url])}</td><td>${esc(r.type)}</td><td>${r.schema ? pill(r.schema_n + ' values', 'high') : ''}</td><td>${r.staging_files || ''}</td><td>${r.pim_dead || ''}</td><td>${r.imgs || ''}</td><td>${r.links.length ? `<details><summary>${r.links.length} link${r.links.length > 1 ? 's' : ''}</summary><div class="wb-u">${r.links.map((x) => `<div>${esc(x)}</div>`).join('')}</div></details>` : ''}</td></tr>`).join('')}</tbody></table></div>
+        ${G.pages.map((r) => `<tr class="${wbSel.has(r.id) ? 'wb-on' : ''}"><td>${tick(r.id, 'High')}</td><td class="wb-u">${links([r.url])}</td><td>${esc(r.type)}</td><td>${r.schema ? pill(r.schema_n + ' values', 'high') : ''}</td><td>${r.staging_files || ''}</td><td>${r.pim_dead || ''}</td><td>${r.imgs || ''}</td><td>${r.links.length ? `<details><summary>${r.links.length} link${r.links.length > 1 ? 's' : ''}</summary><div class="wb-u">${r.links.map((x) => `<div>${esc(x)}</div>`).join('')}</div></details>` : ''}</td></tr>`).join('')}</tbody></table></div>
         <p class="muted" style="font-size:13px">${esc(G.not_checked)}</p></section>`; })() : ''}
       ${(B.areas || []).map((a) => `<section class="wb-area"><div class="wb-head"><span class="label">${esc(a.kicker || 'Deep Dive')}</span><h2>${esc(a.name)}</h2>${a.lede ? `<p class="muted">${esc(a.lede)}</p>` : ''}</div>
         <div class="wb-cols"><div><h3>Old site</h3><ul>${(a.old || []).map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div><div><h3>New bromic.com</h3><ul>${(a.new || []).map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div><div class="wb-do"><h3>Improve</h3><ul>${(a.improve || []).map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div></div></section>`).join('')}
@@ -1699,7 +1740,7 @@
   }
   function websiteRC(B, RC, subnav) {
     const pill = (t, c) => `<span class="wb-pill wb-${c}">${esc(t)}</span>`, SEV = { high: 'High', medium: 'Medium', low: 'Low' };
-    const tick = (id) => `<input type="checkbox" class="wb-ck" data-wbck="${id}" ${wbSel.has(id) ? 'checked' : ''} aria-label="Select ${id} for the web team">${wbAsgSel(id)}`;
+    const tick = (id, def) => `<input type="checkbox" class="wb-ck" data-wbck="${id}" ${wbSel.has(id) ? 'checked' : ''} aria-label="Select ${id} for the web team">${wbAsgSel(id, def)}`;
     const dots = (n) => n == null || n === '' ? '<span class="muted">not read</span>' : `<span class="wb-dots" aria-label="${n} of 5">${[1, 2, 3, 4, 5].map((k) => `<i class="${k <= n ? 'on' : ''}"></i>`).join('')}</span>`;
     const lk = (u) => [].concat(u || []).flatMap((x) => String(x).split(/\s+/)).filter(Boolean).map((x) => /^(https?:)?\//.test(x) ? `<a href="${esc(x.startsWith('/') ? 'https://www.bromic.com' + x : x)}" target="_blank" rel="noopener">${esc(x.replace(/^https?:\/\/(www\.)?/, ''))}</a>` : esc(x)).join(' ');
     const old = new Map([...(B.errors || []).map((e) => [e.id, { title: e.finding, sev: e.severity, url: e.url, fix: e.fix }]), ...(B.priorities || []).map((r) => [r.id, { title: r.title, sev: r.impact === 'High' ? 'high' : r.impact === 'Medium' ? 'medium' : 'low', url: (r.urls || [])[0], fix: r.fix, pri: true }])]);
@@ -1708,7 +1749,7 @@
     const c = wbCount(RC), X = RC.compare || {};
     const list = (k, h) => { const l = grp(k); return l.length ? `<section id="wbr-${k}"><div class="wb-head"><span class="label">${esc(WB_ST[k][0])} · ${l.length}</span><h2>${h}</h2></div>
       <div class="wb-tw"><table class="wb-t wb-err"><thead><tr><th><span class="sr-only">Select</span></th><th>Finding</th><th>What the page shows ${esc(wbDay(RC.checked_on))}</th><th>Seen</th></tr></thead><tbody>
-      ${l.map((x) => `<tr class="${wbSel.has(x.id) ? 'wb-on' : ''}"><td>${tick(x.id)}</td><td>${x.pri ? pill('Priority', 'high') + ' ' : pill(SEV[x.sev] || x.sev || '', x.sev || 'n') + ' '}<b>${esc(x.title)}</b>${x.url ? `<br><span class="wb-u">${lk(x.url)}</span>` : ''}</td><td>${esc(x.now || '')}${wbPrev(RC, x) ? `<br><span class="wb-was">${esc(wbPrev(RC, x))}</span>` : ''}</td><td>${esc(x.evidence || '')}</td></tr>`).join('')}</tbody></table></div></section>` : ''; };
+      ${l.map((x) => `<tr class="${wbSel.has(x.id) ? 'wb-on' : ''}"><td>${tick(x.id, wbDefPri(x.sev))}</td><td>${x.pri ? pill('Priority', 'high') + ' ' : pill(SEV[x.sev] || x.sev || '', x.sev || 'n') + ' '}<b>${esc(x.title)}</b>${x.url ? `<br><span class="wb-u">${lk(x.url)}</span>` : ''}</td><td>${esc(x.now || '')}${wbPrev(RC, x) ? `<br><span class="wb-was">${esc(wbPrev(RC, x))}</span>` : ''}</td><td>${esc(x.evidence || '')}</td></tr>`).join('')}</tbody></table></div></section>` : ''; };
     const nw = RC.new || [], sevN = (k) => nw.filter((e) => e.severity === k).length;
     return `<div class="wb">
       <div class="ph"><div><span class="label">bromic.com · Website Re-Check</span><h1>${esc(RC.title || 'bromic.com Re-Checked')}</h1><p>${esc(RC.intro || '')}</p></div>${rvBadge(B)}</div>
@@ -1725,7 +1766,7 @@
       ${list('partly', 'Partly Fixed')}
       <section id="wbr-new"><div class="wb-head"><span class="label">New Issues · ${nw.length}</span><h2>Found On ${esc(wbDay(RC.checked_on))}</h2></div>
         ${nw.length ? `<div class="wb-tw"><table class="wb-t wb-err"><thead><tr><th><span class="sr-only">Select</span></th><th>Severity</th><th>Area</th><th>Finding</th><th>Evidence</th><th>Fix</th></tr></thead><tbody>
-        ${nw.map((e) => `<tr class="${wbSel.has(e.id) ? 'wb-on' : ''}"><td>${tick(e.id)}</td><td>${pill(SEV[e.severity] || e.severity, e.severity)}</td><td>${esc(e.area || '')}</td><td><b>${esc(e.finding)}</b>${e.url ? `<br><span class="wb-u">${lk(e.url)}</span>` : ''}</td><td>${esc(e.evidence || '')}</td><td>${esc(e.fix || '')}</td></tr>`).join('')}</tbody></table></div>` : '<p class="muted">None found.</p>'}</section>
+        ${nw.map((e) => `<tr class="${wbSel.has(e.id) ? 'wb-on' : ''}"><td>${tick(e.id, wbDefPri(e.severity))}</td><td>${pill(SEV[e.severity] || e.severity, e.severity)}</td><td>${esc(e.area || '')}</td><td><b>${esc(e.finding)}</b>${e.url ? `<br><span class="wb-u">${lk(e.url)}</span>` : ''}</td><td>${esc(e.evidence || '')}</td><td>${esc(e.fix || '')}</td></tr>`).join('')}</tbody></table></div>` : '<p class="muted">None found.</p>'}</section>
       ${list('still', 'Still Open')}
       ${list('changed', 'The Page Changed')}
       ${(X.au_findings || []).length ? `<section id="wbr-au"><div class="wb-head"><span class="label">bromic.com.au · ${esc(X.au_build === 'new' ? 'On the new build' : X.au_build === 'old' ? 'Still on the old build' : 'Build not confirmed')}</span><h2>The Australian Site Today</h2></div>
@@ -1739,7 +1780,7 @@
   }
   function wbBar() { return `<div class="wb-bar"><b>${wbSel.size}</b> selected<span class="wb-sp"></span><button type="button" class="btn" data-wbsel="shown">Select all shown</button><button type="button" class="btn" data-wbsel="clear">Clear</button><button type="button" class="btn primary" data-wbexp="csv">Export CSV</button><button type="button" class="btn" data-wbexp="copy">Copy for email</button><span class="wb-asc">${wbAsgCounts()}</span></div>`; }
   function websiteP2(B, P, subnav) {
-    const tick = (id) => `<input type="checkbox" class="wb-ck" data-wbck="${id}" ${wbSel.has(id) ? 'checked' : ''} aria-label="Select ${id} for the web team">${wbAsgSel(id)}`;
+    const tick = (id, def) => `<input type="checkbox" class="wb-ck" data-wbck="${id}" ${wbSel.has(id) ? 'checked' : ''} aria-label="Select ${id} for the web team">${wbAsgSel(id, def)}`;
     const dots = (n, l) => `<span class="wb-sc"><small>${l}</small><span class="wb-dots" aria-label="${l} ${n} of 5">${[1, 2, 3, 4, 5].map((k) => `<i class="${k <= n ? 'on' : ''}"></i>`).join('')}</span></span>`;
     const card = (x) => `<article class="wb-g${wbSel.has(x.id) ? ' wb-on' : ''}">
         <header class="wb-gh">${tick(x.id)}<span class="wb-gr">${x.wave}${x.rank}</span><div class="wb-gt"><span class="label">${esc(x.type)} · ${esc(x.owner)}</span><h3>${esc(x.title)}</h3></div>
@@ -1871,7 +1912,8 @@
     if (e.target.closest('[data-wbasave]')) { wbAsgSave(); return; }
     const wbx = e.target.closest('[data-wbexp]'); if (wbx) { wbExport(wbx.dataset.wbexp); return; }
     const wbl = e.target.closest('[data-wbsel]'); if (wbl) { if (wbl.dataset.wbsel === 'clear') wbSel.clear(); else view.querySelectorAll('[data-wbck]').forEach((c) => wbSel.add(c.dataset.wbck)); wbKeep(); route.keepScroll = true; route(); return; }
-    const wbs = e.target.closest('[data-wbsev]'); if (wbs) { e.preventDefault(); wbF.sev = wbF.sev === wbs.dataset.wbsev ? '' : wbs.dataset.wbsev; route.keepScroll = true; route(); return; }
+    const wbs = e.target.closest('[data-wbsev]'); if (wbs) { e.preventDefault(); const v = wbDefPri(wbs.dataset.wbsev); wbF.pri = wbF.pri === v ? '' : v; route.keepScroll = true; route(); return; }
+    const wbt = e.target.closest('[data-wbtopic]'); if (wbt) { e.preventDefault(); wbF = { pri: '', area: '', topic: wbt.dataset.wbtopic, st: '', kind: '' }; route.keepScroll = true; route(); setTimeout(() => { const t = document.getElementById('wb-tasks'); if (t) window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - 150, behavior: 'auto' }); }, 250); return; }
     const pt = e.target.closest('[data-pmtab]'); if (pt) { pmTab = pt.dataset.pmtab; route.keepScroll = true; route(); return; }
     const kt = e.target.closest('[data-kht]'); if (kt) { e.preventDefault(); khT = kt.dataset.kht; location.hash = khT ? '#/knowledge/' + khT : '#/knowledge'; route(); return; }
     const ka = e.target.closest('[data-kha]'); if (ka) { khA = ka.dataset.kha; route.keepScroll = true; route(); return; }
@@ -1936,8 +1978,10 @@
     if (e.target.dataset.cskind !== undefined) { csKind = e.target.value; view.innerHTML = casesPage(); return; }
     if (e.target.dataset.csrev !== undefined) { csRev = e.target.value; view.innerHTML = casesPage(); return; }
     if (e.target.dataset.wsf) { wsF[e.target.dataset.wsf] = e.target.value; view.innerHTML = casesPage(); return; }
-    if (e.target.dataset.wbnote) { wbNote[e.target.dataset.wbnote] = e.target.value; wbNoteKeep(); const c = view.querySelector('.wb-asc'); if (c) c.innerHTML = wbAsgCounts(); return; }
-    if (e.target.dataset.wbasg) { wbAsg[e.target.dataset.wbasg] = e.target.value; wbAsgKeep(); wbApply(); return; }
+    if (e.target.dataset.wbnote) { wbNote[e.target.dataset.wbnote] = e.target.value; wbNoteKeep(); wbSync('wbnote', e.target); const c = view.querySelector('.wb-asc'); if (c) c.innerHTML = wbAsgCounts(); return; }
+    if (e.target.dataset.wbasg) { wbAsg[e.target.dataset.wbasg] = e.target.value; wbAsgKeep(); wbSync('wbasg', e.target); wbApply(); return; }
+    if (e.target.dataset.wbpri !== undefined && e.target.matches('[data-wbpri]')) { const id = e.target.dataset.wbpri, v = e.target.value; if (v === (e.target.dataset.def || '') && !wbPub('priority', id)) delete wbPri[id]; else wbPri[id] = v; wbPDKeep(); wbSync('wbpri', e.target); view.querySelectorAll(`[data-wbpri="${CSS.escape(id)}"]`).forEach((x) => { x.className = 'wb-pr wb-pr-' + (v || 'none').toLowerCase() + (wbPriSet(id) ? ' set' : ''); }); wbApply(); return; }
+    if (e.target.matches('[data-wbdue]')) { const id = e.target.dataset.wbdue; wbDue[id] = e.target.value; wbPDKeep(); wbSync('wbdue', e.target); view.querySelectorAll(`[data-wbdue="${CSS.escape(id)}"]`).forEach((x) => x.classList.toggle('over', !!x.value && x.value < wbToday())); wbApply(); return; }
     if (e.target.matches('[data-wbaf]')) { wbAF = e.target.value; wbApply(); return; }
     if (e.target.dataset.wbck) { const id = e.target.dataset.wbck; e.target.checked ? wbSel.add(id) : wbSel.delete(id); wbKeep(); const b = view.querySelector('.wb-bar b'); if (b) b.textContent = wbSel.size; const tr = e.target.closest('tr, .wb-g'); if (tr) tr.classList.toggle('wb-on', e.target.checked); return; }
     if (e.target.dataset.wbf) { wbF[e.target.dataset.wbf] = e.target.value; route.keepScroll = true; route(); return; }

@@ -6216,5 +6216,249 @@
         "Not visible to us: Core Web Vitals, analytics, rankings, forms drawn by scripts. The 3 December sitemap lists were not kept, so pages added since cannot be proved."
       ]
     }
+  ],
+  "more_tasks": [
+    {
+      "id": "d1-1",
+      "kind": "Deep dive",
+      "severity": "high",
+      "area": "Search (SEO)",
+      "topic": "p05",
+      "finding": "Fix the schema host and the sitemap first: both are hours of work and affect every page.",
+      "evidence": "Yoast sitemap index with 6 sitemaps (about 420 URLs); clean category URLs.; Staging host in the schema of every page; robots.txt has no Sitemap line.; Thank-you pages, variants, -old and paid landing pages submitted for indexing; Select at -select-2.; Thin category hubs with empty headings; duplicate BIM pages; same dateModified stamped on old pages.",
+      "fix": "Fix the schema host and the sitemap first: both are hours of work and affect every page.",
+      "url": ""
+    },
+    {
+      "id": "d1-2",
+      "kind": "Deep dive",
+      "severity": "high",
+      "area": "Search (SEO)",
+      "topic": "p05",
+      "finding": "One owner URL per search family (the 40 families in the SEO strategy); 301 the rest.",
+      "evidence": "Yoast sitemap index with 6 sitemaps (about 420 URLs); clean category URLs.; Staging host in the schema of every page; robots.txt has no Sitemap line.; Thank-you pages, variants, -old and paid landing pages submitted for indexing; Select at -select-2.; Thin category hubs with empty headings; duplicate BIM pages; same dateModified stamped on old pages.",
+      "fix": "One owner URL per search family (the 40 families in the SEO strategy); 301 the rest.",
+      "url": ""
+    },
+    {
+      "id": "d1-3",
+      "kind": "Deep dive",
+      "severity": "medium",
+      "area": "Search (SEO)",
+      "topic": "p06",
+      "finding": "Rebuild /outdoor-heaters/, Electric and Gas hubs with literal product language, a selection table with controls, and FAQs.",
+      "evidence": "Yoast sitemap index with 6 sitemaps (about 420 URLs); clean category URLs.; Staging host in the schema of every page; robots.txt has no Sitemap line.; Thank-you pages, variants, -old and paid landing pages submitted for indexing; Select at -select-2.; Thin category hubs with empty headings; duplicate BIM pages; same dateModified stamped on old pages.",
+      "fix": "Rebuild /outdoor-heaters/, Electric and Gas hubs with literal product language, a selection table with controls, and FAQs.",
+      "url": ""
+    },
+    {
+      "id": "d1-4",
+      "kind": "Deep dive",
+      "severity": "low",
+      "area": "Search (SEO)",
+      "topic": "p05",
+      "finding": "Measure Jun–Aug 2027 against the 2025 and 2026 baselines.",
+      "evidence": "Yoast sitemap index with 6 sitemaps (about 420 URLs); clean category URLs.; Staging host in the schema of every page; robots.txt has no Sitemap line.; Thank-you pages, variants, -old and paid landing pages submitted for indexing; Select at -select-2.; Thin category hubs with empty headings; duplicate BIM pages; same dateModified stamped on old pages.",
+      "fix": "Measure Jun–Aug 2027 against the 2025 and 2026 baselines.",
+      "url": ""
+    },
+    {
+      "id": "d2-1",
+      "kind": "Deep dive",
+      "severity": "medium",
+      "area": "Answer Engines (AEO)",
+      "topic": "p06",
+      "finding": "Answer-first blocks (40–80 words) on every hub and product page, then the spec table, then FAQs.",
+      "evidence": "FAQ content on product and hub pages, but no FAQPage markup and answers that contradict the spec tables.; Blog posts without author or date; the schema author is the company or stray names.; Product schema without brand; statistics still unsourced.; AI crawlers are allowed on the US site.",
+      "fix": "Answer-first blocks (40–80 words) on every hub and product page, then the spec table, then FAQs.",
+      "url": ""
+    },
+    {
+      "id": "d2-2",
+      "kind": "Deep dive",
+      "severity": "medium",
+      "area": "Answer Engines (AEO)",
+      "topic": "p06",
+      "finding": "FAQPage, Product (brand, model, offers) and Organization (phone, address) markup.",
+      "evidence": "FAQ content on product and hub pages, but no FAQPage markup and answers that contradict the spec tables.; Blog posts without author or date; the schema author is the company or stray names.; Product schema without brand; statistics still unsourced.; AI crawlers are allowed on the US site.",
+      "fix": "FAQPage, Product (brand, model, offers) and Organization (phone, address) markup.",
+      "url": ""
+    },
+    {
+      "id": "d2-3",
+      "kind": "Deep dive",
+      "severity": "medium",
+      "area": "Answer Engines (AEO)",
+      "topic": "p06",
+      "finding": "A named engineering reviewer and last-reviewed date on every article; a source on every statistic.",
+      "evidence": "FAQ content on product and hub pages, but no FAQPage markup and answers that contradict the spec tables.; Blog posts without author or date; the schema author is the company or stray names.; Product schema without brand; statistics still unsourced.; AI crawlers are allowed on the US site.",
+      "fix": "A named engineering reviewer and last-reviewed date on every article; a source on every statistic.",
+      "url": ""
+    },
+    {
+      "id": "d2-4",
+      "kind": "Deep dive",
+      "severity": "medium",
+      "area": "Answer Engines (AEO)",
+      "topic": "p06",
+      "finding": "Publish the Hub's Knowledge articles as the Heating Knowledge Center.",
+      "evidence": "FAQ content on product and hub pages, but no FAQPage markup and answers that contradict the spec tables.; Blog posts without author or date; the schema author is the company or stray names.; Product schema without brand; statistics still unsourced.; AI crawlers are allowed on the US site.",
+      "fix": "Publish the Hub's Knowledge articles as the Heating Knowledge Center.",
+      "url": ""
+    },
+    {
+      "id": "d3-1",
+      "kind": "Deep dive",
+      "severity": "high",
+      "area": "The US Buyer",
+      "topic": "p07",
+      "finding": "Where to buy, by product and by ZIP code, or \"Buy from\" links to authorised dealers.",
+      "evidence": "Prices on every product page; Talk to Sales and the design request.; No where-to-buy or dealer locator; /where-to-buy/ is a 404.; No phone, address or hours sitewide; warranty page without Series II.; One primary CTA sends readers to a retailer's site.",
+      "fix": "Where to buy, by product and by ZIP code, or \"Buy from\" links to authorised dealers.",
+      "url": ""
+    },
+    {
+      "id": "d3-2",
+      "kind": "Deep dive",
+      "severity": "medium",
+      "area": "The US Buyer",
+      "topic": "p07",
+      "finding": "Phone and hours in the header and footer.",
+      "evidence": "Prices on every product page; Talk to Sales and the design request.; No where-to-buy or dealer locator; /where-to-buy/ is a 404.; No phone, address or hours sitewide; warranty page without Series II.; One primary CTA sends readers to a retailer's site.",
+      "fix": "Phone and hours in the header and footer.",
+      "url": ""
+    },
+    {
+      "id": "d3-3",
+      "kind": "Deep dive",
+      "severity": "medium",
+      "area": "The US Buyer",
+      "topic": "p03",
+      "finding": "Show the heater, its controls and the recess kit together as one package on each product page.",
+      "evidence": "Prices on every product page; Talk to Sales and the design request.; No where-to-buy or dealer locator; /where-to-buy/ is a 404.; No phone, address or hours sitewide; warranty page without Series II.; One primary CTA sends readers to a retailer's site.",
+      "fix": "Show the heater, its controls and the recess kit together as one package on each product page.",
+      "url": ""
+    },
+    {
+      "id": "d4-1",
+      "kind": "Deep dive",
+      "severity": "high",
+      "area": "Product Accuracy",
+      "topic": "p04",
+      "finding": "One spec source per product, owned by the Product team, feeding the spec table, the FAQ and the cut sheet.",
+      "evidence": "Series II coverage, Graphite on 4 and 6 kW, the 7.5 in cavity and Affinity ratings now match.; Select spec table carries Series I values; warranty and 45° tilt missing.; Tungsten Gas BTU, Platinum Gas series names, Eclipse wattage and Marine stainless still wrong.",
+      "fix": "One spec source per product, owned by the Product team, feeding the spec table, the FAQ and the cut sheet.",
+      "url": ""
+    },
+    {
+      "id": "d4-2",
+      "kind": "Deep dive",
+      "severity": "high",
+      "area": "Product Accuracy",
+      "topic": "p04",
+      "finding": "Clear the 40 fact-check conflicts below before the next campaign drives traffic to these pages.",
+      "evidence": "Series II coverage, Graphite on 4 and 6 kW, the 7.5 in cavity and Affinity ratings now match.; Select spec table carries Series I values; warranty and 45° tilt missing.; Tungsten Gas BTU, Platinum Gas series names, Eclipse wattage and Marine stainless still wrong.",
+      "fix": "Clear the 40 fact-check conflicts below before the next campaign drives traffic to these pages.",
+      "url": ""
+    },
+    {
+      "id": "x01",
+      "kind": "Enhancement",
+      "severity": "low",
+      "area": "Tools",
+      "topic": "p07",
+      "finding": "Find Your Heater",
+      "evidence": "",
+      "fix": "A short selector (space, style, ceiling, power) that ends in a heater, its controls and the mounting: the comparison page the site lacks.",
+      "url": ""
+    },
+    {
+      "id": "x02",
+      "kind": "Enhancement",
+      "severity": "low",
+      "area": "Tools",
+      "topic": "p07",
+      "finding": "Heat Planner And Payback Calculator",
+      "evidence": "",
+      "fix": "Embed the Hub's planner (3D view, bill of materials with controls) and the payback calculator with its city climate look-up.",
+      "url": ""
+    },
+    {
+      "id": "x03",
+      "kind": "Enhancement",
+      "severity": "low",
+      "area": "AEO",
+      "topic": "p06",
+      "finding": "Heating Knowledge Center",
+      "evidence": "",
+      "fix": "Publish the Hub's answer-first articles and quick answers, each with a reviewer, date, sources and FAQ markup.",
+      "url": ""
+    },
+    {
+      "id": "x04",
+      "kind": "Enhancement",
+      "severity": "low",
+      "area": "Search",
+      "topic": "p05",
+      "finding": "City Pages For Heating Hours",
+      "evidence": "",
+      "fix": "For the top US metros, the evening hours heat adds (from the calculator's climate data), with local projects and dealers.",
+      "url": ""
+    },
+    {
+      "id": "x05",
+      "kind": "Enhancement",
+      "severity": "low",
+      "area": "Conversion",
+      "topic": "p03",
+      "finding": "Packages, Not Parts",
+      "evidence": "",
+      "fix": "Sell heater, controller and recess kit as one line on the product page, with the channel count worked out.",
+      "url": ""
+    },
+    {
+      "id": "x06",
+      "kind": "Enhancement",
+      "severity": "low",
+      "area": "Proof",
+      "topic": "p06",
+      "finding": "Case Studies As Data",
+      "evidence": "",
+      "fix": "Filter case studies by space, product and city; add the heat plan to each; mark them up as Article with location.",
+      "url": ""
+    },
+    {
+      "id": "x07",
+      "kind": "Enhancement",
+      "severity": "low",
+      "area": "Specifiers",
+      "topic": "p07",
+      "finding": "Architect Hub",
+      "evidence": "",
+      "fix": "Book the lunch and learn, download Revit and three-part specs from bromic.com (not staging), and see the design service in one place.",
+      "url": ""
+    },
+    {
+      "id": "x08",
+      "kind": "Enhancement",
+      "severity": "low",
+      "area": "Media",
+      "topic": "p06",
+      "finding": "Video On Product Pages",
+      "evidence": "",
+      "fix": "The recess-kit film on the low-clearance kit and Select pages, with a transcript for search.",
+      "url": ""
+    },
+    {
+      "id": "x09",
+      "kind": "Enhancement",
+      "severity": "low",
+      "area": "Australia",
+      "topic": "p10",
+      "finding": "A Clean AU Relaunch",
+      "evidence": "",
+      "fix": "Carry the US fixes into bromic.com.au: schema host, sitemap, controls, product facts and the AI crawler policy.",
+      "url": ""
+    }
   ]
 }
