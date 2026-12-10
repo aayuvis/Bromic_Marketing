@@ -339,4 +339,7 @@ line only. Researchers can hand in `<group>-fixes.json` (read with `FIXES=<dir>`
 **Names (owner, 7 Dec 2026: "there is no such rule of no names for the sales hub"):** the Sales Hub names the architects and other
 contacts on each project, with published work contact details (title, firm main line, published work email, public LinkedIn),
 each with the source where the name and title were seen and a status (confirmed · firm lead · likely). Never personal or home
-details, never a guessed email. The Content Hub's no-names rule still holds everywhere else. Not reviewed.
+details, never a guessed email. **No top executives** (owner, 10 Dec 2026: "remove contacts like CEOs, they won't call us back"): `EXEC` in
+`build-pipeline.mjs` drops CEOs, chief officers, presidents (not vice presidents), chairs, board members, managing directors and
+Geschäftsführer, executive directors and EVPs at every build; project, design, development and construction leads, studio founders and
+principals, and owners named on a permit stay. The Content Hub's no-names rule still holds everywhere else. Not reviewed.

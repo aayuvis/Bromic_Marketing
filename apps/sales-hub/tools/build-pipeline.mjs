@@ -110,7 +110,15 @@ if (process.env.CONTACTS && fs.existsSync(process.env.CONTACTS)) for (const f of
 const EM = /[A-Z0-9._%+'-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi, mails = (v) => [...new Set((String(v || '').match(EM) || []).map((x) => x.toLowerCase()))];
 // One clean address in `email` (the first published), every published address in `emails`.
 // A firm's mailbox is not a person: "Bureau B+B (studio)", "PLP Architecture (new business)" stay on the firm, never in a people list.
-const person = (c) => c.name && c.src && !/\((studio|firm|owner|project mailbox|new business|hotel|no individual)/i.test(c.name);
+const person0 = (c) => c.name && c.src && !/\((studio|firm|owner|project mailbox|new business|hotel|no individual)/i.test(c.name);
+// Top executives are not who a rep calls (owner, 10 Dec 2026: "remove contacts like CEOs, they won't call us back"): CEOs,
+// chief officers, presidents (not vice presidents), chairs, board members, managing directors and Geschäftsführer, executive
+// directors and EVPs are dropped. Kept: project architects and managers, design, development and construction leads (VP and SVP
+// included), studio founders and principals, owners named on a permit or registration.
+const EXEC = /\b(ceo|c\.e\.o|co-ceo|chief\b[\w ,&-]*?\b(officer|executive)|chief executive|coo|cfo|cmo|cto|cio|cdo|(?<!vice[ -])president|co-president|chair(man|woman|person)?|board member|vorstand|representative director|managing director|geschäftsführer(in)?|executive director|executive vice president|evp)\b/i;
+const exec = (c) => EXEC.test(String(c.title || ''));
+let execDropped = 0;
+const person = (c) => { if (!person0(c)) return false; if (exec(c)) { execDropped++; return false; } return true; };
 const clean = (c) => ({ name: String(c.name || '').trim(), title: /not stated|unknown|^\(?n\/a/i.test(c.title || '') ? '' : (c.title || ''), firm: c.firm || '', role: c.role || '', status: c.status || 'likely', phone: c.phone || '', email: !/pattern|unverified/i.test(c.email || '') ? (mails(c.email)[0] || '') : '', emails: !/pattern|unverified/i.test(c.email || '') ? mails(c.email) : [], linkedin: /linkedin\.com/.test(c.linkedin || '') ? c.linkedin : '', src: c.src || '', note: c.note || (/pattern|unverified/i.test(c.email || '') ? c.email : '') });
 for (const p of out.projects) p.contacts = (CON.projects[p.id] || []).filter(person).map(clean);
 // Firms a project names but the city list did not describe still get a row; firms with no project stay as city accounts.
@@ -118,7 +126,7 @@ out.firms = [...firmMap.values()].map((r) => { const c = CON.firms[r.k] || {}; r
   phone: c.phone || '', email: mails(c.email)[0] || '', emails: mails(c.email), address: c.address || '', csrc: c.src || '', people: (c.people || []).filter(person).map(clean) }; })
   .sort((a, b) => b.projects.length - a.projects.length || b.cities.length - a.cities.length || a.n.localeCompare(b.n));
 for (const f of out.firms) { const fx = FIX.firms[f.k]; if (!fx) continue; fixed++; if ('web' in fx) f.web = fx.web; if (fx.n) f.n = fx.n; }
-console.log('corrections applied', fixed, 'duplicates dropped', dropped, 'of', Object.keys(FIX.projects).length + Object.keys(FIX.firms).length);
+console.log('executives dropped', execDropped); console.log('corrections applied', fixed, 'duplicates dropped', dropped, 'of', Object.keys(FIX.projects).length + Object.keys(FIX.firms).length);
 // Key accounts (owner, 7 Dec 2026: "the key commercial architects and commercial end users… with their contacts and active
 // projects"). ACCOUNTS=<dir of <market>-<kind>.json>. An account matches a firm by name; its projects match pipeline projects by
 // name in the same market (then the firm is linked to the project); the rest stay on the account as other active projects.
