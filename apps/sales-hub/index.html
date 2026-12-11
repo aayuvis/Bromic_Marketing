@@ -543,19 +543,19 @@ details.more[open]>summary{border-color:var(--ink)}.morep{position:absolute;z-in
 @media (max-width:600px){.fchips details.more{margin-left:0}.morep{position:fixed;left:16px;right:16px;top:auto;bottom:16px;width:auto;max-height:70vh;overflow:auto}}
 </style>
 <link rel="stylesheet" href="bd2.css">
+<script src="../shared/connectors.js"></script>
 </head>
 <body>
 <header class="top"><div class="top-in">
   <a class="brand" href="#/" aria-label="Bromic BD Hub, home"><img class="dk" src="../../images/portfolio/bromic-logo.png" alt="Bromic Heating"><img class="lt" src="../../images/portfolio/bromic-logo-white.png" alt="" aria-hidden="true"><span class="rule" aria-hidden="true"></span><span class="lockup"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mark"/></svg>BD Hub</span></a><span class="hubtg" role="group" aria-label="Switch hub"><a href="../../#/home">Content Hub</a><a href="#/" aria-current="page" title="Bromic BD Hub">BD Hub</a></span>
   <span class="segsw" role="group" aria-label="Segment"><button type="button" data-seg="com">Commercial</button><button type="button" data-seg="res">Residential</button></span>
   <span class="sp"></span>
-  <a class="sw pp" href="#/pipe/all/hot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg><span class="x">Pipeline</span></a>
+  <nav class="bznav" aria-label="Main"><a class="sw nv" data-nv="calls" href="#/">Calls</a><a class="sw nv" data-nv="projects" href="#/pipe/all/projects">Projects</a><a class="sw nv" data-nv="firms" href="#/pipe/all/firms">Firms</a><a class="sw nv" data-nv="people" href="#/people">People</a>
+  <details class="sw nmore"><summary>More</summary><div class="nmp"><a href="#/y">Marine</a><a href="#/training">Training</a><a href="#/mgr">Research coverage</a><a href="#/pipe/au/accounts">Spec Desk</a><a href="#/markets">Markets &amp; segments</a></div></details></nav>
   <a class="sw sq" href="#/s" data-opensearch aria-label="Search (press /)"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span class="x">Search</span></a>
-  <a class="sw sd" href="#/markets">Markets</a>
-  <a class="sw sd" href="#/mgr">Manager view</a>
-  <a class="sw sd" href="#/training">Training</a>
-  <a class="sw sy" href="#" data-sync title="Share stages, notes and saved views with the team"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 11a8 8 0 00-14.3-4.9L4 8M4 4v4h4M4 13a8 8 0 0014.3 4.9L20 16M20 20v-4h-4"/></svg><span class="x">Sync</span></a>
-</div></header>
+  <a class="sw sy" href="#" data-sync title="Share saved views and HubSpot markers with the team"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 11a8 8 0 00-14.3-4.9L4 8M4 4v4h4M4 13a8 8 0 0014.3 4.9L20 16M20 20v-4h-4"/></svg><span class="x">Sync</span></a>
+  <span id="bz-gear" class="bzgear"></span>
+</div><nav id="geo" class="geo" aria-label="Your geography"></nav></header>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
   <symbol id="mark" viewBox="0 0 24 24"><path d="M12 22s-7-6.4-7-12a7 7 0 0114 0c0 5.6-7 12-7 12z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.6 10.4a3.6 3.6 0 016.8 0" fill="none" stroke="#EF4123" stroke-width="1.6" stroke-linecap="round"/><path d="M10.3 11.3a1.9 1.9 0 013.4 0" fill="none" stroke="#EF4123" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="13.2" r="1.3" fill="#EF4123"/></symbol>
 </defs></svg>
@@ -564,7 +564,27 @@ details.more[open]>summary{border-color:var(--ink)}.morep{position:absolute;z-in
 <script src="content-links.js" onerror="void 0"></script>
 <script src="data.js"></script>
 <script src="../spec-desk/au-accounts.js"></script>
-<script src="pipeline.js"></script>
+<script src="pipe/index.js"></script>
+<script>
+// The pipeline loads one market at a time (owner, 11 Dec 2026: "a lighter BD Hub"): pipe/index.js names every project; pipe/<market>.js
+// holds one market. The market chosen in the pill bar loads first; "All" loads every part. PV.addPart merges a part loaded later.
+(function () {
+  const IX = window.PIPE_INDEX || { markets: {}, p: [] };
+  window.PIPE = { built: IX.built, hist: IX.hist, keys: IX.keys, cities: {}, projects: [], firms: [] };
+  const done = new Set(), fk = new Map();
+  const merge = (pt) => { const P = window.PIPE; for (const p of pt.projects || []) P.projects.push(p); Object.assign(P.cities, pt.cities || {});
+    for (const f of pt.firms || []) { const o = fk.get(f.k); if (!o) { fk.set(f.k, f); P.firms.push(f); } else { o.projects = [...new Set([...o.projects, ...f.projects])]; o.cities = [...new Set([...o.cities, ...f.cities])]; } } };
+  const one = (m) => new Promise((res) => { const s = document.createElement('script'); s.src = 'pipe/' + m + '.js'; s.onload = s.onerror = () => res(); document.body.appendChild(s); });
+  window.BDLOAD = (m) => { const all = Object.keys(IX.markets), want = !m || m === 'all' || !IX.markets[m] ? all : [m], need = want.filter((x) => !done.has(x));
+    if (!need.length) return Promise.resolve(0);
+    document.documentElement.classList.add('bdload');
+    return Promise.all(need.map(one)).then(() => { let n = 0; for (const x of need) { const pt = (window.PIPE_PART || {})[x]; done.add(x); if (!pt) continue; if (window.PV && PV.addPart) n += PV.addPart(pt); else merge(pt); window.PIPE_PART[x] = true; }
+      document.documentElement.classList.remove('bdload'); if (typeof window.PIPE_OVERLAY_APPLY === 'function') { try { window.PIPE_OVERLAY_APPLY(window.PIPE); } catch (e) { /* the overlay's own */ } } dispatchEvent(new Event('bdparts')); return n; }); };
+  window.BDMKT = (id) => { const r = IX.p.find((x) => x[0] === id); return r ? r[3] : ''; };
+  window.BDGEO0 = () => { let d = ''; try { d = localStorage.getItem('bromic-bd-device') || ''; } catch (e) { /* none */ } const g = d && window.BDS ? BDS.get('geo', d) : null; if (g && g.m) return g.m; try { return localStorage.getItem('bromic-sales-hub-market') || 'all'; } catch (e) { return 'all'; } };
+})();
+</script>
+<script src="overlay.js" onerror="void 0"></script>
 <script src="world.js"></script>
 <script src="training.js"></script>
 <script src="train.js"></script>
@@ -620,6 +640,7 @@ const marineRow = () => { const Y = window.YACHT; if (!Y) return ''; const n = Y
   return `<div class="mrow mar"><a class="mname" href="#/y" style="text-decoration:none;color:inherit"><span class="mini" aria-hidden="true" style="display:inline-grid;place-items:center;width:34px;height:24px"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 16l2 4h14l2-4z"/><path d="M6 16V11h9l3 5"/><path d="M9 11V7h4l2 4"/></svg></span><span><b>Marine</b><small>Superyachts, global · ${Y.accounts.length} accounts · ${n} people</small></span></a><span class="mseg"><a class="chip" href="#/y/market">Market</a><a class="chip" href="#/y/contacts">Contacts</a><a class="chip" href="#/y/map">Connectors</a></span></div>`; };
 // Home (owner, 11 Dec 2026: "Home too long"): three blocks, My calls today · My market at a glance · Search. The markets grid has its own page.
 function home() {
+  if (window.PV && PV.hooks.home) return PV.hooks.home();
   if (!window.PV) return markets();
   return `<div class="hhero hsm"><div><div class="lbl">Bromic Heating · Global business development</div><h1>BD Hub</h1><div class="sub">Who to call today, what to say, and every market's plan.</div><nav class="qlinks" aria-label="More"><a href="#/markets">Markets</a><a href="#/mgr">Manager view</a><a href="#/pipe/au/accounts">Accounts</a><a href="#/y">Superyachts</a><a href="#/training">Training</a></nav></div></div>
   ${PV.homeCalls()}
@@ -753,7 +774,11 @@ function countryPdf(m) {
 }
 
 window.SHX = { esc, lnk, host, M, CLIM, homeBtn, citiesOf };
+addEventListener('bdparts', () => { NPC = null; });
+const h0 = (location.hash || '').split('?')[0].split('/'), m0 = window.BDGEO0(), mp = h0[1] === 'p' && window.BDMKT(h0[2]);
+Promise.all([window.BDLOAD(m0), mp && mp !== m0 && m0 !== 'all' ? window.BDLOAD(mp) : 0]).then(() => window.PIPE_OVERLAY || 0).then(() => {
 const s1 = document.createElement('script'); s1.src = 'pipe.js'; s1.onload = () => { const s2 = document.createElement('script'); s2.src = 'bd2.js'; s2.onload = s2.onerror = () => { PV.bind(route); route(); }; document.body.appendChild(s2); }; document.body.appendChild(s1);
+});
 const view = document.getElementById('view');
 function route() {
   if (window.PV && PV.skiCheck) PV.skiCheck(); // the ski filter lives in the pipeline only
@@ -762,6 +787,12 @@ function route() {
   const PVx = window.PV;
   // The Spec Desk runs inside the Sales Hub: one bar, one URL (#/desk/acc-<id> or #/desk/deep-<id>), kept in step by the desk.
   if (h[0] === 'lead') { location.replace('#/mgr'); return; }
+  // Retired with the CRM screens (owner, 11 Dec 2026: HubSpot is the CRM): old links land on the nearest page that remains.
+  if (h[0] === 'pipe' && (h[2] === 'contacts' || h[2] === 'tracker')) { location.replace(h[2] === 'contacts' ? '#/people' : '#/pipe/' + (h[1] || 'all') + '/hot'); return; }
+  if (h[0] === 'f' && h[2] === 'prep') { location.replace('#/f/' + h[1]); return; }
+  if (h[0] === 'mgr' && (h[1] || hq)) { location.replace('#/mgr'); return; }
+  // A lead report from a market not loaded yet: load that market's part, then show it.
+  if (h[0] === 'p' && PVx && !PVx.x.PJ(h[1]) && window.BDMKT(h[1])) { view.innerHTML = '<p class="empty">Loading the market…</p>'; window.BDLOAD(window.BDMKT(h[1])).then(() => { route.last = null; route(); }); return; }
   if (h[0] === 'desk' && !h[1]) { location.replace('#/pipe/au/accounts'); return; }
   if (h[0] === 'desk') {
     const want = '../spec-desk/index.html?embed=1' + (h[1] ? '#' + h[1] : ''), f = view.querySelector('iframe.deskf');
@@ -779,10 +810,10 @@ function route() {
   if (h[0] === 'training' && window.TV) html = TV.page();
   else if (h[0] === 'pipe' && PVx) html = PVx.pipe(h[1] || 'all', h[2] || 'hot', hq);
   else if (h[0] === 'markets') html = markets();
+  else if (h[0] === 'people' && PVx && PVx.people) html = PVx.people(hq);
   else if (h[0] === 'p' && PVx) html = PVx.spr(h[1]);
   else if (h[0] === 'f' && PVx) html = PVx.firm(h[1]);
-  else if (h[0] === 'lead' && PVx) html = PVx.leader();
-  else if (h[0] === 'mgr' && PVx) html = PVx.manager(h[1], h[2], h[3]);
+  else if (h[0] === 'mgr' && PVx && PVx.coverage) html = PVx.coverage();
   else if (h[0] === 's' && PVx) html = `<div class="crumbs">${homeBtn}</div><div class="head"><div><div class="lbl">Search</div><h1 style="font-size:clamp(32px,4vw,48px)">Find anyone, anything</h1><div class="sub">Projects, people, firms and cities across every market.</div></div></div>${PVx.searchBox(true)}`;
   else if (h[0] === 'o' && window.OVV) html = OVV.page(h[1] || 'au', h[2]);
   else if (h[0] === 'm') html = market(h[1], ['residential', 'ski'].includes(h[2]) ? h[2] : 'commercial', h[3]);
@@ -796,8 +827,11 @@ function route() {
   if (h[0] === 'y' && window.YV) YV.bind(view);
   document.documentElement.style.setProperty('--hh', document.querySelector('.top').offsetHeight + 'px');
   document.body.classList.toggle('onspr', h[0] === 'p');
-  const pp = document.querySelector('.sw.pp'); if (pp && PVx) pp.href = `#/pipe/${PVx.myMkt()}/hot`;
-  document.querySelectorAll('.top .sw').forEach((a) => a.toggleAttribute('aria-current', a.getAttribute('href') === '#/' + h[0] || (h[0] === 'pipe' && a.classList.contains('pp'))));
+  // Main nav (owner, 11 Dec 2026): Calls · Projects · Firms · People, each in the chosen geography; the rest under More.
+  const gsc = PVx ? PVx.geoScope() : 'all', cur = h[0] === '' ? 'calls' : h[0] === 'people' ? 'people' : h[0] === 'f' || (h[0] === 'pipe' && h[2] === 'firms') ? 'firms' : h[0] === 'pipe' || h[0] === 'p' ? 'projects' : '';
+  document.querySelectorAll('.top .nv').forEach((a) => { const k = a.dataset.nv; if (k === 'projects' || k === 'firms') a.href = `#/pipe/${gsc}/${k}`; a.toggleAttribute('aria-current', k === cur); });
+  const nm = document.querySelector('.nmore'); if (nm) nm.open = false;
+  if (PVx && PVx.geoBar) { const gb = document.getElementById('geo'); if (gb) gb.innerHTML = h[0] === 'y' || h[0] === 'training' ? '' : PVx.geoBar(); }
   if (h[0] === 's') { const g = document.getElementById('gq'); if (g) g.focus(); }
   document.title = (h[0] === 'markets' ? 'Markets · ' : '') + (h[0] === 'p' && window.PIPE ? 'Lead report: ' + ((window.PIPE.projects.find((x) => x.id === h[1]) || {}).n || '') + ' · ' : h[0] === 'pipe' ? 'Spec Pipeline · ' : h[0] === 'o' ? 'Market overview · ' : h[0] === 'y' ? 'Superyachts · ' : '') + (h[0] === 'c' ? (SH.cities.find((x) => x.id === h[1]) || {}).city + ' · ' : h[0] === 'm' ? (M(h[1]) || {}).n + ' · ' : '') + 'Bromic BD Hub';
 }
