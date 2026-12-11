@@ -9,8 +9,10 @@ on:
 permissions:
   contents: write
 concurrency:
+  # Runs queue one after another; a new push never cancels a publish already running (a teammate's save
+  # was cut off that way). GitHub keeps only the newest waiting run, which builds the latest commit.
   group: publish-hub
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   publish:
     runs-on: ubuntu-latest
