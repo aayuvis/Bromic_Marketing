@@ -321,6 +321,26 @@ every project linked to its source, roles only, no names; seats are the rep's to
 
 ## BD Hub (was "Sales Hub"; renamed by the owner, 9 Dec 2026: "BD Hub" on every screen; code path stays apps/sales-hub)
 
+**Upgrade, phase 1 (owner, 11 Dec 2026: "do all"; "enough information on every page, but simple"):** every screen leads with the
+next call; detail sits one tap away (collapsed, a side panel or the full report); one row of filters, the rest under **More**; plain words.
+- **Shared store** `apps/sales-hub/store.js` (`window.BDS`: get/put/patch/del/list/map/stamp/on/sync/loadPublished/exportJSON/openIssue/
+  importJSON): local first, records by kind + id, later `updated` wins; **Sync** (top bar) merges into `apps/sales-hub/state/bd-state.json`
+  through the GitHub Contents API with the Content Hub's token (`bromic-hub-gh`), retrying on a sha conflict; no token → Export JSON or an
+  issue. The Hub loads the published file on start. Kinds: `tracker` (migrated from the old browser key), `view`. Phase 2 adds its own kinds.
+- **Home** is three blocks: My calls today (`PV.hooks.homeCalls` fills it in phase 2; today the calls that can change a spec) · My market
+  at a glance (counts, thin state, saved views) · Search. The markets grid is `#/markets`.
+- **One project card** (`PV.card`): name, phase, spec-window meter, one line of why, the person to call with a call button, full report.
+  Used on the hot list, projects, retrofit, firm pages, connectors, city pages, the map panel and Home.
+- **Filters live in the URL** (`#/pipe/<scope>/<tab>?s=A&ph=Design&np=1…`), kept across tabs; sticky market, city, build stage and priority;
+  **Save view** keeps the URL by name in the store. Sort (score, opening, people named, last updated) under More; every table sorts by its
+  column and becomes cards under 600px (`PV.enhance`). A flame dot marks projects new since the last visit (`bromic-bd-lastvisit`).
+- **Lead report** in five collapsible sections, Call → Why → Zones & sizing → Team → Sources (open state kept; print opens all).
+- **Evidence**: Confirmed (solid), Firm lead (outline), Likely (dashed). Sources whose address carries a year and month more than 12 months
+  old are dimmed; nothing else is dated.
+- **Map**: a city pin opens its top three calls in a side panel; "Shade by spec window" colours pins by urgency. **Thin states**: "N of M
+  projects have a contact – start here" opens the gap list (`?np=1`). **Search**: "/" anywhere, grouped, arrow keys and Enter.
+- Hooks for phase 2 (`PV.hooks`): `homeCalls`, `home[]`, `spr[]` (per-section HTML), `firm[]`, `cardAction`, `filters[]` (URL chips), `updated`.
+
 ## Sales Hub (owner, 7 Dec 2026)
 
 `apps/sales-hub/index.html`, opened from the "Sales Hub" pill in the Hub's tab row (`#/sales` redirects there); it replaces the

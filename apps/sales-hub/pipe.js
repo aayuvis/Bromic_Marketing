@@ -50,10 +50,17 @@ const IC = {
 
 // ---------- tracker (this browser only) ----------
 const STAGES = ['New', 'Contacted', 'Meeting held', 'Layout sent', 'Specified', 'Won', 'Lost'];
-const TK = 'bromic-sales-hub-tracker-v1';
-const tload = () => { try { return JSON.parse(localStorage.getItem(TK)) || {}; } catch (e) { return {}; } };
-const tsave = (o) => { try { localStorage.setItem(TK, JSON.stringify(o)); } catch (e) { /* private window: not kept */ } };
-const trk = (id) => tload()[id] || { stage: 'New', next: '', due: '', note: '' };
+// The tracker lives in the shared store (store.js, kind 'tracker'): kept here at once, merged into the team file on Sync.
+const T0 = { stage: 'New', next: '', due: '', note: '' };
+const tload = () => (window.BDS ? BDS.map('tracker') : {});
+const trk = (id) => ({ ...T0, ...((window.BDS && BDS.get('tracker', id)) || {}) });
+const tset = (id, f, v) => { if (window.BDS) BDS.put('tracker', id, { ...trk(id), [f]: v }); };
+// Extension points for the next phase (daily call list, activity, proposals, meeting prep, owners): each returns HTML or nothing.
+//   homeCalls(mk) replaces Home's "My calls today" body · home[] adds blocks to Home's glance · spr[] fn(p) → { call, why, zones, team, sources }
+//   adds to a lead report's sections · firm[] fn(f) → HTML on a firm page · cardAction(p, reach) → the card's one action · filters[] { key, label,
+//   chips: [[value, label]], test(p, value) } adds a chip group to every pipeline tab (kept in the URL as ?<key>=) · updated(p) → ISO date of our
+//   last touch, for "Last updated" sorts.
+const H = { homeCalls: null, home: [], spr: [], firm: [], cardAction: null, filters: [], updated: null };
 const stageSel = (id) => `<select class="stg" data-trk="${id}" data-f="stage" aria-label="Stage">${STAGES.map((s) => `<option ${trk(id).stage === s ? 'selected' : ''}>${s}</option>`).join('')}</select>`;
 
 // ---------- heater plan and opportunity (owner, 8 Dec 2026: "look at the floor plans and recommend heater placement… how many
@@ -115,7 +122,7 @@ const reach = (p) => {
 const mailto = (p, to) => `mailto:${encodeURIComponent(to || '').replace(/%40/g, '@')}?subject=${encodeURIComponent(subj(p))}&body=${encodeURIComponent(body(p))}`;
 const acts = (p, r, big) => `<div class="acts">${r.phone ? `<a class="ib call" href="tel:${esc(r.phone.replace(/[^+\d]/g, ''))}" title="${r.phoneFirm ? 'Firm line' : 'Direct'}: ${esc(r.phone)}">${IC.tel}<span>${big ? esc(r.phone) : 'Call'}</span></a>` : ''}<a class="ib" href="${esc(mailto(p, r.email))}" title="${r.email ? 'Email draft to ' + esc(r.email) : 'Email draft (add the address)'}">${IC.mail}<span>Email</span></a>${big ? `<button class="ib" data-copyemail="${p.id}">${IC.copy}<span>Copy email</span></button>${r.c && r.c.linkedin ? `<a class="ib" href="${esc(r.c.linkedin)}" target="_blank" rel="noopener"><span>LinkedIn</span></a>` : ''}` : ''}</div>`;
 const who = (p, big) => { const r = reach(p), c = r.c;
-  return `<div class="who${big ? ' big' : ''}"><div class="lbl wl">Call first</div>${c ? `<div class="wp"><div class="av">${esc(ini(c.name))}</div><div><b>${esc(c.name)}</b>${big ? ` <span class="vchip ${c.status === 'confirmed' ? 'ok' : c.status === 'firm lead' ? 'nur' : 'wat'}">${esc(c.status)}</span>` : ''}<div class="t">${[c.title, c.firm].filter(Boolean).map(esc).join(' · ')}</div></div></div>`
+  return `<div class="who${big ? ' big' : ''}"><div class="lbl wl">Call first</div>${c ? `<div class="wp"><div class="av">${esc(ini(c.name))}</div><div><b>${esc(c.name)}</b>${big ? ' ' + ev(c.status) : ''}<div class="t">${[c.title, c.firm].filter(Boolean).map(esc).join(' · ')}</div></div></div>`
     : r.firm ? `<div class="wp"><div class="av fa">${esc(ini(r.firm.n))}</div><div><b>${esc(r.firm.n)}</b><div class="t">No person named yet · ask for ${esc((ROLES.find((x) => x[0] === (p.firms.find((f) => FIRM.get(f[1]) === r.firm) || ['arch'])[0]) || ROLES[0])[2].split(/,| or /)[0].toLowerCase())}</div></div></div>`
     : `<div class="t">No firm named yet: ${esc(p.first || 'ask the developer who designs the outdoor areas')}</div>`}${acts(p, r, big)}</div>`; };
 const row = (p, rank) => { const [wt, wcl] = wstat(p);
@@ -127,9 +134,69 @@ const row = (p, rank) => { const [wt, wcl] = wstat(p);
   <div class="pr2">${who(p)}<div class="pact"><a class="btn pri" href="#/p/${p.id}">${IC.doc} Lead report</a>${stageSel(p.id)}</div></div></article>`; };
 
 const norm2 = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 12);
+// ---------- evidence (owner, 11 Dec 2026): confirmed, firm lead and likely read differently at a glance ----------
+const EV = { confirmed: ['c', 'Confirmed', 'A source ties this person to this project'], 'firm lead': ['f', 'Firm lead', 'A principal or director at the firm: the best way in'], likely: ['l', 'Likely', 'The right role at the firm; no source ties them to this project'] };
+const CHK = '<svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 6.4l2.6 2.4L10 3.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+const ev = (s) => { const x = EV[s] || EV.likely; return `<span class="ev ev-${x[0]}" title="${x[2]}">${x[0] === 'c' ? CHK : ''}${x[1]}</span>`; };
+// Sources more than 12 months old are dimmed. Only a date the data has: a year and month in the source's own address. A past
+// timeline event dated within the last 12 months and cited to the same source shows it is newer, so it stays full strength.
+const MON = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'], MONN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const NM = new Date().getFullYear() * 12 + new Date().getMonth();
+const urlDate = (u) => { const m = String(u || '').match(/[/_-](20[0-2]\d)[/_-](0[1-9]|1[0-2])(?=[/_.-]|$)/); return m ? +m[1] * 12 + (+m[2] - 1) : null; };
+const tlDate = (d) => { const s = String(d || '').toLowerCase(), y = s.match(/\b(20\d\d)\b/); if (!y) return null; const m = MON.findIndex((x) => s.includes(x)); return +y[1] * 12 + (m < 0 ? 0 : m); };
+const srcOld = (u, p) => { const d = urlDate(u); if (d == null || NM - d <= 12) return 0;
+  for (const t of (p && p.timeline) || []) if (t.src === u) { const td = tlDate(t.d); if (td != null && td <= NM && NM - td <= 12) return 0; } return d; };
+const slnk = (u, t, p) => { const d = srcOld(u, p), a = lnk(u, t); return d ? a.replace('<a ', `<a class="old" title="Source dated ${MONN[d % 12]} ${Math.floor(d / 12)}: more than 12 months old" `) : a; };
+// ---------- new since my last visit: the visit before this one, kept in this browser (a visit is a gap of four hours) ----------
+const LVK = 'bromic-bd-lastvisit';
+const LV = (() => { let o = {}; try { o = JSON.parse(localStorage.getItem(LVK) || '{}') || {}; } catch (e) { o = {}; } const t = Date.now();
+  if (!o.last || t - Date.parse(o.last) > 4 * 36e5) o.prev = o.last || ''; o.last = new Date(t).toISOString(); try { localStorage.setItem(LVK, JSON.stringify(o)); } catch (e) { /* not kept */ } return o; })();
+const isNew = (p) => !!(LV.prev && p.da && p.da > LV.prev.slice(0, 10));
+const newDot = (p) => isNew(p) ? '<i class="ndot" title="New since your last visit"><span class="vh">New since your last visit</span></i>' : '';
+// ---------- the project card (owner, 11 Dec 2026): one component on the hot list, projects, retrofit, firm pages, connectors and Home ----------
+// Name, phase, the spec-window meter, the person to call first and one action (call, else email, else the lead report).
+const PHC = { Design: 'd', Approved: 'a', 'Under construction': 'u', 'Fit-out': 'f', Opened: 'o' };
+const phChip = (p) => `<span class="phc ph-${PHC[p.ph] || 'x'}">${esc(p.ph || 'Phase not published')}</span>`;
+function card(p, o = {}) {
+  const [wt, wcl] = wstat(p), r = reach(p), c = r.c;
+  const whoL = c ? `<b>${esc(c.name)}</b><span class="t">${[c.title, c.firm].filter(Boolean).map(esc).join(' · ')}</span>`
+    : r.firm ? `<b>${esc(r.firm.n)}</b><span class="t">No person named yet</span>` : `<span class="t">${esc(p.first || 'No firm named yet: ask the developer who designs the outdoor areas')}</span>`;
+  const own = H.cardAction && H.cardAction(p, r);
+  const act = own || (r.phone ? `<a class="ib call" href="tel:${esc(r.phone.replace(/[^+\d]/g, ''))}" title="${r.phoneFirm ? 'Firm line' : 'Direct'}: ${esc(r.phone)}">${IC.tel}<span>Call</span></a>`
+    : r.email ? `<a class="ib" href="${esc(mailto(p, r.email))}">${IC.mail}<span>Email</span></a>` : '');
+  void wt;
+  return `<article class="pj${p.wc ? ' wc' : ''}" data-pid="${esc(p.id)}"><div class="pkt"><a class="pn" href="#/p/${p.id}">${esc(p.n)}</a>${newDot(p)}<div class="pa">${o.rank ? `#${o.rank} · ` : ''}${esc(CITY(p.city).city)}</div></div>
+   <div class="pkm">${phChip(p)}<span class="pkwt ${wcl}">${esc(wt)}</span></div>${meter(p)}
+   ${p.why ? `<p class="pky">${esc(p.why)}</p>` : ''}
+   <div class="pkw"><div class="pkp"><span class="lbl wl">Call</span>${whoL}</div>${act ? `<div class="pka">${act}</div>` : ''}</div>
+   <a class="pkr" href="#/p/${p.id}">Full report →</a></article>`;
+}
+const cards = (l, o = {}) => `<div class="pkg">${l.map((p, i) => card(p, { ...o, rank: o.ranked ? i + 1 : 0 })).join('')}</div>`;
+// Sort columns over a list of cards: score, opening, people named, last updated; the active one flips on a second click.
+const SCOLS = [['score', 'Score'], ['open', 'Opening'], ['ppl', 'People named'], ['upd', 'Last updated']];
+const sortBar = () => `<div class="scol" role="group" aria-label="Sort by"><span class="lbl">Sort by</span>${SCOLS.map(([k, t]) => `<button type="button" data-sort="${k}" aria-pressed="${F.o === k}">${t}${F.o === k ? `<i aria-hidden="true">${F.dir === 'rev' ? '↑' : '↓'}</i>` : ''}</button>`).join('')}</div>`;
+// Thin states: where few projects have a person, say so and open the gap list.
+const thin = (l, href) => { const n = l.length, w = l.filter((p) => (p.contacts || []).length).length; if (!n || w / n >= .5) return '';
+  return `<a class="thin" href="${href}"><b>${w} of ${n.toLocaleString()}</b> projects have a contact – start here <span aria-hidden="true">→</span></a>`; };
+const gapHref = (scope) => `#/pipe/${scope}/projects${toQ({ ...F, np: true, pe: false, o: 'score', dir: '', q: '', cat: 'all' })}`;
 // ---------- pipeline ----------
 const TABS = [['hot', 'Hot list'], ['projects', 'Projects'], ['accounts', 'Accounts'], ['retrofit', 'Retrofit'], ['firms', 'Firm roll-up'], ['windows', 'Windows'], ['contacts', 'Contacts'], ['links', 'Connectors'], ['tracker', 'My pipeline'], ['method', 'Method & gaps']];
-let F = { q: '', cat: 'all', s: 'all', hf: 0, o: 'score', da: 'all', ph: 'all', pl: false, pe: false };
+// Every filter lives in the URL (owner, 11 Dec 2026): #/pipe/<scope>/<tab>?s=A&ph=Design… so a view can be shared, saved and kept across tabs.
+const FD = { q: '', cat: 'all', s: 'all', hf: 0, o: 'score', dir: '', da: 'all', ph: 'all', pl: false, pe: false, np: false, ak: 'all', fk: 'all', kk: 'all', cq: '', as: 'score' };
+let F = { ...FD };
+const fromQ = (qs) => { const u = new URLSearchParams(qs || ''), o = { ...FD };
+  for (const k of Object.keys(FD)) if (u.has(k)) { const v = u.get(k); o[k] = typeof FD[k] === 'boolean' ? v === '1' : typeof FD[k] === 'number' ? +v || 0 : v; }
+  for (const x of H.filters) o[x.key] = u.get(x.key) || ''; return o; };
+const toQ = (o = F) => { const u = new URLSearchParams();
+  for (const k of Object.keys(FD)) if (o[k] !== FD[k] && o[k] !== undefined) u.set(k, typeof FD[k] === 'boolean' ? (o[k] ? '1' : '0') : o[k]);
+  for (const x of H.filters) if (o[x.key]) u.set(x.key, o[x.key]); const s = u.toString(); return s ? '?' + s : ''; };
+const hpath = () => (location.hash || '#/').split('?')[0];
+let RR = () => {};
+const setF = (ch) => { Object.assign(F, ch); PN = 60; history.replaceState(null, '', hpath() + toQ()); RR(); };
+let PN = 60; // project cards shown before "Show more"
+// The core filters (priority, phase and the next phase's own) apply on every pipeline tab.
+const coreOk = (p) => (F.s === 'all' || (F.s === 'wc' ? p.wc : p.s === F.s)) && (F.ph === 'all' || p.ph === F.ph) && H.filters.every((x) => !F[x.key] || x.test(p, F[x.key]));
+const coreOn = () => F.s !== 'all' || F.ph !== 'all' || H.filters.some((x) => F[x.key]);
 let LASTM = ''; // the market the rep came from (a pipeline scope or a lead report)
 const isKey = (f) => !!f.key || f.cities.length > 1;
 // A researched key account is in scope when it works there: a pipeline job, an other active project, or the market itself.
@@ -143,67 +210,94 @@ const scopeName = (scope) => scope === 'all' ? 'All markets' : M(scope) ? M(scop
 const TODAY = new Date().toISOString().slice(0, 10), dAgo = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
 const daOk = (p) => F.da === 'all' || (F.da === '7' ? p.da >= dAgo(7) : F.da === '30' ? p.da >= dAgo(30) : p.da === F.da);
 const daTxt = (d) => { if (!d) return ''; const x = new Date(d + 'T12:00:00'); return x.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: x.getFullYear() === new Date().getFullYear() ? undefined : 'numeric' }); };
-const SORTS = [['score', 'Best to call first'], ['hf', 'Heat fit, highest'], ['da', 'Date added, newest'], ['da1', 'Date added, oldest'], ['open', 'Opening, soonest'], ['s', 'Priority A → C'], ['n', 'Name A–Z'], ['city', 'City A–Z'], ['ppl', 'Most people named']];
+const SORTS = [['score', 'Best to call first'], ['hf', 'Heat fit, highest'], ['da', 'Date added, newest'], ['da1', 'Date added, oldest'], ['open', 'Opening, soonest'], ['s', 'Priority A → C'], ['n', 'Name A–Z'], ['city', 'City A–Z'], ['ppl', 'Most people named'], ['upd', 'Last updated']];
 const sortL = (l) => { const k = F.o, yr = (p) => p.yr == null ? 9999 : p.yr;
   const f = { score: (a, b) => score(b) - score(a), hf: (a, b) => (b.hf || 0) - (a.hf || 0) || score(b) - score(a), da: (a, b) => (b.da || '').localeCompare(a.da || '') || score(b) - score(a), da1: (a, b) => (a.da || '').localeCompare(b.da || '') || score(b) - score(a),
     open: (a, b) => yr(a) - yr(b) || score(b) - score(a), s: (a, b) => a.s.localeCompare(b.s) || score(b) - score(a), n: (a, b) => a.n.localeCompare(b.n), city: (a, b) => CITY(a.city).city.localeCompare(CITY(b.city).city) || score(b) - score(a),
-    ppl: (a, b) => (b.contacts || []).length - (a.contacts || []).length || score(b) - score(a) }[k] || ((a, b) => score(b) - score(a));
-  return l.slice().sort(f); };
-const filt = (l) => { const q = F.q.toLowerCase(); return l.filter((p) => (F.cat === 'all' || p.c === F.cat) && (F.s === 'all' || (F.s === 'wc' ? p.wc : p.s === F.s)) && daOk(p) && (!F.hf || (p.hf || 0) >= F.hf) && (F.ph === 'all' || p.ph === F.ph) && (!F.pl || (p.plans || []).length) && (!F.pe || (p.contacts || []).length) && (!q || JSON.stringify(p).toLowerCase().includes(q))); };
+    ppl: (a, b) => (b.contacts || []).length - (a.contacts || []).length || score(b) - score(a), upd: (a, b) => upd(b).localeCompare(upd(a)) || score(b) - score(a) }[k] || ((a, b) => score(b) - score(a));
+  const out = l.slice().sort(f); return F.dir === 'rev' ? out.reverse() : out; };
+// "Last updated": the later of the date the research added it and our own last touch (tracker here; activity from the next phase).
+const upd = (p) => { let d = p.da || ''; const t = window.BDS ? BDS.stamp('tracker', p.id) : ''; if (t > d) d = t; const h = H.updated && H.updated(p); if (h && h > d) d = h; return d; };
+const filt = (l) => { const q = F.q.toLowerCase(); return l.filter((p) => (F.cat === 'all' || p.c === F.cat) && (F.s === 'all' || (F.s === 'wc' ? p.wc : p.s === F.s)) && daOk(p) && (!F.hf || (p.hf || 0) >= F.hf) && (F.ph === 'all' || p.ph === F.ph) && (!F.pl || (p.plans || []).length) && (!F.pe || (p.contacts || []).length) && (!F.np || !(p.contacts || []).length) && (!q || JSON.stringify(p).toLowerCase().includes(q))); };
+// One row: search, then everything rarely used behind More (owner, 11 Dec 2026: few controls, plain words).
 const fbar = (withS, l0) => { const ds = {}; (l0 || []).forEach((p) => { if (p.da) ds[p.da] = (ds[p.da] || 0) + 1; }); const n = (f) => (l0 || []).filter(f).length;
   return `<div class="fbar"><input id="pq" type="search" placeholder="Search projects, firms, streets" value="${esc(F.q)}" aria-label="Search">
-  <select id="po" aria-label="Sort">${SORTS.map(([k, t]) => `<option value="${k}" ${F.o === k ? 'selected' : ''}>Sort: ${t}</option>`).join('')}</select>
-  <select id="pda" aria-label="Date added"><option value="all">Added: any date</option><option value="7" ${F.da === '7' ? 'selected' : ''}>Added in the last 7 days (${n((p) => p.da >= dAgo(7))})</option><option value="30" ${F.da === '30' ? 'selected' : ''}>Added in the last 30 days (${n((p) => p.da >= dAgo(30))})</option>${Object.keys(ds).sort().reverse().map((d) => `<option value="${d}" ${F.da === d ? 'selected' : ''}>Added ${daTxt(d)} (${ds[d]})</option>`).join('')}</select>
-  <select id="phf" aria-label="Heat fit"><option value="0">Heat fit: any</option>${[9, 8, 7, 6, 5].map((k) => `<option value="${k}" ${F.hf === k ? 'selected' : ''}>Heat fit ${k}+ (${n((p) => (p.hf || 0) >= k)})</option>`).join('')}</select>
-  <select id="pph" aria-label="Phase"><option value="all">Any phase</option>${['Design', 'Approved', 'Under construction', 'Fit-out', 'Opened'].filter((x) => n((p) => p.ph === x)).map((x) => `<option ${F.ph === x ? 'selected' : ''}>${x}</option>`).join('')}</select>
-  <label class="tg"><input type="checkbox" id="ppl" ${F.pl ? 'checked' : ''}> Plans public</label><label class="tg"><input type="checkbox" id="ppe" ${F.pe ? 'checked' : ''}> People named</label>
-  ${withS ? `<select id="ps" aria-label="Priority"><option value="all">All priorities</option>${['A', 'B', 'C'].map((s) => `<option value="${s}" ${F.s === s ? 'selected' : ''}>${s} only</option>`).join('')}<option value="wc" ${F.s === 'wc' ? 'selected' : ''}>Window closing</option></select>` : ''}
-  <span class="cats">${['all', ...Object.keys(CAT)].map((k) => `<button class="cat" data-cat="${k}" aria-pressed="${F.cat === k}">${k === 'all' ? 'All' : CAT[k]}</button>`).join('')}</span></div>`; };
+  ${F.np ? `<button type="button" class="cat" aria-pressed="true" data-fset="np" data-v="">No one named yet ×</button>` : ''}
+  ${moreMenu(`${sortBar()}
+  <div class="mrw"><span class="fgl">Type</span>${['all', ...Object.keys(CAT)].map((k) => `<button class="cat" data-cat="${k}" aria-pressed="${F.cat === k}">${k === 'all' ? 'All' : CAT[k]}</button>`).join('')}</div>
+  <div class="mrw"><select id="pda" aria-label="Date added"><option value="all">Added: any date</option><option value="7" ${F.da === '7' ? 'selected' : ''}>Added in the last 7 days (${n((p) => p.da >= dAgo(7))})</option><option value="30" ${F.da === '30' ? 'selected' : ''}>Added in the last 30 days (${n((p) => p.da >= dAgo(30))})</option>${Object.keys(ds).sort().reverse().map((d) => `<option value="${d}" ${F.da === d ? 'selected' : ''}>Added ${daTxt(d)} (${ds[d]})</option>`).join('')}</select>
+  <select id="phf" aria-label="Heat fit"><option value="0">Heat fit: any</option>${[9, 8, 7, 6, 5].map((k) => `<option value="${k}" ${F.hf === k ? 'selected' : ''}>Heat fit ${k}+ (${n((p) => (p.hf || 0) >= k)})</option>`).join('')}</select></div>
+  <div class="mrw"><label class="tg"><input type="checkbox" id="ppl" ${F.pl ? 'checked' : ''}> Plans public</label><label class="tg"><input type="checkbox" id="ppe" ${F.pe ? 'checked' : ''}> People named</label><label class="tg"><input type="checkbox" id="pnp" ${F.np ? 'checked' : ''}> No one named yet</label></div>`)}</div>`; };
+const moreMenu = (inner) => `<details class="more"><summary>More</summary><div class="morep">${inner}</div></details>`;
 const scopeSel = (scope, tab) => {
   const ms = SH.markets.filter((m) => P.projects.some((p) => p.m === m.id));
   return `<select id="scope" aria-label="Scope" data-tab="${tab}"><option value="all">All markets</option>${ms.map((m) => `<optgroup label="${esc(m.n)}"><option value="${m.id}" ${scope === m.id ? 'selected' : ''}>All of ${esc(m.n)}</option>${m.terr.length > 1 ? m.terr.map(([k, n]) => `<option value="${m.id}:${k}" ${scope === m.id + ':' + k ? 'selected' : ''}>${esc(n)} territory</option>`).join('') : ''}${SH.cities.filter((c) => c.m === m.id && P.projects.some((p) => p.city === c.id)).map((c) => c.id).sort((x, y) => P.projects.filter((p) => p.city === y).length - P.projects.filter((p) => p.city === x).length).map((c) => `<option value="${c}" ${scope === c ? 'selected' : ''}>${esc(CITY(c).city)}</option>`).join('')}</optgroup>`).join('')}</select>`;
 };
-function pipe(scope = 'all', tab = 'hot') {
+// The sticky filter chips (owner, 11 Dec 2026): market, city, phase and priority on every pipeline tab, kept in the URL across tabs.
+const PHASES = ['Design', 'Approved', 'Under construction', 'Fit-out', 'Opened'];
+const views = () => (window.BDS ? BDS.list('view').map((v) => ({ id: v.id, ...v.data })).filter((v) => v.hash).sort((a, b) => String(a.name).localeCompare(String(b.name))) : []);
+function chipBar(scope, tab) {
+  const has = new Map(); for (const p of P.projects) has.set(p.city, (has.get(p.city) || 0) + 1);
+  const ms = SH.markets.filter((m) => P.projects.some((p) => p.m === m.id));
+  const mk = scope === 'all' ? '' : P.cities[scope] ? CITY(scope).m : scope.split(':')[0], base = scope.includes(':') ? scope : mk, tt = scope.includes(':') ? scope.split(':')[1] : (P.cities[scope] ? CITY(scope).t : '');
+  const cs = mk ? SH.cities.filter((c) => c.m === mk && has.get(c.id) && (!scope.includes(':') || c.t === tt)).sort((a, b) => has.get(b.id) - has.get(a.id)) : [];
+  const grp = (key, label, opts) => `<span class="fg" role="group" aria-label="${label}"><span class="fgl">${label}</span>${opts.map(([v, l]) => `<button type="button" class="cat" data-fset="${key}" data-v="${esc(v)}" aria-pressed="${String(F[key]) === String(v) || (!F[key] && v === '')}">${esc(l)}</button>`).join('')}</span>`;
+  const vs = views();
+  return `<div class="fchips">
+   <label class="fc"><span>Market</span><select id="fmk" data-tab="${tab}" aria-label="Market"><option value="all">All markets</option>${ms.map((m) => `<option value="${m.id}" ${mk === m.id && (base === m.id || P.cities[scope]) && !scope.includes(':') ? 'selected' : ''}>${esc(m.n)}</option>${m.terr.length > 1 ? m.terr.map(([k, n]) => `<option value="${m.id}:${k}" ${scope === m.id + ':' + k ? 'selected' : ''}>${esc(m.n)} · ${esc(n)}</option>`).join('') : ''}`).join('')}</select></label>
+   ${mk ? `<label class="fc"><span>City</span><select id="fct" data-tab="${tab}" aria-label="City"><option value="${esc(base)}">All cities</option>${cs.map((c) => `<option value="${c.id}" ${scope === c.id ? 'selected' : ''}>${esc(c.city)} (${has.get(c.id)})</option>`).join('')}</select></label>` : ''}
+   <label class="fc"><span>Build stage</span><select id="fph" aria-label="Build stage"><option value="all">Any</option>${PHASES.filter((x) => P.projects.some((p) => p.ph === x)).map((x) => `<option ${F.ph === x ? 'selected' : ''}>${x}</option>`).join('')}</select></label>
+   ${grp('s', 'Priority', [['all', 'All'], ['A', 'Call now (A)'], ['wc', 'Closing soon']])}
+   ${H.filters.map((x) => grp(x.key, x.label, [['', 'All'], ...x.chips])).join('')}
+   ${coreOn() || toQ() ? `<a class="linkb" href="#/pipe/${scope}/${tab}">Clear filters</a>` : ''}
+   <details class="more"><summary>More</summary><div class="morep">
+    ${grp('s', 'Priority', [['B', 'B: keep warm'], ['C', 'C: watch']])}
+    <div class="mrw"><span class="fgl">Saved views</span>${vs.length ? vs.map((v) => `<a href="${esc(v.hash)}">${esc(v.name)}</a>`).join('') : '<span class="t">None yet</span>'}</div>
+    <button type="button" class="btn" data-saveview>Save this view</button></div></details></div>`;
+}
+function pipe(scope = 'all', tab = 'hot', qs = '') {
+  F = fromQ(qs);
   LASTM = scope === 'all' ? '' : (P.cities[scope] ? CITY(scope).m : scope.split(':')[0]);
-  if (tab === 'keys') { tab = 'accounts'; AK = 'key'; }
+  if (tab === 'keys') { tab = 'accounts'; F.ak = 'key'; }
   if (!TABS.some((t) => t[0] === tab)) tab = 'hot';
-  const A = active().filter((p) => inScope(p, scope)), R = retro().filter((p) => inScope(p, scope));
-  const firms = P.firms.filter((f) => f.projects.some((id) => inScope(PJ(id) || {}, scope)) || keyIn(f, scope)), keys = P.firms.filter((f) => keyIn(f, scope));
+  const A = active().filter((p) => inScope(p, scope) && coreOk(p)), R = retro().filter((p) => inScope(p, scope) && coreOk(p));
+  const firms = P.firms.filter((f) => f.projects.some((id) => { const q = PJ(id); return q && inScope(q, scope) && coreOk(q); }) || (!coreOn() && keyIn(f, scope))), keys = P.firms.filter((f) => keyIn(f, scope));
   const isCity = !!P.cities[scope];
-  const nCon = P.projects.filter((p) => inScope(p, scope)).reduce((n, p) => n + (p.contacts || []).length, 0);
-  const stats = [[A.length, 'active projects', 'projects', 's:all'], [A.filter((p) => p.s === 'A').length, 'priority A', 'projects', 's:A'], [A.filter((p) => p.wc).length, 'window closing', 'projects', 's:wc'], [R.length, 'retrofit', 'retrofit', ''], [keys.length || firms.filter(isKey).length, 'key accounts', 'accounts', 'ak:key'], [nCon, 'people named', 'contacts', '']];
-  const body = { hot: () => vHot(A, scope), projects: () => vProjects(A), retrofit: () => vRetro(R), keys: () => vAccounts(A, scope, keys), accounts: () => vAccounts(A, scope, keys), firms: () => vFirms(firms, scope), windows: () => vWindows(A), tracker: () => vTracker(scope), contacts: () => vContacts(A.concat(R), scope), links: () => vLinks(A.concat(R), scope), method: () => vMethod(scope) }[tab]();
+  const nCon = A.concat(R).reduce((n, p) => n + (p.contacts || []).length, 0), q = toQ();
+  const kq = (ch) => toQ({ ...F, ...ch });
+  const stats = [[A.length, 'active projects', 'projects', { s: 'all' }], [A.filter((p) => p.s === 'A').length, 'priority A', 'projects', { s: 'A' }], [A.filter((p) => p.wc).length, 'window closing', 'projects', { s: 'wc' }], [R.length, 'retrofit', 'retrofit', null], [keys.length || firms.filter(isKey).length, 'key accounts', 'accounts', { ak: 'key' }], [nCon, 'people named', 'contacts', null]];
+  const body = { hot: () => vHot(A, scope), projects: () => vProjects(A), retrofit: () => vRetro(R), accounts: () => vAccounts(A, scope, keys), firms: () => vFirms(firms, scope), windows: () => vWindows(A), tracker: () => vTracker(scope), contacts: () => vContacts(A.concat(R), scope), links: () => vLinks(A.concat(R), scope), method: () => vMethod(scope) }[tab]();
   return `<div class="crumbs">${homeBtn}${isCity ? `<a class="btn" href="#/c/${scope}/commercial">← ${esc(CITY(scope).city)} assessment</a>` : ''}</div>
   <div class="head ph"><div><div class="lbl">Spec pipeline · ${esc(scopeName(scope))}</div><h1>${isCity ? esc(CITY(scope).city) + ' Pipeline' : 'Spec Pipeline'}</h1>
-   <div class="sub">Real projects where heat can still be specified. Researched ${esc(P.built || 'Dec 2026')} from public sources.</div></div><div class="phr">${scopeSel(scope, tab)}<a class="btn" href="#/mgr">Manager view</a></div></div>
-  <div class="kstrip">${stats.map(([n, l, tb, kf]) => `<a href="#/pipe/${scope}/${tb}"${kf ? ` data-kf="${kf}"` : ''}${tb === tab && (!kf || kf === 's:' + F.s || kf === 'fk:' + FK || kf === 'ak:' + AK) ? ' aria-current="true"' : ''}><b>${n}</b><span>${l}</span></a>`).join('')}</div>
+   <div class="sub">Real projects where heat can still be specified. Researched ${esc(P.built || 'Dec 2026')} from public sources.</div></div><div class="phr"><a class="btn" href="#/mgr">Manager view</a></div></div>
+  <div class="kstrip">${stats.map(([n, l, tb, ch]) => `<a href="#/pipe/${scope}/${tb}${ch ? kq(ch) : q}"${tb === tab && (!ch || Object.entries(ch).every(([k, v]) => F[k] === v)) ? ' aria-current="true"' : ''}><b>${n.toLocaleString()}</b><span>${l}</span></a>`).join('')}</div>
+  ${tab !== 'contacts' && !F.np ? thin(A, gapHref(scope)) : ''}
   ${seg() !== 'res' && ALL.some((p) => SKI.has(p.city) && inScopeM(p, scope)) ? `<nav class="subseg" aria-label="Commercial"><button data-subseg="com" ${seg() === 'com' ? 'aria-current="page"' : ''}>All commercial</button><button data-subseg="ski" ${seg() === 'ski' ? 'aria-current="page"' : ''}>Ski resorts <small>${ALL.filter((p) => SKI.has(p.city) && inScopeM(p, scope)).length}</small></button></nav>` : ''}
-  <div class="vsw" role="group" aria-label="View by"><a href="#/pipe/${scope}/hot" ${tab !== 'accounts' ? 'aria-current="true"' : ''}>By project</a><a href="#/pipe/${scope}/accounts" ${tab === 'accounts' ? 'aria-current="true"' : ''}>By account</a></div>
-  <nav class="ptabs" aria-label="Pipeline views">${TABS.map(([k, n]) => `<a href="#/pipe/${scope}/${k}" ${k === tab ? 'aria-current="page"' : ''}>${n}${k === 'tracker' ? ` <small>${Object.keys(tload()).filter((id) => PJ(id) && inScope(PJ(id), scope)).length}</small>` : ''}</a>`).join('')}</nav>
+  <div class="fstick">${chipBar(scope, tab)}
+  <nav class="ptabs" aria-label="Pipeline views">${TABS.map(([k, n]) => `<a href="#/pipe/${scope}/${k}${q}" ${k === tab ? 'aria-current="page"' : ''}>${n}${k === 'tracker' ? ` <small>${Object.keys(tload()).filter((id) => PJ(id) && inScope(PJ(id), scope)).length}</small>` : ''}</a>`).join('')}</nav></div>
   <div id="pbody">${body}</div>`;
 }
 function vHot(A, scope) {
-  const n = P.cities[scope] ? 10 : 25, l = A.slice().sort((a, b) => score(b) - score(a)).slice(0, n);
-  return `<p class="intro">The ${n} projects where a call this month most likely changes the spec. A flame edge means the window is closing.</p>
-  <div class="lgd"><span><span class="sc sA">A</span>window open, real outdoor programme</span><span><span class="sc sB">B</span>nurture or late</span><span><span class="sc sC">C</span>watch</span><span><span class="sc sR">R</span>opened: retrofit</span></div>
-  <div class="plist">${l.map((p, i) => row(p, i + 1)).join('') || '<p class="empty">No projects researched here yet.</p>'}</div>`;
+  const n = P.cities[scope] ? 10 : 25, top = A.slice().sort((a, b) => score(b) - score(a)).slice(0, n), l = F.o === 'score' && !F.dir ? top : sortL(top);
+  return `<p class="intro">The ${n} projects where a call this month is most likely to get Bromic specified. A flame edge means the window is closing; a flame dot means new since your last visit.</p>
+  <div class="fbar">${moreMenu(sortBar())}</div>${l.length ? cards(l, { ranked: F.o === 'score' && !F.dir }) : '<p class="empty">No projects match here yet. Clear a filter above, or pick another market.</p>'}`;
 }
+const more = (n) => n > PN ? `<p class="note" style="text-align:center"><button class="btn" data-pmore>Show ${Math.min(60, n - PN)} more</button> ${PN} of ${n.toLocaleString()}</p>` : '';
 function vProjects(A) {
-  const l = sortL(filt(A)), g = F.o === 'score' ? Object.keys(CAT).map((k) => [k, l.filter((p) => p.c === k)]).filter(([, x]) => x.length) : l.length ? [['', l]] : [];
-  return fbar(true, A) + `<p class="cnt">${l.length} of ${A.length} projects${F.o !== 'score' ? ' · ' + SORTS.find((x) => x[0] === F.o)[1].toLowerCase() : ''}</p>` + (g.length ? g.map(([k, x]) => !k ? `<div class="plist">${x.map((p) => row(p)).join('')}</div>` : `<section class="pgrp"><h2>${CAT[k]} <small>${x.length}${x.filter((p) => p.rv).length ? ' · ' + x.filter((p) => p.rv).length + ' renovation' : ''}</small></h2><div class="plist">${x.map((p) => row(p)).join('')}</div></section>`).join('') : '<p class="empty">No projects match. Clear the search or pick All.</p>');
+  const l = sortL(filt(A)), shown = l.slice(0, PN), g = F.o === 'score' && !F.dir ? Object.keys(CAT).map((k) => [k, shown.filter((p) => p.c === k)]).filter(([, x]) => x.length) : shown.length ? [['', shown]] : [];
+  return fbar(true, A) + `<p class="cnt">${l.length.toLocaleString()} of ${A.length.toLocaleString()} projects${F.np ? ' with no one named yet: find the design team first' : ''}</p>` + (g.length ? g.map(([k, x]) => !k ? cards(x) : `<section class="pgrp"><h2>${CAT[k]} <small>${l.filter((p) => p.c === k).length}${x.filter((p) => p.rv).length ? ' · ' + x.filter((p) => p.rv).length + ' renovation' : ''}</small></h2>${cards(x)}</section>`).join('') + more(l.length) : '<p class="empty">No projects match. Clear the search or pick All.</p>');
 }
 function vRetro(R) {
   const l = sortL(filt(R));
-  return `<p class="intro">Opened since January 2025. These are retrofit and add-on conversations with the owner or operator: a terrace that empties when the evening turns cool is the opening line.</p>${fbar(false, R)}<div class="plist">${l.map((p) => row(p)).join('') || '<p class="empty">No retrofit properties here yet.</p>'}</div>`;
+  return `<p class="intro">Opened since January 2025. These are retrofit and add-on conversations with the owner or operator: a terrace that empties when the evening turns cool is the opening line.</p>${fbar(false, R)}${l.length ? cards(l.slice(0, PN)) + more(l.length) : '<p class="empty">No retrofit properties here yet.</p>'}`;
 }
-let KK = 'all';
 const fit = (n) => `<span class="fit" title="Fit for outdoor heat: ${n} of 5">${[1, 2, 3, 4, 5].map((i) => `<i${i <= n ? ' class="on"' : ''}></i>`).join('')}</span>`;
 function vKeys(keys, scope) {
-  const l = keys.filter((f) => KK === 'all' || f.key.kind === KK).sort((a, b) => b.key.fit - a.key.fit || (b.projects.length + b.key.active.length) - (a.projects.length + a.key.active.length));
+  const l = keys.filter((f) => F.kk === 'all' || f.key.kind === F.kk).sort((a, b) => b.key.fit - a.key.fit || (b.projects.length + b.key.active.length) - (a.projects.length + a.key.active.length));
   const nA = keys.filter((f) => f.key.kind === 'architect').length, nE = keys.length - nA;
   if (!keys.length) return '<p class="empty">No researched key accounts in this scope yet. The firm roll-up shows firms working in two or more cities.</p>';
   return `<p class="intro">The commercial architects and the owners and operators who decide outdoor heat across many jobs. Each has its people, the jobs in this pipeline and their other active projects, with plans linked where they are public. Give each one an owner.</p>
-  <div class="fbar"><span class="cats">${[['all', 'All', keys.length], ['architect', 'Architects and designers', nA], ['end-user', 'Owners and operators', nE]].map(([k, n, c]) => `<button class="cat" data-kk="${k}" aria-pressed="${KK === k}">${n} <small>${c}</small></button>`).join('')}</span></div>
+  <div class="fbar"><span class="cats">${[['all', 'All', keys.length], ['architect', 'Architects and designers', nA], ['end-user', 'Owners and operators', nE]].map(([k, n, c]) => `<button class="cat" data-kk="${k}" aria-pressed="${F.kk === k}">${n} <small>${c}</small></button>`).join('')}</span></div>
   <div class="frm">${l.map((f) => { const ps = f.projects.map(PJ).filter(Boolean), ac = f.key.active, npl = ps.reduce((n, p) => n + (p.plans || []).length, 0) + ac.reduce((n, a) => n + a.plans.length, 0);
     const ppl = [...(f.people || []), ...ps.flatMap((p) => (p.contacts || []).filter((c) => norm2(c.firm) === norm2(f.n)))].filter((c, i, a) => a.findIndex((x) => x.name === c.name) === i).sort((a, b) => (ST[a.status] ?? 3) - (ST[b.status] ?? 3));
     return `<article class="fcard ka"><div class="fh"><a href="#/f/${encodeURIComponent(f.k)}"><b>${esc(f.n)}</b></a>${fit(f.key.fit)}</div>
@@ -214,12 +308,11 @@ function vKeys(keys, scope) {
      ${ps.length || ac.length ? `<div class="fps">${ps.slice(0, 6).map((p) => `<a href="#/p/${p.id}">${badge(p)} ${esc(p.n)}</a>`).join('')}${ac.slice(0, Math.max(0, 6 - ps.length)).map((a) => `<a href="#/f/${encodeURIComponent(f.k)}">${esc(a.n)} · ${esc(a.city ? CITY(a.city).city : a.place)}</a>`).join('')}</div>` : ''}
      <a class="btn" href="#/f/${encodeURIComponent(f.k)}">Account page →</a></article>`; }).join('')}</div>`;
 }
-let FK = 'all';
 function vFirms(firms, scope) {
   const kinds = ['all', 'key', 'Architect', 'Interiors', 'Landscape', 'Developer', 'Operator', 'Contractor', 'Restaurant group'];
-  const l = firms.filter((f) => FK === 'all' || (FK === 'key' ? isKey(f) : f.kind.includes(FK)));
+  const l = firms.filter((f) => F.fk === 'all' || (F.fk === 'key' ? isKey(f) : f.kind.includes(F.fk)));
   return `<p class="intro">Every firm on a researched project, rolled up across cities and markets, so one relationship covers several jobs. A firm working in two or more cities is a <b>key account</b>: one owner, one pitch, every studio.</p>
-  <div class="fbar"><span class="cats">${kinds.map((k) => `<button class="cat" data-fk="${k}" aria-pressed="${FK === k}">${k === 'all' ? 'All firms' : k === 'key' ? 'Key accounts' : k}</button>`).join('')}</span></div>
+  <div class="fbar"><span class="cats">${kinds.map((k) => `<button class="cat" data-fk="${k}" aria-pressed="${F.fk === k}">${k === 'all' ? 'All firms' : k === 'key' ? 'Key accounts' : k}</button>`).join('')}</span></div>
   <div class="frm">${l.map((f) => { const ps = f.projects.map(PJ).filter(Boolean), ka = isKey(f), mk = [...new Set(f.cities.map((c) => CITY(c).m))];
     return `<article class="fcard${ka ? ' ka' : ''}"><div class="fh"><a href="#/f/${encodeURIComponent(f.k)}"><b>${esc(f.n)}</b></a>${ka ? '<span class="vchip now">Key account</span>' : ''}</div>
      <div class="fm">${esc(f.kind.join(', ') || 'Firm')} · ${ps.length} project${ps.length === 1 ? '' : 's'} · ${f.cities.map((c) => esc(CITY(c).city)).join(', ')}${mk.length > 1 ? ` · ${mk.length} markets` : ''}</div>
@@ -280,6 +373,8 @@ function vLinks(A, scope) {
   return `<p class="intro">Who works with whom in ${esc(scopeName(scope))}: ${N.length} firms on ${A.length} projects, ${pairs.size} design-to-delivery pairings, ${nPpl} named people (${nConf} confirmed). One relationship on the left opens every partner it is joined to on the right. Click a firm for its page; hover a line for the projects behind it.</p>
   <div class="cx-kp"><div><b>${pairs.size}</b><span>pairings</span></div><div><b>${N.filter((n) => n.partners.size > 1).length}</b><span>firms with 2+ partners</span></div><div><b>${multi.length}</b><span>people on 2+ projects</span></div><div><b>${N.filter((n) => n.people.size).length}</b><span>firms with a named person</span></div></div>
   ${Ln.length ? cxChart(Ln, Rn, E, { left: 'Architects, interiors, landscape', right: 'Developers, operators, builders', label: 'Connector chart: design firms and the owners, operators and builders they work with' }) : '<p class="empty">No project here names both a designer and an owner, operator or builder yet.</p>'}
+  ${(() => { const pj = [...new Set([...pairs.values()].sort((a, b) => b.ps.length - a.ps.length).slice(0, 12).flatMap((e) => e.ps))].filter((p) => p.s !== 'R').sort((a, b) => score(b) - score(a)).slice(0, 6);
+    return pj.length ? `<h2 class="cx-h2">Projects behind the strongest pairings <small>${pj.length}</small></h2>${cards(pj)}` : ''; })()}
   <h2 class="cx-h2">The firms that connect most <small>${top.length}</small></h2>
   <div class="xwrap"><table class="xtab cx-tab"><thead><tr><th>Firm</th><th>Role</th><th>Projects</th><th>Works with</th><th>People</th><th>Call first</th></tr></thead><tbody>
   ${top.map((n) => { const b = best(n), pt = [...n.partners].map((k) => nodes.get(k)).sort((x, y) => sc(y) - sc(x));
@@ -293,7 +388,6 @@ function vLinks(A, scope) {
 }
 // ---------- Accounts: the pipeline pivoted from projects to the firms behind them (owner, 8 Dec 2026) ----------
 // One row per firm with live projects in scope: how many, how hot, how big, who to call. Opens to its projects.
-let AK = 'all', AS = 'score';
 const usdOf = (p) => { const o = oppOf(p); return o ? o.total * (FX[o.cur] || 1) : 0; };
 function accountsOf(A) {
   const by = new Map();
@@ -331,8 +425,8 @@ function vAccounts(A, scope, keys) {
       key: true, fit: fitv, other: g.reduce((n, x) => n + (x.pipe || []).length, 0), sc: fitv * 2 + g.reduce((n, x) => n + (x.pipe || []).length, 0) * 2 }); }
   for (const a of base) a.ppl = a.ppl.slice().sort((x, y) => (ST[x.status] ?? 3) - (ST[y.status] ?? 3));
   const cnt = { all: base.length, key: base.filter((a) => a.key).length, desk: base.filter((a) => a.desk).length };
-  let l = base.filter((a) => AK === 'all' || (AK === 'key' ? a.key : AK === 'desk' ? a.desk : a.f.kind.includes(AK) || (a.f.key && ((AK === 'Architect' && a.f.key.kind === 'architect') || (AK === 'Operator' && a.f.key.kind === 'end-user')))));
-  l.sort((a, b) => AS === 'projects' ? b.ps.length + b.other - a.ps.length - a.other || b.sc - a.sc : AS === 'opp' ? b.usd - a.usd || b.sc - a.sc : AS === 'fit' ? b.fit - a.fit || b.sc - a.sc : b.sc - a.sc);
+  let l = base.filter((a) => F.ak === 'all' || (F.ak === 'key' ? a.key : F.ak === 'desk' ? a.desk : a.f.kind.includes(F.ak) || (a.f.key && ((F.ak === 'Architect' && a.f.key.kind === 'architect') || (F.ak === 'Operator' && a.f.key.kind === 'end-user')))));
+  l.sort((a, b) => F.as === 'projects' ? b.ps.length + b.other - a.ps.length - a.other || b.sc - a.sc : F.as === 'opp' ? b.usd - a.usd || b.sc - a.sc : F.as === 'fit' ? b.fit - a.fit || b.sc - a.sc : b.sc - a.sc);
   const tot = l.length; l = l.slice(0, AN);
   const fmtUsd = (v) => `US$${v >= 1e6 ? (v / 1e6).toFixed(1) + 'M' : Math.round(v / 1e3) + 'k'}`;
   const yrTxt = (y) => { const m = Math.round((y - NOW) * 12); return m <= 0 ? 'opening now' : m < 24 ? `${m} mo` : `${Math.floor(y)}`; };
@@ -349,8 +443,8 @@ function vAccounts(A, scope, keys) {
      ${a.ps.length || (a.f.key && a.other) ? `<div class="fps">${a.ps.slice(0, 4).map((p) => `<a href="#/p/${p.id}">${badge(p)} ${esc(p.n)}</a>`).join('')}${a.f.key ? a.f.key.active.slice(0, Math.max(0, 4 - a.ps.length)).map((x) => `<a href="${href(a)}"><span class="sc o">·</span>${esc(x.n)}</a>`).join('') : ''}</div>` : ''}
      <footer>${a.f.k && firmLine(a.f) ? `<div class="cl">${firmLine(a.f)}</div>` : ''}<div class="acts">${a.f.k ? `<a class="btn" href="${href(a)}">Account page →</a>` : ''}${(a.desk || []).map((d) => `<a class="btn" href="#/desk/acc-${d.id}">One-pager${a.f.k ? '' : ' →'}${a.desk.length > 1 ? ' · ' + esc(d.city) : ''}</a><a class="btn" href="#/desk/deep-${d.id}">Deep dive</a>`).join('')}</div></footer></article>`; };
   return `<p class="intro">Every developer, operator, restaurant group and design firm with work here, ranked by what can still be specified, how hot and how big. <b>Key</b> accounts work across cities or have been researched in depth: one owner, one pitch, every studio.</p>
-  <div class="fbar"><span class="cats">${kinds.filter((k) => k !== 'desk' || ds.length).map((k) => `<button class="cat" data-ak="${k}" aria-pressed="${AK === k}">${k === 'all' ? 'All' : k === 'key' ? 'Key accounts' : k === 'desk' ? 'Researched' : k}${cnt[k] != null ? ` <small>${cnt[k]}</small>` : ''}</button>`).join('')}</span>
-   <label class="asort">Sort <select data-as aria-label="Sort accounts">${[['score', 'Best to call'], ['projects', 'Most projects'], ['opp', 'Largest opportunity'], ['fit', 'Best fit']].map(([k, n]) => `<option value="${k}" ${AS === k ? 'selected' : ''}>${n}</option>`).join('')}</select></label></div>
+  <div class="fbar"><span class="cats">${kinds.filter((k) => k !== 'desk' || ds.length).map((k) => `<button class="cat" data-ak="${k}" aria-pressed="${F.ak === k}">${k === 'all' ? 'All' : k === 'key' ? 'Key accounts' : k === 'desk' ? 'Researched' : k}${cnt[k] != null ? ` <small>${cnt[k]}</small>` : ''}</button>`).join('')}</span>
+   <label class="asort">Sort <select data-as aria-label="Sort accounts">${[['score', 'Best to call'], ['projects', 'Most projects'], ['opp', 'Largest opportunity'], ['fit', 'Best fit']].map(([k, n]) => `<option value="${k}" ${F.as === k ? 'selected' : ''}>${n}</option>`).join('')}</select></label></div>
   <div class="akg">${l.map(card).join('') || '<p class="empty">No accounts here yet.</p>'}</div>
   ${tot > l.length ? `<p class="note" style="text-align:center"><button class="btn" data-amore>Show ${Math.min(60, tot - l.length)} more</button> ${l.length} of ${tot}</p>` : ''}`;
 }
@@ -370,15 +464,18 @@ function vWindows(A) {
   ${past.length ? `<section class="pgrp"><h2>Published date already passed <small>${past.length}</small></h2><p class="intro">The date a source gave has passed while the project is still listed as not open: it slipped, or it is opening now. Confirm before calling; if it has opened, it is a retrofit lead.</p><div class="fps">${past.map((p) => `<a href="#/p/${p.id}">${badge(p)} ${esc(p.n)} · ${esc(CITY(p.city).city)} · ${esc(p.open)}</a>`).join('')}</div></section>` : ''}
   ${none ? `<p class="note">${none} project${none === 1 ? ' has' : 's have'} no published opening date and ${none === 1 ? 'is' : 'are'} left off the chart.</p>` : ''}`;
 }
-let CQ = '';
 function vContacts(l, scope) {
   const rows = [];
   l.forEach((p) => (p.contacts || []).forEach((c) => rows.push({ ...c, p })));
   const seen = new Set(); P.firms.filter((f) => f.projects.some((id) => inScope(PJ(id) || {}, scope))).forEach((f) => (f.people || []).forEach((c) => { const k = c.name + f.n; if (!rows.some((r) => r.name === c.name) && !seen.has(k)) { seen.add(k); rows.push({ ...c, firm: f.n, status: 'firm lead', role: (f.kind[0] || '').toLowerCase(), p: PJ(f.projects[0]) }); } }));
-  const q = CQ.toLowerCase(), list = rows.filter((r) => !q || [r.name, r.title, r.firm, r.p && r.p.n, r.p && CITY(r.p.city).city].join(' ').toLowerCase().includes(q)).sort((a, b) => (ST[a.status] ?? 3) - (ST[b.status] ?? 3) || a.name.localeCompare(b.name));
-  return `<p class="intro">Everyone named on a project in this view: architects, designers, developers, operators and contractors, with their published work phone, email and LinkedIn, and where each was found.</p>
-  <div class="fbar"><input id="cq" type="search" placeholder="Search people, firms, projects, cities" value="${esc(CQ)}" aria-label="Search contacts"><button class="btn" data-cexport="${scope}">Export contacts CSV (${list.length})</button></div>
-  <div class="ctab">${list.map((r) => `<div class="crow">${pcard(r)}<div class="cp">${r.p ? `<a href="#/p/${r.p.id}">${badge(r.p)} ${esc(r.p.n)}</a><div class="t">${esc(CITY(r.p.city).city)} · ${esc(RN[r.role] || r.role || '')}</div>` : ''}</div></div>`).join('') || '<p class="empty">No contacts in this view yet.</p>'}</div>`;
+  const q = F.cq.toLowerCase(), list = rows.filter((r) => !q || [r.name, r.title, r.firm, r.p && r.p.n, r.p && CITY(r.p.city).city].join(' ').toLowerCase().includes(q)).sort((a, b) => (ST[a.status] ?? 3) - (ST[b.status] ?? 3) || a.name.localeCompare(b.name));
+  const cap = 400, yr = (p) => p && p.yr ? p.yr : 9999;
+  return `<p class="intro">Everyone named on a project in this view: architects, designers, developers, operators and contractors, with their published work phone, email and LinkedIn, and where each was found. Click a column to sort.</p>
+  ${thin(l, gapHref(scope))}
+  <div class="fbar"><input id="cq" type="search" placeholder="Search people, firms, projects, cities" value="${esc(F.cq)}" aria-label="Search contacts"><button class="btn" data-cexport="${scope}">Export contacts CSV (${list.length})</button></div>
+  <div class="lgd">${ev('confirmed')}<span>a source ties them to the project</span>${ev('firm lead')}<span>a principal: the best way in</span>${ev('likely')}<span>the right role at the firm</span></div>
+  ${list.length ? `<div class="tw"><table class="ros ctab2"><thead><tr><th>Person</th><th>Evidence</th><th>Contact</th><th>Project</th><th>Opening</th><th>Score</th><th>Last updated</th></tr></thead><tbody>${list.slice(0, cap).map((r) => `<tr><td data-v="${esc(r.name)}"><b>${esc(r.name)}</b><div class="t">${[r.title, r.firm].filter(Boolean).map(esc).join(' · ')}</div></td><td data-v="${ST[r.status] ?? 3}">${ev(r.status)}</td><td class="cl">${cline(r) || '<span class="t">Firm line only</span>'}</td>
+   <td data-v="${esc(r.p ? r.p.n : '')}">${r.p ? `<a href="#/p/${r.p.id}">${badge(r.p)} ${esc(r.p.n)}</a><div class="t">${esc(CITY(r.p.city).city)} · ${esc(RN[r.role] || r.role || '')}</div>` : ''}</td><td data-v="${yr(r.p)}">${r.p ? esc(when(r.p)) : ''}</td><td data-v="${r.p ? score(r.p) : 0}">${r.p ? score(r.p) : ''}</td><td data-v="${r.p ? upd(r.p) : ''}">${r.p ? esc(daTxt(upd(r.p).slice(0, 10))) : ''}</td></tr>`).join('')}</tbody></table></div>${list.length > cap ? `<p class="note">The first ${cap} of ${list.length.toLocaleString()}, confirmed first. Search to narrow, or export the CSV for all.</p>` : ''}` : `<p class="empty">No contacts in this view yet. ${l.length ? `<a href="${gapHref(scope)}">Start with the projects that have no one named →</a>` : ''}</p>`}`;
 }
 const ccsv = (scope) => {
   const l = P.projects.filter((p) => inScope(p, scope)), rows = [['Name', 'Title', 'Firm', 'Role', 'Status', 'Phone', 'Email', 'LinkedIn', 'Project', 'City', 'Source']];
@@ -424,8 +521,8 @@ const people = (p) => (p.contacts || []).slice().sort((a, b) => (ST[a.status] ??
 const lead = (p) => { const l = people(p); return l.find((c) => c.role === 'arch' && c.status === 'confirmed') || l.find((c) => c.status === 'confirmed') || l.find((c) => c.role === 'arch') || l[0]; };
 const ini = (n) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((x) => x[0]).join('').toUpperCase();
 const tel = (t) => t ? `<a href="tel:${esc(t.replace(/[^+\d]/g, ''))}">${esc(t)}</a>` : '';
-const cline = (c) => [tel(c.phone), ...(c.emails && c.emails.length ? c.emails : c.email ? [c.email] : []).map((m) => `<a href="mailto:${esc(m)}">${esc(m)}</a>`), c.linkedin ? `<a href="${esc(c.linkedin)}" target="_blank" rel="noopener">LinkedIn</a>` : '', c.src ? lnk(c.src, 'source') : ''].filter(Boolean).join(' · ');
-const pcard = (c, firm) => `<div class="pc"><div class="av">${esc(ini(c.name))}</div><div><b>${esc(c.name)}</b> <span class="vchip ${c.status === 'confirmed' ? 'ok' : c.status === 'firm lead' ? 'nur' : 'wat'}">${esc(c.status)}</span><div class="t">${[c.title, firm !== false ? c.firm : ''].filter(Boolean).map(esc).join(' · ')}</div><div class="cl">${cline(c)}</div>${c.note ? `<div class="t">${esc(c.note)}</div>` : ''}</div></div>`;
+const cline = (c) => [tel(c.phone), ...(c.emails && c.emails.length ? c.emails : c.email ? [c.email] : []).map((m) => `<a href="mailto:${esc(m)}">${esc(m)}</a>`), c.linkedin ? `<a href="${esc(c.linkedin)}" target="_blank" rel="noopener">LinkedIn</a>` : '', c.src ? slnk(c.src, 'source') : ''].filter(Boolean).join(' · ');
+const pcard = (c, firm) => `<div class="pc"><div class="av">${esc(ini(c.name))}</div><div><b>${esc(c.name)}</b> ${ev(c.status)}<div class="t">${[c.title, firm !== false ? c.firm : ''].filter(Boolean).map(esc).join(' · ')}</div><div class="cl">${cline(c)}</div>${c.note ? `<div class="t">${esc(c.note)}</div>` : ''}</div></div>`;
 const firmLine = (f) => f ? [tel(f.phone), ...(f.emails && f.emails.length ? f.emails : f.email ? [f.email] : []).map((m) => `<a href="mailto:${esc(m)}">${esc(m)}</a>`), f.web ? lnk('https://' + f.web, f.web) : '', f.address ? esc(f.address) : ''].filter(Boolean).join(' · ') : '';
 function roster(p) {
   return `<table class="ros"><thead><tr><th>Role</th><th>Firm</th><th>People and contacts</th><th>Status</th></tr></thead><tbody>${ROLES.map(([k, r, ask]) => { const v = (p.team || {})[k], kn = v && !/^unknown/i.test(v); if (!kn && (k === 'local' || k === 'interiors' && !p.team?.arch)) return '';
@@ -459,40 +556,56 @@ Would a short call next week be useful? I can send examples of hospitality terra
 Kind regards,
 `; };
 const email = (p) => { const r = reach(p); return `${r.email ? 'To: ' + r.email + '\n' : ''}Subject: ${subj(p)}\n\n${body(p)}`; };
+// The lead report in five collapsible sections, in the order a rep uses them (owner, 11 Dec 2026): Call → Why → Zones & sizing →
+// Team → Sources. Each section's open or closed state is kept in this browser; printing opens them all; the call bar stays pinned.
+const RSK = 'bromic-bd-rs';
+const rsState = () => { try { return JSON.parse(localStorage.getItem(RSK) || '{}') || {}; } catch (e) { return {}; } };
+const RS = [['call', 'Call'], ['why', 'Why'], ['zones', 'Zones & sizing'], ['team', 'Team'], ['sources', 'Sources']];
 function spr(id) {
   const p = PJ(id); if (!p) return '<p class="empty">Project not found.</p>' + homeBtn;
-  if (p) LASTM = p.m;
+  LASTM = p.m;
   const c = CITY(p.city), mk = M(p.m), [vt, vc] = VERDICT(p), st = trk(p.id), zname = (P.cities[p.city]?.zones || {})[p.z] || '';
-  const others = P.projects.filter((q) => q.id !== p.id && q.firms.some((f) => p.firms.some((g) => g[1] === f[1]))).slice(0, 6);
-  const r = reach(p), [wt, wcl] = wstat(p), nConf = (p.contacts || []).filter((x) => x.status === 'confirmed').length;
+  const others = ALL.filter((q) => q.id !== p.id && q.firms.some((f) => p.firms.some((g) => g[1] === f[1]))).slice(0, 6);
+  const r = reach(p), [wt, wcl] = wstat(p), nConf = (p.contacts || []).filter((x) => x.status === 'confirmed').length, rs = rsState();
+  const ext = (k) => H.spr.map((f) => { try { return (f(p) || {})[k] || ''; } catch (e) { return ''; } }).join('');
+  const sec = (k, title, lab, html) => `<details class="rs" data-rs="${k}" id="rs-${k}"${rs[k] === false ? '' : ' open'}><summary><h2>${title}</h2><span class="l">${lab || ''}</span><i class="chev" aria-hidden="true"></i></summary><div class="rsb">${html}${ext(k)}</div></details>`;
+  const call = `${p.first ? `<div class="spec"><b>Who to call and why.</b> ${esc(p.first)}</div>` : ''}
+   <section class="sg"><h3>Order of operations <span class="l">${p.zones.length ? 'zones ' + p.zones.map((z) => z.k).join(', ') : ''}</span></h3>${steps(p)}</section>
+   <section class="sg"><h3>First email <span class="l">draft</span></h3><pre class="mailx">${esc(email(p))}</pre><div class="acts noprint"><a class="ib" href="${esc(mailto(p, r.email))}">${IC.mail}<span>Open in mail</span></a><button class="ib" data-copyemail="${p.id}">${IC.copy}<span>Copy email</span></button></div></section>
+   <section class="sg noprint"><h3>My stage and notes <span class="l">synced with the team on Sync</span></h3><div class="trk">${stageSel(p.id)}<input type="text" data-trk="${p.id}" data-f="next" value="${esc(st.next)}" placeholder="Next step, e.g. send the 2D heating map" aria-label="Next step"><input type="date" data-trk="${p.id}" data-f="due" value="${esc(st.due)}" aria-label="Due date"><textarea data-trk="${p.id}" data-f="note" placeholder="Notes from calls and meetings" aria-label="Notes">${esc(st.note)}</textarea></div></section>`;
+  const why = `<div class="g2"><section><h3>Verdict <span class="l">${vt}</span></h3>${p.d ? `<p>${esc(p.d)}</p>` : ''}${p.o ? `<p><b>Outdoor programme:</b> ${esc(p.o)}</p>` : ''}</section>
+    <section><h3>Timeline</h3>${p.timeline.length ? `<ul class="tlv">${p.timeline.map((t) => `<li><b>${esc(t.d)}</b> ${esc(t.e)} ${t.src ? slnk(t.src, '', p) : ''}</li>`).join('')}${p.yr ? `<li class="win"><b>${(p.yr - 1.5).toFixed(0) === (p.yr - .5).toFixed(0) ? Math.floor(p.yr - 1) : Math.floor(p.yr - 1.5) + '–' + Math.floor(p.yr - .5)}</b> Spec window (assumed: 18 to 6 months before opening). ${NOW >= p.yr - 1.5 ? 'Open now.' : 'Not yet open.'}</li>` : ''}</ul>` : '<p class="empty">No dated milestones published.</p>'}</section></div>
+   ${p.hf ? `<section class="sg"><h3>Heat fit <span class="l">${p.hf}/10</span></h3><p class="sub" style="font-size:14px;margin:0 0 6px">How likely this project is to put in luxury outdoor heat, from what the record says. Each point:</p><ul class="hfl">${(p.hfw || []).map((x) => `<li class="${x[0] === '-' ? 'neg' : ''}">${esc(x)}</li>`).join('')}</ul></section>` : ''}
+   ${p.angle ? `<section class="sg"><h3>Design and revenue angle</h3><p>${esc(p.angle)}</p><p class="sub" style="font-size:14px">${c.climate ? esc(c.climate.text) + ' ' + slnk(c.climate.src) : ''}</p></section>` : ''}
+   <section class="sg"><h3>Project intel</h3>${p.facts.length ? `<div class="kpis">${p.facts.map((f) => `<div><b>${esc(f.k)}</b><span>${esc(f.v || '')} ${f.src ? slnk(f.src, '', p) : ''}</span></div>`).join('')}</div>` : '<p class="empty">No figures published.</p>'}</section>`;
+  const zones = `<section class="sg"><h3>Outdoor zones <span class="l">${p.zones.length}</span></h3>${schematic(p)}</section>${hpSec(p)}`;
+  const team = `<section class="sg"><h3>Project team <span class="l">${(p.contacts || []).length} people named · ${nConf} confirmed</span></h3>${roster(p)}<p class="sub" style="font-size:13px">Published work contacts, each linked to where the name and title were found. ${ev('confirmed')} a source ties the person to this project; ${ev('firm lead')} a principal or director, the best way in; ${ev('likely')} the right role at the firm. Titles and people move: check before calling.</p></section>
+   ${others.length ? `<section class="sg noprint"><h3>Same firms, other jobs <span class="l">${others.length}</span></h3><div class="fps">${others.map((q) => `<a href="#/p/${q.id}">${badge(q)} ${esc(q.n)} · ${esc(CITY(q.city).city)}</a>`).join('')}</div></section>` : ''}`;
+  const nOld = p.src.filter((u) => srcOld(u, p)).length;
+  const sources = `<section class="sg"><h3>Plans in the public domain <span class="l">${(p.plans || []).length || 'none found yet'}</span></h3>${(p.plans || []).length ? plansList(p.plans) + '<p class="sub" style="font-size:13px">Drawings and applications show where the terraces and roofs are: size the heat from them before the first call.</p>' : `<p class="empty">No planning application, permit or open-data record was found for this project in the research pass. Ask the architect for the current outdoor plans, or search ${esc(c.city)}'s planning portal.</p>`}</section>
+   ${p.verify ? `<section class="sg"><h3>To verify</h3><p>${esc(p.verify)}</p></section>` : ''}
+   <section class="sg"><h3>Sources <span class="l">${p.src.length}${nOld ? ` · ${nOld} more than 12 months old, dimmed` : ''}</span></h3><div class="src" style="columns:2;column-gap:28px">${p.src.map((u) => `<div style="margin-bottom:4px">${slnk(u, u.replace(/^https?:\/\/(www\.)?/, '').slice(0, 90), p)}</div>`).join('')}</div>
+   <p class="note">Researched ${esc(P.built || 'Dec 2026')} from public sources; check them before a call. A source is dated only where its address carries a year and month. Written with AI. Not reviewed.</p></section>`;
   return `<div class="crumbs noprint">${homeBtn}<a class="btn" href="#/pipe/${p.city}/hot">← ${esc(c.city)} pipeline</a><span class="sp"></span><button class="btn" onclick="print()">${IC.print} Print or PDF</button></div>
   <article class="spr">
-  <div class="sprh"><div><div class="lbl">Spec lead report · ${esc(c.city)}${zname ? ' · ' + esc(zname) : ''} · ${esc(mk.n)}</div><h1>${esc(p.n)}</h1><div class="sub">${esc(p.a)}</div>
-   <div class="ptags" style="margin-top:10px"><span class="vchip ${vc}">${vt}</span><span>${CAT[p.c]}</span><span>${esc(p.ph)}</span>${p.rv ? '<span>Renovation</span>' : ''}</div>
+  <div class="sprh"><div><div class="lbl">Spec lead report · ${esc(c.city)}${zname ? ' · ' + esc(zname) : ''} · ${esc(mk.n)}</div><h1>${esc(p.n)}${newDot(p)}</h1><div class="sub">${esc(p.a)}</div>
+   <div class="ptags" style="margin-top:10px"><span class="vchip ${vc}">${vt}</span>${phChip(p)}<span>${CAT[p.c]}</span>${p.rv ? '<span>Renovation</span>' : ''}</div>
    <p class="why big">${esc(p.why)}</p></div>
    ${who(p, true)}</div>
-  <div class="glance"><div><span>Heat fit</span><b>${p.hf || '—'}/10</b><small>propensity for luxury outdoor heat</small></div><div><span>Added</span><b>${esc(daTxt(p.da) || '—')}</b><small>to the pipeline</small></div><div><span>Opening</span><b>${esc(when(p))}</b><small>${esc(p.open || 'not published')}</small>${meter(p)}</div>
+  <div class="glance"><div><span>Heat fit</span><b>${p.hf || '–'}/10</b><small>propensity for luxury outdoor heat</small></div><div><span>Added</span><b>${esc(daTxt(p.da) || '–')}</b><small>to the pipeline</small></div><div><span>Opening</span><b>${esc(when(p))}</b><small>${esc(p.open || 'not published')}</small>${meter(p)}</div>
    <div><span>Spec window</span><b class="${wcl === 'now' ? 'hot' : ''}">${esc(wt)}</b><small>Heat is decided 18 to 6 months before opening</small></div>
    ${ownSel(p)}
    ${oppOf(p) ? `<div><span>Opportunity</span><b class="hot">${money(oppOf(p), oppOf(p).total)}</b><small>${oppOf(p).heaters} heaters with Affinity controls · from the ${esc(p.hp.basis === 'description' ? 'description' : 'plans')}</small></div>` : `<div><span>Outdoor zones</span><b>${p.zones.length || 'None'} ${p.zones.length ? '' : 'published'}</b><small>${esc([...new Set(p.zones.map((z) => z.type))].join(', ') || 'ask for the outdoor plans')}</small></div>`}
    <div><span>People named</span><b>${(p.contacts || []).length}</b><small>${nConf} confirmed on this project</small></div>
-   <div class="noprint"><span>My stage</span>${stageSel(p.id)}<small>${st.due ? 'Next: ' + esc(st.due) : 'Kept in this browser'}</small></div></div>
+   <div class="noprint"><span>My stage</span>${stageSel(p.id)}<small>${st.due ? 'Next: ' + esc(st.due) : 'Kept here, shared on Sync'}</small></div></div>
   <div class="sbar noprint"><b>${esc(p.n)}</b>${r.c ? `<span class="t">${esc(r.c.name)}</span>` : ''}<span class="sp"></span>${acts(p, r, false)}${stageSel(p.id)}</div>
-  <div class="g2 sg"><section><h3>Verdict <span class="l">${vt}</span></h3>${p.d ? `<p>${esc(p.d)}</p>` : ''}${p.o ? `<p><b>Outdoor programme:</b> ${esc(p.o)}</p>` : ''}${p.first ? `<div class="spec"><b>Who to call and why.</b> ${esc(p.first)}</div>` : ''}</section>
-   <section><h3>Outdoor zones <span class="l">${p.zones.length}</span></h3>${schematic(p)}</section></div>
-  ${hpSec(p)}
-  <section class="sg"><h3>Project team <span class="l">${(p.contacts || []).length} people named</span></h3>${roster(p)}<p class="sub" style="font-size:13px">Published work contacts, each linked to where the name and title were found. <b>Confirmed</b>: a source ties the person to this project; <b>firm lead</b>: a principal or director, the best way in; <b>likely</b>: the right role at the firm. Titles and people move: check before calling.</p></section>
-  <div class="g2 sg"><section><h3>Project intel</h3>${p.facts.length ? `<div class="kpis">${p.facts.map((f) => `<div><b>${esc(f.k)}</b><span>${esc(f.v || '')} ${f.src ? lnk(f.src) : ''}</span></div>`).join('')}</div>` : '<p class="empty">No figures published.</p>'}</section>
-   <section><h3>Timeline</h3>${p.timeline.length ? `<ul class="tlv">${p.timeline.map((t) => `<li><b>${esc(t.d)}</b> ${esc(t.e)} ${t.src ? lnk(t.src) : ''}</li>`).join('')}${p.yr ? `<li class="win"><b>${(p.yr - 1.5).toFixed(0) === (p.yr - .5).toFixed(0) ? Math.floor(p.yr - 1) : Math.floor(p.yr - 1.5) + '–' + Math.floor(p.yr - .5)}</b> Spec window (assumed: 18 to 6 months before opening). ${NOW >= p.yr - 1.5 ? 'Open now.' : 'Not yet open.'}</li>` : ''}</ul>` : '<p class="empty">No dated milestones published.</p>'}</section></div>
-  ${p.hf ? `<section class="sg"><h3>Heat fit <span class="l">${p.hf}/10</span></h3><p class="sub" style="font-size:14px;margin:0 0 6px">How likely this project is to put in luxury outdoor heat, from what the record says. Each point:</p><ul class="hfl">${(p.hfw || []).map((x) => `<li class="${x[0] === '-' ? 'neg' : ''}">${esc(x)}</li>`).join('')}</ul></section>` : ''}
-  ${p.angle ? `<section class="sg"><h3>Design and revenue angle</h3><p>${esc(p.angle)}</p><p class="sub" style="font-size:14px">${c.climate ? esc(c.climate.text) + ' ' + lnk(c.climate.src) : ''}</p></section>` : ''}
-  <section class="sg"><h3>Plans in the public domain <span class="l">${(p.plans || []).length || 'none found yet'}</span></h3>${(p.plans || []).length ? plansList(p.plans) + '<p class="sub" style="font-size:13px">Drawings and applications show where the terraces and roofs are: size the heat from them before the first call.</p>' : `<p class="empty">No planning application, permit or open-data record was found for this project in the research pass. Ask the architect for the current outdoor plans, or search ${esc(c.city)}'s planning portal.</p>`}</section>
-  <section class="sg"><h3>Order of operations <span class="l">${p.zones.length ? 'zones ' + p.zones.map((z) => z.k).join(', ') : ''}</span></h3>${steps(p)}</section>
-  ${others.length ? `<section class="sg noprint"><h3>Same firms, other jobs <span class="l">${others.length}</span></h3><div class="fps">${others.map((q) => `<a href="#/p/${q.id}">${badge(q)} ${esc(q.n)} · ${esc(CITY(q.city).city)}</a>`).join('')}</div></section>` : ''}
-  ${p.verify ? `<section class="sg"><h3>To verify</h3><p>${esc(p.verify)}</p></section>` : ''}
-  <section class="sg noprint"><h3>My notes <span class="l">this browser only</span></h3><div class="trk"><input type="text" data-trk="${p.id}" data-f="next" value="${esc(st.next)}" placeholder="Next step, e.g. send the 2D heating map"><input type="date" data-trk="${p.id}" data-f="due" value="${esc(st.due)}" aria-label="Due date"><textarea data-trk="${p.id}" data-f="note" placeholder="Notes from calls and meetings">${esc(st.note)}</textarea></div></section>
-  <section class="sg"><h3>Sources <span class="l">${p.src.length}</span></h3><div class="src" style="columns:2;column-gap:28px">${p.src.map((u) => `<div style="margin-bottom:4px">${lnk(u, u.replace(/^https?:\/\/(www\.)?/, '').slice(0, 90))}</div>`).join('')}</div>
-   <p class="note">Researched ${esc(P.built || 'Dec 2026')} from public sources; check them before a call. Written with AI. Not reviewed.</p></section></article>`;
+  <nav class="rsnav noprint" aria-label="Sections">${RS.map(([k, n]) => `<a href="#rs-${k}" data-rsgo="${k}">${n}</a>`).join('')}<button type="button" class="linkb" data-rsall>Open all</button></nav>
+  ${sec('call', 'Call', r.c ? esc(r.c.name) : 'who to reach first', call)}
+  ${sec('why', 'Why', esc(vt), why)}
+  ${sec('zones', 'Zones &amp; sizing', p.zones.length ? `${p.zones.length} zone${p.zones.length > 1 ? 's' : ''}${oppOf(p) ? ' · ' + oppOf(p).heaters + ' heaters' : ''}` : 'no zones published', zones)}
+  ${sec('team', 'Team', `${(p.contacts || []).length} people`, team)}
+  ${sec('sources', 'Sources', `${p.src.length} sources · ${(p.plans || []).length} plans`, sources)}
+  </article>`;
 }
 
 // ---------- events ----------
@@ -505,6 +618,7 @@ const csv = (scope) => {
 const toast = (m) => { let el = document.getElementById('toast'); if (!el) { el = document.createElement('div'); el.id = 'toast'; document.body.appendChild(el); } el.textContent = m; el.className = 'on'; clearTimeout(toast.t); toast.t = setTimeout(() => (el.className = ''), 2600); };
 function bind(rerender) {
   const v = document.getElementById('view');
+  RR = () => { const y = scrollY; rerender(); scrollTo(0, y); };
   const cxHi = (e, on) => { const g = e.target.closest && e.target.closest('.cx-n'); if (!g) return; const svg = g.closest('svg'), k = g.dataset.k; svg.classList.toggle('hi', on);
     svg.querySelectorAll('.cx-e').forEach((p) => p.classList.toggle('on', on && (p.dataset.a === k || p.dataset.b === k)));
     const ks = new Set([k]); if (on) svg.querySelectorAll('.cx-e.on').forEach((p) => { ks.add(p.dataset.a); ks.add(p.dataset.b); }); svg.querySelectorAll('.cx-n').forEach((n) => n.classList.toggle('on', on && ks.has(n.dataset.k))); };
@@ -512,59 +626,188 @@ function bind(rerender) {
   addEventListener('scroll', () => { const b = document.querySelector('.sbar'), g = document.querySelector('.glance'); if (b && g) b.classList.toggle('on', g.getBoundingClientRect().bottom < 0); }, { passive: true });
   v.addEventListener('submit', (e) => { const f = e.target.closest('form[data-asg-add]'); if (!f) return; e.preventDefault(); const n = f.n.value.trim(); if (!n) return; let id = slug(n), i = 2; while (REP(id)) id = slug(n) + '-' + i++; ASG.reps.push({ id, name: n, title: f.t.value.trim(), team: f.dataset.asgAdd }); aKeep(); rerender(); toast(n + ' added. Assign territories or opportunities below.'); });
   aLoad(rerender);
+  // Lead report sections: remember open or closed; printing opens every section.
+  v.addEventListener('toggle', (e) => { const d = e.target; if (!d.matches || !d.matches('details.rs')) return; const o = rsState(); o[d.dataset.rs] = d.open; try { localStorage.setItem(RSK, JSON.stringify(o)); } catch (_) { /* not kept */ } }, true);
+  addEventListener('beforeprint', () => document.querySelectorAll('details.rs').forEach((d) => { d.open = true; }));
+  const keepFocus = (id, fn) => { const el = document.getElementById(id), pos = el ? el.selectionStart : 0; fn(); const n = document.getElementById(id); if (n) { n.focus(); try { n.setSelectionRange(pos, pos); } catch (_) { /* not a text field */ } } };
   v.addEventListener('input', (e) => {
-    const t = e.target.closest('[data-trk]'); if (t && t.tagName !== 'SELECT') { const o = tload(), r = o[t.dataset.trk] = o[t.dataset.trk] || { stage: 'New', next: '', due: '', note: '' }; r[t.dataset.f] = t.value; tsave(o); }
+    const t = e.target.closest('[data-trk]'); if (t && t.tagName !== 'SELECT') { tset(t.dataset.trk, t.dataset.f, t.value); return; }
     if (e.target.id === 'gq') { const r = document.getElementById('gres'); if (r) r.innerHTML = search(e.target.value); return; }
-    if (e.target.id === 'cq') { CQ = e.target.value; const pos = e.target.selectionStart; rerender(); const n = document.getElementById('cq'); if (n) { n.focus(); n.setSelectionRange(pos, pos); } return; }
-    if (e.target.id === 'pq') { F.q = e.target.value; const pos = e.target.selectionStart; rerender(); const n = document.getElementById('pq'); if (n) { n.focus(); n.setSelectionRange(pos, pos); } }
+    if (e.target.id === 'cq') { keepFocus('cq', () => setF({ cq: e.target.value })); return; }
+    if (e.target.id === 'pq') keepFocus('pq', () => setF({ q: e.target.value }));
   });
   v.addEventListener('change', (e) => {
-    const t = e.target.closest('select[data-trk]'); if (t) { const o = tload(), r = o[t.dataset.trk] = o[t.dataset.trk] || { stage: 'New', next: '', due: '', note: '' }; r.stage = t.value; tsave(o); v.querySelectorAll(`select[data-trk="${t.dataset.trk}"]`).forEach((x) => { x.value = t.value; }); toast(`Stage set: ${t.value}. It is in My pipeline.`); return; }
-    if (e.target.id === 'scope') location.hash = `#/pipe/${e.target.value}/${e.target.dataset.tab}`;
-    if (e.target.id === 'ps') { F.s = e.target.value; rerender(); }
-    if (e.target.id === 'po') { F.o = e.target.value; rerender(); } if (e.target.id === 'pda') { F.da = e.target.value; rerender(); } if (e.target.id === 'pph') { F.ph = e.target.value; rerender(); } if (e.target.id === 'phf') { F.hf = +e.target.value; rerender(); }
-    if (e.target.id === 'ppl') { F.pl = e.target.checked; rerender(); } if (e.target.id === 'ppe') { F.pe = e.target.checked; rerender(); }
-    if (e.target.matches('select[data-as]')) { AS = e.target.value; rerender(); }
+    const t = e.target.closest('select[data-trk]'); if (t) { tset(t.dataset.trk, 'stage', t.value); v.querySelectorAll(`select[data-trk="${t.dataset.trk}"]`).forEach((x) => { x.value = t.value; }); toast(`Stage set: ${t.value}. It is in My pipeline; Sync shares it with the team.`); return; }
+    if (e.target.id === 'fmk' || e.target.id === 'fct') { location.hash = `#/pipe/${e.target.value}/${e.target.dataset.tab}${toQ()}`; return; }
+    if (e.target.id === 'fph') { setF({ ph: e.target.value }); return; }
+    if (e.target.id === 'fview') { if (e.target.value) location.hash = e.target.value; return; }
+    const id = e.target.id, val = e.target.value;
+    if (id === 'po') setF({ o: val, dir: '' }); if (id === 'pda') setF({ da: val }); if (id === 'phf') setF({ hf: +val });
+    if (id === 'ppl') setF({ pl: e.target.checked }); if (id === 'ppe') setF({ pe: e.target.checked, np: e.target.checked ? false : F.np }); if (id === 'pnp') setF({ np: e.target.checked, pe: e.target.checked ? false : F.pe });
+    if (e.target.matches('select[data-as]')) setF({ as: val });
     const ap = e.target.closest('select[data-asg-p],select[data-asg-t],select[data-asg-c]'); if (ap) { const [bag, k] = ap.dataset.asgP ? ['proj', ap.dataset.asgP] : ap.dataset.asgT ? ['terr', ap.dataset.asgT] : ['city', ap.dataset.asgC]; if (ap.value) ASG[bag][k] = ap.value; else delete ASG[bag][k]; aKeep(); const y = scrollY; rerender(); scrollTo(0, y); toast('Assigned. Publish to share with the team.'); }
   });
   v.addEventListener('click', async (e) => {
     const hm = e.target.closest('[data-hm]'); if (hm) { try { localStorage.setItem(MK, hm.dataset.hm); } catch (_) { /* not kept */ } rerender(); return; }
-    const kf = e.target.closest('[data-kf]'); if (kf) { const [a, b] = kf.dataset.kf.split(':'); if (a === 's') { F.s = b; F.cat = 'all'; F.q = ''; } if (a === 'fk') FK = b; if (a === 'ak') { AK = b; AN = 60; } const h = kf.getAttribute('href'); if (location.hash === h) { e.preventDefault(); rerender(); } return; }
-    const ss = e.target.closest('[data-sseg]'); if (ss) { SSEG = ss.dataset.sseg; v.querySelectorAll('[data-sseg]').forEach((x) => x.setAttribute('aria-pressed', x === ss)); const r = document.getElementById('gres'), g = document.getElementById('gq'); if (r && g) r.innerHTML = search(g.value); if (g) g.focus(); return; }
+    const fs = e.target.closest('[data-fset]'); if (fs) { const k = fs.dataset.fset; setF({ [k]: typeof FD[k] === 'boolean' ? fs.dataset.v === '1' : fs.dataset.v }); return; }
+    const so = e.target.closest('[data-sort]'); if (so) { const k = so.dataset.sort; setF(F.o === k ? { dir: F.dir === 'rev' ? '' : 'rev' } : { o: k, dir: '' }); return; }
+    if (e.target.closest('[data-saveview]')) { saveView(); return; }
+    const dv = e.target.closest('[data-delview]'); if (dv) { const x = views().find((w) => w.id === dv.dataset.delview); if (x && confirm(`Remove the saved view "${x.name}"?`)) { BDS.del('view', x.id); rerender(); } return; }
+    if (e.target.closest('[data-pmore]')) { PN += 60; RR(); return; }
+    const rg = e.target.closest('[data-rsgo]'); if (rg) { e.preventDefault(); const d = document.getElementById('rs-' + rg.dataset.rsgo); if (d) { d.open = true; d.scrollIntoView({ behavior: 'smooth', block: 'start' }); } return; }
+    if (e.target.closest('[data-rsall]')) { const ds = [...v.querySelectorAll('details.rs')], op = ds.some((d) => !d.open); ds.forEach((d) => { d.open = op; }); return; }
+    const ss = e.target.closest('[data-sseg]'); if (ss) { SSEG = ss.dataset.sseg; document.querySelectorAll('[data-sseg]').forEach((x) => x.setAttribute('aria-pressed', x.dataset.sseg === SSEG)); document.querySelectorAll('[data-sq]').forEach((g) => { const r = document.getElementById(g.dataset.sq); if (r) r.innerHTML = search(g.value); }); const g = ss.closest('.sbox') && ss.closest('.sbox').querySelector('[data-sq]'); if (g) g.focus(); return; }
     const sb = e.target.closest('[data-subseg]'); if (sb) { setSeg(sb.dataset.subseg); rerender(); return; }
-    const c = e.target.closest('[data-cat]'); if (c) { F.cat = c.dataset.cat; rerender(); return; }
+    const c = e.target.closest('[data-cat]'); if (c) { setF({ cat: c.dataset.cat }); return; }
     const jp = e.target.closest('[data-jump]'); if (jp) { e.preventDefault(); const el = document.getElementById(jp.dataset.jump); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
-    const kk = e.target.closest('[data-kk]'); if (kk) { KK = kk.dataset.kk; rerender(); return; }
-    const k = e.target.closest('[data-fk]'); if (k) { FK = k.dataset.fk; rerender(); return; }
-    const ak = e.target.closest('[data-ak]'); if (ak) { AK = ak.dataset.ak; AN = 60; rerender(); return; }
-    if (e.target.closest('[data-amore]')) { AN += 60; const y = scrollY; rerender(); scrollTo(0, y); return; }
+    const kk = e.target.closest('[data-kk]'); if (kk) { setF({ kk: kk.dataset.kk }); return; }
+    const k = e.target.closest('[data-fk]'); if (k) { setF({ fk: k.dataset.fk }); return; }
+    const ak = e.target.closest('[data-ak]'); if (ak) { AN = 60; setF({ ak: ak.dataset.ak }); return; }
+    if (e.target.closest('[data-amore]')) { AN += 60; RR(); return; }
     const ad = e.target.closest('[data-asg-del]'); if (ad) { const id = ad.dataset.asgDel, r = REP(id); if (r && confirm('Remove ' + r.name + '? Their territories and opportunities become unassigned.')) { ASG.reps = ASG.reps.filter((x) => x.id !== id); ['terr', 'city', 'proj'].forEach((b) => Object.keys(ASG[b]).forEach((k) => { if (ASG[b][k] === id) delete ASG[b][k]; })); aKeep(); rerender(); } return; }
     const ab = e.target.closest('[data-asg]'); if (ab) { const a = ab.dataset.asg; if (a === 'publish') aPublish(rerender); if (a === 'csv') aCsv(); if (a === 'discard' && confirm('Discard the changes not yet published?')) { ASGD = false; try { localStorage.removeItem(ASK); } catch (_) { /* none */ } ASG = aEmpty(); aLoad(rerender); rerender(); } return; }
     const x = e.target.closest('[data-export]'); if (x) { csv(x.dataset.export); return; }
     const cx = e.target.closest('[data-cexport]'); if (cx) { ccsv(cx.dataset.cexport); return; }
     const m = e.target.closest('[data-copyemail]'); if (m) { const t = email(PJ(m.dataset.copyemail)); try { await navigator.clipboard.writeText(t); toast('Email copied with the greeting and the address where published.'); } catch (_) { toast('Copy blocked by the browser.'); } }
   });
+  bindSearch(); bindSync(rerender); bindPanel();
+}
+// Saved views (owner, 11 Dec 2026): a name for the current URL, kept in the shared store (kind 'view'), so a view syncs to the team.
+function saveView() {
+  if (!window.BDS) return; const n = prompt('Name this view', scopeName(hpath().split('/')[2] || 'all') + (coreOn() ? ' · filtered' : ''));
+  if (!n || !n.trim()) return; const id = slug(n) + '-' + Date.now().toString(36);
+  BDS.put('view', id, { name: n.trim(), hash: location.hash, created: new Date().toISOString() }); toast(`Saved "${n.trim()}". It is on Home and in Saved views; Sync shares it.`); RR();
+}
+// ---------- Search anywhere (owner, 11 Dec 2026): "/" opens it on any page; results grouped by type; arrows move, Enter opens ----------
+function searchOverlay() {
+  let o = document.getElementById('sov'); if (o) return o;
+  o = document.createElement('div'); o.id = 'sov'; o.className = 'sov'; o.hidden = true; o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-label', 'Search the BD Hub');
+  o.innerHTML = `<div class="sovb">${searchBox(false, 'o')}<p class="sovh"><kbd>↑</kbd> <kbd>↓</kbd> to move · <kbd>Enter</kbd> to open · <kbd>Esc</kbd> to close</p></div>`;
+  document.body.appendChild(o); return o;
+}
+const openSearch = () => { if (/^#\/s(\?|$)/.test(location.hash)) { const g = document.getElementById('gq'); if (g) g.focus(); return; } const o = searchOverlay(); o.hidden = false; document.body.classList.add('sovon'); const g = document.getElementById('oq'); g.focus(); g.select(); };
+const closeSearch = () => { const o = document.getElementById('sov'); if (o && !o.hidden) { o.hidden = true; document.body.classList.remove('sovon'); } };
+function bindSearch() {
+  const items = (box) => [...box.querySelectorAll('a.sr, [data-go]')];
+  document.addEventListener('keydown', (e) => {
+    const t = e.target, typing = t && (/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName) || t.isContentEditable);
+    if (e.key === '/' && !typing && !e.metaKey && !e.ctrlKey && !e.altKey) { e.preventDefault(); openSearch(); return; }
+    if (e.key === 'Escape') { closeSearch(); closePanel(); return; }
+    const box = t && t.closest && t.closest('.sbox'); if (!box) return;
+    const res = box.querySelector('.gres'); if (!res) return; const l = items(res); if (!l.length) return;
+    const i = l.indexOf(t.closest('a.sr, [data-go]'));
+    if (e.key === 'ArrowDown') { e.preventDefault(); l[Math.min(l.length - 1, i + 1)].focus(); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); if (i <= 0) box.querySelector('[data-sq]').focus(); else l[i - 1].focus(); }
+    else if (e.key === 'Enter') { const go = t.closest('[data-go]'); if (go && go === t) { e.preventDefault(); location.hash = go.dataset.go; closeSearch(); } else if (t.matches('[data-sq]')) { e.preventDefault(); const f = l[0]; if (f) { location.hash = f.getAttribute('href') || f.dataset.go; closeSearch(); } } }
+  });
+  document.addEventListener('input', (e) => { const g = e.target.closest && e.target.closest('[data-sq]'); if (!g || g.id === 'gq') return; const r = document.getElementById(g.dataset.sq); if (r) r.innerHTML = search(g.value); });
+  document.addEventListener('click', (e) => {
+    const o = document.getElementById('sov'); if (o && !o.hidden) { if (e.target === o) { closeSearch(); return; } if (e.target.closest('#sov a[href^="#"]')) closeSearch(); const go = e.target.closest('#sov [data-go]'); if (go && !e.target.closest('a')) { location.hash = go.dataset.go; closeSearch(); } }
+    const so = e.target.closest('[data-opensearch]'); if (so) { e.preventDefault(); openSearch(); }
+    if (!o || o.hidden) { const go = e.target.closest('#view [data-go]'); if (go && !e.target.closest('a,button')) location.hash = go.dataset.go; }
+  });
+  document.addEventListener('click', (e) => { const ss = e.target.closest('#sov [data-sseg]'); if (!ss) return; SSEG = ss.dataset.sseg; document.querySelectorAll('[data-sseg]').forEach((x) => x.setAttribute('aria-pressed', x.dataset.sseg === SSEG)); const g = document.getElementById('oq'); if (g) { document.getElementById('ores').innerHTML = search(g.value); g.focus(); } });
+}
+// ---------- Sync: the shared store's panel (store.js) ----------
+function syncState() { if (!window.BDS) return ''; const n = BDS.pending(); return n ? `${n} to sync` : 'Synced'; }
+function bindSync(rerender) {
+  if (!window.BDS) return;
+  const badge = () => { const b = document.querySelector('[data-sync] .x'), n = BDS.pending(); if (b) b.textContent = n ? `Sync · ${n}` : 'Sync'; document.querySelectorAll('[data-sync]').forEach((x) => { x.classList.toggle('due', !!n); x.title = n ? `Sync: ${n} change${n === 1 ? '' : 's'} to share with the team` : 'Sync with the team'; x.setAttribute('aria-label', x.title); }); };
+  BDS.on(badge); badge();
+  BDS.loadPublished().then((n) => { if (n) { badge(); rerender(); } });
+  document.addEventListener('click', async (e) => {
+    const s = e.target.closest('[data-sync]'); if (s) { e.preventDefault(); syncPanel(); return; }
+    const a = e.target.closest('[data-sp]'); if (!a) return; const k = a.dataset.sp;
+    if (k === 'close') { closeSync(); return; }
+    if (k === 'now') { a.disabled = true; a.textContent = 'Syncing…'; try { const r = await BDS.sync(); if (r.ok) { toast(`Synced: ${r.pushed} sent, ${r.merged} received from the team.`); closeSync(); rerender(); } else { toast(r.reason === 'token' ? 'Add a GitHub token first.' : String(r.reason)); syncPanel(); } } catch (err) { toast('Sync failed: ' + (err.message || err) + '. Export JSON instead.'); syncPanel(); } return; }
+    if (k === 'token') { const t = document.getElementById('sp-tok'), w = document.getElementById('sp-who'), r = document.getElementById('sp-rem'); if (w && w.value.trim()) BDS.setMe(w.value); if (t && t.value.trim()) { BDS.setToken(t.value, r && r.checked); toast('Token kept in this browser.'); } syncPanel(); return; }
+    if (k === 'export') { BDS.exportJSON(); return; }
+    if (k === 'issue') { BDS.openIssue(); toast('Copied. Paste the JSON into the issue that opened.'); return; }
+    if (k === 'import') { const f = document.getElementById('sp-file'); if (f) f.click(); }
+  });
+  document.addEventListener('change', (e) => { if (e.target.id !== 'sp-file' || !e.target.files[0]) return; e.target.files[0].text().then((t) => { try { const n = BDS.importJSON(t); toast(`${n} record${n === 1 ? '' : 's'} merged.`); rerender(); syncPanel(); } catch (err) { toast('Not a BD Hub state file.'); } }); });
+}
+const closeSync = () => { const o = document.getElementById('syncp'); if (o) o.remove(); };
+function syncPanel() {
+  closeSync(); const n = BDS.pending(), ls = BDS.lastSync(), tok = BDS.hasToken();
+  const o = document.createElement('div'); o.id = 'syncp'; o.className = 'syncp'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-label', 'Sync with the team');
+  o.innerHTML = `<div class="spb"><button class="spx" data-sp="close" aria-label="Close">×</button><div class="lbl">Shared with the team</div><h2>Sync</h2>
+   <p class="sub">Stages, notes and saved views are kept in this browser the moment you make them. Sync merges them with the team's file (${esc(BDS.repo.path)}), newest change first.</p>
+   <div class="kstrip"><div><b>${n}</b><span>change${n === 1 ? '' : 's'} not yet synced</span></div><div><b>${ls ? esc(daTxt(ls.slice(0, 10))) : 'Never'}</b><span>last sync from here</span></div></div>
+   ${tok ? `<button class="btn pri" data-sp="now">Sync now</button>` : `<div class="spt"><label>Your name <input id="sp-who" value="${esc(BDS.me())}" placeholder="Shown on your changes"></label><label>GitHub token <input id="sp-tok" type="password" autocomplete="off" placeholder="Fine-grained, Contents: read and write"></label><label class="tg"><input id="sp-rem" type="checkbox" checked> Remember on this device</label><button class="btn pri" data-sp="token">Keep token</button><p class="sub sm">The same token the Content Hub's editor uses. Without one, export the file or send it as an issue.</p></div>`}
+   <div class="acts" style="margin-top:12px"><button class="btn" data-sp="export">Export JSON</button><button class="btn" data-sp="issue">Open an issue</button><button class="btn" data-sp="import">Import JSON</button><input id="sp-file" type="file" accept="application/json,.json" hidden></div></div>`;
+  o.addEventListener('click', (e) => { if (e.target === o) closeSync(); });
+  document.body.appendChild(o); const f = o.querySelector('button.pri, input'); if (f) f.focus();
+}
+// ---------- Map: a city's top three calls in a side panel, and pins shaded by spec-window urgency ----------
+const URGK = 'bromic-bd-urg';
+const urgOn = () => { try { return localStorage.getItem(URGK) === '1'; } catch (e) { return false; } };
+// 3: a window open or closing now · 2: a window opens within six months · 1: projects, later windows · 0: no projects
+const urg = (cityId) => { const l = ALL.filter((p) => p.city === cityId && p.s !== 'R' && segIn(p, seg())); if (!l.length) return 0;
+  if (l.some((p) => wstat(p)[1] === 'now')) return 3; if (l.some((p) => p.yr && p.yr - 1.5 > NOW && p.yr - 1.5 <= NOW + .5)) return 2; return 1; };
+const URGL = ['No projects yet', 'Later windows', 'A window opens within 6 months', 'A window open or closing now'];
+const urgToggle = () => `<button type="button" class="lg urgb" data-urg aria-pressed="${urgOn()}"><i class="k u3"></i>Shade by spec window</button>`;
+const urgKey = () => urgOn() ? `<div class="wkey ukey">${[3, 2, 1, 0].map((u) => `<span><i class="k pinu u${u}"></i>${URGL[u]}</span>`).join('')}</div>` : '';
+const closePanel = () => { const o = document.getElementById('cpan'); if (o) o.remove(); document.querySelectorAll('.pin.sel,.wpn.sel').forEach((x) => x.classList.remove('sel')); };
+function cityPanel(id) {
+  closePanel(); const c = CITY(id); if (!c.id) return;
+  const l = ALL.filter((p) => p.city === id && segIn(p, seg())), A = l.filter((p) => p.s !== 'R').sort((a, b) => score(b) - score(a)), top = A.slice(0, 3), u = urg(id);
+  const o = document.createElement('aside'); o.id = 'cpan'; o.className = 'cpan'; o.setAttribute('aria-label', c.city + ': top calls');
+  o.innerHTML = `<button class="spx" data-cpx aria-label="Close">×</button><div class="lbl">${esc((M(c.m) || {}).n || '')} · Priority ${c.priority}</div><h2>${esc(c.city)}</h2>
+   <p class="sub sm"><i class="k pinu u${u}"></i> ${URGL[u]} · ${A.length} active · ${A.filter((p) => p.s === 'A').length} priority A · ${A.filter((p) => (p.contacts || []).length).length} with a contact</p>
+   <h3 class="cph">Top calls</h3>${top.length ? cards(top, { ranked: true }) : '<p class="empty">No projects researched here yet.</p>'}
+   <div class="acts" style="margin-top:12px">${P.cities[id] ? `<a class="btn pri" href="#/pipe/${id}/hot">City pipeline</a>` : ''}<a class="btn" href="#/c/${id}/${seg() === 'res' ? 'residential' : 'commercial'}">City plan</a></div>`;
+  document.body.appendChild(o); o.querySelector('.spx').focus();
+  document.querySelectorAll(`.pin[data-c="${id}"],.wpn[data-c="${id}"]`).forEach((x) => x.classList.add('sel'));
+}
+function bindPanel() {
+  document.addEventListener('click', (e) => {
+    if (e.target.closest('[data-cpx]')) { closePanel(); return; }
+    const ub = e.target.closest('[data-urg]'); if (ub) { try { localStorage.setItem(URGK, urgOn() ? '0' : '1'); } catch (_) { /* not kept */ } RR(); return; }
+    const pin = e.target.closest('.map .pin, .wmap .wpn'); if (pin) { e.preventDefault(); e.stopPropagation(); cityPanel(pin.dataset.c); return; }
+    const cp = document.getElementById('cpan'); if (cp && !cp.contains(e.target) && !e.target.closest('.map,.wmap')) closePanel();
+    if (cp && e.target.closest('#cpan a[href^="#/"]')) closePanel();
+  }, true);
+}
+// Tables (owner, 11 Dec 2026): every table sorts by a click on its column; under 600px each row becomes a card with its labels.
+function enhance(root) {
+  (root || document).querySelectorAll('table').forEach((t) => {
+    if (t.dataset.enh) return; t.dataset.enh = '1'; const hs = [...(t.tHead ? t.tHead.rows[0].cells : [])]; if (!hs.length) return;
+    if (!t.classList.contains('nocard')) { t.classList.add('cardt'); [...t.tBodies].forEach((b) => [...b.rows].forEach((r) => [...r.cells].forEach((c, i) => { if (!c.hasAttribute('data-l')) c.setAttribute('data-l', (hs[i] && hs[i].textContent.trim()) || ''); }))); }
+    if (t.classList.contains('nosort') || !t.tBodies[0] || t.tBodies[0].rows.length < 2) return;
+    hs.forEach((h, i) => { if (!h.textContent.trim()) return; const b = document.createElement('button'); b.type = 'button'; b.className = 'thb'; b.innerHTML = h.innerHTML; h.textContent = ''; h.appendChild(b);
+      b.addEventListener('click', () => { const cur = h.getAttribute('aria-sort'), rows = [...t.tBodies[0].rows], key = (r) => { const c = r.cells[i]; if (!c) return ''; const v = c.dataset.v != null ? c.dataset.v : c.textContent.trim(); if (/^\d{4}-\d\d/.test(v)) return v; const n = parseFloat(String(v).replace(/^[^\d-]*(?=\d)/, '').replace(/,/g, '')); return /^\s*[^\w]{0,4}-?\d/.test(v) && isFinite(n) ? n : String(v).toLowerCase(); };
+        const num = rows.some((r) => typeof key(r) === 'number'), dir = cur ? (cur === 'ascending' ? -1 : 1) : (num ? -1 : 1);
+        rows.sort((a, b) => { const x = key(a), y = key(b); if (x === y) return 0; if (x === '' || y === '') return x === '' ? 1 : -1; return (x < y ? -1 : 1) * dir; }).forEach((r) => t.tBodies[0].appendChild(r));
+        hs.forEach((o) => o.removeAttribute('aria-sort')); h.setAttribute('aria-sort', dir === 1 ? 'ascending' : 'descending'); }); });
+  });
 }
 
 // ---------- Today (home): the calls that can change a spec this week, and my follow-ups ----------
 const MK = 'bromic-sales-hub-market';
 const myMkt = () => { try { return localStorage.getItem(MK) || 'all'; } catch (e) { return 'all'; } };
-const cc = (p) => { const [wt, wcl] = wstat(p);
-  return `<article class="cc${p.wc ? ' wc' : ''}"><div class="cch">${badge(p)}<span class="t-w ${wcl}">${esc(wt)}</span></div>
-   <a class="ccn" href="#/p/${p.id}">${esc(p.n)}</a><div class="pa">${esc(CITY(p.city).city)} · ${CAT[p.c]} · ${esc(when(p))}</div>${meter(p)}
-   ${p.why ? `<p class="ccw">${esc(p.why)}</p>` : ''}${who(p)}<a class="ccr" href="#/p/${p.id}">Lead report →</a></article>`; };
-function today() {
+// Home (owner, 11 Dec 2026: "Home too long"): three blocks, My calls today · My market at a glance · Search.
+// "My calls today" is filled by the next phase's daily call list (H.homeCalls); until then it shows the calls that can change a spec.
+function homeCalls() {
   skiCheck();
-  const mk = myMkt(), ms = SH.markets.filter((m) => P.projects.some((p) => p.m === m.id)), inM = (p) => mk === 'all' || p.m === mk;
+  const mk = myMkt(), inM = (p) => mk === 'all' || p.m === mk, own = H.homeCalls && H.homeCalls(mk);
   const top = active().filter(inM).sort((a, b) => score(b) - score(a)).slice(0, 6);
-  const t = tload(), fol = Object.keys(t).filter((id) => PJ(id) && inM(PJ(id)) && t[id].due && !['Won', 'Lost'].includes(t[id].stage)).sort((a, b) => t[a].due.localeCompare(t[b].due)).slice(0, 6);
-  const d0 = new Date().toISOString().slice(0, 10), A = active().filter(inM);
-  return `<div class="mchips" role="group" aria-label="My market"><span class="lbl" style="color:var(--steel)">My market</span>${[['all', 'All'], ...ms.map((m) => [m.id, m.n])].map(([k, n]) => `<button class="cat" data-hm="${k}" aria-pressed="${mk === k}">${esc(n)}</button>`).join('')}${window.YACHT ? '<a class="cat" href="#/y" style="text-decoration:none">Marine</a>' : ''}</div>
-  <div class="kstrip">${[[A.filter((p) => p.wc).length, 'window closing', `#/pipe/${mk}/projects`, 's:wc'], [A.filter((p) => p.s === 'A').length, 'priority A', `#/pipe/${mk}/projects`, 's:A'], [retro().filter(inM).length, 'retrofit', `#/pipe/${mk}/retrofit`, ''], [P.projects.filter(inM).reduce((n, p) => n + (p.contacts || []).length, 0), 'people to call', `#/pipe/${mk}/contacts`, ''], [Object.keys(t).filter((id) => PJ(id) && inM(PJ(id))).length, 'in my pipeline', `#/pipe/${mk}/tracker`, '']].map(([n, l, h, kf]) => `<a href="${h}"${kf ? ` data-kf="${kf}"` : ''}><b>${n}</b><span>${l}</span></a>`).join('')}</div>
-  <section class="today"><div class="th"><div><div class="lbl">This week</div><h2>Calls that can change a spec</h2></div><a class="btn" href="#/pipe/${mk}/hot">Full hot list →</a></div>
-   <div class="cgrid">${top.map(cc).join('') || '<p class="empty">No projects researched in this market yet.</p>'}</div></section>
-  <section class="today"><div class="th"><div><div class="lbl">Follow-ups</div><h2>My next steps</h2></div><a class="btn" href="#/pipe/${mk}/tracker">My pipeline →</a></div>
-   ${fol.length ? `<div class="due">${fol.map((id) => `<a href="#/p/${id}" class="${t[id].due < d0 ? 'late' : ''}"><b>${esc(t[id].due)}</b><span>${esc(t[id].next || 'Next step')}</span><em>${esc(PJ(id).n)} · ${esc(t[id].stage)}</em></a>`).join('')}</div>` : '<p class="empty">Nothing due. Set a stage and a next step on any lead report and it shows here.</p>'}</section>`;
+  const t = tload(), fol = Object.keys(t).filter((id) => PJ(id) && inM(PJ(id)) && t[id].due && !['Won', 'Lost'].includes(t[id].stage)).sort((a, b) => t[a].due.localeCompare(t[b].due)).slice(0, 5);
+  const d0 = new Date().toISOString().slice(0, 10);
+  return `<section class="today hb" id="calls"><div class="th"><div><div class="lbl">Today${mk === 'all' ? '' : ' · ' + esc((M(mk) || {}).n || '')}</div><h2>My calls today</h2></div><a class="btn" href="#/pipe/${mk}/hot">Full hot list →</a></div>
+   ${own || (top.length ? cards(top, { ranked: true }) : '<p class="empty">No projects researched in this market yet. Choose another market below.</p>')}
+   ${fol.length ? `<div class="fol"><div class="lbl" style="color:var(--steel)">My next steps</div><div class="due">${fol.map((id) => `<a href="#/p/${id}" class="${t[id].due < d0 ? 'late' : ''}"><b>${esc(t[id].due)}</b><span>${esc(t[id].next || 'Next step')}</span><em>${esc(PJ(id).n)} · ${esc(t[id].stage)}</em></a>`).join('')}</div></div>` : ''}</section>`;
+}
+function glance() {
+  const mk = myMkt(), ms = SH.markets.filter((m) => P.projects.some((p) => p.m === m.id)), inM = (p) => mk === 'all' || p.m === mk;
+  const A = active().filter(inM), t = tload(), vs = views(), nCity = new Set(A.map((p) => p.city)).size;
+  const ext = H.home.map((f) => { try { return f(mk) || ''; } catch (e) { return ''; } }).join('');
+  return `<section class="today hb" id="glance"><div class="th"><div><div class="lbl">At a glance</div><h2>My market</h2></div><span class="acts"><a class="btn" href="${mk === 'all' ? '#/markets' : '#/m/' + mk + '/commercial'}">${mk === 'all' ? 'Markets &amp; segments' : esc((M(mk) || {}).n) + ' plan'} →</a></span></div>
+   <div class="mchips" role="group" aria-label="My market"><span class="lbl" style="color:var(--steel)">My market</span>${[['all', 'All'], ...ms.map((m) => [m.id, m.n])].map(([k, n]) => `<button class="cat" data-hm="${k}" aria-pressed="${mk === k}">${esc(n)}</button>`).join('')}${window.YACHT ? '<a class="cat" href="#/y" style="text-decoration:none">Marine</a>' : ''}</div>
+   <div class="kstrip">${[[A.length, 'active projects', `#/pipe/${mk}/projects`], [A.filter((p) => p.wc).length, 'window closing', `#/pipe/${mk}/projects?s=wc`], [A.filter((p) => p.s === 'A').length, 'priority A', `#/pipe/${mk}/projects?s=A`], [retro().filter(inM).length, 'retrofit', `#/pipe/${mk}/retrofit`], [P.projects.filter(inM).reduce((n, p) => n + (p.contacts || []).length, 0), 'people to call', `#/pipe/${mk}/contacts`], [Object.keys(t).filter((id) => PJ(id) && inM(PJ(id))).length, 'in my pipeline', `#/pipe/${mk}/tracker`], [nCity, 'cities with projects', mk === 'all' ? '#/markets' : `#/m/${mk}/commercial`]].map(([n, l, h]) => `<a href="${h}"><b>${n.toLocaleString()}</b><span>${l}</span></a>`).join('')}</div>
+   ${thin(A, `#/pipe/${mk}/projects?np=1`)}
+   ${ext}
+   <div class="svl"><span class="lbl" style="color:var(--steel)">Saved views</span>${vs.length ? vs.map((v) => `<span class="svc"><a href="${esc(v.hash)}">${esc(v.name)}</a><button type="button" data-delview="${esc(v.id)}" aria-label="Remove ${esc(v.name)}">×</button></span>`).join('') : '<span class="t">None yet. Filter any pipeline tab and choose Save view; the link is shareable too.</span>'}</div></section>`;
 }
 // ---------- Search: projects, people, firms, cities ----------
 function search(q) {
@@ -579,7 +822,7 @@ function search(q) {
   const fs = P.firms.filter((f) => fIn(f) && has(f.n)).slice(0, 6), cs = SH.cities.filter((c) => (SSEG !== 'ski' || c.ski) && has(c.city)).slice(0, 4);
   const g = (t, n, h) => n ? `<div class="sg2"><div class="lbl" style="color:var(--steel)">${t} <small>${n}</small></div>${h}</div>` : '';
   const out = g('Projects', prAll.length, pr.map((p) => `<a class="sr" href="#/p/${p.id}">${badge(p)}<span><b>${esc(p.n)}</b><small>${esc(CITY(p.city).city)} · ${segOf(p) === 'ski' ? 'Ski resort · ' : ''}${esc(CAT[p.c] || '')} · ${esc(when(p))}</small></span></a>`).join(''))
-    + g('People', ppl.length, ppl.slice(0, 10).map(({ c, p, f }) => `<div class="sr"><div class="av">${esc(ini(c.name))}</div><span><a href="${p ? '#/p/' + p.id : '#/f/' + encodeURIComponent(f.k)}"><b>${esc(c.name)}</b></a><small>${[c.title, c.firm, p && p.n].filter(Boolean).map(esc).join(' · ')}</small></span><span class="sact">${c.phone ? `<a class="ib call" href="tel:${esc(c.phone.replace(/[^+\d]/g, ''))}" aria-label="Call ${esc(c.name)}">${IC.tel}</a>` : ''}${c.email ? `<a class="ib" href="mailto:${esc(c.email)}" aria-label="Email ${esc(c.name)}">${IC.mail}</a>` : ''}</span></div>`).join(''))
+    + g('People', ppl.length, ppl.slice(0, 10).map(({ c, p, f }) => `<div class="sr" tabindex="0" data-go="${p ? '#/p/' + p.id : '#/f/' + encodeURIComponent(f.k)}"><div class="av">${esc(ini(c.name))}</div><span><b>${esc(c.name)}</b> ${ev(c.status || 'firm lead')}<small>${[c.title, c.firm, p && p.n].filter(Boolean).map(esc).join(' · ')}</small></span><span class="sact">${c.phone ? `<a class="ib call" href="tel:${esc(c.phone.replace(/[^+\d]/g, ''))}" aria-label="Call ${esc(c.name)}">${IC.tel}</a>` : ''}${c.email ? `<a class="ib" href="mailto:${esc(c.email)}" aria-label="Email ${esc(c.name)}">${IC.mail}</a>` : ''}</span></div>`).join(''))
     + g('Firms', fs.length, fs.map((f) => `<a class="sr" href="#/f/${encodeURIComponent(f.k)}"><div class="av fa">${esc(ini(f.n))}</div><span><b>${esc(f.n)}</b><small>${esc(f.kind.join(', ') || 'Firm')} · ${f.projects.length} project${f.projects.length === 1 ? '' : 's'} · ${f.cities.map((c) => esc(CITY(c).city)).join(', ')}</small></span></a>`).join(''))
     + g('Cities', cs.length, cs.map((c) => `<a class="sr" href="#/c/${c.id}/${SSEG === 'res' ? 'residential' : 'commercial'}"><span><b>${esc(c.city)}</b><small>${esc(M(c.m).n)}${P.cities[c.id] ? ' · ' + SP.filter((p) => p.city === c.id).length + ' projects' : ''}</small></span></a>`).join(''));
   return out || `<p class="empty">Nothing matches "${esc(q)}"${SSEG === 'all' ? '' : ' in ' + SSEGS.find((x) => x[0] === SSEG)[1].toLowerCase()}.</p>`;
@@ -590,7 +833,7 @@ let SSEG = 'all';
 const SSEGS = [['all', 'All'], ['com', 'Commercial'], ['res', 'Residential'], ['ski', 'Commercial · Ski resorts']];
 const sChips = () => `<div class="sseg" role="group" aria-label="Search in">${SSEGS.map(([k, n]) => `<button type="button" class="cat" data-sseg="${k}" aria-pressed="${SSEG === k}">${n}</button>`).join('')}</div>`;
 const SEGW = { H: 'hotel hotels hospitality resort', R: 'restaurant restaurants dining', M: 'multifamily apartments residences branded', S: 'senior living aged care', W: 'workplace office offices', C: 'club clubs golf', V: 'venue venues food hall', P: 'mixed-use mixed use', L: 'luxury home homes house residential' };
-const searchBox = (auto) => `<div class="gsearch">${IC.srch}<input id="gq" type="search" placeholder="Search a project, person, firm or city" aria-label="Search the BD Hub" autocomplete="off"${auto ? ' autofocus' : ''}></div>${sChips()}<div id="gres" class="gres" aria-live="polite"></div>`;
+const searchBox = (auto, px = 'g') => `<div class="sbox"><div class="gsearch">${IC.srch}<input id="${px}q" data-sq="${px}res" type="search" placeholder="Search a project, person, firm or city" aria-label="Search the BD Hub" autocomplete="off"${auto ? ' autofocus' : ''}><kbd class="skey" title="Press / on any page">/</kbd></div>${sChips()}<div id="${px}res" class="gres" aria-live="polite"></div></div>`;
 // ---------- Firm page: one relationship, every job ----------
 // A firm page puts the market the rep came from first.
 // Which market a person belongs to: the project they were found on, else a city named in their title or note.
@@ -612,13 +855,14 @@ function firm(k) {
     return `<section class="sg mkt"><h2>${esc(mName(m))} <small>${P1.length} project${P1.length === 1 ? '' : 's'}${A1.length ? ` · ${A1.length} more active` : ''} · ${C1.length} ${C1.length === 1 ? 'person' : 'people'}</small></h2>
      ${offs.length ? `<p class="sub" style="font-size:14px;margin:0 0 10px">${offs.map(([c, l]) => offLine(c, l)).join(' &nbsp;·&nbsp; ')}</p>` : ''}
      <h3>People</h3>${C1.length ? `<div class="pgrid">${C1.map((c) => pcard(c, false)).join('')}</div>` : `<p class="empty">No one named for ${esc(mName(m))} yet. ${wide.length ? 'Start with the firm-wide contacts below and ask for the person who runs this market.' : 'Ask the main line for the person who leads hospitality or outdoor work here.'}</p>`}
-     ${P1.length ? `<h3>Projects in the pipeline</h3><div class="plist">${P1.map((p) => row(p)).join('')}</div>` : ''}
+     ${P1.length ? `<h3>Projects in the pipeline</h3>${cards(P1)}` : ''}
      ${A1.length ? `<h3>Other active projects <span class="l">not yet in the pipeline</span></h3>${actTable(A1)}` : ''}</section>`; };
   const keyMk = K ? K.markets.map(mName) : [], also = mk.filter((m) => !(K && K.markets.includes(m))).map(mName);
   return `<div class="crumbs">${homeBtn}<a class="btn" href="#/pipe/${LASTM || 'all'}/firms">← Firm roll-up</a></div>
   <div class="head"><div><div class="lbl">${esc(f.kind.join(' · ') || 'Firm')}${ka ? ' · key account' : ''}</div><h1 style="font-size:clamp(32px,4vw,48px)">${esc(f.n)}</h1><div class="sub">${esc(f.focus || '')}</div>${firmLine(f) ? `<div class="cl" style="margin-top:8px;font-size:15px">${firmLine(f)}</div>` : ''}</div>
    <div class="stats"><div><b>${ps.length + act.length}</b><span>projects</span></div><div><b>${mk.length}</b><span>market${mk.length === 1 ? '' : 's'}</span></div><div><b>${ppl.length}</b><span>people</span></div></div></div>
   ${K ? `<div class="spec" style="margin-bottom:18px"><b>Key account in ${esc(keyMk.join(', '))}${K.kind === 'architect' ? ' (architect / designer)' : ' (owner / operator)'}.</b> ${fit(K.fit)} ${esc(K.why || '')}${K.seg ? ` <span class="t">Work: ${esc(K.seg)}.</span>` : ''}${K.hq ? ` <span class="t">HQ ${esc(K.hq)}${K.offices.length ? '; offices ' + esc(K.offices.join(', ')) : ''}.</span>` : ''}${also.length ? ` <span class="t">Also on jobs in ${esc(also.join(', '))}: each market below has its own office and people.</span>` : ''}</div>` : ka ? `<div class="spec" style="margin-bottom:18px"><b>Key account.</b> ${ps.length} jobs in ${f.cities.length} cities${mk.length > 1 ? ` across ${mk.length} markets` : ''}: one owner, one pitch, a single standard for outdoor heat across the portfolio. Each market below has its own office and people.</div>` : ''}
+  ${H.firm.map((fn) => { try { return fn(f) || ''; } catch (e) { return ''; } }).join('')}
   ${mk.length > 1 ? `<div class="fbar"><span class="cats">${mk.map((m) => `<a class="cat" href="#mk-${m}" data-jump="mk-${m}">${esc(mName(m))}</a>`).join('')}</span></div>` : ''}
   ${mk.map((m) => sec(m).replace('<section class="sg mkt">', `<section class="sg mkt" id="mk-${m}">`)).join('')}
   ${wide.length ? `<section class="sg"><h3>Firm-wide <span class="l">no office named in the source</span></h3><div class="pgrid">${wide.map((c) => pcard(c, false)).join('')}</div></section>` : ''}
@@ -788,8 +1032,8 @@ async function aPublish(rerender) {
 // City page: the city's pipeline in brief
 function cityBlock(cityId) {
   const l = P.projects.filter((p) => p.city === cityId); if (!l.length) return '';
-  const top = l.filter((p) => p.s !== 'R').sort((a, b) => score(b) - score(a)).slice(0, 5);
-  return `<section style="margin-top:26px"><h3>Spec pipeline <span class="l">${l.length} projects</span></h3><div class="plist">${top.map((p, i) => row(p, i + 1)).join('')}</div><div class="crumbs" style="margin-top:12px"><a class="btn pri" href="#/pipe/${cityId}/hot">Open the ${esc(CITY(cityId).city)} pipeline</a><a class="btn" href="#/pipe/${cityId}/firms">Firm roll-up</a></div></section>`;
+  const top = l.filter((p) => p.s !== 'R').sort((a, b) => score(b) - score(a)).slice(0, 6);
+  return `<section style="margin-top:26px"><h3>Spec pipeline <span class="l">${l.length} projects</span></h3>${thin(l, '#/pipe/' + cityId + '/projects?np=1')}${cards(top, { ranked: true })}<div class="crumbs" style="margin-top:12px"><a class="btn pri" href="#/pipe/${cityId}/hot">Open the ${esc(CITY(cityId).city)} pipeline</a><a class="btn" href="#/pipe/${cityId}/firms">Firm roll-up</a></div></section>`;
 }
 
 // Country PDF (owner, 9 Dec 2026: "export the entire country details in pdf"): every city's projects, teams and people, printed from ALL segments.
@@ -806,5 +1050,5 @@ function pdfFirms(m) {
   const fs = P.firms.filter((f) => n[f.k]).sort((a, b) => (b.key ? 1 : 0) - (a.key ? 1 : 0) || n[b.k] - n[a.k]).slice(0, 30);
   return fs.length ? `<div class="xwrap"><table class="xtab"><thead><tr><th>Firm</th><th>Kind</th><th>Projects</th><th>Contact</th></tr></thead><tbody>${fs.map((f) => `<tr><td><b>${esc(f.n)}</b>${f.key ? ' <small>key account</small>' : ''}</td><td>${esc((f.kind || []).join(', '))}</td><td>${n[f.k]}</td><td>${esc([f.phone, f.web].filter(Boolean).join(' · '))}</td></tr>`).join('')}</tbody></table></div>` : '';
 }
-window.PV = { cxChart, cxOrder, ALL, skiCheck, pdfCity, pdfFirms, manager, seg, setSeg, oppOf, money, pipe, spr, bind, cityBlock, today, search, searchBox, firm, myMkt, count: (f) => P.projects.filter(f).length, has: (c) => !!P.cities[c] };
+window.PV = { card, cards, ev, slnk, thin, isNew, upd, hooks: H, enhance, urg, urgOn, urgToggle, urgKey, cityPanel, openSearch, homeCalls, glance, views, toQ, syncState, today: homeCalls, cxChart, cxOrder, ALL, skiCheck, pdfCity, pdfFirms, manager, seg, setSeg, oppOf, money, pipe, spr, bind, cityBlock, search, searchBox, firm, myMkt, count: (f) => P.projects.filter(f).length, has: (c) => !!P.cities[c] };
 })();
