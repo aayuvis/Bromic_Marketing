@@ -1822,7 +1822,7 @@
       <div class="mg-col"><span class="label">Brand</span>${lk('#/campaigns', 'Campaigns', 'Get Bromic: films, receipts, concept bank, trade and the audit')}${lk('#/images', 'Image Library', 'Every Bromic photograph and render', H.images.length)}${(HUB.icons || []).length ? lk('#/icons', 'Icon Library', 'The Bromic icon set, SVG and PNG', HUB.icons.length) : ''}</div>
       <div class="mg-col"><span class="label">Films</span>${lk('decks/video/Tungsten-Series-II-Recess-Airflow-3D-Reels.mp4', 'Recess Kit Reels', '32 s, 9:16, US voice', null, vid('Tungsten-Series-II-Recess-Airflow-3D-Reels.mp4'))}${lk('decks/video/Tungsten-Series-II-Recess-Airflow-3D-Reels-AU.mp4', 'Recess Kit Reels · Australia', '32 s, 9:16, Australian voice', null, vid('Tungsten-Series-II-Recess-Airflow-3D-Reels-AU.mp4'))}</div>`;
     const nItems = H.items.filter(awaiting).length, nImg = (HUB.review || []).filter((r) => r.status === 'pending').length;
-    const R = $('#mega-review'); if (R) R.innerHTML = `<div class="mg-col"><span class="label">Review</span>${lk('#/todo', 'Content To Review', 'Case studies and articles awaiting approval, facts to confirm, feedback', nItems)}${lk('#/approvals', 'Image Approvals', 'Generated images and videos for sign-off', nImg || null)}</div>
+    const R = $('#mega-review'); if (R) R.innerHTML = `<div class="mg-col"><span class="label">Review</span>${lk('#/todo', 'Content To Review', 'Case studies and articles awaiting approval, facts to confirm, feedback', nItems)}${lk('#/approvals', 'Image Approvals', 'Generated images and videos for sign-off', nImg || null)}${lk('#/prompter', 'Claude Prompter', 'Draft new content, give feedback on a lead, import leads')}</div>
       <div class="mg-col mg-minor"><span class="label">Team</span><a href="#/team">Working pages</a><a href="#/journey">Buyer journey map</a><a href="#/assets">Asset backlog</a><a href="#/sources">Sources</a><a href="#/site">bromic.com</a><a href="#/library">All content</a></div>`;
     const rn = $('#review-n'); if (rn) rn.textContent = nItems + nImg;
   }
@@ -1850,11 +1850,11 @@
     // Which tab is lit: Home · Knowledge · Downloads · Case Studies · Sales & Retail · Brand ▾ · Review ▾ (the team pages sit under Review).
     const itR = p === 'item' && ITEM[decodeURIComponent(a || '')];
     const itTab = !itR ? '' : shelfOf(itR) === 'internal' ? 'todo' : ['article', 'kb', 'blog', 'tool'].includes(itR.type) ? 'knowledge' : itR.type === 'case-study' ? 'cases' : ['sales-kit', 'spec-kit'].includes(itR.type) ? 'retail' : hasPdf(itR) ? 'papers' : '';
-    const tab = { '': 'home', item: itTab, library: '', tool: 'knowledge', whitepapers: 'papers', trends: 'papers', guides: 'papers', icons: 'brand', images: 'brand', pm: 'brand', campaigns: 'brand', approvals: 'todo', team: 'todo', journey: 'todo', assets: 'todo', sources: 'todo', site: 'todo', website: 'website', blog: 'todo' }[p] ?? p;
+    const tab = { '': 'home', item: itTab, library: '', tool: 'knowledge', whitepapers: 'papers', trends: 'papers', guides: 'papers', icons: 'brand', images: 'brand', pm: 'brand', campaigns: 'brand', approvals: 'todo', prompter: 'todo', team: 'todo', journey: 'todo', assets: 'todo', sources: 'todo', site: 'todo', website: 'website', blog: 'todo' }[p] ?? p;
     document.querySelectorAll('.tabs a').forEach((x) => x.toggleAttribute('aria-current', false) || (x.dataset.tab === tab && x.setAttribute('aria-current', 'page')));
     document.querySelectorAll('.tabs .mega').forEach((m) => { m.open = false; m.toggleAttribute('data-on', m.dataset.tab === tab); });
     const html = teamWrap(p, p === '' ? home() : p === 'library' ? library() : p === 'item' ? item(decodeURIComponent(a || '')) : p === 'journey' ? journey(a) : p === 'assets' ? assets(a)
-      : p === 'team' ? teamPage() : p === 'tool' ? tool(a) : p === 'images' ? images() : p === 'sources' ? sources() : p === 'site' ? sitePage() : p === 'cases' ? casesPage(a) : p === 'blog' ? blogPage() : p === 'whitepapers' ? whitepapersPage() : p === 'todo' ? todo() : p === 'pm' ? pmPage(a) : p === 'campaigns' ? campaignsPage(a) : p === 'knowledge' ? knowledgePage(a) : p === 'retail' ? retailPage(a) : p === 'training' ? (location.replace('apps/sales-hub/index.html#/training'), '') : p === 'trends' ? trendsPage() : p === 'guides' ? guidesPage() : p === 'approvals' ? approvalsPage() : p === 'icons' ? iconsPage() : p === 'website' ? websitePage(a) : p === 'specdesk' ? (location.replace('apps/sales-hub/index.html#/desk' + (a ? '/' + a : '')), '') : p === 'sales' ? (location.replace('apps/sales-hub/index.html' + (a ? '#/' + a : '')), '') : '<div class="empty">Not found. <a href="#/home">Overview</a></div>');
+      : p === 'team' ? teamPage() : p === 'tool' ? tool(a) : p === 'images' ? images() : p === 'sources' ? sources() : p === 'site' ? sitePage() : p === 'cases' ? casesPage(a) : p === 'blog' ? blogPage() : p === 'whitepapers' ? whitepapersPage() : p === 'todo' ? todo() : p === 'pm' ? pmPage(a) : p === 'campaigns' ? campaignsPage(a) : p === 'knowledge' ? knowledgePage(a) : p === 'retail' ? retailPage(a) : p === 'training' ? (location.replace('apps/sales-hub/index.html#/training'), '') : p === 'trends' ? trendsPage() : p === 'guides' ? guidesPage() : p === 'approvals' ? approvalsPage() : p === 'prompter' ? prompterPage(a) : p === 'icons' ? iconsPage() : p === 'website' ? websitePage(a) : p === 'specdesk' ? (location.replace('apps/sales-hub/index.html#/desk' + (a ? '/' + a : '')), '') : p === 'sales' ? (location.replace('apps/sales-hub/index.html' + (a ? '#/' + a : '')), '') : '<div class="empty">Not found. <a href="#/home">Overview</a></div>');
     view.innerHTML = html;
     if (view.querySelector('[data-wbasg]')) wbApply();
     document.querySelector('.cs-modal')?.remove(); document.body.classList.remove('cs-locked');
@@ -1870,6 +1870,14 @@
     const art = view.querySelector('.reader article'); if (art) art.lang = cLang;
     regionalise(art);
     if (p === '') homeLife();
+  }
+
+  // ---------- the Claude prompter (prompter.js, loaded on demand; owner, 11 Dec 2026) ----------
+  function prompterPage(tab) {
+    const go = () => { const el = document.getElementById('prompter'); if (el && window.HubPrompter) window.HubPrompter.render(el, tab || ''); };
+    if (window.HubPrompter) setTimeout(go, 0);
+    else if (!document.getElementById('prompter-js')) { const s = document.createElement('script'); s.id = 'prompter-js'; s.src = 'prompter.js?v=' + encodeURIComponent((H.commit || 'dev') + '-' + Date.parse(H.built).toString(36)); s.onload = () => { window.HubPrompter.init({ H, esc, toast }); go(); }; s.onerror = () => toast('Could not load the prompter'); document.head.appendChild(s); }
+    return '<div id="prompter"><p class="muted">Loading the prompter…</p></div>';
   }
 
   // ---------- reviewer editor (editor.js, loaded on demand) ----------

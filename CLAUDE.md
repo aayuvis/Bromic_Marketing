@@ -416,3 +416,47 @@ the superyacht page via `window.PV`) of design firms (architect, interiors, land
 same project, line weight = shared projects, hover to light a firm's partners; then the firms that connect most (partners, projects, people,
 who to call first) and the people named on more than one project. Placeholder applicants are left out. A line is not a claim about a contract.
 The Content Hub's old Spec Desk tab was removed (10 Dec 2026); `#/specdesk` still redirects to the BD Hub's desk.
+
+## Connectors, Settings and the prompter (owner, 11 Dec 2026)
+
+Owner: "connectors to zoom info, construct connect, bci and glennigans to start with along with hubspot"; "a settings button with pin
+protection to enter connector api, including Claude enterprise"; "a Claude prompter in the content hub". **Owner exception on the word
+"Claude" (11 Dec 2026):** the connector and the prompter may be called "Claude" on screen, because the owner named them. Everywhere
+else the voice rule still holds: no screen, PDF or comment says "Claude".
+- **`apps/shared/connectors.js`** (`window.BZC`) is loaded by both hubs. It mounts a gear ("Settings") into `#bz-gear`, or beside the BD Hub's
+  Sync. The Settings sheet: the user sets a PIN of 4–8 digits, then enters each connector's key (show/hide, Test, a status dot), the connector
+  proxy URL, and for Claude the API key (a Console key or the Enterprise organisation's), an optional gateway URL, the model (listed from the
+  Models API at run time; the default is the newest Opus the key can use, kept only in the browser and **never written in a file**), a monthly
+  token budget for this browser and the max output tokens a request. There are also Lock, Change PIN and Forget all keys. Keys are encrypted
+  in localStorage (PBKDF2 from the PIN, AES-GCM) and unlocked in memory for the tab. The sheet says the PIN is a deterrent, not security.
+  API: `list · ready · openSettings · mountButton · fetch · claude · model · on('change')`, plus `connectLine(id)` (the one-line "Connect X in
+  Settings" state every feature shows), `status`, `estimate`, `ask` and `budget`. `ask` counts tokens before sending and refuses a request
+  over the budget. It streams, caches the big system prompt, sets the effort explicitly, uses adaptive thinking when the model supports it,
+  and checks `stop_reason` (a refusal rejects; max_tokens returns truncated).
+- **The Anthropic SDK** loads from jsDelivr at an exact version (`@anthropic-ai/sdk@1.20.0/+esm`), only when Claude is first used. It is
+  not vendored: the SDK bundle carries model identifiers in its deprecation tables, and no file here may hold one. IT can self-host it by
+  setting `window.BZC_SDK_URL`. Note that this SDK version sends the key as `Authorization: Bearer`.
+- **`proxy/worker.js` + `proxy/README.md`** (for IT): a Cloudflare Worker. HubSpot, ZoomInfo, ConstructConnect, BCI Central and Glenigan
+  refuse browser calls, so the hubs call `<worker>/<connector>/<path>`. The Worker allows only listed upstream hosts and only the hubs'
+  origins (CORS). It uses its own secrets (`KEY_<ID>`, the recommended set-up) when they are set, and it does no logging. `/health` tells
+  Settings which keys the Worker holds. HubSpot's endpoints are public. The four lead databases need a contract and the vendor's docs, so
+  their base URL, sign-in style and test path are settings marked `[[VERIFY: vendor API docs — IT]]`. Their CSV/XLSX exports import today.
+- **The prompter** (`#/prompter`, under Review ▾; `app/src/prompter.js`, loaded on demand). The build writes its context to
+  `dist/prompter/context.json`: CLAUDE.md's Hard rules, Calculations, Voice and Reviewed sections, the voice, schema and calculation
+  templates, and the product facts. It also writes `dist/apps/sales-hub/lead-index.json` (id, name, city, phase, opening and the people named
+  on each lead, plus the cities). Three tabs:
+  **Create content** produces an article, a KB answer, a blog post, or a one-pager, email or social post (all three are `type: sales-kit`
+  with a `format`), or a case-study draft. The draft has full front matter (`status: draft`, `reviewed: false`, `origin: prompter`, id
+  `PR-<yymmdd>-<4>`) and is checked in the page against the build's own rules. Then: Save As Draft (commits `content/<folder>/<id>-<slug>.md`
+  with the editor's token), Send To The Content Team (an issue), or Download.
+  **Lead feedback** turns a leader's words into items (`wrong-phase · wrong-person · duplicate · not-relevant · new-contact · note`). A claim
+  without a source URL is kept as a note. Saved to `apps/sales-hub/state/lead-feedback.json`, merged, with a retry on a sha conflict.
+  **Import leads** reads a CSV or XLSX export (the XLSX reader uses the browser's own inflate), or a ready connector's API. It maps columns by
+  rule first; the column map is editable and remembered per source. It drops top executives (the same `EXEC` as `build-pipeline.mjs`: keep
+  the two in step) and personal email domains, and dedupes by name and city against the lead index. Claude only fills a city or a short
+  summary, and each filled field is flagged. Saved to `apps/sales-hub/state/imports.json` with `src_kind: import:<source>`.
+- **`apps/sales-hub/overlay.js`** merges both files into `window.PIPE` before pipe.js runs (`PIPE_OVERLAY`), and again after each market
+  part loads (`PIPE_OVERLAY_APPLY`). Imported leads carry "Imported · <source>". Feedback shows in the lead report. A duplicate or
+  not-relevant lead leaves every list and is listed at `#/fbh` ("Hidden by feedback").
+  **TODO:** fold both files into `tools/build-pipeline.mjs`: imports as projects, feedback as `corrections.json` entries (`set.ph`, `team`,
+  `drop` for a sourced duplicate, `verify` for a note). Once folded, the overlay skips them by id or by name and city.

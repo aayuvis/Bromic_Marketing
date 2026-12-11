@@ -326,6 +326,7 @@
     p.scrollTop = y;
     if (FOCUS && unlocked()) { const el = p.querySelector('#bzc-c-' + FOCUS); if (el) { el.scrollIntoView({ block: 'start' }); const i = el.querySelector('input'); if (i) i.focus(); } FOCUS = ''; }
     else if (!unlocked()) { const i = p.querySelector('input[name=pin]'); if (i) i.focus(); }
+    else if (!p.contains(document.activeElement)) p.focus();
   }
   const chpinView = () => `<p class="bzc-help">Choose a new PIN of 4 to 8 digits. The saved keys are encrypted again with it.</p>
     <form data-bzc-pin data-new="1"><label class="bzc-f"><span>New PIN</span><input type="password" inputmode="numeric" pattern="[0-9]{4,8}" maxlength="8" autocomplete="new-password" name="pin" required></label>
@@ -337,7 +338,8 @@
     SHEET.innerHTML = '<div class="bzc-p" role="dialog" aria-modal="true" aria-labelledby="bzc-t" tabindex="-1"></div>';
     document.body.appendChild(SHEET);
     SHEET.addEventListener('click', onClick); SHEET.addEventListener('submit', onSubmit); SHEET.addEventListener('toggle', (e) => { const d = e.target.closest && e.target.closest('[data-bzc-card]'); if (d) OPEN[d.dataset.bzcCard] = d.open; }, true);
-    SHEET.addEventListener('keydown', (e) => {
+    document.addEventListener('keydown', (e) => {
+      if (!SHEET || SHEET.hidden) return;
       if (e.key === 'Escape') { e.preventDefault(); close(); return; }
       if (e.key === 'Tab') { const f = [...SHEET.querySelectorAll('button,input,select,summary,[href]')].filter((x) => !x.disabled && x.offsetParent); if (!f.length) return; const a = f[0], z = f[f.length - 1]; if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); } }
     });
