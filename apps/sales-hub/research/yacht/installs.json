@@ -1,0 +1,457 @@
+{
+ "references": [
+  {
+   "yacht": "M/Y Coral Ocean (ex Coral Island)",
+   "builder": "Fr. Lürssen Werft",
+   "length_m": 73,
+   "year": "1994 build; refit complete 2022",
+   "type": "refit",
+   "heaters": "6 x Platinum Smart-Heat Electric Marine",
+   "location_on_deck": "Recessed into the ceiling of the owner's dining deck (Bromic AU case study: main deck and owner's deck aft)",
+   "designer": "Bannenberg & Rowell Design",
+   "owner_or_operator": "Ahoy Club Yacht Charters (bought 2019, per Bromic)",
+   "src": "Bromic, 'Marine Heating Solutions' presentation (2022), https://www.bromic.com/wp-content/uploads/2022/06/Bromic_Heating_Presentation_Marine.pdf; https://www.bromic.com.au/case-study/platinum-electric-marine-heaters-aboard-iconic-superyacht-m-y-coral-ocean/ (search snippet; page 403 to fetch)"
+  },
+  {
+   "yacht": "M/Y Lady Charlotte",
+   "builder": "Feadship (2003; original naval architecture De Voogt)",
+   "length_m": 42,
+   "year": "2003 build; refit complete 2022 in the Netherlands",
+   "type": "refit",
+   "heaters": "6 x Platinum Smart-Heat Electric Marine",
+   "location_on_deck": "Outdoor dining area",
+   "designer": "Azure Naval Architects (naval architecture overhaul and exterior refresh)",
+   "src": "Bromic, 'Marine Heating Solutions' presentation (2022), https://www.bromic.com/wp-content/uploads/2022/06/Bromic_Heating_Presentation_Marine.pdf"
+  },
+  {
+   "yacht": "M/Y Lady Lene",
+   "builder": "Van der Valk (Waalwijk, NL)",
+   "length_m": 34,
+   "year": "Bromic: complete 2020; trade press: launched 15 Oct 2021, delivery 2021/2022 (sources disagree)",
+   "type": "new build",
+   "heaters": "6 x Platinum Smart-Heat Electric Marine",
+   "location_on_deck": "Recessed in deckheads, aft entertainment area (relaxation, dining, swim platform)",
+   "designer": "Guido de Groot Design (exterior); interior Carla Guilhem with GdGD; naval architecture Ginton Naval Architects / Diana Yacht Design",
+   "src": "Bromic, 'Marine Heating Solutions' presentation (2022), https://www.bromic.com/wp-content/uploads/2022/06/Bromic_Heating_Presentation_Marine.pdf; https://www.superyachttimes.com/yacht-news/34m-motor-yacht-lady-lene-launched ; https://www.superyachts.com/fleet/lady-lene-13104/ (search snippets)"
+  },
+  {
+   "yacht": "M/Y Emocean",
+   "builder": "[[VERIFY: builder not found in search]]",
+   "length_m": null,
+   "year": "2020",
+   "type": "new build",
+   "heaters": "4 x Platinum Smart-Heat Electric Marine",
+   "location_on_deck": "Recessed in deckheads (sundeck, beach-club yacht; 30-44.9m WSA category)",
+   "designer": "Hydro Tec (exterior); Burdisso & Capponi (interior)",
+   "src": "Bromic, 'Marine Heating Solutions' presentation (2022), https://www.bromic.com/wp-content/uploads/2022/06/Bromic_Heating_Presentation_Marine.pdf"
+  },
+  {
+   "yacht": "M/Y GO",
+   "builder": "Turquoise Yachts",
+   "length_m": null,
+   "year": "2018 (launched March 2018)",
+   "type": "new build",
+   "heaters": "6 x Platinum Smart-Heat Electric Marine",
+   "location_on_deck": "Not stated",
+   "designer": "H2 Yacht Design",
+   "src": "Bromic, 'Marine Heating Solutions' presentation (2022), https://www.bromic.com/wp-content/uploads/2022/06/Bromic_Heating_Presentation_Marine.pdf (length not given in source)"
+  },
+  {
+   "yacht": "M/Y Cloudbreak",
+   "builder": "Abeking & Rasmussen",
+   "length_m": null,
+   "year": "2018 (per Bromic)",
+   "type": "new build",
+   "heaters": "8 x Platinum Smart-Heat Electric Marine",
+   "location_on_deck": "Not stated",
+   "designer": "Espen Øino (exterior); Christian Liaigre (interior)",
+   "src": "Bromic, 'Marine Heating Solutions' presentation (2022), https://www.bromic.com/wp-content/uploads/2022/06/Bromic_Heating_Presentation_Marine.pdf (length not given; year as stated by Bromic, [[VERIFY]] against build year)"
+  },
+  {
+   "yacht": "M/Y Metis",
+   "builder": "Benetti",
+   "length_m": 63,
+   "year": "2019",
+   "type": "new build",
+   "heaters": "9 x Platinum Smart-Heat Electric Marine",
+   "location_on_deck": "Three decks plus the captain's bridge",
+   "designer": "Giorgio M. Cassetta (exterior); Bannenberg & Rowell (interior)",
+   "src": "Bromic, 'Marine Heating Solutions' presentation (2022), https://www.bromic.com/wp-content/uploads/2022/06/Bromic_Heating_Presentation_Marine.pdf"
+  },
+  {
+   "yacht": "M/Y Lel",
+   "builder": "Rossinavi",
+   "length_m": 50,
+   "year": "2020",
+   "type": "new build",
+   "heaters": "9 x Platinum Smart-Heat Electric Marine (Boat International: 'nine Bromic Marine Outdoor Heaters')",
+   "location_on_deck": "All three decks and the owner's suite balcony; BI: bar, dining and lounge areas",
+   "designer": "Luca Dini (exterior and interior)",
+   "note": "Length 50 m per Bromic, 49.7 m per Boat International sponsored piece; captain quoted there (role only)",
+   "src": "Bromic, 'Marine Heating Solutions' presentation (2022), https://www.bromic.com/wp-content/uploads/2022/06/Bromic_Heating_Presentation_Marine.pdf; https://www.bromic.com/wp-content/uploads/2021/10/Bromic_Heating_Presentation_Marine_MYLEL.pdf ; https://www.boatinternational.com/boat-presents/bromic-yacht-heating-case-studies (Bromic-sponsored; search snippet, page 405 to fetch)"
+  },
+  {
+   "yacht": "M/Y Just B (ex Intuition II)",
+   "builder": "Amels (1973)",
+   "length_m": 60,
+   "year": "1973 build; rebuild 2020",
+   "type": "refit",
+   "heaters": "4 x Platinum Smart-Heat Electric Marine",
+   "location_on_deck": "Not stated",
+   "designer": "Vripack (redesign); rebuild/installation by Arrow Services Monaco",
+   "src": "Bromic, 'Marine Heating Solutions' presentation (2022), https://www.bromic.com/wp-content/uploads/2022/06/Bromic_Heating_Presentation_Marine.pdf"
+  },
+  {
+   "yacht": "Ocean Alexander 100 Motoryacht (OA100)",
+   "builder": "Ocean Alexander",
+   "length_m": null,
+   "year": "2019",
+   "type": "new build",
+   "heaters": "2 x Platinum Smart-Heat Electric Marine",
+   "location_on_deck": "Not stated",
+   "designer": "Evan K. Marshall; Arrabito Naval Architects",
+   "src": "Bromic, 'Marine Heating Solutions' presentation (2022), https://www.bromic.com/wp-content/uploads/2022/06/Bromic_Heating_Presentation_Marine.pdf (production model, approx. 100 ft; metric length not in source)"
+  },
+  {
+   "yacht": "Wonder of the Seas (Royal Caribbean)",
+   "builder": "Built in Saint-Nazaire, France (yard [[VERIFY]])",
+   "length_m": 362,
+   "year": "2022",
+   "type": "cruise",
+   "heaters": "100+ x Platinum Smart-Heat Electric Marine",
+   "location_on_deck": "Restaurants, bars, pool decks, luxury suite balconies",
+   "designer": "Royal Caribbean International",
+   "src": "Bromic, 'Marine Heating Solutions' presentation (2022), https://www.bromic.com/wp-content/uploads/2022/06/Bromic_Heating_Presentation_Marine.pdf; Cruise & Ferry, 'Royal Caribbean improves guest experience with Bromic Heaters', 25 Aug 2022, https://cruiseandferry.net/articles/royal-caribbean-improves-guest-experience-with-bromic-heaters"
+  },
+  {
+   "yacht": "Crystal Endeavor",
+   "builder": "[[VERIFY]]",
+   "length_m": null,
+   "year": "2021",
+   "type": "expedition",
+   "heaters": "Not stated (Platinum Smart-Heat Electric Marine)",
+   "location_on_deck": "Not stated",
+   "designer": "AD Associates of London / Tillberg Design of Sweden",
+   "src": "Bromic, 'Marine Heating Solutions' presentation (2022), https://www.bromic.com/wp-content/uploads/2022/06/Bromic_Heating_Presentation_Marine.pdf (PC6 polar-class expedition yacht)"
+  },
+  {
+   "yacht": "Scenic Eclipse",
+   "builder": "[[VERIFY]]",
+   "length_m": null,
+   "year": "2020",
+   "type": "expedition",
+   "heaters": "Platinum Smart-Heat Electric Marine (count not stated)",
+   "location_on_deck": "Not stated",
+   "designer": "Oliver Design (Spain)",
+   "src": "Bromic, 'Marine Heating Solutions' presentation (2022), https://www.bromic.com/wp-content/uploads/2022/06/Bromic_Heating_Presentation_Marine.pdf"
+  },
+  {
+   "yacht": "Mein Schiff 4 (TUI Cruises)",
+   "builder": "Meyer Turku",
+   "length_m": null,
+   "year": "2015 build; Bromic upgrade 2019",
+   "type": "cruise",
+   "heaters": "Platinum Smart-Heat Electric Marine (count not stated)",
+   "location_on_deck": "'Himmel & Meer' loft suite terraces, top decks",
+   "designer": "TUI Cruises",
+   "src": "Bromic, 'Marine Heating Solutions' presentation (2022), https://www.bromic.com/wp-content/uploads/2022/06/Bromic_Heating_Presentation_Marine.pdf"
+  },
+  {
+   "yacht": "World Navigator (Atlas Ocean Voyages / Mystic Cruises)",
+   "builder": "[[VERIFY]] (Mystic Cruises group)",
+   "length_m": null,
+   "year": "2021",
+   "type": "expedition",
+   "heaters": "Platinum Smart-Heat Electric Marine (count not stated)",
+   "location_on_deck": "Not stated; operates in Antarctica",
+   "designer": "Mystic Cruises",
+   "src": "Bromic, 'Marine Heating Solutions' presentation (2022), https://www.bromic.com/wp-content/uploads/2022/06/Bromic_Heating_Presentation_Marine.pdf"
+  },
+  {
+   "yacht": "SH Minerva (Swan Hellenic)",
+   "builder": "Helsinki Shipyard",
+   "length_m": null,
+   "year": "2021",
+   "type": "expedition",
+   "heaters": "Platinum Smart-Heat Electric Marine (count not stated)",
+   "location_on_deck": "Top-deck bar, restaurant, luxury suite balconies",
+   "designer": "Tillberg Design of Sweden",
+   "src": "Bromic, 'Marine Heating Solutions' presentation (2022), https://www.bromic.com/wp-content/uploads/2022/06/Bromic_Heating_Presentation_Marine.pdf; yard per cruiseindustrynews.com 2026/10 'Helsinki Shipyard door open to expedition cruise ships' (search snippet)"
+  },
+  {
+   "yacht": "SH Diana (Swan Hellenic)",
+   "builder": "Helsinki Shipyard",
+   "length_m": null,
+   "year": "[[VERIFY]]",
+   "type": "expedition",
+   "heaters": "Bromic image on marine collection page only; no count",
+   "location_on_deck": "Not stated",
+   "designer": "",
+   "src": "https://www.bromic.com/collection/marine (image filename only, [[VERIFY]])"
+  },
+  {
+   "yacht": "Evrima (Ritz-Carlton Yacht Collection)",
+   "builder": "[[VERIFY]]",
+   "length_m": null,
+   "year": "2022",
+   "type": "cruise",
+   "heaters": "Platinum Smart-Heat Electric Marine",
+   "location_on_deck": "Six open deck areas",
+   "designer": "Tillberg Design of Sweden",
+   "note": "Sister ships Ilma and Luminara also listed as fitted with Bromic Platinum Electric Marine (eBOSS NZ snippet; page 404 on fetch)",
+   "src": "Bromic, 'Marine Heating Solutions' presentation (2022), https://www.bromic.com/wp-content/uploads/2022/06/Bromic_Heating_Presentation_Marine.pdf; https://www.eboss.co.nz/ebossnow/bromic-heating-marine-heaters-recessed-concealed-cruise-ship (search snippet)"
+  },
+  {
+   "yacht": "Silver Nova (Silversea)",
+   "builder": "[[VERIFY]]",
+   "length_m": null,
+   "year": "[[VERIFY]]",
+   "type": "cruise",
+   "heaters": "70 x Platinum Smart-Heat Electric Marine",
+   "location_on_deck": "Main gathering spaces",
+   "designer": "",
+   "src": "Bromic, Collection: Marine, https://www.bromic.com/collection/marine (fetched Dec 2026)"
+  }
+ ],
+ "competitors": [
+  {
+   "brand": "Bromic (reference)",
+   "marine_approval": "Lloyd's Register approved (Bromic states ENV5; 'world's first' LR-approved outdoor heating range for marine); AISI 316; IPX5/'IPx55' per listings",
+   "yachts_named": [
+    {
+     "yacht": "M/Y Coral Ocean (ex Coral Island)",
+     "src": "see references"
+    },
+    {
+     "yacht": "M/Y Lady Charlotte",
+     "src": "see references"
+    },
+    {
+     "yacht": "M/Y Lady Lene",
+     "src": "see references"
+    },
+    {
+     "yacht": "M/Y Emocean",
+     "src": "see references"
+    },
+    {
+     "yacht": "M/Y GO",
+     "src": "see references"
+    },
+    {
+     "yacht": "M/Y Cloudbreak",
+     "src": "see references"
+    },
+    {
+     "yacht": "M/Y Metis",
+     "src": "see references"
+    },
+    {
+     "yacht": "M/Y Lel",
+     "src": "see references"
+    },
+    {
+     "yacht": "M/Y Just B (ex Intuition II)",
+     "src": "see references"
+    },
+    {
+     "yacht": "Ocean Alexander 100 Motoryacht (OA100)",
+     "src": "see references"
+    }
+   ],
+   "note": "Bromic AU listing notes the standard 5-year warranty covers land-based use; marine warranty terms [[VERIFY]] with Product team",
+   "src": "https://bromic.com/worlds-first-lloyds-register-approved-outdoor-heating-range-for-marine-applications"
+  },
+  {
+   "brand": "Infratech",
+   "marine_approval": "None found. 'Marine UpGrade': 316 stainless instead of standard 304, offered on C/CD and W/WD series",
+   "yachts_named": [],
+   "note": "Marketed for saltwater exposure; no class approval or named yacht found in this pass",
+   "src": "Infratech Marine UpGrade flyer https://www.infratech.com/wp-content/uploads/Marine-up-Grade-Flyer.pdf (search snippet; 404 on fetch); ArchiPro listings https://archipro.com.au/product/cd-series-6000w-marine-grade-stainless-steel-infrared-heater-infratech-heaters"
+  },
+  {
+   "brand": "Heatscope (DE)",
+   "marine_approval": "None found. Product IP ratings: Pure IP65, Pure Plus IP25, Next IP25, Spot IP24, Vision IP44",
+   "yachts_named": [],
+   "note": "Site names no yacht, boat or marine use",
+   "src": "https://www.heatscope.com/ (fetched Dec 2026)"
+  },
+  {
+   "brand": "Star Progetti (Helios Radiant CRUISE)",
+   "marine_approval": "None stated; listed as IP66, die-cast aluminium, 'resistant to salt and bad weather'",
+   "yachts_named": [],
+   "note": "Marketed for outdoor and indoor areas of yachts, ferries and cruise ships; no named vessel found",
+   "src": "DirectIndustry listing https://www.directindustry.com/prod/star-progetti-tecnologie-applicate-spa/product-123843-2496833.html (search snippet; 403 on fetch)"
+  },
+  {
+   "brand": "Burda",
+   "marine_approval": "None found; Relax Glass line IP24",
+   "yachts_named": [],
+   "note": "Terrace/residential catalogue only",
+   "src": "https://issuu.com/alaire/docs/burda_catalogue_2021-2022 (search snippet)"
+  },
+  {
+   "brand": "Black Sun Heating (BE)",
+   "marine_approval": "None found",
+   "yachts_named": [],
+   "note": "Long-wave infrared panels for boats and shipyards (24 V panels cited)",
+   "src": "https://boatindustry.com/news/31338/black-sun-heating-infrared-heating-for-boats-and-shipyards (search snippet)"
+  },
+  {
+   "brand": "Heatstrip, Solamagic, Sunstrip, Frico",
+   "marine_approval": "Not found",
+   "yachts_named": [],
+   "note": "No yacht or marine-approval evidence in this pass's searches; not concluded absent",
+   "src": ""
+  },
+  {
+   "brand": "Heinen & Hopman / Webasto (context, not radiant deck heaters)",
+   "marine_approval": "Marine HVAC / diesel heating suppliers",
+   "yachts_named": [],
+   "note": "Own the HVAC package on many new builds; possible integration partner rather than competitor",
+   "src": "https://heinenhopman.com/systems/expedition-yacht-heating ; https://www.webasto.com/en-int/choose-vehicle-solution/marine/heating-solutions.html"
+  }
+ ],
+ "targets": [
+  {
+   "yacht_or_hull": "Scenic Ikon",
+   "yard": "MKM Yachts (Scenic Group in-house)",
+   "length_m": 205,
+   "delivery_or_refit": "Delivery end 2027; maiden voyage Venice April 2028",
+   "why": "Polar Code 6 / Ice Class 1A Super; operator already fitted Bromic on Scenic Eclipse; 135 veranda suites",
+   "designer": "[[VERIFY]]",
+   "owner_rep": "",
+   "src": "Cruise Industry News, 20 Oct 2025, https://cruiseindustrynews.com/cruise-news/2025/10/scenic-reveals-2028-newbuild-scenic-ikon/"
+  },
+  {
+   "yacht_or_hull": "Captain Arctic",
+   "yard": "Chantier Naval de l'Océan Indien (Mauritius), with Goltens per Baird Maritime",
+   "length_m": 70,
+   "delivery_or_refit": "Sea trials Nov 2026; delivery 2026",
+   "why": "Expedition charter vessel for Norway, Svalbard, Greenland; 30 guests",
+   "designer": "Ship-ST (naval architecture); Joséphine Fossey (interior)",
+   "owner_rep": "Owner company Selar (French shipping company); charter via Pelorus [[VERIFY]]",
+   "src": "Boat International, 30 Nov 2026, https://www.boatinternational.com/charter/reviews/70m-expedition-yacht-captain-arctic-sea-trials (snippet); Baird Maritime https://www.bairdmaritime.com/amp/story/superyachts/selars-future-arctic-expedition-yacht-floated-out"
+  },
+  {
+   "yacht_or_hull": "Damen 75m Hybrid expedition yacht",
+   "yard": "Damen Yachting, Vlissingen",
+   "length_m": 75,
+   "delivery_or_refit": "Launched May 2026; delivery later 2026",
+   "why": "Long-range expedition yacht for sensitive areas; upper aft deck open-air lounges, modular pool",
+   "designer": "Michael Leach Design (exterior); Damen in-house naval architecture; interior owner-led",
+   "owner_rep": "",
+   "src": "YachtBuyer, 7 May 2026, https://www.yachtbuyer.com/en/news/damen-yachting-launches-custom-75m-hybrid-expedition-yacht-from-vlissingen-facility"
+  },
+  {
+   "yacht_or_hull": "Damen Xplorer 60, hull 2",
+   "yard": "Damen Yachting",
+   "length_m": 60,
+   "delivery_or_refit": "2028",
+   "why": "Expedition yacht, ~1,850 m2 deck space, crow's nest; hull 1 After You delivered 2025",
+   "designer": "Azure Yacht Design (exterior); H2 Yacht Design (interior); Damen (naval architecture)",
+   "owner_rep": "Sale via TWW Yachts (sales broker Alex Heyes named in article; broker, not owner's rep)",
+   "src": "YachtBuyer, 15 Jul 2026, https://www.yachtbuyer.com/en-us/news/second-damen-xplorer-60-expedition-yacht-sold-for-2028-delivery"
+  },
+  {
+   "yacht_or_hull": "Sanlorenzo 1150 Explorer, hull 1",
+   "yard": "Sanlorenzo, La Spezia",
+   "length_m": 60,
+   "delivery_or_refit": "Launch early 2027",
+   "why": "140 m2 beach club; 100 m2 private owner's outdoor area with dining, lounge and pool",
+   "designer": "[[VERIFY]]",
+   "owner_rep": "",
+   "src": "Boat International https://www.boatinternational.com/yachts/news/sanlorenzo-new-yacht-model-1150-explorer ; YachtBuyer https://www.yachtbuyer.com/en-gb/news/sanlorenzo-unveils-new-60m-1150exp-explorer-superyacht (snippets)"
+  },
+  {
+   "yacht_or_hull": "Amels 60 (hull 10)",
+   "yard": "Amels (Damen Yachting), NL",
+   "length_m": 60,
+   "delivery_or_refit": "Spring 2027 (another Burgess listing: May 2027)",
+   "why": "Beach club, dive centre, sundeck jacuzzi; Amels is a past Bromic yard (Just B)",
+   "designer": "Espen Øino (exterior, also designed Cloudbreak); Laura Sessa (interior)",
+   "owner_rep": "",
+   "src": "Burgess, 'Top new builds for 2026-2027', 22 Jan 2026, https://www.burgessyachts.com/en/editorial/news/new-build-deliveries"
+  },
+  {
+   "yacht_or_hull": "Project Berserk 47",
+   "yard": "Rossinavi, Italy",
+   "length_m": 48.2,
+   "delivery_or_refit": "Summer 2026",
+   "why": "Explorer with transatlantic range; sundeck pool, aft deck open-air lounge; Rossinavi built Lel (9 Bromic heaters)",
+   "designer": "[[VERIFY]]",
+   "owner_rep": "",
+   "src": "Burgess, 22 Jan 2026, https://www.burgessyachts.com/en/editorial/news/new-build-deliveries"
+  },
+  {
+   "yacht_or_hull": "Benetti Custom 47 (BX201)",
+   "yard": "Benetti, Italy",
+   "length_m": 47,
+   "delivery_or_refit": "June 2026",
+   "why": "Long-range eco-explorer (extended B.Yond 40); 100 m2+ upper deck with bow dining; Benetti built Metis (9 Bromic heaters)",
+   "designer": "[[VERIFY]]",
+   "owner_rep": "",
+   "src": "Burgess, 22 Jan 2026, https://www.burgessyachts.com/en/editorial/news/new-build-deliveries"
+  },
+  {
+   "yacht_or_hull": "Benetti B.Now 60M hull 1",
+   "yard": "Benetti",
+   "length_m": 60,
+   "delivery_or_refit": "2027",
+   "why": "60 m new build; open-deck dining",
+   "designer": "[[VERIFY]]",
+   "owner_rep": "",
+   "src": "Yachting Magazine https://www.yachtingmagazine.com/?p=60806 (snippet)"
+  },
+  {
+   "yacht_or_hull": "Ocean Spirit (Poseidon Expeditions)",
+   "yard": "China Merchants Heavy Industry",
+   "length_m": 120,
+   "delivery_or_refit": "September 2028",
+   "why": "Polar expedition ship; ship manager United Waterways (Basel)",
+   "designer": "[[VERIFY]]",
+   "owner_rep": "",
+   "src": "CruiseMapper https://www.cruisemapper.com/news/16955-poseidon-expeditions-names-new-polar-expedition-ship-ocean-spirit (snippet)"
+  },
+  {
+   "yacht_or_hull": "Motor Yacht Gin Tonic (refit)",
+   "yard": "Pendennis, Falmouth",
+   "length_m": 42,
+   "delivery_or_refit": "Arrived April 2026 for 'complete transformation' refit",
+   "why": "Classic Feadship refit, same profile as Lady Charlotte (42 m Feadship refit with Bromic)",
+   "designer": "[[VERIFY]]",
+   "owner_rep": "",
+   "src": "British Marine, April 2026, https://www.britishmarine.co.uk/news/2026/april/motor-yacht-gin-tonic-arrives-pendennis-major-refit-programme"
+  },
+  {
+   "yacht_or_hull": "Ritz-Carlton Yacht Collection Ilma / Luminara (repeat customer)",
+   "yard": "[[VERIFY]]",
+   "length_m": null,
+   "delivery_or_refit": "Delivered [[VERIFY dates]]",
+   "why": "Listed as fitted with Bromic; future hulls in the 8-10 yacht plan for Marriott brands are follow-on targets",
+   "designer": "Tillberg Design of Sweden (Evrima)",
+   "owner_rep": "",
+   "src": "https://www.eboss.co.nz/ebossnow/bromic-heating-marine-heaters-recessed-concealed-cruise-ship (snippet)"
+  }
+ ],
+ "sources": [
+  "Bromic, 'Marine Heating Solutions' presentation (2022), https://www.bromic.com/wp-content/uploads/2022/06/Bromic_Heating_Presentation_Marine.pdf",
+  "https://cruiseandferry.net/articles/royal-caribbean-improves-guest-experience-with-bromic-heaters",
+  "https://cruiseindustrynews.com/cruise-news/2025/10/scenic-reveals-2028-newbuild-scenic-ikon/",
+  "https://www.boatinternational.com/boat-presents/bromic-yacht-heating-case-studies",
+  "https://www.boatinternational.com/charter/reviews/70m-expedition-yacht-captain-arctic-sea-trials",
+  "https://www.britishmarine.co.uk/news/2026/april/motor-yacht-gin-tonic-arrives-pendennis-major-refit-programme",
+  "https://www.bromic.com/collection/marine",
+  "https://www.burgessyachts.com/en/editorial/news/new-build-deliveries",
+  "https://www.eboss.co.nz/ebossnow/bromic-heating-marine-heaters-recessed-concealed-cruise-ship",
+  "https://www.heatscope.com/",
+  "https://www.superyachttimes.com/yacht-news/34m-motor-yacht-lady-lene-launched",
+  "https://www.yachtbuyer.com/en-us/news/second-damen-xplorer-60-expedition-yacht-sold-for-2028-delivery",
+  "https://www.yachtbuyer.com/en/news/damen-yachting-launches-custom-75m-hybrid-expedition-yacht-from-vlissingen-facility"
+ ],
+ "notes": [
+  "Blocked/skipped: bromic.com.au (403), boatinternational.com boat-presents and charter pages (405), DirectIndustry (403); nothing circumvented.",
+  "No charter or broker listing found naming Bromic on a specific yacht; no 2024-2026 dated yacht install found.",
+  "Bromic marine contact named in trade press: Daniel Bruntsch, global head of marine (Cruise & Ferry, Aug 2022) - internal, [[VERIFY]] current role."
+ ]
+}

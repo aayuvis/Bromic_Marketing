@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bromic Content Hub</title>
+<meta name="description" content="Bromic Heating content and MQL asset base, by lifecycle, audience and type.">
+<link rel="stylesheet" href="styles.css?v=6c707b3-mxjdzn4i">
+<link rel="stylesheet" href="visuals.css">
+<script src="apps/shared/connectors.js?v=6c707b3-mxjdzn4i"></script>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#/home" aria-label="Bromic Content Hub, overview">
+      <span class="wordmark"><img class="logo-dk" src="images/portfolio/bromic-logo.png" alt="Bromic Heating"><img class="logo-lt" src="images/portfolio/bromic-logo-white.png" alt="" aria-hidden="true"></span>
+      <span class="brand-rule" aria-hidden="true"></span>
+      <span class="brand-sub">Content Hub</span>
+    </a>
+    <span class="hubtg" role="group" aria-label="Switch hub"><a href="#/home" aria-current="page">Content Hub</a><a href="apps/sales-hub/index.html" title="Bromic BD Hub">BD Hub</a></span>
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input id="q" type="search" placeholder="Search content, keywords, sources" autocomplete="off" aria-label="Search">
+      <button type="button" class="kbd" id="cmdk-open" aria-label="Open quick find" title="Quick find"><kbd>⌘K</kbd></button>
+    </label>
+    <span id="bz-gear"></span>
+    <button class="theme" id="theme" type="button" aria-label="Switch light or dark">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></svg>
+    </button>
+  </div>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#/home" data-tab="home"><i class="tab-ic" data-ic="home"></i>Home</a>
+    <a href="#/knowledge" data-tab="knowledge"><i class="tab-ic" data-ic="idea"></i>Knowledge</a>
+    <a href="#/whitepapers" data-tab="papers"><i class="tab-ic" data-ic="plan"></i>Downloads</a>
+    <a href="#/cases" data-tab="cases"><i class="tab-ic" data-ic="covered-patio"></i>Case Studies</a>
+    <a href="#/retail" data-tab="retail"><i class="tab-ic" data-ic="dealer"></i>Sales &amp; Retail</a>
+    <a href="#/website" data-tab="website"><i class="tab-ic" data-ic="schedule"></i>Website</a>
+    <details class="mega" data-tab="brand"><summary><i class="tab-ic" data-ic="radiant-heat"></i>Brand</summary><div class="mega-p" id="mega-brand"></div></details>
+    <details class="mega" data-tab="todo"><summary><i class="tab-ic" data-ic="check"></i>Review<span class="tab-n" id="review-n"></span></summary><div class="mega-p" id="mega-review"></div></details>
+  </nav>
+</header>
+<main id="view" tabindex="-1"></main>
+<footer class="foot">
+  <span>Bromic Heating · Content Hub · Drafts for review</span>
+  <span id="built"></span>
+</footer>
+<div class="cmdk" id="cmdk" hidden><div class="cmdk-bg" data-cmdk-close></div><div class="cmdk-box" role="dialog" aria-modal="true" aria-label="Quick find"><label class="cmdk-in"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="cmdk-q" type="search" placeholder="Find an article, case study, white paper, course or tool" autocomplete="off" aria-label="Quick find" aria-controls="cmdk-list" role="combobox" aria-expanded="true"><kbd>Esc</kbd></label><ul class="cmdk-list" id="cmdk-list" role="listbox"></ul></div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<button class="fb-fab" type="button" data-fb aria-label="Give feedback on this page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/></svg><span>Feedback</span></button>
+<script src="data.js?v=6c707b3-mxjdzn4i"></script>
+<script src="app.js?v=6c707b3-mxjdzn4i"></script>
+</body>
+</html>
