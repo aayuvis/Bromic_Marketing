@@ -1,0 +1,84 @@
+/* BD Hub phase 2 (owner, 11 Dec 2026): today's calls, logging, alerts, proposal, meeting prep, leader tabs. Bromic look: ink, steel, flame on small labels and rules. */
+.ib.lgb{background:var(--card);font-weight:600}
+.pka{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.t-chg,.t-touch,.t-out{font:600 11px/1 var(--sans);border:1px solid var(--line-2);border-radius:999px;padding:4px 8px;color:var(--steel);white-space:nowrap}
+.t-chg{border-color:var(--flame);color:var(--flame-ink)}
+.t-out.specd{border-color:var(--ink);background:var(--ink);color:var(--paper)}
+.t-out.lost{border-style:dashed}
+.ptouch{margin-top:2px}
+/* the log sheet */
+.logp .lpb h2{font-size:28px;margin:4px 0 2px;padding-right:36px}
+.lch,.lout{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.lout .btn{flex:1 1 120px;justify-content:center;min-height:48px;font-size:14px}
+.lgnote{width:100%;box-sizing:border-box;font:400 15px var(--sans);padding:10px 12px;border:1px solid var(--line-2);border-radius:4px;background:var(--card);color:var(--ink)}
+.sub.sm{font-size:13px}
+@media (max-width:600px){.logp{align-items:flex-end;padding:0}.logp .spb{border-radius:12px 12px 0 0;width:100%;max-height:88vh}}
+/* today's calls */
+.dhead{margin:0 0 12px;font-size:14px;color:var(--ink-2)}
+.dcall{display:flex;flex-direction:column;gap:6px;min-width:0}
+.dcall.done .pj{opacity:.55}
+.dk{font:600 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--steel)}
+.dmail>summary{cursor:pointer;font:600 12px/1.2 var(--sans);color:var(--ink-2);padding:4px 0;list-style:none}
+.dmail>summary::-webkit-details-marker{display:none}
+.dmail>summary:before{content:"+ ";color:var(--flame-ink)}.dmail[open]>summary:before{content:"– "}
+.dmail .mailx{white-space:pre-wrap;font:400 13px/1.5 var(--sans);background:var(--paper-2);padding:10px;border-radius:4px;margin:6px 0;max-height:260px;overflow:auto}
+.dmail .acts{display:flex;flex-wrap:wrap;gap:6px}
+/* home glance: who I am, alerts */
+.iam{display:block;margin:10px 0;font-size:14px}.iam select{font:400 14px var(--sans);padding:6px 8px;border:1px solid var(--line-2);border-radius:3px;background:var(--card);color:var(--ink);max-width:100%}
+.alrt{border-left:2px solid var(--flame);padding:4px 0 4px 12px;margin:12px 0;display:grid;gap:4px}
+.alrt a{text-decoration:none;display:flex;flex-wrap:wrap;gap:4px 10px;font-size:14px}.alrt a span{color:var(--steel)}
+/* lead report */
+.actl{list-style:none;margin:8px 0 0;padding:0;font-size:14px}.actl li{padding:6px 0;border-bottom:1px solid var(--line)}.actl b{margin-right:6px}.actl .o-specd{font-weight:600}.actl .o-lost{color:var(--flame-ink)}
+.oc{font-size:15px}.oc select{font:400 14px var(--sans);padding:4px 6px;border:1px solid var(--line-2);border-radius:3px;background:var(--card);color:var(--ink)}
+.cl2g{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.cl2{display:flex;flex-direction:column;gap:3px;border:1px solid var(--line);border-radius:4px;padding:10px 12px;text-decoration:none;color:var(--ink);background:var(--card);min-width:0}
+.cl2:hover{border-color:var(--ink)}.cl2 .k{font:600 10px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--flame-ink)}.cl2 b{font-weight:600;font-size:14px;overflow-wrap:anywhere}.cl2 small{color:var(--steel);font-size:12px}
+/* firm relationship */
+.rel{border:1px solid var(--line);border-top:2px solid var(--ink);padding:14px 16px;margin:0 0 18px;background:var(--card)}
+.relh{display:flex;flex-wrap:wrap;gap:12px 20px;justify-content:space-between;align-items:flex-end}
+.reln{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;margin-top:6px;color:var(--ink-2)}.reln b{font:400 22px/1 var(--serif);margin-right:4px;color:var(--ink)}
+.relact{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}.relact .fc select{max-width:220px}
+.reld{margin-top:10px}.reld>summary{cursor:pointer;font:600 13px var(--sans)}.reld h4{margin:14px 0 0;font:600 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--steel)}
+/* meeting prep */
+.prep .why{font-size:16px}.offer{margin:0;padding-left:18px;font-size:15px}.offer li{margin:4px 0}
+/* proposal */
+.prop{max-width:920px}
+.proph{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;align-items:start;border-bottom:1px solid var(--ink);padding-bottom:14px;margin-bottom:14px}
+.plogo{width:120px;height:auto;margin-top:6px}.proph h1{font-size:clamp(28px,4vw,42px);margin:4px 0}
+.ptab{width:100%;border-collapse:collapse;font-size:14px}
+.ptab th{text-align:left;font:600 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--steel);border-bottom:1px solid var(--ink);padding:8px 6px}
+.ptab td{border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:middle}
+.ptab .num{text-align:right;white-space:nowrap}
+.ptab .zh td{background:var(--paper-2);border-bottom:0;padding-top:12px}
+.ptab tfoot td{border-top:1px solid var(--ink);border-bottom:0;padding-top:10px}
+.ptab select{font:400 14px var(--sans);padding:5px 6px;border:1px solid var(--line-2);border-radius:3px;background:var(--card);color:var(--ink);max-width:100%}
+.ptab input[type=number]{width:64px;font:400 14px var(--sans);padding:5px 6px;border:1px solid var(--line-2);border-radius:3px;background:var(--card);color:var(--ink);text-align:right}
+.pza{margin-left:10px;font-size:13px;color:var(--steel);white-space:nowrap}
+.onlyprint{display:none}
+.pnote{font-size:13px;color:var(--ink-2);margin-top:16px}.pnote p{margin:6px 0}
+@media (max-width:600px){.proph{grid-template-columns:minmax(0,1fr)}.plogo{width:96px}
+ .ptab thead{display:none}.ptab tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;padding:8px 0;border-bottom:1px solid var(--line)}
+ .ptab td{display:block;border:0;padding:0}.ptab td.num{text-align:right}.ptab td[data-l]:before{content:attr(data-l) " ";font-size:11px;color:var(--steel)}
+ .ptab td:first-child[data-l]:before{content:none}.ptab .zh td{grid-column:1/-1;padding:8px}.ptab tfoot tr{grid-template-columns:minmax(0,1fr) auto}.ptab tfoot td:empty{display:none}
+ .ptab select{width:100%}.pza{display:block;margin:6px 0 0}}
+/* leader tabs */
+.ltabs{margin:0 0 18px}
+.wbar{display:grid;gap:6px}.wbar>div{display:grid;grid-template-columns:110px minmax(0,1fr) 36px;gap:10px;align-items:center;font-size:14px}.wbar i{display:block;height:12px;background:var(--ink);min-width:2px}.wbar b{text-align:right}
+.fbarc{width:30%}.fbarc i{display:block;height:10px;background:var(--flame)}
+.fset>summary{cursor:pointer;list-style:none}.fset>summary::-webkit-details-marker{display:none}.fset>summary h3{display:inline}
+.fsg{display:flex;flex-wrap:wrap;gap:10px 18px;margin:12px 0}.fsg label{font-size:14px}.fsg input{width:64px;font:400 14px var(--sans);padding:5px 6px;border:1px solid var(--line-2);border-radius:3px;background:var(--card);color:var(--ink)}
+.hsx .t{font-size:12px;color:var(--steel)}
+@media print{
+ .onlyprint{display:inline}.ptab select,.ptab input,.noprint,.dmail,.lgb,.logp,.rel .relact{display:none!important}
+ .ptab input{display:inline!important;border:0;width:auto;padding:0}
+ .prop,.prep{max-width:none}.cl2{break-inside:avoid}
+}
+/* Phone header in two rows at most (owner, 11 Dec 2026): brand, hub switch and the three icons on one row; Commercial / Residential below. */
+@media (max-width:640px){
+ .top-in{gap:6px;padding:10px 12px}
+ .top .brand img{height:20px}
+ .hubtg{padding:2px}.hubtg a{padding:6px 7px;letter-spacing:.04em;font-size:9.5px}
+ .top .sw{padding:7px;min-width:0}
+ .top .sp{flex:1 1 0;min-width:0}
+}
+@media (max-width:360px){.hubtg a{padding:5px 5px;letter-spacing:0}}

@@ -341,6 +341,23 @@ next call; detail sits one tap away (collapsed, a side panel or the full report)
   projects have a contact – start here" opens the gap list (`?np=1`). **Search**: "/" anywhere, grouped, arrow keys and Enter.
 - Hooks for phase 2 (`PV.hooks`): `homeCalls`, `home[]`, `spr[]` (per-section HTML), `firm[]`, `cardAction`, `filters[]` (URL chips), `updated`.
 
+**Upgrade, phase 2 (11 Dec 2026)** lives in `apps/sales-hub/bd2.js` + `bd2.css` (loaded after `pipe.js`; internals through `PV.x`; hooks
+also `more[]`, `person`, `tag`, `<section>Top`, filter groups with `more: true` sit under More). Store kinds: `activity`, `outcome`, `rep`,
+`assign` (`<mkt|terr|city|acct|proj>:<key>`; the old browser owners file migrates once), `forecast-settings`.
+- **Home**: five calls a day (rank = score × spec-window factor × no touch in 14 days; mine first when 5+ are owned), each with an email draft;
+  "I am" picks the rep (`BDS.me`); alerts list what changed since the last build. **Log** on every card and report: one tap, then an outcome
+  (no answer · spoke · spec'd · lost, lost asks to whom: Infratech, Heatscope, Heatstrip, Other); outcomes set the tracker stage.
+- **Lead report**: Our activity leads the Call section; "Bring to the call" links the Content Hub's case studies, kits and retail pages by the
+  project's category (`content-links.js`, written by the Hub build); **proposal** `#/p/<id>/proposal` (heater + Affinity controller + app
+  per zone, list prices only from `tools/prices.json`, else "Price on request"; prints). Firm pages: relationship box, account owner, and
+  **meeting prep** `#/f/<key>/prep` (prints).
+- **Manager view** `#/mgr?t=activity|winloss|forecast|owners|research`: touches per rep per week and A projects untouched in 30 days; win/loss
+  and lost-to; forecast = priced plan × stage probability (editable; Design 10, Approved 25, Under construction 40, Fit-out 60, Spec'd 75,
+  Opened 0), an estimate; reps and owners by market, territory, city and key account (the rep list starts empty); research freshness by city.
+- **Mine** filter (`?mine=me`) and **Changed** (`?chg=1`) on every list; **HubSpot** contacts, companies and deals CSVs under More on any view.
+- **History**: `build-pipeline.mjs` keeps `tools/history.json` (per project: date, phase, opening, score) and marks `p.ch` when one moves;
+  seeded 11 Dec 2026, so nothing shows as changed until the next build.
+
 ## Sales Hub (owner, 7 Dec 2026)
 
 `apps/sales-hub/index.html`, opened from the "Sales Hub" pill in the Hub's tab row (`#/sales` redirects there); it replaces the
