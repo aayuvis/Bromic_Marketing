@@ -16,8 +16,10 @@ node scripts/pdf.mjs   # a PDF of every gated document → dist/pdf/
 # 8 MB to screen quality with Ghostscript (when installed), keeping the smaller file.
 if command -v gs >/dev/null; then
   find dist -name '*.pdf' -size +8M -print0 | while IFS= read -r -d '' f; do
-    gs -q -dNOPAUSE -dBATCH -dSAFER -sDEVICE=pdfwrite -dPDFSETTINGS=/ebook -dCompatibilityLevel=1.6 -sOutputFile="$f.gs" "$f" \
-      && [ "$(stat -c%s "$f.gs")" -lt "$(stat -c%s "$f")" ] && mv "$f.gs" "$f" || rm -f "$f.gs"
+    o=$(mktemp --suffix=.pdf)   # our own build output; Ghostscript 10.06's SAFER mode refused to write beside it in CI
+    gs -q -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -dPDFSETTINGS=/ebook -dCompatibilityLevel=1.6 -sOutputFile="$o" "$f" \
+      && [ "$(stat -c%s "$o")" -lt "$(stat -c%s "$f")" ] && cp "$o" "$f" || true
+    rm -f "$o"
   done
 fi
 echo "Site size: $(du -sh dist | cut -f1)"
