@@ -12,6 +12,15 @@ SHA=$(git rev-parse --short HEAD)
 npm run build
 node scripts/pdf.mjs   # a PDF of every gated document → dist/pdf/
 # Trends 2027 PDFs are committed with each report (engine/publish.py renders them small); build.mjs copies them into dist.
+# GitHub Pages refuses a site over 1 GB: the CI browser renders some PDFs 10–20× larger than they need to be. Shrink any PDF over
+# 8 MB to screen quality with Ghostscript (when installed), keeping the smaller file.
+if command -v gs >/dev/null; then
+  find dist -name '*.pdf' -size +8M -print0 | while IFS= read -r -d '' f; do
+    gs -q -dNOPAUSE -dBATCH -dSAFER -sDEVICE=pdfwrite -dPDFSETTINGS=/ebook -dCompatibilityLevel=1.6 -sOutputFile="$f.gs" "$f" \
+      && [ "$(stat -c%s "$f.gs")" -lt "$(stat -c%s "$f")" ] && mv "$f.gs" "$f" || rm -f "$f.gs"
+  done
+fi
+echo "Site size: $(du -sh dist | cut -f1)"
 N_BUILD=$(find dist -type f | wc -l)
 TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
 cp -R dist/. "$TMP/"

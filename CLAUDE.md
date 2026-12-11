@@ -294,7 +294,7 @@ the page carries `noindex`. Commit first: the deploy is stamped with the commit 
 
 **PDFs:** every gated document (report, gated guide, spec kit, sales kit) gets a branded PDF at deploy (`node scripts/pdf.mjs` →
 `app/dist/pdf/<id>.pdf`; cover, body, CTA, sources, page numbers; drafts say so on every page). The Hub shows "Download PDF" on
-those items. PDFs are built from git at each deploy, never committed.
+those items. PDFs are built from git at each deploy, never committed. Any PDF over 8 MB is shrunk to screen quality with Ghostscript at deploy (the CI browser renders them 10–20× larger; GitHub Pages refuses a site over 1 GB).
 
 A private Claude preview build also exists (`npm run artifact`, <https://claude.ai/artifact/DL4yWhz2KcMoxMHoLhLd8i>); it is not kept in
 step since the site went public.

@@ -27,6 +27,7 @@ jobs:
           npm install --no-save --no-audit --no-fund playwright@1.48.2
           npx playwright install --with-deps chromium
           python3 -m pip install --quiet pillow
+          sudo apt-get install -y -qq ghostscript
       - name: Test, build, render PDFs and publish to gh-pages
         working-directory: app
         env:
