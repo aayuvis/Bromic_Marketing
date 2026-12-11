@@ -321,6 +321,31 @@ every project linked to its source, roles only, no names; seats are the rep's to
 
 ## BD Hub (was "Sales Hub"; renamed by the owner, 9 Dec 2026: "BD Hub" on every screen; code path stays apps/sales-hub)
 
+**A lighter BD Hub, with HubSpot as the CRM (owner, 11 Dec 2026). This supersedes the CRM parts of phases 1 and 2 below.** HubSpot keeps
+activity, owners, stages, deals and outreach. The Hub keeps research, and sends people to HubSpot.
+- **Removed** (old routes redirect): the activity log and outcomes, tracker stages and its CSV, win/loss, forecast, rep activity, owner
+  assignment screens, the Leader view, the HubSpot CSV exports and the Contacts table (`#/pipe/<s>/contacts` → `#/people`,
+  `…/tracker` → hot list, `#/f/<k>/prep` → the firm page, which prints for a meeting; `#/mgr?…` → `#/mgr`). BDS now holds only saved views,
+  the geography (`geo`, per device) and the HubSpot kinds `hs` (lookup cache, 24 h), `hs-sent` (sent markers) and `hs-map`
+  (sequence id by role, sender by territory, enrolment path).
+- **Pill bar** under the top bar on every page: Market → Territory/City (`PV.geoBar`, `PV.setGeo`). It filters Home, lists, search and the
+  map panel. On a phone it is one row that scrolls inside itself. **Nav:** Calls · Projects · Firms · People, and More (Marine, Training,
+  Research coverage, Spec Desk, Markets & segments). `#bz-gear` holds the connectors' Settings gear.
+- **Home** has two blocks: "Your next 10 people to contact" (score × spec-window factor; people in HubSpot with a recent touch sink) and
+  "New and changed this week". **The project card is four lines** (name and city · window and why · who · badges).
+- **Lead report, four blocks:** Who and why now · Proposed sequence (3–4 steps chosen by role, editable, Send to HubSpot / Send the team) ·
+  Project facts (spaces, one sizing line with "Sizing & proposal" → `#/p/<id>/proposal`, team, timeline) · Sources (collapsed).
+- **People** (`#/people`): one list per territory, role and A-only filters and a search. Tick people, then Send to HubSpot with one
+  sequence. **Research coverage** (`#/mgr`): for each territory and city it shows projects, the % with a named person, the % in HubSpot, and stale research.
+- **Per-market data:** `tools/build-pipeline.mjs` also writes `pipe/<market>.js` (`window.PIPE_PART[m]`) and `pipe/index.js` (every
+  project's id, name, city and market, for search across markets). The page loads only the chosen market ("All" loads every part;
+  `window.BDLOAD`, `PV.addPart`); `pipeline.js` is still written. C's `overlay.js` applies after each part (`PIPE_OVERLAY_APPLY`).
+- **HubSpot** (`bd2.js`, through `BZC.fetch('hubspot', …)` and the connector proxy; set-up in `docs/hubspot-setup.md`): the badge (HubSpot
+  mark, owner, last activity) beside people in view, matched by email, else name + company. Send upserts the contact, finds or creates the
+  company and associates it, writes the `bromic_*` properties, and enrols in the role's sequence. **We never guess an email, and a firm's shared
+  inbox (info@, admin@…) is not a person's**: such a person is created but not enrolled, and the screen says so. Not connected → "Connect
+  HubSpot in Settings" and a HubSpot import file (CSV). Not reviewed.
+
 **Upgrade, phase 1 (owner, 11 Dec 2026: "do all"; "enough information on every page, but simple"):** every screen leads with the
 next call; detail sits one tap away (collapsed, a side panel or the full report); one row of filters, the rest under **More**; plain words.
 - **Shared store** `apps/sales-hub/store.js` (`window.BDS`: get/put/patch/del/list/map/stamp/on/sync/loadPublished/exportJSON/openIssue/
