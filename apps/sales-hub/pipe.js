@@ -60,7 +60,8 @@ const tset = (id, f, v) => { if (window.BDS) BDS.put('tracker', id, { ...trk(id)
 //   adds to a lead report's sections · firm[] fn(f) → HTML on a firm page · cardAction(p, reach) → the card's one action · filters[] { key, label,
 //   chips: [[value, label]], test(p, value) } adds a chip group to every pipeline tab (kept in the URL as ?<key>=) · updated(p) → ISO date of our
 //   last touch, for "Last updated" sorts.
-const H = { homeCalls: null, home: [], spr: [], firm: [], cardAction: null, filters: [], updated: null };
+const H = { homeCalls: null, home: [], spr: [], firm: [], cardAction: null, filters: [], updated: null, more: [], person: null, tag: null };
+//   more[] fn(scope, tab) → HTML inside the filter bar's More · person(c) → HTML under a person (our last touch) · tag(p) → a chip on the card
 const stageSel = (id) => `<select class="stg" data-trk="${id}" data-f="stage" aria-label="Stage">${STAGES.map((s) => `<option ${trk(id).stage === s ? 'selected' : ''}>${s}</option>`).join('')}</select>`;
 
 // ---------- heater plan and opportunity (owner, 8 Dec 2026: "look at the floor plans and recommend heater placement… how many
@@ -166,7 +167,7 @@ function card(p, o = {}) {
     : r.email ? `<a class="ib" href="${esc(mailto(p, r.email))}">${IC.mail}<span>Email</span></a>` : '');
   void wt;
   return `<article class="pj${p.wc ? ' wc' : ''}" data-pid="${esc(p.id)}"><div class="pkt"><a class="pn" href="#/p/${p.id}">${esc(p.n)}</a>${newDot(p)}<div class="pa">${o.rank ? `#${o.rank} · ` : ''}${esc(CITY(p.city).city)}</div></div>
-   <div class="pkm">${phChip(p)}<span class="pkwt ${wcl}">${esc(wt)}</span></div>${meter(p)}
+   <div class="pkm">${phChip(p)}<span class="pkwt ${wcl}">${esc(wt)}</span>${H.tag ? H.tag(p) : ''}</div>${meter(p)}
    ${p.why ? `<p class="pky">${esc(p.why)}</p>` : ''}
    <div class="pkw"><div class="pkp"><span class="lbl wl">Call</span>${whoL}</div>${act ? `<div class="pka">${act}</div>` : ''}</div>
    <a class="pkr" href="#/p/${p.id}">Full report →</a></article>`;
@@ -198,6 +199,7 @@ let PN = 60; // project cards shown before "Show more"
 const coreOk = (p) => (F.s === 'all' || (F.s === 'wc' ? p.wc : p.s === F.s)) && (F.ph === 'all' || p.ph === F.ph) && H.filters.every((x) => !F[x.key] || x.test(p, F[x.key]));
 const coreOn = () => F.s !== 'all' || F.ph !== 'all' || H.filters.some((x) => F[x.key]);
 let LASTM = ''; // the market the rep came from (a pipeline scope or a lead report)
+let CUR = { scope: 'all', tab: 'hot', list: [] }; // the pipeline view on screen, for exports
 const isKey = (f) => !!f.key || f.cities.length > 1;
 // A researched key account is in scope when it works there: a pipeline job, an other active project, or the market itself.
 const keyIn = (f, scope) => !!f.key && (scope === 'all' || f.key.markets.includes(scope) || f.key.active.some((a) => inScope(a, scope)) || f.projects.some((id) => inScope(PJ(id) || {}, scope)));
@@ -248,12 +250,13 @@ function chipBar(scope, tab) {
    ${mk ? `<label class="fc"><span>City</span><select id="fct" data-tab="${tab}" aria-label="City"><option value="${esc(base)}">All cities</option>${cs.map((c) => `<option value="${c.id}" ${scope === c.id ? 'selected' : ''}>${esc(c.city)} (${has.get(c.id)})</option>`).join('')}</select></label>` : ''}
    <label class="fc"><span>Build stage</span><select id="fph" aria-label="Build stage"><option value="all">Any</option>${PHASES.filter((x) => P.projects.some((p) => p.ph === x)).map((x) => `<option ${F.ph === x ? 'selected' : ''}>${x}</option>`).join('')}</select></label>
    ${grp('s', 'Priority', [['all', 'All'], ['A', 'Call now (A)'], ['wc', 'Closing soon']])}
-   ${H.filters.map((x) => grp(x.key, x.label, [['', 'All'], ...x.chips])).join('')}
+   ${H.filters.filter((x) => !x.more).map((x) => grp(x.key, x.label, [['', 'All'], ...x.chips])).join('')}
    ${coreOn() || toQ() ? `<a class="linkb" href="#/pipe/${scope}/${tab}">Clear filters</a>` : ''}
    <details class="more"><summary>More</summary><div class="morep">
     ${grp('s', 'Priority', [['B', 'B: keep warm'], ['C', 'C: watch']])}
+    ${H.filters.filter((x) => x.more).map((x) => grp(x.key, x.label, [['', 'All'], ...x.chips])).join('')}
     <div class="mrw"><span class="fgl">Saved views</span>${vs.length ? vs.map((v) => `<a href="${esc(v.hash)}">${esc(v.name)}</a>`).join('') : '<span class="t">None yet</span>'}</div>
-    <button type="button" class="btn" data-saveview>Save this view</button></div></details></div>`;
+    <button type="button" class="btn" data-saveview>Save this view</button>${H.more.map((fn) => { try { return fn(scope, tab) || ''; } catch (e) { return ''; } }).join('')}</div></details></div>`;
 }
 function pipe(scope = 'all', tab = 'hot', qs = '') {
   F = fromQ(qs);
@@ -261,6 +264,7 @@ function pipe(scope = 'all', tab = 'hot', qs = '') {
   if (tab === 'keys') { tab = 'accounts'; F.ak = 'key'; }
   if (!TABS.some((t) => t[0] === tab)) tab = 'hot';
   const A = active().filter((p) => inScope(p, scope) && coreOk(p)), R = retro().filter((p) => inScope(p, scope) && coreOk(p));
+  CUR = { scope, tab, list: tab === 'retrofit' ? filt(R) : tab === 'projects' ? filt(A) : A.concat(R) };
   const firms = P.firms.filter((f) => f.projects.some((id) => { const q = PJ(id); return q && inScope(q, scope) && coreOk(q); }) || (!coreOn() && keyIn(f, scope))), keys = P.firms.filter((f) => keyIn(f, scope));
   const isCity = !!P.cities[scope];
   const nCon = A.concat(R).reduce((n, p) => n + (p.contacts || []).length, 0), q = toQ();
@@ -487,9 +491,9 @@ function vTracker(scope) {
   const t = tload(), ids = Object.keys(t).filter((id) => PJ(id) && inScope(PJ(id), scope)), l = ids.map(PJ);
   const by = STAGES.map((s) => [s, l.filter((p) => t[p.id].stage === s)]);
   const due = l.filter((p) => t[p.id].due).sort((a, b) => t[a.id].due.localeCompare(t[b.id].due));
-  return `<p class="intro">Your own pipeline: set a stage on any project and it appears here, with its next step and date. Kept in this browser only, on this device; export it to share or to move it into the CRM.</p>
+  return `<p class="intro">Your own pipeline: set a stage on any project and it appears here, with its next step and date. Kept in this browser at once and shared with the team on Sync; the export is under More.</p>
   <div class="funnel">${by.map(([s, x]) => `<div class="fs"><b>${x.length}</b><span>${s}</span></div>`).join('')}</div>
-  <div class="crumbs" style="margin-top:12px"><button class="btn" data-export="${scope}">Export CSV (${scope === 'all' ? 'whole pipeline' : esc(scopeName(scope))})</button></div>
+  <div class="fbar" style="margin-top:12px">${moreMenu(`<button class="btn" data-export="${scope}">Export CSV (${scope === 'all' ? 'whole pipeline' : esc(scopeName(scope))})</button>${H.more.map((fn) => { try { return fn(scope, 'tracker') || ''; } catch (e) { return ''; } }).join('')}`)}</div>
   ${due.length ? `<section class="pgrp"><h2>Next steps <small>${due.length}</small></h2><div class="due">${due.map((p) => `<a href="#/p/${p.id}"><b>${esc(t[p.id].due)}</b> ${esc(t[p.id].next || 'Next step')} · ${esc(p.n)}</a>`).join('')}</div></section>` : ''}
   ${l.length ? by.filter(([, x]) => x.length).map(([s, x]) => `<section class="pgrp"><h2>${s} <small>${x.length}</small></h2><div class="plist">${x.map((p) => row(p)).join('')}</div></section>`).join('') : '<p class="empty">Nothing tracked yet. Set a stage on any project (the box under Lead report).</p>'}`;
 }
@@ -522,7 +526,7 @@ const lead = (p) => { const l = people(p); return l.find((c) => c.role === 'arch
 const ini = (n) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((x) => x[0]).join('').toUpperCase();
 const tel = (t) => t ? `<a href="tel:${esc(t.replace(/[^+\d]/g, ''))}">${esc(t)}</a>` : '';
 const cline = (c) => [tel(c.phone), ...(c.emails && c.emails.length ? c.emails : c.email ? [c.email] : []).map((m) => `<a href="mailto:${esc(m)}">${esc(m)}</a>`), c.linkedin ? `<a href="${esc(c.linkedin)}" target="_blank" rel="noopener">LinkedIn</a>` : '', c.src ? slnk(c.src, 'source') : ''].filter(Boolean).join(' · ');
-const pcard = (c, firm) => `<div class="pc"><div class="av">${esc(ini(c.name))}</div><div><b>${esc(c.name)}</b> ${ev(c.status)}<div class="t">${[c.title, firm !== false ? c.firm : ''].filter(Boolean).map(esc).join(' · ')}</div><div class="cl">${cline(c)}</div>${c.note ? `<div class="t">${esc(c.note)}</div>` : ''}</div></div>`;
+const pcard = (c, firm) => `<div class="pc"><div class="av">${esc(ini(c.name))}</div><div><b>${esc(c.name)}</b> ${ev(c.status)}<div class="t">${[c.title, firm !== false ? c.firm : ''].filter(Boolean).map(esc).join(' · ')}</div><div class="cl">${cline(c)}</div>${c.note ? `<div class="t">${esc(c.note)}</div>` : ''}${H.person ? H.person(c) : ''}</div></div>`;
 const firmLine = (f) => f ? [tel(f.phone), ...(f.emails && f.emails.length ? f.emails : f.email ? [f.email] : []).map((m) => `<a href="mailto:${esc(m)}">${esc(m)}</a>`), f.web ? lnk('https://' + f.web, f.web) : '', f.address ? esc(f.address) : ''].filter(Boolean).join(' · ') : '';
 function roster(p) {
   return `<table class="ros"><thead><tr><th>Role</th><th>Firm</th><th>People and contacts</th><th>Status</th></tr></thead><tbody>${ROLES.map(([k, r, ask]) => { const v = (p.team || {})[k], kn = v && !/^unknown/i.test(v); if (!kn && (k === 'local' || k === 'interiors' && !p.team?.arch)) return '';
@@ -568,7 +572,7 @@ function spr(id) {
   const others = ALL.filter((q) => q.id !== p.id && q.firms.some((f) => p.firms.some((g) => g[1] === f[1]))).slice(0, 6);
   const r = reach(p), [wt, wcl] = wstat(p), nConf = (p.contacts || []).filter((x) => x.status === 'confirmed').length, rs = rsState();
   const ext = (k) => H.spr.map((f) => { try { return (f(p) || {})[k] || ''; } catch (e) { return ''; } }).join('');
-  const sec = (k, title, lab, html) => `<details class="rs" data-rs="${k}" id="rs-${k}"${rs[k] === false ? '' : ' open'}><summary><h2>${title}</h2><span class="l">${lab || ''}</span><i class="chev" aria-hidden="true"></i></summary><div class="rsb">${html}${ext(k)}</div></details>`;
+  const sec = (k, title, lab, html) => `<details class="rs" data-rs="${k}" id="rs-${k}"${rs[k] === false ? '' : ' open'}><summary><h2>${title}</h2><span class="l">${lab || ''}</span><i class="chev" aria-hidden="true"></i></summary><div class="rsb">${ext(k + 'Top')}${html}${ext(k)}</div></details>`;
   const call = `${p.first ? `<div class="spec"><b>Who to call and why.</b> ${esc(p.first)}</div>` : ''}
    <section class="sg"><h3>Order of operations <span class="l">${p.zones.length ? 'zones ' + p.zones.map((z) => z.k).join(', ') : ''}</span></h3>${steps(p)}</section>
    <section class="sg"><h3>First email <span class="l">draft</span></h3><pre class="mailx">${esc(email(p))}</pre><div class="acts noprint"><a class="ib" href="${esc(mailto(p, r.email))}">${IC.mail}<span>Open in mail</span></a><button class="ib" data-copyemail="${p.id}">${IC.copy}<span>Copy email</span></button></div></section>
@@ -624,7 +628,7 @@ function bind(rerender) {
     const ks = new Set([k]); if (on) svg.querySelectorAll('.cx-e.on').forEach((p) => { ks.add(p.dataset.a); ks.add(p.dataset.b); }); svg.querySelectorAll('.cx-n').forEach((n) => n.classList.toggle('on', on && ks.has(n.dataset.k))); };
   v.addEventListener('mouseover', (e) => cxHi(e, true)); v.addEventListener('mouseout', (e) => cxHi(e, false));
   addEventListener('scroll', () => { const b = document.querySelector('.sbar'), g = document.querySelector('.glance'); if (b && g) b.classList.toggle('on', g.getBoundingClientRect().bottom < 0); }, { passive: true });
-  v.addEventListener('submit', (e) => { const f = e.target.closest('form[data-asg-add]'); if (!f) return; e.preventDefault(); const n = f.n.value.trim(); if (!n) return; let id = slug(n), i = 2; while (REP(id)) id = slug(n) + '-' + i++; ASG.reps.push({ id, name: n, title: f.t.value.trim(), team: f.dataset.asgAdd }); aKeep(); rerender(); toast(n + ' added. Assign territories or opportunities below.'); });
+  v.addEventListener('submit', (e) => { const f = e.target.closest('form[data-asg-add]'); if (!f) return; e.preventDefault(); const n = f.n.value.trim(); if (!n) return; let id = slug(n), i = 2; while (REP(id)) id = slug(n) + '-' + i++; BDS.put('rep', id, { name: n, title: f.t.value.trim(), team: f.dataset.asgAdd }); rerender(); toast(n + ' added. Assign markets, cities or opportunities below; Sync shares it.'); });
   aLoad(rerender);
   // Lead report sections: remember open or closed; printing opens every section.
   v.addEventListener('toggle', (e) => { const d = e.target; if (!d.matches || !d.matches('details.rs')) return; const o = rsState(); o[d.dataset.rs] = d.open; try { localStorage.setItem(RSK, JSON.stringify(o)); } catch (_) { /* not kept */ } }, true);
@@ -645,7 +649,7 @@ function bind(rerender) {
     if (id === 'po') setF({ o: val, dir: '' }); if (id === 'pda') setF({ da: val }); if (id === 'phf') setF({ hf: +val });
     if (id === 'ppl') setF({ pl: e.target.checked }); if (id === 'ppe') setF({ pe: e.target.checked, np: e.target.checked ? false : F.np }); if (id === 'pnp') setF({ np: e.target.checked, pe: e.target.checked ? false : F.pe });
     if (e.target.matches('select[data-as]')) setF({ as: val });
-    const ap = e.target.closest('select[data-asg-p],select[data-asg-t],select[data-asg-c]'); if (ap) { const [bag, k] = ap.dataset.asgP ? ['proj', ap.dataset.asgP] : ap.dataset.asgT ? ['terr', ap.dataset.asgT] : ['city', ap.dataset.asgC]; if (ap.value) ASG[bag][k] = ap.value; else delete ASG[bag][k]; aKeep(); const y = scrollY; rerender(); scrollTo(0, y); toast('Assigned. Publish to share with the team.'); }
+    const ap = e.target.closest('select[data-asg-p],select[data-asg-t],select[data-asg-c],select[data-asg-m],select[data-asg-a]'); if (ap) { const d = ap.dataset, [bag, k] = d.asgP ? ['proj', d.asgP] : d.asgT ? ['terr', d.asgT] : d.asgC ? ['city', d.asgC] : d.asgM ? ['mkt', d.asgM] : ['acct', d.asgA]; aSet(bag, k, ap.value); const y = scrollY; rerender(); scrollTo(0, y); toast('Owner set. Sync shares it with the team.'); }
   });
   v.addEventListener('click', async (e) => {
     const hm = e.target.closest('[data-hm]'); if (hm) { try { localStorage.setItem(MK, hm.dataset.hm); } catch (_) { /* not kept */ } rerender(); return; }
@@ -664,8 +668,8 @@ function bind(rerender) {
     const k = e.target.closest('[data-fk]'); if (k) { setF({ fk: k.dataset.fk }); return; }
     const ak = e.target.closest('[data-ak]'); if (ak) { AN = 60; setF({ ak: ak.dataset.ak }); return; }
     if (e.target.closest('[data-amore]')) { AN += 60; RR(); return; }
-    const ad = e.target.closest('[data-asg-del]'); if (ad) { const id = ad.dataset.asgDel, r = REP(id); if (r && confirm('Remove ' + r.name + '? Their territories and opportunities become unassigned.')) { ASG.reps = ASG.reps.filter((x) => x.id !== id); ['terr', 'city', 'proj'].forEach((b) => Object.keys(ASG[b]).forEach((k) => { if (ASG[b][k] === id) delete ASG[b][k]; })); aKeep(); rerender(); } return; }
-    const ab = e.target.closest('[data-asg]'); if (ab) { const a = ab.dataset.asg; if (a === 'publish') aPublish(rerender); if (a === 'csv') aCsv(); if (a === 'discard' && confirm('Discard the changes not yet published?')) { ASGD = false; try { localStorage.removeItem(ASK); } catch (_) { /* none */ } ASG = aEmpty(); aLoad(rerender); rerender(); } return; }
+    const ad = e.target.closest('[data-asg-del]'); if (ad) { const id = ad.dataset.asgDel, r = REP(id); if (r && confirm('Remove ' + r.name + '? Their territories and opportunities become unassigned.')) { ['mkt', 'terr', 'city', 'acct', 'proj'].forEach((b) => Object.keys(ASG[b]).forEach((k) => { if (ASG[b][k] === id) aSet(b, k, ''); })); BDS.del('rep', id); rerender(); } return; }
+    const ab = e.target.closest('[data-asg]'); if (ab) { if (ab.dataset.asg === 'csv') aCsv(); return; }
     const x = e.target.closest('[data-export]'); if (x) { csv(x.dataset.export); return; }
     const cx = e.target.closest('[data-cexport]'); if (cx) { ccsv(cx.dataset.cexport); return; }
     const m = e.target.closest('[data-copyemail]'); if (m) { const t = email(PJ(m.dataset.copyemail)); try { await navigator.clipboard.writeText(t); toast('Email copied with the greeting and the address where published.'); } catch (_) { toast('Copy blocked by the browser.'); } }
@@ -926,7 +930,7 @@ function manager(teamId, mId, repId) {
     return `<div class="crumbs">${homeBtn}</div>${mCrumb(team)}
     <div class="head"><div><div class="lbl">Manager's view · ${esc(team.n)}</div><h1 style="font-size:clamp(32px,4vw,48px)"><span class="mav big">${esc(ini2(team.mgr))}</span>${esc(team.mgr)}</h1><div class="sub">Manager, ${esc(team.n)}: ${team.m.map((m) => esc(M(m).n)).join(', ')}. Reports to ${esc(ORG.n)}.</div></div><div class="phr">${team.m.length === 1 ? `<a class="btn" href="#/pipe/${team.m[0]}/hot">Pipeline</a><a class="btn" href="#/pipe/${team.m[0]}/accounts">By account</a>` : ''}</div></div>
     ${mKpi(st)}
-    ${aTeam(team)}
+    <p class="sub sm">${repsOf(team.id).length - 1} reps · ${ALL.filter((p) => team.m.includes(p.m) && p.s === 'A' && !ownerOf(p)).length} priority A with no owner · <a href="#/mgr/${team.id}?t=owners">Owners and reps →</a></p>
     <section class="sg"><h3>By market <span class="l">drill down</span></h3>${mTable(team.m.map((m) => [`<a href="#/mgr/${team.id}/${m}"><b>${esc(M(m).n)}</b></a>`, mstats(ALL.filter((p) => p.m === m)), `#/mgr/${team.id}/${m}`, 'Open']), 'Market')}</section>
     ${team.m.length === 1 ? `<section class="sg"><h3>By city <span class="l">drill down</span></h3>${mTable([...new Set(l.map((p) => p.city))].map((c) => [esc(CITY(c).city), mstats(l.filter((p) => p.city === c)), `#/pipe/${c}/hot`, 'Pipeline']).sort((a, b) => b[1].a - a[1].a), 'City')}</section>` : ''}
     <section class="sg"><h3>Calls that can change a spec <span class="l">top 10</span></h3><div class="plist">${mTop(l, 10).map((p, i) => row(p, i + 1)).join('')}</div></section>
@@ -950,41 +954,53 @@ function manager(teamId, mId, repId) {
   ${mBigOpps(ALL, 12)}
   <div class="g2 sg"><section><h3>Accounts to own <span class="l">top 10</span></h3>${mAccList(ALL)}</section><section><h3>Priority A with no person yet <span class="l">${g.thin}</span></h3>${mThin(ALL)}</section></div>`;
 }
-// ---------- Assignments (owner, 8 Dec 2026: "ability to assign territories/opportunities to sales reps") ----------
-// One shared file, apps/sales-hub/assign.json: reps per team, territory and city owners, and opportunity owners.
-// An opportunity's owner wins over its city's, the city's over its territory's. Edits are kept in this browser until a
-// manager publishes them (a commit with the Hub editor's GitHub token, as Image Approvals saves; otherwise an issue).
-const ASK = 'bromic-sh-assign-v1', GHR = { owner: 'aayuvis', name: 'Bromic_Marketing', branch: 'claude/dreamy-euler-xxi5g7', path: 'apps/sales-hub/assign.json' };
-let ASG = { reps: [], terr: {}, city: {}, proj: {}, updated: '' }, ASGD = false;
-const aEmpty = () => ({ reps: [], terr: {}, city: {}, proj: {}, updated: '' });
-(() => { try { const d = JSON.parse(localStorage.getItem(ASK) || 'null'); if (d && d.dirty) { ASG = { ...aEmpty(), ...d.doc }; ASGD = true; } } catch (e) { /* none kept */ } })();
-const aKeep = () => { ASGD = true; try { localStorage.setItem(ASK, JSON.stringify({ dirty: true, doc: ASG })); } catch (e) { /* not kept */ } };
-const aLoad = (after) => fetch('assign.json', { cache: 'no-store' }).then((r) => r.ok ? r.json() : null).then((d) => { if (d && !ASGD) { ASG = { ...aEmpty(), ...d }; after && after(); } }).catch(() => {});
+// ---------- Assignments (owner, 8 Dec 2026: "ability to assign territories/opportunities to sales reps"; 11 Dec 2026: owner per
+// market, city and key account, rep list edited on the page, starting empty) ----------
+// Kept in the shared store (store.js): kind 'rep' (id → { name, title, team }) and kind 'assign' (id '<bag>:<key>' → { rep }), bags
+// mkt, terr, city, acct (a firm key) and proj. The most specific wins: opportunity, then key account, city, territory, market. Saved here
+// at once and shared with the team on Sync. apps/sales-hub/assign.json (how the Manager view published before) is merged in once.
+const aEmpty = () => ({ reps: [], mkt: {}, terr: {}, city: {}, acct: {}, proj: {}, updated: '' });
+let ASG = aEmpty();
+const aRead = () => { const a = aEmpty(); if (window.BDS) { a.reps = BDS.list('rep').map((r) => ({ id: r.id, ...(r.data || {}) })).filter((r) => r.name).sort((x, y) => String(x.name).localeCompare(String(y.name)));
+  for (const r of BDS.list('assign')) { const i = r.id.indexOf(':'), bag = r.id.slice(0, i), k = r.id.slice(i + 1); if (a[bag] && r.data && r.data.rep) a[bag][k] = r.data.rep; } } ASG = a; };
+const aSet = (bag, k, rep) => { if (!window.BDS) return; if (rep) BDS.put('assign', bag + ':' + k, { rep }); else BDS.del('assign', bag + ':' + k); };
+if (window.BDS) { aRead(); BDS.on((kind) => { if (kind === 'rep' || kind === 'assign' || kind === '*') aRead(); }); }
+const AMK = 'bromic-bd-asg-migrated';
+const aLoad = (after) => { let done = false; try { done = localStorage.getItem(AMK) === '1'; } catch (e) { /* private window */ } if (done || !window.BDS) return;
+  const take = (d) => { if (!d) return 0; let n = 0; for (const r of d.reps || []) if (r.id && !BDS.get('rep', r.id)) { BDS.put('rep', r.id, { name: r.name, title: r.title || '', team: r.team }); n++; }
+    for (const bag of ['mkt', 'terr', 'city', 'acct', 'proj']) for (const [k, v] of Object.entries(d[bag] || {})) if (v && !BDS.get('assign', bag + ':' + k)) { aSet(bag, k, v); n++; } return n; };
+  let n = 0; try { const old = JSON.parse(localStorage.getItem('bromic-sh-assign-v1') || 'null'); if (old && old.doc) n += take(old.doc); } catch (e) { /* none kept */ }
+  fetch('assign.json', { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).then((d) => { n += take(d); try { localStorage.setItem(AMK, '1'); } catch (e) { /* not kept */ } if (n && after) after(); }).catch(() => {}); };
 const slug = (s) => String(s).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const mgrRep = (t) => ({ id: 'mgr-' + t.id, name: t.mgr, title: 'Manager, ' + t.n, team: t.id });
 const repsOf = (tid) => { const t = TEAM(tid); return t ? [mgrRep(t), ...ASG.reps.filter((r) => r.team === tid)] : []; };
+const allReps = () => [...ORG.teams.map(mgrRep), ...ASG.reps];
 const REP = (id) => { if (!id) return null; const t = ORG.teams.find((x) => 'mgr-' + x.id === id); return t ? mgrRep(t) : ASG.reps.find((r) => r.id === id) || null; };
 const teamOfM = (m) => ORG.teams.find((t) => t.m.includes(m));
-const ownerOf = (p) => { const c = CITY(p.city), tk = p.m + ':' + (c.t || (M(p.m).terr[0] || [''])[0]);
+const ownerOf = (p) => { const c = CITY(p.city), tk = p.m + ':' + (c.t || ((M(p.m) || { terr: [] }).terr[0] || [''])[0]);
   if (ASG.proj[p.id] && REP(ASG.proj[p.id])) return { r: REP(ASG.proj[p.id]), via: 'opportunity' };
+  for (const [, k] of p.firms || []) if (ASG.acct[k] && REP(ASG.acct[k])) return { r: REP(ASG.acct[k]), via: 'key account' };
   if (ASG.city[p.city] && REP(ASG.city[p.city])) return { r: REP(ASG.city[p.city]), via: 'city' };
-  if (ASG.terr[tk] && REP(ASG.terr[tk])) return { r: REP(ASG.terr[tk]), via: 'territory' }; return null; };
+  if (ASG.terr[tk] && REP(ASG.terr[tk])) return { r: REP(ASG.terr[tk]), via: 'territory' };
+  if (ASG.mkt[p.m] && REP(ASG.mkt[p.m])) return { r: REP(ASG.mkt[p.m]), via: 'market' }; return null; };
+// Who is using this browser: the rep whose name matches the name on the Sync panel (store.js me()).
+const myRep = () => { const n = String(window.BDS ? BDS.me() : '').trim().toLowerCase(); return n ? allReps().find((r) => String(r.name).trim().toLowerCase() === n) || null : null; };
+const isMine = (p) => { const r = myRep(), o = r && ownerOf(p); return !!(o && o.r.id === r.id); };
 const ownChip = (p) => { const o = ownerOf(p); return o ? `<span class="t-own" title="Assigned by ${o.via}">${esc(o.r.name)}</span>` : ''; };
-const repOpts = (tid, cur, none) => `<option value="">${none}</option>${repsOf(tid).map((r) => `<option value="${esc(r.id)}" ${cur === r.id ? 'selected' : ''}>${esc(r.name)}</option>`).join('')}`;
+const repOpts = (tid, cur, none) => `<option value="">${none}</option>${(tid ? repsOf(tid) : allReps()).map((r) => `<option value="${esc(r.id)}" ${cur === r.id ? 'selected' : ''}>${esc(r.name)}</option>`).join('')}`;
 const ownSel = (p) => { const t = teamOfM(p.m); if (!t) return ''; const o = ownerOf(p);
   return `<div><span>Owner</span><select data-asg-p="${p.id}" aria-label="Assign this opportunity">${repOpts(t.id, ASG.proj[p.id] || '', o && o.via !== 'opportunity' ? `${esc(o.r.name)} (by ${o.via})` : 'Unassigned')}</select><small>${o ? 'Assigned by ' + o.via : 'Set in the Manager view or here'}</small></div>`; };
 function aBar() {
-  if (!ASGD) return ASG.updated ? `<p class="note">Assignments published ${esc(ASG.updated.slice(0, 10))}.</p>` : '';
-  return `<div class="abar"><b>Assignment changes not yet published to the team.</b><span class="sp"></span><button class="btn pri" data-asg="publish">Publish to team</button><button class="btn" data-asg="csv">Export CSV</button><button class="btn" data-asg="discard">Discard</button></div>`;
+  return `<div class="abar"><span class="t">Owners are kept here at once and shared with the team on Sync. Reps start empty: add your team below.</span><span class="sp"></span>${moreMenu('<button class="btn" data-asg="csv">Export owners CSV</button>')}</div>`;
 }
 function aTeam(team) {
   const l = ALL.filter((p) => team.m.includes(p.m) && p.s !== 'R'), reps = repsOf(team.id);
   const mine = (r) => l.filter((p) => { const o = ownerOf(p); return o && o.r.id === r.id; });
   const unA = l.filter((p) => p.s === 'A' && !ownerOf(p)).sort((a, b) => score(b) - score(a));
-  const terrRows = team.m.flatMap((m) => { const mk = M(m); return mk.terr.map(([k, n]) => { const cs = SH.cities.filter((c) => c.m === m && (c.t || mk.terr[0][0]) === k && ALL.some((p) => p.city === c.id));
+  const terrRows = team.m.flatMap((m) => { const mk = M(m), ml = l.filter((p) => p.m === m); return [`<tr class="amkt"><td><b>${esc(mk.n)}</b> <span class="t">whole market</span></td><td>${ml.length}</td><td>${ml.filter((p) => p.s === 'A').length}</td><td><select data-asg-m="${m}" aria-label="Owner of ${esc(mk.n)}">${repOpts(team.id, ASG.mkt[m] || '', 'Unassigned')}</select></td></tr>`, ...mk.terr.map(([k, n]) => { const cs = SH.cities.filter((c) => c.m === m && (c.t || mk.terr[0][0]) === k && ALL.some((p) => p.city === c.id));
     const tl = l.filter((p) => p.m === m && cs.some((c) => c.id === p.city));
-    return `<tr class="aterr"><td><b>${esc(mk.n)}${mk.terr.length > 1 ? ' · ' + esc(n) : ''}</b></td><td>${tl.length}</td><td>${tl.filter((p) => p.s === 'A').length}</td><td><select data-asg-t="${m}:${k}" aria-label="Owner of ${esc(n)}">${repOpts(team.id, ASG.terr[m + ':' + k] || '', 'Unassigned')}</select></td></tr>`
-      + cs.map((c) => { const cl = l.filter((p) => p.city === c.id); return `<tr class="acity"><td>${esc(c.city)}</td><td>${cl.length}</td><td>${cl.filter((p) => p.s === 'A').length}</td><td><select data-asg-c="${c.id}" aria-label="Owner of ${esc(c.city)}">${repOpts(team.id, ASG.city[c.id] || '', 'Territory owner')}</select></td></tr>`; }).join(''); }); });
+    return `<tr class="aterr"><td><b>${esc(mk.n)}${mk.terr.length > 1 ? ' · ' + esc(n) : ''}</b></td><td>${tl.length}</td><td>${tl.filter((p) => p.s === 'A').length}</td><td><select data-asg-t="${m}:${k}" aria-label="Owner of ${esc(n)}">${repOpts(team.id, ASG.terr[m + ':' + k] || '', 'Market owner')}</select></td></tr>`
+      + cs.map((c) => { const cl = l.filter((p) => p.city === c.id); return `<tr class="acity"><td>${esc(c.city)}</td><td>${cl.length}</td><td>${cl.filter((p) => p.s === 'A').length}</td><td><select data-asg-c="${c.id}" aria-label="Owner of ${esc(c.city)}">${repOpts(team.id, ASG.city[c.id] || '', 'Territory owner')}</select></td></tr>`; }).join(''); })]; });
   return `<section class="sg" id="assign"><h3>Reps, territories and opportunities <span class="l">assign</span></h3>
    ${aBar()}
    <div class="areps">${reps.map((r) => { const ml = mine(r); return `<div class="arep"><span class="mav">${esc(ini2(r.name))}</span><div><a href="#/mgr/${team.id}/rep/${esc(r.id)}"><b>${esc(r.name)}</b></a><small>${esc(r.title || 'Sales rep')}</small><small>${ml.length} opportunities · ${ml.filter((p) => p.s === 'A').length} A · ${ml.filter((p) => p.wc).length} closing</small></div>${r.id.startsWith('mgr-') ? '' : `<button class="x" data-asg-del="${esc(r.id)}" aria-label="Remove ${esc(r.name)}">×</button>`}</div>`; }).join('')}
@@ -1000,34 +1016,19 @@ function aRep(team, id) {
   const ts = Object.entries(ASG.terr).filter(([, v]) => v === r.id).map(([k]) => { const [m, t] = k.split(':'), mk = M(m); return mk.n + (mk.terr.length > 1 ? ' · ' + (mk.terr.find((x) => x[0] === t) || [, t])[1] : ''); });
   const cs = Object.entries(ASG.city).filter(([, v]) => v === r.id).map(([c]) => CITY(c).city);
   return `<div class="crumbs">${homeBtn}</div><nav class="mcrumb" aria-label="Manager levels"><a href="#/mgr">${esc(ORG.n)}</a> › <a href="#/mgr/${team.id}">${esc(team.mgr)} · ${esc(team.n)}</a> › <span>${esc(r.name)}</span></nav>
-  <div class="head"><div><div class="lbl">Rep · ${esc(team.n)}</div><h1 style="font-size:clamp(32px,4vw,48px)"><span class="mav big">${esc(ini2(r.name))}</span>${esc(r.name)}</h1><div class="sub">${esc(r.title || 'Sales rep')}. Territories: ${esc(ts.join(', ') || 'none')}. Cities: ${esc(cs.join(', ') || 'none')}. Plus ${Object.values(ASG.proj).filter((v) => v === r.id).length} opportunities assigned one by one.</div></div></div>
+  <div class="head"><div><div class="lbl">Rep · ${esc(team.n)}</div><h1 style="font-size:clamp(32px,4vw,48px)"><span class="mav big">${esc(ini2(r.name))}</span>${esc(r.name)}</h1><div class="sub">${esc(r.title || 'Sales rep')}. Markets: ${esc(Object.entries(ASG.mkt).filter(([, v]) => v === r.id).map(([k]) => (M(k) || {}).n).join(', ') || 'none')}. Territories: ${esc(ts.join(', ') || 'none')}. Cities: ${esc(cs.join(', ') || 'none')}. Plus ${Object.values(ASG.proj).filter((v) => v === r.id).length} opportunities assigned one by one.</div></div></div>
   ${mKpi(mstats(l))}
   <section class="sg"><h3>Opportunities <span class="l">${A.length}, best to call first</span></h3><div class="plist">${A.sort((a, b) => score(b) - score(a)).slice(0, 60).map((p, i) => row(p, i + 1)).join('') || '<p class="empty">Nothing assigned yet.</p>'}</div>${A.length > 60 ? `<p class="note">The first 60 of ${A.length}.</p>` : ''}</section>`;
 }
 function aCsv() {
   const q = (v) => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"', rows = [['Kind', 'Key', 'Name', 'Owner', 'Team']];
+  Object.entries(ASG.mkt).forEach(([k, v]) => rows.push(['Market', k, (M(k) || {}).n, (REP(v) || {}).name, (REP(v) || {}).team]));
   Object.entries(ASG.terr).forEach(([k, v]) => rows.push(['Territory', k, k, (REP(v) || {}).name, (REP(v) || {}).team]));
+  Object.entries(ASG.acct).forEach(([k, v]) => rows.push(['Key account', k, (FIRM.get(k) || {}).n, (REP(v) || {}).name, (REP(v) || {}).team]));
   Object.entries(ASG.city).forEach(([k, v]) => rows.push(['City', k, CITY(k).city, (REP(v) || {}).name, (REP(v) || {}).team]));
   Object.entries(ASG.proj).forEach(([k, v]) => rows.push(['Opportunity', k, (PJ(k) || {}).n, (REP(v) || {}).name, (REP(v) || {}).team]));
   const b = new Blob(['﻿' + rows.map((r) => r.map(q).join(',')).join('\r\n')], { type: 'text/csv' }), u = URL.createObjectURL(b), a = document.createElement('a');
   a.href = u; a.download = 'bromic-assignments-' + new Date().toISOString().slice(0, 10) + '.csv'; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 1000);
-}
-async function aPublish(rerender) {
-  ASG.updated = new Date().toISOString(); const txt = JSON.stringify(ASG, null, 1) + '\n';
-  let tok = null; try { tok = JSON.parse(localStorage.getItem('bromic-hub-gh') || sessionStorage.getItem('bromic-hub-gh') || 'null'); } catch (e) { tok = null; }
-  if (tok) {
-    try {
-      const api = `https://api.github.com/repos/${GHR.owner}/${GHR.name}/contents/${GHR.path}`, h = { Authorization: `Bearer ${tok}`, Accept: 'application/vnd.github+json' };
-      const g = await fetch(`${api}?ref=${encodeURIComponent(GHR.branch)}`, { headers: h }), cur = g.ok ? await g.json() : null;
-      const u = new TextEncoder().encode(txt); let bin = ''; for (let i = 0; i < u.length; i += 0x8000) bin += String.fromCharCode(...u.subarray(i, i + 0x8000));
-      const p = await fetch(api, { method: 'PUT', headers: { ...h, 'Content-Type': 'application/json' }, body: JSON.stringify({ message: 'Sales Hub: assignments', content: btoa(bin), ...(cur && cur.sha ? { sha: cur.sha } : {}), branch: GHR.branch }) });
-      if (!p.ok) throw new Error('GitHub said ' + p.status);
-      ASGD = false; try { localStorage.removeItem(ASK); } catch (e) { /* none */ } toast('Published. The team sees it in about three minutes.'); rerender(); return;
-    } catch (err) { toast(String(err.message || err) + ': opening an issue instead.'); }
-  }
-  try { navigator.clipboard && navigator.clipboard.writeText(txt); } catch (e) { /* no clipboard */ }
-  window.open(`https://github.com/${GHR.owner}/${GHR.name}/issues/new?labels=edit&title=${encodeURIComponent('[Assignments] BD Hub')}&body=${encodeURIComponent('Replace apps/sales-hub/assign.json with the JSON on your clipboard (paste it below).\n\n')}`, '_blank', 'noopener');
-  toast('Copied. Paste it into the issue that opened; kept in this browser until it is published.');
 }
 // City page: the city's pipeline in brief
 function cityBlock(cityId) {
@@ -1050,5 +1051,9 @@ function pdfFirms(m) {
   const fs = P.firms.filter((f) => n[f.k]).sort((a, b) => (b.key ? 1 : 0) - (a.key ? 1 : 0) || n[b.k] - n[a.k]).slice(0, 30);
   return fs.length ? `<div class="xwrap"><table class="xtab"><thead><tr><th>Firm</th><th>Kind</th><th>Projects</th><th>Contact</th></tr></thead><tbody>${fs.map((f) => `<tr><td><b>${esc(f.n)}</b>${f.key ? ' <small>key account</small>' : ''}</td><td>${esc((f.kind || []).join(', '))}</td><td>${n[f.k]}</td><td>${esc([f.phone, f.web].filter(Boolean).join(' · '))}</td></tr>`).join('')}</tbody></table></div>` : '';
 }
-window.PV = { card, cards, ev, slnk, thin, isNew, upd, hooks: H, enhance, urg, urgOn, urgToggle, urgKey, cityPanel, openSearch, homeCalls, glance, views, toQ, syncState, today: homeCalls, cxChart, cxOrder, ALL, skiCheck, pdfCity, pdfFirms, manager, seg, setSeg, oppOf, money, pipe, spr, bind, cityBlock, search, searchBox, firm, myMkt, count: (f) => P.projects.filter(f).length, has: (c) => !!P.cities[c] };
+// Phase 2 (bd2.js) reads these.
+const X2 = { P, PJ, FIRM, CITY, CAT, score, wstat, when, meter, reach, lead, people, email, subj, body, mailto, IC, esc, lnk, homeBtn, M, tload, tset, trk, STAGES, oppOf, usdOf, money, KEYN, COVER, FX, NOW, accountsOf,
+  aTeam, ownerOf, REP, repsOf, allReps, myRep, isMine, ownChip, repOpts, ORG, TEAM, teamOfM, mstats, mKpi, mCrumb, ini2, slug, toast, inScope, active, retro, segIn, segOf, ST, pcard, daTxt, srcOld, urlDate, NM, moreMenu, phChip, badge, winQ, qLbl, usdTxt,
+  cur: () => CUR, F: () => F, ASG: () => ASG, setF, rr: () => RR() };
+window.PV = { x: X2, card, cards, ev, slnk, thin, isNew, upd, hooks: H, enhance, urg, urgOn, urgToggle, urgKey, cityPanel, openSearch, homeCalls, glance, views, toQ, syncState, today: homeCalls, cxChart, cxOrder, ALL, skiCheck, pdfCity, pdfFirms, manager, seg, setSeg, oppOf, money, pipe, spr, bind, cityBlock, search, searchBox, firm, myMkt, count: (f) => P.projects.filter(f).length, has: (c) => !!P.cities[c] };
 })();
