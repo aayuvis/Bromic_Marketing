@@ -87,34 +87,6 @@ const FX = { USD: 1, CAD: .72, AUD: .65, NZD: .59, GBP: 1.27, EUR: 1.08, SEK: .0
 const money = (o, v) => `${o.sym}${Math.round(v).toLocaleString('en')}`;
 const oppOf = (p) => p.hp && p.hp.opp && p.hp.opp.total ? p.hp.opp : null;
 
-// The project's own drawing with the heat plan drawn on it: zones outlined, each heater at its mounting point with its coverage.
-const ZC = ['#EF4123', '#E8A33D', '#2F7FBF', '#4C9A5B', '#8E5BB5', '#C2477A'];
-function planSvg(p, h, sh, si) {
-  const W = sh.w, H = sh.h, id = `pl${si}`, n = sh.heaters.length;
-  return `<figure class="plan prt"><div class="planbox"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(sh.title)} with ${n} proposed heaters marked">
-   <defs><radialGradient id="${id}g"><stop offset="0" stop-color="#EF4123" stop-opacity=".42"/><stop offset=".7" stop-color="#EF4123" stop-opacity=".16"/><stop offset="1" stop-color="#EF4123" stop-opacity="0"/></radialGradient></defs>
-   <image href="${esc(sh.img)}" x="0" y="0" width="${W}" height="${H}"/>
-   ${sh.zones.map((z) => `<polygon points="${z.poly.map(([x, y]) => `${(x * W).toFixed(1)},${(y * H).toFixed(1)}`).join(' ')}" fill="${ZC[z.z % 6]}" fill-opacity=".08" stroke="${ZC[z.z % 6]}" stroke-width="${W / 400}" stroke-dasharray="${W / 120} ${W / 200}"/>`).join('')}
-   ${sh.heaters.map((q) => `<circle cx="${q.x * W}" cy="${q.y * H}" r="${q.r * W}" fill="url(#${id}g)"/>`).join('')}
-   ${sh.heaters.map((q, i) => { const s = W / 90, x = q.x * W, y = q.y * H; return `<g transform="translate(${x.toFixed(1)},${y.toFixed(1)}) rotate(${q.rot})"><rect x="${-s * 1.6}" y="${-s * .45}" width="${s * 3.2}" height="${s * .9}" rx="${s * .2}" fill="#1b1b1b" stroke="#fff" stroke-width="${s * .15}"/><rect x="${-s * 1.3}" y="${-s * .2}" width="${s * 2.6}" height="${s * .4}" fill="#EF4123"/></g><text x="${x.toFixed(1)}" y="${(y - s * 1.1).toFixed(1)}" text-anchor="middle" font-size="${s * 1.1}" font-weight="700" fill="#1b1b1b" stroke="#fff" stroke-width="${s * .25}" paint-order="stroke">${i + 1}</text><title>Heater ${i + 1}: ${esc(KEYN(q.key))}${h.zones[q.z] ? ' · ' + esc(h.zones[q.z].label) : ''}</title>`; }).join('')}
-  </svg></div><figcaption><b>${esc(sh.title)}</b> · ${n} heaters proposed${sh.scale === 'estimated' ? ' · coverage drawn to an estimated scale' : ' · coverage drawn to the sheet scale'}<br><span class="t">Drawing: ${esc(sh.credit || 'project team')}, from the public record${sh.page ? ', page ' + sh.page : ''} ${sh.src ? lnk(sh.src) : ''}. Heat plan drawn by Bromic on the public drawing for discussion with this project's design team; not a construction document.</span>
-  <div class="plk">${h.zones.map((z, i) => sh.heaters.some((q) => q.z === i) ? `<span><i style="border-color:${ZC[i % 6]}"></i>${esc(z.label)}: ${sh.heaters.filter((q) => q.z === i).length}</span>` : '').join('')}</div></figcaption></figure>`;
-}
-function hpSec(p) {
-  const h = p.hp;
-  if (!h) return `<section class="sg"><h3>Heater plan and opportunity</h3><p class="sub" style="font-size:14px">${(p.plans || []).length ? 'The public plans are listed under Plans in the public domain; they have not been read into a heater plan yet.' : 'No floor plans are public yet. Ask the architect for the outdoor level plans and sections; the heater plan follows from them.'}</p></section>`;
-  const o = h.opp || {}, cf = { high: 'ok', medium: 'nur', low: 'wat' }[h.confidence] || 'wat';
-  const line = (it) => { const pr = o.lines && o.lines.find((l) => l.key === it.key); return `<li><b>${it.qty} ×</b> ${esc(KEYN(it.key))}${pr && pr.price ? ` <span class="t">· ${money(o, pr.price)} each = ${money(o, pr.price * it.qty)}${pr.sub ? ' (priced at the local Series I model; Series II not listed here yet)' : ''}</span>` : ''}</li>`; };
-  return `<section class="sg"><h3>Heater plan and opportunity <span class="l">from the ${esc(h.basis === 'description' ? 'published description' : h.basis || 'plans')}</span></h3>
-   ${o.total ? `<div class="oppb"><div><div class="lbl">Estimated opportunity</div><b>${money(o, o.total)}</b><span class="t">${esc(o.cur)} at local list prices${o.tax ? ', ' + esc(o.tax) : ''}</span></div><div><div class="lbl">Heaters</div><b>${o.heaters}</b><span class="t">${o.kw ? o.kw + ' kW electric' : ''}${o.gas ? (o.kw ? ' · ' : '') + o.gas + ' gas' : ''}</span></div><div><div class="lbl">Controllers</div><b>${o.ctl}</b><span class="t">Affinity, one channel a zone</span></div></div>` : ''}
-   ${(h.sheets || []).length ? `<p class="plnote noprint">${IC.print} The project's own drawing${h.sheets.length > 1 ? 's' : ''} with this heat plan drawn on ${h.sheets.length > 1 ? 'them prints' : 'it prints'} with the report: <button class="btn" onclick="print()">Print or PDF</button> and send it to the design team.</p>` : ''}
-   ${(h.sheets || []).map((sh, si) => planSvg(p, h, sh, si)).join('')}
-   <div class="hpz">${(h.zones || []).map((z, i) => `<div class="zrow"><div class="zk2">${'ABCDEFGHIJ'[i] || i + 1}</div><div><b>${esc(z.label)}</b> <span class="t">· ${esc(z.size || '')}${z.area_m2 ? ` · ${z.area_m2} m²` : ''}${z.est ? ' (estimate)' : ''} · ${esc((COVER[z.cover] || ['', 0])[0].toLowerCase())}${z.mount ? ' · ' + esc(z.mount) : ''}</span>
-     <div class="zp">${esc(z.placement || '')}</div><ul class="hpi">${(z.items || []).map(line).join('')}</ul></div></div>`).join('')}</div>
-   ${o.missing && o.missing.length ? `<p class="t" style="margin:8px 0 0">No local list price found for ${o.missing.map((k) => esc(KEYN(k))).join(', ')}; left out of the total.</p>` : ''}
-   <p class="sub" style="font-size:13px;margin:10px 0 0"><span class="vchip ${cf}">${esc(h.confidence || 'low')} confidence</span> ${esc(h.read || '')} ${h.plan_src ? lnk(h.plan_src) : ''}${h.notes ? '<br>' + esc(h.notes) : ''}<br>Every zone runs on Affinity Smart-Heat controls with the Bromic Smart-Heat app (Wi-Fi and app features need compatible Affinity controls, sold separately). An estimate from public drawings: confirm sizes, mounting and loads with the architect, and installation by a licensed electrician or gas fitter to local code.${o.prices ? ' Prices: ' + o.prices.map((u) => lnk(u)).join(' · ') : ''}</p></section>`;
-}
-
 // ---------- shared bits ----------
 
 
@@ -177,9 +149,19 @@ const thin = (l, href) => { const n = l.length, w = l.filter((p) => (p.contacts 
   return `<a class="thin" href="${href}"><b>${w} of ${n.toLocaleString()}</b> projects have a contact – start here <span aria-hidden="true">→</span></a>`; };
 const gapHref = (scope) => `#/pipe/${scope}/projects${toQ({ ...F, np: true, pe: false, o: 'score', dir: '', q: '', cat: 'all' })}`;
 // ---------- pipeline ----------
-const TABS = [['hot', 'Hot list'], ['projects', 'Projects'], ['accounts', 'Accounts'], ['firms', 'Firms'], ['retrofit', 'Retrofit'], ['windows', 'Windows'], ['links', 'Connectors'], ['method', 'Method & gaps']];
+// Who works with whom moved to each market's Network tab (owner, 14 Dec 2026); #/pipe/<scope>/links redirects there.
+const TABS = [['hot', 'Hot list'], ['projects', 'Projects'], ['accounts', 'Accounts'], ['firms', 'Firms'], ['retrofit', 'Retrofit'], ['windows', 'Windows'], ['method', 'Method & gaps']];
+// Commercial sub-segments (owner, 14 Dec 2026: "further segmentation of the commercial side… into overall and sub segments"): the
+// categories the projects already carry, plus the ski resorts; kept in the URL as ?cs=<code> and applied on every commercial view.
+const CSUB = [['H', 'Hotels & hospitality'], ['R', 'Restaurants & bars'], ['P', 'Mixed-use'], ['V', 'Venues & food halls'], ['W', 'Workplace'], ['S', 'Senior living'], ['C', 'Clubs'], ['ski', 'Ski resorts']];
+const CSMIN = 5; // a sub-segment shows where a scope has at least this many projects
+const csOk = (p, cs) => !cs || (cs === 'ski' ? segOf(p) === 'ski' : p.c === cs);
+const csName = (cs) => (CSUB.find((x) => x[0] === cs) || [, ''])[1];
+// The Network tab's scope id: a market, region (<m>--<t>) or city, as the market overview names them; 'all' for every market.
+const netScope = (scope) => !scope || scope === 'all' ? 'all' : scope.includes(':') ? scope.replace(':', '--') : scope;
+const netHref = (scope, o = {}) => { const u = new URLSearchParams(); const g = o.seg || (seg() === 'res' ? 'res' : 'com'); u.set('s', g); if (g !== 'res' && o.cs) u.set('cs', o.cs); u.set('from', o.from || location.hash || '#/'); return `#/n/${netScope(scope)}?${u}`; };
 // Every filter lives in the URL (owner, 11 Dec 2026): #/pipe/<scope>/<tab>?s=A&ph=Design… so a view can be shared, saved and kept across tabs.
-const FD = { q: '', cat: 'all', s: 'all', hf: 0, o: 'score', dir: '', da: 'all', ph: 'all', pl: false, pe: false, np: false, ak: 'all', fk: 'all', kk: 'all', cq: '', as: 'score' };
+const FD = { cs: '', q: '', cat: 'all', s: 'all', hf: 0, o: 'score', dir: '', da: 'all', ph: 'all', pl: false, pe: false, np: false, ak: 'all', fk: 'all', kk: 'all', cq: '', as: 'score' };
 let F = { ...FD };
 const fromQ = (qs) => { const u = new URLSearchParams(qs || ''), o = { ...FD };
   for (const k of Object.keys(FD)) if (u.has(k)) { const v = u.get(k); o[k] = typeof FD[k] === 'boolean' ? v === '1' : typeof FD[k] === 'number' ? +v || 0 : v; }
@@ -191,14 +173,16 @@ const hpath = () => (location.hash || '#/').split('?')[0];
 const setF = (ch) => { Object.assign(F, ch); PN = 60; history.replaceState(null, '', hpath() + toQ()); RR(); };
 let PN = 60; // project cards shown before "Show more"
 // The core filters (priority, phase and the next phase's own) apply on every pipeline tab.
-const coreOk = (p) => (F.s === 'all' || (F.s === 'wc' ? p.wc : p.s === F.s)) && (F.ph === 'all' || p.ph === F.ph) && H.filters.every((x) => !F[x.key] || x.test(p, F[x.key]));
-const coreOn = () => F.s !== 'all' || F.ph !== 'all' || H.filters.some((x) => F[x.key]);
+const coreOk = (p) => (seg() === 'res' || csOk(p, F.cs)) && (F.s === 'all' || (F.s === 'wc' ? p.wc : p.s === F.s)) && (F.ph === 'all' || p.ph === F.ph) && H.filters.every((x) => !F[x.key] || x.test(p, F[x.key]));
+const coreOn = () => !!F.cs || F.s !== 'all' || F.ph !== 'all' || H.filters.some((x) => F[x.key]);
 let LASTM = ''; // the market the rep came from (a pipeline scope or a lead report)
 let CUR = { scope: 'all', tab: 'hot', list: [] }; // the pipeline view on screen, for exports
 const isKey = (f) => !!f.key || f.cities.length > 1;
 // A researched key account is in scope when it works there: a pipeline job, an other active project, or the market itself.
 const keyIn = (f, scope) => !!f.key && (scope === 'all' || f.key.markets.includes(scope) || f.key.active.some((a) => inScope(a, scope)) || f.projects.some((id) => inScope(PJ(id) || {}, scope)));
 const PLK = { planning: 'Planning application', permit: 'Permit record', drawings: 'Drawings', api: 'Open-data record' };
+// Sources sit collapsed behind their count everywhere (owner, 14 Dec 2026: "Sources (6)").
+const srcBox = (us, inner) => { us = (us || []).filter((u, i, a) => u && a.indexOf(u) === i); return us.length ? `<details class="srcd"><summary>Sources (${us.length})</summary><div class="src">${inner || us.map((u) => lnk(u)).join(' · ')}</div></details>` : ''; };
 const plansList = (l) => `<ul class="plans">${l.map((x) => `<li><span class="pk ${x.kind}">${PLK[x.kind] || 'Record'}</span> <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a> <span class="t">${esc(host(x.url))}</span></li>`).join('')}</ul>`;
 const inScopeM = (p, scope) => scope === 'all' || p.m === scope || p.city === scope || `${p.m}:${p.t}` === scope;
 const inScope = (p, scope) => segIn(p, seg()) && (scope === 'all' || p.m === scope || p.city === scope || `${p.m}:${p.t}` === scope);
@@ -218,10 +202,11 @@ const upd = (p) => p.ch && p.ch.d > (p.da || '') ? p.ch.d : p.da || '';
 const filt = (l) => { const q = F.q.toLowerCase(); return l.filter((p) => (F.cat === 'all' || p.c === F.cat) && (F.s === 'all' || (F.s === 'wc' ? p.wc : p.s === F.s)) && daOk(p) && (!F.hf || (p.hf || 0) >= F.hf) && (F.ph === 'all' || p.ph === F.ph) && (!F.pl || (p.plans || []).length) && (!F.pe || (p.contacts || []).length) && (!F.np || !(p.contacts || []).length) && (!q || JSON.stringify(p).toLowerCase().includes(q))); };
 // One row: search, then everything rarely used behind More (owner, 11 Dec 2026: few controls, plain words).
 const fbar = (withS, l0) => { const ds = {}; (l0 || []).forEach((p) => { if (p.da) ds[p.da] = (ds[p.da] || 0) + 1; }); const n = (f) => (l0 || []).filter(f).length;
-  return `<div class="fbar"><input id="pq" type="search" placeholder="Search projects, firms, streets" value="${esc(F.q)}" aria-label="Search">
+  // One search for the whole BD Hub, in the top bar (owner, 14 Dec 2026); a ?q= in a shared link still filters, shown as a chip.
+  return `<div class="fbar">${F.q ? `<button type="button" class="cat" aria-pressed="true" data-fset="q" data-v="">“${esc(F.q)}” ×</button>` : ''}
   ${F.np ? `<button type="button" class="cat" aria-pressed="true" data-fset="np" data-v="">No one named yet ×</button>` : ''}
   ${moreMenu(`${sortBar()}
-  <div class="mrw"><span class="fgl">Type</span>${['all', ...Object.keys(CAT)].map((k) => `<button class="cat" data-cat="${k}" aria-pressed="${F.cat === k}">${k === 'all' ? 'All' : CAT[k]}</button>`).join('')}</div>
+  ${seg() !== 'res' ? '' : `<div class="mrw"><span class="fgl">Type</span>${['all', 'M', 'L'].map((k) => `<button class="cat" data-cat="${k}" aria-pressed="${F.cat === k}">${k === 'all' ? 'All' : CAT[k]}</button>`).join('')}</div>`}
   <div class="mrw"><select id="pda" aria-label="Date added"><option value="all">Added: any date</option><option value="7" ${F.da === '7' ? 'selected' : ''}>Added in the last 7 days (${n((p) => p.da >= dAgo(7))})</option><option value="30" ${F.da === '30' ? 'selected' : ''}>Added in the last 30 days (${n((p) => p.da >= dAgo(30))})</option>${Object.keys(ds).sort().reverse().map((d) => `<option value="${d}" ${F.da === d ? 'selected' : ''}>Added ${daTxt(d)} (${ds[d]})</option>`).join('')}</select>
   <select id="phf" aria-label="Heat fit"><option value="0">Heat fit: any</option>${[9, 8, 7, 6, 5].map((k) => `<option value="${k}" ${F.hf === k ? 'selected' : ''}>Heat fit ${k}+ (${n((p) => (p.hf || 0) >= k)})</option>`).join('')}</select></div>
   <div class="mrw"><label class="tg"><input type="checkbox" id="ppl" ${F.pl ? 'checked' : ''}> Plans public</label><label class="tg"><input type="checkbox" id="ppe" ${F.pe ? 'checked' : ''}> People named</label><label class="tg"><input type="checkbox" id="pnp" ${F.np ? 'checked' : ''}> No one named yet</label></div>`)}</div>`; };
@@ -265,20 +250,28 @@ function pipe(scope = 'all', tab = 'hot', qs = '') {
   const nCon = A.concat(R).reduce((n, p) => n + (p.contacts || []).length, 0), q = toQ();
   const kq = (ch) => toQ({ ...F, ...ch });
   const stats = [[A.length, 'active projects', 'projects', { s: 'all' }], [A.filter((p) => p.s === 'A').length, 'priority A', 'projects', { s: 'A' }], [A.filter((p) => p.wc).length, 'window closing', 'projects', { s: 'wc' }], [R.length, 'retrofit', 'retrofit', null], [keys.length || firms.filter(isKey).length, 'key accounts', 'accounts', { ak: 'key' }], [nCon, 'people named', '#/people', null]];
-  const body = { hot: () => vHot(A, scope), projects: () => vProjects(A), retrofit: () => vRetro(R), accounts: () => vAccounts(A, scope, keys), firms: () => vFirms(firms, scope), windows: () => vWindows(A), links: () => vLinks(A.concat(R), scope), method: () => vMethod(scope) }[tab]();
+  const body = { hot: () => vHot(A, scope), projects: () => vProjects(A), retrofit: () => vRetro(R), accounts: () => vAccounts(A, scope, keys), firms: () => vFirms(firms, scope), windows: () => vWindows(A), method: () => vMethod(scope) }[tab]();
   return `<div class="crumbs">${homeBtn}${isCity ? `<a class="btn" href="#/c/${scope}/commercial">← ${esc(CITY(scope).city)} assessment</a>` : ''}</div>
   <div class="head ph"><div><div class="lbl">Spec pipeline · ${esc(scopeName(scope))}</div><h1>${isCity ? esc(CITY(scope).city) + ' Pipeline' : 'Spec Pipeline'}</h1>
-   <div class="sub">Real projects where heat can still be specified. Researched ${esc(P.built || 'Dec 2026')} from public sources.</div></div><div class="phr"><a class="btn" href="#/people">People</a></div></div>
+   <div class="sub">Real projects where heat can still be specified. Researched ${esc(P.built || 'Dec 2026')} from public sources.</div></div></div>
   <div class="kstrip">${stats.map(([n, l, tb, ch]) => `<a href="${tb[0] === '#' ? tb : `#/pipe/${scope}/${tb}${ch ? kq(ch) : q}`}"${tb === tab && (!ch || Object.entries(ch).every(([k, v]) => F[k] === v)) ? ' aria-current="true"' : ''}><b>${n.toLocaleString()}</b><span>${l}</span></a>`).join('')}</div>
   ${!F.np ? thin(A, gapHref(scope)) : ''}
-  ${seg() !== 'res' && ALL.some((p) => SKI.has(p.city) && inScopeM(p, scope)) ? `<nav class="subseg" aria-label="Commercial"><button data-subseg="com" ${seg() === 'com' ? 'aria-current="page"' : ''}>All commercial</button><button data-subseg="ski" ${seg() === 'ski' ? 'aria-current="page"' : ''}>Ski resorts <small>${ALL.filter((p) => SKI.has(p.city) && inScopeM(p, scope)).length}</small></button></nav>` : ''}
+  ${subSeg(scope, tab)}
   <div class="fstick">${chipBar(scope, tab)}
   <nav class="ptabs" aria-label="Pipeline views">${TABS.map(([k, n]) => `<a href="#/pipe/${scope}/${k}${q}" ${k === tab ? 'aria-current="page"' : ''}>${n}</a>`).join('')}</nav></div>
   <div id="pbody">${body}</div>`;
 }
+// One row of pills over the commercial views: Overall, then each sub-segment with its projects in this scope.
+function subSeg(scope, tab) {
+  if (seg() === 'res') return '';
+  const base = ALL.filter((p) => segOf(p) !== 'res' && inScopeM(p, scope)), cur = seg() === 'ski' && !F.cs ? 'ski' : F.cs;
+  const subs = CSUB.map(([k, n]) => [k, n, base.filter((p) => csOk(p, k)).length]).filter(([k, , c]) => c >= CSMIN || k === cur);
+  if (!subs.length) return '';
+  return `<nav class="subseg cssub" aria-label="Commercial sub-segment"><button type="button" data-cs="" ${!cur ? 'aria-current="page"' : ''}>Overall <small>${base.length.toLocaleString()}</small></button>${subs.map(([k, n, c]) => `<button type="button" data-cs="${k}" ${cur === k ? 'aria-current="page"' : ''}>${esc(n)} <small>${c.toLocaleString()}</small></button>`).join('')}</nav>`;
+}
 function vHot(A, scope) {
   const n = P.cities[scope] ? 10 : 25, top = A.slice().sort((a, b) => score(b) - score(a)).slice(0, n), l = F.o === 'score' && !F.dir ? top : sortL(top);
-  return `<p class="intro">The ${n} projects where a call this month is most likely to get Bromic specified. A flame edge means the window is closing; a flame dot means new since your last visit.</p>
+  return `<p class="intro">The ${n} projects most likely to get Bromic specified from a call this month. A flame edge: the window is closing.</p>
   <div class="fbar">${moreMenu(sortBar())}</div>${l.length ? cards(l, { ranked: F.o === 'score' && !F.dir }) : '<p class="empty">No projects match here yet. Clear a filter above, or pick another market.</p>'}`;
 }
 const more = (n) => n > PN ? `<p class="note" style="text-align:center"><button class="btn" data-pmore>Show ${Math.min(60, n - PN)} more</button> ${PN} of ${n.toLocaleString()}</p>` : '';
@@ -310,7 +303,7 @@ function vKeys(keys, scope) {
 function vFirms(firms, scope) {
   const kinds = ['all', 'key', 'Architect', 'Interiors', 'Landscape', 'Developer', 'Operator', 'Contractor', 'Restaurant group'];
   const l = firms.filter((f) => F.fk === 'all' || (F.fk === 'key' ? isKey(f) : f.kind.includes(F.fk)));
-  return `<p class="intro">Every firm on a researched project, rolled up across cities and markets, so one relationship covers several jobs. A firm working in two or more cities is a <b>key account</b>: one owner, one pitch, every studio.</p>
+  return `<p class="intro">Every firm on a researched project, across cities and markets. A firm in two or more cities is a <b>key account</b>. <a class="netl" href="${esc(netHref(scope, { cs: F.cs }))}">Who works with whom →</a></p>
   <div class="fbar"><span class="cats">${kinds.map((k) => `<button class="cat" data-fk="${k}" aria-pressed="${F.fk === k}">${k === 'all' ? 'All firms' : k === 'key' ? 'Key accounts' : k}</button>`).join('')}</span></div>
   <div class="frm">${l.map((f) => { const ps = f.projects.map(PJ).filter(Boolean), ka = isKey(f), mk = [...new Set(f.cities.map((c) => CITY(c).m))];
     return `<article class="fcard${ka ? ' ka' : ''}"><div class="fh"><a href="#/f/${encodeURIComponent(f.k)}"><b>${esc(f.n)}</b></a>${ka ? '<span class="vchip now">Key account</span>' : ''}</div>
@@ -319,7 +312,7 @@ function vFirms(firms, scope) {
      ${f.focus ? `<div class="fx">${esc(f.focus)}</div>` : ''}${firmLine(f) ? `<div class="fx cl">${firmLine(f)}</div>` : ''}
      ${(() => { const ppl = [...(f.people || []).map((c) => ({ ...c, status: c.status || 'firm lead' })), ...ps.flatMap((p) => (p.contacts || []).filter((c) => norm2(c.firm) === norm2(f.n)))].filter((c, i, a) => a.findIndex((x) => x.name === c.name) === i); return ppl.length ? `<div class="fpp">${ppl.slice(0, 4).map((c) => pcard(c, false)).join('')}</div>` : (f.roles ? `<div class="fx"><b>Ask for:</b> ${esc(f.roles)}</div>` : ''); })()}
      ${ps.length ? `<div class="fps">${ps.map((p) => `<a href="#/p/${p.id}">${badge(p)} ${esc(p.n)}</a>`).join('')}</div>` : ''}
-     <div class="src">${f.src.slice(0, 2).map((u) => lnk(u)).join(' · ')}</div></article>`; }).join('') || '<p class="empty">No firms here yet.</p>'}</div>`;
+     ${srcBox(f.src)}</article>`; }).join('') || '<p class="empty">No firms here yet.</p>'}</div>`;
 }
 
 // ---------- Connectors (owner, 10 Dec 2026): who works with whom, built from the firms named on each project and the enriched contacts ----------
@@ -345,7 +338,7 @@ const cxOrder = (L, R, E) => { const iL = new Map(L.map((x, i) => [x.k, i])), bc
 const DSIDE = new Set(['arch', 'interiors', 'landscape', 'local']), RLN = { arch: 'Architect', local: 'Local architect', interiors: 'Interiors', landscape: 'Landscape', developer: 'Developer', operator: 'Operator', gc: 'Builder' };
 const cxJunk = (n) => /applicant|not in the|not shown|not named|not stated|unknown|undisclosed|confidential|tbc\b/i.test(n || '');
 let LKQ = 'all';
-function vLinks(A, scope) {
+function vLinks(A, scope, o = {}) {
   const nodes = new Map(), pairs = new Map(), ppl = new Map();
   const peopleOf = (f) => { const s = new Map(); for (const c of f.people || []) if (c.name) s.set(c.name.toLowerCase(), c); return s; };
   for (const p of A) {
@@ -369,7 +362,7 @@ function vLinks(A, scope) {
   const multi = [...ppl.values()].filter((x) => x.ps.length > 1 && !/\((studio|firm|owner|project mailbox|new business|hotel|no individual)/i.test(x.c.name)).sort((a, b) => b.ps.length - a.ps.length || (ST[a.c.status] ?? 3) - (ST[b.c.status] ?? 3));
   const nPpl = ppl.size, nConf = [...ppl.values()].filter((x) => x.c.status === 'confirmed').length;
   const q = LKQ;
-  return `<p class="intro">Who works with whom in ${esc(scopeName(scope))}: ${N.length} firms on ${A.length} projects, ${pairs.size} design-to-delivery pairings, ${nPpl} named people (${nConf} confirmed). One relationship on the left opens every partner it is joined to on the right. Click a firm for its page; hover a line for the projects behind it.</p>
+  return `<p class="intro">${esc(o.name || scopeName(scope))}: ${N.length} firms on ${A.length} projects, ${pairs.size} design-to-delivery pairings, ${nPpl} named people (${nConf} confirmed). Click a firm for its page; hover a line for the projects behind it.</p>
   <div class="cx-kp"><div><b>${pairs.size}</b><span>pairings</span></div><div><b>${N.filter((n) => n.partners.size > 1).length}</b><span>firms with 2+ partners</span></div><div><b>${multi.length}</b><span>people on 2+ projects</span></div><div><b>${N.filter((n) => n.people.size).length}</b><span>firms with a named person</span></div></div>
   ${Ln.length ? cxChart(Ln, Rn, E, { left: 'Architects, interiors, landscape', right: 'Developers, operators, builders', label: 'Connector chart: design firms and the owners, operators and builders they work with' }) : '<p class="empty">No project here names both a designer and an owner, operator or builder yet.</p>'}
   ${(() => { const pj = [...new Set([...pairs.values()].sort((a, b) => b.ps.length - a.ps.length).slice(0, 12).flatMap((e) => e.ps))].filter((p) => p.s !== 'R').sort((a, b) => score(b) - score(a)).slice(0, 6);
@@ -495,8 +488,20 @@ Would a short call next week be useful? I can send examples of hospitality terra
 Kind regards,
 `; };
 const email = (p) => { const r = reach(p); return `${r.email ? 'To: ' + r.email + '\n' : ''}Subject: ${subj(p)}\n\n${body(p)}`; };
-// The lead report in four blocks (owner, 11 Dec 2026: "too many things in a particular lead… see what can be culled"):
-// 1 Who and why now · 2 Proposed sequence (bd2.js, sent to HubSpot) · 3 Project facts (spaces, one sizing line, team, timeline) · 4 Sources, collapsed.
+// The lead report in four blocks (owner, 11 Dec 2026: "too many things in a particular lead… see what can be culled"; 14 Dec 2026: facts
+// before the sequence): 1 Who and why now · 2 Project facts (spaces, floor plan / drawings links, one sizing line, team, timeline) ·
+// 3 Proposed sequence (bd2.js, sent to HubSpot) · 4 Sources, collapsed.
+// Floor plans are linked, never redrawn (owner, 14 Dec 2026: "add a link for that please instead of wasting tokens in replicating it"):
+// the drawings a researcher read first, then the planning, permit and open-data records, each with its own label and source.
+const PLO = { drawings: 0, planning: 1, permit: 2, api: 3 };
+const planLinks = (p) => { const out = [], seen = new Set(), add = (url, label, kind, src) => { if (!url || seen.has(url)) return; seen.add(url); out.push({ url, label, kind, src }); };
+  for (const sh of (p.hp && p.hp.sheets) || []) add(sh.src, sh.title, 'drawings', sh.credit);
+  for (const x of (p.plans || []).slice().sort((a, b) => (PLO[a.kind] ?? 4) - (PLO[b.kind] ?? 4))) add(x.url, x.label, x.kind);
+  if (p.hp && p.hp.plan_src) add(p.hp.plan_src, 'Drawings read for the heater count', 'drawings');
+  return out; };
+const planBlock = (p) => { const l = planLinks(p);
+  if (!l.length) return '<p class="t fpl0">No public plans found.</p>';
+  return `<div class="fpl"><div class="lbl">Floor plan / drawings</div><ul>${l.map((x) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${IC.doc}<span>${esc(x.label)}</span></a><span class="t">${esc(PLK[x.kind] || 'Record')} · ${esc(x.src || host(x.url))}</span></li>`).join('')}</ul></div>`; };
 // Sizing: area ÷ (coverage × cover × climate), the Hub's one calculation model; a zone is counted only where its area is published.
 const SZCOV = { open: 143, partly: 130, covered: 130 };
 const sizeLine = (p) => {
@@ -519,24 +524,23 @@ function spr(id) {
       : r.firm ? `<div class="wp"><div class="av fa">${esc(ini(r.firm.n))}</div><div><b>${esc(r.firm.n)}</b><div class="t">No person named yet: ask for the ${esc(((ROLES.find((x) => x[0] === ((p.firms.find((f) => FIRM.get(f[1]) === r.firm) || ['arch'])[0])) || ROLES[0])[2]).split(/,| or /)[0].toLowerCase())}</div></div></div>`
       : `<p class="t">No firm named yet: ${esc(p.first || 'ask the developer who designs the outdoor areas')}</p>`}${acts(p, r, true)}${ext('who')}</div>
     <div class="b1w"><p class="why big">${esc(p.why || p.first || vt)}</p><div class="b1d"><div><span class="lbl">Opening</span><b>${esc(when(p))}</b><small>${esc(p.open || 'not published')}</small></div><div><span class="lbl">Spec window</span><b class="${wcl === 'now' ? 'hot' : ''}">${esc(wt)}</b><small>Heat is decided 18 to 6 months before opening</small></div></div>${meter(p)}</div></div></section>`;
-  // 2 · Proposed sequence
-  const seq = ext('seq') || `<section class="blk b2"><div class="blkh"><span class="bn">2</span><h2>Proposed sequence</h2></div><pre class="mailx">${esc(email(p))}</pre></section>`;
-  // 3 · Project facts
+  // 3 · Proposed sequence
+  const seq = ext('seq') || `<section class="blk b3"><div class="blkh"><span class="bn">3</span><h2>Proposed sequence</h2></div><pre class="mailx">${esc(email(p))}</pre></section>`;
+  // 2 · Project facts
   const teamRows = ROLES.map(([k, rl]) => { const v = t[k]; if (!v || /^unknown/i.test(v)) return ''; const f = p.firms.filter((x) => x[0] === k).map((x) => FIRM.get(x[1])).filter(Boolean)[0], ps = (p.contacts || []).filter((x) => x.role === k);
     return `<tr><td>${rl}</td><td>${f ? `<a href="#/f/${encodeURIComponent(f.k)}">${esc(v)}</a>` : esc(v)}</td><td><div class="tps">${ps.length ? ps.map((x) => `<div class="tp"><b>${esc(x.name)}</b> ${ev(x.status)}<span class="t"> ${esc(x.title || '')}</span>${H.person ? H.person(x, p) : ''}<div class="cl">${cline(x)}</div></div>`).join('') : f && firmLine(f) ? `<span class="cl">${firmLine(f)}</span>` : '<span class="t">No one named yet</span>'}</div></td></tr>`; }).join('');
-  const facts = `<section class="blk b3"><div class="blkh"><span class="bn">3</span><h2>Project facts</h2><span class="l">${esc(CAT[p.c] || '')} · ${esc(p.ph || '')}${p.rv ? ' · renovation' : ''}</span></div>
+  const facts = `<section class="blk b2"><div class="blkh"><span class="bn">2</span><h2>Project facts</h2><span class="l">${esc(CAT[p.c] || '')} · ${esc(p.ph || '')}${p.rv ? ' · renovation' : ''}</span></div>
    ${p.d ? `<p>${esc(p.d)}</p>` : ''}
-   <h3>Outdoor spaces <span class="l">${p.zones.length}</span></h3>${p.o ? `<p>${esc(p.o)}</p>` : ''}${p.zones.length ? `<ul class="zl3">${p.zones.map((z) => `<li><b>${esc(z.k)}</b> ${esc(z.label)} <span class="t">· ${esc((COVER[z.cover] || COVER.partly)[0].toLowerCase())}${z.area ? ' · ' + z.area + ' m²' : ''}${z.basis === 'assumed' ? ' · assumed' : ''}</span></li>`).join('')}</ul>` : ''}
+   ${p.zones.length || p.o ? `<h3>Outdoor spaces${p.zones.length ? ` <span class="l">${p.zones.length}</span>` : ''}</h3>` : ''}${p.o ? `<p>${esc(p.o)}</p>` : ''}${p.zones.length ? `<ul class="zl3">${p.zones.map((z) => `<li><b>${esc(z.k)}</b> ${esc(z.label)} <span class="t">· ${esc((COVER[z.cover] || COVER.partly)[0].toLowerCase())}${z.area ? ' · ' + z.area + ' m²' : ''}${z.basis === 'assumed' ? ' · assumed' : ''}</span></li>`).join('')}</ul>` : ''}
+   ${planBlock(p)}
    <p class="spec szl"><b>Sizing.</b> ${esc(sz.txt)} <a class="btn noprint" href="#/p/${p.id}/proposal">${IC.doc} Sizing &amp; proposal</a></p>
-   ${p.hp ? `<details class="hpd"><summary>Heater plan read from the drawings</summary>${hpSec(p)}</details>` : ''}
-   <h3>Team <span class="l">${(p.contacts || []).length} people named</span></h3>${teamRows ? `<div class="tw"><table class="ros nosort"><thead><tr><th>Role</th><th>Firm</th><th>People</th></tr></thead><tbody>${teamRows}</tbody></table></div>` : '<p class="empty">No team published yet.</p>'}
+   ${teamRows ? `<h3>Team <span class="l">${(p.contacts || []).length} people named</span></h3><div class="tw"><table class="ros nosort"><thead><tr><th>Role</th><th>Firm</th><th>People</th></tr></thead><tbody>${teamRows}</tbody></table></div>` : ''}
    ${t.other && !/^unknown/i.test(t.other) ? `<p class="sub sm">Also credited: ${esc(t.other)}</p>` : ''}
-   <h3>Timeline</h3>${p.timeline.length || p.yr ? `<ul class="tlv">${p.timeline.map((x) => `<li><b>${esc(x.d)}</b> ${esc(x.e)} ${x.src ? slnk(x.src, '', p) : ''}</li>`).join('')}${p.yr ? `<li class="win"><b>${Math.floor(p.yr - 1.5)}–${Math.floor(p.yr - .5)}</b> Spec window (assumed: 18 to 6 months before opening).</li>` : ''}</ul>` : '<p class="empty">No dated milestones published.</p>'}
+   ${p.timeline.length || p.yr ? `<h3>Timeline</h3><ul class="tlv">${p.timeline.map((x) => `<li><b>${esc(x.d)}</b> ${esc(x.e)} ${x.src ? slnk(x.src, '', p) : ''}</li>`).join('')}${p.yr ? `<li class="win"><b>${Math.floor(p.yr - 1.5)}–${Math.floor(p.yr - .5)}</b> Spec window (assumed: 18 to 6 months before opening).</li>` : ''}</ul>` : ''}
    ${ext('facts')}</section>`;
   // 4 · Sources (collapsed)
   const nOld = p.src.filter((u) => srcOld(u, p)).length;
-  const sources = `<details class="blk b4"><summary><span class="bn">4</span><h2>Sources</h2><span class="l">${p.src.length} sources · ${(p.plans || []).length} plans${nOld ? ` · ${nOld} older than 12 months` : ''}</span></summary>
-   ${(p.plans || []).length ? `<h3>Plans in the public domain</h3>${plansList(p.plans)}` : ''}
+  const sources = `<details class="blk b4"><summary><span class="bn">4</span><h2>Sources (${p.src.length})</h2>${nOld ? `<span class="l">${nOld} older than 12 months</span>` : ''}</summary>
    ${p.verify ? `<p><b>To verify:</b> ${esc(p.verify)}</p>` : ''}
    <div class="src" style="columns:2;column-gap:28px">${p.src.map((u) => `<div style="margin-bottom:4px">${slnk(u, u.replace(/^https?:\/\/(www\.)?/, '').slice(0, 90), p)}</div>`).join('')}</div>
    <p class="note">Researched ${esc(P.built || 'Dec 2026')} from public sources; check them before a call. Written with AI. Not reviewed.</p></details>`;
@@ -544,7 +548,7 @@ function spr(id) {
   <article class="spr spr4">
   <div class="sprh"><div><div class="lbl">Lead report · ${esc(c.city)}${zname ? ' · ' + esc(zname) : ''} · ${esc(mk.n)}</div><h1>${esc(p.n)}${newDot(p)}</h1><div class="sub">${esc(p.a)}</div>
    <div class="ptags" style="margin-top:10px"><span class="vchip ${vc}">${vt}</span>${phChip(p)}${H.tag ? H.tag(p, lp) : ''}</div></div></div>
-  ${who1}${seq}${facts}${sources}
+  ${who1}${facts}${seq}${sources}
   </article>`;
 }
 
@@ -557,7 +561,7 @@ function bind(rerender) {
     svg.querySelectorAll('.cx-e').forEach((p) => p.classList.toggle('on', on && (p.dataset.a === k || p.dataset.b === k)));
     const ks = new Set([k]); if (on) svg.querySelectorAll('.cx-e.on').forEach((p) => { ks.add(p.dataset.a); ks.add(p.dataset.b); }); svg.querySelectorAll('.cx-n').forEach((n) => n.classList.toggle('on', on && ks.has(n.dataset.k))); };
   v.addEventListener('mouseover', (e) => cxHi(e, true)); v.addEventListener('mouseout', (e) => cxHi(e, false));
-  addEventListener('beforeprint', () => document.querySelectorAll('details.blk, details.hpd').forEach((d) => { d.open = true; }));
+  addEventListener('beforeprint', () => document.querySelectorAll('details.blk, details.srcd').forEach((d) => { d.open = true; }));
   const keepFocus = (id, fn) => { const el = document.getElementById(id), pos = el ? el.selectionStart : 0; fn(); const n = document.getElementById(id); if (n) { n.focus(); try { n.setSelectionRange(pos, pos); } catch (_) { /* not a text field */ } } };
   v.addEventListener('input', (e) => {
     if (e.target.id === 'gq') { const r = document.getElementById('gres'); if (r) r.innerHTML = search(e.target.value); return; }
@@ -580,6 +584,7 @@ function bind(rerender) {
     if (e.target.closest('[data-pmore]')) { PN += 60; RR(); return; }
     const ss = e.target.closest('[data-sseg]'); if (ss) { SSEG = ss.dataset.sseg; document.querySelectorAll('[data-sseg]').forEach((x) => x.setAttribute('aria-pressed', x.dataset.sseg === SSEG)); document.querySelectorAll('[data-sq]').forEach((g) => { const r = document.getElementById(g.dataset.sq); if (r) r.innerHTML = search(g.value); }); const g = ss.closest('.sbox') && ss.closest('.sbox').querySelector('[data-sq]'); if (g) g.focus(); return; }
     const sb = e.target.closest('[data-subseg]'); if (sb) { setSeg(sb.dataset.subseg); rerender(); return; }
+    const csb = e.target.closest('[data-cs]'); if (csb) { if (seg() === 'ski') setSeg('com'); setF({ cs: csb.dataset.cs }); return; }
     const c = e.target.closest('[data-cat]'); if (c) { setF({ cat: c.dataset.cat }); return; }
     const jp = e.target.closest('[data-jump]'); if (jp) { e.preventDefault(); const el = document.getElementById(jp.dataset.jump); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
     const kk = e.target.closest('[data-kk]'); if (kk) { setF({ kk: kk.dataset.kk }); return; }
@@ -749,11 +754,11 @@ function firm(k) {
   const sec = (m) => { const P1 = ps.filter((p) => p.m === m), A1 = act.filter((a) => a.m === m), C1 = ppl.filter((c) => c.m === m), offs = Object.entries(f.loc).filter(([c]) => CITY(c).m === m);
     return `<section class="sg mkt"><h2>${esc(mName(m))} <small>${P1.length} project${P1.length === 1 ? '' : 's'}${A1.length ? ` · ${A1.length} more active` : ''} · ${C1.length} ${C1.length === 1 ? 'person' : 'people'}</small></h2>
      ${offs.length ? `<p class="sub" style="font-size:14px;margin:0 0 10px">${offs.map(([c, l]) => offLine(c, l)).join(' &nbsp;·&nbsp; ')}</p>` : ''}
-     <h3>People</h3>${C1.length ? `<div class="pgrid">${C1.map((c) => pcard(c, false)).join('')}</div>` : `<p class="empty">No one named for ${esc(mName(m))} yet. ${wide.length ? 'Start with the firm-wide contacts below and ask for the person who runs this market.' : 'Ask the main line for the person who leads hospitality or outdoor work here.'}</p>`}
+     ${C1.length ? `<h3>People</h3><div class="pgrid">${C1.map((c) => pcard(c, false)).join('')}</div>` : ''}
      ${P1.length ? `<h3>Projects in the pipeline</h3>${cards(P1)}` : ''}
      ${A1.length ? `<h3>Other active projects <span class="l">not yet in the pipeline</span></h3>${actTable(A1)}` : ''}</section>`; };
   const keyMk = K ? K.markets.map(mName) : [], also = mk.filter((m) => !(K && K.markets.includes(m))).map(mName);
-  return `<div class="crumbs noprint">${homeBtn}<a class="btn" href="#/pipe/${LASTM || 'all'}/firms">← Firms</a><span class="sp"></span><button class="btn" onclick="print()">${IC.print} Print for a meeting</button></div>
+  return `<div class="crumbs noprint">${homeBtn}<a class="btn" href="#/pipe/${LASTM || 'all'}/firms">← Firms</a><span class="sp"></span><a class="btn" href="${esc(netHref(LASTM || 'all'))}">Who works with whom</a><button class="btn" onclick="print()">${IC.print} Print for a meeting</button></div>
   <div class="head"><div><div class="lbl">${esc(f.kind.join(' · ') || 'Firm')}${ka ? ' · key account' : ''}</div><h1 style="font-size:clamp(32px,4vw,48px)">${esc(f.n)}</h1><div class="sub">${esc(f.focus || '')}</div>${firmLine(f) ? `<div class="cl" style="margin-top:8px;font-size:15px">${firmLine(f)}</div>` : ''}</div>
    <div class="stats"><div><b>${ps.length + act.length}</b><span>projects</span></div><div><b>${mk.length}</b><span>market${mk.length === 1 ? '' : 's'}</span></div><div><b>${ppl.length}</b><span>people</span></div></div></div>
   ${K ? `<div class="spec" style="margin-bottom:18px"><b>Key account in ${esc(keyMk.join(', '))}${K.kind === 'architect' ? ' (architect / designer)' : ' (owner / operator)'}.</b> ${fit(K.fit)} ${esc(K.why || '')}${K.seg ? ` <span class="t">Work: ${esc(K.seg)}.</span>` : ''}${K.hq ? ` <span class="t">HQ ${esc(K.hq)}${K.offices.length ? '; offices ' + esc(K.offices.join(', ')) : ''}.</span>` : ''}${also.length ? ` <span class="t">Also on jobs in ${esc(also.join(', '))}: each market below has its own office and people.</span>` : ''}</div>` : ka ? `<div class="spec" style="margin-bottom:18px"><b>Key account.</b> ${ps.length} jobs in ${f.cities.length} cities${mk.length > 1 ? ` across ${mk.length} markets` : ''}: one owner, one pitch, a single standard for outdoor heat across the portfolio. Each market below has its own office and people.</div>` : ''}
@@ -761,7 +766,7 @@ function firm(k) {
   ${mk.length > 1 ? `<div class="fbar"><span class="cats">${mk.map((m) => `<a class="cat" href="#mk-${m}" data-jump="mk-${m}">${esc(mName(m))}</a>`).join('')}</span></div>` : ''}
   ${mk.map((m) => sec(m).replace('<section class="sg mkt">', `<section class="sg mkt" id="mk-${m}">`)).join('')}
   ${wide.length ? `<section class="sg"><h3>Firm-wide <span class="l">no office named in the source</span></h3><div class="pgrid">${wide.map((c) => pcard(c, false)).join('')}</div></section>` : ''}
-  <div class="src">${[...f.src, ...(K ? K.src : [])].filter((u, i, a) => a.indexOf(u) === i).map((u) => lnk(u)).join(' · ')}${f.csrc ? ' · ' + lnk(f.csrc, 'contact source') : ''}</div>`;
+  ${srcBox([...f.src, ...(K ? K.src : []), f.csrc])}`;
 }
 // City page: the city's pipeline in brief
 function cityBlock(cityId) {
@@ -787,7 +792,7 @@ function pdfFirms(m) {
 const slug = (x) => String(x).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 // bd2.js reads these.
 const X2 = { P, PJ, FIRM, CITY, CAT, score, wstat, when, meter, reach, lead, people, email, subj, body, mailto, IC, esc, lnk, homeBtn, M, oppOf, usdOf, money, KEYN, COVER, FX, NOW,
-  slug, toast, inScope, inScopeM, active, retro, segIn, segOf, ST, RN, ROLES, pcard, daTxt, srcOld, urlDate, NM, moreMenu, phChip, badge, ini, cline, firmLine, sizeLine, norm2,
-  geo, geoScope, setGeo, devId, scopeName, cur: () => CUR, F: () => F, setF, rr: () => RR() };
-window.PV = { x: X2, card, cards, ev, slnk, thin, isNew, upd, hooks: H, enhance, urg, urgOn, urgToggle, urgKey, cityPanel, openSearch, views, toQ, syncState, cxChart, cxOrder, ALL, addPart, skiCheck, pdfCity, pdfFirms, seg, setSeg, oppOf, money, pipe, spr, bind, cityBlock, search, searchBox, firm, myMkt, geo, geoScope, setGeo, count: (f) => P.projects.filter(f).length, has: (c) => !!P.cities[c] };
+  srcBox, slug, toast, inScope, inScopeM, active, retro, segIn, segOf, ST, RN, ROLES, pcard, daTxt, srcOld, urlDate, NM, moreMenu, phChip, badge, ini, cline, firmLine, sizeLine, norm2,
+  geo, geoScope, setGeo, devId, scopeName, CSUB, CSMIN, csOk, csName, netScope, netHref, cur: () => CUR, F: () => F, setF, rr: () => RR() };
+window.PV = { x: X2, vLinks, netScope, netHref, card, cards, ev, slnk, thin, isNew, upd, hooks: H, enhance, urg, urgOn, urgToggle, urgKey, cityPanel, openSearch, views, toQ, syncState, cxChart, cxOrder, ALL, addPart, skiCheck, pdfCity, pdfFirms, seg, setSeg, oppOf, money, pipe, spr, bind, cityBlock, search, searchBox, firm, myMkt, geo, geoScope, setGeo, count: (f) => P.projects.filter(f).length, has: (c) => !!P.cities[c] };
 })();

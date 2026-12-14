@@ -27,13 +27,14 @@
 
   // ---- scope ----
   const parse = (s) => {
+    if (s === 'all') return { lvl: 'all' };
     if (SH.markets.some((m) => m.id === s)) return { lvl: 'country', m: s };
     const [m, t] = s.split('--'); if (t && SH.markets.some((x) => x.id === m)) return { lvl: 'region', m, t };
     const c = SH.cities.find((x) => x.id === s); if (c) return { lvl: 'city', m: c.m, t: c.t, c };
     return null;
   };
-  const inScope = (sc) => (p) => sc.lvl === 'city' ? p.city === sc.c.id : sc.lvl === 'region' ? p.m === sc.m && p.t === sc.t : p.m === sc.m;
-  const scopeName = (sc) => { const mk = SH.markets.find((m) => m.id === sc.m); return sc.lvl === 'city' ? sc.c.city : sc.lvl === 'region' ? mk.terr.find((x) => x[0] === sc.t)[1] : mk.n; };
+  const inScope = (sc) => (p) => sc.lvl === 'all' ? true : sc.lvl === 'city' ? p.city === sc.c.id : sc.lvl === 'region' ? p.m === sc.m && p.t === sc.t : p.m === sc.m;
+  const scopeName = (sc) => { if (sc.lvl === 'all') return 'All markets'; const mk = SH.markets.find((m) => m.id === sc.m); return sc.lvl === 'city' ? sc.c.city : sc.lvl === 'region' ? mk.terr.find((x) => x[0] === sc.t)[1] : mk.n; };
 
   // ---- the network: firms that appear together on a project ----
   // Read from each project's team, so a firm's role is the role it played there. Joint entries ("Dexus with Atlassian",
@@ -189,29 +190,32 @@
   // ---- page ----
   const src = (u) => u ? ` <a class="ovs" href="${esc(u)}" target="_blank" rel="noopener" title="${esc(u)}">${esc(host(u))}</a>` : '';
   const verify = (v) => /\[\[VERIFY/.test(v) ? `<span class="ovv">To confirm</span>` : esc(v);
-  function tabs(sc, cur) {
+  // The views of one market, region or city (owner, 14 Dec 2026): Market overview · Network · Commercial · Residential · Pipeline, and
+  // one button to its leads (Home's calls, filtered to this place). o.cs carries a commercial sub-segment into the pipeline and network.
+  const sid = (sc) => sc.lvl === 'region' ? sc.m + '--' + sc.t : sc.lvl === 'city' ? sc.c.id : sc.m;
+  const pscope = (sc) => sc.lvl === 'all' ? 'all' : sc.lvl === 'city' ? sc.c.id : sc.lvl === 'region' ? sc.m + ':' + sc.t : sc.m;
+  const leadsHref = (sc, seg) => `#/calls/${pscope(sc)}${seg ? '?s=' + seg : ''}`;
+  function tabs(sc, cur, o = {}) {
+    if (sc.lvl === 'all') return `<nav class="ovtabs" aria-label="Views"><a href="#/markets">Markets</a><a href="#/n/all" ${cur === 'net' ? 'aria-current="page"' : ''}>Network</a><a href="#/pipe/all/projects">Pipeline</a><a class="ovlead" href="#/calls/all">Leads →</a></nav>`;
     const base = sc.lvl === 'city' ? `#/c/${sc.c.id}` : `#/m/${sc.m}`;
     const segs = sc.lvl === 'region' ? `#/m/${sc.m}/commercial/${sc.t}` : base + '/commercial';
-    const ski = sc.lvl === 'city' && sc.c.ski;
-    return `<nav class="ovtabs" aria-label="Views"><a href="#/o/${sc.lvl === 'region' ? sc.m + '--' + sc.t : sc.lvl === 'city' ? sc.c.id : sc.m}" ${cur === 'o' ? 'aria-current="page"' : ''}>Market overview</a><a href="${ski ? base + '/ski' : segs}" ${cur === 'com' ? 'aria-current="page"' : ''}>${ski ? 'Ski resort' : 'Commercial'}</a>${ski ? '' : `<a href="${sc.lvl === 'region' ? `#/m/${sc.m}/residential/${sc.t}` : base + '/residential'}" ${cur === 'res' ? 'aria-current="page"' : ''}>Residential</a>`}<a href="#/pipe/${sc.lvl === 'city' ? sc.c.id : sc.lvl === 'region' ? sc.m + ':' + sc.t : sc.m}/projects">Pipeline</a></nav>`;
+    const ski = sc.lvl === 'city' && sc.c.ski, sg = cur === 'res' ? 'res' : cur === 'com' ? 'com' : '';
+    const cq = o.cs ? '?cs=' + encodeURIComponent(o.cs) : '';
+    const nq = new URLSearchParams(); if (sg) nq.set('s', sg); if (sg !== 'res' && o.cs) nq.set('cs', o.cs); if (cur !== 'net') nq.set('from', location.hash || '#/');
+    return `<nav class="ovtabs" aria-label="Views"><a href="#/o/${sid(sc)}" ${cur === 'o' ? 'aria-current="page"' : ''}>Market overview</a><a href="#/n/${sid(sc)}${nq.toString() ? '?' + nq : ''}" ${cur === 'net' ? 'aria-current="page"' : ''}>Network</a><a href="${ski ? base + '/ski' : segs}" ${cur === 'com' ? 'aria-current="page"' : ''}>${ski ? 'Ski resort' : 'Commercial'}</a>${ski ? '' : `<a href="${sc.lvl === 'region' ? `#/m/${sc.m}/residential/${sc.t}` : base + '/residential'}" ${cur === 'res' ? 'aria-current="page"' : ''}>Residential</a>`}<a href="#/pipe/${pscope(sc)}/projects${cq}">Pipeline</a><a class="ovlead" href="${leadsHref(sc, sg)}" title="The people to contact in ${esc(scopeName(sc))}">Leads →</a></nav>`;
   }
   let CUR = null; // the network on screen, for the click panels
-  function page(scopeId, ns) {
-    ns = ns === 'com' || ns === 'res' ? ns : 'all';
-    const sc = parse(scopeId); if (!sc) return '<p class="empty">No such market.</p>';
+  function page(scopeId) {
+    const ns = 'all', sc = parse(scopeId); if (!sc || sc.lvl === 'all') return '<p class="empty">No such market.</p>';
     const mk = SH.markets.find((m) => m.id === sc.m), name = scopeName(sc), O = (window.OV || {})[scopeId];
     const projs = ALLP().filter(inScope(sc));
     const nprojs = ns === 'all' ? projs : projs.filter((p) => (p.c === 'L') === (ns === 'res'));
-    const net = network(nprojs, sc.lvl === 'city' ? 60 : sc.lvl === 'region' ? 75 : 90); CUR = net;
+    const net = network(nprojs, sc.lvl === 'city' ? 60 : sc.lvl === 'region' ? 75 : 90);
     const lux = projs.filter((p) => p.c === 'L').length, hot = projs.filter((p) => p.s === 'A').length, hf8 = projs.filter((p) => (p.hf || 0) >= 8).length;
     const firmsN = net.all.size, strongE = net.allE.filter((e) => e.w >= 2).length;
     const cats = Object.entries(projs.reduce((o, p) => (o[p.c] = (o[p.c] || 0) + 1, o), {})).sort((a, b) => b[1] - a[1]).map(([k, v]) => [CAT[k] || k, v]);
     const up = sc.lvl === 'city' ? (mk.terr.length > 1 ? [`#/o/${sc.m}--${sc.t}`, mk.terr.find((x) => x[0] === sc.t)[1]] : [`#/o/${sc.m}`, mk.n]) : sc.lvl === 'region' ? [`#/o/${sc.m}`, mk.n] : null;
     const kids = sc.lvl === 'country' && mk.terr.length > 1 ? mk.terr.map(([t, n]) => [`#/o/${sc.m}--${t}`, n]) : [];
-    const pairs = net.allE.slice().sort((a, b) => b.w - a.w).slice(0, 12);
-    const hubs = [...net.all.values()].filter((n) => n.deg > 0).sort((a, b) => b.deg - a.deg || b.p - a.p).slice(0, 10);
-    const maxW = Math.max(1, ...pairs.map((e) => e.w)), maxD = Math.max(1, ...hubs.map((n) => n.deg));
-    const roleCount = ROLES.map(([r, n, c]) => [n, net.N.filter((x) => x.r === r).length, c]).filter((x) => x[1]);
     const sz = O && O.size || [], map = oppMap(sc, mk);
     return `<div class="crumbs"><a class="btn" href="#/">Back home</a>${up ? `<a class="btn" href="${up[0]}">← ${esc(up[1])} overview</a>` : ''}${kids.map(([h, n]) => `<a class="btn" href="${h}">${esc(n)} overview →</a>`).join('')}</div>
     <div class="head"><div><div class="lbl">${esc(mk.n)}${sc.lvl !== 'country' ? ' · ' + esc(sc.lvl === 'city' ? (mk.terr.length > 1 ? mk.terr.find((x) => x[0] === sc.t)[1] : 'City') : 'Region') : ''} · Market overview</div><h1 style="font-size:clamp(36px,4.8vw,60px)">${esc(name)}</h1>${O && O.headline ? `<div class="sub ovh">${esc(O.headline)}</div>` : ''}</div></div>
@@ -222,17 +226,44 @@
     ${O && O.where && O.where.length ? `<section class="ovsec"><h3>Where the opportunity is <span class="l">by place and segment</span></h3><div class="ovwhere">${O.where.map((w, i) => `<div><div class="n">${String(i + 1).padStart(2, '0')}</div><div><b>${esc(w.area)}</b>${w.seg ? `<span class="ovseg ${esc(w.seg)}">${w.seg === 'res' ? 'Residential' : w.seg === 'com' ? 'Commercial' : 'Both'}</span>` : ''}<p>${esc(w.why)}${src(w.src)}</p></div></div>`).join('')}</div></section>` : ''}
     ${O && O.trends ? `<section class="ovsec"><h3>Trends <span class="l">building · outdoor spaces · other</span></h3><div class="ovtr">${[['building', 'Building'], ['outdoor', 'Outdoor spaces'], ['other', 'Regulation, tourism and money']].map(([k, n]) => (O.trends[k] || []).length ? `<div><div class="lbl">${n}</div>${O.trends[k].map((x) => `<div class="ovt"><b>${esc(x.h)}</b><p>${esc(x.t)}${src(x.src)}</p></div>`).join('')}</div>` : '').join('')}</div>
      ${O.season ? `<p class="ovseason"><b>When heat sells:</b> ${esc(O.season)}</p>` : ''}</section>` : ''}
-    <section class="ovsec" id="ovnetsec"><h3>Who works with whom <span class="l">${net.N.length} key firms</span></h3>
-     <nav class="ovns" aria-label="Network segment">${[['all', 'All work'], ['com', 'Commercial'], ['res', 'Luxury homes']].map(([k, n]) => `<a href="#/o/${scopeId}${k === 'all' ? '' : '/' + k}" ${k === ns ? 'aria-current="page"' : ''}>${n}</a>`).join('')}</nav>
+    ${firmsN ? `<a class="ovnetl" href="#/n/${esc(scopeId)}?from=${encodeURIComponent(location.hash || '#/')}"><span class="lbl">Who works with whom</span><b>${firmsN.toLocaleString()} firms · ${strongE.toLocaleString()} repeat partnerships</b><span>Open the Network →</span></a>` : ''}
+    ${O && O.risks && O.risks.length ? `<section class="ovsec"><h3>Watch <span class="l">risks</span></h3><div class="ovtr one">${O.risks.map((x) => `<div class="ovt"><b>${esc(x.h)}</b><p>${esc(x.t)}${src(x.src)}</p></div>`).join('')}</div></section>` : ''}
+    <p class="sub ovfoot">${O ? `Researched ${esc(O.asof || '')} from public sources; every figure links to where it was read. AI-assisted research, not yet reviewed.` : 'Market research for this place is in progress.'} </p>`;
+  }
+
+
+  // ---- the Network tab (owner, 14 Dec 2026: "an overall tab for who works with whom called network… this is where the network chart
+  // and associated network info must live"): the force network of every firm, then the design-to-delivery connector chart, the firms
+  // that connect most and the people named on more than one project (pipe.js vLinks). ?s=all|com|res, ?cs=<sub-segment>, ?from=<the
+  // page the rep came from>, so Back returns there.
+  function net(scopeId, qs) {
+    const u = new URLSearchParams(qs || ''), sc = parse(scopeId); if (!sc) return '<p class="empty">No such market.</p>';
+    const ns = ['com', 'res'].includes(u.get('s')) ? u.get('s') : 'all', X = window.PV && PV.x, cs = ns === 'res' ? '' : (u.get('cs') || ''), from = u.get('from') || '';
+    const segOf = (p) => (X ? X.segOf(p) : p.c === 'L' || p.c === 'M' ? 'res' : 'com');
+    const base = ALLP().filter(inScope(sc)), projs = base.filter((p) => (ns === 'all' || (ns === 'res' ? segOf(p) === 'res' : segOf(p) !== 'res')) && (!cs || !X || X.csOk(p, cs)));
+    const name = scopeName(sc), mk = sc.lvl === 'all' ? null : SH.markets.find((m) => m.id === sc.m);
+    const net = network(projs, sc.lvl === 'city' ? 60 : sc.lvl === 'region' ? 75 : 90); CUR = net;
+    const pairs = net.allE.slice().sort((a, b) => b.w - a.w).slice(0, 12);
+    const hubs = [...net.all.values()].filter((n) => n.deg > 0).sort((a, b) => b.deg - a.deg || b.p - a.p).slice(0, 10);
+    const maxW = Math.max(1, ...pairs.map((e) => e.w)), maxD = Math.max(1, ...hubs.map((n) => n.deg));
+    const roleCount = ROLES.map(([r, n, c]) => [n, net.N.filter((x) => x.r === r).length, c]).filter((x) => x[1]);
+    const q = (ch) => { const v = new URLSearchParams(qs || ''); for (const [k, x] of Object.entries(ch)) { if (x) v.set(k, x); else v.delete(k); } const t = v.toString(); return `#/n/${scopeId}${t ? '?' + t : ''}`; };
+    const subs = ns === 'res' || !X ? [] : X.CSUB.map(([k, n]) => [k, n, base.filter((p) => segOf(p) !== 'res' && X.csOk(p, k)).length]).filter(([k, , c]) => c >= X.CSMIN || k === cs);
+    const back = from ? `<a class="btn" href="${esc(from)}">← Back</a>` : '';
+    return `<div class="crumbs">${back}</div>
+    <div class="head"><div><div class="lbl">${mk ? esc(mk.n) + (sc.lvl !== 'country' ? ' · ' + esc(sc.lvl === 'city' ? 'City' : 'Region') : '') + ' · ' : ''}Network</div><h1 style="font-size:clamp(36px,4.8vw,60px)">${esc(name)}</h1><div class="sub">Who works with whom${ns === 'res' ? ' on residential work' : ns === 'com' ? ' on commercial work' : ''}${cs && X ? ': ' + esc(X.csName(cs).toLowerCase()) : ''}.</div></div></div>
+    ${tabs(sc, 'net', { cs })}
+    <nav class="ovns" aria-label="Network segment">${[['all', 'All work'], ['com', 'Commercial'], ['res', 'Residential']].map(([k, n]) => `<a href="${esc(q({ s: k === 'all' ? '' : k, cs: '' }))}" ${k === ns ? 'aria-current="page"' : ''}>${n}</a>`).join('')}</nav>
+    ${subs.length ? `<nav class="subseg cssub" aria-label="Commercial sub-segment"><a href="${esc(q({ s: 'com', cs: '' }))}" ${!cs ? 'aria-current="page"' : ''}>Overall</a>${subs.map(([k, n, c]) => `<a href="${esc(q({ s: 'com', cs: k }))}" ${cs === k ? 'aria-current="page"' : ''}>${esc(n)} <small>${c.toLocaleString()}</small></a>`).join('')}</nav>` : ''}
+    <section class="ovsec" id="ovnetsec"><h3>Network chart <span class="l">${net.N.length} key firms</span></h3>
      ${net.N.length < 2 ? `<p class="empty">Not enough named firms on these ${esc(name)} projects yet to draw a network.</p>` : `<div class="ovnet"><div class="ovnetc" id="ovnetc"><div class="ovtip">Tap a firm to see its partners · tap a line to see the projects behind it · drag to move · scroll or pinch to zoom</div>${(() => { const ph = typeof window !== 'undefined' && window.innerWidth < 700; return netSvg(net, ph ? 760 : 1500, ph ? 900 : sc.lvl === 'city' ? 860 : 940, 'ovn'); })()}<div class="ovzoom"><button type="button" data-z="1.25" aria-label="Zoom in">+</button><button type="button" data-z="0.8" aria-label="Zoom out">−</button><button type="button" data-z="0" aria-label="Reset view">⟲</button><button type="button" data-fs="1" aria-label="Full screen">⤢</button></div><aside class="ovside ovdrawer" id="ovside" hidden></aside><div class="ovhov" id="ovhov" hidden></div><div class="ovleg">${roleCount.map(([n, v, c]) => `<span><i style="background:${c}"></i>${esc(n)} ${v}</span>`).join('')}<span class="ovlw"><i class="w1"></i>Once</span><span class="ovlw"><i class="w2"></i>Twice</span><span class="ovlw"><i class="w3"></i>3+ times</span><span><i class="rg"></i>Ring: works in several cities</span></div></div>
      <div class="lbl" style="color:var(--steel);margin:20px 0 8px">Most connected · tap to light up their network</div><div class="ovhubs">${hubs.map((n) => `<button class="ovhub" data-k="${esc(n.k)}"><i style="background:${RC[n.r]}"></i><span><b>${esc(n.n)}</b><small>${RN[n.r]} · ${n.p} projects${n.cities.size > 1 ? ' · ' + n.cities.size + ' cities' : ''}</small></span><span class="bar"><i style="width:${Math.round((n.deg / maxD) * 100)}%"></i></span><em>${n.deg}</em></button>`).join('')}</div></div>`}
      <div class="ovcols mt"><div><div class="lbl" style="color:var(--steel);margin:0 0 8px">Which trades work together</div>${roleMatrix(net)}<p class="sub sm">Shared project links between each kind of firm. Darker means more often.</p></div><div><div class="lbl" style="color:var(--steel);margin:0 0 8px">The most connected firms, side by side</div>${firmMatrix(net)}<p class="sub sm">Number of projects each pair shares. Tap a square to see them.</p></div></div>
      ${pairs.length ? `<div class="lbl" style="color:var(--steel);margin:26px 0 8px">Strongest working relationships</div><div class="ovpairs">${pairs.map((e) => { const a = net.all.get(e.a), b = net.all.get(e.b), [s] = strength(e.w); return `<button class="ovpair" type="button" data-a="${esc(e.a)}" data-b="${esc(e.b)}"><span class="f"><i style="background:${RC[a.r]}"></i>${esc(a.n)}</span><span class="link s${Math.min(e.w, 3)}"><span class="bar"><i style="width:${Math.round((e.w / maxW) * 100)}%"></i></span><small>${s} · ${e.w} project${e.w > 1 ? 's' : ''}</small></span><span class="f r">${esc(b.n)}<i style="background:${RC[b.r]}"></i></span></button>`; }).join('')}</div>` : ''}
     </section>
-    ${O && O.risks && O.risks.length ? `<section class="ovsec"><h3>Watch <span class="l">risks</span></h3><div class="ovtr one">${O.risks.map((x) => `<div class="ovt"><b>${esc(x.h)}</b><p>${esc(x.t)}${src(x.src)}</p></div>`).join('')}</div></section>` : ''}
-    <p class="sub ovfoot">${O ? `Researched ${esc(O.asof || '')} from public sources; every figure links to where it was read. AI-assisted research, not yet reviewed.` : 'Market research for this place is in progress.'} The network is drawn from the firms named on our tracked projects, so it shows who works together on the work we can see, not every relationship in the market.</p>`;
+    ${window.PV && PV.vLinks ? `<section class="ovsec"><h3>Design to delivery <span class="l">connector chart</span></h3>${PV.vLinks(projs, sc.lvl === 'all' ? 'all' : sc.lvl === 'city' ? sc.c.id : sc.lvl === 'region' ? sc.m + ':' + sc.t : sc.m, { name })}</section>` : ''}
+    <p class="sub ovfoot">Drawn from the firms named on our tracked projects, so it shows who works together on the work we can see, not every relationship in the market.</p>`;
   }
-
   const projRow = (id) => { const p = ALLP().find((x) => x.id === id); if (!p) return ''; return `<a class="ovproj" href="#/p/${encodeURIComponent(p.id)}"><b>${esc(p.n)}</b><small>${esc(CAT[p.c] || '')}${p.ph ? ' · ' + esc(p.ph) : ''}${p.open ? ' · opens ' + esc(String(p.open).slice(0, 40)) : ''}${p.hf ? ' · heat fit ' + p.hf + '/10' : ''}</small></a>`; };
   function bind(root) {
     root = root.querySelector('#ovnetsec'); if (!root || !CUR) return;
@@ -295,5 +326,5 @@
       const e = ev.target.closest('.ovhub.p, .ovpair, td.has'); if (e) { showEdge(e.dataset.a, e.dataset.b); if (!e.closest('#ovside')) root.querySelector('.ovnet').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
     });
   }
-  window.OVV = { page, bind, tabs, parse };
+  window.OVV = { page, net, bind, tabs, parse, leadsHref, pscope };
 })();

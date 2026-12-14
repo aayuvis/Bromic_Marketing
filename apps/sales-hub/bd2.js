@@ -24,7 +24,9 @@ const IXM = (window.PIPE_INDEX && PIPE_INDEX.markets) || {};
 PV.geoBar = () => {
   const g = X.geo(), ms = SH.markets.filter((m) => IXM[m.id] || ALL.some((p) => p.m === m.id));
   const pill = (attr, v, label, on, extra = '') => `<button type="button" class="gp${on ? ' on' : ''}" ${attr}="${esc(v)}" aria-pressed="${on}">${esc(label)}${extra}</button>`;
-  if (g.m === 'all') return `<div class="geor"><span class="gl">Market</span>${pill('data-geo-m', 'all', 'All markets', true)}${ms.map((m) => pill('data-geo-m', m.id, m.n, false)).join('')}</div>`;
+  // Marine is a market of its own, after Central & Eastern Europe (owner, 14 Dec 2026); it opens the superyacht plan (#/y).
+  const onY = /^#\/y(\/|$|\?)/.test(location.hash), marine = window.YACHT ? `<a class="gp${onY ? ' on' : ''}" href="#/y"${onY ? ' aria-current="page"' : ''}>Marine</a>` : '';
+  if (g.m === 'all' || onY) return `<div class="geor"><span class="gl">Market</span>${pill('data-geo-m', 'all', 'All markets', !onY)}${ms.map((m) => pill('data-geo-m', m.id, m.n, false)).join('')}${marine}</div>`;
   const mk = M(g.m) || { n: g.m, terr: [] }, cnt = new Map(); for (const p of ALL) if (p.m === g.m) cnt.set(p.city, (cnt.get(p.city) || 0) + 1);
   const cs = SH.cities.filter((c) => c.m === g.m && cnt.get(c.id) && (!g.t || c.t === g.t)).sort((a, b) => cnt.get(b.id) - cnt.get(a.id));
   return `<div class="geor"><span class="gl">Market</span>${pill('data-geo-m', 'all', 'All', false)}${pill('data-geo-m', g.m, mk.n, true)}
@@ -34,6 +36,7 @@ PV.geoBar = () => {
 document.addEventListener('click', (e) => {
   const b = e.target.closest('[data-geo-m],[data-geo-t],[data-geo-c]'); if (!b) return;
   const g = X.geo(), d = b.dataset;
+  if (/^#\/y(\/|$|\?)/.test(location.hash)) { X.setGeo({ m: d.geoM || 'all', t: '', c: '' }); location.hash = '#/'; return; }
   if (d.geoM != null) X.setGeo({ m: d.geoM, t: '', c: '' });
   else if (d.geoT != null) X.setGeo({ ...g, t: d.geoT, c: '' });
   else X.setGeo({ ...g, t: d.geoC ? (CITY(d.geoC).t || g.t) : g.t, c: d.geoC });
@@ -186,9 +189,9 @@ const STEPN = { email: 'Email', call: 'Call task', linkedin: 'LinkedIn' };
 const PICK = new Map(); // project → chosen person key and role
 function seqBlock(p) {
   const ps = people(p), lp = lead(p);
-  if (!ps.length) return `<section class="blk b2"><div class="blkh"><span class="bn">2</span><h2>Proposed sequence</h2></div><p class="empty">No one is named on this project yet, so there is no one to send. Find the design team first: ${esc(p.first || 'ask the developer who designs the outdoor areas')}.</p></section>`;
+  if (!ps.length) return `<section class="blk b3"><div class="blkh"><span class="bn">3</span><h2>Proposed sequence</h2></div><p class="empty">No one is named on this project yet, so there is no one to send. Find the design team first: ${esc(p.first || 'ask the developer who designs the outdoor areas')}.</p></section>`;
   const pick = PICK.get(p.id) || {}, c = ps.find((x) => pkey(x) === pick.k) || lp, role = pick.role || ROLEOF(c), st = seqOf(p, c, role), em = mailOf(c);
-  return `<section class="blk b2" data-seqp="${esc(p.id)}"><div class="blkh"><span class="bn">2</span><h2>Proposed sequence</h2><span class="l">edit before sending</span></div>
+  return `<section class="blk b3" data-seqp="${esc(p.id)}"><div class="blkh"><span class="bn">3</span><h2>Proposed sequence</h2><span class="l">edit before sending</span></div>
    <div class="sqh"><label class="fc"><span>Person</span><select data-sqk aria-label="Person">${ps.map((x) => `<option value="${esc(pkey(x))}" ${pkey(x) === pkey(c) ? 'selected' : ''}>${esc(x.name)}${x.firm ? ' · ' + esc(x.firm) : ''}</option>`).join('')}</select></label>
     <label class="fc"><span>Sequence</span><select data-sqr aria-label="Sequence">${Object.entries(RL).map(([k, n]) => `<option value="${k}" ${k === role ? 'selected' : ''}>${n}</option>`).join('')}</select></label></div>
    ${em ? '' : '<p class="sub sm">No published personal email for this person (a firm’s shared inbox does not count): HubSpot can hold the contact without one, but cannot enrol them in a sequence until an email is added there. We never guess an email.</p>'}
@@ -317,7 +320,22 @@ document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeSend(
 const bulkBar = () => { const n = document.querySelectorAll('[data-pick]:checked').length, b = document.getElementById('bulkb'); if (b) { b.hidden = !n; b.querySelector('b').textContent = n; } };
 H.more.push((scope, tab) => tab === 'projects' || tab === 'hot' ? `<div class="mrw"><span class="fgl">HubSpot</span><button type="button" class="btn" data-projsend>Send the people on these projects</button></div>` : '');
 
-// ---------- 7 · Home: two blocks only ----------
+// ---------- 7 · Home: the market ribbon, then two blocks ----------
+// The ribbon (owner, 14 Dec 2026: "on top of top 10 leads to contact have a ribbon for the market with key facts and then the link to the
+// market report for that segment"): counts from the pipeline and the city's own assessment (data.js), nothing typed here.
+function ribbon(gs) {
+  const g = X.geo(), sg = PV.seg() === 'res' ? 'res' : 'com', segW = sg === 'res' ? 'residential' : 'commercial';
+  const l = ALL.filter((p) => segOk(p) && inGeo(p)), A = l.filter((p) => p.s !== 'R');
+  const ppl = new Set(); A.forEach((p) => (p.contacts || []).forEach((c) => c.name && ppl.add(c.name.toLowerCase())));
+  const f = [[A.length, 'live projects'], [A.filter((p) => p.s === 'A').length, 'priority A'], [A.filter((p) => wstat(p)[1] === 'now').length, 'spec windows open now'], [ppl.size, 'people named']];
+  let href, label;
+  if (g.m === 'all') { f.push([new Set(l.map((p) => p.m)).size, 'markets']); href = '#/markets'; label = 'All markets'; }
+  else if (g.c) { const c = CITY(g.c); if (c.season) f.push([c.season, 'heat season']); href = `#/c/${g.c}/${segW}`; label = `${c.city} ${segW} report`; }
+  else { const cs = SH.cities.filter((c) => c.m === g.m && (!g.t || c.t === g.t) && l.some((p) => p.city === c.id)); f.push([cs.length, cs.length === 1 ? 'city researched' : 'cities researched']); href = `#/m/${g.m}/${segW}${g.t ? '/' + g.t : ''}`; label = `${X.scopeName(gs)} ${segW} report`; }
+  const v = (x) => typeof x === 'number' ? x.toLocaleString() : esc(x);
+  return `<section class="mrib" aria-label="${esc(X.scopeName(gs))} at a glance"><div class="mrh"><span class="lbl">${esc(X.scopeName(gs))} · ${sg === 'res' ? 'Residential' : 'Commercial'}</span></div>
+   <div class="mrf">${f.map(([n, t]) => `<div><b>${v(n)}</b><span>${esc(t)}</span></div>`).join('')}</div><a class="mrl" href="${href}">${esc(label)} →</a></section>`;
+}
 const wf = (p) => (wstat(p)[1] === 'now' ? 1.5 : p.yr && p.yr - 1.5 <= NOW + 0.5 ? 1.2 : p.yr ? 1 : 0.8);
 const sink = (k) => { const s = sentOf(k), r = hsGet(k) || BDS.get('hs', k); if (s && dAgo(s.at) < 14) return 0.2; if (r && r.last && dAgo(r.last) < 30) return 0.3; return 1; };
 const whyNow = (p) => `${wstat(p)[0]}${p.why ? ' · ' + p.why : ''}`;
@@ -334,11 +352,11 @@ H.home = () => {
   const seen = new Set(), top = []; for (const o of PEO) { if (seen.has(o.ps[0].id) && PEO.length > 20) continue; seen.add(o.ps[0].id); top.push(o); if (top.length === 10) break; }
   const wk = new Date(Date.now() - 7 * DAY).toISOString().slice(0, 10), nw = ALL.filter((p) => segOk(p) && inGeo(p) && ((p.da && p.da >= wk) || (p.ch && p.ch.d >= wk))).sort((a, b) => score(b) - score(a));
   const nm = esc(X.scopeName(gs));
-  return `<section class="today hb" id="next"><div class="th"><div><div class="lbl">${nm}</div><h2>Your next 10 people to contact</h2></div><a class="btn" href="#/people">Everyone →</a></div>
+  return `${ribbon(gs)}<section class="today hb" id="next"><div class="th"><div><div class="lbl">${nm}</div><h2>Your next 10 people to contact</h2></div><a class="btn" href="#/people">Everyone →</a></div>
    ${top.length ? `<div class="pcg">${top.map(personCard).join('')}</div>` : `<p class="empty">No one is named on a project in ${nm} yet. <a href="#/pipe/${esc(gs)}/projects?np=1">Projects that need a person →</a></p>`}
    <p class="sub sm">Best first: project score × how open the spec window is. People already in HubSpot with a recent touch, or sent in the last two weeks, sink.</p></section>
-  <section class="today hb" id="new"><div class="th"><div><div class="lbl">${nm}</div><h2>New and changed this week</h2></div><a class="btn" href="#/pipe/${esc(gs)}/projects?o=da">All by date →</a></div>
-   ${nw.length ? PV.cards(nw.slice(0, 12)) + (nw.length > 12 ? `<p class="note"><a href="#/pipe/${esc(gs)}/projects?o=da">${nw.length - 12} more →</a></p>` : '') : '<p class="empty">Nothing new or changed in the last seven days here.</p>'}</section>
+  ${nw.length ? `<section class="today hb" id="new"><div class="th"><div><div class="lbl">${nm}</div><h2>New and changed this week</h2></div><a class="btn" href="#/pipe/${esc(gs)}/projects?o=da">All by date →</a></div>
+   ${PV.cards(nw.slice(0, 12)) + (nw.length > 12 ? `<p class="note"><a href="#/pipe/${esc(gs)}/projects?o=da">${nw.length - 12} more →</a></p>` : '')}</section>` : ''}
   <p class="note">Research from public sources, Dec 2026: check before use. HubSpot is the record of every call and email. Not reviewed.</p>`;
 };
 
@@ -353,8 +371,8 @@ PV.people = (qs) => {
   const qh = (ch) => { const v = new URLSearchParams(qs || ''); for (const [k, x] of Object.entries(ch)) { if (x) v.set(k, x); else v.delete(k); } const s = v.toString(); return '#/people' + (s ? '?' + s : ''); };
   const row = (o) => { const p = o.ps[0]; return `<tr><td class="ck"><input type="checkbox" data-pick="${esc(o.k)}" aria-label="Pick ${esc(o.c.name)}"></td><td><b>${esc(o.c.name)}</b> ${PV.ev(o.c.status)}<div class="t">${esc(o.c.title || '')}</div></td><td>${esc(RL[o.role])}</td><td>${esc(o.c.firm || '')}</td>
     <td><a href="#/p/${p.id}">${esc(p.n)}</a>${o.ps.length > 1 ? ` <span class="t">+${o.ps.length - 1}</span>` : ''}<div class="t">${esc(CITY(p.city).city)} · ${esc(p.s)}</div></td><td>${slot(o.c)}</td><td><button type="button" class="btn" data-hsq="${esc(p.id)}|${esc(o.k)}">Send</button></td></tr>`; };
-  return `<div class="crumbs">${homeBtn}</div><div class="head"><div><div class="lbl">People · ${esc(X.scopeName(gs))}</div><h1 style="font-size:clamp(32px,4vw,48px)">People</h1><div class="sub">Everyone named on a live project here, best project first. Tick several and send them to HubSpot with one sequence.</div></div><div class="phr"><button type="button" class="btn" data-hsmap>HubSpot sequences</button></div></div>
-  <div class="fbar pfb"><input id="peq" type="search" placeholder="Search people, firms, projects" value="${esc(u.get('q') || '')}" aria-label="Search people">
+  return `<div class="crumbs">${homeBtn}</div><div class="head"><div><div class="lbl">People · ${esc(X.scopeName(gs))}</div><h1 style="font-size:clamp(32px,4vw,48px)">People</h1><div class="sub">Everyone named on a live project here, best project first. Tick several and send them to HubSpot with one sequence.</div></div><div class="phr"><a class="btn" href="${esc(PV.netHref(gs))}">Who works with whom →</a><button type="button" class="btn" data-hsmap>HubSpot sequences</button></div></div>
+  <div class="fbar pfb">${q ? `<a class="cat" aria-pressed="true" href="${qh({ q: '' })}">“${esc(u.get('q'))}” ×</a>` : ''}
    <span class="cats">${[['', 'All roles'], ...Object.entries(RL)].map(([k, n]) => `<a class="cat" href="${qh({ r: k })}" aria-pressed="${rf === k}">${n}</a>`).join('')}</span>
    <a class="cat" href="${qh({ a: af ? '' : '1' })}" aria-pressed="${af}">Priority A projects only</a></div>
   ${hsReady() ? '' : `<div class="hsoff">${window.BZC && BZC.connectLine ? BZC.connectLine('hubspot') : '<p class="bzc-line">Connect HubSpot in Settings.</p>'}</div>`}
