@@ -105,6 +105,7 @@ ol.ag{margin:0;padding-left:20px}ol.ag li{margin-bottom:6px}
 <div class="wrap note">Australia: real firms, each fact linked to the page it came from (researched Dec 2026; check before use). Seat counts are the rep's to enter from the drawings. US: fictional sample data showing what the brief would hold; a live version would research real accounts and cite each source. Heater counts follow Bromic's sizing model (20 ft² a seat; coverage from Bromic product data; cover and climate factors). Every recommendation includes its Affinity Smart-Heat controls.</div>
 
 <script src="au-accounts.js"></script>
+<script src="us-sample.js"></script>
 <script>
 {
 const EMBED=/[?&]embed=1/.test(location.search);if(EMBED)document.documentElement.classList.add('embed');
@@ -120,20 +121,10 @@ let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;const pick=(a)=
 const HEAT={tung4:{n:'Tungsten Smart-Heat Electric Series II, 4000W',cov:130,ctl:'Affinity Smart-Heat Dimmer'},tung6:{n:'Tungsten Smart-Heat Electric Series II, 6000W',cov:160,ctl:'Affinity Smart-Heat Dimmer'},plat:{n:'Platinum Smart-Heat Electric, 4500W',cov:143,ctl:'Affinity Smart-Heat Dimmer'}};
 const COVER={open:['Open',0.85],part:['Partly covered',1],cov:['Covered',1.1]},CLIM={mild:['Mild',1],cool:['Cool',0.85],cold:['Cold',0.7]};
 const size=(seats,cover,clim,h)=>{const area=seats*20,eff=HEAT[h].cov*COVER[cover][1]*CLIM[clim][1];return{area,eff:Math.round(eff),n:Math.ceil(area/eff)}};
-// sample accounts (fictional)
-const NAMES=[['Harbor & Vine Architects','Architecture','San Diego, CA','mild'],['Studio Ocotillo','Interior design','Scottsdale, AZ','mild'],['Meridian Hospitality Design','Hospitality design','Los Angeles, CA','mild'],['Northfold Architecture','Architecture','Seattle, WA','cool'],['Calder Pike Partners','Architecture','Denver, CO','cold'],['Lumen Row Interiors','Interior design','San Francisco, CA','cool'],['Terrace Collective','Landscape architecture','Irvine, CA','mild'],['Bellwood Studio','Hospitality design','Las Vegas, NV','mild'],['Greyline Architects','Architecture','Portland, OR','cool'],['Saltmarsh Design Co.','Interior design','Newport Beach, CA','mild'],['Copperleaf Architects','Architecture','Salt Lake City, UT','cold'],['Atelier Nine West','Hospitality design','Austin, TX','mild'],['Rowan & Ash','Landscape architecture','Sacramento, CA','cool'],['Field Office Design','Interior design','Boise, ID','cold'],['Parkline Development','Developer','Phoenix, AZ','mild'],['Westerly Studio','Architecture','Santa Barbara, CA','mild'],['Oak & Iron Hospitality','Hospitality design','Napa, CA','cool'],['Highdesert Architects','Architecture','Albuquerque, NM','cool'],['Coastline Interiors','Interior design','Laguna Beach, CA','mild'],['Summit Grade Partners','Architecture','Park City, UT','cold'],['Mosaic Rooftop Group','Developer','San Jose, CA','cool'],['Verde Lane Studio','Landscape architecture','Pasadena, CA','mild'],['Ironbridge Design','Architecture','Reno, NV','cold'],['Lantern House Design','Hospitality design','Palm Springs, CA','mild'],['Quarry Street Architects','Architecture','Tucson, AZ','mild']];
-const PAST=['rooftop bar','hotel pool terrace','restaurant patio','winery tasting deck','office amenity roof','resort spa courtyard','brewery beer garden','golf clubhouse terrace','mixed-use plaza','residential tower sky deck'];
-const STAGES=['Schematic design','Design development','Construction documents','Bidding'];
-const STATUS=['New','Researched','Contacted','Meeting set','Lunch & learn booked'];
-let ACC=NAMES.map(([name,type,city,clim],i)=>{seed=97+i*131;
-  const people=[['Design Principal','Signs off the outdoor concept; the person to win'],['Project Architect','Owns the drawings on the pipeline job; asks for spec sheets and CAD'],[type==='Interior design'||type==='Hospitality design'?'FF&E Director':'Specifications Lead','Writes the spec sections; needs the product data and the controls schedule']].map(([role,why])=>({n:role,role,why,yrs:3+Math.floor(rnd()*15)}));
-  const past=[0,1,2].map((k)=>({n:pick(['The ','','The '])+pick(['Alder','Marlowe','Solana','Eastline','Juniper','Harbor','Copper','Linden','Vista','Cove'])+' '+pick(['Hotel','House','Kitchen','Commons','Club','Terrace','Yard','Rooftop']),kind:pick(PAST),yr:2019+k+Math.floor(rnd()*2),seats:40+Math.floor(rnd()*7)*10,heat:pick(['Freestanding propane heaters, added after opening','No heating; area closes after sunset in winter','Gas patio heaters by others','Electric heaters added in a later fit-out'])}));
-  const pipe=[0,1].map((k)=>({n:pick(['Seaside','Mesa','Canyon','Ridge','Avenue','Grove','Station','Union'])+' '+pick(['Hotel & Residences','Market Hall','Rooftop Lounge','Resort','Restaurant Row','Office Campus']),stage:STAGES[Math.floor(rnd()*4)],open:'Q'+(1+Math.floor(rnd()*4))+' '+(2027+k),seats:60+Math.floor(rnd()*9)*10,cover:'part',src:pick(['City permit filing','Firm news page','Trade press','Planning commission agenda'])}));
-  const fit=58+Math.floor(rnd()*40);
-  return{id:i,name,type,city,clim,size:[12,18,25,40,60,85,120][Math.floor(rnd()*7)],hosp:30+Math.floor(rnd()*60),fit,status:i<3?STATUS[2+i]:STATUS[Math.floor(rnd()*3)],people,past,pipe,last:i<9?pick(['2 Dec','26 Nov','19 Nov','4 Dec']):'—'};});
-ACC.sort((a,b)=>b.fit-a.fit);window.__ACC=ACC;
-let SESS=[{d:'Thu 21 Jan 2027',where:'Harbor & Vine Architects, San Diego',st:'Booked',ids:[]},{d:'Wed 10 Feb 2027',where:'Meridian Hospitality Design, Los Angeles',st:'Invite sent',ids:[]},{d:'Mar 2027',where:'Shared session, Irvine showroom',st:'Pick firms',ids:[]}];
-ACC.forEach((a)=>{if(a.name.startsWith('Harbor'))SESS[0].ids.push(a.id);else if(a.name.startsWith('Meridian'))SESS[1].ids.push(a.id);else if(/Irvine|Newport|Laguna|Pasadena/.test(a.city))SESS[2].ids.push(a.id);});
+// sample accounts (fictional): us-sample.js, one copy shared with the BD Hub's desk
+const STATUS=window.US_SAMPLE.status;
+let ACC=window.US_SAMPLE.accounts;window.__ACC=ACC;
+let SESS=window.US_SAMPLE.sessions;
 const MOCK={22:['pipe']};const mk=(id,k)=>(MOCK[id]||[]).includes(k)?`mock/a${id}-${k}.webp`:'';
 const USACC=ACC,AUACC=(window.AU_ACC||[]).map((a,i)=>({...a,id:1000+i,real:true,clim:{VIC:'cool',SA:'cool',ACT:'cold',TAS:'cold'}[a.state]||'mild',status:'New',last:'—'}));
 AUACC.sort((a,b)=>b.fit-a.fit);

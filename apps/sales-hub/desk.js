@@ -28,7 +28,7 @@
   const seatCtl = (a) => `<span class="dseat" role="group" aria-label="Outdoor seats"><button type="button" data-dseat="-10" aria-label="Fewer seats">−</button><b>${sizeOf(a).seats} seats</b><button type="button" data-dseat="10" aria-label="More seats">+</button></span>`;
   const table = (head, rows) => `<div class="xwrap"><table class="xtab"><thead><tr>${head.map((h) => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table></div>`;
   const pastT = (a) => a.past.length ? table(['Project', 'Year', 'Outdoor'], a.past.map((q) => `<tr><td><b>${esc(q.n)}</b><div class="t">${esc(q.kind || '')}${q.loc ? ' · ' + esc(q.loc) : ''} · ${lnk(q.src)}</div></td><td>${q.yr || '—'}</td><td>${esc(q.outdoor || '')}</td></tr>`)) : '<p class="sub">None found in public sources.</p>';
-  const head = (a, kind) => `<div class="crumbs"><a class="btn" href="#/desk">← Researched accounts</a></div>
+  const head = (a, kind) => `<div class="crumbs"><a class="btn" href="#/desk">← Researched accounts</a>${regSw('au')}</div>
     <div class="head"><div><div class="lbl">${kind} · ${esc(a.type)} · ${esc(a.city)}${a.state ? ', ' + esc(a.state) : ''}</div><h1 style="font-size:clamp(30px,4vw,48px)">${esc(a.name)}</h1></div><div class="phr">${hubLinks(a)}${a.website ? `<a class="btn" href="${esc(a.website)}" target="_blank" rel="noopener">Website</a>` : ''}</div></div>
     <nav class="ovtabs" aria-label="Views"><a href="#/desk/acc-${a.id}" ${kind === 'Account one-pager' ? 'aria-current="page"' : ''}>One-pager</a><a href="#/desk/deep-${a.id}" ${kind === 'Account deep dive' ? 'aria-current="page"' : ''}>Deep dive</a></nav>`;
   const foot = (a) => `<p class="note">Researched Dec 2026 from ${a.sources.length} public source${a.sources.length === 1 ? '' : 's'}; check before you call. Roles only: the names are on the firm's team page or LinkedIn. AU 230 V coverage: to confirm with the Bromic AU product team. Calls and emails are recorded in HubSpot. Not reviewed.</p>`;
@@ -85,8 +85,91 @@
     ${foot(a)}`;
   }
 
+
+  // ── US sample accounts: FICTIONAL (owner, 14 Dec 2026: "restore the US sample accounts in the desk"). One copy in
+  // apps/spec-desk/us-sample.js, shared with the standalone desk. Labelled on every page; never in the pipeline, search, firm
+  // pages, the Network, HubSpot or the ribbon: no Send to HubSpot, no firm or city links. Imperial sizing, the calculation model.
+  const US = (window.US_SAMPLE && window.US_SAMPLE.accounts) || [];
+  const USL = 'US · sample (fictional)', USN = 'Fictional sample data showing what the brief would hold.';
+  const usById = (id) => US.find((a) => a.id === +id);
+  const HEATUS = { tung4: { n: 'Tungsten Smart-Heat Electric Series II, 4000W', cov: 130 }, tung6: { n: 'Tungsten Smart-Heat Electric Series II, 6000W', cov: 160 } };
+  const COVER = { open: ['Open', 0.85], part: ['Partly covered', 1], cov: ['Covered', 1.1] };
+  const usSize = (seats, cover, clim, h) => { const area = seats * 20, eff = HEATUS[h].cov * COVER[cover][1] * CLIM[clim][1], n = Math.ceil(area / eff); return { area, n, zones: Math.max(2, Math.ceil(n / 4)) }; };
+  const USSTG = ['Schematic design', 'Design development', 'Construction documents', 'Bidding', 'Construction', 'Open'];
+  function regSw(cur) {
+    return `<span class="vtog dreg" role="group" aria-label="Region"><a href="#/desk" aria-pressed="${cur === 'au'}">Australia · ${ACC.length} researched</a><a href="#/desk/us" aria-pressed="${cur === 'us'}">US · sample (fictional)</a></span>`;
+  }
+  const usBan = () => `<p class="usban"><b>${USL}.</b> ${USN} The firms, people, projects and sources are invented; a live version would research real accounts and cite each source. Not in the pipeline, search, firm pages or HubSpot.</p>`;
+  const usSrc = (a) => { const pp = a.pipe[0], old = a.past[0];
+    return `<details class="srcd" style="margin-top:26px"><summary>Sources (6, sample)</summary><div class="xwrap"><table class="xtab"><tbody>${[['Firm website, projects and team pages', '2 Dec 2026'], [pp.src, '28 Nov 2026'], ['City permit portal: ' + pp.n, '26 Nov 2026'], ['LinkedIn: the three people above', '2 Dec 2026'], ['Trade press: ' + old.n + ' opening', '2020'], ['Bromic sizing model and product data', 'Dec 2026']].map(([t, d]) => `<tr><td>${esc(t)}</td><td>${esc(d)}</td></tr>`).join('')}</tbody></table></div><p class="sub sm">Sample entries: what a researched brief would cite. None of these is a real page.</p></details>`; };
+  const usFoot = () => `<p class="note">${USL}: ${USN.toLowerCase()} Heater counts follow Bromic's sizing model (20 ft² a seat; coverage from Bromic product data; cover and climate factors). Installed by a licensed electrician to the NEC and local code. Not reviewed.</p>`;
+  const usHead = (a, kind) => `<div class="crumbs"><a class="btn" href="#/desk/us">← US sample accounts</a>${regSw('us')}</div>
+    <div class="head"><div><div class="lbl"><i class="dtag" style="margin:0 8px 0 0">${USL}</i>${kind} · ${esc(a.type)} · ${esc(a.city)}</div><h1 style="font-size:clamp(30px,4vw,48px)">${esc(a.name)}</h1></div></div>
+    ${usBan()}
+    <nav class="ovtabs" aria-label="Views"><a href="#/desk/us/acc-${a.id}" ${kind === 'Account one-pager' ? 'aria-current="page"' : ''}>One-pager</a><a href="#/desk/us/deep-${a.id}" ${kind === 'Account deep dive' ? 'aria-current="page"' : ''}>Deep dive</a></nav>`;
+
+  function usList() {
+    return `<div class="crumbs">${regSw('us')}</div>
+    <div class="head"><div><div class="lbl"><i class="dtag" style="margin:0 8px 0 0">${USL}</i>Spec Rep Desk</div><h1 style="font-size:clamp(30px,4vw,48px)">US sample accounts</h1><div class="sub">${US.length} fictional West Coast and Mountain studios, ranked by fit.</div></div></div>
+    ${usBan()}
+    ${table(['Account', 'Fit', 'Live pipeline', 'Open'], US.map((a) => `<tr><td><b>${esc(a.name)}</b><div class="t">${esc(a.type)} · ${esc(a.city)} · ${USL}</div></td><td>${a.fit} / 100</td><td>${a.pipe.length} with outdoor seating</td><td><a class="btn" href="#/desk/us/acc-${a.id}">One-pager</a> <a class="btn" href="#/desk/us/deep-${a.id}">Deep dive</a></td></tr>`))}
+    ${usFoot()}`;
+  }
+
+  function usOne(a) {
+    const old = a.past[0], pp = a.pipe[0], h = pp.cover === 'open' ? 'tung6' : 'tung4', z = usSize(pp.seats, pp.cover, a.clim, h), hp = HEATUS[h], zo = usSize(old.seats, 'part', a.clim, 'tung4');
+    const p0 = a.people[0], p1 = a.people[1];
+    const mail = `Subject: Heat for the ${pp.n} terrace\n\nHi [first name],\n\nI saw ${pp.n} is in ${pp.stage.toLowerCase()}. With ${pp.seats} seats outside and ${CLIM[a.clim][0].toLowerCase()} evenings in ${a.city.split(',')[0]}, heating is easiest to plan now, while the ${pp.cover === 'cov' ? 'ceiling' : 'structure'} and the electrical are still on the drawings.\n\nI've sketched a first layout: ${z.n} Tungsten Smart-Heat Electric heaters with Affinity Smart-Heat Dimmer controls, zoned by area and run from the Bromic Smart-Heat app. Fifteen minutes on a call and I'll send the CAD and spec section to match your set.\n\nYour name\nBromic Heating`;
+    return `${usHead(a, 'Account one-pager')}
+    <div class="facts"><div><div class="k">Fit score</div><div class="v">${a.fit} / 100</div></div><div><div class="k">Studio size</div><div class="v">${a.size} people</div></div><div><div class="k">Hospitality work</div><div class="v">${a.hosp}% of projects</div></div><div><div class="k">Live pipeline</div><div class="v">${a.pipe.length} with outdoor seating</div></div><div><div class="k">Climate (sizing)</div><div class="v">${CLIM[a.clim][0]}</div></div><div><div class="k">Data</div><div class="v">Sample</div></div></div>
+    <p class="why"><b>Why now:</b> ${esc(pp.n)} is in ${esc(pp.stage.toLowerCase())} with ${pp.seats} outdoor seats. On their past work, heating was ${esc(old.heat.charAt(0).toLowerCase() + old.heat.slice(1))}. Get into the drawings before the electrical is set.</p>
+    <div class="g2">
+     <section><h3>Who to call <span class="l">3 people</span></h3>${a.people.map((p, i) => `<div class="acc"><div class="av">${i + 1}</div><div><b>${esc(p.role)}</b> <span class="t">· name from the firm's team page</span><div class="h">${esc(p.why)}${i === 1 ? '. <b>Start here.</b>' : ''}</div></div></div>`).join('')}
+      <h3 style="margin-top:22px">Past projects</h3>${table(['Project', 'Year', 'Outdoor', 'Heat today'], a.past.map((q) => `<tr><td><b>${esc(q.n)}</b><div class="t">${esc(q.kind)}</div></td><td>${q.yr}</td><td>${q.seats} seats</td><td>${esc(q.heat)}</td></tr>`))}
+      <div class="spec"><b>Retrofit, ${esc(old.n)}:</b> ${zo.n} × ${esc(HEATUS.tung4.n)}, under the pergola, with Affinity Smart-Heat Dimmer controls in two zones and the Bromic Smart-Heat app.<div class="sum">${old.seats} seats × 20 ft² = ${old.seats * 20} ft² ÷ (${HEATUS.tung4.cov} ft² × partly covered 1.0 × ${CLIM[a.clim][0].toLowerCase()} ${CLIM[a.clim][1]}) = ${zo.n}</div></div></section>
+     <section><h3>Pipeline <span class="l">${a.pipe.length} projects</span></h3>${table(['Project', 'Stage', 'Opens', 'Outdoor', 'Estimate'], a.pipe.map((q) => { const hh = q.cover === 'open' ? 'tung6' : 'tung4', zz = usSize(q.seats, q.cover, a.clim, hh); return `<tr><td><b>${esc(q.n)}</b><div class="t">${esc(q.src)} (sample)</div></td><td>${esc(q.stage)}</td><td>${esc(q.open)}</td><td>${q.seats} seats</td><td>${zz.n} heaters</td></tr>`; }))}
+      <div class="spec"><b>${esc(pp.n)}:</b> ${z.n} × ${esc(hp.n)}, ${pp.cover === 'cov' ? 'recessed in the ceiling' : 'mounted on the structure'}, with Affinity Smart-Heat Dimmer controls in ${z.zones} zones and the Bromic Smart-Heat app. Wi-Fi and app features need compatible Affinity controls, sold separately.<div class="sum">${pp.seats} seats × 20 ft² = ${z.area} ft² ÷ (${hp.cov} ft² × ${COVER[pp.cover][0].toLowerCase()} ${COVER[pp.cover][1]} × ${CLIM[a.clim][0].toLowerCase()} ${CLIM[a.clim][1]}) = ${z.n}</div></div></section>
+    </div>
+    <div class="g2">
+     <section><h3>Outreach plan <span class="l">4 touches, 5 weeks</span></h3><div class="steps">
+      <div class="step"><div class="w">Week 1<span>Email</span></div><div>To the ${esc(p1.n)} about ${esc(pp.n)}, with the first layout attached.</div></div>
+      <div class="step"><div class="w">Week 2<span>LinkedIn</span></div><div>Connect with the ${esc(p0.n)}; share what ${esc(old.n.replace(/^The /, ''))} could look like on a cold night.</div></div>
+      <div class="step"><div class="w">Week 3<span>Invite</span></div><div>Lunch & learn for the studio: designing heat into outdoor rooms, from pre-wire to controls.</div></div>
+      <div class="step"><div class="w">Week 5<span>Call</span></div><div>Walk the CAD, spec section and controls schedule with the ${esc(a.people[2].n)}; offer a sample for the materials library.</div></div></div></section>
+     <section><h3>First email <span class="l">draft</span></h3><pre class="dmail">${esc(mail)}</pre></section>
+    </div>
+    ${usSrc(a)}${usFoot()}`;
+  }
+
+  function usDeep(a) {
+    const pp = a.pipe[0], old = a.past[0], o = 100 - a.hosp, mix = [['Hospitality', a.hosp], ['Multifamily', Math.round(o * .45)], ['Office', Math.round(o * .35)], ['Civic and other', o - Math.round(o * .45) - Math.round(o * .35)]];
+    const sched = a.pipe.map((q) => ({ q, z: usSize(q.seats, q.cover, a.clim, 'tung4') }));
+    const people = [...a.people.map((p, i) => ({ n: p.n, role: "Name from the firm's team page", inf: ['Decides', 'Specifies', 'Writes the spec'][i], care: ['How the terrace looks and earns after dark', 'Clean integration: mounting, clearances, power on the drawings', 'Complete product data, controls schedule, warranty'][i], give: ['A concept of ' + pp.n, 'CAD blocks, mounting details, the sized layout', 'Spec section, cut sheets, Affinity controls schedule'][i] })),
+      { n: 'MEP consultant (name to find)', role: 'Electrical engineer of record', inf: 'Influences', care: 'Load, circuits, where the controls go', give: 'Electrical data per heater and zone; the controls wiring guide' },
+      { n: "Owner's representative (name to find)", role: 'Client side, ' + pp.n, inf: 'Approves budget', care: 'Seat nights gained against cost', give: 'A seat-night payback from the ROI tool' }];
+    const track = (q) => { const i = USSTG.indexOf(q.stage); return `<div class="dtrack">${USSTG.map((t, k) => `<span class="${k === i ? 'now' : k < 3 ? 'win' : ''}">${esc(t)}</span>`).join('')}</div>`; };
+    return `${usHead(a, 'Account deep dive')}
+    <p class="why"><b>The firm:</b> ${esc(a.name)} is a ${a.size}-person ${esc(a.type.toLowerCase())} practice in ${esc(a.city)}, working since ${a.founded}. Hospitality is ${a.hosp}% of its work: ${mix.slice(1).map(([t, v]) => `${esc(t.toLowerCase())} ${v}%`).join(', ')}. On ${esc(old.n)} (${old.yr}) the heating was "${esc(old.heat.toLowerCase())}".</p>
+    <div class="g2">
+     <section><h3>Where to enter <span class="l">Bromic window: SD to CD</span></h3>${sched.map(({ q }) => `<div class="dent"><b>${esc(q.n)}</b> <span class="t">· opens ${esc(q.open)} · ${esc(q.src)} (sample)</span>${track(q)}<div>${USSTG.indexOf(q.stage) < 3 ? 'Inside the window: get the layout and the pre-wire on the drawings now.' : 'Past the window: offer a sized alternate and a substitution request through the contractor.'}</div></div>`).join('')}</section>
+     <section><h3>Heater schedule <span class="l">pipeline</span></h3>${table(['Project', 'Heaters', 'Controls', 'Sizing'], sched.map(({ q, z }) => `<tr><td><b>${esc(q.n)}</b><div class="t">${q.seats} seats, under a pergola</div></td><td>${z.n} × Tungsten Smart-Heat Electric Series II, 4000W</td><td>Affinity Smart-Heat Dimmer, ${z.zones} zones, Bromic Smart-Heat app</td><td>${z.area} ft² ÷ (130 × 1.0 × ${CLIM[a.clim][1]})</td></tr>`))}
+      <p class="sub sm">Electrical circuits and controls locations to confirm with the MEP consultant. Wi-Fi and app features need compatible Affinity controls, sold separately.</p></section>
+    </div>
+    <section style="margin-top:26px"><h3>Decision map <span class="l">${people.length} people</span></h3>${table(['Person', 'Role in heating', 'Cares about', 'Bring them'], people.map((p) => `<tr><td><b>${esc(p.n)}</b><div class="t">${esc(p.role)}</div></td><td>${esc(p.inf)}</td><td>${esc(p.care)}</td><td>${esc(p.give)}</td></tr>`))}</section>
+    <div class="g2">
+     <section><h3>Meeting prep</h3><b>Ask</b><ol class="dol"><li>Is heat in the ${esc(pp.n)} electrical drawings yet, and who owns that sheet?</li><li>How many months a year do you expect the terrace to seat guests after sunset?</li><li>Pergola, solid roof or open: what's fixed and what can still change?</li><li>Who chose the heaters on ${esc(old.n)}, and what would you change?</li><li>Do your clients ask for app or building-system control?</li></ol>
+      <b style="display:block;margin-top:12px">Likely objections</b><div class="dqa"><div><b>"Heaters clutter the ceiling."</b> Tungsten is slim, comes in black, white and graphite with a choice of fascia, and can recess with the low-clearance kit.</div><div><b>"We'll add heat later."</b> Later means surface conduit and controls fitted wherever they'll go. On the drawings now it's a planned circuit and an Affinity controller in the right place.</div><div><b>"The client watches cost."</b> Size to the seats, not the slab; show seat nights gained with the ROI tool.</div></div></section>
+     <section><h3>Lunch & learn <span class="l">45 min, tailored</span></h3><ol class="dol"><li>Heat in outdoor rooms: radiant vs convective, and why seats, not square feet, set the count (10 min)</li><li>Mounting under pergolas, beams and ceilings, with recess and clearances (10 min)</li><li>Controls: zones, dimming, scheduling and the app (10 min)</li><li>Workshop: we size ${esc(pp.n)} together, live (10 min)</li><li>Questions, samples and the spec kit (5 min)</li></ol>
+      <p class="sub sm">Bring: a Tungsten sample, the Affinity controller, printed CAD of ${esc(pp.n)}'s layout. AIA continuing-education credit for the session: to confirm with Marketing.</p>
+      <h3 style="margin-top:22px">Past projects <span class="l">retrofit openings</span></h3>${table(['Project', 'Year', 'Seats', 'Retrofit'], a.past.map((q) => `<tr><td><b>${esc(q.n)}</b><div class="t">${esc(q.kind)} · ${esc(q.heat)}</div></td><td>${q.yr}</td><td>${q.seats}</td><td>${usSize(q.seats, 'part', a.clim, 'tung4').n} × Tungsten 4000W, Affinity Smart-Heat Dimmer, Bromic Smart-Heat app</td></tr>`))}</section>
+    </div>
+    ${usSrc(a)}${usFoot()}`;
+  }
+
   const body = (key) => { const m = /^(acc|deep)-(\d+)$/.exec(key || ''), a = m && byId(m[2]); if (!a) return '<p class="empty">No such account. <a href="#/desk">All researched accounts →</a></p>'; return m[1] === 'deep' ? deep(a) : onePager(a); };
   function page(key) {
+    if (/^us(\/|$)/.test(key || '')) { const m = /^us\/(acc|deep)-(\d+)$/.exec(key), a = m && usById(m[2]);
+      return `<div id="dsku">${!m ? usList() : !a ? '<p class="empty">No such sample account. <a href="#/desk/us">All US sample accounts →</a></p>' : m[1] === 'deep' ? usDeep(a) : usOne(a)}</div>`; }
     // The firm links need Australia's pipeline: load it if this browser is set to another market, then draw the links.
     if (window.BDLOAD) window.BDLOAD('au').then((n) => { const d = document.getElementById('dskb'); if (n && d && d.dataset.k === key) d.innerHTML = body(key); });
     return `<div id="dskb" data-k="${esc(key)}">${body(key)}</div>`;
@@ -96,5 +179,5 @@
     SEATS[a.id] = Math.max(10, Math.min(600, (SEATS[a.id] || 60) + +b.dataset.dseat)); const y = scrollY; d.innerHTML = body(d.dataset.k); scrollTo(0, y);
     const nb = d.querySelector(`[data-dseat="${b.dataset.dseat}"]`); if (nb) nb.focus();
   });
-  window.DESKV = { page, ACC, firmOf, cityOf };
+  window.DESKV = { page, ACC, firmOf, cityOf, regSw, US };
 })();
