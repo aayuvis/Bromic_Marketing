@@ -129,6 +129,8 @@
     const { N, E } = net; layout(N, E, W, H); spread(N, W, H);
     const ix = new Map(N.map((n) => [n.k, n]));
     const short = (s) => s.length > 24 ? s.slice(0, 22) + '…' : s;
+    // "Start here" (owner, 14 Dec 2026): the firm with the most partners, then the most projects.
+    const st = N.slice().sort((a, b) => b.deg - a.deg || b.p - a.p)[0];
     const lab = new Set(), boxes = [];
     for (const n of [...N].sort((a, b) => b.w + b.p * 2 - (a.w + a.p * 2))) {
       if (lab.size >= 60) break; const tw = short(n.n).length * 7.4 + 10, ty = n.y + rad(n) + 17, bx = [n.x - tw / 2, ty - 13, n.x + tw / 2, ty + 4];
@@ -139,7 +141,7 @@
     return `<svg class="net" id="${id}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Network of firms that work together">
       <defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter></defs>
       <g class="es">${E.sort((a, b) => a.w - b.w).map((e) => { const a = ix.get(e.a), b = ix.get(e.b), d = curve(a, b), c = RC[(a.p >= b.p ? a : b).r]; return `<g class="ed w${Math.min(e.w, 3)}" data-a="${esc(e.a)}" data-b="${esc(e.b)}" tabindex="0" role="button" aria-label="${esc(a.n)} and ${esc(b.n)}: ${strength(e.w)[1].toLowerCase()}"><path class="hit" d="${d}"/><path class="ln" d="${d}" stroke="${c}" stroke-width="${(1.4 + Math.min(e.w, 6) * 1.7).toFixed(1)}"/></g>`; }).join('')}</g>
-      <g class="ns">${N.map((n) => `<g class="nd" tabindex="0" role="button" data-k="${esc(n.k)}" aria-label="${esc(n.n)}, ${RN[n.r]}, ${n.p} projects, ${n.deg} partners" transform="translate(${n.x.toFixed(1)},${n.y.toFixed(1)})"><circle class="halo" r="${(rad(n) + 7).toFixed(1)}" fill="${RC[n.r]}" filter="url(#glow)"/><circle class="dot" r="${rad(n).toFixed(1)}" fill="${RC[n.r]}"/>${n.cities.size > 1 ? `<circle class="ring" r="${(rad(n) + 3.5).toFixed(1)}" stroke="${RC[n.r]}"/>` : ''}${lab.has(n.k) ? `<text y="${(rad(n) + 17).toFixed(1)}">${esc(short(n.n))}</text>` : ''}</g>`).join('')}</g></svg>`;
+      <g class="ns">${N.map((n) => `<g class="nd${n === st ? ' start' : ''}" tabindex="0" role="button" data-k="${esc(n.k)}" aria-label="${esc(n.n)}, ${RN[n.r]}, ${n.p} projects, ${n.deg} partners${n === st ? ', start here' : ''}" transform="translate(${n.x.toFixed(1)},${n.y.toFixed(1)})">${n === st ? `<circle class="pulse" r="${(rad(n) + 12).toFixed(1)}"/><text class="sth" y="${(-rad(n) - 18).toFixed(1)}">Start here</text>` : ''}<circle class="halo" r="${(rad(n) + 7).toFixed(1)}" fill="${RC[n.r]}" filter="url(#glow)"/><circle class="dot" r="${rad(n).toFixed(1)}" fill="${RC[n.r]}"/>${n.cities.size > 1 ? `<circle class="ring" r="${(rad(n) + 3.5).toFixed(1)}" stroke="${RC[n.r]}"/>` : ''}${lab.has(n.k) ? `<text y="${(rad(n) + 17).toFixed(1)}">${esc(short(n.n))}</text>` : ''}</g>`).join('')}</g></svg>`;
   }
 
   // ---- other visuals ----
@@ -216,7 +218,10 @@
     const sz = O && O.size || [], sn = segName(ns, cs);
     const where = O && O.where ? O.where.filter((w) => ns === 'all' || !w.seg || w.seg === ns || w.seg === 'both') : [];
     const lvl = sc.lvl === 'all' ? 'All markets' : esc(mk.n) + (sc.lvl !== 'country' ? ' · ' + esc(sc.lvl === 'city' ? (mk.terr.length > 1 ? mk.terr.find((x) => x[0] === sc.t)[1] : 'City') : 'Region') : '');
-    return `<div class="crumbs"></div>
+    // A3: a Bromic photograph of the kind of space this report is mostly about (an example, captioned so).
+    const topC = Object.entries(projs.reduce((o, p) => (o[p.c] = (o[p.c] || 0) + 1, o), {})).sort((a, b) => b[1] - a[1])[0];
+    const phc = ns === 'res' ? 'res' : cs === 'ski' ? 'ski' : cs || (topC && ['H', 'R', 'P', 'V', 'W', 'S', 'C'].includes(topC[0]) ? topC[0] : 'H');
+    return `<div class="crumbs"></div>${window.BRAND ? BRAND.band(phc, scopeId + phc, 'hdr') : ''}
     <div class="head"><div><div class="lbl">${lvl} · Report${sn ? ' · ' + esc(sn) : ''}</div><h1 style="font-size:clamp(36px,4.8vw,60px)">${esc(name)}</h1>${O && O.headline ? `<div class="sub ovh">${esc(O.headline)}</div>` : ''}</div>${E.btns ? `<div class="phr">${E.btns}</div>` : ''}</div>
     ${tabs(sc, 'o', { seg: ns, cs })}
     ${pills(sc, 'o', ns, cs, base)}

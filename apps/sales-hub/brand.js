@@ -32,7 +32,7 @@
   // After every render (index.html route() calls this): mirror the top nav into the tab bar, keep one flame primary, the phone's call
   // button and the lead report's collapsed sections, and give a bare empty state somewhere to go.
   function after(view, h) {
-    chrome();
+    chrome(); sheets(view);
     const top = [...document.querySelectorAll('.top .nv')];
     document.querySelectorAll('.btab a').forEach((a) => { const t = top.find((x) => x.dataset.nv === a.dataset.bt); if (t) { a.href = t.getAttribute('href'); a.toggleAttribute('aria-current', t.hasAttribute('aria-current')); } });
     // One flame primary a screen: the first stays, the rest go quiet.
@@ -57,6 +57,36 @@
     if (e.target.closest('[data-fabsend]')) { const s = document.querySelector('[data-hssend="one"]'); if (s) s.click(); return; }
     const bh = e.target.closest('.spr4 .blk.pcol .blkh'); if (bh && matchMedia('(max-width:720px)').matches) bh.parentElement.classList.toggle('open');
   });
+  // Photography (owner, 14 Dec 2026): Bromic-sourced photographs only (photos.js, from the image library), picked per category with a
+  // stable seed so a page keeps its picture. Shown as an example of the kind of space, never as the project itself.
+  const hash = (s) => { let h = 2166136261; for (const c of String(s)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
+  function photo(cat, seed) {
+    const P = window.BPH; if (!P) return null;
+    let k = cat, l = P.cat[k] || [], guard = 0; while (l.length < 3 && P.fb[k] && guard++ < 4) { k = P.fb[k]; l = P.cat[k] || []; }
+    if (!l.length) l = P.cat.res || []; if (!l.length) return null;
+    const id = l[hash(seed || cat) % l.length], x = P.img[id]; return { id, src: P.base + x[0], th: P.base + x[1], alt: x[2] };
+  }
+  const CAP = 'Example Bromic installation';
+  const band = (cat, seed, cls = '') => { const f = photo(cat, seed); return f ? `<figure class="phb ${cls}"><img src="${f.src}" alt="${f.alt.replace(/"/g, '&quot;')}" loading="lazy" decoding="async"><figcaption>${CAP}</figcaption></figure>` : ''; };
+
+  // Quick view (B12): a side panel over a list. Renderers register each row's panel HTML; a [data-qv] control opens it.
+  const QV = new Map();
+  const qvSet = (k, html) => { QV.set(k, html); return k; };
+  function qvOpen(k) { const html = QV.get(k); if (html == null) return; qvClose(); document.body.insertAdjacentHTML('beforeend', `<div class="qvb" data-qvclose></div><aside class="qvp" role="dialog" aria-modal="true" aria-label="Quick view" tabindex="-1"><button type="button" class="qvx" data-qvclose aria-label="Close">${window.BI ? BI.svg('x', 20) : '×'}</button><div class="qvc">${html}</div></aside>`);
+    const p = document.querySelector('.qvp'); requestAnimationFrame(() => p.classList.add('on')); p.focus(); }
+  function qvClose() { document.querySelectorAll('.qvp,.qvb').forEach((n) => n.remove()); }
+  // The secondary filters (B11) open as a slide-over: a heading and a close button, closed by a tap outside or Esc.
+  function sheets(view) { view.querySelectorAll('details.more>.morep').forEach((m) => { if (!m.querySelector('.mph')) m.insertAdjacentHTML('afterbegin', `<div class="mph"><b>More filters</b><button type="button" class="qvx" data-moreclose aria-label="Close">${window.BI ? BI.svg('x', 18) : '×'}</button></div>`); }); }
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('[data-qv]'); if (q) { e.preventDefault(); qvOpen(q.dataset.qv); return; }
+    if (e.target.closest('[data-qvclose]')) { qvClose(); return; }
+    if (e.target.closest('.qvp a[href^="#"]')) { qvClose(); return; }
+    if (e.target.closest('[data-moreclose]')) { const d = e.target.closest('details'); if (d) d.open = false; return; }
+    document.querySelectorAll('details.more[open]').forEach((d) => { if (!d.contains(e.target)) d.open = false; });
+  });
+  document.addEventListener('keydown', (e) => { if (e.key !== 'Escape') return; if (document.querySelector('.qvp')) { qvClose(); return; } document.querySelectorAll('details.more[open]').forEach((d) => { d.open = false; }); });
+  addEventListener('hashchange', qvClose);
+
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', chrome); else chrome();
-  window.BRAND = { after, mode, set, apply, skel: SKEL };
+  window.BRAND = { after, mode, set, apply, skel: SKEL, photo, band, CAP, qvSet, qvOpen, qvClose };
 })();

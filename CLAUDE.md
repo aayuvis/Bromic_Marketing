@@ -397,6 +397,18 @@ while a market part loads, a heat line under the top bar, empty states that offe
 Projects · Firms · People), Sync and Settings under More, a thumb-reach Call (or Send) button on the lead report, whose Facts and
 Sequence open on a tap. **Contrast**: `node apps/sales-hub/tools/contrast.mjs <url of index.html> [routes]` checks every text run on each
 route in Day and Evening, desktop and phone, against WCAG AA and exits 1 on a failure.
+**Photography** (phase 2): `photos.js` (`window.BPH`, written by `node apps/sales-hub/tools/build-photos.mjs` from the image library) holds
+Bromic-sourced photographs only (w-, l-, p-, t-, d-, t2-, m-; never g- or v-), landscape, with a heater in the picture, grouped by category;
+`BRAND.photo(cat, seed)` picks one per page or card and every one is shown as "Example Bromic installation". They sit on report headers,
+the superyacht overview, project cards (thumbnails) and the lead report's rail. **Lead report**: a wide reading column (who and why, facts,
+sequence) and a sticky rail (example photo, window and meter, sizing with Send to HubSpot, the outdoor spaces as a schematic labelled
+"Schematic, not a floor plan" beside the plan links, timeline); sources in a footer drawer. **Lists**: a slim segmented Commercial |
+Residential control; the More filters slide over from the right (Esc or a tap outside closes them); People and Firms are tables with
+sticky headers (Firms keeps a Cards view, `?fv=cards`) and a quick-view side panel (`BRAND.qvSet`, `[data-qv]`). **Data pictures**: a
+12-month heat strip of open spec windows on the Hot list (a month opens the Timeline filtered to it, `?v=timeline&mon=<0–11>`); the
+market maps and the network on a dark canvas in both modes, pins and flame lines glowing, the most connected firm marked "Start here";
+coverage rings per territory on Research coverage (research fresh, named person, in HubSpot). Motion stays 150–200 ms, meters fill,
+new cards glow once, and nothing moves under reduced motion.
 
 **Upgrade, phase 1 (owner, 11 Dec 2026: "do all"; "enough information on every page, but simple"):** every screen leads with the
 next call; detail sits one tap away (collapsed, a side panel or the full report); one row of filters, the rest under **More**; plain words.

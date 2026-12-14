@@ -258,3 +258,150 @@ html[data-theme="dark"] .fmx td.hm5{background:#E8E2DC;color:#131112}
 .head>.hnum{margin-left:auto}
 @media (max-width:720px){.head .stats>div:first-child b{font-size:var(--f44)}.head>.hnum{margin-left:0}}
 .head>.hnum:before{left:auto;right:-16px;width:280px;top:-48px;height:200px}
+
+/* ======================= Phase 2: photography, reading and data pictures ======================= */
+/* A3 · Bromic photographs: header bands, card thumbnails, the lead report's example image. Always captioned as an example. */
+.phb{position:relative;margin:0 0 var(--s4);border-radius:var(--radius);overflow:hidden;background:var(--tile)}
+.phb img{display:block;width:100%;height:100%;object-fit:cover}
+.phb figcaption{position:absolute;right:10px;bottom:10px;font:600 11px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:rgba(19,17,18,.72);padding:6px 9px;border-radius:999px}
+.phb.hdr{height:clamp(160px,26vw,300px)}
+.phb.hdr:after{content:"";position:absolute;inset:auto 0 0;height:3px;background:var(--heat)}
+.phb.mood{height:150px;margin:0}
+.pjph{height:104px;margin:0 calc(-1 * var(--s3));overflow:hidden;background:var(--tile)}
+.pjph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .2s ease}
+.pj.pj4:hover .pjph img{transform:scale(1.03)}
+.pjph+.pjs{margin-top:0}
+@media (max-width:720px){.phb.hdr{height:150px;margin-bottom:var(--s3)}.pjph{height:88px}}
+
+/* B10 · the lead report as a magazine page: a wide reading column, a sticky rail, sources in a footer drawer */
+.magg{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:var(--s6);align-items:start}
+.magl{min-width:0}
+.magr{position:sticky;top:calc(var(--hh,63px) + 16px);align-self:start}
+.rail{display:grid;gap:var(--s2);max-height:calc(100vh - var(--hh,63px) - 32px);overflow:auto;scrollbar-width:thin;padding-bottom:var(--s1)}
+.rc{background:var(--tile);border-radius:var(--radius-s);padding:var(--s2)}
+.rc h3{margin:0 0 var(--s1);font:600 var(--f12)/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--steel);background:none!important}
+.rc p{margin:0 0 var(--s1);font-size:var(--f14);line-height:1.5}
+.rc .b1d{display:grid;grid-template-columns:1fr 1fr;gap:var(--s2);margin:0}
+.rc .tlv{margin:0;padding-left:16px;font-size:var(--f14)}
+.racts{display:flex;flex-wrap:wrap;gap:var(--s1)}
+.rc .fpl{margin-top:var(--s2)}.rc .fpl ul{padding:0;margin:6px 0 0;list-style:none;display:grid;gap:6px}
+.magf{margin-top:var(--s4)}
+.magf details.blk{background:var(--tile);border-radius:var(--radius-s);padding:var(--s2) var(--s3);border-top:0!important}
+@media (min-width:981px){.spr4 .blk.b1 .b1g{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}}
+@media (max-width:1100px){.magg{grid-template-columns:minmax(0,1fr) 300px;gap:var(--s4)}}
+@media (max-width:980px){
+  .magg{display:flex;flex-direction:column;gap:var(--s3)}.magl{display:contents}.magr{position:static;order:2}.rail{max-height:none;overflow:visible}
+  .magl>.b1{order:1}.magl>.b2{order:3}.magl>.b3,.magl>[data-seqp]{order:4}.magl>*{order:5}.magl>.b1{order:1}
+}
+@media print{.magg{display:block}.magr{position:static}.rail{max-height:none}.phb.mood{display:none}}
+
+/* C18 · the outdoor spaces as a schematic, never a plan */
+.zsch{margin:0}.zsch svg{display:block;width:100%;height:auto}
+.zsch figcaption{margin-top:8px;font-size:var(--f12);color:var(--steel);display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.zs rect{stroke-width:1.5}
+.zs.covered rect{fill:color-mix(in srgb,var(--flame) 22%,var(--card));stroke:color-mix(in srgb,var(--flame) 55%,var(--card))}
+.zs.partly rect{fill:color-mix(in srgb,#F7A541 16%,var(--card));stroke:color-mix(in srgb,#F7A541 55%,var(--card));stroke-dasharray:5 4}
+.zs.open rect{fill:var(--card);stroke:var(--line-2);stroke-dasharray:2 4}
+.zs .zk{font:600 13px var(--sans);fill:var(--ink)}.zs .zl{font:400 12px var(--sans);fill:var(--ink-2)}.zs .za{font:600 11px var(--sans);fill:var(--steel)}
+.zlg{display:inline-flex;gap:6px;align-items:center}.zlg i{width:12px;height:12px;border-radius:3px;display:inline-block;margin-left:6px}
+.zlg i.covered{background:color-mix(in srgb,var(--flame) 30%,var(--card));border:1px solid var(--flame)}
+.zlg i.partly{background:color-mix(in srgb,#F7A541 20%,var(--card));border:1px dashed #F7A541}
+.zlg i.open{background:var(--card);border:1px dotted var(--line-2)}
+
+/* B11 · a slim sticky segmented control; secondary filters slide over from the right */
+.geor{padding-top:6px;padding-bottom:6px}
+.geor .gp,.geor a.gp{min-height:34px;height:34px;font-size:13px}
+.segc{display:inline-flex;padding:3px;border-radius:999px;background:var(--tile);box-shadow:inset 0 0 0 1px var(--line);gap:2px;flex:none}
+.segc .gp{border:0!important;background:transparent;min-height:30px;height:30px}
+.segc .gp.on{background:var(--ink);color:var(--paper);box-shadow:0 1px 6px rgba(0,0,0,.18)}
+details.more[open]>.morep{position:fixed;top:0;right:0;bottom:0;left:auto;width:min(420px,100vw);max-height:none;border-radius:0;border:0;border-left:1px solid var(--line);z-index:60;padding:var(--s3);overflow:auto;box-shadow:-24px 0 60px rgba(0,0,0,.25);animation:bzslide .18s ease-out;align-content:start}
+details.more[open]::before{content:"";position:fixed;inset:0;background:rgba(19,17,18,.38);z-index:59;animation:bzfade .18s}
+.mph{display:flex;align-items:center;justify-content:space-between;padding-bottom:var(--s2);margin-bottom:var(--s1);border-bottom:1px solid var(--line)}
+.mph b{font:400 var(--f28)/1 var(--serif)}
+@keyframes bzslide{from{transform:translateX(24px);opacity:0}to{transform:none;opacity:1}}
+@keyframes bzfade{from{opacity:0}to{opacity:1}}
+
+/* B12 · clean tables with sticky headers; a quick-view panel */
+.tw.stk{overflow:visible}
+.tw.stk thead th{position:sticky;top:var(--hh,63px);z-index:3;background:var(--paper)}
+.ftb td,.ptb td{vertical-align:middle}.ftb .n{text-align:right;font-variant-numeric:tabular-nums}.ftb td.n.hot{color:var(--flame-ink);font-weight:600}
+.ftb .rk{width:36px;color:var(--steel)}.ftb tr.key td:first-child{box-shadow:inset 3px 0 0 var(--flame)}
+.ros tbody tr{transition:background .15s}.ros tbody tr:hover{background:var(--paper-2)}
+.qvn{appearance:none;border:0;background:none;padding:0;margin:0;font:inherit;color:inherit;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px;min-height:0}
+.qvn:hover{text-decoration-color:var(--flame)}
+.qvb{position:fixed;inset:0;background:rgba(19,17,18,.38);z-index:70;animation:bzfade .18s}
+.qvp{position:fixed;top:0;right:0;bottom:0;width:min(460px,100vw);z-index:71;background:var(--paper);border-left:1px solid var(--line);box-shadow:-24px 0 60px rgba(0,0,0,.25);overflow:auto;padding:var(--s4) var(--s3) var(--s3);transform:translateX(24px);opacity:0;transition:transform .18s ease-out,opacity .18s;outline:none}
+.qvp.on{transform:none;opacity:1}
+.qvx{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.mph .qvx{position:static}
+.qvh{font:400 var(--f44)/1 var(--serif);margin:6px 0}
+.qvps{display:grid;gap:var(--s1);margin:var(--s1) 0 var(--s3)}
+.qvpj{display:grid;gap:4px;padding:var(--s2);border-radius:var(--radius-s);background:var(--tile);text-decoration:none;color:inherit}
+.qvpj:hover{background:var(--paper-2)}
+.qva{display:flex;flex-wrap:wrap;gap:var(--s1);margin-bottom:var(--s2)}
+.qvcard .akc{border:0;padding:0;box-shadow:none;background:none}
+@media (max-width:720px){.tw.stk{overflow-x:auto}.tw.stk thead th{position:static}.ftb th:nth-child(3),.ftb td:nth-child(3),.ftb th:nth-child(5),.ftb td:nth-child(5),.ftb th:nth-child(7),.ftb td:nth-child(7){display:none}}
+
+/* B13 · motion: 150–200 ms, meters that fill, a glow on what is new; none at all under reduced motion */
+.btn,.cat,.gp,.tile,a.tile,.pj.pj4,.qvpj,.ring{transition:background-color .15s,color .15s,border-color .15s,box-shadow .18s,transform .18s}
+.wbar .bar i{animation:bzfill .6s cubic-bezier(.2,.7,.2,1) both}
+.mtr .w{animation:bzfillx .6s cubic-bezier(.2,.7,.2,1) both;transform-origin:left}
+@keyframes bzfill{from{width:0}}
+@keyframes bzfillx{from{transform:scaleX(0)}}
+.pj.pj4.fresh{animation:bzglow 1.6s ease-out 1 both}
+@keyframes bzglow{0%{box-shadow:0 0 0 1px var(--flame),0 0 0 0 rgba(239,65,35,.45)}100%{box-shadow:0 0 0 1px var(--line),0 0 0 18px rgba(239,65,35,0)}}
+#view{animation:bzfade .18s ease-out}
+
+/* C14 · the next 12 months as a heat strip */
+.hstrip{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin:0 0 var(--s3)}
+.hstrip button{appearance:none;border:0;border-radius:8px;padding:8px 4px 10px;display:grid;gap:4px;justify-items:center;cursor:pointer;font:inherit;min-height:56px;box-shadow:inset 0 0 0 1px var(--line)}
+.hstrip span{font:600 11px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase}.hstrip small{font-weight:400;letter-spacing:0;opacity:.8}
+.hstrip b{font:400 var(--f20)/1 var(--serif);font-variant-numeric:lining-nums}
+.hstrip button[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--ink)}
+.hstrip .hm0{background:var(--paper);color:var(--steel)}
+.hstrip .hm1{background:#FDE7E1;color:#231F20}.hstrip .hm2{background:#F9C2B3;color:#231F20}.hstrip .hm3{background:#F39A82;color:#231F20}
+.hstrip .hm4{background:#C7321A;color:#fff}.hstrip .hm5{background:#8E2210;color:#fff}
+html[data-theme="dark"] .hstrip .hm1{background:#2A1A16;color:#F2EDE8}html[data-theme="dark"] .hstrip .hm2{background:#4A2219;color:#F2EDE8}
+html[data-theme="dark"] .hstrip .hm3{background:#7A2A18;color:#F2EDE8}html[data-theme="dark"] .hstrip .hm4{background:#C7321A;color:#fff}
+html[data-theme="dark"] .hstrip .hm5{background:#FF6A45;color:#131112;box-shadow:0 0 18px rgba(255,106,69,.45)}
+.fmon{margin:0 0 var(--s2)}
+@media (max-width:720px){.hstrip{grid-template-columns:repeat(6,minmax(0,1fr))}}
+
+/* C15 · the market map as a dark hero with glowing pins, in both modes */
+.map,.wmap,.omapw{--sea:#121011;--land:#2A2526;background:radial-gradient(ellipse at 50% 40%,#211C1D 0%,#121011 75%);border:0!important;border-radius:var(--radius);overflow:hidden}
+.map .st{stroke:#121011;filter:saturate(.75) brightness(.72)}
+.map .pin circle{fill:#F2EDE8;stroke:#121011;filter:drop-shadow(0 0 5px rgba(247,165,65,.75))}
+.map .pin.p1 circle{fill:#FF6A45;filter:drop-shadow(0 0 8px rgba(255,106,69,.95))}
+.map .pin text{fill:#F2EDE8;stroke:#121011}
+.map .pin:hover circle,.map .pin:focus circle{filter:drop-shadow(0 0 12px rgba(255,140,80,1))}
+.wl{stroke:#121011}
+
+/* C16 · the network: dark canvas, circles sized by projects, flame lines, "start here" */
+.ovnetc{background:#121011;border:0;box-shadow:none;border-radius:var(--radius);color:#F2EDE8}
+svg.net{background:radial-gradient(ellipse at 50% 45%,#221C1C 0%,#121011 80%)}
+svg.net .ed .ln{stroke:#FF6A45}
+svg.net .ed.w1 .ln{opacity:.28}svg.net .ed.w2 .ln{opacity:.55}svg.net .ed.w3 .ln{opacity:.9}
+svg.net .ed:hover .ln,svg.net .ed:focus .ln,svg.net.foc .ed.sel .ln{stroke:#FFD2A8}
+svg.net .nd .dot{stroke:#121011}
+svg.net .nd:hover .dot,svg.net .nd:focus .dot,svg.net .nd.me .dot{stroke:#F2EDE8}
+svg.net text{fill:#F2EDE8;stroke:#121011}
+svg.net .nd.start .pulse{fill:none;stroke:#FFB37A;stroke-width:2;opacity:.9;animation:bzpulse 2.2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+svg.net .nd.start text.sth{font:600 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;fill:#FFB37A}
+@keyframes bzpulse{0%{transform:scale(.85);opacity:.9}100%{transform:scale(1.5);opacity:0}}
+.ovtip{color:#CFC8BF}
+.ovzoom button{background:#1E1B1C;color:#F2EDE8;border-color:#403B3A}
+
+/* C17 · coverage rings per territory */
+.rings{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:var(--s2)}
+.ring{display:grid;grid-template-columns:96px 1fr;gap:var(--s2);align-items:center;padding:var(--s2);border-radius:var(--radius-s);background:var(--tile);text-decoration:none;color:inherit}
+.ring:hover{background:var(--paper-2)}
+.ring svg{width:96px;height:96px}
+.ring .rbg{fill:none;stroke:var(--line);stroke-width:8}
+.ring .rv{fill:none;stroke-width:8;stroke-linecap:round;animation:bzring .7s cubic-bezier(.2,.7,.2,1) both}
+@keyframes bzring{from{stroke-dasharray:0 999}}
+.ring .rv.fresh,.ring i.fresh{stroke:#F7A541;background:#F7A541}.ring .rv.ppl,.ring i.ppl{stroke:#EF4123;background:#EF4123}.ring .rv.hs,.ring i.hs{stroke:var(--ink);background:var(--ink)}
+.ring b{display:block;font-weight:600;margin-bottom:4px}
+.ring span{display:flex;align-items:center;gap:6px;font-size:var(--f12);color:var(--ink-2);line-height:1.6}.ring i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.ring small{display:block;color:var(--steel);font-size:var(--f12);margin-top:4px}
+@media (prefers-reduced-motion:reduce){svg.net .nd.start .pulse{display:none}}
+.fstick:has(details.more[open]),.fbar:has(details.more[open]){backdrop-filter:none!important;-webkit-backdrop-filter:none!important;z-index:61}

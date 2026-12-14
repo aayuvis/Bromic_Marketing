@@ -145,7 +145,7 @@ function card(p, o = {}) {
   const whoL = c ? `<div class="pwho"><span class="ini" aria-hidden="true">${esc(ini(c.name))}${BI ? BI.role(c.role, 14) : ''}</span><div><b>${esc(c.name)}</b><small>${[RSHORT[c.role], c.title, c.firm].filter(Boolean).map(esc).join(' · ')}</small></div></div>`
     : r.firm ? `<div class="pwho"><span class="ini" aria-hidden="true">${esc(ini(r.firm.n))}</span><div><b>${esc(r.firm.n)}</b><small>No person named yet</small></div></div>` : `<div class="pwho"><span class="ini" aria-hidden="true">?</span><div><b>No firm named yet</b><small>Ask the developer who designs the outdoor areas</small></div></div>`;
   const bd = `${H.tag ? H.tag(p, c) : ''}${isNew(p) ? '<span class="bdg nw" title="New since your last visit">New</span>' : ''}${p.ch ? `<span class="bdg chg" title="Changed in the build of ${esc(daTxt(p.ch.d))}">Changed</span>` : ''}`;
-  return `<article class="pj pj4${p.wc ? ' wc' : ''}${isNew(p) || p.ch ? ' fresh' : ''}" data-pid="${esc(p.id)}" style="--cat:var(--cat-${k})"><i class="pjs" aria-hidden="true"></i>
+  return `<article class="pj pj4${p.wc ? ' wc' : ''}${isNew(p) || p.ch ? ' fresh' : ''}" data-pid="${esc(p.id)}" style="--cat:var(--cat-${k})">${(() => { const f = window.BRAND && BRAND.photo(k, p.id); return f ? `<div class="pjph" title="${BRAND.CAP}"><img src="${f.th}" alt="" loading="lazy" decoding="async"></div>` : ''; })()}<i class="pjs" aria-hidden="true"></i>
    <div class="pjc">${BI ? BI.cat(k, 16) : ''}<span>${esc(catName(k, p))}</span><span class="sp"></span><span>${o.rank ? `#${o.rank} · ` : ''}${esc(CITY(p.city).city)}</span></div>
    <a class="pn" href="#/p/${p.id}">${esc(p.n)}</a>
    ${p.why ? `<p class="pky">${esc(p.why)}</p>` : ''}
@@ -176,7 +176,7 @@ const csName = (cs) => (CSUB.find((x) => x[0] === cs) || [, ''])[1];
 const netScope = (scope) => !scope || scope === 'all' ? 'all' : scope.includes(':') ? scope.replace(':', '--') : scope;
 const netHref = (scope, o = {}) => { const u = new URLSearchParams(); const g = o.seg || (seg() === 'res' ? 'res' : 'com'); u.set('seg', g); if (g !== 'res' && o.cs) u.set('cs', o.cs); u.set('from', o.from || location.hash || '#/'); return `#/n/${netScope(scope)}?${u}`; };
 // Every filter lives in the URL (owner, 11 Dec 2026): #/pipe/<scope>/<tab>?s=A&ph=Design… so a view can be shared, saved and kept across tabs.
-const FD = { v: '', cs: '', q: '', cat: 'all', s: 'all', hf: 0, o: 'score', dir: '', da: 'all', ph: 'all', pl: false, pe: false, np: false, ak: 'all', cq: '', as: 'score' };
+const FD = { v: '', mon: '', fv: '', cs: '', q: '', cat: 'all', s: 'all', hf: 0, o: 'score', dir: '', da: 'all', ph: 'all', pl: false, pe: false, np: false, ak: 'all', cq: '', as: 'score' };
 let F = { ...FD };
 const fromQ = (qs) => { const u = new URLSearchParams(qs || ''), o = { ...FD };
   for (const k of Object.keys(FD)) if (u.has(k)) { const v = u.get(k); o[k] = typeof FD[k] === 'boolean' ? v === '1' : typeof FD[k] === 'number' ? +v || 0 : v; }
@@ -290,11 +290,23 @@ function subSeg(scope, tab) {
 }
 // The Hot list has two views (owner, 14 Dec 2026): the ranked list, and the timeline of opening dates and spec windows (?v=timeline).
 const vTog = () => `<span class="vtog" role="group" aria-label="View">${[['', 'List'], ['timeline', 'Timeline']].map(([k, n]) => `<button type="button" data-fset="v" data-v="${k}" aria-pressed="${F.v === k}">${n}</button>`).join('')}</span>`;
+// The next 12 months as a heat strip (owner, 14 Dec 2026): each month glows by how many spec windows are open in it. A month opens the
+// Timeline filtered to the projects whose window covers it.
+const MN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const M0 = Math.floor(NOW * 12);
+const monT = (i) => (M0 + i + 0.5) / 12;
+const winIn = (p, i) => !!p.yr && p.s !== 'R' && p.yr - 1.5 <= monT(i) && monT(i) <= p.yr - 0.5;
+function heatStrip(A) {
+  const n = Array.from({ length: 12 }, (_, i) => A.filter((p) => winIn(p, i)).length), mx = Math.max(1, ...n), mn = Math.min(...n.filter((c) => c > 0), mx);
+  const step = (c) => !c ? 0 : mx === mn ? 3 : 1 + Math.min(4, Math.floor((c - mn) / (mx - mn) * 5)); // relative: the hottest months stand out
+  return `<div class="hstrip" role="group" aria-label="Spec windows open, the next 12 months">${n.map((c, i) => { const m = (M0 + i) % 12, y = Math.floor((M0 + i) / 12);
+    return `<button type="button" class="hm${step(c)}" data-hmon="${i}" aria-pressed="${F.mon === String(i)}" title="${c} spec window${c === 1 ? '' : 's'} open in ${MN[m]} ${y}"><span>${MN[m]}${m === 0 || i === 0 ? ` <small>${y}</small>` : ''}</span><b>${c}</b></button>`; }).join('')}</div>`;
+}
 function vHot(A, scope) {
-  if (F.v === 'timeline') return `<div class="fbar">${vTog()}</div>` + vWindows(A);
+  if (F.v === 'timeline') return `<div class="fbar">${vTog()}</div>${heatStrip(A)}` + vWindows(F.mon !== '' ? A.filter((p) => winIn(p, +F.mon)) : A);
   const n = P.cities[scope] ? 10 : 25, top = A.slice().sort((a, b) => score(b) - score(a)).slice(0, n), l = F.o === 'score' && !F.dir ? top : sortL(top);
   return `<p class="intro">The ${n} projects most likely to get Bromic specified from a call this month. A flame edge: the window is closing.</p>
-  <div class="fbar">${vTog()}${moreMenu(sortBar())}</div>${l.length ? cards(l, { ranked: F.o === 'score' && !F.dir }) : '<p class="empty">No projects match here yet. Clear a filter above, or pick another market.</p>'}`;
+  <div class="fbar">${vTog()}${moreMenu(sortBar())}</div>${heatStrip(A)}${l.length ? cards(l, { ranked: F.o === 'score' && !F.dir }) : '<p class="empty">No projects match here yet. Clear a filter above, or pick another market.</p>'}`;
 }
 const more = (n) => n > PN ? `<p class="note" style="text-align:center"><button class="btn" data-pmore>Show ${Math.min(60, n - PN)} more</button> ${PN} of ${n.toLocaleString()}</p>` : '';
 function vProjects(A) {
@@ -429,8 +441,11 @@ function vAccounts(A, scope, keys) {
      <footer>${a.f.k && firmLine(a.f) ? `<div class="cl">${firmLine(a.f)}</div>` : ''}${a.f.k ? srcBox(a.f.src) : ''}<div class="acts">${a.f.k ? `<a class="btn" href="${href(a)}">Firm page →</a>` : ''}${(a.desk || []).map((d) => `<a class="btn" href="#/desk/acc-${d.id}">One-pager${a.f.k ? '' : ' →'}${a.desk.length > 1 ? ' · ' + esc(d.city) : ''}</a><a class="btn" href="#/desk/deep-${d.id}">Deep dive</a>`).join('')}</div></footer></article>`; };
   return `${F.ak === 'desk' && window.DESKV ? DESKV.regSw('au') : ''}<p class="intro">Every firm with work here, ranked by what can still be specified. <b>Key</b> accounts work across cities or have been researched in depth. <a class="netl" href="${esc(netHref(scope, { cs: F.cs }))}">Who works with whom →</a></p>
   <div class="fbar"><span class="cats">${kinds.filter((k) => k !== 'desk' || ds.length).map((k) => `<button class="cat" data-ak="${k}" aria-pressed="${F.ak === k}">${k === 'all' ? 'All firms' : k === 'key' ? 'Key accounts' : k === 'desk' ? 'Researched' : k}${cnt[k] != null ? ` <small>${cnt[k]}</small>` : ''}</button>`).join('')}</span>
+   <span class="vtog" role="group" aria-label="View">${[['', 'Table'], ['cards', 'Cards']].map(([k, n]) => `<button type="button" data-fset="fv" data-v="${k}" aria-pressed="${F.fv === k}">${n}</button>`).join('')}</span>
    <label class="asort">Sort <select data-as aria-label="Sort accounts">${[['score', 'Best to call'], ['projects', 'Most projects'], ['opp', 'Largest opportunity'], ['fit', 'Best fit']].map(([k, n]) => `<option value="${k}" ${F.as === k ? 'selected' : ''}>${n}</option>`).join('')}</select></label></div>
-  <div class="akg">${l.map(card).join('') || '<p class="empty">No accounts here yet.</p>'}</div>
+  ${F.fv === 'cards' ? `<div class="akg">${l.map(card).join('') || '<p class="empty">No accounts here yet.</p>'}</div>` : l.length ? `<div class="tw stk"><table class="ros ftb nosort"><thead><tr><th class="rk">#</th><th>Firm</th><th>Where</th><th class="n">Live here</th><th class="n">Priority A</th><th class="n">Closing</th><th>Fit</th><th></th></tr></thead><tbody>${l.map((a, i) => {
+    const qk = window.BRAND ? BRAND.qvSet('firm:' + (a.f.k || a.f.n), `<div class="qvcard">${card(a, i)}</div>`) : '';
+    return `<tr${a.key ? ' class="key"' : ''}><td class="rk">${i + 1}</td><td><button type="button" class="qvn" data-qv="${esc(qk)}" aria-label="Quick view: ${esc(a.f.n)}"><b>${esc(a.f.n)}</b></button>${a.desk ? ' <i class="dtag">Researched</i>' : a.key ? ' <i class="dtag k">Key</i>' : ''}<div class="t">${esc(kindTxt(a))}</div></td><td>${esc(where(a))}</td><td class="n">${a.ps.length || (a.other ? `<span class="t">${a.other} in research</span>` : 0)}</td><td class="n">${a.nA || ''}</td><td class="n${a.nWc ? ' hot' : ''}">${a.nWc || ''}</td><td>${a.fit ? fit(a.fit) : ''}</td><td><a class="btn" href="${href(a)}">Open</a></td></tr>`; }).join('')}</tbody></table></div>` : '<p class="empty">No accounts here yet.</p>'}
   ${tot > l.length ? `<p class="note" style="text-align:center"><button class="btn" data-amore>Show ${Math.min(60, tot - l.length)} more</button> ${l.length} of ${tot}</p>` : ''}`;
 }
 function vWindows(A) {
@@ -438,7 +453,8 @@ function vWindows(A) {
   const X = (y) => L + (Math.min(Math.max(y, x0), x1) - x0) / (x1 - x0) * (W - L - 10);
   const yrs = []; for (let y = 2027; y <= 2030; y++) yrs.push(y);
   const none = A.length - l.length;
-  return `<p class="intro">When each project opens, and the window when heat is decided: assumed here as 18 to 6 months before opening (design development to the FF&amp;E and electrical packages). Projects whose shaded window has already started are the ones to call now.</p>
+  const monChip = F.mon !== '' ? `<p class="fmon"><button type="button" class="cat" aria-pressed="true" data-fset="mon" data-v="">Windows open in ${MN[(M0 + +F.mon) % 12]} ${Math.floor((M0 + +F.mon) / 12)} ×</button></p>` : '';
+  return `${monChip}<p class="intro">When each project opens, and the window when heat is decided: assumed here as 18 to 6 months before opening (design development to the FF&amp;E and electrical packages). Projects whose shaded window has already started are the ones to call now.</p>
   <div class="tl"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Opening dates and spec windows">
    ${yrs.map((y) => `<line x1="${X(y)}" x2="${X(y)}" y1="20" y2="${H}" class="gl"/><text x="${X(y) + 4}" y="14" class="ax">${y}</text>`).join('')}
    <line x1="${X(NOW)}" x2="${X(NOW)}" y1="18" y2="${H}" class="nowl"/><text x="${X(NOW) - 4}" y="${H - 4}" class="ax" text-anchor="end">Today</text>
@@ -504,6 +520,16 @@ const sizeLine = (p) => {
   const n = z.reduce((t, q) => t + Math.ceil(+q.area * 10.7639 / ((SZCOV[q.cover] || 130) * ((COVER[q.cover] || COVER.partly)[1]) * cl)), 0);
   return { n, txt: `About ${n} heaters with Affinity Smart-Heat controls and the Bromic Smart-Heat app, for the ${z.length === p.zones.length ? '' : z.length + ' of ' + p.zones.length + ' '}spaces with a published area (area ÷ coverage × cover × climate).` };
 };
+// The outdoor spaces as a schematic (owner, 14 Dec 2026): boxes sized by published area (equal where none is published), shaded by cover.
+// Never a floor plan: the plans themselves are linked beside it.
+const zoneSvg = (p) => { const z = p.zones || []; if (!z.length) return '<p class="t">No outdoor spaces published yet.</p>';
+  const W = 320, G = 6, per = z.length > 4 ? 3 : 2, rows = []; for (let i = 0; i < z.length; i += per) rows.push(z.slice(i, i + per));
+  const rh = z.length > 4 ? 58 : 74, H = rows.length * (rh + G) - G; let y = 0, out = '';
+  for (const r of rows) { const wt = r.map((q) => Math.sqrt(+q.area || 40)), tot = wt.reduce((a, b) => a + b, 0), free = W - G * (r.length - 1); let x = 0;
+    r.forEach((q, i) => { const w = free * wt[i] / tot, cv = q.cover in COVER ? q.cover : 'partly';
+      out += `<g class="zs ${cv}"><rect x="${x.toFixed(1)}" y="${y}" width="${w.toFixed(1)}" height="${rh}" rx="6"/><text x="${(x + 10).toFixed(1)}" y="${y + 22}" class="zk">${esc(q.k)}</text><text x="${(x + 10).toFixed(1)}" y="${y + 40}" class="zl">${esc(String(q.label).slice(0, Math.max(6, Math.floor(w / 7.2))))}</text>${q.area ? `<text x="${(x + w - 10).toFixed(1)}" y="${y + rh - 10}" class="za" text-anchor="end">${q.area} m²</text>` : ''}</g>`; x += w + G; });
+    y += rh + G; }
+  return `<figure class="zsch"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Schematic of the outdoor spaces, not a floor plan">${out}</svg><figcaption>Schematic, not a floor plan. <span class="zlg"><i class="covered"></i>covered <i class="partly"></i>partly <i class="open"></i>open</span></figcaption></figure>`; };
 function spr(id) {
   const p = PJ(id); if (!p) return '<p class="empty">Project not found.</p>' + homeBtn;
   LASTM = p.m;
@@ -516,7 +542,8 @@ function spr(id) {
    <div class="g2 b1g"><div class="b1p">${lp ? `<div class="wp"><div class="av">${esc(ini(lp.name))}</div><div><b>${esc(lp.name)}</b> ${ev(lp.status)}<div class="t">${[lp.title, lp.firm].filter(Boolean).map(esc).join(' · ')}</div>${H.person ? H.person(lp, p) : ''}</div></div>`
       : r.firm ? `<div class="wp"><div class="av fa">${esc(ini(r.firm.n))}</div><div><b>${esc(r.firm.n)}</b><div class="t">No person named yet: ask for the ${esc(((ROLES.find((x) => x[0] === ((p.firms.find((f) => FIRM.get(f[1]) === r.firm) || ['arch'])[0])) || ROLES[0])[2]).split(/,| or /)[0].toLowerCase())}</div></div></div>`
       : `<p class="t">No firm named yet: ${esc(p.first || 'ask the developer who designs the outdoor areas')}</p>`}${acts(p, r, true)}${ext('who')}</div>
-    <div class="b1w"><p class="why big">${esc(p.why || p.first || vt)}</p><div class="b1d"><div><span class="lbl">Opening</span><b>${esc(when(p))}</b><small>${esc(p.open || 'not published')}</small></div><div><span class="lbl">Spec window</span><b class="${wcl === 'now' ? 'hot' : ''}">${esc(wt)}</b><small>Heat is decided 18 to 6 months before opening</small></div></div>${meter(p)}</div></div></section>`;
+    <div class="b1w"><p class="why big">${esc(p.why || p.first || vt)}</p></div></div></section>`;
+  const winCard = `<section class="rc rwin"><div class="b1d"><div><span class="lbl">Opening</span><b>${esc(when(p))}</b><small>${esc(p.open || 'not published')}</small></div><div><span class="lbl">Spec window</span><b class="${wcl === 'now' ? 'hot' : ''}">${esc(wt)}</b><small>Heat is decided 18 to 6 months before opening</small></div></div>${meter(p)}</section>`;
   // 3 · Proposed sequence
   const seq = ext('seq') || `<section class="blk b3"><div class="blkh"><span class="bn">3</span><h2>Proposed sequence</h2></div><pre class="mailx">${esc(email(p))}</pre></section>`;
   // 2 · Project facts
@@ -525,12 +552,10 @@ function spr(id) {
   const facts = `<section class="blk b2"><div class="blkh"><span class="bn">2</span><h2>Project facts</h2><span class="l">${esc(CAT[p.c] || '')} · ${esc(p.ph || '')}${p.rv ? ' · renovation' : ''}</span></div>
    ${p.d ? `<p>${esc(p.d)}</p>` : ''}
    ${p.zones.length || p.o ? `<h3>Outdoor spaces${p.zones.length ? ` <span class="l">${p.zones.length}</span>` : ''}</h3>` : ''}${p.o ? `<p>${esc(p.o)}</p>` : ''}${p.zones.length ? `<ul class="zl3">${p.zones.map((z) => `<li><b>${esc(z.k)}</b> ${esc(z.label)} <span class="t">· ${esc((COVER[z.cover] || COVER.partly)[0].toLowerCase())}${z.area ? ' · ' + z.area + ' m²' : ''}${z.basis === 'assumed' ? ' · assumed' : ''}</span></li>`).join('')}</ul>` : ''}
-   ${planBlock(p)}
-   <p class="spec szl"><b>Sizing.</b> ${esc(sz.txt)} <a class="btn noprint" href="#/p/${p.id}/proposal">${IC.doc} Sizing &amp; proposal</a></p>
    ${teamRows ? `<h3>Team <span class="l">${(p.contacts || []).length} people named</span></h3><div class="tw"><table class="ros nosort"><thead><tr><th>Role</th><th>Firm</th><th>People</th></tr></thead><tbody>${teamRows}</tbody></table></div>` : ''}
    ${t.other && !/^unknown/i.test(t.other) ? `<p class="sub sm">Also credited: ${esc(t.other)}</p>` : ''}
-   ${p.timeline.length || p.yr ? `<h3>Timeline</h3><ul class="tlv">${p.timeline.map((x) => `<li><b>${esc(x.d)}</b> ${esc(x.e)} ${x.src ? slnk(x.src, '', p) : ''}</li>`).join('')}${p.yr ? `<li class="win"><b>${Math.floor(p.yr - 1.5)}–${Math.floor(p.yr - .5)}</b> Spec window (assumed: 18 to 6 months before opening).</li>` : ''}</ul>` : ''}
-   ${ext('facts')}</section>`;
+   ${ext('facts')}</section>
+  <section class="rc rtl">${p.timeline.length || p.yr ? `<h3>Timeline</h3><ul class="tlv">${p.timeline.map((x) => `<li><b>${esc(x.d)}</b> ${esc(x.e)} ${x.src ? slnk(x.src, '', p) : ''}</li>`).join('')}${p.yr ? `<li class="win"><b>${Math.floor(p.yr - 1.5)}–${Math.floor(p.yr - .5)}</b> Spec window (assumed: 18 to 6 months before opening).</li>` : ''}</ul>` : ''}</section>`;
   // 4 · Sources (collapsed)
   const nOld = p.src.filter((u) => srcOld(u, p)).length;
   const sources = `<details class="blk b4"><summary><span class="bn">4</span><h2>Sources (${p.src.length})</h2>${nOld ? `<span class="l">${nOld} older than 12 months</span>` : ''}</summary>
@@ -542,7 +567,15 @@ function spr(id) {
   <div class="sprh"><div><div class="lbl">Lead report · ${esc(c.city)}${zname ? ' · ' + esc(zname) : ''} · ${esc(mk.n)}</div><h1>${esc(p.n)}${newDot(p)}</h1><div class="sub">${esc(p.a)}</div>
    <div class="ptags" style="margin-top:10px"><span class="vchip ${vc}">${vt}</span>${phChip(p)}${H.tag ? H.tag(p, lp) : ''}</div></div>
    ${(() => { const m = mo(p); return `<div class="hnum${wcl === 'now' ? ' hot' : ''}">${p.s === 'R' ? '<b>Open</b><span>opened: a retrofit conversation</span>' : m == null ? `<b>TBC</b><span>opening not published · ${esc(wt)}</span>` : m < 0 ? `<b>${esc(String(p.open || 'Past'))}</b><span>published opening has passed</span>` : `<b>${m}</b><span>months to opening · ${esc(wt)}</span>`}</div>`; })()}</div>
-  ${who1}${facts}${seq}${sources}
+  <div class="magg"><div class="magl">${who1}${facts.replace(/<section class="rc rtl">[\s\S]*$/, '')}${seq}</div>
+   <aside class="magr" aria-label="At a glance"><div class="rail">
+    ${window.BRAND ? BRAND.band(catOf(p), p.id, 'mood') : ''}
+    ${winCard}
+    <section class="rc rsz"><h3>Sizing</h3><p>${esc(sz.txt)}</p><div class="racts noprint"><a class="btn" href="#/p/${p.id}/proposal">${IC.doc} Sizing &amp; proposal</a>${p.s !== 'R' ? `<button type="button" class="btn" data-fabsend>${window.BI ? BI.svg('send', 16) : ''} Send to HubSpot</button>` : ''}</div></section>
+    <section class="rc rzs"><h3>Outdoor spaces</h3>${zoneSvg(p)}${planBlock(p)}</section>
+    ${(facts.match(/<section class="rc rtl">[\s\S]*$/) || [''])[0]}
+   </div></aside></div>
+  <footer class="magf">${sources}</footer>
   </article>`;
 }
 
@@ -571,6 +604,7 @@ function bind(rerender) {
   });
   v.addEventListener('click', async (e) => {
     const hm = e.target.closest('[data-hm]'); if (hm) { setGeo({ m: hm.dataset.hm, t: '', c: '' }); return; }
+    const hmo = e.target.closest('[data-hmon]'); if (hmo) { setF({ v: 'timeline', mon: F.v === 'timeline' && F.mon === hmo.dataset.hmon ? '' : hmo.dataset.hmon }); return; }
     const fs = e.target.closest('[data-fset]'); if (fs) { const k = fs.dataset.fset; setF({ [k]: typeof FD[k] === 'boolean' ? fs.dataset.v === '1' : fs.dataset.v }); return; }
     const so = e.target.closest('[data-sort]'); if (so) { const k = so.dataset.sort; setF(F.o === k ? { dir: F.dir === 'rev' ? '' : 'rev' } : { o: k, dir: '' }); return; }
     if (e.target.closest('[data-saveview]')) { saveView(); return; }
