@@ -313,11 +313,11 @@ Never put a model identifier in commits or files.
 
 ## Spec Rep Desk (owner, 7 Dec 2026)
 
-Lives inside the Sales Hub (owner, 8 Dec 2026: "should merge with sales hub… an integrated experience"): `#/desk` (and `#/desk/acc-<id>`, `#/desk/deep-<id>`) frames `apps/spec-desk/index.html?embed=1` under the Sales Hub bar; in embed mode the desk drops its own title, keeps the parent URL in step with the account open (`setH`), and gives each AU account buttons to its firm page and city plan in the Sales Hub (matched by the pipeline's firm key). The Content Hub's `#/specdesk` redirects there.
+Lives inside the BD Hub, natively (owner, 14 Dec 2026: no iframe): `apps/sales-hub/desk.js` (`window.DESKV`) reads `apps/spec-desk/au-accounts.js` and renders `#/desk/acc-<id>` (one-pager: facts, why, three roles to call, sizing with a seats control, live pipeline, past projects, outreach plan, first email, sources) and `#/desk/deep-<id>` (deep dive: where to enter by stage, heater schedule, decision map, meeting prep, lunch & learn, past projects, sources), id = 1000 + the account's place in the file. Each links to its firm page (the pipeline's firm key, loading Australia's part if needed) and its city report. `#/desk` lists the accounts in Firms (`#/pipe/au/firms?ak=desk`). Status and touches are HubSpot's, so the desk's own status, the illustration and the lunch-and-learn tracker are left out, and so are the US sample accounts (fictional). `apps/spec-desk/` stays as it is; the Content Hub's `#/specdesk` redirects to `#/desk`.
 A spec rep's desk: an account one-pager (snapshot, roles to call, past projects, pipeline, sizing with controls, outreach plan,
 email) and a deep dive per account. **Australia: 100 real accounts** in `apps/spec-desk/au-accounts.js` (researched Dec 2026,
 every project linked to its source, roles only, no names; seats are the rep's to enter; metric sizing; AU coverage `[[VERIFY]]`).
-**US: fictional sample data**, labelled. Mock-up images in `apps/spec-desk/mock/` (AI concepts, not for publication). Not reviewed.
+**US: fictional sample data**, labelled, in the standalone `apps/spec-desk/` page only (not in the BD Hub). Mock-up images in `apps/spec-desk/mock/` (AI concepts, not for publication). Not reviewed.
 
 ## BD Hub (was "Sales Hub"; renamed by the owner, 9 Dec 2026: "BD Hub" on every screen; code path stays apps/sales-hub)
 
@@ -330,27 +330,44 @@ activity, owners, stages, deals and outreach. The Hub keeps research, and sends 
   (sequence id by role, sender by territory, enrolment path).
 - **Pill bar** under the top bar on every page: Market → Territory/City (`PV.geoBar`, `PV.setGeo`). It filters Home, lists, search and the
   map panel. On a phone it is one row that scrolls inside itself. **Marine is a market** in it, after CEE, opening `#/y` (14 Dec 2026).
+  **The segment rides in the URL** (14 Dec 2026; the header's Commercial/Residential switch is gone): `?seg=com|res` on any page sets it
+  (`route()` → `PV.setSeg`, last choice kept in the browser), every pipeline URL carries it (`toQ`), and the pill bar starts with
+  Commercial · Residential on Home, the pipeline, People, Research coverage and Search. Reports and the Network read their own `?seg=`
+  (with Overall) and leave the stored one alone. So market and segment move together: ribbon → report → network → pipeline → Leads → Home.
   **Nav:** Calls · Projects · Firms · People, a search icon (one search for projects, firms and people, also "/"; `#/s` still works; the
-  lists and Home have no search box of their own), and More (Training, Research coverage, Spec Desk). `#/markets` stays, reached from the
-  ribbon on "All". `#bz-gear` holds the connectors' Settings gear.
+  lists and Home have no search box of their own), and More (Training, Research coverage, AU accounts). `#/markets` is retired: it sets
+  the geography to All and opens Home. `#bz-gear` holds the connectors' Settings gear.
 - **One Back** (14 Dec 2026): `backBar()` in index.html keeps the trail of pages this tab rendered (sessionStorage, filters included) and
   puts a single "← Back" first in every page's crumbs; pages' own "← …" and "Back home" buttons give way to it (the first one, or `?from=`,
   is the fallback for a page opened fresh). **Sources** sit collapsed behind their count ("Sources (6)", `srcBox`); empty sections are left
   out (the lead report keeps its one "No public plans found" line).
 - **Home**: a **market ribbon** for the chosen market and segment (live projects, priority A, windows open now, people named, cities
-  researched or the city's heat season; "All": the world counts) ending in a link to that market's segment report (`#/m/<m>/<seg>[/<t>]`,
-  `#/c/<city>/<seg>`, or `#/markets`); then "Your next 10 people to contact" (score × spec-window factor; people in HubSpot with a recent
-  touch sink) and "New and changed this week" (left out when empty). **The project card is four lines** (name and city · window and why ·
-  who · badges).
-- **Market pages** (`OVV.tabs`): Market overview · **Network** · Commercial · Residential · Pipeline, and **Leads →** (`#/calls/<scope>?s=`
-  sets the geography and segment and opens Home's calls). **Network** (`#/n/<id>?s=all|com|res&cs=&from=`, `OVV.net`; id as the overviews
-  name places, `all` for every market) holds who works with whom: the force network, hubs, matrices and strongest pairings (moved from the
-  overview, which keeps a one-line link) and the design-to-delivery connector chart with the firms that connect most and the people on
-  2+ projects (`PV.vLinks`). `#/pipe/<s>/links` and `#/o/<id>/com|res` redirect there. Firms, People and the firm page link to it
-  ("Who works with whom"). Marine keeps its own connector chart.
+  researched or the city's heat season; "All": the world counts) ending in a link to that place's report with the segment
+  (`#/o/<id>?seg=`); then "Your next 10 people to contact" (score × spec-window factor; people in HubSpot with a recent touch sink),
+  "New and changed this week" (left out when empty) and, with "All" chosen, **Markets**: the world map and the market list moved from the
+  retired Markets page (`worldBlock('home')`: a market sets the geography, Com/Res chips open its report, a city pin opens its top calls).
+  **The project card is four lines** (name and city · window and why · who · badges).
+- **One report per place** (14 Dec 2026; `#/o/<id>?seg=com|res&cs=`, `report()` in index.html + `OVV.page`; id = a market, `<m>--<t>`,
+  a city or `all`): the market overview and the old Commercial/Residential pages in one page. **Segment pills** Overall · Commercial ·
+  Residential (with counts), and under Commercial the sub-segments. Tabs **Report · Network · Pipeline**, then **Leads →**
+  (`#/calls/<scope>?seg=` sets the geography and segment and opens Home's calls). A market or territory shows its numbers, market size,
+  the territory map with its priority cities (pins open top calls; a territory opens its report), projects by type, where the opportunity
+  is (filtered by segment), trends and risks, Export PDF, and for Australia the researched accounts. A city adds its assessment: facts and
+  why, the scene per segment, rules, who to call, sizing (both segments on Overall; one with its plan otherwise) and its pipeline.
+  `#/o/all` is the world. Old routes redirect with the segment set: `#/m/<m>/<seg>[/<t>]` (ski → `?seg=com&cs=ski`), `#/c/<city>/<seg>`,
+  `#/o/<id>/com|res`. `#/x/<m>` (country PDF) stays.
+- **Network** (`#/n/<id>?seg=&cs=&v=firms|pairs&from=`, `OVV.net`): one chart with a view toggle kept in the URL. **Firms**: the force network,
+  the most connected, the trade and firm matrices, the strongest relationships. **Partnerships**: the design-to-delivery connector chart,
+  the firms that connect most and the people on 2+ projects (`PV.vLinks`). The same segment pills as the report. `#/pipe/<s>/links`
+  redirects here; Firms, People, the firm page and the report link to it ("Who works with whom"). Marine keeps its own connector chart.
+- **Pipeline tabs**: Hot list · Projects · Firms · Retrofit · Method & gaps. The **Hot list** has a List | Timeline toggle (`?v=timeline`:
+  opening dates and spec windows, the old Windows tab). **Firms** is one list (the old Firms and Accounts tabs): every firm with work here,
+  the researched key accounts and the 100 AU accounts, ranked by what can still be specified; key accounts are flagged with their fit and
+  why on the card; kind filters (`?ak=`: key, researched, developer, operator…), sort, people, projects, location, sources.
+  `…/accounts`, `…/keys` (→ `?ak=key`) and `…/windows` (→ hot `?v=timeline`) redirect.
 - **Commercial sub-segments** (`CSUB` in pipe.js, `?cs=`): Overall · Hotels & hospitality (H) · Restaurants & bars (R) · Mixed-use (P) ·
   Venues & food halls (V) · Workplace (W) · Senior living (S) · Clubs (C) · Ski resorts; a pill shows where a scope has 5+ projects. They
-  filter every pipeline tab (`coreOk`), the Network and the market page's city counts.
+  filter every pipeline tab (`coreOk`), the report, the Network and the report's city counts.
 - **Lead report, four blocks:** Who and why now · Project facts (spaces; **Floor plan / drawings** links from the drawings read and
   `p.plans`, each with its label and source, never a drawn plan; else "No public plans found"; one sizing line with "Sizing & proposal" →
   `#/p/<id>/proposal`; team; timeline) · Proposed sequence (3–4 steps chosen by role, editable, Send to HubSpot / Send the team) · Sources

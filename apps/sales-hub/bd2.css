@@ -114,3 +114,18 @@ html.bdload body{cursor:progress}
 .netl{font-weight:600;white-space:nowrap}
 .srcd{margin:8px 0 0}.srcd>summary{cursor:pointer;font:600 12px var(--sans);color:var(--steel);list-style:none}.srcd>summary::-webkit-details-marker{display:none}.srcd>summary:before{content:"▸ "}.srcd[open]>summary:before{content:"▾ "}.srcd .src{margin-top:6px}
 @media print{.srcd .src{display:block}}
+
+/* 14 Dec 2026: one report per place, the segment in the URL, one network chart with two views, the Hot list's timeline, the AU accounts */
+a.gp{text-decoration:none;display:inline-block}
+.ovns{max-width:100%;overflow-x:auto;scrollbar-width:none}.ovns::-webkit-scrollbar{display:none}.ovns a{white-space:nowrap}.ovns small{font-size:10px;opacity:.7;margin-left:3px}
+.vtog{display:inline-flex;border:1px solid var(--line-2);border-radius:999px;padding:2px;gap:2px;flex:none}
+.vtog a,.vtog button{font:600 11px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;border:0;background:none;color:var(--steel);padding:7px 12px;border-radius:999px;cursor:pointer;text-decoration:none}
+.vtog [aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.ovvh{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-bottom:12px}.ovvh h3{margin:0}
+.dseat{display:inline-flex;align-items:center;gap:8px}.dseat button{font:600 15px/1 var(--sans);width:30px;height:30px;border:1px solid var(--line-2);border-radius:50%;background:var(--card);color:var(--ink);cursor:pointer}
+.dmail{white-space:pre-wrap;word-break:break-word;font:400 14px/1.55 var(--sans);background:var(--paper-2);border-left:2px solid var(--flame);padding:12px 14px;margin:0}
+.dent{margin-bottom:14px;font-size:14px}.dtrack{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;margin:8px 0 6px}
+.dtrack span{font:600 10px/1.2 var(--sans);letter-spacing:.04em;padding:6px 4px;text-align:center;border:1px solid var(--line);color:var(--steel)}
+.dtrack span.win{border-color:var(--flame)}.dtrack span.now{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.dol{margin:6px 0 0;padding-left:20px;font-size:15px}.dol li{margin:3px 0}.dqa{display:grid;gap:8px;font-size:14px;margin-top:6px}
+@media (max-width:600px){.dtrack{grid-template-columns:repeat(2,minmax(0,1fr))}}

@@ -26,10 +26,15 @@ PV.geoBar = () => {
   const pill = (attr, v, label, on, extra = '') => `<button type="button" class="gp${on ? ' on' : ''}" ${attr}="${esc(v)}" aria-pressed="${on}">${esc(label)}${extra}</button>`;
   // Marine is a market of its own, after Central & Eastern Europe (owner, 14 Dec 2026); it opens the superyacht plan (#/y).
   const onY = /^#\/y(\/|$|\?)/.test(location.hash), marine = window.YACHT ? `<a class="gp${onY ? ' on' : ''}" href="#/y"${onY ? ' aria-current="page"' : ''}>Marine</a>` : '';
-  if (g.m === 'all' || onY) return `<div class="geor"><span class="gl">Market</span>${pill('data-geo-m', 'all', 'All markets', !onY)}${ms.map((m) => pill('data-geo-m', m.id, m.n, false)).join('')}${marine}</div>`;
+  // The segment, first in the bar (owner, 14 Dec 2026: no switch in the header): each pill puts ?seg= in this page's URL, so the market and
+  // the segment move together. Shown where a page lists projects or people; a report and a network carry their own segment pills.
+  const [hp, hq = ''] = (location.hash || '#/').split('?'), rt = hp.slice(2).split('/')[0];
+  const sg = ['', 'pipe', 'people', 'mgr', 's'].includes(rt) ? (() => { const cur = PV.seg() === 'res' ? 'res' : 'com', href = (k) => { const v = new URLSearchParams(hq); v.set('seg', k); if (k === 'res') v.delete('cs'); return (hp === '#' ? '#/' : hp) + '?' + v; };
+    return `<span class="gl">Segment</span>${[['com', 'Commercial'], ['res', 'Residential']].map(([k, n]) => `<a class="gp${cur === k ? ' on' : ''}" href="${esc(href(k))}"${cur === k ? ' aria-current="page"' : ''}>${n}</a>`).join('')}<span class="gsep" aria-hidden="true">|</span>`; })() : '';
+  if (g.m === 'all' || onY) return `<div class="geor">${onY ? '' : sg}<span class="gl">Market</span>${pill('data-geo-m', 'all', 'All markets', !onY)}${ms.map((m) => pill('data-geo-m', m.id, m.n, false)).join('')}${marine}</div>`;
   const mk = M(g.m) || { n: g.m, terr: [] }, cnt = new Map(); for (const p of ALL) if (p.m === g.m) cnt.set(p.city, (cnt.get(p.city) || 0) + 1);
   const cs = SH.cities.filter((c) => c.m === g.m && cnt.get(c.id) && (!g.t || c.t === g.t)).sort((a, b) => cnt.get(b.id) - cnt.get(a.id));
-  return `<div class="geor"><span class="gl">Market</span>${pill('data-geo-m', 'all', 'All', false)}${pill('data-geo-m', g.m, mk.n, true)}
+  return `<div class="geor">${sg}<span class="gl">Market</span>${pill('data-geo-m', 'all', 'All', false)}${pill('data-geo-m', g.m, mk.n, true)}
    ${mk.terr.length > 1 ? `<span class="gsep" aria-hidden="true">›</span>${pill('data-geo-t', '', 'All territories', !g.t && !g.c)}${mk.terr.map(([k, n]) => pill('data-geo-t', k, n, g.t === k && !g.c)).join('')}` : ''}
    <span class="gsep" aria-hidden="true">›</span>${mk.terr.length > 1 ? '' : pill('data-geo-c', '', 'All cities', !g.c)}${cs.map((c) => pill('data-geo-c', c.id, c.city, g.c === c.id, ` <small>${cnt.get(c.id)}</small>`)).join('')}</div>`;
 };
@@ -324,14 +329,14 @@ H.more.push((scope, tab) => tab === 'projects' || tab === 'hot' ? `<div class="m
 // The ribbon (owner, 14 Dec 2026: "on top of top 10 leads to contact have a ribbon for the market with key facts and then the link to the
 // market report for that segment"): counts from the pipeline and the city's own assessment (data.js), nothing typed here.
 function ribbon(gs) {
-  const g = X.geo(), sg = PV.seg() === 'res' ? 'res' : 'com', segW = sg === 'res' ? 'residential' : 'commercial';
+  const g = X.geo(), sg = PV.seg() === 'res' ? 'res' : 'com', segW = sg === 'res' ? 'residential' : 'commercial', rq = '?seg=' + sg;
   const l = ALL.filter((p) => segOk(p) && inGeo(p)), A = l.filter((p) => p.s !== 'R');
   const ppl = new Set(); A.forEach((p) => (p.contacts || []).forEach((c) => c.name && ppl.add(c.name.toLowerCase())));
   const f = [[A.length, 'live projects'], [A.filter((p) => p.s === 'A').length, 'priority A'], [A.filter((p) => wstat(p)[1] === 'now').length, 'spec windows open now'], [ppl.size, 'people named']];
   let href, label;
-  if (g.m === 'all') { f.push([new Set(l.map((p) => p.m)).size, 'markets']); href = '#/markets'; label = 'All markets'; }
-  else if (g.c) { const c = CITY(g.c); if (c.season) f.push([c.season, 'heat season']); href = `#/c/${g.c}/${segW}`; label = `${c.city} ${segW} report`; }
-  else { const cs = SH.cities.filter((c) => c.m === g.m && (!g.t || c.t === g.t) && l.some((p) => p.city === c.id)); f.push([cs.length, cs.length === 1 ? 'city researched' : 'cities researched']); href = `#/m/${g.m}/${segW}${g.t ? '/' + g.t : ''}`; label = `${X.scopeName(gs)} ${segW} report`; }
+  if (g.m === 'all') { f.push([new Set(l.map((p) => p.m)).size, 'markets']); href = '#/o/all' + rq; label = `All markets ${segW} report`; }
+  else if (g.c) { const c = CITY(g.c); if (c.season) f.push([c.season, 'heat season']); href = `#/o/${g.c}${rq}`; label = `${c.city} ${segW} report`; }
+  else { const cs = SH.cities.filter((c) => c.m === g.m && (!g.t || c.t === g.t) && l.some((p) => p.city === c.id)); f.push([cs.length, cs.length === 1 ? 'city researched' : 'cities researched']); href = `#/o/${g.t ? g.m + '--' + g.t : g.m}${rq}`; label = `${X.scopeName(gs)} ${segW} report`; }
   const v = (x) => typeof x === 'number' ? x.toLocaleString() : esc(x);
   return `<section class="mrib" aria-label="${esc(X.scopeName(gs))} at a glance"><div class="mrh"><span class="lbl">${esc(X.scopeName(gs))} · ${sg === 'res' ? 'Residential' : 'Commercial'}</span></div>
    <div class="mrf">${f.map(([n, t]) => `<div><b>${v(n)}</b><span>${esc(t)}</span></div>`).join('')}</div><a class="mrl" href="${href}">${esc(label)} →</a></section>`;
@@ -357,6 +362,7 @@ H.home = () => {
    <p class="sub sm">Best first: project score × how open the spec window is. People already in HubSpot with a recent touch, or sent in the last two weeks, sink.</p></section>
   ${nw.length ? `<section class="today hb" id="new"><div class="th"><div><div class="lbl">${nm}</div><h2>New and changed this week</h2></div><a class="btn" href="#/pipe/${esc(gs)}/projects?o=da">All by date →</a></div>
    ${PV.cards(nw.slice(0, 12)) + (nw.length > 12 ? `<p class="note"><a href="#/pipe/${esc(gs)}/projects?o=da">${nw.length - 12} more →</a></p>` : '')}</section>` : ''}
+  ${X.geo().m === 'all' && window.SHX && SHX.worldBlock ? `<section class="today hb" id="world"><div class="th"><div><div class="lbl">All markets</div><h2>Markets</h2></div><a class="btn" href="#/o/all">Report →</a></div>${SHX.worldBlock('home')}</section>` : ''}
   <p class="note">Research from public sources, Dec 2026: check before use. HubSpot is the record of every call and email. Not reviewed.</p>`;
 };
 
