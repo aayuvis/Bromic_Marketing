@@ -329,13 +329,33 @@ activity, owners, stages, deals and outreach. The Hub keeps research, and sends 
   the geography (`geo`, per device) and the HubSpot kinds `hs` (lookup cache, 24 h), `hs-sent` (sent markers) and `hs-map`
   (sequence id by role, sender by territory, enrolment path).
 - **Pill bar** under the top bar on every page: Market → Territory/City (`PV.geoBar`, `PV.setGeo`). It filters Home, lists, search and the
-  map panel. On a phone it is one row that scrolls inside itself. **Nav:** Calls · Projects · Firms · People, and More (Marine, Training,
-  Research coverage, Spec Desk, Markets & segments). `#bz-gear` holds the connectors' Settings gear.
-- **Home** has two blocks: "Your next 10 people to contact" (score × spec-window factor; people in HubSpot with a recent touch sink) and
-  "New and changed this week". **The project card is four lines** (name and city · window and why · who · badges).
-- **Lead report, four blocks:** Who and why now · Proposed sequence (3–4 steps chosen by role, editable, Send to HubSpot / Send the team) ·
-  Project facts (spaces, one sizing line with "Sizing & proposal" → `#/p/<id>/proposal`, team, timeline) · Sources (collapsed).
-- **People** (`#/people`): one list per territory, role and A-only filters and a search. Tick people, then Send to HubSpot with one
+  map panel. On a phone it is one row that scrolls inside itself. **Marine is a market** in it, after CEE, opening `#/y` (14 Dec 2026).
+  **Nav:** Calls · Projects · Firms · People, a search icon (one search for projects, firms and people, also "/"; `#/s` still works; the
+  lists and Home have no search box of their own), and More (Training, Research coverage, Spec Desk). `#/markets` stays, reached from the
+  ribbon on "All". `#bz-gear` holds the connectors' Settings gear.
+- **One Back** (14 Dec 2026): `backBar()` in index.html keeps the trail of pages this tab rendered (sessionStorage, filters included) and
+  puts a single "← Back" first in every page's crumbs; pages' own "← …" and "Back home" buttons give way to it (the first one, or `?from=`,
+  is the fallback for a page opened fresh). **Sources** sit collapsed behind their count ("Sources (6)", `srcBox`); empty sections are left
+  out (the lead report keeps its one "No public plans found" line).
+- **Home**: a **market ribbon** for the chosen market and segment (live projects, priority A, windows open now, people named, cities
+  researched or the city's heat season; "All": the world counts) ending in a link to that market's segment report (`#/m/<m>/<seg>[/<t>]`,
+  `#/c/<city>/<seg>`, or `#/markets`); then "Your next 10 people to contact" (score × spec-window factor; people in HubSpot with a recent
+  touch sink) and "New and changed this week" (left out when empty). **The project card is four lines** (name and city · window and why ·
+  who · badges).
+- **Market pages** (`OVV.tabs`): Market overview · **Network** · Commercial · Residential · Pipeline, and **Leads →** (`#/calls/<scope>?s=`
+  sets the geography and segment and opens Home's calls). **Network** (`#/n/<id>?s=all|com|res&cs=&from=`, `OVV.net`; id as the overviews
+  name places, `all` for every market) holds who works with whom: the force network, hubs, matrices and strongest pairings (moved from the
+  overview, which keeps a one-line link) and the design-to-delivery connector chart with the firms that connect most and the people on
+  2+ projects (`PV.vLinks`). `#/pipe/<s>/links` and `#/o/<id>/com|res` redirect there. Firms, People and the firm page link to it
+  ("Who works with whom"). Marine keeps its own connector chart.
+- **Commercial sub-segments** (`CSUB` in pipe.js, `?cs=`): Overall · Hotels & hospitality (H) · Restaurants & bars (R) · Mixed-use (P) ·
+  Venues & food halls (V) · Workplace (W) · Senior living (S) · Clubs (C) · Ski resorts; a pill shows where a scope has 5+ projects. They
+  filter every pipeline tab (`coreOk`), the Network and the market page's city counts.
+- **Lead report, four blocks:** Who and why now · Project facts (spaces; **Floor plan / drawings** links from the drawings read and
+  `p.plans`, each with its label and source, never a drawn plan; else "No public plans found"; one sizing line with "Sizing & proposal" →
+  `#/p/<id>/proposal`; team; timeline) · Proposed sequence (3–4 steps chosen by role, editable, Send to HubSpot / Send the team) · Sources
+  (collapsed).
+- **People** (`#/people`): one list per territory, role and A-only filters. Tick people, then Send to HubSpot with one
   sequence. **Research coverage** (`#/mgr`): for each territory and city it shows projects, the % with a named person, the % in HubSpot, and stale research.
 - **Per-market data:** `tools/build-pipeline.mjs` also writes `pipe/<market>.js` (`window.PIPE_PART[m]`) and `pipe/index.js` (every
   project's id, name, city and market, for search across markets). The page loads only the chosen market ("All" loads every part;
