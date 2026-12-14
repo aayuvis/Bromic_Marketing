@@ -332,37 +332,48 @@ function ribbon(gs) {
   const g = X.geo(), sg = PV.seg() === 'res' ? 'res' : 'com', segW = sg === 'res' ? 'residential' : 'commercial', rq = '?seg=' + sg;
   const l = ALL.filter((p) => segOk(p) && inGeo(p)), A = l.filter((p) => p.s !== 'R');
   const ppl = new Set(); A.forEach((p) => (p.contacts || []).forEach((c) => c.name && ppl.add(c.name.toLowerCase())));
-  const f = [[A.length, 'live projects'], [A.filter((p) => p.s === 'A').length, 'priority A'], [A.filter((p) => wstat(p)[1] === 'now').length, 'spec windows open now'], [ppl.size, 'people named']];
+  const pq = (o) => `#/pipe/${esc(gs)}/projects?${new URLSearchParams({ ...o, seg: sg })}`;
+  const f = [[A.length, 'live projects', pq({})], [A.filter((p) => p.s === 'A').length, 'priority A', pq({ s: 'A' })], [ppl.size, 'people named', '#/people']];
   let href, label;
-  if (g.m === 'all') { f.push([new Set(l.map((p) => p.m)).size, 'markets']); href = '#/o/all' + rq; label = `All markets ${segW} report`; }
-  else if (g.c) { const c = CITY(g.c); if (c.season) f.push([c.season, 'heat season']); href = `#/o/${g.c}${rq}`; label = `${c.city} ${segW} report`; }
-  else { const cs = SH.cities.filter((c) => c.m === g.m && (!g.t || c.t === g.t) && l.some((p) => p.city === c.id)); f.push([cs.length, cs.length === 1 ? 'city researched' : 'cities researched']); href = `#/o/${g.t ? g.m + '--' + g.t : g.m}${rq}`; label = `${X.scopeName(gs)} ${segW} report`; }
-  const v = (x) => typeof x === 'number' ? x.toLocaleString() : esc(x);
-  return `<section class="mrib" aria-label="${esc(X.scopeName(gs))} at a glance"><div class="mrh"><span class="lbl">${esc(X.scopeName(gs))} · ${sg === 'res' ? 'Residential' : 'Commercial'}</span></div>
-   <div class="mrf">${f.map(([n, t]) => `<div><b>${v(n)}</b><span>${esc(t)}</span></div>`).join('')}</div><a class="mrl" href="${href}">${esc(label)} →</a></section>`;
+  if (g.m === 'all') { f.push([new Set(l.map((p) => p.m)).size, 'markets', '#/o/all' + rq]); href = '#/o/all' + rq; label = `All markets ${segW} report`; }
+  else if (g.c) { const c = CITY(g.c); if (c.season) f.push([c.season, 'heat season', `#/o/${g.c}${rq}`]); href = `#/o/${g.c}${rq}`; label = `${c.city} ${segW} report`; }
+  else { const cs = SH.cities.filter((c) => c.m === g.m && (!g.t || c.t === g.t) && l.some((p) => p.city === c.id)); f.push([cs.length, cs.length === 1 ? 'city researched' : 'cities researched', `#/o/${g.t ? g.m + '--' + g.t : g.m}${rq}`]); href = `#/o/${g.t ? g.m + '--' + g.t : g.m}${rq}`; label = `${X.scopeName(gs)} ${segW} report`; }
+  const v = (x) => typeof x === 'number' ? x.toLocaleString() : esc(x), now = A.filter((p) => wstat(p)[1] === 'now').length;
+  return { A, html: `<section class="tile t-hero" aria-label="${esc(X.scopeName(gs))} at a glance"><div><span class="lbl">${esc(X.scopeName(gs))} · ${sg === 'res' ? 'Residential' : 'Commercial'}</span></div>
+   <div class="hnum hot"><b>${now.toLocaleString()}</b><span>spec windows open now: heat is being decided on these projects</span></div>
+   <div class="hrow">${f.map(([n, t, h]) => `<a href="${h}"><b>${v(n)}</b>${esc(t)}</a>`).join('')}</div>
+   <div><a class="btn" href="${href}">${window.BI ? BI.svg('file', 16) : ''}${esc(label)}</a></div></section>` };
 }
 const wf = (p) => (wstat(p)[1] === 'now' ? 1.5 : p.yr && p.yr - 1.5 <= NOW + 0.5 ? 1.2 : p.yr ? 1 : 0.8);
 const sink = (k) => { const s = sentOf(k), r = hsGet(k) || BDS.get('hs', k); if (s && dAgo(s.at) < 14) return 0.2; if (r && r.last && dAgo(r.last) < 30) return 0.3; return 1; };
 const whyNow = (p) => `${wstat(p)[0]}${p.why ? ' · ' + p.why : ''}`;
+// One call, one row (owner, 14 Dec 2026: "cards that scan in 2 s"): rank, initials with role, the person, the project with its window
+// bar, one action. The first row's Send is the screen's one flame button.
 function personCard(o, i) {
-  const p = o.ps[0], c = o.c;
-  return `<article class="pcd"><div class="pcn"><span class="rk">${i + 1}</span><div><b>${esc(c.name)}</b> ${PV.ev(c.status)}<div class="t">${[c.title, c.firm].filter(Boolean).map(esc).join(' · ')}</div></div></div>
-   <a class="pcp" href="#/p/${p.id}">${esc(p.n)}<span class="t"> · ${esc(CITY(p.city).city)}${o.ps.length > 1 ? ` · +${o.ps.length - 1} more` : ''}</span></a>
-   <p class="pky">${esc(whyNow(p))}</p><div class="pcb">${slot(c)}</div>
-   <div class="acts"><button type="button" class="btn pri" data-hsq="${esc(p.id)}|${esc(o.k)}">${HSI} Send to HubSpot</button><a class="btn" href="#/p/${p.id}">Open</a></div></article>`;
+  const p = o.ps[0], c = o.c, BI = window.BI;
+  return `<div class="crw"><span class="rk">${i + 1}</span>
+   <div class="pwho"><span class="ini" aria-hidden="true">${esc(X.ini ? X.ini(c.name) : c.name.split(/\s+/).map((x) => x[0]).slice(0, 2).join(''))}${BI ? BI.role(c.role, 14) : ''}</span><div><b>${esc(c.name)}</b><small>${[RL[o.role], c.title, c.firm].filter(Boolean).map(esc).join(' · ')}</small><div class="pcb">${slot(c)}</div></div></div>
+   <div class="cpj"><a href="#/p/${p.id}" title="${esc(whyNow(p))}">${esc(p.n)}</a><span class="t">${esc(CITY(p.city).city)}${o.ps.length > 1 ? ` · +${o.ps.length - 1} more` : ''}</span>${PV.wbar(p)}</div>
+   <div class="acts"><button type="button" class="btn${i === 0 ? ' pri' : ''}" data-hsq="${esc(p.id)}|${esc(o.k)}">${HSI} Send</button><a class="btn" href="#/p/${p.id}" aria-label="Open the lead report for ${esc(p.n)}">Open</a></div></div>`;
 }
 H.home = () => {
   PV.skiCheck(); const gs = X.geoScope(), A = ALL.filter((p) => p.s !== 'R' && segOk(p) && inGeo(p));
   const PEO = peopleIn(A).map((o) => ({ ...o, r: score(o.ps[0]) * wf(o.ps[0]) * sink(o.k) })).sort((a, b) => b.r - a.r);
   const seen = new Set(), top = []; for (const o of PEO) { if (seen.has(o.ps[0].id) && PEO.length > 20) continue; seen.add(o.ps[0].id); top.push(o); if (top.length === 10) break; }
   const wk = new Date(Date.now() - 7 * DAY).toISOString().slice(0, 10), nw = ALL.filter((p) => segOk(p) && inGeo(p) && ((p.da && p.da >= wk) || (p.ch && p.ch.d >= wk))).sort((a, b) => score(b) - score(a));
-  const nm = esc(X.scopeName(gs));
-  return `${ribbon(gs)}<section class="today hb" id="next"><div class="th"><div><div class="lbl">${nm}</div><h2>Your next 10 people to contact</h2></div><a class="btn" href="#/people">Everyone →</a></div>
-   ${top.length ? `<div class="pcg">${top.map(personCard).join('')}</div>` : `<p class="empty">No one is named on a project in ${nm} yet. <a href="#/pipe/${esc(gs)}/projects?np=1">Projects that need a person →</a></p>`}
+  const nm = esc(X.scopeName(gs)), sg = PV.seg() === 'res' ? 'res' : 'com', rb = ribbon(gs), BI = window.BI;
+  const wc = A.filter((p) => p.wc).length, nobody = A.filter((p) => !(p.contacts || []).length).length;
+  const stat = (n, t, href, hot, ic) => `<a class="tile t-stat" href="${href}"><span class="lbl">${BI ? BI.svg(ic, 14) : ''} ${t[0]}</span><div class="hnum${hot ? ' hot' : ''}"><b>${n.toLocaleString()}</b><span>${t[1]}</span></div><span class="go">${t[2]} ${BI ? BI.svg('arrow', 14) : '→'}</span></a>`;
+  return `<div class="bento home">${rb.html}
+   <div class="tile t-stack">${stat(wc, ['Closing', 'spec windows closing', 'Open the hot list'], `#/pipe/${esc(gs)}/projects?s=wc&seg=${sg}`, true, 'flame')}${stat(nobody, ['To research', 'live projects with no one named yet', 'Find the design team'], `#/pipe/${esc(gs)}/projects?np=1&seg=${sg}`, false, 'search')}</div>
+   <section class="tile t-calls" id="next"><div class="tth"><div><div class="lbl">${nm}</div><h2>Your next 10 people to contact</h2></div><a class="btn" href="#/people">Everyone</a></div>
+   ${top.length ? `<div class="calls">${top.map(personCard).join('')}</div>` : `<p class="empty">No one is named on a project in ${nm} yet. <a href="#/pipe/${esc(gs)}/projects?np=1">Projects that need a person →</a></p>`}
    <p class="sub sm">Best first: project score × how open the spec window is. People already in HubSpot with a recent touch, or sent in the last two weeks, sink.</p></section>
-  ${nw.length ? `<section class="today hb" id="new"><div class="th"><div><div class="lbl">${nm}</div><h2>New and changed this week</h2></div><a class="btn" href="#/pipe/${esc(gs)}/projects?o=da">All by date →</a></div>
-   ${PV.cards(nw.slice(0, 12)) + (nw.length > 12 ? `<p class="note"><a href="#/pipe/${esc(gs)}/projects?o=da">${nw.length - 12} more →</a></p>` : '')}</section>` : ''}
-  ${X.geo().m === 'all' && window.SHX && SHX.worldBlock ? `<section class="today hb" id="world"><div class="th"><div><div class="lbl">All markets</div><h2>Markets</h2></div><a class="btn" href="#/o/all">Report →</a></div>${SHX.worldBlock('home')}</section>` : ''}
+   <section class="tile t-new" id="new"><div class="tth"><div><div class="lbl">${nm}</div><h2>New this week</h2></div></div>
+   ${nw.length ? `<div class="nlist">${nw.slice(0, 8).map((p) => `<a href="#/p/${p.id}"><span>${esc(CITY(p.city).city)}${p.ch ? ' · changed' : ' · new'}</span><b>${esc(p.n)}</b></a>`).join('')}</div>${nw.length > 8 ? `<a class="go" href="#/pipe/${esc(gs)}/projects?o=da">${nw.length - 8} more ${BI ? BI.svg('arrow', 14) : '→'}</a>` : ''}`
+     : `<p class="sub">Nothing new or changed in ${nm} in the last seven days. <a href="#/pipe/${esc(gs)}/projects?o=da">Projects by date researched</a></p>`}</section>
+   ${X.geo().m === 'all' && window.SHX && SHX.worldBlock ? `<section class="tile" id="world"><div class="tth"><div><div class="lbl">All markets</div><h2>Markets</h2></div><a class="btn" href="#/o/all">Report</a></div>${SHX.worldBlock('home')}</section>` : ''}
+  </div>
   <p class="note">Research from public sources, Dec 2026: check before use. HubSpot is the record of every call and email. Not reviewed.</p>`;
 };
 
@@ -377,13 +388,13 @@ PV.people = (qs) => {
   const qh = (ch) => { const v = new URLSearchParams(qs || ''); for (const [k, x] of Object.entries(ch)) { if (x) v.set(k, x); else v.delete(k); } const s = v.toString(); return '#/people' + (s ? '?' + s : ''); };
   const row = (o) => { const p = o.ps[0]; return `<tr><td class="ck"><input type="checkbox" data-pick="${esc(o.k)}" aria-label="Pick ${esc(o.c.name)}"></td><td><b>${esc(o.c.name)}</b> ${PV.ev(o.c.status)}<div class="t">${esc(o.c.title || '')}</div></td><td>${esc(RL[o.role])}</td><td>${esc(o.c.firm || '')}</td>
     <td><a href="#/p/${p.id}">${esc(p.n)}</a>${o.ps.length > 1 ? ` <span class="t">+${o.ps.length - 1}</span>` : ''}<div class="t">${esc(CITY(p.city).city)} · ${esc(p.s)}</div></td><td>${slot(o.c)}</td><td><button type="button" class="btn" data-hsq="${esc(p.id)}|${esc(o.k)}">Send</button></td></tr>`; };
-  return `<div class="crumbs">${homeBtn}</div><div class="head"><div><div class="lbl">People · ${esc(X.scopeName(gs))}</div><h1 style="font-size:clamp(32px,4vw,48px)">People</h1><div class="sub">Everyone named on a live project here, best project first. Tick several and send them to HubSpot with one sequence.</div></div><div class="phr"><a class="btn" href="${esc(PV.netHref(gs))}">Who works with whom →</a><button type="button" class="btn" data-hsmap>HubSpot sequences</button></div></div>
+  return `<div class="crumbs">${homeBtn}</div><div class="head"><div><div class="lbl">People · ${esc(X.scopeName(gs))}</div><h1 style="font-size:clamp(32px,4vw,48px)">People</h1><div class="sub">Everyone named on a live project here, best project first. Tick several and send them to HubSpot with one sequence.</div></div><div class="hnum ppl"><b>${nAll.toLocaleString()}</b><span>${nAll === 1 ? 'person' : 'people'} named on live projects</span></div><div class="phr"><a class="btn" href="${esc(PV.netHref(gs))}">Who works with whom →</a><button type="button" class="btn" data-hsmap>HubSpot sequences</button></div></div>
   <div class="fbar pfb">${q ? `<a class="cat" aria-pressed="true" href="${qh({ q: '' })}">“${esc(u.get('q'))}” ×</a>` : ''}
    <span class="cats">${[['', 'All roles'], ...Object.entries(RL)].map(([k, n]) => `<a class="cat" href="${qh({ r: k })}" aria-pressed="${rf === k}">${n}</a>`).join('')}</span>
    <a class="cat" href="${qh({ a: af ? '' : '1' })}" aria-pressed="${af}">Priority A projects only</a></div>
   ${hsReady() ? '' : `<div class="hsoff">${window.BZC && BZC.connectLine ? BZC.connectLine('hubspot') : '<p class="bzc-line">Connect HubSpot in Settings.</p>'}</div>`}
   <div class="bulk" id="bulkb" hidden><span><b>0</b> picked</span><button type="button" class="btn pri" data-bulk>${HSI} Send to HubSpot</button></div>
-  <p class="cnt">${nAll.toLocaleString()} ${nAll === 1 ? 'person' : 'people'}${nAll > PEO.length ? ` · the first ${PEO.length}` : ''}</p>
+  ${nAll > PEO.length ? `<p class="cnt">Showing the first ${PEO.length}</p>` : ''}
   ${PEO.length ? [...groups.entries()].map(([k, l]) => `<section class="pgrp"><h2>${esc(k)} <small>${l.length}</small></h2><div class="tw"><table class="ros ptb nosort"><thead><tr><th class="ck"><input type="checkbox" data-pickall aria-label="Pick all in ${esc(k)}"></th><th>Name</th><th>Role</th><th>Firm</th><th>Projects</th><th>HubSpot</th><th></th></tr></thead><tbody>${l.map(row).join('')}</tbody></table></div></section>`).join('')
     : `<p class="empty">No one named here yet. <a href="#/pipe/${esc(gs)}/projects?np=1">Projects that need a person →</a></p>`}
   ${nAll > PEO.length ? `<p class="note" style="text-align:center"><button class="btn" data-pplmore>Show ${Math.min(200, nAll - PEO.length)} more</button></p>` : ''}

@@ -383,6 +383,21 @@ activity, owners, stages, deals and outreach. The Hub keeps research, and sends 
   inbox (info@, admin@…) is not a person's**: such a person is created but not enrolled, and the screen says so. Not connected → "Connect
   HubSpot in Settings" and a HubSpot import file (CSV). Not reviewed.
 
+**Look** (owner, 14 Dec 2026: "massively improve the UI… the visual identity is missing"; all 28 proposals approved). `brand.css` (loaded
+last) and `brand.js` + `icons.js` (in `<head>`). Didot only for big headlines and hero numbers, Helvetica Neue Light body at 16 px / 1.55,
+spaced caps labels; one scale 12 · 14 · 16 · 20 · 28 · 44 · 64; an 8 px grid with 32–48 px outer margins; tiles instead of boxes in boxes.
+**Day** (white, ink, steel) and **Evening** (warm charcoal #131112, flame-amber glows behind the hero numbers): a toggle in the top bar,
+kept per browser (`bromic-bd-mode`); with none chosen Home opens in Evening, the rest in Day. A thin flame-to-amber **heat rule** replaces
+grey dividers, sparingly. **Icons**: one line set drawn after Lucide (ISC), inlined in `icons.js` (`BI.svg`, `BI.cat`, `BI.role`,
+`BI.phase`), no emoji. Every page opens on **one hero number** (`.hnum`, or the first figure of `.kstrip`/`.ovnums`/`.facts`). **Home and
+the report are bento grids** (`.bento`, `.tile s3…s9`). **The card** (`PV.card`): category colour strip and icon (`--cat-*`), name in
+Didot, the spec window as a bar that runs hotter as it closes (`PV.heat`, `PV.wbar`), initials with a role icon, one action. **Buttons**
+44 px; one flame primary a screen (`BRAND.after` demotes the rest); flame fills use #C7321A so white text passes AA. Heat matrices on the Network use five fixed colour steps per mode, each with a text colour that passes AA. **States**: a skeleton
+while a market part loads, a heat line under the top bar, empty states that offer the next filter. **Phone**: a bottom tab bar (Calls ·
+Projects · Firms · People), Sync and Settings under More, a thumb-reach Call (or Send) button on the lead report, whose Facts and
+Sequence open on a tap. **Contrast**: `node apps/sales-hub/tools/contrast.mjs <url of index.html> [routes]` checks every text run on each
+route in Day and Evening, desktop and phone, against WCAG AA and exits 1 on a failure.
+
 **Upgrade, phase 1 (owner, 11 Dec 2026: "do all"; "enough information on every page, but simple"):** every screen leads with the
 next call; detail sits one tap away (collapsed, a side panel or the full report); one row of filters, the rest under **More**; plain words.
 - **Shared store** `apps/sales-hub/store.js` (`window.BDS`: get/put/patch/del/list/map/stamp/on/sync/loadPublished/exportJSON/openIssue/

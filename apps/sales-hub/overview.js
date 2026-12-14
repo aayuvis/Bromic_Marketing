@@ -162,7 +162,7 @@
     const used = RO.filter((r) => Object.keys(M2).some((k) => k.split('|').includes(r)));
     if (used.length < 2) return '';
     const v = (a, b) => M2[[a, b].sort().join('|')] || 0;
-    return `<div class="fmxw"><table class="rmx"><thead><tr><th></th>${used.map((r) => `<th><span><i style="background:${RC[r]}"></i>${esc(RN[r].split(' ')[0])}</span></th>`).join('')}</tr></thead><tbody>${used.map((a) => `<tr><th><i style="background:${RC[a]}"></i>${esc(RN[a])}</th>${used.map((b) => { const x = v(a, b), t = x / mx; return `<td style="background:rgba(239,65,35,${(0.06 + t * 0.94).toFixed(2)});color:${t > 0.5 ? '#fff' : 'var(--ink)'}" title="${esc(RN[a])} with ${esc(RN[b])}: ${x} shared project links">${x || ''}</td>`; }).join('')}</tr>`).join('')}</tbody></table></div>`;
+    return `<div class="fmxw"><table class="rmx"><thead><tr><th></th>${used.map((r) => `<th><span><i style="background:${RC[r]}"></i>${esc(RN[r].split(' ')[0])}</span></th>`).join('')}</tr></thead><tbody>${used.map((a) => `<tr><th><i style="background:${RC[a]}"></i>${esc(RN[a])}</th>${used.map((b) => { const x = v(a, b), t = x / mx; return `<td class="hm${x ? Math.max(1, Math.ceil(t * 5)) : 0}" title="${esc(RN[a])} with ${esc(RN[b])}: ${x} shared project links">${x || ''}</td>`; }).join('')}</tr>`).join('')}</tbody></table></div>`;
   }
   // Firm-to-firm heatmap for the most connected firms.
   function firmMatrix(net) {
@@ -170,7 +170,7 @@
     const W = new Map(net.allE.map((e) => [e.a + '|' + e.b, e.w])), w = (a, b) => W.get([a, b].sort().join('|')) || 0;
     const mx = Math.max(1, ...top.flatMap((a) => top.map((b) => (a === b ? 0 : w(a.k, b.k)))));
     const short = (s) => s.length > 18 ? s.slice(0, 16) + '…' : s;
-    return `<div class="fmxw"><table class="fmx"><thead><tr><th></th>${top.map((n) => `<th><span title="${esc(n.n)}">${esc(short(n.n))}</span></th>`).join('')}</tr></thead><tbody>${top.map((a) => `<tr><th><i style="background:${RC[a.r]}"></i>${esc(short(a.n))}</th>${top.map((b) => { if (a === b) return '<td class="self"></td>'; const x = w(a.k, b.k), t = x / mx; return `<td ${x ? `class="has" data-a="${esc(a.k)}" data-b="${esc(b.k)}"` : ''} style="background:${x ? `rgba(35,31,32,${(0.12 + t * 0.88).toFixed(2)})` : 'transparent'};color:${t > 0.4 ? '#fff' : 'var(--ink)'}" title="${esc(a.n)} with ${esc(b.n)}: ${x} shared projects">${x || ''}</td>`; }).join('')}</tr>`).join('')}</tbody></table></div>`;
+    return `<div class="fmxw"><table class="fmx"><thead><tr><th></th>${top.map((n) => `<th><span title="${esc(n.n)}">${esc(short(n.n))}</span></th>`).join('')}</tr></thead><tbody>${top.map((a) => `<tr><th><i style="background:${RC[a.r]}"></i>${esc(short(a.n))}</th>${top.map((b) => { if (a === b) return '<td class="self"></td>'; const x = w(a.k, b.k), t = x / mx; return `<td class="hm${x ? Math.max(1, Math.ceil(t * 5)) : 0}${x ? ' has' : ''}" ${x ? `data-a="${esc(a.k)}" data-b="${esc(b.k)}"` : ''} title="${esc(a.n)} with ${esc(b.n)}: ${x} shared projects">${x || ''}</td>`; }).join('')}</tr>`).join('')}</tbody></table></div>`;
   }
 
   // ---- page ----
@@ -221,16 +221,17 @@
     ${tabs(sc, 'o', { seg: ns, cs })}
     ${pills(sc, 'o', ns, cs, base)}
     <div class="ovnums"><div><b>${projs.length.toLocaleString()}</b><span>projects tracked</span></div><div><b>${hot.toLocaleString()}</b><span>priority A</span></div><div><b>${hf8.toLocaleString()}</b><span>heat fit 8 or more</span></div>${ns === 'com' ? '' : `<div><b>${lux.toLocaleString()}</b><span>luxury homes</span></div>`}<div><b>${firmsN.toLocaleString()}</b><span>firms named</span></div><div><b>${strongE.toLocaleString()}</b><span>repeat partnerships</span></div></div>
-    ${E.top || ''}
-    ${sz.length ? `<section class="ovsec"><h3>Market size <span class="l">researched · every figure sourced</span></h3><div class="ovsize">${sz.map((x) => `<div><div class="k">${esc(x.k)}</div><div class="v">${verify(x.v)}</div><div class="s">${src(x.src)}</div></div>`).join('')}</div></section>` : ''}
-    ${E.place || cats.length > 1 ? `<section class="ovsec"><h3>Where the work is <span class="l">our pipeline</span></h3>${E.place || ''}${cats.length > 1 ? `<div class="lbl" style="color:var(--steel);margin:${E.place ? '22px' : '0'} 0 8px">Projects by type</div>${treemap(cats, 900, 280)}` : ''}</section>` : ''}
-    ${E.mid || ''}
-    ${where.length ? `<section class="ovsec"><h3>Where the opportunity is <span class="l">by place and segment</span></h3><div class="ovwhere">${where.map((w, i) => `<div><div class="n">${String(i + 1).padStart(2, '0')}</div><div><b>${esc(w.area)}</b>${w.seg ? `<span class="ovseg ${esc(w.seg)}">${w.seg === 'res' ? 'Residential' : w.seg === 'com' ? 'Commercial' : 'Both'}</span>` : ''}<p>${esc(w.why)}${src(w.src)}</p></div></div>`).join('')}</div></section>` : ''}
-    ${O && O.trends ? `<section class="ovsec"><h3>Trends <span class="l">building · outdoor spaces · other</span></h3><div class="ovtr">${[['building', 'Building'], ['outdoor', 'Outdoor spaces'], ['other', 'Regulation, tourism and money']].map(([k, n]) => (O.trends[k] || []).length ? `<div><div class="lbl">${n}</div>${O.trends[k].map((x) => `<div class="ovt"><b>${esc(x.h)}</b><p>${esc(x.t)}${src(x.src)}</p></div>`).join('')}</div>` : '').join('')}</div>
+    <div class="bento ovbento">${E.top ? `<div class="t12 etop">${E.top}</div>` : ''}
+    ${sz.length ? `<section class="ovsec sz"><h3>Market size <span class="l">researched · every figure sourced</span></h3><div class="ovsize">${sz.map((x) => `<div><div class="k">${esc(x.k)}</div><div class="v">${verify(x.v)}</div><div class="s">${src(x.src)}</div></div>`).join('')}</div></section>` : ''}
+    ${E.place || cats.length > 1 ? `<section class="ovsec wk"><h3>Where the work is <span class="l">our pipeline</span></h3>${E.place || ''}${cats.length > 1 ? `<div class="lbl" style="color:var(--steel);margin:${E.place ? '22px' : '0'} 0 8px">Projects by type</div>${treemap(cats, 900, 280)}` : ''}</section>` : ''}
+    ${E.mid ? `<div class="t12 emid">${E.mid}</div>` : ''}
+    ${where.length ? `<section class="ovsec op"><h3>Where the opportunity is <span class="l">by place and segment</span></h3><div class="ovwhere">${where.map((w, i) => `<div><div class="n">${String(i + 1).padStart(2, '0')}</div><div><b>${esc(w.area)}</b>${w.seg ? `<span class="ovseg ${esc(w.seg)}">${w.seg === 'res' ? 'Residential' : w.seg === 'com' ? 'Commercial' : 'Both'}</span>` : ''}<p>${esc(w.why)}${src(w.src)}</p></div></div>`).join('')}</div></section>` : ''}
+    ${O && O.trends ? `<section class="ovsec tr"><h3>Trends <span class="l">building · outdoor spaces · other</span></h3><div class="ovtr">${[['building', 'Building'], ['outdoor', 'Outdoor spaces'], ['other', 'Regulation, tourism and money']].map(([k, n]) => (O.trends[k] || []).length ? `<div><div class="lbl">${n}</div>${O.trends[k].map((x) => `<div class="ovt"><b>${esc(x.h)}</b><p>${esc(x.t)}${src(x.src)}</p></div>`).join('')}</div>` : '').join('')}</div>
      ${O.season ? `<p class="ovseason"><b>When heat sells:</b> ${esc(O.season)}</p>` : ''}</section>` : ''}
-    ${E.end || ''}
+    ${E.end ? `<div class="t12 eend">${E.end}</div>` : ''}
     ${firmsN ? `<a class="ovnetl" href="#/n/${esc(scopeId)}${esc(segQ(ns, cs, { from: location.hash || '#/' }))}"><span class="lbl">Who works with whom</span><b>${firmsN.toLocaleString()} firms · ${strongE.toLocaleString()} repeat partnerships</b><span>Open the Network →</span></a>` : ''}
-    ${O && O.risks && O.risks.length ? `<section class="ovsec"><h3>Watch <span class="l">risks</span></h3><div class="ovtr one">${O.risks.map((x) => `<div class="ovt"><b>${esc(x.h)}</b><p>${esc(x.t)}${src(x.src)}</p></div>`).join('')}</div></section>` : ''}
+    ${O && O.risks && O.risks.length ? `<section class="ovsec rk"><h3>Watch <span class="l">risks</span></h3><div class="ovtr one">${O.risks.map((x) => `<div class="ovt"><b>${esc(x.h)}</b><p>${esc(x.t)}${src(x.src)}</p></div>`).join('')}</div></section>` : ''}
+    </div>
     ${E.src || ''}
     <p class="sub ovfoot">${O ? `Researched ${esc(O.asof || '')} from public sources; every figure links to where it was read.` : 'Researched Dec 2026 from public sources; check before use.'} AI-assisted research, not yet reviewed.</p>`;
   }
@@ -261,7 +262,7 @@
        ${pairs.length ? `<div class="lbl" style="color:var(--steel);margin:26px 0 8px">Strongest working relationships</div><div class="ovpairs">${pairs.map((e) => { const a = net.all.get(e.a), b = net.all.get(e.b), [s] = strength(e.w); return `<button class="ovpair" type="button" data-a="${esc(e.a)}" data-b="${esc(e.b)}"><span class="f"><i style="background:${RC[a.r]}"></i>${esc(a.n)}</span><span class="link s${Math.min(e.w, 3)}"><span class="bar"><i style="width:${Math.round((e.w / maxW) * 100)}%"></i></span><small>${s} · ${e.w} project${e.w > 1 ? 's' : ''}</small></span><span class="f r">${esc(b.n)}<i style="background:${RC[b.r]}"></i></span></button>`; }).join('')}</div>` : ''}</div>`;
     }
     return `<div class="crumbs"></div>
-    <div class="head"><div><div class="lbl">${mk ? esc(mk.n) + (sc.lvl !== 'country' ? ' · ' + esc(sc.lvl === 'city' ? 'City' : 'Region') : '') + ' · ' : ''}Network${sn ? ' · ' + esc(sn) : ''}</div><h1 style="font-size:clamp(36px,4.8vw,60px)">${esc(name)}</h1><div class="sub">Who works with whom${ns === 'res' ? ' on residential work' : ns === 'com' ? ' on commercial work' : ''}${cs && X() ? ': ' + esc(X().csName(cs).toLowerCase()) : ''}.</div></div></div>
+    <div class="head"><div><div class="lbl">${mk ? esc(mk.n) + (sc.lvl !== 'country' ? ' · ' + esc(sc.lvl === 'city' ? 'City' : 'Region') : '') + ' · ' : ''}Network${sn ? ' · ' + esc(sn) : ''}</div><h1 style="font-size:clamp(36px,4.8vw,60px)">${esc(name)}</h1><div class="sub">Who works with whom${ns === 'res' ? ' on residential work' : ns === 'com' ? ' on commercial work' : ''}${cs && X() ? ': ' + esc(X().csName(cs).toLowerCase()) : ''}.</div></div>${(() => { const nf = [...net.all.values()].filter((n) => n.deg > 0).length; return nf ? `<div class="hnum"><b>${nf.toLocaleString()}</b><span>firms linked by a shared project</span></div>` : ''; })()}</div>
     ${tabs(sc, 'net', { seg: ns, cs })}
     ${pills(sc, 'n', ns, cs, base, qs)}
     <section class="ovsec"><div class="ovvh"><h3>${v === 'pairs' ? 'Partnerships <span class="l">design to delivery</span>' : `Firms <span class="l">${net.N.length} key firms</span>`}</h3>${tog}</div>${body}</section>

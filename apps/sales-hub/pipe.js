@@ -129,16 +129,29 @@ const newDot = (p) => isNew(p) ? '<i class="ndot" title="New since your last vis
 // Name, phase, the spec-window meter, the person to call first and one action (call, else email, else the lead report).
 const PHC = { Design: 'd', Approved: 'a', 'Under construction': 'u', 'Fit-out': 'f', Opened: 'o' };
 const phChip = (p) => `<span class="phc ph-${PHC[p.ph] || 'x'}">${esc(p.ph || 'Phase not published')}</span>`;
+// The card (owner, 14 Dec 2026: "cards that scan in 2 s"): a category colour strip and icon, the name in Didot, the spec window as a bar
+// that grows hotter as it closes, the person's initials with their role, and one action. Badges (In HubSpot, New, Changed) stay.
+const catOf = (p) => p.s === 'R' ? 'ret' : segOf(p) === 'ski' ? 'ski' : segOf(p) === 'res' ? 'res' : CAT[p.c] ? p.c : 'P';
+const catName = (k, p) => k === 'ret' ? 'Retrofit' : k === 'ski' ? 'Ski resort' : k === 'res' ? (CAT[p.c] || 'Residential') : (CSUB.find((x) => x[0] === k) || [, CAT[k] || ''])[1];
+// heat(p): how far the spec window has run, 0–100, and a level h0 (not open yet or unknown) … h3 (closing or past).
+const heat = (p) => { const [wt, wcl] = wstat(p); if (p.s === 'R') return { pct: 0, lvl: 0, wt };
+  if (p.wc) return { pct: 92, lvl: 3, wt }; if (!p.yr) return { pct: 0, lvl: 0, wt };
+  const a = p.yr - 1.5, b = p.yr - .5; if (NOW < a) return { pct: Math.max(4, 30 - (a - NOW) * 20), lvl: 0, wt };
+  const f = Math.min(1, (NOW - a) / (b - a)); return { pct: Math.round(30 + f * 70), lvl: f > .75 ? 3 : f > .4 ? 2 : 1, wt }; };
+const wbar = (p, cls = '') => { const h = heat(p); return `<div class="wbar h${h.lvl}${cls ? ' ' + cls : ''}"><span class="wt">${esc(h.wt)}</span><span class="bar" role="img" aria-label="${esc(h.wt)}"><i style="--w:${h.pct}%"></i></span></div>`; };
+const RSHORT = { arch: 'Architect', local: 'Architect', interiors: 'Interiors', landscape: 'Landscape', developer: 'Developer', operator: 'Operator', gc: 'Builder' };
 function card(p, o = {}) {
-  // Four lines (owner, 11 Dec 2026: "too many things"): name · why now · who · badge (In HubSpot, New, Changed).
-  const [wt, wcl] = wstat(p), r = reach(p), c = r.c;
-  const whoL = c ? `<b>${esc(c.name)}</b><span class="t">${[c.title, c.firm].filter(Boolean).map(esc).join(' · ')}</span>`
-    : r.firm ? `<b>${esc(r.firm.n)}</b><span class="t">No person named yet</span>` : `<span class="t">No firm named yet: ask the developer who designs the outdoor areas</span>`;
+  const r = reach(p), c = r.c, k = catOf(p), BI = window.BI;
+  const whoL = c ? `<div class="pwho"><span class="ini" aria-hidden="true">${esc(ini(c.name))}${BI ? BI.role(c.role, 14) : ''}</span><div><b>${esc(c.name)}</b><small>${[RSHORT[c.role], c.title, c.firm].filter(Boolean).map(esc).join(' · ')}</small></div></div>`
+    : r.firm ? `<div class="pwho"><span class="ini" aria-hidden="true">${esc(ini(r.firm.n))}</span><div><b>${esc(r.firm.n)}</b><small>No person named yet</small></div></div>` : `<div class="pwho"><span class="ini" aria-hidden="true">?</span><div><b>No firm named yet</b><small>Ask the developer who designs the outdoor areas</small></div></div>`;
   const bd = `${H.tag ? H.tag(p, c) : ''}${isNew(p) ? '<span class="bdg nw" title="New since your last visit">New</span>' : ''}${p.ch ? `<span class="bdg chg" title="Changed in the build of ${esc(daTxt(p.ch.d))}">Changed</span>` : ''}`;
-  return `<article class="pj pj4${p.wc ? ' wc' : ''}" data-pid="${esc(p.id)}"><div class="pkt"><a class="pn" href="#/p/${p.id}">${esc(p.n)}</a><div class="pa">${o.rank ? `#${o.rank} · ` : ''}${esc(CITY(p.city).city)}</div></div>
-   <p class="pky"><span class="pkwt ${wcl}">${esc(wt)}</span>${p.why ? ' · ' + esc(p.why) : ''}</p>
-   <div class="pkp"><span class="lbl wl">Who</span>${whoL}</div>
-   ${bd ? `<div class="pkb">${bd}</div>` : ''}</article>`;
+  return `<article class="pj pj4${p.wc ? ' wc' : ''}${isNew(p) || p.ch ? ' fresh' : ''}" data-pid="${esc(p.id)}" style="--cat:var(--cat-${k})"><i class="pjs" aria-hidden="true"></i>
+   <div class="pjc">${BI ? BI.cat(k, 16) : ''}<span>${esc(catName(k, p))}</span><span class="sp"></span><span>${o.rank ? `#${o.rank} · ` : ''}${esc(CITY(p.city).city)}</span></div>
+   <a class="pn" href="#/p/${p.id}">${esc(p.n)}</a>
+   ${p.why ? `<p class="pky">${esc(p.why)}</p>` : ''}
+   ${wbar(p)}
+   ${whoL}
+   <div class="pjf"><div class="pkb">${bd}</div><a class="btn" href="#/p/${p.id}">Open lead${BI ? BI.svg('arrow', 14) : ''}</a></div></article>`;
 }
 const cards = (l, o = {}) => `<div class="pkg">${l.map((p, i) => card(p, { ...o, rank: o.ranked ? i + 1 : 0 })).join('')}</div>`;
 // Sort columns over a list of cards: score, opening, people named, last updated; the active one flips on a second click.
@@ -527,7 +540,8 @@ function spr(id) {
   return `<div class="crumbs noprint">${homeBtn}<a class="btn" href="#/pipe/${p.city}/hot">← ${esc(c.city)}</a><span class="sp"></span><button class="btn" onclick="print()">${IC.print} Print or PDF</button></div>
   <article class="spr spr4">
   <div class="sprh"><div><div class="lbl">Lead report · ${esc(c.city)}${zname ? ' · ' + esc(zname) : ''} · ${esc(mk.n)}</div><h1>${esc(p.n)}${newDot(p)}</h1><div class="sub">${esc(p.a)}</div>
-   <div class="ptags" style="margin-top:10px"><span class="vchip ${vc}">${vt}</span>${phChip(p)}${H.tag ? H.tag(p, lp) : ''}</div></div></div>
+   <div class="ptags" style="margin-top:10px"><span class="vchip ${vc}">${vt}</span>${phChip(p)}${H.tag ? H.tag(p, lp) : ''}</div></div>
+   ${(() => { const m = mo(p); return `<div class="hnum${wcl === 'now' ? ' hot' : ''}">${p.s === 'R' ? '<b>Open</b><span>opened: a retrofit conversation</span>' : m == null ? `<b>TBC</b><span>opening not published · ${esc(wt)}</span>` : m < 0 ? `<b>${esc(String(p.open || 'Past'))}</b><span>published opening has passed</span>` : `<b>${m}</b><span>months to opening · ${esc(wt)}</span>`}</div>`; })()}</div>
   ${who1}${facts}${seq}${sources}
   </article>`;
 }
@@ -769,8 +783,8 @@ function pdfFirms(m) {
 }
 const slug = (x) => String(x).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 // bd2.js reads these.
-const X2 = { P, PJ, FIRM, CITY, CAT, score, wstat, when, meter, reach, lead, people, email, subj, body, mailto, IC, esc, lnk, homeBtn, M, oppOf, usdOf, money, KEYN, COVER, FX, NOW,
+const X2 = { ini, P, PJ, FIRM, CITY, CAT, score, wstat, when, meter, reach, lead, people, email, subj, body, mailto, IC, esc, lnk, homeBtn, M, oppOf, usdOf, money, KEYN, COVER, FX, NOW,
   srcBox, slug, toast, inScope, inScopeM, active, retro, segIn, segOf, ST, RN, ROLES, pcard, daTxt, srcOld, urlDate, NM, moreMenu, phChip, badge, ini, cline, firmLine, sizeLine, norm2,
   geo, geoScope, setGeo, devId, scopeName, CSUB, CSMIN, csOk, csName, netScope, netHref, cur: () => CUR, F: () => F, setF, rr: () => RR() };
-window.PV = { x: X2, vLinks, netScope, netHref, card, cards, ev, slnk, thin, isNew, upd, hooks: H, enhance, urg, urgOn, urgToggle, urgKey, cityPanel, openSearch, views, toQ, syncState, cxChart, cxOrder, ALL, addPart, skiCheck, pdfCity, pdfFirms, seg, setSeg, oppOf, money, pipe, spr, bind, cityBlock, search, searchBox, firm, myMkt, geo, geoScope, setGeo, count: (f) => P.projects.filter(f).length, has: (c) => !!P.cities[c] };
+window.PV = { x: X2, heat, wbar, catOf, catName, vLinks, netScope, netHref, card, cards, ev, slnk, thin, isNew, upd, hooks: H, enhance, urg, urgOn, urgToggle, urgKey, cityPanel, openSearch, views, toQ, syncState, cxChart, cxOrder, ALL, addPart, skiCheck, pdfCity, pdfFirms, seg, setSeg, oppOf, money, pipe, spr, bind, cityBlock, search, searchBox, firm, myMkt, geo, geoScope, setGeo, count: (f) => P.projects.filter(f).length, has: (c) => !!P.cities[c] };
 })();

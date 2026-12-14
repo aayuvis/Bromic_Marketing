@@ -6,6 +6,8 @@
 <meta name="robots" content="noindex">
 <title>Bromic BD Hub</title>
 <link rel="icon" href="logo-mark.svg">
+<script src="icons.js"></script>
+<script src="brand.js"></script>
 <style>
 @font-face{font-family:"Bromic Didot";src:local("Didot"),url("../../fonts/gfs-didot-latin.woff2") format("woff2");font-display:swap}
 :root{--paper:#fff;--paper-2:#F5F5F4;--card:#fff;--ink:#231F20;--ink-2:#4A4546;--steel:#71777D;--line:#E3E3E1;--line-2:#C9C9C6;--flame:#EF4123;--flame-ink:#C7321A;--flame-wash:#FCE7E2;--sea:#EEF3F6;--land:#E4E4E2;
@@ -537,6 +539,7 @@ details.more[open]>summary{border-color:var(--ink)}.morep{position:absolute;z-in
 @media (max-width:600px){.fchips details.more{margin-left:0}.morep{position:fixed;left:16px;right:16px;top:auto;bottom:16px;width:auto;max-height:70vh;overflow:auto}}
 </style>
 <link rel="stylesheet" href="bd2.css">
+<link rel="stylesheet" href="brand.css">
 <script src="../shared/connectors.js"></script>
 </head>
 <body>
@@ -777,7 +780,7 @@ function route() {
   if (h[0] === 'calls' && PVx) { const sc = h[1] || 'all', cc = SH.cities.find((x) => x.id === sc), [m, t] = cc ? [cc.m, cc.t] : sc.split(':'); const u0 = new URLSearchParams(hq), s0 = u0.get('seg') || u0.get('s');
     if (s0 === 'com' || s0 === 'res') PVx.setSeg(s0); PVx.setGeo({ m: m || 'all', t: cc ? cc.t : t || '', c: cc ? cc.id : '' }); location.replace('#/' + (s0 === 'com' || s0 === 'res' ? '?seg=' + s0 : '')); return; }
   // A lead report from a market not loaded yet: load that market's part, then show it.
-  if (h[0] === 'p' && PVx && !PVx.x.PJ(h[1]) && window.BDMKT(h[1])) { view.innerHTML = '<p class="empty">Loading the market…</p>'; window.BDLOAD(window.BDMKT(h[1])).then(() => { route.last = null; route(); }); return; }
+  if (h[0] === 'p' && PVx && !PVx.x.PJ(h[1]) && window.BDMKT(h[1])) { view.innerHTML = window.BRAND ? BRAND.skel() : '<p class="empty">Loading the market…</p>'; window.BDLOAD(window.BDMKT(h[1])).then(() => { route.last = null; route(); }); return; }
   // The 100 researched Australian accounts (owner, 14 Dec 2026: no iframe): #/desk lists them in Firms; one-pager and deep dive render here.
   // The US sample accounts (fictional, owner 14 Dec 2026) have a small page of their own: #/desk/us, #/desk/us/acc-<id>, #/desk/us/deep-<id>.
   const dk = h[1] === 'us' ? 'us' + (h[2] ? '/' + h[2] : '') : h[1] || '';
@@ -800,6 +803,7 @@ function route() {
   else html = home();
   const same = (route.last || '').split('?')[0] === hp || ((h[0] === 'o' || h[0] === 'n') && (route.last || '').split('/').slice(0, 3).join('/') === location.hash.split('/').slice(0, 3).join('/')); route.last = location.hash; view.innerHTML = html; if (!same) window.scrollTo(0, 0);
   backBar(h, hq);
+  if (window.BRAND) BRAND.after(view, h);
   if (PVx) PVx.enhance(view);
   if ((h[0] === 'o' || h[0] === 'n') && window.OVV) OVV.bind(view);
   if (h[0] === 'y' && window.YV) YV.bind(view);
