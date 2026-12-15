@@ -21,17 +21,30 @@ const csvOut = (name, rows) => { const q = (v) => '"' + String(v == null ? '' : 
 
 // ---------- 1 · The geography pill bar: Market → Territory or City, one row that scrolls sideways inside itself ----------
 const IXM = (window.PIPE_INDEX && PIPE_INDEX.markets) || {};
+// A page about one place shows that place in the bar (coordinator, 15 Dec 2026: "highlight the market of the page being shown"): reports,
+// networks, lead reports, firm pages with work in one market and the desk. It does not change the chosen geography; a tap still does.
+const pageGeo = () => { const [hp] = (location.hash || '#/').split('?'), h = hp.replace(/^#\/?/, '').split('/');
+  try {
+    if ((h[0] === 'o' || h[0] === 'n') && window.OVV) { const sc = OVV.parse(decodeURIComponent(h[1] || 'all')); if (!sc) return null; return sc.lvl === 'all' ? { m: 'all', t: '', c: '' } : { m: sc.m, t: sc.lvl === 'region' ? sc.t : '', c: sc.lvl === 'city' ? sc.c.id : '' }; }
+    if (h[0] === 'p' && h[1]) { const p = X.PJ(decodeURIComponent(h[1])); return p ? { m: p.m, t: '', c: p.city } : null; }
+    if (h[0] === 'f' && h[1]) { const f = X.FIRM.get(decodeURIComponent(h[1])); if (!f) return null; const ms = new Set(f.projects.map((id) => (X.PJ(id) || {}).m).filter(Boolean)); return ms.size === 1 ? { m: [...ms][0], t: '', c: '' } : { m: 'none', t: '', c: '' }; }
+    if (h[0] === 'pipe' && h[1]) { const sc = decodeURIComponent(h[1]); if (sc === 'all') return { m: 'all', t: '', c: '' }; if (M(sc)) return { m: sc, t: '', c: '' };
+      if (sc.includes(':')) { const [m, t] = sc.split(':'); return M(m) ? { m, t, c: '' } : null; } const c = X.CITY(sc); return c && c.m ? { m: c.m, t: '', c: sc } : null; }
+    if (h[0] === 'desk') return h[1] === 'us' ? { m: 'none', t: '', c: '' } : { m: 'au', t: '', c: '' };
+  } catch (e) { /* fall back to the chosen geography */ }
+  return null; };
+PV.pageGeo = pageGeo;
 PV.geoBar = () => {
-  const g = X.geo(), ms = SH.markets.filter((m) => IXM[m.id] || ALL.some((p) => p.m === m.id));
+  const g = pageGeo() || X.geo(), ms = SH.markets.filter((m) => IXM[m.id] || ALL.some((p) => p.m === m.id));
   const pill = (attr, v, label, on, extra = '') => `<button type="button" class="gp${on ? ' on' : ''}" ${attr}="${esc(v)}" aria-pressed="${on}">${esc(label)}${extra}</button>`;
   // Marine is a market of its own, after Central & Eastern Europe (owner, 14 Dec 2026); it opens the superyacht plan (#/y).
   const onY = /^#\/y(\/|$|\?)/.test(location.hash), marine = window.YACHT ? `<a class="gp${onY ? ' on' : ''}" href="#/y"${onY ? ' aria-current="page"' : ''}>Marine</a>` : '';
   // The segment, first in the bar (owner, 14 Dec 2026: no switch in the header): each pill puts ?seg= in this page's URL, so the market and
   // the segment move together. Shown where a page lists projects or people; a report and a network carry their own segment pills.
   const [hp, hq = ''] = (location.hash || '#/').split('?'), rt = hp.slice(2).split('/')[0];
-  const sg = ['', 'pipe', 'people', 'mgr', 's'].includes(rt) ? (() => { const cur = PV.seg() === 'res' ? 'res' : 'com', href = (k) => { const v = new URLSearchParams(hq); v.set('seg', k); if (k === 'res') v.delete('cs'); return (hp === '#' ? '#/' : hp) + '?' + v; };
+  const sg = ['', 'pipe', 'people', 'mgr', 's', 'board'].includes(rt) ? (() => { const cur = PV.seg() === 'res' ? 'res' : 'com', href = (k) => { const v = new URLSearchParams(hq); v.set('seg', k); if (k === 'res') v.delete('cs'); return (hp === '#' ? '#/' : hp) + '?' + v; };
     return `<span class="gl">Segment</span><span class="segc" role="group" aria-label="Segment">${[['com', 'Commercial'], ['res', 'Residential']].map(([k, n]) => `<a class="gp${cur === k ? ' on' : ''}" href="${esc(href(k))}"${cur === k ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</span><span class="gsep" aria-hidden="true">|</span>`; })() : '';
-  if (g.m === 'all' || onY) return `<div class="geor">${onY ? '' : sg}<span class="gl">Market</span>${pill('data-geo-m', 'all', 'All markets', !onY)}${ms.map((m) => pill('data-geo-m', m.id, m.n, false)).join('')}${marine}</div>`;
+  if (g.m === 'all' || g.m === 'none' || onY) return `<div class="geor">${onY ? '' : sg}<span class="gl">Market</span>${pill('data-geo-m', 'all', 'All markets', !onY && g.m === 'all')}${ms.map((m) => pill('data-geo-m', m.id, m.n, false)).join('')}${marine}</div>`;
   const mk = M(g.m) || { n: g.m, terr: [] }, cnt = new Map(); for (const p of ALL) if (p.m === g.m) cnt.set(p.city, (cnt.get(p.city) || 0) + 1);
   const cs = SH.cities.filter((c) => c.m === g.m && cnt.get(c.id) && (!g.t || c.t === g.t)).sort((a, b) => cnt.get(b.id) - cnt.get(a.id));
   return `<div class="geor">${sg}<span class="gl">Market</span>${pill('data-geo-m', 'all', 'All', false)}${pill('data-geo-m', g.m, mk.n, true)}

@@ -547,7 +547,7 @@ details.more[open]>summary{border-color:var(--ink)}.morep{position:absolute;z-in
   <a class="brand" href="#/" aria-label="Bromic BD Hub, home"><img class="dk" src="../../images/portfolio/bromic-logo.png" alt="Bromic Heating"><img class="lt" src="../../images/portfolio/bromic-logo-white.png" alt="" aria-hidden="true"><span class="rule" aria-hidden="true"></span><span class="lockup"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mark"/></svg>BD Hub</span></a><span class="hubtg" role="group" aria-label="Switch hub"><a href="../../#/home">Content Hub</a><a href="#/" aria-current="page" title="Bromic BD Hub">BD Hub</a></span>
   <span class="sp"></span>
   <nav class="bznav" aria-label="Main"><a class="sw nv" data-nv="calls" href="#/">Calls</a><a class="sw nv" data-nv="projects" href="#/pipe/all/projects">Projects</a><a class="sw nv" data-nv="firms" href="#/pipe/all/firms">Firms</a><a class="sw nv" data-nv="people" href="#/people">People</a>
-  <details class="sw nmore"><summary>More</summary><div class="nmp"><a href="#/training">Training</a><a href="#/mgr">Research coverage</a><a href="#/desk">AU accounts</a><a href="#/desk/us">US sample accounts</a></div></details></nav>
+  <details class="sw nmore"><summary>More</summary><div class="nmp"><a href="#/training">Training</a><a href="#/mgr">Research coverage</a><a href="#/board">Territory scoreboard</a><a href="#/desk">AU accounts</a><a href="#/desk/us">US sample accounts</a></div></details></nav>
   <a class="sw sq" href="#/s" data-opensearch aria-label="Search (press /)" title="Search projects, firms and people (press /)"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></a>
   <a class="sw sy" href="#" data-sync title="Share saved views and HubSpot markers with the team"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 11a8 8 0 00-14.3-4.9L4 8M4 4v4h4M4 13a8 8 0 0014.3 4.9L20 16M20 20v-4h-4"/></svg><span class="x">Sync</span></a>
   <span id="bz-gear" class="bzgear"></span>
@@ -750,7 +750,7 @@ window.SHX = { esc, lnk, host, M, CLIM, homeBtn, citiesOf, worldBlock };
 addEventListener('bdparts', () => { NPC = null; NPCS = {}; });
 const h0 = (location.hash || '').split('?')[0].split('/'), m0 = window.BDGEO0(), mp = h0[1] === 'p' && window.BDMKT(h0[2]);
 Promise.all([window.BDLOAD(m0), mp && mp !== m0 && m0 !== 'all' ? window.BDLOAD(mp) : 0]).then(() => window.PIPE_OVERLAY || 0).then(() => {
-const s1 = document.createElement('script'); s1.src = 'pipe.js'; s1.onload = () => { const s2 = document.createElement('script'); s2.src = 'bd2.js'; s2.onload = s2.onerror = () => { PV.bind(route); route(); }; document.body.appendChild(s2); }; document.body.appendChild(s1);
+const s1 = document.createElement('script'); s1.src = 'pipe.js'; s1.onload = () => { const s2 = document.createElement('script'); s2.src = 'bd2.js'; s2.onload = s2.onerror = () => { const s3 = document.createElement('script'); s3.src = 'mine.js'; s3.onload = s3.onerror = () => { PV.bind(route); route(); }; document.body.appendChild(s3); }; document.body.appendChild(s2); }; document.body.appendChild(s1);
 });
 const view = document.getElementById('view');
 function route() {
@@ -794,6 +794,7 @@ function route() {
   else if (h[0] === 'p' && PVx) html = PVx.spr(h[1]);
   else if (h[0] === 'f' && PVx) html = PVx.firm(h[1]);
   else if (h[0] === 'mgr' && PVx && PVx.coverage) html = PVx.coverage();
+  else if (h[0] === 'board' && PVx && PVx.board) html = PVx.board();
   else if (h[0] === 's' && PVx) html = `<div class="crumbs">${homeBtn}</div><div class="head"><div><div class="lbl">Search</div><h1 style="font-size:clamp(32px,4vw,48px)">Find anyone, anything</h1><div class="sub">Projects, people, firms and cities across every market.</div></div></div>${PVx.searchBox(true)}`;
   else if (h[0] === 'o' && window.OVV) html = report(h[1], hq);
   else if (h[0] === 'desk' && window.DESKV) html = DESKV.page(dk);

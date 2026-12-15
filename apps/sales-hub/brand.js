@@ -33,8 +33,10 @@
   // button and the lead report's collapsed sections, and give a bare empty state somewhere to go.
   function after(view, h) {
     chrome(); sheets(view);
-    const top = [...document.querySelectorAll('.top .nv')];
-    document.querySelectorAll('.btab a').forEach((a) => { const t = top.find((x) => x.dataset.nv === a.dataset.bt); if (t) { a.href = t.getAttribute('href'); a.toggleAttribute('aria-current', t.hasAttribute('aria-current')); } });
+    // The tab bar mirrors the top nav once route() has marked the current tab (it does so after this call), so wait a tick.
+    const tabs = () => { const top = [...document.querySelectorAll('.top .nv')];
+      document.querySelectorAll('.btab a').forEach((a) => { const t = top.find((x) => x.dataset.nv === a.dataset.bt); if (t) { a.href = t.getAttribute('href'); a.toggleAttribute('aria-current', t.hasAttribute('aria-current')); } }); };
+    tabs(); setTimeout(tabs, 0);
     // One flame primary a screen: the first stays, the rest go quiet.
     [...view.querySelectorAll('.btn.pri')].slice(1).forEach((b) => b.classList.remove('pri'));
     // The thumb-reach call button on a lead report: call the first person if there is a number, else open the send.

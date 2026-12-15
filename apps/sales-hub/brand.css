@@ -405,3 +405,52 @@ svg.net .nd.start text.sth{font:600 12px var(--sans);letter-spacing:.08em;text-t
 .ring small{display:block;color:var(--steel);font-size:var(--f12);margin-top:4px}
 @media (prefers-reduced-motion:reduce){svg.net .nd.start .pulse{display:none}}
 .fstick:has(details.more[open]),.fbar:has(details.more[open]){backdrop-filter:none!important;-webkit-backdrop-filter:none!important;z-index:61}
+
+/* ---------- phase 3 · personal to each rep (mine.js) ---------- */
+.home .t-patch{grid-column:span 12;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:var(--s3);align-items:center;padding:var(--s3) var(--s4);position:relative;overflow:hidden}
+.home .t-patch:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--acc,#EF4123)}
+.t-patch .ptx{display:flex;gap:var(--s3);align-items:center;min-width:0}
+.t-patch .pgreet{font:400 clamp(28px,3.4vw,44px)/1.08 var(--serif);margin:4px 0 6px}
+.t-patch .pline{margin:0;font-size:var(--f16)}.t-patch .pline a{color:var(--ink);font-weight:600;text-decoration:none}.t-patch .pline a svg{vertical-align:-2px;margin-left:4px}
+.t-patch .pline a:hover{text-decoration:underline}
+.t-patch .pph{margin:0;position:relative;border-radius:var(--radius-s);overflow:hidden;height:140px;background:var(--paper-2)}
+.t-patch .pph img{width:100%;height:100%;object-fit:cover;display:block}
+.t-patch .pph figcaption{position:absolute;right:8px;bottom:8px;font:600 11px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:rgba(19,17,18,.72);padding:6px 9px;border-radius:999px}
+html[data-theme="dark"] .home .t-patch{background:radial-gradient(90% 140% at 0% 50%,rgba(239,65,35,.14),transparent 60%),var(--tile)}
+.mpb{appearance:none;border:0;background:none;padding:0;cursor:pointer;border-radius:50%;flex:none;min-height:0}
+.mav{width:56px;height:56px;border-radius:50%;object-fit:cover;display:grid;place-items:center;box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--acc,#EF4123)}
+.mav.mini{background:var(--card);color:var(--ink);font:400 var(--f20)/1 var(--serif)}
+.mprof .mav{width:72px;height:72px}
+.lnk{appearance:none;border:0;background:none;padding:0;font:inherit;color:var(--ink);font-weight:600;text-decoration:underline;cursor:pointer;min-height:0}
+.mprof .mpt{margin:6px 0 var(--s3)}
+.mpav{display:flex;gap:var(--s2);align-items:center;margin-bottom:var(--s3);flex-wrap:wrap}.mpav>div{display:flex;gap:var(--s1);flex-wrap:wrap}
+.mpl{display:block;font:600 var(--f12)/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--steel);margin:var(--s2) 0 var(--s1)}
+.mprof .inp{width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--line-2);border-radius:var(--radius-s);background:var(--card);color:var(--ink);font:300 var(--f16)/1.3 var(--sans);box-sizing:border-box}
+.mpacc{display:flex;gap:10px;flex-wrap:wrap}
+.mpacc button{width:36px;height:36px;min-height:0;border-radius:50%;border:2px solid var(--paper);background:var(--sw);box-shadow:0 0 0 1px var(--line-2);cursor:pointer;padding:0}
+.mpacc button[aria-checked="true"]{box-shadow:0 0 0 2px var(--ink)}
+.mpgo{margin-top:var(--s3)}
+.home .t-heat,.home .t-badges,.home .t-pins{grid-column:span 4}
+.t-heat .hrow2{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3);margin:var(--s2) 0 var(--s1)}
+.t-heat .hrow2 b{display:block;font:400 var(--f28)/1 var(--serif);color:var(--ink)}.t-heat .hrow2 span{font-size:var(--f14);color:var(--ink-2)}
+.bdl{list-style:none;margin:var(--s2) 0 var(--s1);padding:0;display:grid;gap:6px}
+.bdl li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:var(--s1);align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.bdl li b{display:block;font-weight:600;font-size:var(--f14)}.bdl li small{display:block;font-size:var(--f12);color:var(--steel)}
+.bdl .fl{color:var(--line-2);display:grid;place-items:center}.bdl li.on .fl{color:#EF4123;filter:drop-shadow(0 0 6px rgba(247,165,65,.55))}
+.bdl em{font-style:normal;font-size:var(--f12);color:var(--steel);font-weight:600}.bdl li.on em{color:var(--flame-ink)}
+.pinl{list-style:none;margin:var(--s2) 0 0;padding:0;display:grid;gap:4px}
+.pinl li{display:flex;gap:var(--s1);align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:4px 0}
+.pinl a{display:flex;gap:10px;align-items:center;text-decoration:none;color:inherit;min-width:0;flex:1}
+.pinl a span{min-width:0}.pinl b{display:block;font-weight:600;font-size:var(--f14);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pinl small{display:block;font-size:var(--f12);color:var(--steel)}
+.chd{flex:none;width:9px;height:9px;border-radius:50%;background:#EF4123;box-shadow:0 0 0 3px rgba(239,65,35,.18)}.chd.off{background:transparent;box-shadow:none}
+.pinb{appearance:none;display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line-2);background:var(--card);color:var(--ink-2);border-radius:999px;padding:4px 10px;min-height:32px;font:600 var(--f12)/1 var(--sans);cursor:pointer;white-space:nowrap}
+.pinb[aria-pressed="true"]{color:var(--ink);border-color:var(--ink);background:var(--paper-2)}
+.pinb[aria-pressed="true"] svg{fill:currentColor}
+.pinrow{display:flex;gap:var(--s2);align-items:center;margin:0 0 var(--s3);flex-wrap:wrap}
+.sbd td.n,.sbd th.n{text-align:right;font-variant-numeric:tabular-nums}
+.sbar{display:inline-block;vertical-align:middle;width:80px;height:6px;border-radius:3px;background:var(--line);overflow:hidden}.sbar i{display:block;height:100%;background:var(--heat)}
+@media (max-width:1100px){.home .t-heat,.home .t-badges,.home .t-pins{grid-column:span 6}.home .t-pins{grid-column:span 12}}
+@media (max-width:720px){.home .t-patch{grid-template-columns:1fr;padding:var(--s2)}.t-patch .pph{height:110px}.t-patch .ptx{gap:var(--s2)}.mav{width:48px;height:48px}.home .t-heat,.home .t-badges,.home .t-pins{grid-column:span 12}}
+@media print{.pinb,.pinrow{display:none}}
+.sbd{width:100%}.sbd td.pc{white-space:nowrap;padding-left:var(--s3)}.sbd td.pc span{display:inline-block;min-width:3.2em;text-align:right;margin-left:8px;font-variant-numeric:tabular-nums}
+.sbd th:nth-child(5){padding-left:var(--s3)}

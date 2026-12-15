@@ -409,6 +409,18 @@ sticky headers (Firms keeps a Cards view, `?fv=cards`) and a quick-view side pan
 market maps and the network on a dark canvas in both modes, pins and flame lines glowing, the most connected firm marked "Start here";
 coverage rings per territory on Research coverage (research fresh, named person, in HubSpot). Motion stays 150–200 ms, meters fill,
 new cards glow once, and nothing moves under reduced motion.
+**Personal to each rep** (phase 3, `apps/sales-hub/mine.js`, loaded after `bd2.js`): Home opens on **My patch** (a greeting by the time
+of day with the rep's first name only once they typed it in the profile, never guessed; the patch is the pill bar's geography, with an
+example photo and one live count from the pipeline). **This week's heat**: with HubSpot connected, HubSpot's own count of BD Hub contacts
+(`bromic_project` set) with sales activity in 7 days; always the Hub's `hs-sent` markers (team, yours, all time); without HubSpot the
+connect line, never a made-up number. **Flame badges** (six) are counted only from this rep's sends and pins. **Pinned** (`Pin` on every
+card, lead report and firm page; BDS kind `pin`, id `<rep name>|p:<id>` or `|f:<key>`, so a synced pin stays on its rep's Home): a
+flame dot when the stage, opening, priority or a later build changed a project, or a firm's project count moved since it was pinned.
+**Territory scoreboard** (`#/board`, under More): territories or cities side by side (live, open now, closing, % with a person, sent this
+week), never individuals. **Profile** (tap the avatar): the name (`BDS.setMe`), an optional photo (shrunk to 160 px in the browser) and an
+accent colour kept in `localStorage` `bromic-bd-profile` only: never uploaded, synced or sent; initials otherwise. **The pill bar follows
+the page** (`pageGeo()` in bd2.js): a report, network, lead report, desk page or a firm with work in one market shows that market (and
+city or territory) pressed, a firm in several shows none; the chosen geography only changes on a tap.
 
 **Upgrade, phase 1 (owner, 11 Dec 2026: "do all"; "enough information on every page, but simple"):** every screen leads with the
 next call; detail sits one tap away (collapsed, a side panel or the full report); one row of filters, the rest under **More**; plain words.
