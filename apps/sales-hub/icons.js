@@ -1,8 +1,52 @@
 // BD Hub · one line-icon set (owner, 14 Dec 2026: "one line-icon set… no emoji"). Paths drawn after Lucide (ISC licence,
 // lucide.dev), inlined so nothing loads at run time: 24 × 24, 1.75 stroke, round caps. BI.svg(name, size) returns the markup;
-// BI.cat(code), BI.role(key), BI.phase(name) map the hub's own codes to an icon.
+// BI.cat(code), BI.role(key), BI.phase(name) map the hub's own codes to an icon; BI.product, BI.space and BI.mkt (phase 4) add Bromic's
+// products, outdoor spaces and a line emblem per market (never a flag or a map).
 (function () {
   const P = {
+    // Bromic products (phase 4): symbols, not drawings of the heaters
+    tungsten: '<rect x="2" y="8" width="20" height="4" rx="1"/><path d="M6 15v1.5M10 15v3M14 15v3M18 15v1.5"/>',
+    platinum: '<rect x="4" y="5" width="16" height="9" rx="1.5"/><path d="M7 9h10"/><path d="M8 17v2M12 17v3M16 17v2"/>',
+    eclipse: '<circle cx="12" cy="10" r="7"/><circle cx="12" cy="10" r="3"/><path d="M12 17v5M8 22h8"/>',
+    gasff: '<path d="M6 6a6 3 0 0112 0z"/><path d="M12 6v14M8 21h8"/><rect x="10" y="12" width="4" height="4" rx=".5"/>',
+    affinity: '<rect x="6" y="2" width="12" height="20" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M12 7v1.5M10 17h4"/>',
+    smartapp: '<rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/><path d="M12 6.5c1.4 1.2 2.2 2.4 2.2 3.6a2.2 2.2 0 01-4.4 0c0-.8.4-1.4.9-2"/>',
+    // outdoor spaces
+    terrace: '<path d="M2 20h20M4 20v-6h16v6"/><path d="M7 14V9M17 14V9M5 9h14"/>',
+    rooftop: '<path d="M3 21V9l5-3v15M8 21V4h8v17M16 21v-9h5v9M2 21h20"/><path d="M11 8h2M11 12h2"/>',
+    pool: '<path d="M2 18c1.5 1 3 1 4.5 0s3-1 4.5 0 3 1 4.5 0 3-1 4.5 0M2 14c1.5 1 3 1 4.5 0s3-1 4.5 0 3 1 4.5 0 3-1 4.5 0"/><path d="M8 12V5a2 2 0 014 0M16 12V5a2 2 0 00-4 0"/>',
+    courtyard: '<rect x="3" y="3" width="18" height="18" rx="1"/><rect x="8" y="8" width="8" height="8"/><path d="M12 10.5v3M10.5 12h3"/>',
+    pergola: '<path d="M3 7h18M5 4v3M9 4v3M15 4v3M19 4v3"/><path d="M5 7v14M19 7v14M3 21h18"/>',
+    dining: '<circle cx="12" cy="12" r="5"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/>',
+    bar: '<path d="M8 3h8l-1 7a3 3 0 01-6 0z"/><path d="M12 13v7M9 21h6"/>',
+    yacht: '<path d="M2 17h20l-3 4H5z"/><path d="M11 3v12M11 3l7 10h-7"/><path d="M11 6L6 13h5"/>',
+    lawn: '<path d="M2 20h20"/><path d="M5 20c0-3 1-5 2-6M8 20c0-4 1-7 3-9M13 20c0-3 1-6 3-7M17 20c0-2 1-4 2-5"/>',
+    balcony: '<path d="M4 3h16v10H4z"/><path d="M2 13h20M5 13v8M9 13v8M15 13v8M19 13v8M2 21h20"/>',
+    // market emblems: simple line symbols, never a flag or a map
+    em_us: '<circle cx="12" cy="12" r="10"/><path d="M12 6.5l1.6 3.4 3.7.4-2.8 2.5.8 3.7L12 14.6l-3.3 1.9.8-3.7-2.8-2.5 3.7-.4z"/>',
+    em_ca: '<path d="M12 3l1.5 3 2-1-.5 4 3-1.5-1 3 3 1-4 3 .5 2-4.5-1V21h-1v-4.5L7.5 17.5l.5-2-4-3 3-1-1-3 3 1.5-.5-4 2 1z"/>',
+    em_au: '<circle cx="12" cy="5" r="1.4"/><circle cx="7" cy="11" r="1.4"/><circle cx="17" cy="10" r="1.4"/><circle cx="12" cy="19" r="1.6"/><circle cx="14.5" cy="13.5" r=".8"/>',
+    em_nz: '<path d="M12 22V4"/><path d="M12 6c-2 0-4 1-5 3M12 10c-2.5 0-5 1-6 3.5M12 14c-2 0-4 1-5 3M12 6c2 0 4 1 5 3M12 10c2.5 0 5 1 6 3.5M12 14c2 0 4 1 5 3"/>',
+    em_jp: '<path d="M3 5c3 1 15 1 18 0M5 9h14M7 9v12M17 9v12M5 5v4M19 5v4"/>',
+    em_uk: '<path d="M3 18L5 7l4 4 3-6 3 6 4-4 2 11z"/><path d="M3 21h18"/>',
+    em_bnl: '<path d="M10 21l1-10h2l1 10M8 21h8"/><path d="M12 11L6 5M12 11l6-6M12 11L6 17M12 11l6 6"/>',
+    em_de: '<path d="M2 20l6-11 4 6 3-4 7 9z"/><path d="M6.5 11.8L8 9l1.5 2.4"/>',
+    em_it: '<path d="M5 4h14M6 7h12M5 21h14M6 18h12"/><path d="M8 7v11M12 7v11M16 7v11"/>',
+    em_ne: '<path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"/><path d="M10 4l2 2 2-2M10 20l2-2 2 2"/>',
+    em_fr: '<path d="M4 21V11a8 8 0 0116 0v10M8 21v-9a4 4 0 018 0v9M2 21h20"/>',
+    em_cee: '<path d="M4 21V9l2-2 2 2v4h3V5l1-2 1 2v8h3V9l2-2 2 2v12M2 21h20"/><path d="M11 21v-3h2v3"/>',
+    em_marine: '<path d="M12 22V8M5 12H2a10 10 0 0020 0h-3"/><circle cx="12" cy="5" r="3"/>',
+    // empty states (drawn at 64 px)
+    em_empty: '<path d="M2 21h20"/><path d="M5 21v-8h14v8"/><rect x="7" y="4" width="10" height="2.5" rx=".8"/><path d="M9 8.5v1.5M12 8.5v2M15 8.5v1.5"/><path d="M9 16h6"/>',
+    em_search: '<circle cx="10" cy="10" r="6"/><path d="M21 21l-6.5-6.5"/><path d="M7.5 10h5"/>',
+    em_people: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0113 0"/><path d="M17 8v6M14 11h6"/>',
+    // flame badges: six emblems
+    bd_spark: '<path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l2.5 2.5M16.5 16.5L19 19M5 19l2.5-2.5M16.5 7.5L19 5"/><circle cx="12" cy="12" r="2.5"/>',
+    bd_five: '<path d="M12 21a6 6 0 01-6-6c0-3 2-5 3.5-7 .5 2 1.5 3 2.5 3 0-3 1.5-6 4-8 0 4 2 6 2 10a6 6 0 01-6 8z"/><path d="M10 15h4"/>',
+    bd_twenty: '<path d="M7 21a5 5 0 01-5-5c0-2.5 2-4 3-6 .3 1.6 1 2.4 2 2.4M17 21a5 5 0 005-5c0-2.5-2-4-3-6-.3 1.6-1 2.4-2 2.4"/><path d="M12 21a5 5 0 01-5-5c0-3 2.5-5 5-9 2.5 4 5 6 5 9a5 5 0 01-5 5z"/>',
+    bd_window: '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/>',
+    bd_projects: '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><path d="M6.5 6.5h.01"/>',
+    bd_watch: '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
     // project types (commercial sub-segments, residential, retrofit)
     bed: '<path d="M2 20v-8a2 2 0 012-2h16a2 2 0 012 2v8"/><path d="M4 10V6a2 2 0 012-2h12a2 2 0 012 2v4"/><path d="M12 4v6"/><path d="M2 18h20"/>',
     utensils: '<path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 002-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 00-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/>',
@@ -59,5 +103,13 @@
   const CAT = { H: 'bed', R: 'utensils', P: 'building', V: 'ticket', W: 'briefcase', S: 'heart', C: 'flag', ski: 'mountain', res: 'home', L: 'home', M: 'home', ret: 'wrench' };
   const ROLE = { arch: 'ruler', local: 'ruler', architect: 'ruler', interiors: 'sofa', interior: 'sofa', landscape: 'trees', developer: 'landmark', operator: 'key', gc: 'hardhat', builder: 'hardhat', mep: 'zap' };
   const PHASE = { Design: 'pen', Approved: 'stamp', 'Under construction': 'hammer', 'Fit-out': 'roller', Opened: 'door' };
-  window.BI = { P, svg, cat: (c, s) => svg(CAT[c] || 'building', s), role: (r, s) => svg(ROLE[r] || 'user', s), phase: (p, s) => svg(PHASE[p] || 'calendar', s) };
+  // Phase 4: products, spaces (zone type or label → a space icon) and market emblems.
+  const PROD = { tungsten: 'tungsten', platinum: 'platinum', eclipse: 'eclipse', gas: 'gasff', freestanding: 'gasff', affinity: 'affinity', app: 'smartapp' };
+  const SPACE = [[/pool/i, 'pool'], [/roof/i, 'rooftop'], [/courtyard|plaza/i, 'courtyard'], [/pergola|pavilion|enclos/i, 'pergola'], [/bar|beer|lounge/i, 'bar'],
+    [/dining|restaurant|patio|caf|seating|venue/i, 'dining'], [/marina|yacht|deck|bay|boat/i, 'yacht'], [/lawn|garden|event/i, 'lawn'], [/balcon/i, 'balcony'], [/terrace/i, 'terrace']];
+  const spaceOf = (z) => { const t = [z && z.type, z && z.label].filter(Boolean).join(' '); for (const [re, n] of SPACE) if (re.test(t)) return n; return 'terrace'; };
+  const prodOf = (m) => { const s = String(m || '').toLowerCase(); for (const k of Object.keys(PROD)) if (s.includes(k)) return PROD[k]; return 'tungsten'; };
+  window.BI = { P, svg, cat: (c, s) => svg(CAT[c] || 'building', s), role: (r, s) => svg(ROLE[r] || 'user', s), phase: (p, s) => svg(PHASE[p] || 'calendar', s),
+    roleName: (r) => ROLE[r] || 'user', catName: (c) => CAT[c] || 'building', space: (z, s) => svg(spaceOf(z), s), spaceName: spaceOf, product: (m, s) => svg(prodOf(m), s), productName: prodOf,
+    mkt: (m, s) => svg(P['em_' + m] ? 'em_' + m : 'globe', s), PHASES: Object.keys(PHASE) };
 })();

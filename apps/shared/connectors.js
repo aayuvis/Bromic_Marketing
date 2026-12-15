@@ -17,6 +17,7 @@
 //   status(id)                → 'off' | 'saved' | 'ok' | 'fail'
 //   estimate({system,user})   → Promise<{ input, maxOut, remaining, ok }>: counted by the API before anything is sent
 //   ask({system,user,effort,onText,signal}) → Promise<{ text, stop, usage, truncated }>: counts, refuses over budget, streams,
+//                               (user may be a string or an array of content blocks, e.g. an image block and a text block)
 //                               caches the system prompt, checks stop_reason (refusal → rejects; max_tokens → truncated: true)
 //   budget()                  → { month, used, limit, remaining }
 //
@@ -176,7 +177,7 @@
     const mi = modelInfo(), p = {
       model: model(), max_tokens: maxOut(),
       system: [{ type: 'text', text: String(system || ''), cache_control: { type: 'ephemeral' } }],
-      messages: [{ role: 'user', content: String(user || '') }],
+      messages: [{ role: 'user', content: Array.isArray(user) ? user : String(user || '') }], // an array carries content blocks (an image and its text)
     };
     if (mi.adaptive) p.thinking = { type: 'adaptive' };
     if (mi.effort && effort) p.output_config = { effort };

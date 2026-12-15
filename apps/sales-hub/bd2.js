@@ -365,7 +365,7 @@ const whyNow = (p) => `${wstat(p)[0]}${p.why ? ' · ' + p.why : ''}`;
 function personCard(o, i) {
   const p = o.ps[0], c = o.c, BI = window.BI;
   return `<div class="crw"><span class="rk">${i + 1}</span>
-   <div class="pwho"><span class="ini" aria-hidden="true">${esc(X.ini ? X.ini(c.name) : c.name.split(/\s+/).map((x) => x[0]).slice(0, 2).join(''))}${BI ? BI.role(c.role, 14) : ''}</span><div><b>${esc(c.name)}</b><small>${[RL[o.role], c.title, c.firm].filter(Boolean).map(esc).join(' · ')}</small><div class="pcb">${slot(c)}</div></div></div>
+   <div class="pwho"><span class="ini ${window.BRAND ? BRAND.conf(c.status) : ''}" title="${window.BRAND ? BRAND.CONFN[BRAND.conf(c.status)] : ''}">${esc(X.ini ? X.ini(c.name) : c.name.split(/\s+/).map((x) => x[0]).slice(0, 2).join(''))}${BI ? BI.role(c.role, 14) : ''}</span><div><b>${esc(c.name)}</b><small>${[RL[o.role], c.title, c.firm].filter(Boolean).map(esc).join(' · ')}</small><div class="pcb">${slot(c)}</div></div></div>
    <div class="cpj"><a href="#/p/${p.id}" title="${esc(whyNow(p))}">${esc(p.n)}</a><span class="t">${esc(CITY(p.city).city)}${o.ps.length > 1 ? ` · +${o.ps.length - 1} more` : ''}</span>${PV.wbar(p)}</div>
    <div class="acts"><button type="button" class="btn${i === 0 ? ' pri' : ''}" data-hsq="${esc(p.id)}|${esc(o.k)}">${HSI} Send</button><a class="btn" href="#/p/${p.id}" aria-label="Open the lead report for ${esc(p.n)}">Open</a></div></div>`;
 }

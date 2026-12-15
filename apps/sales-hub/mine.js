@@ -1,6 +1,6 @@
 // BD Hub · personal to each rep (owner, 14 Dec 2026, UI phase 3). Loaded after bd2.js; plugs into PV.hooks like it.
 //   My patch (Home's first tile): a greeting by the time of day, the rep's name only if they typed it (never guessed), the patch they
-//     chose in the pill bar, an example photo and one live count from the pipeline.
+//     chose in the pill bar as a badge with its market's emblem, the category most of its projects are, and one live count.
 //   This week's heat: from HubSpot when it is connected (contacts sent from the BD Hub with sales activity in the last 7 days); always the
 //     Hub's own sent markers (kind hs-sent). No number is made up: without HubSpot the tile says so and shows the connect line.
 //   Flame badges: computed from real records only (sends by this rep, pins, windows reached while open).
@@ -125,17 +125,17 @@ function badges() {
   const early = m.filter((s) => { const p = PJ(s.project); return p && s.at && wstat(p)[1] === 'now'; }).length;
   const proj = new Set(m.map((s) => s.project)).size;
   return [
-    ['First Spark', 'Sent your first person to HubSpot', m.length >= 1, `${Math.min(m.length, 1)}/1`],
-    ['Five This Week', 'Sent five people in the last 7 days', wk.length >= 5, `${Math.min(wk.length, 5)}/5`],
-    ['Twenty Sent', 'Sent twenty people in all', m.length >= 20, `${Math.min(m.length, 20)}/20`],
-    ['In The Window', 'Reached three people while their spec window is open', early >= 3, `${Math.min(early, 3)}/3`],
-    ['Five Projects', 'Sent people on five different projects', proj >= 5, `${Math.min(proj, 5)}/5`],
-    ['Keeping Watch', 'Pinned three firms or projects', pins >= 3, `${Math.min(pins, 3)}/3`]];
+    ['First Spark', 'Sent your first person to HubSpot', m.length >= 1, `${Math.min(m.length, 1)}/1`, 'bd_spark'],
+    ['Five This Week', 'Sent five people in the last 7 days', wk.length >= 5, `${Math.min(wk.length, 5)}/5`, 'bd_five'],
+    ['Twenty Sent', 'Sent twenty people in all', m.length >= 20, `${Math.min(m.length, 20)}/20`, 'bd_twenty'],
+    ['In The Window', 'Reached three people while their spec window is open', early >= 3, `${Math.min(early, 3)}/3`, 'bd_window'],
+    ['Five Projects', 'Sent people on five different projects', proj >= 5, `${Math.min(proj, 5)}/5`, 'bd_projects'],
+    ['Keeping Watch', 'Pinned three firms or projects', pins >= 3, `${Math.min(pins, 3)}/3`, 'bd_watch']];
 }
 function badgeTile() {
   const me = BDS.me(), b = badges(), got = b.filter((x) => x[2]).length;
   return `<section class="tile t-badges" id="badges"><div class="tth"><div><div class="lbl">Flame badges</div><h2>${me ? `${got} of ${b.length} Lit` : 'Flame Badges'}</h2></div></div>
-   ${me ? `<ul class="bdl">${b.map(([n, t, on, pr]) => `<li class="${on ? 'on' : ''}"><span class="fl" aria-hidden="true">${ico('flame', 18)}</span><span><b>${esc(n)}</b><small>${esc(t)}</small></span><em>${on ? 'Lit' : esc(pr)}</em></li>`).join('')}</ul>
+   ${me ? `<ul class="bdl">${b.map(([n, t, on, pr, ic]) => `<li class="${on ? 'on' : ''}"><span class="fl" aria-hidden="true">${ico(ic, 20)}</span><span><b>${esc(n)}</b><small>${esc(t)}</small></span><em>${on ? 'Lit' : esc(pr)}</em></li>`).join('')}</ul>
      <p class="sub sm">Counted from what you sent and pinned in the Hub. Never shown to anyone else.</p>`
      : `<p class="empty">Badges count what you send and pin. <button type="button" class="btn" data-mprof>Add your name</button></p>`}</section>`;
 }
@@ -144,14 +144,15 @@ function badgeTile() {
 function patchTile() {
   const gs = X.geoScope(), nm = X.scopeName(gs), me = first(), A = ALL.filter((p) => p.s !== 'R' && segOk(p) && inGeo(p));
   const wc = A.filter((p) => p.wc).length, now = A.filter((p) => wstat(p)[1] === 'now').length;
-  const g = X.geo(), cat = PV.seg() === 'res' ? 'res' : 'H', f = window.BRAND && BRAND.photo(cat, 'patch:' + gs);
+  const g = X.geo(), cat = PV.seg() === 'res' ? 'res' : (() => { const c = {}; A.forEach((p) => { if (/^[HRPVWSC]$/.test(p.c)) c[p.c] = (c[p.c] || 0) + 1; }); return (Object.entries(c).sort((a, b) => b[1] - a[1])[0] || ['H'])[0]; })();
   const line = wc ? `${wc.toLocaleString()} spec window${wc === 1 ? '' : 's'} closing soon in ${nm}` : now ? `${now.toLocaleString()} spec window${now === 1 ? '' : 's'} open now in ${nm}` : `No spec windows open in ${nm} right now`;
   return `<section class="tile t-patch" id="patch" style="--acc:${accent()}">
    <div class="ptx"><button type="button" class="mpb" data-mprof aria-label="Your profile">${avatar(56)}</button>
     <div><div class="lbl">My patch · ${esc(nm)}${g.m === 'all' ? '' : ''}</div><h1 class="pgreet">${esc(greet())}${me ? ', ' + esc(me) : ''}</h1>
     <p class="pline"><a href="#/pipe/${esc(gs)}/projects?s=wc&amp;seg=${PV.seg() === 'res' ? 'res' : 'com'}">${esc(line)} ${ico('arrow', 14)}</a></p>
     ${me ? '' : '<p class="sub sm"><button type="button" class="lnk" data-mprof>Set your name</button> so the Hub can greet you and count your badges.</p>'}</div></div>
-   ${f ? `<figure class="pph"><img src="${f.th}" alt="${esc(f.alt)}" loading="lazy" decoding="async"><figcaption>${BRAND.CAP}</figcaption></figure>` : ''}</section>`;
+   <div class="pside"><div class="pbadge"><span class="pem" aria-hidden="true">${g.m === 'all' ? ico('globe', 40) : window.BI ? BI.mkt(g.m, 40) : ''}</span><span><span class="lbl">My patch</span><b>${esc(g.c ? CITY(g.c).city : nm)}</b>${g.c || g.t ? `<small>${esc(M(g.m).n)}</small>` : ''}</span></div>
+    ${window.BRAND ? BRAND.catTile(cat, 'Most projects here', 'sm') : ''}</div></section>`;
 }
 const home0 = H.home;
 H.home = () => { let h = home0 ? home0() : '';

@@ -397,11 +397,9 @@ while a market part loads, a heat line under the top bar, empty states that offe
 Projects · Firms · People), Sync and Settings under More, a thumb-reach Call (or Send) button on the lead report, whose Facts and
 Sequence open on a tap. **Contrast**: `node apps/sales-hub/tools/contrast.mjs <url of index.html> [routes]` checks every text run on each
 route in Day and Evening, desktop and phone, against WCAG AA and exits 1 on a failure.
-**Photography** (phase 2): `photos.js` (`window.BPH`, written by `node apps/sales-hub/tools/build-photos.mjs` from the image library) holds
-Bromic-sourced photographs only (w-, l-, p-, t-, d-, t2-, m-; never g- or v-), landscape, with a heater in the picture, grouped by category;
-`BRAND.photo(cat, seed)` picks one per page or card and every one is shown as "Example Bromic installation". They sit on report headers,
-the superyacht overview, project cards (thumbnails) and the lead report's rail. **Lead report**: a wide reading column (who and why, facts,
-sequence) and a sticky rail (example photo, window and meter, sizing with Send to HubSpot, the outdoor spaces as a schematic labelled
+**No photographs** (owner, 15 Dec 2026: they "take space and are not authentic"): phase 2's `photos.js` and `tools/build-photos.mjs` were
+deleted; iconography (below) takes their place. **Lead report**: a wide reading column (who and why, facts,
+sequence) and a sticky rail (category tile, window with the flame gauge and meter, sizing with Send to HubSpot, the outdoor spaces as a schematic labelled
 "Schematic, not a floor plan" beside the plan links, timeline); sources in a footer drawer. **Lists**: a slim segmented Commercial |
 Residential control; the More filters slide over from the right (Esc or a tap outside closes them); People and Firms are tables with
 sticky headers (Firms keeps a Cards view, `?fv=cards`) and a quick-view side panel (`BRAND.qvSet`, `[data-qv]`). **Data pictures**: a
@@ -410,8 +408,8 @@ market maps and the network on a dark canvas in both modes, pins and flame lines
 coverage rings per territory on Research coverage (research fresh, named person, in HubSpot). Motion stays 150–200 ms, meters fill,
 new cards glow once, and nothing moves under reduced motion.
 **Personal to each rep** (phase 3, `apps/sales-hub/mine.js`, loaded after `bd2.js`): Home opens on **My patch** (a greeting by the time
-of day with the rep's first name only once they typed it in the profile, never guessed; the patch is the pill bar's geography, with an
-example photo and one live count from the pipeline). **This week's heat**: with HubSpot connected, HubSpot's own count of BD Hub contacts
+of day with the rep's first name only once they typed it in the profile, never guessed; the patch is the pill bar's geography, shown as a badge
+with its market's emblem beside a category tile, and one live count from the pipeline). **This week's heat**: with HubSpot connected, HubSpot's own count of BD Hub contacts
 (`bromic_project` set) with sales activity in 7 days; always the Hub's `hs-sent` markers (team, yours, all time); without HubSpot the
 connect line, never a made-up number. **Flame badges** (six) are counted only from this rep's sends and pins. **Pinned** (`Pin` on every
 card, lead report and firm page; BDS kind `pin`, id `<rep name>|p:<id>` or `|f:<key>`, so a synced pin stays on its rep's Home): a
@@ -421,6 +419,29 @@ week), never individuals. **Profile** (tap the avatar): the name (`BDS.setMe`), 
 accent colour kept in `localStorage` `bromic-bd-profile` only: never uploaded, synced or sent; initials otherwise. **The pill bar follows
 the page** (`pageGeo()` in bd2.js): a report, network, lead report, desk page or a firm with work in one market shows that market (and
 city or territory) pressed, a firm in several shows none; the chosen geography only changes on a tap.
+**Iconography** (phase 4, owner, 15 Dec 2026: "Implement all changes"; `icons.js` in its one line style after Lucide, ISC; helpers in
+`brand.js`): Bromic's products (`BI.product`: Tungsten, Platinum, Eclipse, freestanding gas, the Affinity controller, the Smart-Heat app) and
+outdoor spaces (`BI.space`: terrace, rooftop, pool deck, courtyard, pergola, dining, bar, yacht deck, lawn, balcony); **category tiles**
+(`BRAND.catTile`, a large tinted tile with the category icon) on report headers, the superyacht overview, the lead report's rail and My patch;
+a **phase stepper** Design → Approved → Under construction → Fit-out → Opened (`BRAND.stepper`) on cards and the lead report; a **flame
+gauge** beside every spec-window meter that fills and heats as the window closes (`BRAND.gauge`); initials with a role icon and a
+**confidence ring** (solid Confirmed, outline Firm lead, dashed Likely; `BRAND.conf`); a **line emblem per market** (`BI.mkt`, never a flag
+or a map) as a place badge on reports and lead reports and as the My patch badge; the lead report's **spaces as pictograms** (icon, label,
+area, cover); line illustrations in empty states; an icon on every hero number; six distinct emblems for the flame badges; role icons inside
+network nodes. **One colour code**: category tints, flame for urgency only (closing windows, the gauge), steel for everything else; text always
+beside an icon; icons are symbols, not depictions.
+**Heater layout** (phase 4, `apps/sales-hub/layout.js`, `HLAY.block(p)` on the lead report's rail): "Sketch heater layout" opens a sheet where
+the rep drops, picks or pastes an image (plan, site plan or render) or loads an image address. `BZC.ask` (its `user` may now be content
+blocks) sends the image with the project's zones and the calculation model (coverage only from `data/product-facts.json`: Tungsten 2/3/4/6 kW
+65/100/130/160 ft², Platinum 4500W 143, Eclipse 121, freestanding gas 215 and ≤ 4 seats each) and asks for strict JSON (zones with polygons in
+0–1 image coordinates, area or null, cover, heaters with x, y, model, watts, mount, angle; `scale_known`, `image_width_ft`, notes). The page
+refuses out-of-range coordinates and models the Hub cannot size, then draws the zones and a heater symbol at each position over the image,
+coverage circles only when the scale is known, a legend of model × count per zone (with the calculation model's count where the area is known)
+and the controls (an Affinity Smart-Heat On/Off or Dimmer controller, the Eclipse controller for Eclipse, and the Bromic Smart-Heat app; never a
+switch), labelled "Indicative layout, not a design. Confirm with the drawings and a licensed electrician." Download PNG draws it in the browser.
+The image stays in the browser (an object URL), sent only with that one Claude request; never saved, synced or uploaded. Not connected →
+`BZC.connectLine('claude')`. An optional `apps/sales-hub/layouts.js` (`window.LAYOUTS[project id]`: summary, zones, src) is loaded on first use
+and shows a layout on file with its source; a missing file is fine. Not reviewed.
 
 **Upgrade, phase 1 (owner, 11 Dec 2026: "do all"; "enough information on every page, but simple"):** every screen leads with the
 next call; detail sits one tap away (collapsed, a side panel or the full report); one row of filters, the rest under **More**; plain words.

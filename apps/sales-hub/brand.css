@@ -261,17 +261,6 @@ html[data-theme="dark"] .fmx td.hm5{background:#E8E2DC;color:#131112}
 
 /* ======================= Phase 2: photography, reading and data pictures ======================= */
 /* A3 · Bromic photographs: header bands, card thumbnails, the lead report's example image. Always captioned as an example. */
-.phb{position:relative;margin:0 0 var(--s4);border-radius:var(--radius);overflow:hidden;background:var(--tile)}
-.phb img{display:block;width:100%;height:100%;object-fit:cover}
-.phb figcaption{position:absolute;right:10px;bottom:10px;font:600 11px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:rgba(19,17,18,.72);padding:6px 9px;border-radius:999px}
-.phb.hdr{height:clamp(160px,26vw,300px)}
-.phb.hdr:after{content:"";position:absolute;inset:auto 0 0;height:3px;background:var(--heat)}
-.phb.mood{height:150px;margin:0}
-.pjph{height:104px;margin:0 calc(-1 * var(--s3));overflow:hidden;background:var(--tile)}
-.pjph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .2s ease}
-.pj.pj4:hover .pjph img{transform:scale(1.03)}
-.pjph+.pjs{margin-top:0}
-@media (max-width:720px){.phb.hdr{height:150px;margin-bottom:var(--s3)}.pjph{height:88px}}
 
 /* B10 · the lead report as a magazine page: a wide reading column, a sticky rail, sources in a footer drawer */
 .magg{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:var(--s6);align-items:start}
@@ -293,7 +282,7 @@ html[data-theme="dark"] .fmx td.hm5{background:#E8E2DC;color:#131112}
   .magg{display:flex;flex-direction:column;gap:var(--s3)}.magl{display:contents}.magr{position:static;order:2}.rail{max-height:none;overflow:visible}
   .magl>.b1{order:1}.magl>.b2{order:3}.magl>.b3,.magl>[data-seqp]{order:4}.magl>*{order:5}.magl>.b1{order:1}
 }
-@media print{.magg{display:block}.magr{position:static}.rail{max-height:none}.phb.mood{display:none}}
+@media print{.magg{display:block}.magr{position:static}.rail{max-height:none}.ctile.mood{display:none}}
 
 /* C18 · the outdoor spaces as a schematic, never a plan */
 .zsch{margin:0}.zsch svg{display:block;width:100%;height:auto}
@@ -413,9 +402,6 @@ svg.net .nd.start text.sth{font:600 12px var(--sans);letter-spacing:.08em;text-t
 .t-patch .pgreet{font:400 clamp(28px,3.4vw,44px)/1.08 var(--serif);margin:4px 0 6px}
 .t-patch .pline{margin:0;font-size:var(--f16)}.t-patch .pline a{color:var(--ink);font-weight:600;text-decoration:none}.t-patch .pline a svg{vertical-align:-2px;margin-left:4px}
 .t-patch .pline a:hover{text-decoration:underline}
-.t-patch .pph{margin:0;position:relative;border-radius:var(--radius-s);overflow:hidden;height:140px;background:var(--paper-2)}
-.t-patch .pph img{width:100%;height:100%;object-fit:cover;display:block}
-.t-patch .pph figcaption{position:absolute;right:8px;bottom:8px;font:600 11px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:rgba(19,17,18,.72);padding:6px 9px;border-radius:999px}
 html[data-theme="dark"] .home .t-patch{background:radial-gradient(90% 140% at 0% 50%,rgba(239,65,35,.14),transparent 60%),var(--tile)}
 .mpb{appearance:none;border:0;background:none;padding:0;cursor:pointer;border-radius:50%;flex:none;min-height:0}
 .mav{width:56px;height:56px;border-radius:50%;object-fit:cover;display:grid;place-items:center;box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--acc,#EF4123)}
@@ -450,7 +436,94 @@ html[data-theme="dark"] .home .t-patch{background:radial-gradient(90% 140% at 0%
 .sbd td.n,.sbd th.n{text-align:right;font-variant-numeric:tabular-nums}
 .sbar{display:inline-block;vertical-align:middle;width:80px;height:6px;border-radius:3px;background:var(--line);overflow:hidden}.sbar i{display:block;height:100%;background:var(--heat)}
 @media (max-width:1100px){.home .t-heat,.home .t-badges,.home .t-pins{grid-column:span 6}.home .t-pins{grid-column:span 12}}
-@media (max-width:720px){.home .t-patch{grid-template-columns:1fr;padding:var(--s2)}.t-patch .pph{height:110px}.t-patch .ptx{gap:var(--s2)}.mav{width:48px;height:48px}.home .t-heat,.home .t-badges,.home .t-pins{grid-column:span 12}}
+@media (max-width:720px){.home .t-patch{grid-template-columns:1fr;padding:var(--s2)}.t-patch .ptx{gap:var(--s2)}.mav{width:48px;height:48px}.home .t-heat,.home .t-badges,.home .t-pins{grid-column:span 12}}
 @media print{.pinb,.pinrow{display:none}}
 .sbd{width:100%}.sbd td.pc{white-space:nowrap;padding-left:var(--s3)}.sbd td.pc span{display:inline-block;min-width:3.2em;text-align:right;margin-left:8px;font-variant-numeric:tabular-nums}
 .sbd th:nth-child(5){padding-left:var(--s3)}
+
+/* ---------- phase 4 · iconography in place of photographs (owner, 15 Dec 2026) ----------
+   One colour code: category tints (--cat-*), flame for urgency only, steel for everything else. Icons are symbols, always beside text. */
+.ini .bi{color:var(--steel)}
+.bi{color:inherit}
+/* category tile */
+.ctile{margin:0;display:flex;align-items:center;gap:var(--s2);padding:var(--s2) var(--s3);border-radius:var(--radius);background:color-mix(in srgb,var(--cat) 14%,var(--card));border:1px solid color-mix(in srgb,var(--cat) 35%,transparent);position:relative;overflow:hidden}
+.ctile .ci{flex:none;width:64px;height:64px;border-radius:16px;display:grid;place-items:center;background:color-mix(in srgb,var(--cat) 26%,var(--card));color:var(--ink)}
+.ctile figcaption{display:grid;gap:2px;min-width:0}.ctile figcaption .lbl{color:var(--steel)}.ctile figcaption b{font:400 var(--f20)/1.2 var(--serif);color:var(--ink)}
+.ctile.hdr{min-width:240px;max-width:340px}
+.ctile.mood{padding:var(--s2)}.ctile.mood .ci{width:56px;height:56px}
+.ctile.sm{padding:10px var(--s2)}.ctile.sm .ci{width:44px;height:44px;border-radius:12px}.ctile.sm .ci svg{width:28px;height:28px}.ctile.sm b{font-size:var(--f16)}
+.head.ovhd{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3)}.head.ovhd>.ctile{order:2}
+@media (max-width:720px){.ctile.hdr{min-width:0;max-width:none;width:100%}.ctile .ci{width:48px;height:48px}.ctile .ci svg{width:30px;height:30px}}
+/* place badge */
+.plb{display:inline-flex;align-items:center;gap:6px;padding:4px 10px 4px 6px;border:1px solid var(--line-2);border-radius:999px;font:600 var(--f12)/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);background:var(--card);vertical-align:middle}
+.plb .bi{color:var(--steel)}
+.head .plb{margin:6px 0 2px}
+/* phase stepper */
+.pstep{list-style:none;margin:var(--s1) 0 0;padding:0;display:flex;gap:4px;flex-wrap:wrap}
+.pstep li{display:inline-flex;align-items:center;gap:5px;padding:4px 8px;border-radius:999px;border:1px solid var(--line);color:var(--steel);font:600 var(--f12)/1 var(--sans)}
+.pstep li.done{color:var(--ink-2);border-color:var(--line-2)}
+.pstep li.cur{color:var(--ink);border-color:var(--ink);background:var(--paper-2)}
+.pstep.sm{gap:3px;margin:0}.pstep.sm li{padding:4px;border-radius:50%}.pstep.sm li span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.pstep.sm li.cur{padding:4px 8px 4px 5px;border-radius:999px}.pstep.sm li.cur span{position:static;width:auto;height:auto;clip:auto}
+/* flame gauge beside the meter: fills and heats as the window closes; flame only when urgent */
+.wbar{grid-template-columns:auto minmax(0,1fr);column-gap:8px;align-items:center}
+.wbar>.fgauge{grid-row:span 2}
+.fgauge{display:inline-grid;place-items:center;width:26px;height:26px}
+.fgauge .fo{fill:none;stroke:var(--line-2);stroke-width:1.6;stroke-linejoin:round}
+.fgauge .ff{fill:var(--steel);opacity:.5}
+.fgauge.g1 .ff{fill:#F7A541;opacity:.85}.fgauge.g2 .ff{fill:#F47A2E;opacity:1}.fgauge.g3 .ff{fill:#EF4123;opacity:1}
+.fgauge.g3 svg{filter:drop-shadow(0 0 5px rgba(239,65,35,.55))}
+.fgauge.g2 .fo,.fgauge.g3 .fo{stroke:#EF4123}
+/* confidence ring on initials: solid = Confirmed, outline = Firm lead, dashed = Likely */
+.ini.cf-c,.av.cf-c{box-shadow:0 0 0 2px var(--card),0 0 0 3.5px var(--ink)}
+.ini.cf-f,.av.cf-f{box-shadow:none;outline:1.5px solid var(--steel);outline-offset:2px}
+.ini.cf-l,.av.cf-l{box-shadow:none;outline:1.5px dashed var(--steel);outline-offset:2px}
+/* spaces pictograms */
+.sprow{list-style:none;margin:0 0 var(--s2);padding:0;display:grid;gap:8px}
+.sprow li{display:flex;gap:10px;align-items:center}.sprow .bi{flex:none;color:var(--steel)}
+.sprow b{display:block;font-size:var(--f14);font-weight:600}.sprow small{display:block;font-size:var(--f12);color:var(--steel)}
+/* hero icons and empty illustrations */
+.hnum>.hic{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;border:1px solid var(--line-2);color:var(--steel);margin-bottom:6px}
+.hnum>.hic.urg{color:#EF4123;border-color:rgba(239,65,35,.45)}
+.sprh .hnum>.hic{margin-left:auto}
+.empty:has(>.eil):before{display:none}
+.empty>.eil{flex:none;color:var(--steel);opacity:.9}
+/* My patch badge */
+.t-patch .pside{display:flex;flex-direction:column;gap:var(--s1)}
+.pbadge{display:flex;align-items:center;gap:var(--s2);padding:10px var(--s2);border:1px solid var(--line-2);border-radius:var(--radius);background:var(--card)}
+.pbadge .pem{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--acc,#EF4123);color:var(--ink)}
+.pbadge b{display:block;font:400 var(--f20)/1.2 var(--serif)}.pbadge small{display:block;font-size:var(--f12);color:var(--steel)}
+/* badge emblems: steel until lit; a lit badge is an achievement, not urgency, so it glows amber */
+.bdl .fl{color:var(--steel);opacity:.55}.bdl li.on .fl{color:#F7A541;opacity:1;filter:drop-shadow(0 0 6px rgba(247,165,65,.55))}
+/* network node role icons */
+svg.net .nic{pointer-events:none;opacity:.85}
+/* heater layout (layout.js) */
+.rlay .btn{width:100%;justify-content:center}
+.hlpre{border:1px solid var(--line);border-radius:var(--radius-s);padding:10px 12px;margin-bottom:var(--s1);font-size:var(--f14)}.hlpre ul{margin:6px 0;padding-left:18px}
+.hlm{position:fixed;inset:24px;z-index:71;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 24px 80px rgba(0,0,0,.35);overflow:auto;padding:var(--s4);opacity:0;transform:translateY(12px);transition:opacity .18s,transform .18s;outline:none}
+.hlm.on{opacity:1;transform:none}
+.hlm .qvx{position:absolute;top:12px;right:12px}
+.hlm h2{margin:6px 0 var(--s3)}
+.hlgrid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:var(--s4)}
+.hldrop{display:flex;gap:var(--s2);align-items:center;padding:var(--s3);border:1.5px dashed var(--line-2);border-radius:var(--radius);cursor:pointer;color:var(--ink-2)}
+.hldrop.over,.hldrop:focus-visible{border-color:var(--ink);background:var(--paper-2)}
+.hldrop b{display:block;color:var(--ink)}.hldrop small{display:block;font-size:var(--f12);color:var(--steel)}
+.hlurl{display:flex;gap:var(--s1)}.hlurl .inp{flex:1;min-width:0;min-height:44px;padding:10px 12px;border:1px solid var(--line-2);border-radius:var(--radius-s);background:var(--card);color:var(--ink);font:300 var(--f16)/1.3 var(--sans)}
+.hlz ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:var(--f14)}.hlz li{display:flex;gap:8px;align-items:center}.hlz .bi{color:var(--steel);flex:none}
+.hlgo{display:flex;gap:var(--s2);align-items:center;flex-wrap:wrap;margin:var(--s2) 0}
+.hlout{min-height:240px}
+.hlph{height:100%;min-height:240px;display:grid;place-items:center;align-content:center;gap:8px;border:1px solid var(--line);border-radius:var(--radius);color:var(--steel);text-align:center}
+.hlimg{position:relative;line-height:0;border-radius:var(--radius-s);overflow:hidden;border:1px solid var(--line)}
+.hlimg img{width:100%;height:auto;display:block}.hlimg svg{position:absolute;inset:0;width:100%;height:100%}
+.hlimg .hz{fill:rgba(79,113,135,.14);stroke:#4F7187;stroke-width:3;stroke-dasharray:10 6;vector-effect:non-scaling-stroke}
+.hlimg .hzl{fill:#131112;font-family:var(--sans);font-weight:600;paint-order:stroke;stroke:#fff;stroke-width:4px}
+.hlimg .hcv{fill:rgba(239,65,35,.10);stroke:rgba(239,65,35,.6);stroke-width:1.5;vector-effect:non-scaling-stroke}
+.hlimg .hh rect{fill:#F7A541;stroke:#fff;stroke-width:2;vector-effect:non-scaling-stroke}
+.hlfig{margin:0}.hlnote{display:flex;gap:6px;align-items:center;font-size:var(--f14);color:var(--ink-2);margin-top:var(--s1)}
+.hlleg{margin:var(--s2) 0;padding-left:0;list-style:none;display:grid;gap:var(--s2)}
+.hlleg>li{border-top:1px solid var(--line);padding-top:var(--s1)}.hlleg>li>b{display:block}.hlleg ul{list-style:none;margin:4px 0;padding:0}.hlleg ul li{display:flex;gap:6px;align-items:center}
+.hctl{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:var(--f14);color:var(--ink-2)}
+@media (max-width:900px){.hlm{inset:0;border-radius:0;padding:var(--s3) var(--s2)}.hlgrid{grid-template-columns:1fr}}
+.hic.sm{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;border:1px solid var(--line-2);color:var(--steel);margin-bottom:4px}
+.rgauge{display:flex;gap:8px;align-items:center;margin:var(--s1) 0 4px;font:600 var(--f12)/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--steel)}
+.ovnums>div>.hic.sm,.kstrip>*>.hic.sm{display:grid}

@@ -138,18 +138,19 @@ const heat = (p) => { const [wt, wcl] = wstat(p); if (p.s === 'R') return { pct:
   if (p.wc) return { pct: 92, lvl: 3, wt }; if (!p.yr) return { pct: 0, lvl: 0, wt };
   const a = p.yr - 1.5, b = p.yr - .5; if (NOW < a) return { pct: Math.max(4, 30 - (a - NOW) * 20), lvl: 0, wt };
   const f = Math.min(1, (NOW - a) / (b - a)); return { pct: Math.round(30 + f * 70), lvl: f > .75 ? 3 : f > .4 ? 2 : 1, wt }; };
-const wbar = (p, cls = '') => { const h = heat(p); return `<div class="wbar h${h.lvl}${cls ? ' ' + cls : ''}"><span class="wt">${esc(h.wt)}</span><span class="bar" role="img" aria-label="${esc(h.wt)}"><i style="--w:${h.pct}%"></i></span></div>`; };
+const wbar = (p, cls = '') => { const h = heat(p); return `<div class="wbar h${h.lvl}${cls ? ' ' + cls : ''}">${window.BRAND && BRAND.gauge ? BRAND.gauge(h.pct, h.lvl, h.wt) : ''}<span class="wt">${esc(h.wt)}</span><span class="bar" role="img" aria-label="${esc(h.wt)}"><i style="--w:${h.pct}%"></i></span></div>`; };
 const RSHORT = { arch: 'Architect', local: 'Architect', interiors: 'Interiors', landscape: 'Landscape', developer: 'Developer', operator: 'Operator', gc: 'Builder' };
 function card(p, o = {}) {
   const r = reach(p), c = r.c, k = catOf(p), BI = window.BI;
-  const whoL = c ? `<div class="pwho"><span class="ini" aria-hidden="true">${esc(ini(c.name))}${BI ? BI.role(c.role, 14) : ''}</span><div><b>${esc(c.name)}</b><small>${[RSHORT[c.role], c.title, c.firm].filter(Boolean).map(esc).join(' · ')}</small></div></div>`
+  const whoL = c ? `<div class="pwho"><span class="ini ${window.BRAND ? BRAND.conf(c.status) : ''}" title="${window.BRAND ? BRAND.CONFN[BRAND.conf(c.status)] : ''}">${esc(ini(c.name))}${BI ? BI.role(c.role, 14) : ''}</span><div><b>${esc(c.name)}</b><small>${[RSHORT[c.role], c.title, c.firm].filter(Boolean).map(esc).join(' · ')}</small></div></div>`
     : r.firm ? `<div class="pwho"><span class="ini" aria-hidden="true">${esc(ini(r.firm.n))}</span><div><b>${esc(r.firm.n)}</b><small>No person named yet</small></div></div>` : `<div class="pwho"><span class="ini" aria-hidden="true">?</span><div><b>No firm named yet</b><small>Ask the developer who designs the outdoor areas</small></div></div>`;
   const bd = `${H.tag ? H.tag(p, c) : ''}${isNew(p) ? '<span class="bdg nw" title="New since your last visit">New</span>' : ''}${p.ch ? `<span class="bdg chg" title="Changed in the build of ${esc(daTxt(p.ch.d))}">Changed</span>` : ''}`;
-  return `<article class="pj pj4${p.wc ? ' wc' : ''}${isNew(p) || p.ch ? ' fresh' : ''}" data-pid="${esc(p.id)}" style="--cat:var(--cat-${k})">${(() => { const f = window.BRAND && BRAND.photo(k, p.id); return f ? `<div class="pjph" title="${BRAND.CAP}"><img src="${f.th}" alt="" loading="lazy" decoding="async"></div>` : ''; })()}<i class="pjs" aria-hidden="true"></i>
+  return `<article class="pj pj4${p.wc ? ' wc' : ''}${isNew(p) || p.ch ? ' fresh' : ''}" data-pid="${esc(p.id)}" style="--cat:var(--cat-${k})"><i class="pjs" aria-hidden="true"></i>
    <div class="pjc">${BI ? BI.cat(k, 16) : ''}<span>${esc(catName(k, p))}</span><span class="sp"></span><span>${o.rank ? `#${o.rank} · ` : ''}${esc(CITY(p.city).city)}</span></div>
    <a class="pn" href="#/p/${p.id}">${esc(p.n)}</a>
    ${p.why ? `<p class="pky">${esc(p.why)}</p>` : ''}
    ${wbar(p)}
+   ${p.s !== 'R' && p.ph && window.BRAND ? BRAND.stepper(p.ph, 'sm') : ''}
    ${whoL}
    <div class="pjf"><div class="pkb">${bd}</div><a class="btn" href="#/p/${p.id}">Open lead${BI ? BI.svg('arrow', 14) : ''}</a></div></article>`;
 }
@@ -530,6 +531,9 @@ const zoneSvg = (p) => { const z = p.zones || []; if (!z.length) return '<p clas
       out += `<g class="zs ${cv}"><rect x="${x.toFixed(1)}" y="${y}" width="${w.toFixed(1)}" height="${rh}" rx="6"/><text x="${(x + 10).toFixed(1)}" y="${y + 22}" class="zk">${esc(q.k)}</text><text x="${(x + 10).toFixed(1)}" y="${y + 40}" class="zl">${esc(String(q.label).slice(0, Math.max(6, Math.floor(w / 7.2))))}</text>${q.area ? `<text x="${(x + w - 10).toFixed(1)}" y="${y + rh - 10}" class="za" text-anchor="end">${q.area} m²</text>` : ''}</g>`; x += w + G; });
     y += rh + G; }
   return `<figure class="zsch"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Schematic of the outdoor spaces, not a floor plan">${out}</svg><figcaption>Schematic, not a floor plan. <span class="zlg"><i class="covered"></i>covered <i class="partly"></i>partly <i class="open"></i>open</span></figcaption></figure>`; };
+// The spaces as pictograms (phase 4): one icon per zone with its label and area, beside the schematic.
+const spaceRow = (p) => { const z = p.zones || []; if (!z.length) return '';
+  return `<ul class="sprow">${z.map((q) => `<li>${window.BI ? BI.space(q, 22) : ''}<span><b>${esc(q.label)}</b><small>${+q.area > 0 ? ((SH.markets.find((m) => m.id === p.m) || {}).units === 'imperial' ? Math.round(+q.area * 10.7639).toLocaleString() + ' ft²' : Math.round(+q.area).toLocaleString() + ' m²') : 'area not published'} · ${esc((COVER[q.cover] || COVER.partly)[0].toLowerCase())}</small></span></li>`).join('')}</ul>`; };
 function spr(id) {
   const p = PJ(id); if (!p) return '<p class="empty">Project not found.</p>' + homeBtn;
   LASTM = p.m;
@@ -539,11 +543,11 @@ function spr(id) {
   const lp = r.c;
   // 1 · Who and why now
   const who1 = `<section class="blk b1"><div class="blkh"><span class="bn">1</span><h2>Who and why now</h2></div>
-   <div class="g2 b1g"><div class="b1p">${lp ? `<div class="wp"><div class="av">${esc(ini(lp.name))}</div><div><b>${esc(lp.name)}</b> ${ev(lp.status)}<div class="t">${[lp.title, lp.firm].filter(Boolean).map(esc).join(' · ')}</div>${H.person ? H.person(lp, p) : ''}</div></div>`
+   <div class="g2 b1g"><div class="b1p">${lp ? `<div class="wp"><div class="av ${window.BRAND ? BRAND.conf(lp.status) : ''}">${esc(ini(lp.name))}</div><div><b>${esc(lp.name)}</b> ${ev(lp.status)}<div class="t">${[lp.title, lp.firm].filter(Boolean).map(esc).join(' · ')}</div>${H.person ? H.person(lp, p) : ''}</div></div>`
       : r.firm ? `<div class="wp"><div class="av fa">${esc(ini(r.firm.n))}</div><div><b>${esc(r.firm.n)}</b><div class="t">No person named yet: ask for the ${esc(((ROLES.find((x) => x[0] === ((p.firms.find((f) => FIRM.get(f[1]) === r.firm) || ['arch'])[0])) || ROLES[0])[2]).split(/,| or /)[0].toLowerCase())}</div></div></div>`
       : `<p class="t">No firm named yet: ${esc(p.first || 'ask the developer who designs the outdoor areas')}</p>`}${acts(p, r, true)}${ext('who')}</div>
     <div class="b1w"><p class="why big">${esc(p.why || p.first || vt)}</p></div></div></section>`;
-  const winCard = `<section class="rc rwin"><div class="b1d"><div><span class="lbl">Opening</span><b>${esc(when(p))}</b><small>${esc(p.open || 'not published')}</small></div><div><span class="lbl">Spec window</span><b class="${wcl === 'now' ? 'hot' : ''}">${esc(wt)}</b><small>Heat is decided 18 to 6 months before opening</small></div></div>${meter(p)}</section>`;
+  const winCard = `<section class="rc rwin"><div class="b1d"><div><span class="lbl">Opening</span><b>${esc(when(p))}</b><small>${esc(p.open || 'not published')}</small></div><div><span class="lbl">Spec window</span><b class="${wcl === 'now' ? 'hot' : ''}">${esc(wt)}</b><small>Heat is decided 18 to 6 months before opening</small></div></div>${(() => { const h = heat(p); return p.s !== 'R' && window.BRAND ? `<div class="rgauge">${BRAND.gauge(h.pct, h.lvl, h.wt)}<span>${esc(h.wt)}</span></div>` : ''; })()}${meter(p)}</section>`;
   // 3 · Proposed sequence
   const seq = ext('seq') || `<section class="blk b3"><div class="blkh"><span class="bn">3</span><h2>Proposed sequence</h2></div><pre class="mailx">${esc(email(p))}</pre></section>`;
   // 2 · Project facts
@@ -565,14 +569,15 @@ function spr(id) {
   return `<div class="crumbs noprint">${homeBtn}<a class="btn" href="#/pipe/${p.city}/hot">← ${esc(c.city)}</a><span class="sp"></span><button class="btn" onclick="print()">${IC.print} Print or PDF</button></div>
   <article class="spr spr4">
   <div class="sprh"><div><div class="lbl">Lead report · ${esc(c.city)}${zname ? ' · ' + esc(zname) : ''} · ${esc(mk.n)}</div><h1>${esc(p.n)}${newDot(p)}</h1><div class="sub">${esc(p.a)}</div>
-   <div class="ptags" style="margin-top:10px"><span class="vchip ${vc}">${vt}</span>${phChip(p)}${H.tag ? H.tag(p, lp) : ''}</div></div>
+   <div class="ptags" style="margin-top:10px">${window.BRAND ? BRAND.place(p.m, c.city) : ''}<span class="vchip ${vc}">${vt}</span>${p.s === 'R' || !window.BRAND || !p.ph ? phChip(p) : ''}${H.tag ? H.tag(p, lp) : ''}</div>${p.s !== 'R' && window.BRAND && p.ph ? BRAND.stepper(p.ph) : ''}</div>
    ${(() => { const m = mo(p); return `<div class="hnum${wcl === 'now' ? ' hot' : ''}">${p.s === 'R' ? '<b>Open</b><span>opened: a retrofit conversation</span>' : m == null ? `<b>TBC</b><span>opening not published · ${esc(wt)}</span>` : m < 0 ? `<b>${esc(String(p.open || 'Past'))}</b><span>published opening has passed</span>` : `<b>${m}</b><span>months to opening · ${esc(wt)}</span>`}</div>`; })()}</div>
   <div class="magg"><div class="magl">${who1}${facts.replace(/<section class="rc rtl">[\s\S]*$/, '')}${seq}</div>
    <aside class="magr" aria-label="At a glance"><div class="rail">
-    ${window.BRAND ? BRAND.band(catOf(p), p.id, 'mood') : ''}
+    ${window.BRAND ? BRAND.catTile(catOf(p), c.city + ' · ' + mk.n, 'mood') : ''}
     ${winCard}
     <section class="rc rsz"><h3>Sizing</h3><p>${esc(sz.txt)}</p><div class="racts noprint"><a class="btn" href="#/p/${p.id}/proposal">${IC.doc} Sizing &amp; proposal</a>${p.s !== 'R' ? `<button type="button" class="btn" data-fabsend>${window.BI ? BI.svg('send', 16) : ''} Send to HubSpot</button>` : ''}</div></section>
-    <section class="rc rzs"><h3>Outdoor spaces</h3>${zoneSvg(p)}${planBlock(p)}</section>
+    <section class="rc rzs"><h3>Outdoor spaces</h3>${spaceRow(p)}${zoneSvg(p)}${planBlock(p)}</section>
+    ${window.HLAY ? HLAY.block(p) : '<section class="rc rlay" data-hlay="' + esc(p.id) + '"></section>'}
     ${(facts.match(/<section class="rc rtl">[\s\S]*$/) || [''])[0]}
    </div></aside></div>
   <footer class="magf">${sources}</footer>
