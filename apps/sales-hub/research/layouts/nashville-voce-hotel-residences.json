@@ -1,0 +1,72 @@
+{
+ "id": "nashville-voce-hotel-residences",
+ "name": "Voce Hotel & Residences",
+ "city": "nashville",
+ "market": "us",
+ "image": "nashville-voce-hotel-residences.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://nashvillelifestyles.com/downloads/59511/download/Pool.jpg",
+ "image_page_url": "https://nashvillelifestyles.com/living/voce-introduces-homeownership-powered-by-hospitality-as-the-/",
+ "image_credit": "VOCE rooftop pool rendering (Vastland), via Nashville Lifestyles",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Rooftop pool cabanas (west end)",
+   "polygon": [
+    [
+     0,
+     0.4
+    ],
+    [
+     0.385,
+     0.405
+    ],
+    [
+     0.385,
+     0.54
+    ],
+    [
+     0,
+     0.545
+    ]
+   ],
+   "area_ft2": 300,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 0.85,
+   "count": 4,
+   "calc": "300 ÷ (100 × 1.0 × 0.85) = 3.5 → 4",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.06,
+     "y": 0.402,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.15,
+     "y": 0.402,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.255,
+     "y": 0.406,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.34,
+     "y": 0.406,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "low",
+ "notes": "Developer rendering of the 25th-floor rooftop pool deck (Nashville Lifestyles: resort-style pool, private cabanas, restaurant and lounge). Two curtained cabana frames sit at the west end; their area (about 300 ft²) is an estimate from the sofas. Tungsten 3000 W surface-mounted on the cabana frames, two per cabana. The open loungers and daybeds around the pool are left unheated; the rooftop restaurant terrace is not shown. Indicative layout, not a design."
+}

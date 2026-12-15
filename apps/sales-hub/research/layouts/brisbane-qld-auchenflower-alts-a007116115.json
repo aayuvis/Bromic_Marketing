@@ -1,0 +1,128 @@
+{
+ "id": "brisbane-qld-auchenflower-alts-a007116115",
+ "name": "Alterations and additions, Auchenflower (A007116115)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-auchenflower-alts-a007116115.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=F0F47BF143935F461A81D669137D3DD2&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007116115&type=plan_development_apps",
+ "image_credit": "Matt Bradley Designs, approved plans (WD-10 New First Floor), via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 138.6,
+ "image_height_ft": 107.9,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "New covered deck along the living room (about 13.6 x 3.0 m)",
+   "polygon": [
+    [
+     0.636,
+     0.472
+    ],
+    [
+     0.957,
+     0.472
+    ],
+    [
+     0.957,
+     0.56
+    ],
+    [
+     0.636,
+     0.56
+    ]
+   ],
+   "area_ft2": 444,
+   "area_basis": "scale bar",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 4,
+   "calc": "444 ÷ (130 × 1.1 × 0.85) = 3.7 → 4",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.68,
+     "y": 0.51,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.76,
+     "y": 0.51,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.84,
+     "y": 0.51,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.92,
+     "y": 0.51,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Indicative character pergola (design TBC, about 6.0 x 7.1 m)",
+   "polygon": [
+    [
+     0.041,
+     0.216
+    ],
+    [
+     0.187,
+     0.216
+    ],
+    [
+     0.187,
+     0.431
+    ],
+    [
+     0.041,
+     0.431
+    ]
+   ],
+   "area_ft2": 461,
+   "area_basis": "scale bar",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 4,
+   "calc": "461 ÷ (160 × 1.0 × 0.85) = 3.4 → 4",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.075,
+     "y": 0.27,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.153,
+     "y": 0.27,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.075,
+     "y": 0.38,
+     "angle_deg": -45
+    },
+    {
+     "x": 0.153,
+     "y": 0.38,
+     "angle_deg": -135
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 8,
+ "confidence": "medium",
+ "notes": "Scaled from the drawing's 1:100 scale bar (about 39.4 px a metre on the render); the deck is labelled 'new covered deck' on the roof plan (sheet WD-11) and drawn raked here, so taken as covered. The pergola is marked 'indicative, design TBC' and taken as partly covered with heaters on its beams; its size will move with the design. Brisbane evenings taken as cool."
+}

@@ -1,0 +1,126 @@
+{
+ "id": "berlin-nyx-hotel-berlin-ocean",
+ "name": "NYX Hotel Berlin Ocean (Ocean Berlin marine centre)",
+ "city": "berlin",
+ "market": "de",
+ "image": "berlin-nyx-hotel-berlin-ocean.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://entwicklungsstadt.de/wp-content/uploads/2024/12/Ocean-Berlin-%C2%A9-Foto-Ozean-Berlin-CWB-GmbH-4.jpg",
+ "image_page_url": "https://www.entwicklungsstadt.de/ocean-berlin-169-zimmer-ueber-millionen-litern-wasser/",
+ "image_credit": "Ocean Berlin rendering (Ozean Berlin CWB GmbH), via Entwicklungsstadt Berlin",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Rooftop terrace under the roof overhang (bay side)",
+   "polygon": [
+    [
+     0.2891,
+     0.4167
+    ],
+    [
+     0.3477,
+     0.2431
+    ],
+    [
+     0.4531,
+     0.1667
+    ],
+    [
+     0.5625,
+     0.1042
+    ],
+    [
+     0.6055,
+     0.1528
+    ],
+    [
+     0.6055,
+     0.1806
+    ],
+    [
+     0.5234,
+     0.1528
+    ],
+    [
+     0.4531,
+     0.1944
+    ],
+    [
+     0.3516,
+     0.2986
+    ],
+    [
+     0.293,
+     0.4306
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 10,
+   "calc": "900 ÷ (130 × 1.0 × 0.7) = 9.9 → 10",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.3074,
+     "y": 0.3623,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3283,
+     "y": 0.3091,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3493,
+     "y": 0.2558,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3818,
+     "y": 0.2285,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4157,
+     "y": 0.2044,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4496,
+     "y": 0.1803,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4843,
+     "y": 0.1596,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.519,
+     "y": 0.1393,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5537,
+     "y": 0.119,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5859,
+     "y": 0.1388,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Rendering shows a set-back top storey behind a glass balustrade under a cantilevered roof, read here as the published rooftop terrace over the Rummelsburger Bucht. Area (about 900 ft² of terrace under the overhang) is an estimate; heaters surface-mounted to the overhang soffit. The hotel garden and the restaurant terrace are not visible and not sized. Indicative layout, not a design."
+}

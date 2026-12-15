@@ -1,0 +1,74 @@
+{
+ "id": "brisbane-qld-wilston-alts-a007126459",
+ "name": "Alterations and additions, Wilston (A007126459)",
+ "city": "brisbane",
+ "market": "east",
+ "image": "brisbane-qld-wilston-alts-a007126459.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=66E19D140B5833BBB3327C878C546F0B&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007126459&type=plan_development_apps",
+ "image_credit": "Project architect's approved plans (A205, upper floor level proposed), Brisbane City Council Development.i record",
+ "scale_known": true,
+ "climate": "mild",
+ "image_width_ft": 65,
+ "image_height_ft": 40.8,
+ "zones": [
+  {
+   "label": "Upper deck (new extension and existing deck)",
+   "polygon": [
+    [
+     0.3295,
+     0.3571
+    ],
+    [
+     0.8423,
+     0.3571
+    ],
+    [
+     0.8423,
+     0.6837
+    ],
+    [
+     0.3295,
+     0.6837
+    ]
+   ],
+   "area_ft2": 444,
+   "area_basis": "dimensions",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 4,
+   "calc": "444 ÷ (130 × 1.0 × 1.0) = 3.4 → 4",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.4128,
+     "y": 0.5204,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5897,
+     "y": 0.4388,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5897,
+     "y": 0.6082,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.75,
+     "y": 0.5204,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "medium",
+ "notes": "Sheet is 1:100 at A3; the new deck extension is 3,490 mm wide (4,140 mm of tiles) and joins the existing deck, about 10.2 x 4.1 m together, about 444 ft² excluding the new spa. 'Ex beam above' lines suggest a framed cover over the deck: treated as partly covered, heaters on the beams. Brisbane winter evenings treated as mild. Client and address cropped out. Indicative only."
+}

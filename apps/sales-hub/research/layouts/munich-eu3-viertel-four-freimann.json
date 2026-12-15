@@ -1,0 +1,159 @@
+{
+ "id": "munich-eu3-viertel-four-freimann",
+ "name": "VIERTEL FOUR Campus Freimann",
+ "city": "munich",
+ "market": "de",
+ "image": "munich-eu3-viertel-four-freimann.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://stadt.muenchen.de/dam/jcr:5683024d-36a9-431e-95e0-031d4974c048/SkaliertBildViertel4Final.jpg",
+ "image_page_url": "https://stadt.muenchen.de/lhm-ms-wirtschaftsfoerderung/standort-muenchen/gewerbeflaechen-immobilien/gewerbeflaechen-angebote/buero-gewerbestandorte-Viertel_Four.html",
+ "image_credit": "Developer's campus visualisation as published on the City of Munich economic development office's listing",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Café terrace on the campus green (under umbrellas)",
+   "polygon": [
+    [
+     0.6897,
+     0.8057
+    ],
+    [
+     0.7001,
+     0.7432
+    ],
+    [
+     0.7699,
+     0.7168
+    ],
+    [
+     0.8402,
+     0.7881
+    ],
+    [
+     0.8402,
+     0.8809
+    ],
+    [
+     0.7601,
+     0.8955
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7,
+   "count": 5,
+   "calc": "500 ÷ (143 × 1.0 × 0.7) = 5.0 → 5",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.7448,
+     "y": 0.7344,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.7699,
+     "y": 0.7607,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.795,
+     "y": 0.7881,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8201,
+     "y": 0.8145,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8451,
+     "y": 0.8418,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 24
+  },
+  {
+   "label": "Upper terrace, centre building (recessed under the floor above)",
+   "polygon": [
+    [
+     0.4798,
+     0.4297
+    ],
+    [
+     0.7148,
+     0.4297
+    ],
+    [
+     0.7148,
+     0.4697
+    ],
+    [
+     0.4798,
+     0.4697
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 8,
+   "calc": "800 ÷ (130 × 1.1 × 0.7) = 8.0 → 8",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.4951,
+     "y": 0.4336,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.524,
+     "y": 0.4336,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5529,
+     "y": 0.4336,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5818,
+     "y": 0.4336,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6112,
+     "y": 0.4336,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6401,
+     "y": 0.4336,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.669,
+     "y": 0.4336,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6979,
+     "y": 0.4336,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "Rendering, no scale. Research gives about 1,000 m² of roof terraces and balconies across the campus; only what is in view is sized. Café terrace under umbrellas on the right: about six tables in view, estimated 24 seats = 500 ft², treated as partly covered, Platinum on the building façade above it. Upper terrace of the centre building (people at the railing, recessed under the floor above): estimated 25 m x 3 m = about 800 ft², treated as covered, Tungsten recessed in the soffit. Munich winter evenings treated as cold. Indicative only."
+}

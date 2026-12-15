@@ -1,0 +1,132 @@
+{
+ "id": "denver-hifi-flatiron-crossing",
+ "name": "HiFi at FlatIron Crossing (incl. NOVEL HiFi)",
+ "city": "denver",
+ "market": "us",
+ "image": "denver-hifi-flatiron-crossing.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://assets.macerichepicenter.com/FileManager/Property/Albums/FlatIronCrossing/10786/Crossing-Retail-renderings_V20_28.04_2200x1040.jpg",
+ "image_page_url": "https://www.flatironcrossing.com/hifi",
+ "image_credit": "Rendering © Macerich / FlatIron Crossing (HiFi district)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "HiFi timber pavilion: communal tables under the solid roof, open sides",
+   "polygon": [
+    [
+     0.1,
+     0.71
+    ],
+    [
+     0.1571,
+     0.574
+    ],
+    [
+     0.6,
+     0.5816
+    ],
+    [
+     0.6,
+     0.71
+    ]
+   ],
+   "area_ft2": 1938,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.77,
+   "count": 16,
+   "calc": "1938 ÷ (160 × 1.1 × 0.7) = 15.7 → 16",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.1643,
+     "y": 0.3097,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2243,
+     "y": 0.3097,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2843,
+     "y": 0.3097,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3443,
+     "y": 0.3097,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.405,
+     "y": 0.3097,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.465,
+     "y": 0.3097,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.525,
+     "y": 0.3097,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5857,
+     "y": 0.3097,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1857,
+     "y": 0.3958,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2407,
+     "y": 0.3958,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2957,
+     "y": 0.3958,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3507,
+     "y": 0.3958,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4057,
+     "y": 0.3958,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4607,
+     "y": 0.3958,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5157,
+     "y": 0.3958,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5714,
+     "y": 0.3958,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 16,
+ "confidence": "low",
+ "notes": "Laid out on Macerich's HiFi rendering of the district's timber pavilion, not a scaled drawing. The pavilion is taken as about 18 m by 10 m (180 m², estimated from the tables and people) under a solid timber roof with open sides; Tungsten heaters fix to the underside of the roof beams in two rows over the tables. The open plaza in front and the restaurant frontage are left out. Broomfield evenings are treated as cold. Confirm the pavilion's size and roof structure with the site plan."
+}

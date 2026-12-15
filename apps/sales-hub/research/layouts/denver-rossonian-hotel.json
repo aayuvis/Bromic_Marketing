@@ -1,0 +1,135 @@
+{
+ "id": "denver-rossonian-hotel",
+ "name": "The Rossonian Hotel redevelopment",
+ "city": "denver",
+ "market": "us",
+ "image": "denver-rossonian-hotel.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://milehighcre.com/wp-content/uploads/2026/06/Screenshot-2026-06-02-at-11.59.45-AM-1024x545.png",
+ "image_page_url": "https://milehighcre.com/denver-advances-15-5m-tif-package-for-historic-rossonian-redevelopment/",
+ "image_credit": "Rossonian redevelopment aerial render (via Mile High CRE), cropped to the terrace and enlarged",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Annex podium terrace with lounge seating (above the historic Rossonian)",
+   "polygon": [
+    [
+     0.4773,
+     0.5893
+    ],
+    [
+     0.6364,
+     0.5321
+    ],
+    [
+     0.7443,
+     0.5679
+    ],
+    [
+     0.7443,
+     0.6286
+    ],
+    [
+     0.5341,
+     0.7107
+    ],
+    [
+     0.4773,
+     0.6821
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 15,
+   "calc": "1200 ÷ (143 × 0.85 × 0.7) = 14.1 → 15",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.5727,
+     "y": 0.5625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6114,
+     "y": 0.5625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6489,
+     "y": 0.5625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6875,
+     "y": 0.5625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.725,
+     "y": 0.5625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4966,
+     "y": 0.6214,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5341,
+     "y": 0.6214,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5727,
+     "y": 0.6214,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6114,
+     "y": 0.6214,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6489,
+     "y": 0.6214,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6875,
+     "y": 0.6214,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.725,
+     "y": 0.6214,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4966,
+     "y": 0.6804,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5341,
+     "y": 0.6804,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5727,
+     "y": 0.6804,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 15,
+ "confidence": "low",
+ "notes": "Aerial render from the city's TIF materials: the new annex steps back above the historic Rossonian, leaving a planted podium terrace with lounge seating. Only the seating part is heated, about 1,200 ft², an estimate from the render (no scale). Open to the sky, so Platinum 4500W on the annex wall and slim posts at the planter edge. The Welton St restaurant patio is not legible at this scale."
+}

@@ -1,0 +1,170 @@
+{
+ "id": "los-d3-oc-fashion-island-villas-expansion",
+ "name": "Villas of Fashion Island expansion (800 San Clemente Dr)",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-d3-oc-fashion-island-villas-expansion.jpg",
+ "image_kind": "landscape plan",
+ "image_source_url": "https://ecms.newportbeachca.gov/Web/0/edoc/3193330/plans.pdf#page=16",
+ "image_page_url": "https://www.newportbeachca.gov/pln/ZA_Staff_Action/Archive/2025/11-07-2025.pdf",
+ "image_credit": "Burton landscape architecture / MVE for Irvine Company Apartment Development, sheet L01 (project plans, City of Newport Beach PA2025-0131)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Courtyard dining under pergola",
+   "polygon": [
+    [
+     0.685,
+     0.213
+    ],
+    [
+     0.83,
+     0.213
+    ],
+    [
+     0.83,
+     0.28
+    ],
+    [
+     0.685,
+     0.28
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 4,
+   "calc": "400 ÷ (130 × 1.0 × 0.85) = 3.6 → 4",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.711,
+     "y": 0.23,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.748,
+     "y": 0.261,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.785,
+     "y": 0.23,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.815,
+     "y": 0.261,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Courtyard fire-table dining",
+   "polygon": [
+    [
+     0.696,
+     0.322
+    ],
+    [
+     0.815,
+     0.322
+    ],
+    [
+     0.815,
+     0.435
+    ],
+    [
+     0.696,
+     0.435
+    ]
+   ],
+   "area_ft2": 350,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.722,
+   "count": 3,
+   "calc": "350 ÷ (215 × 0.85 × 0.85) = 2.3 → 3; seats 12 ÷ 4 = 3 → 3",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.717,
+     "y": 0.409,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.794,
+     "y": 0.409,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.756,
+     "y": 0.335,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat On/Off + Bromic Smart-Heat app",
+   "seats": 12
+  },
+  {
+   "label": "Courtyard lounge (sofas)",
+   "polygon": [
+    [
+     0.704,
+     0.619
+    ],
+    [
+     0.811,
+     0.619
+    ],
+    [
+     0.811,
+     0.723
+    ],
+    [
+     0.704,
+     0.723
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.722,
+   "count": 3,
+   "calc": "400 ÷ (215 × 0.85 × 0.85) = 2.6 → 3; seats 8 ÷ 4 = 2 → 3",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.71,
+     "y": 0.635,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.806,
+     "y": 0.635,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.756,
+     "y": 0.717,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat On/Off + Bromic Smart-Heat app",
+   "seats": 8
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Landscape plan sheet L01 has no scale readable at this resolution, so areas are estimates from the seating drawn (dining table for about 10 plus two side tables under the pergola; a fire table with about 12 seats; four sofas). The pergola over the north dining area is taken as partly covered (surface-mounted Tungsten on its beams); the fire-table dining and sofa lounge have no structure, so they get freestanding gas, counted by the 4-seats-a-heater rule. The pool deck loungers are not heated. Newport Beach winter evenings taken as cool. Seat counts read from the furniture drawn."
+}

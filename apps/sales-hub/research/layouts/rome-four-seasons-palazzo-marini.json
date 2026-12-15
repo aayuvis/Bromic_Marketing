@@ -1,0 +1,100 @@
+{
+ "id": "rome-four-seasons-palazzo-marini",
+ "name": "Four Seasons Hotel Rome at Palazzo Marini",
+ "city": "rome",
+ "market": "it",
+ "image": "rome-four-seasons-palazzo-marini.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://img.theopeninglist.com/storage/v1/object/public/hotels/Europe/Italy/Rome/Four%20Seasons/Four-Seasons-Rome-Palazzo-della-Rovere.jpg",
+ "image_page_url": "https://theopeninglist.com/hotel/four-seasons-rome",
+ "image_credit": "Four Seasons Hotel Rome courtyard render (Four Seasons), via The Opening List",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Courtyard dining under umbrellas along the arcade",
+   "polygon": [
+    [
+     0.2786,
+     0.5639
+    ],
+    [
+     0.9214,
+     0.5424
+    ],
+    [
+     0.9214,
+     0.6874
+    ],
+    [
+     0.7143,
+     0.6982
+    ],
+    [
+     0.4286,
+     0.6874
+    ],
+    [
+     0.2786,
+     0.6874
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.7225,
+   "count": 8,
+   "calc": "1000 ÷ (215 × 0.85 × 0.85) = 6.4 → 7; seats 32 ÷ 4 = 8 → 8",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.3036,
+     "y": 0.6445,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3821,
+     "y": 0.6498,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4607,
+     "y": 0.6445,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5429,
+     "y": 0.6445,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6214,
+     "y": 0.6498,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7036,
+     "y": 0.6445,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7857,
+     "y": 0.6498,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8714,
+     "y": 0.6445,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 32
+  }
+ ],
+ "total_heaters": 8,
+ "confidence": "low",
+ "notes": "Courtyard render published for Four Seasons Hotel Rome (image titled Palazzo della Rovere): about ten dining tables under umbrellas along an arcade, orange trees and a fountain. Area and the 32 seats are estimates counted from the render (no scale). The palazzo is historic, so freestanding gas between the tables avoids fixings in listed walls; the 4-seats-per-heater rule sets the count (32 ÷ 4 = 8). Upper terraces and the piazza seating are separate zones not shown."
+}

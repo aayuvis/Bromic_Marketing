@@ -1,0 +1,205 @@
+{
+ "id": "greek-cee-silversands-mykonos",
+ "name": "Silversands Mykonos (ORA Hospitality flagship)",
+ "city": "greek-islands",
+ "market": "cee",
+ "image": "greek-cee-silversands-mykonos.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://hotelonline-csp.nyc3.digitaloceanspaces.com/articles/01a11713-6302-73aa-b22b-a3ffd1450025/featured_image/ora-hospitality-mykonos-10072026.jpeg",
+ "image_page_url": "https://www.hotel-online.com/news/ora-hospitality-to-launch-new-luxury-lifestyle-brand-with-2027-flagship-opening-on-mykonos",
+ "image_credit": "Pool and bar rendering, ORA Hospitality (Rockwell Group), via Hotel Online",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Pool bar under the central overhang",
+   "polygon": [
+    [
+     0.3719,
+     0.4796
+    ],
+    [
+     0.6281,
+     0.4796
+    ],
+    [
+     0.6281,
+     0.6399
+    ],
+    [
+     0.3719,
+     0.6399
+    ]
+   ],
+   "area_ft2": 646,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 5,
+   "calc": "646 ÷ (130 × 1.1 × 1.0) = 4.5 → 5",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.4156,
+     "y": 0.4726,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4578,
+     "y": 0.4726,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.4726,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5422,
+     "y": 0.4726,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5844,
+     "y": 0.4726,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "West dining terrace under the timber pergola",
+   "polygon": [
+    [
+     0,
+     0.4796
+    ],
+    [
+     0.3164,
+     0.4796
+    ],
+    [
+     0.3164,
+     0.6442
+    ],
+    [
+     0,
+     0.6596
+    ]
+   ],
+   "area_ft2": 753,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 6,
+   "calc": "753 ÷ (130 × 1.0 × 1.0) = 5.8 → 6",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.0359,
+     "y": 0.4754,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0867,
+     "y": 0.4754,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1359,
+     "y": 0.4754,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1867,
+     "y": 0.4754,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2359,
+     "y": 0.4754,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2867,
+     "y": 0.4754,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "East dining terrace under the timber pergola",
+   "polygon": [
+    [
+     0.6836,
+     0.4796
+    ],
+    [
+     1,
+     0.4796
+    ],
+    [
+     1,
+     0.6596
+    ],
+    [
+     0.6836,
+     0.6442
+    ]
+   ],
+   "area_ft2": 753,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 6,
+   "calc": "753 ÷ (130 × 1.0 × 1.0) = 5.8 → 6",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.7133,
+     "y": 0.4754,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7641,
+     "y": 0.4754,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8133,
+     "y": 0.4754,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8641,
+     "y": 0.4754,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9133,
+     "y": 0.4754,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9641,
+     "y": 0.4754,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 17,
+ "confidence": "low",
+ "notes": "Rendering of the pool, bar and dining terraces; no plan was found, so each area is an estimate (pool bar about 60 m², each pergola terrace about 70 m²). The bar sits under a solid overhang (covered); the two dining terraces are under slatted timber pergolas (partly covered), with heaters surface-mounted to the pergola beams on the outer edge, over the tables. Coastal variant for the salt-laden Aegean site. The event lawn, suite terraces and the other venues named in the research are not shown. Mykonos shoulder-season evenings taken as mild. Indicative only."
+}

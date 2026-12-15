@@ -1,0 +1,111 @@
+{
+ "id": "lake-res-como-cernobbio-residences",
+ "name": "Lake-view residences, Como–Cernobbio road",
+ "city": "lake-como",
+ "market": "it",
+ "image": "lake-res-como-cernobbio-residences.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://media.rightmove.co.uk/dir/property-photo/7d0ecdd1b/90359922/7d0ecdd1b1472162c9d3abd36873169f_max_656x437.jpeg",
+ "image_page_url": "https://www.rightmove.co.uk/properties/90359922",
+ "image_credit": "Developer visual of a private roof terrace (listing on Rightmove)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Covered dining under the overhang",
+   "polygon": [
+    [
+     0.3277,
+     0.4523
+    ],
+    [
+     0.6707,
+     0.4523
+    ],
+    [
+     0.6707,
+     0.5678
+    ],
+    [
+     0.3277,
+     0.5678
+    ]
+   ],
+   "area_ft2": 150,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 2,
+   "calc": "150 ÷ (130 × 1.1 × 0.85) = 1.2 → 2",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.4116,
+     "y": 0.3317,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5869,
+     "y": 0.3317,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Open lounge in front of the overhang",
+   "polygon": [
+    [
+     0.061,
+     0.5729
+    ],
+    [
+     0.7165,
+     0.5729
+    ],
+    [
+     0.7165,
+     0.7663
+    ],
+    [
+     0.061,
+     0.7915
+    ]
+   ],
+   "area_ft2": 250,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7225,
+   "count": 3,
+   "calc": "250 ÷ (160 × 0.85 × 0.85) = 2.2 → 3",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.3887,
+     "y": 0.2965,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.4954,
+     "y": 0.2965,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.6021,
+     "y": 0.2965,
+     "angle_deg": 45
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "low",
+ "notes": "Developer visual of one private roof terrace: a dining area under the roof overhang and an open lounge on the terrace in front. One apartment shown; the count is per terrace of this size. Areas are estimates from the furniture (dining table for eight; lounge group nearest the building); no scale. Tungsten mounted under the overhang; the lounge heaters sit on its front edge angled out over the terrace."
+}

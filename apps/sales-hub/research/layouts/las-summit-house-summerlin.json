@@ -1,0 +1,246 @@
+{
+ "id": "las-summit-house-summerlin",
+ "name": "Summit House, Summerlin",
+ "city": "las-vegas",
+ "market": "us",
+ "image": "las-summit-house-summerlin.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://nevbex.com/wp-content/uploads/2026/10/PD-Summit-House-Better-scaled.jpeg",
+ "image_page_url": "https://nevbex.com/2026/10/14/summit-house-summerlin-condo-development/",
+ "image_credit": "Rendering © Howard Hughes Holdings / Discovery Land, published by Nevada Business Exchange (cropped to the towers)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Skybridge terrace and bar between the towers",
+   "polygon": [
+    [
+     0.28,
+     0.29
+    ],
+    [
+     0.8,
+     0.3
+    ],
+    [
+     0.8,
+     0.35
+    ],
+    [
+     0.28,
+     0.34
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 12,
+   "calc": "1500 ÷ (160 × 1.0 × 0.85) = 11.0 → 12",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.32,
+     "y": 0.3104,
+     "angle_deg": 2
+    },
+    {
+     "x": 0.36,
+     "y": 0.3113,
+     "angle_deg": 3
+    },
+    {
+     "x": 0.4,
+     "y": 0.3121,
+     "angle_deg": 3
+    },
+    {
+     "x": 0.44,
+     "y": 0.3129,
+     "angle_deg": 4
+    },
+    {
+     "x": 0.48,
+     "y": 0.3137,
+     "angle_deg": 6
+    },
+    {
+     "x": 0.52,
+     "y": 0.3146,
+     "angle_deg": 15
+    },
+    {
+     "x": 0.56,
+     "y": 0.3154,
+     "angle_deg": 167
+    },
+    {
+     "x": 0.6,
+     "y": 0.3162,
+     "angle_deg": 176
+    },
+    {
+     "x": 0.64,
+     "y": 0.3171,
+     "angle_deg": 178
+    },
+    {
+     "x": 0.68,
+     "y": 0.3179,
+     "angle_deg": 179
+    },
+    {
+     "x": 0.72,
+     "y": 0.3187,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.76,
+     "y": 0.3196,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool deck lounges (bottom centre)",
+   "polygon": [
+    [
+     0.38,
+     0.86
+    ],
+    [
+     0.72,
+     0.84
+    ],
+    [
+     0.75,
+     1
+    ],
+    [
+     0.36,
+     1
+    ]
+   ],
+   "area_ft2": 2000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.722,
+   "count": 20,
+   "calc": "2000 ÷ (143 × 0.85 × 0.85) = 19.4 → 20",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.4205,
+     "y": 0.8651,
+     "angle_deg": 24
+    },
+    {
+     "x": 0.467,
+     "y": 0.8624,
+     "angle_deg": 36
+    },
+    {
+     "x": 0.5135,
+     "y": 0.8597,
+     "angle_deg": 59
+    },
+    {
+     "x": 0.5599,
+     "y": 0.8569,
+     "angle_deg": 96
+    },
+    {
+     "x": 0.6064,
+     "y": 0.8542,
+     "angle_deg": 127
+    },
+    {
+     "x": 0.6529,
+     "y": 0.8515,
+     "angle_deg": 144
+    },
+    {
+     "x": 0.6994,
+     "y": 0.8487,
+     "angle_deg": 153
+    },
+    {
+     "x": 0.7111,
+     "y": 0.8905,
+     "angle_deg": 168
+    },
+    {
+     "x": 0.7197,
+     "y": 0.9363,
+     "angle_deg": 184
+    },
+    {
+     "x": 0.7283,
+     "y": 0.982,
+     "angle_deg": 198
+    },
+    {
+     "x": 0.6943,
+     "y": 0.9925,
+     "angle_deg": 205
+    },
+    {
+     "x": 0.6478,
+     "y": 0.9925,
+     "angle_deg": 215
+    },
+    {
+     "x": 0.6012,
+     "y": 0.9925,
+     "angle_deg": 234
+    },
+    {
+     "x": 0.5546,
+     "y": 0.9925,
+     "angle_deg": 268
+    },
+    {
+     "x": 0.5081,
+     "y": 0.9925,
+     "angle_deg": 303
+    },
+    {
+     "x": 0.4615,
+     "y": 0.9925,
+     "angle_deg": 323
+    },
+    {
+     "x": 0.415,
+     "y": 0.9925,
+     "angle_deg": 334
+    },
+    {
+     "x": 0.3808,
+     "y": 0.9817,
+     "angle_deg": 342
+    },
+    {
+     "x": 0.3874,
+     "y": 0.9356,
+     "angle_deg": 356
+    },
+    {
+     "x": 0.394,
+     "y": 0.8895,
+     "angle_deg": 13
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 32,
+ "confidence": "low",
+ "notes": "Laid out on the developer's published aerial rendering, cropped to the two towers; the skybridge level and the pools are small in this view, so both areas are estimates (about 1,500 ft² of skybridge terrace and bar, about 2,000 ft² of loungers around the pools). The skybridge terrace sits under the bridge structure above, so partly covered: Tungsten Series II surface-mounted along its soffit. The pool lounges are open: Platinum on slim posts in the planting, aimed into the loungers; the water and the event lawn are not heated. Las Vegas heating evenings (clear desert nights) treated as cool. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

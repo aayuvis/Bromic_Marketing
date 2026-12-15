@@ -1,0 +1,289 @@
+{
+ "id": "los-aeg-917-w-olympic",
+ "name": "917 W Olympic (AEG, Olympic North West)",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-aeg-917-w-olympic.jpg",
+ "image_kind": "landscape plan",
+ "image_source_url": "https://planning.lacity.gov/pdiscaseinfo/document/ODc2OA0/ce96723a-1025-4dfb-bffe-dd4cba734cd0/esubmit",
+ "image_page_url": "https://planning.lacity.gov/pdiscaseinfo/search/casenumber/CPC-2025-6110-CU3-SPPC-PAB-HCA",
+ "image_credit": "WATG / RELM entitlement resubmittal package (2025-09-23), sheet L-103 Landscape Plan - LV 08, LA City Planning case file",
+ "scale_known": true,
+ "climate": "mild",
+ "image_width_ft": 409.6,
+ "image_height_ft": 161.6,
+ "zones": [
+  {
+   "label": "Dining terrace (Level 8)",
+   "polygon": [
+    [
+     0.8543,
+     0.0446
+    ],
+    [
+     0.9914,
+     0.0446
+    ],
+    [
+     0.9914,
+     0.2644
+    ],
+    [
+     0.8543,
+     0.2644
+    ]
+   ],
+   "area_ft2": 1995,
+   "area_basis": "scale",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 15,
+   "calc": "1995 ÷ (160 × 0.85 × 1.0) = 14.7 → 15",
+   "mount": "wall and post mounted",
+   "heaters": [
+    {
+     "x": 0.868,
+     "y": 0.0891,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8953,
+     "y": 0.0891,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9227,
+     "y": 0.0891,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.95,
+     "y": 0.0891,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9773,
+     "y": 0.0891,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.868,
+     "y": 0.1545,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8953,
+     "y": 0.1545,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9227,
+     "y": 0.1545,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.95,
+     "y": 0.1545,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9773,
+     "y": 0.1545,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.868,
+     "y": 0.2198,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8953,
+     "y": 0.2198,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9227,
+     "y": 0.2198,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.95,
+     "y": 0.2198,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9773,
+     "y": 0.2198,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Stage lounge lawn (legend 3)",
+   "polygon": [
+    [
+     0.4902,
+     0.505
+    ],
+    [
+     0.5117,
+     0.4752
+    ],
+    [
+     0.543,
+     0.495
+    ],
+    [
+     0.5508,
+     0.5446
+    ],
+    [
+     0.5449,
+     0.6238
+    ],
+    [
+     0.5508,
+     0.703
+    ],
+    [
+     0.543,
+     0.7525
+    ],
+    [
+     0.5195,
+     0.7624
+    ],
+    [
+     0.4961,
+     0.7277
+    ],
+    [
+     0.4844,
+     0.6733
+    ],
+    [
+     0.4824,
+     0.5941
+    ],
+    [
+     0.4844,
+     0.5446
+    ]
+   ],
+   "area_ft2": 1055,
+   "area_basis": "scale",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 9,
+   "calc": "1055 ÷ (143 × 0.85 × 1.0) = 8.7 → 9",
+   "mount": "post mounted",
+   "heaters": [
+    {
+     "x": 0.5,
+     "y": 0.5248,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5273,
+     "y": 0.5099,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5371,
+     "y": 0.5644,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4941,
+     "y": 0.5941,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5195,
+     "y": 0.599,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5352,
+     "y": 0.6634,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4941,
+     "y": 0.6683,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5195,
+     "y": 0.6931,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5156,
+     "y": 0.7426,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "VIP pool lounge (legend 7)",
+   "polygon": [
+    [
+     0.1277,
+     0.0644
+    ],
+    [
+     0.157,
+     0.0644
+    ],
+    [
+     0.157,
+     0.1851
+    ],
+    [
+     0.1277,
+     0.1851
+    ]
+   ],
+   "area_ft2": 234,
+   "area_basis": "scale",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1,
+   "count": 3,
+   "calc": "234 ÷ (100 × 1.0 × 1.0) = 2.3 → 3",
+   "mount": "trellis mounted",
+   "heaters": [
+    {
+     "x": 0.1426,
+     "y": 0.0891,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1426,
+     "y": 0.1248,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1426,
+     "y": 0.1604,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 27,
+ "confidence": "low",
+ "notes": "Sheet L-103 is 1/16 in = 1 ft on ARCH D, rendered at 100 dpi (0.16 ft/px; checked against the drawn 0-32 ft scale bar). Level 8 podium pool deck. Dining terrace area from its drawn outline (about 56 x 36 ft), treated as open; the stage lounge lawn (legend 3) measured as a polygon; the VIP pool lounge (legend 7) sits beside the trellis (legend 13), treated as partly covered. Main pool deck sun loungers not heated. Cover over the dining terrace and mounting structure to confirm with the design team. Entitlement drawings, subject to change. Indicative only."
+}

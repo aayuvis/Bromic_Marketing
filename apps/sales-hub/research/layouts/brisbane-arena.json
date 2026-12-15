@@ -1,0 +1,95 @@
+{
+ "id": "brisbane-arena",
+ "name": "Brisbane Arena (Woolloongabba)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-arena.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://brisbanedevelopment.com.au/wp-content/uploads/2026/11/brisbane-arena-bar-dining-street.jpg",
+ "image_page_url": "https://brisbanedevelopment.com.au/brisbane-arena-woolloongabba-gather-brisbane-17000-seat-gabba-precinct/",
+ "image_credit": "Digital visualisation of the arena's 'year-round bar and dining spaces' (not final), via Brisbane Development",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Forecourt bar and dining under the pavilion overhang",
+   "polygon": [
+    [
+     0.6143,
+     0.6345
+    ],
+    [
+     0.7143,
+     0.5964
+    ],
+    [
+     1,
+     0.8122
+    ],
+    [
+     1,
+     0.9645
+    ],
+    [
+     0.7857,
+     0.9391
+    ],
+    [
+     0.6143,
+     0.7741
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 1,
+   "count": 7,
+   "calc": "1000 ÷ (160 × 1.0 × 1.0) = 6.2 → 7",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.6464,
+     "y": 0.4886,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.6893,
+     "y": 0.4442,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.7357,
+     "y": 0.3934,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.7857,
+     "y": 0.3401,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8429,
+     "y": 0.2728,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9071,
+     "y": 0.1967,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9714,
+     "y": 0.1206,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Visualisation (marked 'not final') of the forecourt bar and dining edge, labelled 'year-round bar and dining spaces'. The seating sits under the pavilion's deep roof overhang, so Tungsten heaters are surface-mounted along the soffit. No scale: the 1,000 ft² seating strip is an estimate read from the image. The premium terrace is not shown in any published image."
+}

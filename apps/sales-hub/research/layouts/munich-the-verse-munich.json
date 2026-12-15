@@ -1,0 +1,196 @@
+{
+ "id": "munich-the-verse-munich",
+ "name": "THE VERSE",
+ "city": "munich",
+ "market": "de",
+ "image": "munich-the-verse-munich.jpg",
+ "image_kind": "aerial",
+ "image_source_url": "https://www.ingenieur.de/wp-content/uploads/2026/10/the-verse-vogelperspektive-scaled-e1732712494864.jpg",
+ "image_page_url": "https://www.ingenieur.de/the-verse-in-muenchen-neue-plaene-mit-spektakulaerer-dachlandschaft-b4d07262-0ba3-4864-8e43-6b71552dd6cb/",
+ "image_credit": "THE VERSE bird's-eye rendering (developer), via ingenieur.de; cropped to the roofscape",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "West roof terrace: seating among planters and pergolas",
+   "polygon": [
+    [
+     0.08,
+     0.33
+    ],
+    [
+     0.27,
+     0.33
+    ],
+    [
+     0.28,
+     0.74
+    ],
+    [
+     0.08,
+     0.76
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 15,
+   "calc": "1200 ÷ (143 × 0.85 × 0.7) = 14.1 → 15",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.11,
+     "y": 0.4,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.15,
+     "y": 0.4,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.19,
+     "y": 0.4,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.23,
+     "y": 0.4,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.09,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.09,
+     "y": 0.6,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.09,
+     "y": 0.7,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.245,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.245,
+     "y": 0.6,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.245,
+     "y": 0.7,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.13,
+     "y": 0.73,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.17,
+     "y": 0.73,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.21,
+     "y": 0.73,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.13,
+     "y": 0.46,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.21,
+     "y": 0.46,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "East roof terrace under the pergola",
+   "polygon": [
+    [
+     0.78,
+     0.56
+    ],
+    [
+     0.92,
+     0.56
+    ],
+    [
+     0.93,
+     0.7
+    ],
+    [
+     0.78,
+     0.7
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 7,
+   "calc": "600 ÷ (130 × 1.0 × 0.7) = 6.6 → 7",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.8,
+     "y": 0.6,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.84,
+     "y": 0.6,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.88,
+     "y": 0.6,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.79,
+     "y": 0.665,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.83,
+     "y": 0.665,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.87,
+     "y": 0.665,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.91,
+     "y": 0.665,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 22,
+ "confidence": "low",
+ "notes": "Crop of the bird's-eye rendering of THE VERSE in Munich: the connected roof terraces round the oval courtyard. The heated zones are the seating areas on the west roof terrace and the pergola terrace on the east; the rest of the roofscape is planting and plant rooms. Distant aerial, no scale, so areas are estimates. Platinum on posts for the open terrace; Tungsten surface-mounted under the pergola. Munich evenings are cold, factor 0.7. The 2,700 m² courtyard park and the ground-floor terraces are not sized here."
+}

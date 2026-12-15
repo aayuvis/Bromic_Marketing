@@ -1,0 +1,102 @@
+{
+ "id": "kyoto-rosewood-shokokuji-monzencho",
+ "name": "Rosewood hotel, Kyoto Shokokuji Monzencho Project (Mitsubishi Estate)",
+ "city": "kyoto",
+ "market": "jp",
+ "image": "kyoto-rosewood-shokokuji-monzencho.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://www.city.kyoto.lg.jp/sankan/cmsfiles/contents/0000305/305167/pr.pdf",
+ "image_page_url": "https://www.city.kyoto.lg.jp/sankan/cmsfiles/contents/0000305/305167/pr.pdf",
+ "image_credit": "Ground floor plan (1階平面図) of the applicant's scheme, reproduced in Kyoto City's press release on the high-quality lodging candidate (14 Nov 2022, p.9)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Restaurant 2 terrace (テラス)",
+   "polygon": [
+    [
+     0.2734,
+     0.7436
+    ],
+    [
+     0.3711,
+     0.7436
+    ],
+    [
+     0.3711,
+     0.8012
+    ],
+    [
+     0.2734,
+     0.8012
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 10,
+   "calc": "800 ÷ (143 × 0.85 × 0.7) = 9.4 → 10",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.2812,
+     "y": 0.7496,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3021,
+     "y": 0.7496,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3229,
+     "y": 0.7496,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3438,
+     "y": 0.7496,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3646,
+     "y": 0.7496,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2812,
+     "y": 0.7951,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3021,
+     "y": 0.7951,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3229,
+     "y": 0.7951,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3438,
+     "y": 0.7951,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3646,
+     "y": 0.7951,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Plan without a scale bar; overlays from the press release were left off (the plan was lightened from the PDF's own image). Scale estimated at about 0.115 m a pixel from the stated setbacks (about 10 m north/east and 6 m south/west from the boundary to the hotel wall), so the terrace south of Restaurant 2 (labelled テラス) is an estimated 800 ft². Shown with trees and no roof: treated as open. Kyoto winter evenings treated as cold. Platinum on the restaurant wall plus a row on slim posts at the garden edge. The hatched terrace by the banquet hall and the courtyard gardens are left out; a design-led Eclipse scheme would need an eave or canopy. The scheme may have changed since 2022. Indicative only."
+}

@@ -1,0 +1,86 @@
+{
+ "id": "bavarian-dach-seegut-staff-house-bistro",
+ "name": "Seegut staff house with shop, bistro and south terrace",
+ "city": "bavarian-alps-ski",
+ "market": "de",
+ "image": "bavarian-dach-seegut-staff-house-bistro.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.merkur.de/assets/images/39/6/39006750-so-soll-das-kuenftige-personalhaus-der-firma-athos-in-bad-wiessee-aussehen-1VMH.jpg",
+ "image_page_url": "https://www.merkur.de/lokales/region-tegernsee/bad-wiessee-ort95312/personalhaus-fuer-seegut-mitarbeiter-in-bad-wiessee-athos-bessert-bei-fassadengestaltung-nach-93841310.html",
+ "image_credit": "Visualisation © Architekturbüro Plitzko, published by Merkur",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Bistro south terrace (tables, bottom right)",
+   "polygon": [
+    [
+     0.7436,
+     0.9213
+    ],
+    [
+     0.85,
+     0.8883
+    ],
+    [
+     1,
+     0.8997
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.75,
+     1
+    ]
+   ],
+   "area_ft2": 480,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 6,
+   "calc": "480 ÷ (143 × 0.85 × 0.7) = 5.6 → 6",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.6936,
+     "y": 0.783,
+     "angle_deg": 60
+    },
+    {
+     "x": 0.7371,
+     "y": 0.783,
+     "angle_deg": 60
+    },
+    {
+     "x": 0.7871,
+     "y": 0.783,
+     "angle_deg": 60
+    },
+    {
+     "x": 0.825,
+     "y": 0.783,
+     "angle_deg": 60
+    },
+    {
+     "x": 0.8936,
+     "y": 0.8553,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9629,
+     "y": 0.8655,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Laid out on the architect's west and south visualisation published by Merkur, which reports the main entrance moved to the north so a terrace can be made on the south side for the ground-floor bistro. Not a scaled drawing: the terrace in view (six tables, about 24 seats) is estimated at 480 ft2, open. Platinum on the rendered south facade above the arched windows, below the first-floor balconies, and two on slim posts at the terrace edge, aimed into the tables; the terrace runs on beyond the frame and may need more. Bad Wiessee heating evenings treated as cold. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

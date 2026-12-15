@@ -1,0 +1,119 @@
+{
+ "id": "san-us3-sj-trillium-senior",
+ "name": "Trillium senior apartments (65 units)",
+ "city": "san-francisco-bay-area",
+ "market": "us",
+ "image": "san-us3-sj-trillium-senior.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://www.dbarchitect.com/sites/default/files/2026-08/22340_trillium_ground_presplan_final.png",
+ "image_page_url": "https://www.dbarchitect.com/Trillium",
+ "image_credit": "Ground-floor presentation plan: David Baker Architects (downscaled)",
+ "scale_known": true,
+ "image_width_ft": 321.1,
+ "image_height_ft": 176.6,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Rear courtyard garden outside the community rooms",
+   "polygon": [
+    [
+     0.1393,
+     0.6468
+    ],
+    [
+     0.35,
+     0.6416
+    ],
+    [
+     0.35,
+     0.7506
+    ],
+    [
+     0.1393,
+     0.7506
+    ]
+   ],
+   "area_ft2": 1273,
+   "area_basis": "scale bar",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 13,
+   "calc": "1273 ÷ (143 × 0.85 × 0.85) = 12.3 → 13",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1536,
+     "y": 0.6494,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1821,
+     "y": 0.6494,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2107,
+     "y": 0.6494,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2393,
+     "y": 0.6494,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2679,
+     "y": 0.6494,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2964,
+     "y": 0.6494,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.325,
+     "y": 0.6494,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1679,
+     "y": 0.7429,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2,
+     "y": 0.7429,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2321,
+     "y": 0.7429,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2643,
+     "y": 0.7429,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2964,
+     "y": 0.7429,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3286,
+     "y": 0.7429,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "medium",
+ "notes": "Measured on David Baker Architects' published ground-floor plan using its 100 ft scale bar: the west end of the at-grade rear courtyard, outside the large common rooms, is about 1,270 ft2 of paving and seating. The rest of the courtyard is a planted garden walk along the units and is not heated. Open to the sky: Platinum on the building facade facing south and on posts at the fence line facing back, so residents' seating is covered from both sides. Bay Area heating evenings treated as cool. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

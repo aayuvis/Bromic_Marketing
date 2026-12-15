@@ -1,0 +1,66 @@
+{
+ "id": "munich-res-l-isar",
+ "name": "L'ISAR Haidhausen (16 residences and 2 townhouses on the Isar)",
+ "city": "munich",
+ "market": "de",
+ "image": "munich-res-l-isar.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.neubaukompass.de/pictures/dims3/S3/resize/768x2400%3E/http://s3-eu-west-1.amazonaws.com/pda-pro-pictures-projectpictures-8hecgpgpb9fo/154063263/313bb09f-3791-424c-9a92-d3740a2d6840.jpg",
+ "image_page_url": "https://www.neubaukompass.com/property/l-isar-haidhausen-munchen/145234.html",
+ "image_credit": "\"Loggia – erste Isarreihe\" visualisation, published on Neubau Kompass for the developer (Monvest Immobilien)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Loggia facing the Isar (typical residence)",
+   "polygon": [
+    [
+     0,
+     0.825
+    ],
+    [
+     0.312,
+     0.725
+    ],
+    [
+     0.547,
+     0.825
+    ],
+    [
+     0.56,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 100,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 0.7,
+   "count": 2,
+   "calc": "100 ÷ (100 × 1.0 × 0.7) = 1.4 → 2",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.371,
+     "y": 0.062,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.475,
+     "y": 0.045,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat On/Off + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 2,
+ "confidence": "low",
+ "notes": "Interior-to-loggia visualisation, no scale; a typical loggia is estimated at about 9 m² (100 sq ft) for a table for two and a lounge chair. Taken as partly covered (slab above, open front), heaters wall-mounted on the façade above the glazing, facing the seating. The penthouse and private roof terraces (south-east facing) and the townhouse garden terraces are further zones; they need the floor plans. Munich evenings taken as cold. One typical loggia shown; the count repeats per residence that wants it."
+}

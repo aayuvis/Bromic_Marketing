@@ -1,0 +1,208 @@
+{
+ "id": "chicago-the-1901-project-phase-1-music-hall-and-hotel",
+ "name": "The 1901 Project, Phase 1 (Music Hall and hotel)",
+ "city": "chicago",
+ "market": "us",
+ "image": "chicago-the-1901-project-phase-1-music-hall-and-hotel.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://chicagoyimby.com/wp-content/uploads/2027/09/1901-Project-06-2048x1256.png",
+ "image_page_url": "https://chicagoyimby.com/2026/09/new-renderings-revealed-and-permits-pulled-for-first-phase-of-the-1901-project.html",
+ "image_credit": "Rendering of The 1901 Project Phase 1 (Rios / United Center owners), published by Chicago YIMBY",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Music Hall terrace (in view)",
+   "polygon": [
+    [
+     0,
+     0.5471
+    ],
+    [
+     0.1714,
+     0.5471
+    ],
+    [
+     0.4,
+     0.5297
+    ],
+    [
+     0.3179,
+     0.7159
+    ],
+    [
+     0.75,
+     0.8033
+    ],
+    [
+     0.75,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 12,
+   "calc": "1000 ÷ (143 × 0.85 × 0.7) = 11.8 → 12",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.0214,
+     "y": 0.3376,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0643,
+     "y": 0.3434,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1071,
+     "y": 0.3492,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.15,
+     "y": 0.3551,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1929,
+     "y": 0.5471,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2571,
+     "y": 0.5413,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3214,
+     "y": 0.5355,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3857,
+     "y": 0.5332,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4,
+     "y": 0.7451,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.7625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6071,
+     "y": 0.7823,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7143,
+     "y": 0.8033,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Hotel podium F&B terrace",
+   "polygon": [
+    [
+     0.7143,
+     0.5122
+    ],
+    [
+     1,
+     0.4948
+    ],
+    [
+     1,
+     0.5471
+    ],
+    [
+     0.7143,
+     0.5471
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 10,
+   "calc": "800 ÷ (143 × 0.85 × 0.7) = 9.4 → 10",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.7623,
+     "y": 0.4825,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.787,
+     "y": 0.4814,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8116,
+     "y": 0.4802,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8363,
+     "y": 0.479,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8609,
+     "y": 0.4779,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8855,
+     "y": 0.4767,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9102,
+     "y": 0.4756,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9348,
+     "y": 0.4744,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9595,
+     "y": 0.4732,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9841,
+     "y": 0.4721,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 22,
+ "confidence": "low",
+ "notes": "Published rendering looking from the Music Hall terrace across the event lawn to the United Center, with the hotel's podium terrace (umbrellas) on the right. No scale: the part of the Music Hall terrace in view is estimated at about 1,000 ft² and the hotel podium terrace in view at about 800 ft². Both are open, so Platinum on the hall's canopy edge, back wall and railing posts, and on the hotel facade facing the terrace. Chicago evenings taken as cold. The event lawn is left unheated (open lawn for crowds)."
+}

@@ -1,0 +1,81 @@
+{
+ "id": "niseko-dach-niseko-not-a-hotel-rusutsu",
+ "name": "NOT A HOTEL Rusutsu",
+ "city": "niseko",
+ "market": "jp",
+ "image": "niseko-dach-niseko-not-a-hotel-rusutsu.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://d1g90p0r985xbs.cloudfront.net/properties/_1280xAUTO_fit_center-center_82_none/254825/RusutsuNotAHotel2.jpg",
+ "image_page_url": "https://uchijapan.com/news/new-hotel-at-rusutsu-resort-summit",
+ "image_credit": "Rendering of NOT A HOTEL Rusutsu (design SN/Hetta), published by Uchi Japan",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Timber deck beside the outdoor bath, under the cantilevered roof",
+   "polygon": [
+    [
+     0,
+     0.7314
+    ],
+    [
+     0.0703,
+     0.661
+    ],
+    [
+     0.2578,
+     0.6892
+    ],
+    [
+     0.4922,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 450,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 5,
+   "calc": "450 ÷ (130 × 1.0 × 0.7) = 4.9 → 5",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.0312,
+     "y": 0.4008,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.0859,
+     "y": 0.4107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1445,
+     "y": 0.4191,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1992,
+     "y": 0.429,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.25,
+     "y": 0.443,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "low",
+ "notes": "Laid out on the published rendering, not a scaled drawing. The deck area (about 42 m2) is an estimate from the loungers and the deck boards. The deck sits partly under the deep cantilevered roof, so Tungsten 4 kW recessed into the dark soffit near its edge, aimed over the loungers; the outdoor bath itself is not heated. A mountain-summit site in Hokkaido is treated as cold. The summit arrival terrace in the research is not in this view. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

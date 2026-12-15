@@ -1,0 +1,154 @@
+{
+ "id": "perth-spicers-fremantle",
+ "name": "Spicers Hotel and Spicers Lane",
+ "city": "perth",
+ "market": "au",
+ "image": "perth-spicers-fremantle.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/2L8YEVhHvGhxUMIuc47VEc/24d5eb00cca5ab81d8222240378b043c/composite_image_800x600__31_.jpg",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/twiggy-spicer-hotel-laneway-fremantle-approval",
+ "image_credit": "Spicers Fremantle podium rendering (via The Urban Developer)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Podium loggia bar under the upper floors",
+   "polygon": [
+    [
+     0,
+     0.53
+    ],
+    [
+     0.27,
+     0.53
+    ],
+    [
+     0.27,
+     0.66
+    ],
+    [
+     0.18,
+     0.66
+    ],
+    [
+     0,
+     0.6
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 4,
+   "calc": "500 ÷ (130 × 1.1 × 1.0) = 3.5 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.04,
+     "y": 0.535,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1,
+     "y": 0.54,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.16,
+     "y": 0.545,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.22,
+     "y": 0.55,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool-deck dining in front of the loggia",
+   "polygon": [
+    [
+     0.25,
+     0.56
+    ],
+    [
+     0.5,
+     0.56
+    ],
+    [
+     0.55,
+     0.66
+    ],
+    [
+     0.5,
+     0.76
+    ],
+    [
+     0.25,
+     0.7
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.85,
+   "count": 8,
+   "calc": "600 ÷ (215 × 0.85 × 1.0) = 3.3 → 4; seats 30 ÷ 4 = 8 → 8",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.28,
+     "y": 0.6,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.35,
+     "y": 0.59,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.42,
+     "y": 0.59,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.48,
+     "y": 0.6,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3,
+     "y": 0.67,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.37,
+     "y": 0.68,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.44,
+     "y": 0.69,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.68,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Approval rendering of the Spicers hotel podium in Fremantle: a pool deck with umbrellas and dining, and a loggia bar under the upper floors on the corner. Spicers Lane at ground level is only partly in frame and is not sized. Areas are estimates from the render. Fremantle is coastal with mild winter evenings: Tungsten Series II Coastal 4000W recessed in the loggia soffit, freestanding gas on the open deck (the seat rule governs: 30 seats ÷ 4)."
+}

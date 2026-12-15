@@ -1,0 +1,74 @@
+{
+ "id": "brisbane-qld-windsor-alts-a007021858",
+ "name": "Alterations and additions, Windsor (A007021858)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-windsor-alts-a007021858.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=3DBABEDD65EB32EC167DF6073562AAEF&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007021858&type=plan_development_apps",
+ "image_credit": "Proposed ground floor, approved plans (Brisbane City Council Development.i, DA 2); title block cropped out",
+ "scale_known": true,
+ "image_width_ft": 129.2,
+ "image_height_ft": 66.7,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Patio beside the pool (under the first-floor deck)",
+   "polygon": [
+    [
+     0.2643,
+     0.1715
+    ],
+    [
+     0.3657,
+     0.1715
+    ],
+    [
+     0.3657,
+     0.7026
+    ],
+    [
+     0.2643,
+     0.7026
+    ]
+   ],
+   "area_ft2": 483,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 4,
+   "calc": "483 ÷ (130 × 1.1 × 1.0) = 3.4 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.315,
+     "y": 0.2379,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.315,
+     "y": 0.3707,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.315,
+     "y": 0.5035,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.315,
+     "y": 0.6362,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "high",
+ "notes": "Approved plan set, scale 1:100 at A3 (bar checked). Patio 44.9 m² from the plan's own area schedule; it sits under the 33.1 m² first-floor deck, so the heaters recess into the deck's soffit over the outdoor lounge and dining table. The deck above (first-floor plan, partly covered) would add about 3 Tungsten 4000W on the same sum (356 ft² ÷ (130 × 1.0 × 1.0) = 2.7 → 3); not drawn here."
+}

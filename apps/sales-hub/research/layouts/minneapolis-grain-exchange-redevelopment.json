@@ -1,0 +1,87 @@
+{
+ "id": "minneapolis-grain-exchange-redevelopment",
+ "name": "Grain Exchange redevelopment",
+ "city": "minneapolis",
+ "market": "us",
+ "image": "minneapolis-grain-exchange-redevelopment.jpg",
+ "image_kind": "plan",
+ "image_source_url": "https://content.govdelivery.com/attachments/MPLS/2026/07/02/file_attachments/3703133/Grain%20Exchange%2090%20LIHTC%20Project%20Narrative%202026.05.pdf",
+ "image_page_url": "https://www.minneapolismn.gov/government/departments/cped/items-public-review/grain-exchange/",
+ "image_credit": "Sherman Associates, \"Grain Exchange Housing Project, Project Summary\" (May 2026), floor plan page, crop (City of Minneapolis public review documents)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Tot lot (outdoor, 588 SF on the plan) in the service yard",
+   "polygon": [
+    [
+     0.415,
+     0.275
+    ],
+    [
+     0.57,
+     0.275
+    ],
+    [
+     0.57,
+     0.42
+    ],
+    [
+     0.415,
+     0.42
+    ]
+   ],
+   "area_ft2": 588,
+   "area_basis": "published",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 7,
+   "calc": "588 ÷ (160 × 0.85 × 0.7) = 6.2 → 7",
+   "mount": "on posts or a new shade frame around the edge, well above reach, angled in",
+   "heaters": [
+    {
+     "x": 0.44,
+     "y": 0.285,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5,
+     "y": 0.285,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.555,
+     "y": 0.285,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.425,
+     "y": 0.35,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.56,
+     "y": 0.35,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.47,
+     "y": 0.41,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.53,
+     "y": 0.41,
+     "angle_deg": 45
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Ground-floor plan from Sherman Associates' project summary, published with the city's TIF review. It shows the outdoor tot lot (588 SF, labelled on the plan) in the yard beside parking stalls and the dumpster enclosure. The rooftop deck and the event-venue terrace are named in the text (the rooftop deck subject to SHPO and NPS approval) but not drawn, so they are not sized. No scale bar, so no width is given; the area is the plan's own. Open, and Minneapolis is cold (factor 0.7): 588 ÷ (160 × 0.85 × 0.7) = 6.2 → 7 Tungsten 6 kW. There is no structure over the lot, so posts or a shade frame are needed, with mounting heights and clearances kept clear of a children's play area. Re-size the rooftop deck when its plan is published."
+}

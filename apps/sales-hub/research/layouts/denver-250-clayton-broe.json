@@ -1,0 +1,202 @@
+{
+ "id": "denver-250-clayton-broe",
+ "name": "250 Clayton (Broe), Cherry Creek North",
+ "city": "denver",
+ "market": "us",
+ "image": "denver-250-clayton-broe.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://ccdmag.com/wp-content/uploads/2025/11/ccdmag-Clayton_Prof-Rendering_Aerial-e1763396977722-1500x1025.jpg",
+ "image_page_url": "https://ccdmag.com/project-updates/broe-250-clayton/",
+ "image_credit": "250 Clayton aerial render, Broe (via CCD Magazine)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Mid-level roof terrace (seating and planters)",
+   "polygon": [
+    [
+     0.3071,
+     0.4127
+    ],
+    [
+     0.3357,
+     0.3814
+    ],
+    [
+     0.4429,
+     0.3427
+    ],
+    [
+     0.6157,
+     0.3501
+    ],
+    [
+     0.6186,
+     0.3887
+    ],
+    [
+     0.5429,
+     0.4232
+    ],
+    [
+     0.4,
+     0.4336
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 15,
+   "calc": "1200 ÷ (143 × 0.85 × 0.7) = 14.1 → 15",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.4464,
+     "y": 0.3469,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.4699,
+     "y": 0.3469,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.4933,
+     "y": 0.3469,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5167,
+     "y": 0.3469,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5401,
+     "y": 0.3469,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5636,
+     "y": 0.3469,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.587,
+     "y": 0.3469,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.6104,
+     "y": 0.3469,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.3357,
+     "y": 0.3971,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.3786,
+     "y": 0.3971,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.4214,
+     "y": 0.3971,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.4643,
+     "y": 0.3971,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5071,
+     "y": 0.3971,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.55,
+     "y": 0.3971,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5929,
+     "y": 0.3971,
+     "angle_deg": 45
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Upper roof terrace under the pergola",
+   "polygon": [
+    [
+     0.6429,
+     0.0857
+    ],
+    [
+     0.6679,
+     0.069
+    ],
+    [
+     0.775,
+     0.0731
+    ],
+    [
+     0.7857,
+     0.117
+    ],
+    [
+     0.6643,
+     0.1233
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 5,
+   "calc": "400 ÷ (130 × 1.0 × 0.7) = 4.4 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.6786,
+     "y": 0.0836,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7,
+     "y": 0.0836,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7214,
+     "y": 0.0836,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7429,
+     "y": 0.0836,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7643,
+     "y": 0.0836,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 20,
+ "confidence": "low",
+ "notes": "Aerial render of the office building. The tenant roof terrace on the mid level has lounge seating among planters; about 1,200 ft2 of seating (estimate, no scale), heated by fifteen Platinum 4500W: eight on the facade above the terrace and seven on posts along the glass balustrade. The upper roof terrace has a pergola at its far end: five Tungsten 4000W surface-mounted to it. Denver winter evenings are cold. The left-wing roof deck and the ground-level outdoor space are not sized."
+}

@@ -1,0 +1,146 @@
+{
+ "id": "brisbane-qld-chelmer-alts-a007038018",
+ "name": "Chelmer house renovation and pool (A007038018)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-chelmer-alts-a007038018.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=3739B0C3FFA59F5B1253A2F561C0CFB4&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007038018&type=plan_development_apps",
+ "image_credit": "Proposed floor plan - lower (A3.01), Koda Design, approved DA plans (Brisbane City Council Development.i); cropped, title block removed",
+ "scale_known": true,
+ "image_width_ft": 95.8,
+ "image_height_ft": 109.8,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Front terrace (pavers and columns) along the living room",
+   "polygon": [
+    [
+     0.0391,
+     0.1063
+    ],
+    [
+     0.6522,
+     0.1063
+    ],
+    [
+     0.6522,
+     0.1784
+    ],
+    [
+     0.1217,
+     0.1784
+    ],
+    [
+     0.1217,
+     0.3341
+    ],
+    [
+     0.0391,
+     0.3341
+    ]
+   ],
+   "area_ft2": 604,
+   "area_basis": "dimensions",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 5,
+   "calc": "604 ÷ (130 × 1.0 × 1.0) = 4.6 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.1304,
+     "y": 0.1405,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2609,
+     "y": 0.1405,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3913,
+     "y": 0.1405,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5217,
+     "y": 0.1405,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0783,
+     "y": 0.2582,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool terrace around the 8 x 4 m pool",
+   "polygon": [
+    [
+     0.2652,
+     0.7327
+    ],
+    [
+     0.6478,
+     0.7327
+    ],
+    [
+     0.6478,
+     0.9681
+    ],
+    [
+     0.2652,
+     0.9681
+    ]
+   ],
+   "area_ft2": 535,
+   "area_basis": "dimensions",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 5,
+   "calc": "535 ÷ (130 × 1.0 × 1.0) = 4.1 → 5",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.28,
+     "y": 0.7593,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.28,
+     "y": 0.858,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.4174,
+     "y": 0.9552,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.5565,
+     "y": 0.9552,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.633,
+     "y": 0.8352,
+     "angle_deg": 30
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "medium",
+ "notes": "Approved DA floor plan (lower level) for a private house in Chelmer; cropped to the living level, owner and address removed. Drawn at 1:100 on A2, so the 100 dpi render is 0.0254 m a pixel (checked against the 8.0 m pool). Front terrace: about 56 m2 of pavers, the back half under the upper floor. Pool terrace: about 50 m2 of pavers around the pool (pool excluded from the area), partly under the roof shown on the upper plan. Tungsten 4000W surface- or wall-mounted to the soffits and walls. Brisbane evenings are mild."
+}

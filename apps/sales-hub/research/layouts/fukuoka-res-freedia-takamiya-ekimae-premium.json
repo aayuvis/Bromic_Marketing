@@ -1,0 +1,80 @@
+{
+ "id": "fukuoka-res-freedia-takamiya-ekimae-premium",
+ "name": "Freedia Takamiya Ekimae Premium",
+ "city": "fukuoka",
+ "market": "jp",
+ "image": "fukuoka-res-freedia-takamiya-ekimae-premium.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.athome.co.jp/mansion/shinchiku/images/project_detail_slide/2484/thm/124209_92386_L.jpg",
+ "image_page_url": "https://www.athome.co.jp/mansion/shinchiku/124209/",
+ "image_credit": "Developer rendering of a private roof terrace, at home listing for Freedia Takamiya Ekimae Premium",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Private roof terrace (top-floor unit) with lounge setting",
+   "polygon": [
+    [
+     0.1,
+     0.66
+    ],
+    [
+     0.4,
+     0.64
+    ],
+    [
+     1,
+     0.75
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.05,
+     1
+    ],
+    [
+     0.05,
+     0.7
+    ]
+   ],
+   "area_ft2": 320,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 4,
+   "calc": "320 ÷ (143 × 0.85 × 0.85) = 3.1 → 4",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.45,
+     "y": 0.42,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.6,
+     "y": 0.43,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.75,
+     "y": 0.44,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.9,
+     "y": 0.45,
+     "angle_deg": 135
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "low",
+ "notes": "Listing render of one of the private roof terraces named in the programme. The terrace reads about 30 m² (320 ft², estimate) around a lounge set. Four Platinum 4500W under the projecting eave band on the facade, aimed down across the seating. Sized per terrace; repeat for each roof-terrace unit."
+}

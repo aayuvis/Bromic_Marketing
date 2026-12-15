@@ -1,0 +1,62 @@
+{
+ "id": "lake-res-argegno-four-villas",
+ "name": "Complex of four villas with pools, Argegno",
+ "city": "lake-como",
+ "market": "it",
+ "image_kind": "rendering",
+ "image_source_url": "https://media.von-poll.com/eyJidWNrZXQiOiJ2b24tcG9sbC1pbWFnZXMtcHJvZCIsImtleSI6InByb3BlcnRpZXMvNDA1MDA1MDA3N19fMzMxMTMzLmpwZyIsImVkaXRzIjpbXSwib3V0cHV0Rm9ybWF0Ijoid2VicCIsInJlZHVjdGlvbkVmZm9ydCI6Nn0=?signature=2db6fb3deb301bd077e68b04e49b112733ee92e68c471801e7d04d2e722f8840",
+ "image_page_url": "https://www.von-poll.com/en/expose/milano/villa-unifamiliare-vista-lago-e-piscina-nel-cuore-di-argegno-4050050073",
+ "image_credit": "Argegno villas covered terrace render (sales listing, Von Poll Real Estate)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Covered lake-view terrace off the living space (per villa)",
+   "polygon": [
+    [
+     0.1,
+     0.82
+    ],
+    [
+     0.95,
+     0.82
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 200,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.36,
+     "y": 0.02,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7,
+     "y": 0.02,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "calc": "200 ÷ (130 × 1.0 × 0.85) = 1.8 → 2",
+   "seats": null,
+   "factor": 0.85,
+   "count": 2
+  }
+ ],
+ "confidence": "low",
+ "notes": "Listing render of a villa's covered terrace off the living space, open to the lake behind a glass balustrade, with the soffit of the floor above just visible at the top edge. Area is an estimate from the render (no scale) and applies per villa (four identical villas are listed). Two heaters recessed in the soffit over the lounge seating. Each villa's pool terrace (a 3 × 6 m pool is listed) is open and not laid out here.",
+ "total_heaters": 2,
+ "image": "lake-res-argegno-four-villas.jpg"
+}

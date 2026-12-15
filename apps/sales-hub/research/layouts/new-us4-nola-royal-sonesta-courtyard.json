@@ -1,0 +1,110 @@
+{
+ "id": "new-us4-nola-royal-sonesta-courtyard",
+ "name": "Royal Sonesta, 300 Bourbon St: courtyard and balconies ($7.0M)",
+ "city": "new-orleans",
+ "market": "us",
+ "image": "new-us4-nola-royal-sonesta-courtyard.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://sonesta.bynder.com/asset/53758c22-21f9-4124-9863-48070ed46a98/thumbnail/webimage-TRS_NewOrleans_Events_Courtyard_Rounds_Dusk",
+ "image_page_url": "https://www.sonesta.com/royal-sonesta/la/new-orleans/royal-sonesta-new-orleans",
+ "image_credit": "The Royal Sonesta New Orleans, courtyard set for an event (hotel photograph, sonesta.com)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Courtyard event and dining seating around the fountain",
+   "polygon": [
+    [
+     0.0375,
+     0.75
+    ],
+    [
+     0.3,
+     0.7333
+    ],
+    [
+     0.7,
+     0.7333
+    ],
+    [
+     0.9875,
+     0.7333
+    ],
+    [
+     0.9875,
+     1
+    ],
+    [
+     0.0375,
+     1
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 10,
+   "calc": "1200 ÷ (143 × 0.85 × 1.0) = 9.9 → 10",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.2512,
+     "y": 0.375,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3287,
+     "y": 0.375,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4062,
+     "y": 0.375,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4838,
+     "y": 0.375,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5613,
+     "y": 0.375,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6388,
+     "y": 0.375,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7163,
+     "y": 0.375,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7937,
+     "y": 0.375,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8712,
+     "y": 0.375,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9487,
+     "y": 0.375,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Hotel photograph of the existing courtyard (before the permitted courtyard and balcony renovation): event rounds around the fountain, French doors under a gallery balcony. Area of the seating in view (about 1,200 ft²) is an estimate from the tables. Platinum wall-mounted on the courtyard facade under the gallery, aimed at the tables; the far side of the courtyard is not in view, so a real layout would split heaters across facing walls. Bourbon Street balconies not sized. Indicative layout, not a design."
+}

@@ -1,0 +1,157 @@
+{
+ "id": "washington-the-geneva-1825-connecticut",
+ "name": "The Geneva (1825-1875 Connecticut Avenue NW)",
+ "city": "washington",
+ "market": "us",
+ "image": "washington-the-geneva-1825-connecticut.jpg",
+ "image_kind": "render",
+ "image_source_url": "https://assets.urbanturf.com/pipeline/images/projects/1090/originals/geneva_2000x974.jpg",
+ "image_page_url": "https://dc.urbanturf.com/pipeline/1090/The_Geneva",
+ "image_credit": "Rendering via UrbanTurf (cropped to the upper floors)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Penthouse setback terraces along the Connecticut Avenue block",
+   "polygon": [
+    [
+     0.4786,
+     0.1573
+    ],
+    [
+     1,
+     0.1573
+    ],
+    [
+     1,
+     0.1869
+    ],
+    [
+     0.4786,
+     0.1869
+    ]
+   ],
+   "area_ft2": 2420,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7225,
+   "count": 21,
+   "calc": "2420 ÷ (160 × 0.85 × 0.85) = 20.9 → 21",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.4929,
+     "y": 0.1424,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5179,
+     "y": 0.1424,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5429,
+     "y": 0.1424,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5671,
+     "y": 0.1424,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5921,
+     "y": 0.1424,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6171,
+     "y": 0.1424,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6414,
+     "y": 0.1424,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6664,
+     "y": 0.1424,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6914,
+     "y": 0.1424,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7164,
+     "y": 0.1424,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7414,
+     "y": 0.1424,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7657,
+     "y": 0.1424,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7907,
+     "y": 0.1424,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8157,
+     "y": 0.1424,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.84,
+     "y": 0.1424,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.865,
+     "y": 0.1424,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.89,
+     "y": 0.1424,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.915,
+     "y": 0.1424,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.94,
+     "y": 0.1424,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9643,
+     "y": 0.1424,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9893,
+     "y": 0.1424,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 21,
+ "confidence": "low",
+ "notes": "Laid out on a street-level rendering, cropped to the top floors; the terraces are seen edge-on, so the zone is drawn as the setback line, not its true depth. The new penthouses step back behind a planted parapet; the setback terrace is estimated at about 3 m deep along roughly 75 m of the right-hand block (about 225 m2), read from the window bays. It will be divided between penthouse units, so heaters are shown on the penthouse wall at even spacing and would be grouped per unit, each group on its own controller. Tungsten 6 kW wall-mounted above the terrace. Washington winter evenings: cool. The left-hand block's roof terrace and the inset balconies below are not sized."
+}

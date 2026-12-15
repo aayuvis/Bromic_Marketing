@@ -1,0 +1,146 @@
+{
+ "id": "adelaide-sentinel-bowden-btr",
+ "name": "Sentinel / Kinleaf build-to-rent, Bowden (former Clipsal HQ)",
+ "city": "adelaide",
+ "market": "au",
+ "image": "adelaide-sentinel-bowden-btr.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://renewalsa.sa.gov.au/assets/volumes/images/Projects/Bowden/AMRS_K02_AERIAL_231011_FINAL_edit-01.jpg",
+ "image_page_url": "https://renewalsa.sa.gov.au/news/sentinel-australia-secures-planning-approval-for-major-build-to-rent-project-at-bowden",
+ "image_credit": "Artist's impression © Sentinel (Architectus), published by Renewal SA; cropped to the podium terrace",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Pool deck cabana and day-bed strip (podium level)",
+   "polygon": [
+    [
+     0.3036,
+     0.4071
+    ],
+    [
+     0.4464,
+     0.4071
+    ],
+    [
+     0.4464,
+     0.5071
+    ],
+    [
+     0.3036,
+     0.5071
+    ]
+   ],
+   "area_ft2": 431,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 4,
+   "calc": "431 ÷ (130 × 1.0 × 0.85) = 3.9 → 4",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.325,
+     "y": 0.4314,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3607,
+     "y": 0.4314,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3964,
+     "y": 0.4314,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4286,
+     "y": 0.4314,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Podium lounge terrace beside the tower (lounge chairs and planters)",
+   "polygon": [
+    [
+     0.6714,
+     0.5214
+    ],
+    [
+     0.8929,
+     0.5214
+    ],
+    [
+     0.9,
+     0.6
+    ],
+    [
+     0.675,
+     0.6
+    ]
+   ],
+   "area_ft2": 807,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 8,
+   "calc": "807 ÷ (143 × 0.85 × 0.85) = 7.8 → 8",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.6857,
+     "y": 0.5143,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7143,
+     "y": 0.5143,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7429,
+     "y": 0.5143,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7714,
+     "y": 0.5143,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8,
+     "y": 0.5143,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8286,
+     "y": 0.5143,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8571,
+     "y": 0.5143,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8857,
+     "y": 0.5143,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Laid out on Sentinel's aerial artist's impression of the podium (published by Renewal SA), not a scaled drawing; the crop shows the level-6 podium terrace. The cabana strip (about 10 m by 4 m) and the lounge terrace (about 15 m by 5 m) are estimated from the sun loungers and people. The cabana gets Tungsten heaters fixed under its roof; the lounge terrace gets Platinum heaters on the tower wall and screen behind the seating. Nothing goes over the pool. Adelaide winter evenings are treated as cool. Confirm sizes and mounting structure with the landscape drawings."
+}

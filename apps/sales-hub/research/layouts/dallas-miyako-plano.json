@@ -1,0 +1,172 @@
+{
+ "id": "dallas-miyako-plano",
+ "name": "Miyako Hybrid Hotel Plano",
+ "city": "dallas-fort-worth",
+ "market": "us",
+ "image": "dallas-miyako-plano.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://static2.gensler.com/uploads/image/102653/1761340694555/05---Bar-Terrace_hip.jpg",
+ "image_page_url": "https://www.gensler.com/blog/hybrid-hotel-blends-japanese-culture-and-texas-charm",
+ "image_credit": "Miyako Hybrid Hotel Plano bar terrace rendering (Gensler)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Covered bar terrace",
+   "polygon": [
+    [
+     0.6143,
+     0.6599
+    ],
+    [
+     0.7571,
+     0.5964
+    ],
+    [
+     1,
+     0.6091
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.5,
+     1
+    ],
+    [
+     0.5429,
+     0.8883
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 6,
+   "calc": "700 ÷ (130 × 1.1 × 0.85) = 5.8 → 6",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.8143,
+     "y": 0.0381,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8929,
+     "y": 0.0381,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9714,
+     "y": 0.0381,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8143,
+     "y": 0.1777,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8929,
+     "y": 0.165,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9714,
+     "y": 0.1523,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool deck loungers",
+   "polygon": [
+    [
+     0.1071,
+     0.7487
+    ],
+    [
+     0.4929,
+     0.6789
+    ],
+    [
+     0.5,
+     0.7107
+    ],
+    [
+     0.3357,
+     0.8249
+    ],
+    [
+     0.1143,
+     0.8883
+    ],
+    [
+     0.0143,
+     0.8376
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 8,
+   "calc": "800 ÷ (143 × 0.85 × 0.85) = 7.7 → 8",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.1442,
+     "y": 0.7291,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.1897,
+     "y": 0.7202,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.2353,
+     "y": 0.7113,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.2808,
+     "y": 0.7024,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.3263,
+     "y": 0.6935,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.3719,
+     "y": 0.6846,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.4174,
+     "y": 0.6758,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.4629,
+     "y": 0.6669,
+     "angle_deg": 30
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 14,
+ "confidence": "low",
+ "notes": "Gensler's bar-terrace rendering: a covered terrace with counter seating under the building's soffit, looking down onto the open pool deck with loungers. Tungsten 4000W recessed in the soffit over the bar terrace; Platinum 4500W on posts along the back of the pool deck. Which level the pictured terrace is on is not stated (research names a rooftop bar). Areas are estimates (no scale)."
+}

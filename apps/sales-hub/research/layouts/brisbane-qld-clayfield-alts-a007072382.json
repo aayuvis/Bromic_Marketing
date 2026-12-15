@@ -1,0 +1,69 @@
+{
+ "id": "brisbane-qld-clayfield-alts-a007072382",
+ "name": "Alterations and additions, Clayfield (A007072382)",
+ "city": "brisbane",
+ "market": "east",
+ "image": "brisbane-qld-clayfield-alts-a007072382.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=023CD2A12551A02C7ABC403501CDF09F&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007072382&type=plan_development_apps",
+ "image_credit": "Architect's DA drawings (proposed floor plan, ground level), via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 135.3,
+ "image_height_ft": 70.8,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Outdoor room with BBQ bench",
+   "polygon": [
+    [
+     0.5271,
+     0.5839
+    ],
+    [
+     0.6507,
+     0.5839
+    ],
+    [
+     0.6507,
+     0.9168
+    ],
+    [
+     0.5271,
+     0.9168
+    ]
+   ],
+   "area_ft2": 394,
+   "area_basis": "scale bar",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 3,
+   "calc": "394 ÷ (130 × 1.1 × 1.0) = 2.8 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.5886,
+     "y": 0.6576,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5886,
+     "y": 0.7503,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5886,
+     "y": 0.8431,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 3,
+ "confidence": "medium",
+ "notes": "Area scaled from the 1:100 plan (checked against the 14,250 mm grid dimension): outdoor room about 5.0 x 7.2 m beside the kitchen's large sliding door, with an 8-seat table and the BBQ bench. Treated as covered (under the upper floor), which the roof and upper-floor sheets should confirm. The pool and yard are not heated; the pool house is an enclosed room. Brisbane winter evenings treated as mild. Title block (owner and address) cropped out. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

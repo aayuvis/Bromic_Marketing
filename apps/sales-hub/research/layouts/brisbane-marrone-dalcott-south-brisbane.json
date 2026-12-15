@@ -1,0 +1,67 @@
+{
+ "id": "brisbane-marrone-dalcott-south-brisbane",
+ "name": "Marrone (Dalcott)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-marrone-dalcott-south-brisbane.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/1ZBhCnGdHJkhZAP6pKoxz/c0b87416b29102ddfd35f7eeb4316201/Untitled_design_-_2026-11-12T161510.607.jpg?w=1500",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/dalcott-pellicano-towers-greenlit-for-brisbane-s-cbd-doorstep",
+ "image_credit": "Rooftop pool terrace rendering, Dalcott's Marrone (DAH Architecture), cropped from The Urban Developer's composite",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Covered rooftop lounge facing the pool",
+   "polygon": [
+    [
+     0,
+     0.6667
+    ],
+    [
+     1,
+     0.6667
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 3,
+   "calc": "400 ÷ (130 × 1.1 × 1.0) = 2.8 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.1792,
+     "y": 0.1778,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.1778,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8208,
+     "y": 0.1778,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 3,
+ "confidence": "low",
+ "notes": "Rendering (cropped from a two-image composite captioned as Marrone) of the rooftop: daybeds under a deep roof soffit facing the pool and the CBD. The covered lounge depth and width are estimated from the daybeds (about 400 ft²); heaters recessed in the soffit line. Rooftop dining and outdoor entertaining areas named in the article are not shown and not sized. Small source image (530 px). Indicative layout, not a design."
+}

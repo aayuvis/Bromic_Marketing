@@ -1,0 +1,136 @@
+{
+ "id": "prague-cee-rezidence-petrska-18",
+ "name": "Rezidence Petrská 18",
+ "city": "prague",
+ "market": "cee",
+ "image": "prague-cee-rezidence-petrska-18.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.petrska18.cz/temp/images/front/homepage/tile/ext-9_830x0_0.jpg",
+ "image_page_url": "https://petrska18.cz",
+ "image_credit": "Visualisation: Penta Real Estate (Pantograph), petrska18.cz",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Recessed loggias on the courtyard facade (8 visible)",
+   "polygon": [
+    [
+     0.4578,
+     0
+    ],
+    [
+     0.8434,
+     0
+    ],
+    [
+     0.8434,
+     0.4968
+    ],
+    [
+     0.5783,
+     0.5054
+    ],
+    [
+     0.4578,
+     0.5139
+    ]
+   ],
+   "area_ft2": 688,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 2300W",
+   "coverage_ft2": 65,
+   "factor": 0.7,
+   "count": 16,
+   "calc": "688 ÷ (65 × 1.0 × 0.7) = 15.1 → 16",
+   "mount": "wall or soffit, one pair per loggia",
+   "heaters": [
+    {
+     "x": 0.7108,
+     "y": 0.0471,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7831,
+     "y": 0.0385,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7108,
+     "y": 0.182,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7892,
+     "y": 0.1713,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7048,
+     "y": 0.3426,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7831,
+     "y": 0.3212,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5482,
+     "y": 0.0535,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6024,
+     "y": 0.0428,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5904,
+     "y": 0.1499,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6325,
+     "y": 0.1456,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5964,
+     "y": 0.2891,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6386,
+     "y": 0.2827,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6024,
+     "y": 0.4176,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6446,
+     "y": 0.4133,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4723,
+     "y": 0.1113,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4964,
+     "y": 0.1028,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 16,
+ "confidence": "low",
+ "notes": "Laid out on the developer's courtyard visualisation, not a drawing. The loggia sizes are not published; each of the eight visible loggias is estimated at about 8 m2 (86 ft2), roofed by the slab above and open on one side, so treated as partly covered, two Platinum 2300W per loggia. Prague winters treated as cold. The courtyard garden is planted and is not heated; terraces on other facades and any roof terrace are not visible and not laid out. Heaters would be an option per apartment: confirm the loggia depth, the fixing to the slab and a circuit with the architect. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

@@ -1,0 +1,135 @@
+{
+ "id": "brisbane-qld-clayfield-alts-a007026382",
+ "name": "Alterations and additions, Clayfield (A007026382)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-clayfield-alts-a007026382.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=2F97C7792D9F8F3BFC972D9D2AD5928C&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007026382&type=plan_development_apps",
+ "image_credit": "Spacial Studio, approved plans (drawing A2.3.28 Plan - First Floor), Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 115,
+ "image_height_ft": 83.3,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Indoor Outdoor Living (covered alfresco)",
+   "polygon": [
+    [
+     0.2138,
+     0.19
+    ],
+    [
+     0.4072,
+     0.228
+    ],
+    [
+     0.4072,
+     0.458
+    ],
+    [
+     0.1558,
+     0.458
+    ],
+    [
+     0.1609,
+     0.42
+    ]
+   ],
+   "area_ft2": 503,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 4,
+   "calc": "503 ÷ (130 × 1.1 × 1.0) = 3.5 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.2536,
+     "y": 0.29,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3587,
+     "y": 0.3,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2391,
+     "y": 0.395,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3587,
+     "y": 0.4,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Courtyard (pool terrace)",
+   "polygon": [
+    [
+     0.6884,
+     0.215
+    ],
+    [
+     0.8877,
+     0.212
+    ],
+    [
+     0.8551,
+     0.33
+    ],
+    [
+     0.8478,
+     0.38
+    ],
+    [
+     0.7754,
+     0.412
+    ],
+    [
+     0.6884,
+     0.385
+    ]
+   ],
+   "area_ft2": 308,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 3,
+   "calc": "308 ÷ (143 × 0.85 × 1.0) = 2.5 → 3",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.7065,
+     "y": 0.405,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7609,
+     "y": 0.412,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8442,
+     "y": 0.385,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "high",
+ "notes": "Approved first-floor plan at 1:100 on A2 (rendered at 100 dpi, so 0.0254 m a pixel). Areas are the plan's own room areas (Indoor Outdoor Living 46.7 m², Courtyard 28.6 m²). Owner names and the street address in the title block are cropped out. Indicative layout, not a design."
+}

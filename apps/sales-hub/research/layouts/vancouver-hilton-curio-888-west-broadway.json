@@ -1,0 +1,151 @@
+{
+ "id": "vancouver-hilton-curio-888-west-broadway",
+ "name": "Hilton Curio Collection and rental, 888 West Broadway",
+ "city": "vancouver",
+ "market": "ca",
+ "image": "vancouver-hilton-curio-888-west-broadway.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images-dh-production-baselayer.dailyhive.com/uploads/2025/11/888-West-Broadway-Vancouver-Bosa-Hotel-2025-13.jpg",
+ "image_page_url": "https://dailyhive.com/vancouver/hilton-hotel-rental-housing-bosa-properties-888-west-broadway-vancouver-approved",
+ "image_credit": "Rendering: Henriquez Partners Architects / Bosa Properties, published by Daily Hive",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Podium amenity terrace between the hotel and rental towers",
+   "polygon": [
+    [
+     0.4382,
+     0.6751
+    ],
+    [
+     0.6318,
+     0.6638
+    ],
+    [
+     0.6773,
+     0.7698
+    ],
+    [
+     0.4345,
+     0.774
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 9,
+   "calc": "900 ÷ (143 × 0.85 × 0.85) = 8.7 → 9",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.4545,
+     "y": 0.7062,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4545,
+     "y": 0.7556,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5091,
+     "y": 0.6751,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5636,
+     "y": 0.6723,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6182,
+     "y": 0.6695,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6636,
+     "y": 0.7345,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.5091,
+     "y": 0.7698,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5636,
+     "y": 0.7698,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6182,
+     "y": 0.7698,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Hotel F&B frontage under the corner overhang (West Broadway / Laurel)",
+   "polygon": [
+    [
+     0.6909,
+     0.7797
+    ],
+    [
+     0.9545,
+     0.7797
+    ],
+    [
+     0.9545,
+     0.904
+    ],
+    [
+     0.7545,
+     0.904
+    ]
+   ],
+   "area_ft2": 560,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.935,
+   "count": 4,
+   "calc": "560 ÷ (160 × 1.1 × 0.85) = 3.7 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.7364,
+     "y": 0.7994,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8,
+     "y": 0.7994,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8636,
+     "y": 0.7994,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9273,
+     "y": 0.7994,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "Laid out on the approved-scheme street rendering (Daily Hive, Nov 2025), not a scaled drawing. The podium amenity terrace is seen edge-on from West Broadway, so its area (about 85 m2 of seating among the planting) is an estimate; Platinum on slim posts around the seating, aimed inward. The ground-floor F&B seating at the corner sits under the tower's overhang: Tungsten Series II recessed into the soffit above the tables. Vancouver heating evenings treated as cool. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

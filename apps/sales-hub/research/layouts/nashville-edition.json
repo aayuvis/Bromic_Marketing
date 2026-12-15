@@ -1,0 +1,171 @@
+{
+ "id": "nashville-edition",
+ "name": "The Nashville EDITION Hotel & Residences",
+ "city": "nashville",
+ "market": "us",
+ "image": "nashville-edition.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://cdn.prod.website-files.com/645178d26e10fe493c192be6/6942f776917b05cefbe0c004_NASH3b.png",
+ "image_page_url": "https://www.kslcapital.com/investment/the-nashville-edition-hotel-residences",
+ "image_credit": "Rendering: The Nashville EDITION (Tidal Real Estate Partners / KSL Capital; ESa architects), published by KSL Capital, cropped to the podium",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Podium amenity level: wraparound pool deck and bar under the tower",
+   "polygon": [
+    [
+     0.245,
+     0.6
+    ],
+    [
+     0.69,
+     0.6
+    ],
+    [
+     0.69,
+     0.69
+    ],
+    [
+     0.245,
+     0.69
+    ]
+   ],
+   "area_ft2": 1400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 11,
+   "calc": "1400 ÷ (160 × 1.0 × 0.85) = 10.3 → 11",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.265,
+     "y": 0.612,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.306,
+     "y": 0.612,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.347,
+     "y": 0.612,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.388,
+     "y": 0.612,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.429,
+     "y": 0.612,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.47,
+     "y": 0.612,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.511,
+     "y": 0.612,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.552,
+     "y": 0.612,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.593,
+     "y": 0.612,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.634,
+     "y": 0.612,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.675,
+     "y": 0.612,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Ground-floor restaurant patio on the corner",
+   "polygon": [
+    [
+     0.525,
+     0.784
+    ],
+    [
+     0.662,
+     0.776
+    ],
+    [
+     0.662,
+     0.87
+    ],
+    [
+     0.525,
+     0.876
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 6,
+   "calc": "600 ÷ (143 × 0.85 × 0.85) = 5.8 → 6",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.54,
+     "y": 0.8,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.575,
+     "y": 0.79,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.61,
+     "y": 0.79,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.645,
+     "y": 0.796,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.56,
+     "y": 0.86,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.62,
+     "y": 0.864,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 17,
+ "confidence": "low",
+ "notes": "Laid out on the developer's published tower rendering, cropped to the podium; not a scaled drawing. Reports describe a 50-foot heated saltwater pool with cabanas and a wraparound deck with bar and restaurant service; in the rendering the podium level sits under the tower floors, so the deck edge is treated as partly covered, with Tungsten Series II surface-mounted to the soffit over the lounge and bar seating (about 130 m2, estimate; the pool itself is not heated). The ground-floor patio with tables at the corner is open: Platinum on slim posts around about 55 m2 of seating (estimate). Nashville heating evenings treated as cool. Confirm deck layout on the amenity plans. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

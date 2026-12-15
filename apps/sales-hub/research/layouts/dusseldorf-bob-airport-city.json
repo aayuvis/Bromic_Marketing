@@ -1,0 +1,90 @@
+{
+ "id": "dusseldorf-bob-airport-city",
+ "name": "BOB.Düsseldorf Airport City",
+ "city": "dusseldorf",
+ "market": "de",
+ "image": "dusseldorf-bob-airport-city.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.duesseldorf-realestate.de/fileadmin/dre/media2/immobilienmarkt/80_Br_B%C3%BCrobauprojekte_A4quer_web_bf.pdf",
+ "image_page_url": "https://www.duesseldorf-realestate.de/fileadmin/dre/media2/immobilienmarkt/80_Br_B%C3%BCrobauprojekte_A4quer_web_bf.pdf",
+ "image_credit": "© BOB AG/MACINA, ground-floor entrance and gastronomy terrace render (Düsseldorf office projects brochure, p. 4)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Ground-floor gastronomy terrace (part in view)",
+   "polygon": [
+    [
+     0.5746,
+     0.7868
+    ],
+    [
+     0.7258,
+     0.7147
+    ],
+    [
+     1,
+     0.6967
+    ],
+    [
+     1,
+     0.8559
+    ],
+    [
+     0.8065,
+     0.8769
+    ],
+    [
+     0.6048,
+     0.8559
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 6,
+   "calc": "600 ÷ (143 × 0.85 × 0.85) = 5.8 → 6",
+   "mount": "wall, on the facade above the shopfront, angled over the tables",
+   "heaters": [
+    {
+     "x": 0.6149,
+     "y": 0.6156,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6855,
+     "y": 0.6066,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.756,
+     "y": 0.5976,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8266,
+     "y": 0.5916,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8871,
+     "y": 0.5886,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9375,
+     "y": 0.5886,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Developer render from the city's office-projects brochure: gastronomy in planning on the ground floor, with a terrace of umbrella tables beside the entrance. No scale; area is an estimate of the terrace in view. The umbrellas are loose furniture, so the terrace is taken as open; Düsseldorf evenings as cool. Platinum 4500W on the facade above the terrace. The skyline roof terrace (zone A) appears only as a small night aerial and is left out."
+}

@@ -1,0 +1,74 @@
+{
+ "id": "brisbane-qld-teneriffe-alts-a007058002",
+ "name": "Alterations and additions, Teneriffe (A007058002)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-teneriffe-alts-a007058002.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=E1DBEEB897D4633F29454D9327CB42F5&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007058002&type=plan_development_apps",
+ "image_credit": "Billy Dawson Architects, approved plans (DD.2004 First Floor Plan - Proposed), via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 95.8,
+ "image_height_ft": 63.3,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Rear deck (timber, 4830 wide, under the roof line)",
+   "polygon": [
+    [
+     0.552,
+     0.151
+    ],
+    [
+     0.722,
+     0.151
+    ],
+    [
+     0.722,
+     0.704
+    ],
+    [
+     0.552,
+     0.704
+    ]
+   ],
+   "area_ft2": 509,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.935,
+   "count": 4,
+   "calc": "509 ÷ (160 × 1.1 × 0.85) = 3.4 → 4",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.637,
+     "y": 0.24,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.637,
+     "y": 0.37,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.637,
+     "y": 0.5,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.637,
+     "y": 0.63,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "medium",
+ "notes": "Deck 4.83 m wide (dimension) by about 9.8 m (the 9,799 grid dimension): 47.3 m2 = 509 ft2. 1:100 at A3; crop about 29.2 x 19.3 m. Taken as covered: the plan marks the 'line of roof above' at the deck's outer edge (confirm on the roof plan, sheet 8). The front balcony (2.0 m wide) is left out. Brisbane evenings taken as cool."
+}

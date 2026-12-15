@@ -1,0 +1,124 @@
+{
+ "id": "brisbane-qld-sherwood-alts-a007072904",
+ "name": "Alterations and additions, Sherwood (A007072904)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-sherwood-alts-a007072904.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=2AAFBEFB6C7B7A2935335D27362B540B&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007072904&type=plan_development_apps",
+ "image_credit": "Colonial Concepts, proposed lower level floor plan (approved plans, Brisbane City Council Development.i)",
+ "scale_known": true,
+ "image_width_ft": 84.3,
+ "image_height_ft": 54.8,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Alfresco (octagonal pavilion)",
+   "polygon": [
+    [
+     0.458,
+     0.435
+    ],
+    [
+     0.518,
+     0.335
+    ],
+    [
+     0.605,
+     0.335
+    ],
+    [
+     0.668,
+     0.431
+    ],
+    [
+     0.668,
+     0.512
+    ],
+    [
+     0.548,
+     0.658
+    ],
+    [
+     0.522,
+     0.658
+    ],
+    [
+     0.458,
+     0.562
+    ]
+   ],
+   "area_ft2": 263,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Eclipse Smart-Heat Electric",
+   "coverage_ft2": 121,
+   "factor": 1.1,
+   "count": 2,
+   "calc": "263 ÷ (121 × 1.1 × 1.0) = 2.0 → 2",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.53,
+     "y": 0.462,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6,
+     "y": 0.538,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Eclipse Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Patio beside the wellness and living centre",
+   "polygon": [
+    [
+     0.668,
+     0.508
+    ],
+    [
+     0.915,
+     0.508
+    ],
+    [
+     0.915,
+     0.654
+    ],
+    [
+     0.668,
+     0.654
+    ]
+   ],
+   "area_ft2": 130,
+   "area_basis": "dimensions",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1,
+   "count": 2,
+   "calc": "130 ÷ (100 × 1.0 × 1.0) = 1.3 → 2",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.76,
+     "y": 0.645,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.86,
+     "y": 0.645,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat On/Off + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "medium",
+ "notes": "Alfresco from the plan's dimensions: 5,400 × 5,400 octagon with 2,310 sides, about 24.4 m² (263 ft²); a roofed pavilion on posts is assumed (covered), and Eclipse suits the design-led octagon. Patio 4,840 × 2,500 (12.1 m², 130 ft²), taken as partly covered (not confirmed on the plan). Sheet 1:100 @ A1; scale checked against the 5,400 dimension. Existing pool and pergola not heated. Brisbane winter evenings taken as mild."
+}

@@ -1,0 +1,153 @@
+{
+ "id": "indianapolis-us4-ind-kimpton-1-n-penn",
+ "name": "Kimpton hotel with rooftop bar (167 rooms, 18 stories, 1 N Pennsylvania St)",
+ "city": "indianapolis",
+ "market": "us",
+ "image": "indianapolis-us4-ind-kimpton-1-n-penn.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://cdn.ibj.com/wp-content/uploads/2025/12/Kimpton-Hotel-Full-Building-1024x950.jpg",
+ "image_page_url": "https://www.ibj.com/articles/kimpton-developer-eyes-late-2026-opening-for-110m-hotel",
+ "image_credit": "Kimpton hotel rendering, 1 N. Pennsylvania St (cropped to the rooftop bar), via Indianapolis Business Journal",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Rooftop bar terrace under the roof overhang",
+   "polygon": [
+    [
+     0.215,
+     0.6818
+    ],
+    [
+     0.56,
+     0.5909
+    ],
+    [
+     0.75,
+     0.4432
+    ],
+    [
+     0.93,
+     0.5114
+    ],
+    [
+     0.94,
+     0.5568
+    ],
+    [
+     0.56,
+     0.6818
+    ],
+    [
+     0.35,
+     0.7727
+    ],
+    [
+     0.22,
+     0.8295
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 17,
+   "calc": "1500 ÷ (130 × 1.0 × 0.7) = 16.5 → 17",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.2578,
+     "y": 0.6251,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2934,
+     "y": 0.6118,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.329,
+     "y": 0.5984,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3646,
+     "y": 0.585,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4001,
+     "y": 0.5717,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4357,
+     "y": 0.5583,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4713,
+     "y": 0.5449,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5069,
+     "y": 0.5316,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5425,
+     "y": 0.5182,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5781,
+     "y": 0.5048,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6137,
+     "y": 0.4914,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6493,
+     "y": 0.4781,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6849,
+     "y": 0.4647,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7204,
+     "y": 0.4513,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.756,
+     "y": 0.438,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7916,
+     "y": 0.4246,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8272,
+     "y": 0.4112,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 17,
+ "confidence": "medium",
+ "notes": "Rendering (cropped) of the new rooftop bar level: a glazed bar under a cantilevered roof, with lounge and dining seating on a terrace behind the historic parapet on two sides. Terrace area (about 1,500 ft² under and beside the overhang) is an estimate; the article gives 300+ guests for the bar, indoor and out. Tungsten recessed in the overhang soffit along the terrace. Indicative layout, not a design."
+}

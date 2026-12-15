@@ -1,0 +1,146 @@
+{
+ "id": "dallas-harold-simmons-park",
+ "name": "Harold Simmons Park: West Overlook (events center and cafe)",
+ "city": "dallas-fort-worth",
+ "market": "us",
+ "image": "dallas-harold-simmons-park.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://structurecraft.imgix.net/assets/main/projects/22-cafe.png",
+ "image_page_url": "https://structurecraft.com/projects/harold-simmons-park",
+ "image_credit": "West Overlook café rendering (Trinity Park Conservancy design team), via StructureCraft",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Café porch under the timber soffit (open sides)",
+   "polygon": [
+    [
+     0.45,
+     0.6
+    ],
+    [
+     1,
+     0.58
+    ],
+    [
+     1,
+     0.9
+    ],
+    [
+     0.5,
+     0.88
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 9,
+   "calc": "1000 ÷ (130 × 1.1 × 0.85) = 8.2 → 9",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.58,
+     "y": 0.07,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.72,
+     "y": 0.07,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.86,
+     "y": 0.07,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.55,
+     "y": 0.18,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.68,
+     "y": 0.18,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.82,
+     "y": 0.18,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.62,
+     "y": 0.29,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.74,
+     "y": 0.29,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.86,
+     "y": 0.29,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Bar counter and standing area",
+   "polygon": [
+    [
+     0,
+     0.78
+    ],
+    [
+     0.45,
+     0.74
+    ],
+    [
+     0.48,
+     0.95
+    ],
+    [
+     0,
+     0.97
+    ]
+   ],
+   "area_ft2": 300,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 3,
+   "calc": "300 ÷ (130 × 1.1 × 0.85) = 2.5 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.1,
+     "y": 0.03,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.27,
+     "y": 0.03,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.42,
+     "y": 0.05,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Rendering of the West Overlook café at Harold Simmons Park: a bar with a fold-up shutter and café seating on a porch under a deep timber soffit, open to the park on its sides. Covered, so the 1.1 cover factor; areas are estimates from the render. Tungsten recessed into the timber soffit. Dallas winter evenings are cool, factor 0.85. The event pavilion and overlook terrace are not in this image."
+}

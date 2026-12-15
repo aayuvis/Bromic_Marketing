@@ -1,0 +1,129 @@
+{
+ "id": "houston-the-ro-retail-village",
+ "name": "The RO retail village (Parcel 3)",
+ "city": "houston",
+ "market": "us",
+ "image": "houston-the-ro-retail-village.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://assets.communityimpact.com/uploads/images/2026/07/20/433384.jpg",
+ "image_page_url": "https://communityimpact.com/heights-river-oaks-montrose/development/new-17-acre-river-oaks-development-set-to-define-luxury-with-new-amenities/",
+ "image_credit": "Retail village rendering (Transwestern), published by Community Impact",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Restaurant patio under umbrellas along the retail building",
+   "polygon": [
+    [
+     0.46,
+     0.7207
+    ],
+    [
+     0.56,
+     0.7057
+    ],
+    [
+     0.66,
+     0.7207
+    ],
+    [
+     0.66,
+     0.8033
+    ],
+    [
+     0.56,
+     0.8108
+    ],
+    [
+     0.46,
+     0.7988
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 5,
+   "calc": "600 ÷ (130 × 1.0 × 1.0) = 4.6 → 5",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.575,
+     "y": 0.6607,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.61,
+     "y": 0.6577,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.645,
+     "y": 0.6547,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.69,
+     "y": 0.6517,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.735,
+     "y": 0.6486,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Patio tables beside the brick building (left)",
+   "polygon": [
+    [
+     0,
+     0.7207
+    ],
+    [
+     0.095,
+     0.7207
+    ],
+    [
+     0.1,
+     0.8183
+    ],
+    [
+     0,
+     0.8183
+    ]
+   ],
+   "area_ft2": 240,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 2,
+   "calc": "240 ÷ (143 × 0.85 × 1.0) = 2.0 → 2",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.03,
+     "y": 0.6607,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.085,
+     "y": 0.6607,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Laid out on the retail village rendering Community Impact published; not a scaled drawing, so both areas are estimates read from the tables and umbrellas. The main patio sits under market umbrellas in front of the retail building (partly covered), so Tungsten 4000 W is wall-mounted on its facade under the canopy line, tilted down over the tables; the small patio by the brick building at left gets two Platinum on its wall. The cobblestone walk itself is circulation and not heated. Houston heating evenings treated as mild. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

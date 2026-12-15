@@ -1,0 +1,162 @@
+{
+ "id": "seattle-bellevue-club-residences",
+ "name": "Bellevue Club Residences and club expansion",
+ "city": "seattle",
+ "market": "us",
+ "image": "seattle-bellevue-club-residences.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://d3e83vdvp96zm2.cloudfront.net/images/project/665/08_img_newresidentialtowers.jpg",
+ "image_page_url": "https://www.dahlingroup.com/projects/bellevue-club-expansion-and-residences",
+ "image_credit": "Bellevue Club Expansion & Residences, podium amenity deck rendering, Dahlin Group",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Lounge and fire-pit terrace (pergola at the west end)",
+   "polygon": [
+    [
+     0.01,
+     0.3955
+    ],
+    [
+     0.1653,
+     0.3657
+    ],
+    [
+     0.3006,
+     0.4328
+    ],
+    [
+     0.3307,
+     0.4925
+    ],
+    [
+     0.2305,
+     0.5522
+    ],
+    [
+     0.1403,
+     0.5746
+    ],
+    [
+     0.01,
+     0.4925
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 8,
+   "calc": "800 ÷ (143 × 0.85 × 0.85) = 7.7 → 8",
+   "mount": "post and pergola beam",
+   "heaters": [
+    {
+     "x": 0.0601,
+     "y": 0.391,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1253,
+     "y": 0.3851,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1754,
+     "y": 0.4478,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2355,
+     "y": 0.4507,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2956,
+     "y": 0.4552,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0701,
+     "y": 0.5075,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1503,
+     "y": 0.5299,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2305,
+     "y": 0.5224,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Covered lounge under the upper deck",
+   "polygon": [
+    [
+     0.5561,
+     0.3806
+    ],
+    [
+     0.8617,
+     0.4179
+    ],
+    [
+     0.8517,
+     0.5
+    ],
+    [
+     0.7615,
+     0.4925
+    ],
+    [
+     0.5611,
+     0.4478
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.935,
+   "count": 4,
+   "calc": "500 ÷ (160 × 1.1 × 0.85) = 3.3 → 4",
+   "mount": "ceiling recessed (upper deck soffit)",
+   "heaters": [
+    {
+     "x": 0.6012,
+     "y": 0.406,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6814,
+     "y": 0.4179,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7615,
+     "y": 0.4299,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8317,
+     "y": 0.4418,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Dahlin Group rendering of the podium amenity deck (pools, lounge, fire pit and a covered area under the upper deck). Areas are estimates from the rendering (no scale). The pool loungers are left unheated. Note: research reports the project's financing is uncertain."
+}

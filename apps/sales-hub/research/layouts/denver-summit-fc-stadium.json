@@ -1,0 +1,260 @@
+{
+ "id": "denver-summit-fc-stadium",
+ "name": "Denver Summit FC stadium, Santa Fe Yards",
+ "city": "denver",
+ "market": "us",
+ "image": "denver-summit-fc-stadium.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://milehighcre.com/wp-content/uploads/2026/10/10.1-Santa-Fe-Yards.png",
+ "image_page_url": "https://milehighcre.com/denver-summit-fc-breaks-ground-at-santa-fe-yards/",
+ "image_credit": "Populous rendering for Denver Summit FC, via Mile High CRE",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Main-stand club terrace (west), under the roof canopy",
+   "polygon": [
+    [
+     0.0679,
+     0.4378
+    ],
+    [
+     0.3536,
+     0.3807
+    ],
+    [
+     0.3571,
+     0.4188
+    ],
+    [
+     0.0786,
+     0.4975
+    ]
+   ],
+   "area_ft2": 2200,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.935,
+   "count": 15,
+   "calc": "2200 ÷ (160 × 1.1 × 0.85) = 14.7 → 15",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.0843,
+     "y": 0.4607,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1029,
+     "y": 0.4569,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1214,
+     "y": 0.453,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.14,
+     "y": 0.4492,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1586,
+     "y": 0.4454,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1771,
+     "y": 0.4416,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1957,
+     "y": 0.4378,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2143,
+     "y": 0.434,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2329,
+     "y": 0.4289,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2514,
+     "y": 0.4251,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.27,
+     "y": 0.4213,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2886,
+     "y": 0.4175,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3071,
+     "y": 0.4137,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3257,
+     "y": 0.4099,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3443,
+     "y": 0.4061,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Gateway concourse under the east stand cantilever",
+   "polygon": [
+    [
+     0.7321,
+     0.6916
+    ],
+    [
+     0.8929,
+     0.6409
+    ],
+    [
+     0.9,
+     0.7424
+    ],
+    [
+     0.8286,
+     0.7868
+    ],
+    [
+     0.7357,
+     0.7614
+    ]
+   ],
+   "area_ft2": 2800,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.935,
+   "count": 19,
+   "calc": "2800 ÷ (160 × 1.1 × 0.85) = 18.7 → 19",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.75,
+     "y": 0.7081,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7643,
+     "y": 0.703,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7786,
+     "y": 0.698,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7929,
+     "y": 0.6942,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8071,
+     "y": 0.6891,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8214,
+     "y": 0.684,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8357,
+     "y": 0.6789,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.85,
+     "y": 0.6751,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8643,
+     "y": 0.6701,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8786,
+     "y": 0.665,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7579,
+     "y": 0.7487,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7729,
+     "y": 0.7449,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7886,
+     "y": 0.7398,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8043,
+     "y": 0.736,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.82,
+     "y": 0.731,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.835,
+     "y": 0.7259,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8507,
+     "y": 0.7221,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8657,
+     "y": 0.717,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8814,
+     "y": 0.7132,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 34,
+ "confidence": "low",
+ "notes": "Aerial rendering from Populous; no stadium plans published. Zones are read from the render: the club terrace fronting the west main-stand building and the gathering space under the east stand's cantilever by the entry gate. Areas are estimates of the social portions only, not whole concourses. 6 kW units recessed in the roof and stand soffits (high mounting heights). Season March–November; Denver evenings taken as cool. Plaza tents and the lawn are left to freestanding gas if needed."
+}

@@ -1,0 +1,247 @@
+{
+ "id": "new-10-south-street-rooftop-and-outdoor-dining-fit-out",
+ "name": "10 South Street rooftop and outdoor dining fit-out",
+ "city": "new-york-city",
+ "market": "us",
+ "image": "new-10-south-street-rooftop-and-outdoor-dining-fit-out.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20230124/10-South-Street.pdf",
+ "image_page_url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20230124/10-South-Street.pdf",
+ "image_credit": "Rendering (axonometric, proposed): Marvel for the Battery Maritime Building, LPC presentation 10 Jan 2023, page 7, cropped",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "5th-floor east pergola lounge (operable fabric roof)",
+   "polygon": [
+    [
+     0.18,
+     0.5261
+    ],
+    [
+     0.2693,
+     0.4634
+    ],
+    [
+     0.4364,
+     0.547
+    ],
+    [
+     0.4364,
+     0.6268
+    ],
+    [
+     0.345,
+     0.7037
+    ],
+    [
+     0.1829,
+     0.6581
+    ]
+   ],
+   "area_ft2": 1600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 15,
+   "calc": "1600 ÷ (160 × 1.0 × 0.7) = 14.3 → 15",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.1936,
+     "y": 0.529,
+     "angle_deg": 60
+    },
+    {
+     "x": 0.2179,
+     "y": 0.5119,
+     "angle_deg": 60
+    },
+    {
+     "x": 0.2421,
+     "y": 0.4948,
+     "angle_deg": 60
+    },
+    {
+     "x": 0.2664,
+     "y": 0.4767,
+     "angle_deg": 60
+    },
+    {
+     "x": 0.2821,
+     "y": 0.491,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.3107,
+     "y": 0.5033,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.3386,
+     "y": 0.5157,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.3671,
+     "y": 0.529,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.395,
+     "y": 0.5413,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.4236,
+     "y": 0.5537,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.1986,
+     "y": 0.6306,
+     "angle_deg": 300
+    },
+    {
+     "x": 0.2336,
+     "y": 0.6439,
+     "angle_deg": 300
+    },
+    {
+     "x": 0.2693,
+     "y": 0.6581,
+     "angle_deg": 300
+    },
+    {
+     "x": 0.3043,
+     "y": 0.6724,
+     "angle_deg": 300
+    },
+    {
+     "x": 0.34,
+     "y": 0.6857,
+     "angle_deg": 300
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Roof terrace lounge under the operable louvre frame",
+   "polygon": [
+    [
+     0.5364,
+     0.321
+    ],
+    [
+     0.6329,
+     0.2754
+    ],
+    [
+     0.8793,
+     0.2403
+    ],
+    [
+     0.8793,
+     0.2583
+    ],
+    [
+     0.6379,
+     0.3865
+    ],
+    [
+     0.5386,
+     0.3799
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 14,
+   "calc": "1500 ÷ (160 × 1.0 × 0.7) = 13.4 → 14",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.5443,
+     "y": 0.3276,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.5679,
+     "y": 0.321,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.5914,
+     "y": 0.3134,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.615,
+     "y": 0.3067,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.6393,
+     "y": 0.3001,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.6629,
+     "y": 0.2925,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.6864,
+     "y": 0.2858,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.71,
+     "y": 0.2792,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.7343,
+     "y": 0.2716,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.7579,
+     "y": 0.265,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.7814,
+     "y": 0.2583,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.805,
+     "y": 0.2507,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.8293,
+     "y": 0.2441,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.8529,
+     "y": 0.2374,
+     "angle_deg": 100
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 29,
+ "confidence": "low",
+ "notes": "Laid out on the architect's proposed axonometric rendering filed with the Landmarks Preservation Commission (Jan 2023); not a scaled drawing, so both areas are estimates (about 150 m2 and 140 m2 of seating). The LPC drawings describe a painted aluminium pergola with an operable fabric enclosure at the 5th-floor east lounge and an existing steel frame with operable metal louvres on the roof: both treated as partly covered, with Tungsten Series II surface-mounted to the frames above the seating. The open pool deck is not heated. Any fixing to the landmark needs LPC sign-off. New York heating evenings treated as cold. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

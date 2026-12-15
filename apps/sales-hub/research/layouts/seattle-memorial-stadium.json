@@ -1,0 +1,126 @@
+{
+ "id": "seattle-memorial-stadium",
+ "name": "New Memorial Stadium at Seattle Center",
+ "city": "seattle",
+ "market": "us",
+ "image": "seattle-memorial-stadium.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://seattlecenter.com/assets/Images/Content/2024/Memorial-Stadium-Microsite/Memorial-Stadium-Rendering-Aerial-NW-2024-Hero-1800x820.jpg",
+ "image_page_url": "https://seattlecenter.com/Memorial-Stadium",
+ "image_credit": "Memorial Stadium aerial rendering, Seattle Center",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Covered premium seating under the east grandstand canopy",
+   "polygon": [
+    [
+     0.375,
+     0.3887
+    ],
+    [
+     0.5679,
+     0.4201
+    ],
+    [
+     0.5643,
+     0.4702
+    ],
+    [
+     0.4714,
+     0.4984
+    ],
+    [
+     0.4,
+     0.4702
+    ]
+   ],
+   "area_ft2": 2000,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.935,
+   "count": 14,
+   "calc": "2000 ÷ (160 × 1.1 × 0.85) = 13.4 → 14",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.4,
+     "y": 0.4044,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4221,
+     "y": 0.4085,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4443,
+     "y": 0.4125,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4664,
+     "y": 0.4166,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4886,
+     "y": 0.4207,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5107,
+     "y": 0.4248,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5329,
+     "y": 0.4288,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4107,
+     "y": 0.4389,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4329,
+     "y": 0.4429,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.455,
+     "y": 0.447,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4771,
+     "y": 0.4511,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4993,
+     "y": 0.4552,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5214,
+     "y": 0.4592,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5436,
+     "y": 0.4633,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 14,
+ "confidence": "low",
+ "notes": "Seattle Center's aerial render of the new stadium: covered grandstands on two sides, the field and a new plaza towards the International Fountain. The heated zone is the premium block of seats (the dark seats) under the east grandstand canopy; 2,000 ft² is an estimate (seating plan not published). Tungsten surface-mounted on the canopy's underside. The hospitality decks and concourses are not shown in plan; add them when the drawings are published. The open west plaza is not heated wholesale."
+}

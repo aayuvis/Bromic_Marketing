@@ -1,0 +1,171 @@
+{
+ "id": "athens-cee-riviera-galleria",
+ "name": "Riviera Galleria (The Ellinikon)",
+ "city": "athens",
+ "market": "cee",
+ "image": "athens-cee-riviera-galleria.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://kkaa.co.jp/img/2025/07/bloomimages-Riviera-Galleria-Kengo-Kuma_new_010-1920x755-by-BloomImages.jpg",
+ "image_page_url": "https://kkaa.co.jp/en/project/ellinikon-riviera-galleria/",
+ "image_credit": "Riviera Galleria waterfront rendering (Kengo Kuma and Associates; image © Bloom Images)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Upper restaurant terrace under the timber canopy",
+   "polygon": [
+    [
+     0.48,
+     0.44
+    ],
+    [
+     0.86,
+     0.44
+    ],
+    [
+     0.86,
+     0.52
+    ],
+    [
+     0.48,
+     0.52
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 7,
+   "calc": "1000 ÷ (130 × 1.1 × 1.0) = 7.0 → 7",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.5,
+     "y": 0.33,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.555,
+     "y": 0.32,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.61,
+     "y": 0.31,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.665,
+     "y": 0.3,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.72,
+     "y": 0.3,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.775,
+     "y": 0.3,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.83,
+     "y": 0.3,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Promenade dining terrace (open)",
+   "polygon": [
+    [
+     0.35,
+     0.7
+    ],
+    [
+     1,
+     0.7
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.37,
+     1
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.85,
+   "count": 10,
+   "calc": "800 ÷ (215 × 0.85 × 1.0) = 4.4 → 5; seats 40 ÷ 4 = 10 → 10",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.42,
+     "y": 0.76,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.54,
+     "y": 0.74,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.66,
+     "y": 0.74,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.78,
+     "y": 0.74,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9,
+     "y": 0.76,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.45,
+     "y": 0.9,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.58,
+     "y": 0.9,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7,
+     "y": 0.92,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.82,
+     "y": 0.9,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.95,
+     "y": 0.9,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 17,
+ "confidence": "low",
+ "notes": "Kengo Kuma and Associates' rendering of the Riviera Galleria waterfront: an upper restaurant terrace under the wavy timber canopy and an open dining terrace on the promenade below. Areas are estimates from the render. Athens' winter evenings are mild; the site is on the sea, so Tungsten Series II Coastal 4000W recessed in the canopy soffit, and freestanding gas on the open promenade (the seat rule governs: 40 seats ÷ 4)."
+}

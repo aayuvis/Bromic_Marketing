@@ -1,0 +1,102 @@
+{
+ "id": "gold-ritz-carlton-mariners-cove",
+ "name": "The Ritz-Carlton, Gold Coast (Mariners Cove)",
+ "city": "gold-coast",
+ "market": "au",
+ "image": "gold-ritz-carlton-mariners-cove.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/2xuvhAvPVfWGQPOhNBMist/6bb14f86b16782e578b08f7137aa552e/Ritz-Carlton_03_supplied.jpeg",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/gold-coast-hotels-approved-movieworld-ritz-carlton-mariners-cove",
+ "image_credit": "Render of the Ritz-Carlton hotel and superyacht marina development at Mariners Cove (supplied), via The Urban Developer",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Ground-floor terrace under the first-floor overhang",
+   "polygon": [
+    [
+     0.0375,
+     0.8623
+    ],
+    [
+     0.9625,
+     0.8623
+    ],
+    [
+     0.9625,
+     0.9731
+    ],
+    [
+     0.0375,
+     0.9731
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 6000W",
+   "coverage_ft2": 160,
+   "factor": 1,
+   "count": 10,
+   "calc": "1500 ÷ (160 × 1.0 × 1.0) = 9.4 → 10",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.075,
+     "y": 0.8683,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.175,
+     "y": 0.8683,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.275,
+     "y": 0.8683,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.375,
+     "y": 0.8683,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.475,
+     "y": 0.8683,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.575,
+     "y": 0.8683,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.675,
+     "y": 0.8683,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.775,
+     "y": 0.8683,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8625,
+     "y": 0.8683,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9375,
+     "y": 0.8683,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Supplied front render of the approved hotel. The ground floor sits back under the first floor's continuous curved slab, giving a shaded terrace along the frontage; the marina pavilion terrace and pool deck named in research are not visible. The terrace area is an estimate (no scale). Waterfront site on The Spit, so the Tungsten Coastal variant, surface-mounted to the slab soffit."
+}

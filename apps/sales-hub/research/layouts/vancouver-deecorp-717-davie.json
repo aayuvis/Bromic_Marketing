@@ -1,0 +1,212 @@
+{
+ "id": "vancouver-deecorp-717-davie",
+ "name": "Deecorp hotel tower, 717 Davie St",
+ "city": "vancouver",
+ "market": "ca",
+ "image": "vancouver-deecorp-717-davie.jpg",
+ "image_kind": "roof plan",
+ "image_source_url": "https://images-dh-production-baselayer.dailyhive.com/uploads/2023/10/717-davie-street-vancouver-hotel-tower-20.jpg",
+ "image_page_url": "https://dailyhive.com/vancouver/717-davie-street-vancouver-hotel-tower-proposal-rooftop-bar-lounge-pool",
+ "image_credit": "Rooftop amenity plan from the rezoning application, published by Daily Hive",
+ "scale_known": true,
+ "image_width_ft": 155.4,
+ "image_height_ft": 124.4,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "West roof patio lounge with fire tables",
+   "polygon": [
+    [
+     0.0607,
+     0.4103
+    ],
+    [
+     0.2464,
+     0.4103
+    ],
+    [
+     0.2464,
+     0.9054
+    ],
+    [
+     0.0857,
+     0.9054
+    ],
+    [
+     0.0607,
+     0.8742
+    ]
+   ],
+   "area_ft2": 1810,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 18,
+   "calc": "1810 ÷ (143 × 0.85 × 0.85) = 17.5 → 18",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.2393,
+     "y": 0.4371,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2393,
+     "y": 0.4924,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2393,
+     "y": 0.5477,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2393,
+     "y": 0.603,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2393,
+     "y": 0.6583,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2393,
+     "y": 0.7136,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2393,
+     "y": 0.769,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2393,
+     "y": 0.8243,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2393,
+     "y": 0.8796,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.0643,
+     "y": 0.4371,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0643,
+     "y": 0.4924,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0643,
+     "y": 0.5477,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0643,
+     "y": 0.603,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0643,
+     "y": 0.6583,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0643,
+     "y": 0.7136,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0643,
+     "y": 0.769,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0643,
+     "y": 0.8243,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0643,
+     "y": 0.8796,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool-side lounge chairs under the 8 ft 11 in overhang",
+   "polygon": [
+    [
+     0.2464,
+     0.3613
+    ],
+    [
+     0.8643,
+     0.3613
+    ],
+    [
+     0.8643,
+     0.4103
+    ],
+    [
+     0.2464,
+     0.4103
+    ]
+   ],
+   "area_ft2": 855,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.935,
+   "count": 6,
+   "calc": "855 ÷ (160 × 1.1 × 0.85) = 5.7 → 6",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.2857,
+     "y": 0.3854,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3929,
+     "y": 0.3854,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5,
+     "y": 0.3854,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6071,
+     "y": 0.3854,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.7143,
+     "y": 0.3854,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.8214,
+     "y": 0.3854,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 24,
+ "confidence": "medium",
+ "notes": "Laid out on the rooftop amenity plan published with the rezoning application; the scale is taken from its own dimensions (pool 90 ft, frontage 126 ft). The plan labels the whole L-shaped roof patio 3,500 sf; the west arm with its lounge sofas and three fire tables is about 29 x 62 ft (1,810 ft2), heated with Platinum on posts at the parapet and on the lounge/bar wall, facing each other across the seating. The armchair row along the south side of the pool sits under the dashed overhang (8 ft 11 in deep by about 96 ft, 855 ft2), treated as covered with Tungsten recessed in its soffit. The north row of pool loungers and the indoor lounge/bar (2,600 sf) are not laid out. Vancouver heating evenings treated as cool; with 37 to 40 F winter nights a cold rating would raise the patio to 22 heaters. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

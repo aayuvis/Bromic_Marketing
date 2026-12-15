@@ -1,0 +1,149 @@
+{
+ "id": "austin-80-rainey-amenity-decks",
+ "name": "80 Rainey (40-storey tower amenity decks)",
+ "city": "austin",
+ "market": "us",
+ "image": "austin-80-rainey-amenity-decks.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.pappageorgehaymes.com/wp-content/uploads/80-rainey_SM2.jpg",
+ "image_page_url": "https://www.pappageorgehaymes.com/80-rainey-project-progress/",
+ "image_credit": "Paseo (80 Rainey) street-level rendering (Pappageorge Haymes / LV Collective), cropped from the project-progress page",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Level-2 terrace under the slatted podium soffit",
+   "polygon": [
+    [
+     0.38,
+     0.42
+    ],
+    [
+     0.6,
+     0.42
+    ],
+    [
+     0.98,
+     0.41
+    ],
+    [
+     0.98,
+     0.48
+    ],
+    [
+     0.6,
+     0.48
+    ],
+    [
+     0.4,
+     0.47
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 7,
+   "calc": "900 ÷ (130 × 1.1 × 1.0) = 6.3 → 7",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.43,
+     "y": 0.33,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.3,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.57,
+     "y": 0.28,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.64,
+     "y": 0.26,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.72,
+     "y": 0.25,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8,
+     "y": 0.24,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9,
+     "y": 0.24,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Ground-floor F&B terrace under the level-2 slab",
+   "polygon": [
+    [
+     0.6,
+     0.72
+    ],
+    [
+     0.98,
+     0.72
+    ],
+    [
+     0.98,
+     0.89
+    ],
+    [
+     0.6,
+     0.89
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 4,
+   "calc": "500 ÷ (130 × 1.1 × 1.0) = 3.5 → 4",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.66,
+     "y": 0.6,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.76,
+     "y": 0.6,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.86,
+     "y": 0.6,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.95,
+     "y": 0.6,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Street-level rendering of Paseo (80 Rainey) from the architect's project-progress page: a level-2 terrace under the pink slatted podium soffit and a ground-floor food-and-drink frontage under the level-2 slab (the F&B terrace the permit leaves for a separate filing). The 11th–14th floor pool and club decks (957 ft² pool deck published) are not visible in any open image and are not sized here. Areas are estimates from the render. Austin evenings are mild. Tungsten 4000W recessed in the soffit and surface-mounted under the slab edge, each zone on an Affinity Smart-Heat Dimmer with the Bromic Smart-Heat app. The bungalow bar on the left is a neighbouring venue and is not included."
+}

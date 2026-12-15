@@ -1,0 +1,90 @@
+{
+ "id": "furano-fav-lux-asahikawa",
+ "name": "FAV LUX Asahikawa",
+ "city": "furano-tomamu",
+ "market": "jp",
+ "image": "furano-fav-lux-asahikawa.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://prcdn.freetls.fastly.net/release_image/147007/65/147007-65-648cd4dc025c211b668797cf80dea13c-3900x2194.jpg",
+ "image_page_url": "https://prtimes.jp/main/html/rd/p/000000065.000147007.html",
+ "image_credit": "Squeeze Inc. press release rendering (PR TIMES)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Rooftop spa terrace, outdoor cool-down lounge under the timber canopy",
+   "polygon": [
+    [
+     0.1875,
+     0.7662
+    ],
+    [
+     0.8531,
+     0.764
+    ],
+    [
+     0.925,
+     0.8495
+    ],
+    [
+     0.5906,
+     0.855
+    ],
+    [
+     0.3594,
+     0.9216
+    ],
+    [
+     0.1594,
+     0.9216
+    ]
+   ],
+   "area_ft2": 540,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 6,
+   "calc": "540 ÷ (130 × 1.0 × 0.7) = 5.9 → 6",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.35,
+     "y": 0.3387,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5375,
+     "y": 0.3387,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.725,
+     "y": 0.3387,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2938,
+     "y": 0.2576,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.2576,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7063,
+     "y": 0.2576,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "medium",
+ "notes": "Press-release render of the rooftop outdoor air-bath terrace: a timber-lined canopy with a glass balustrade, open to the view. Area estimated from the render (about 8 × 6 m of lounger deck between the two baths); no scale. Six 4 kW heaters recessed in the timber soffit in two rows over the loungers, clear of the baths' steam zone; confirm clearances and wet-area rating. Asahikawa evenings are cold for most of the year."
+}

@@ -1,0 +1,105 @@
+{
+ "id": "seattle-horizon-house-west-tower",
+ "name": "Horizon House West Tower",
+ "city": "seattle",
+ "market": "us",
+ "image": "seattle-horizon-house-west-tower.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://horizonhouse.org/wp-content/uploads/2024/09/Mithun-West-Tower-Oasis-Copyright-Plomp-e1726252588768.webp",
+ "image_page_url": "https://horizonhouse.org/west-tower",
+ "image_credit": "Rendering \"Mithun West Tower Oasis\", © Plomp, for Mithun (horizonhouse.org)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Resident terrace (\"Oasis\"): café tables under umbrellas and the outdoor kitchen counter",
+   "polygon": [
+    [
+     0.1,
+     0.62
+    ],
+    [
+     0.37,
+     0.585
+    ],
+    [
+     0.75,
+     0.555
+    ],
+    [
+     1,
+     0.58
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.02,
+     1
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.7225,
+   "count": 9,
+   "calc": "700 ÷ (215 × 0.85 × 0.85) = 4.5 → 5; seats 35 ÷ 4 = 9 → 9",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.97,
+     "y": 0.76,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.67,
+     "y": 0.61,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.75,
+     "y": 0.565,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.87,
+     "y": 0.585,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.56,
+     "y": 0.68,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.73,
+     "y": 0.665,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.93,
+     "y": 0.67,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.74,
+     "y": 0.9,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.86,
+     "y": 0.8,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat On/Off + Bromic Smart-Heat app",
+   "seats": 35
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Horizon House's published rendering of the West Tower's resident terrace (file \"Oasis\", by Plomp for Mithun). It shows café tables under umbrellas, planting and an outdoor kitchen counter. It is not confirmed whether this is the podium terrace or the level 33 rooftop; the rooftop restaurant terrace has no usable render. The deck is open, with no structure overhead. The seating area is about 65 m² (700 ft², an estimate from the furniture), for about 35 seats. Freestanding gas: by area 700 ÷ (215 × 0.85 × 0.85) = 4.5 → 5; by seats 35 ÷ 4 = 8.75 → 9. The larger, 9, is used. Seattle is cool (factor 0.85). A wind check is needed at height. Once the terrace plans are published, consider canopy-mounted Tungsten instead."
+}

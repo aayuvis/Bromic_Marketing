@@ -1,0 +1,67 @@
+{
+ "id": "auckland-auburn-street-takapuna-btr",
+ "name": "Auburn Street Takapuna build-to-rent tower (14 Huron Street)",
+ "city": "auckland",
+ "market": "nz",
+ "image": "auckland-auburn-street-takapuna-btr.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.audo.co.nz/media/icnhnoyc/9510_btr_takapuna_dsc_2861_06-northcroft-entry_v8.jpg?width=1600",
+ "image_page_url": "https://www.audo.co.nz/projects/auburn-street-takapuna-build-to-rent-development/",
+ "image_credit": "Northcroft Street entry rendering (cropped), Auburn Street Takapuna BTR, by Audo",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Ground-floor cafe seating along the shopfront",
+   "polygon": [
+    [
+     0.2222,
+     0.6222
+    ],
+    [
+     0.4667,
+     0.6289
+    ],
+    [
+     0.48,
+     0.7156
+    ],
+    [
+     0.2222,
+     0.7067
+    ]
+   ],
+   "area_ft2": 250,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 3400W",
+   "coverage_ft2": 108,
+   "factor": 0.85,
+   "count": 3,
+   "calc": "250 ÷ (108 × 1.0 × 0.85) = 2.7 → 3",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.2833,
+     "y": 0.4333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3667,
+     "y": 0.4289,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.45,
+     "y": 0.4222,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 3,
+ "confidence": "low",
+ "notes": "Architect’s street rendering (cropped) shows the ground-floor cafe with tables and an umbrella along the shopfront under a shallow bronze canopy. Area (about 250 ft²) is an estimate from the tables. Platinum wall-mounted under the canopy. The level-38 rooftop gathering space and pool deck are not shown in any published image found and are not sized. Indicative layout, not a design."
+}

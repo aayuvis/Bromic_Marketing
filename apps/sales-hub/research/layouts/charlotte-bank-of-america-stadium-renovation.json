@@ -1,0 +1,213 @@
+{
+ "id": "charlotte-bank-of-america-stadium-renovation",
+ "name": "Bank of America Stadium renovation",
+ "city": "charlotte",
+ "market": "us",
+ "image": "charlotte-bank-of-america-stadium-renovation.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://static-2026.dezeen.com/uploads/2026/07/panthers-stadium-redeign-hok-north-carolina_dezeen_2364_col_5.jpg",
+ "image_page_url": "https://www.dezeen.com/2026/07/30/hok-carolina-panthers-nfl-stadium-charlotte/",
+ "image_credit": "HOK rendering for Tepper Sports & Entertainment, via Dezeen",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Plaza dining along the stadium facade, under the overhang",
+   "polygon": [
+    [
+     0.5214,
+     0.5647
+    ],
+    [
+     1,
+     0.533
+    ],
+    [
+     1,
+     0.7741
+    ],
+    [
+     0.8214,
+     0.7614
+    ],
+    [
+     0.5214,
+     0.6472
+    ]
+   ],
+   "area_ft2": 1400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 11,
+   "calc": "1400 ÷ (160 × 1.0 × 0.85) = 10.3 → 11",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.5429,
+     "y": 0.3807,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.5871,
+     "y": 0.3706,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.6314,
+     "y": 0.3617,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.6757,
+     "y": 0.3528,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.72,
+     "y": 0.3426,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.7643,
+     "y": 0.3325,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8086,
+     "y": 0.3236,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8529,
+     "y": 0.3147,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8971,
+     "y": 0.3046,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9414,
+     "y": 0.2944,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9857,
+     "y": 0.2855,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Plaza pavilion under the canopy",
+   "polygon": [
+    [
+     0.0536,
+     0.3871
+    ],
+    [
+     0.3786,
+     0.3934
+    ],
+    [
+     0.3607,
+     0.4378
+    ],
+    [
+     0.25,
+     0.533
+    ],
+    [
+     0.0857,
+     0.533
+    ],
+    [
+     0.0536,
+     0.4188
+    ]
+   ],
+   "area_ft2": 1700,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.935,
+   "count": 12,
+   "calc": "1700 ÷ (160 × 1.1 × 0.85) = 11.4 → 12",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.0786,
+     "y": 0.4036,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.1036,
+     "y": 0.4188,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.1286,
+     "y": 0.4036,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.1536,
+     "y": 0.4188,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.1786,
+     "y": 0.4036,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2036,
+     "y": 0.4188,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2286,
+     "y": 0.4036,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2536,
+     "y": 0.4188,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2786,
+     "y": 0.4036,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.3036,
+     "y": 0.4188,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.3286,
+     "y": 0.4036,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.3536,
+     "y": 0.4188,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 23,
+ "confidence": "low",
+ "notes": "HOK rendering (July 2026) of the stadium's new plaza edge: table seating along the glazed concourse under the stadium's overhang, and a canopy pavilion on the plaza. Areas are estimates read from the rendering (no scale). Tungsten heaters surface-mounted to the overhang soffit and recessed in the pavilion canopy. Research also names a 500-level social patio and premium club terraces, which this image does not show."
+}

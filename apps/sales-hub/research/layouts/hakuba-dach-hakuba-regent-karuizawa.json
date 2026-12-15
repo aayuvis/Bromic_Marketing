@@ -1,0 +1,67 @@
+{
+ "id": "hakuba-dach-hakuba-regent-karuizawa",
+ "name": "Regent Karuizawa",
+ "city": "hakuba-nagano",
+ "market": "jp",
+ "image": "hakuba-dach-hakuba-regent-karuizawa.jpg",
+ "image_kind": "render",
+ "image_source_url": "https://tophotel.news/wp-content/uploads/2025/09/120-IHG-Japan.jpg",
+ "image_page_url": "https://tophotel.news/karuizawa-welcomes-first-regent-hotel/",
+ "image_credit": "Regent Karuizawa rendering, (c) IHG (via TOPHOTEL NEWS)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Covered walkway under the deep eaves, garden side",
+   "polygon": [
+    [
+     0.8838,
+     0.7129
+    ],
+    [
+     1,
+     0.7129
+    ],
+    [
+     1,
+     0.9863
+    ],
+    [
+     0.874,
+     0.9863
+    ]
+   ],
+   "area_ft2": 300,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 3,
+   "calc": "300 ÷ (130 × 1.1 × 0.7) = 3.0 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.9277,
+     "y": 0.752,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9375,
+     "y": 0.8398,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9473,
+     "y": 0.9375,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 3,
+ "confidence": "low",
+ "notes": "Rendering of the garden court between the Kengo Kuma pavilions (58-key onsen resort, opening 2028). The only heatable outdoor space in view is the roofed walkway under the deep eaves on the right, taken as about 300 sq ft, an estimate from the render; no plan is public. Tungsten 4000W recessed into the eave soffit to keep the timber roofline clean. Onsen and dining terraces are not shown in any open image found."
+}

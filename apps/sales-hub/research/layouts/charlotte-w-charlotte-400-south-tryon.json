@@ -1,0 +1,210 @@
+{
+ "id": "charlotte-w-charlotte-400-south-tryon",
+ "name": "W Charlotte at 400 South Tryon",
+ "city": "charlotte",
+ "market": "us",
+ "image": "charlotte-w-charlotte-400-south-tryon.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.charlottestories.com/wp-content/uploads/2026/09/Hotel-Interior-roof-scaled.jpg",
+ "image_page_url": "https://www.charlottestories.com/w-hotels-is-coming-to-charlotte-building-our-citys-highest-rooftop-bar/",
+ "image_credit": "Rendering © Spandrel Development / W Hotels, published by Charlotte Stories",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "34th-floor lounge along the bar facade (right)",
+   "polygon": [
+    [
+     0.46,
+     0.52
+    ],
+    [
+     1,
+     0.55
+    ],
+    [
+     1,
+     0.78
+    ],
+    [
+     0.5,
+     0.68
+    ]
+   ],
+   "area_ft2": 1400,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.722,
+   "count": 13,
+   "calc": "1400 ÷ (160 × 0.85 × 0.85) = 12.1 → 13",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.49,
+     "y": 0.4,
+     "angle_deg": 43
+    },
+    {
+     "x": 0.53,
+     "y": 0.4,
+     "angle_deg": 48
+    },
+    {
+     "x": 0.57,
+     "y": 0.4,
+     "angle_deg": 54
+    },
+    {
+     "x": 0.61,
+     "y": 0.4,
+     "angle_deg": 61
+    },
+    {
+     "x": 0.65,
+     "y": 0.4,
+     "angle_deg": 69
+    },
+    {
+     "x": 0.69,
+     "y": 0.4,
+     "angle_deg": 78
+    },
+    {
+     "x": 0.73,
+     "y": 0.4,
+     "angle_deg": 88
+    },
+    {
+     "x": 0.77,
+     "y": 0.4,
+     "angle_deg": 97
+    },
+    {
+     "x": 0.81,
+     "y": 0.4,
+     "angle_deg": 107
+    },
+    {
+     "x": 0.85,
+     "y": 0.4,
+     "angle_deg": 115
+    },
+    {
+     "x": 0.89,
+     "y": 0.4,
+     "angle_deg": 123
+    },
+    {
+     "x": 0.93,
+     "y": 0.4,
+     "angle_deg": 129
+    },
+    {
+     "x": 0.97,
+     "y": 0.4,
+     "angle_deg": 135
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "34th-floor outer terrace by the parapet (left)",
+   "polygon": [
+    [
+     0.02,
+     0.55
+    ],
+    [
+     0.45,
+     0.52
+    ],
+    [
+     0.47,
+     0.62
+    ],
+    [
+     0.38,
+     0.72
+    ],
+    [
+     0.05,
+     0.78
+    ]
+   ],
+   "area_ft2": 1100,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.722,
+   "count": 11,
+   "calc": "1100 ÷ (143 × 0.85 × 0.85) = 10.6 → 11",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.0958,
+     "y": 0.5553,
+     "angle_deg": 25
+    },
+    {
+     "x": 0.1966,
+     "y": 0.5483,
+     "angle_deg": 49
+    },
+    {
+     "x": 0.2974,
+     "y": 0.5412,
+     "angle_deg": 104
+    },
+    {
+     "x": 0.3982,
+     "y": 0.5342,
+     "angle_deg": 140
+    },
+    {
+     "x": 0.4455,
+     "y": 0.5972,
+     "angle_deg": 167
+    },
+    {
+     "x": 0.3996,
+     "y": 0.6783,
+     "angle_deg": 198
+    },
+    {
+     "x": 0.3144,
+     "y": 0.7218,
+     "angle_deg": 244
+    },
+    {
+     "x": 0.2149,
+     "y": 0.7399,
+     "angle_deg": 300
+    },
+    {
+     "x": 0.1155,
+     "y": 0.758,
+     "angle_deg": 323
+    },
+    {
+     "x": 0.065,
+     "y": 0.7091,
+     "angle_deg": 341
+    },
+    {
+     "x": 0.0519,
+     "y": 0.6089,
+     "angle_deg": 7
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 24,
+ "confidence": "low",
+ "notes": "Laid out on the developer's published rendering of the rooftop bar, a perspective rather than a plan; both seating areas are estimates from the sofas and umbrellas in view (about 1,400 ft² against the facade, 1,100 ft² at the parapet). The terrace is open to the sky with market umbrellas only: Tungsten Series II mounted high on the bar facade above the banquettes, and Platinum on slim posts at the planters and glass balustrade for the outer seating. Mounting must clear the umbrellas. Charlotte heating evenings treated as cool. The street-level plaza is not in this view. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

@@ -1,0 +1,127 @@
+{
+ "id": "austin-us3-short-mama-s-bistro-remodel-and-addition-dripping-spring",
+ "name": "Short Mama's Bistro remodel and addition, Dripping Springs",
+ "city": "austin",
+ "market": "us",
+ "image": "austin-us3-short-mama-s-bistro-remodel-and-addition-dripping-spring.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://whatnow.com/wp-content/uploads/2025/01/Screen-Shot-2025-01-23-at-9.08.08-PM.png",
+ "image_page_url": "https://whatnow.com/?p=175287",
+ "image_credit": "Massing rendering from the public project records (via What Now Austin)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Outdoor bar and dining porch (wraparound, under the upper porch)",
+   "polygon": [
+    [
+     0.1442,
+     0.5108
+    ],
+    [
+     0.5275,
+     0.4925
+    ],
+    [
+     0.6892,
+     0.5141
+    ],
+    [
+     0.8058,
+     0.5324
+    ],
+    [
+     0.8058,
+     0.6539
+    ],
+    [
+     0.6892,
+     0.6872
+    ],
+    [
+     0.4892,
+     0.7321
+    ],
+    [
+     0.3167,
+     0.7138
+    ],
+    [
+     0.1442,
+     0.6656
+    ]
+   ],
+   "area_ft2": 1451,
+   "area_basis": "research",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 11,
+   "calc": "1451 ÷ (130 × 1.1 × 1.0) = 10.1 → 11",
+   "mount": "ceiling surface (porch soffit)",
+   "heaters": [
+    {
+     "x": 0.1725,
+     "y": 0.5141,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2392,
+     "y": 0.5141,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3058,
+     "y": 0.5141,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3725,
+     "y": 0.5141,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4392,
+     "y": 0.5141,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5058,
+     "y": 0.5141,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6558,
+     "y": 0.5241,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6942,
+     "y": 0.5241,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7333,
+     "y": 0.5241,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7725,
+     "y": 0.5241,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8092,
+     "y": 0.5241,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "medium",
+ "notes": "Massing rendering of the converted two-storey house with wraparound porches. Public records (via What Now Austin) give a 1,451 sq ft outdoor bar and dining porch; it is laid out here on the ground-floor porch under the upper porch, both runs. If the upper porch is also served, it is a second zone of the same kind. Austin-area evenings taken as mild; Tungsten 4000W suits the porch ceiling height."
+}

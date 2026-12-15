@@ -1,0 +1,121 @@
+{
+ "id": "portland-us4-pdx-lloyd-venue",
+ "name": "AEG Presents and Monqui Presents music venue, former Nordstrom at Lloyd Center",
+ "city": "portland",
+ "market": "us",
+ "image": "portland-us4-pdx-lloyd-venue.jpg",
+ "image_kind": "render",
+ "image_source_url": "https://oregonbusiness.com/wp-content/uploads/2025/05/LloydCtr1378WorksProgressArchitecture.jpg",
+ "image_page_url": "https://oregonbusiness.com/lloyd-center-music-venue-to-begin-construction-next-month/",
+ "image_credit": "Rendering: Works Progress Architecture, via Oregon Business",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Entry and queue under the canopy",
+   "polygon": [
+    [
+     0.4,
+     0.6833
+    ],
+    [
+     0.6833,
+     0.6833
+    ],
+    [
+     0.7111,
+     0.8333
+    ],
+    [
+     0.3778,
+     0.8333
+    ]
+   ],
+   "area_ft2": 485,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 4,
+   "calc": "485 ÷ (130 × 1.1 × 0.85) = 4.0 → 4",
+   "mount": "ceiling surface",
+   "heaters": [
+    {
+     "x": 0.4389,
+     "y": 0.7,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5111,
+     "y": 0.7,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5833,
+     "y": 0.7,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6556,
+     "y": 0.7,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Upper terrace above the box office",
+   "polygon": [
+    [
+     0.0722,
+     0.575
+    ],
+    [
+     0.1667,
+     0.575
+    ],
+    [
+     0.1667,
+     0.6033
+    ],
+    [
+     0.0722,
+     0.6033
+    ]
+   ],
+   "area_ft2": 190,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 0.7225,
+   "count": 3,
+   "calc": "190 ÷ (100 × 0.85 × 0.85) = 2.6 → 3",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.0944,
+     "y": 0.5667,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1278,
+     "y": 0.5667,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1611,
+     "y": 0.5667,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Laid out on the architect's rendering of the plaza front, not a drawing. The entry canopy over the doors is estimated at about 15 m by 3 m (45 m2), read from the doors and people in the render; it is where a queue stands before doors open. Tungsten 4 kW surface-mounted on the canopy soffit. The small terrace at upper left, about 6 m by 3 m, is shown with people on it and is taken as an outdoor bar or smoking terrace: Tungsten 3 kW on the wall behind it. The open plaza with benches is not heated. Portland winter evenings: cool."
+}

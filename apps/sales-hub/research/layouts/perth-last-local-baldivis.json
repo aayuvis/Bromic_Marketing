@@ -1,0 +1,110 @@
+{
+ "id": "perth-last-local-baldivis",
+ "name": "The Last Local tavern (Galati Group)",
+ "city": "perth",
+ "market": "au",
+ "image": "perth-last-local-baldivis.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/70MxMuhi8OGovRW7VUErYi/920d54910619b4e17a098dd98a2a0a67/Mid_article_resizes-2.jpg",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/spud-king-tony-galati-baldivis-last-local-pub-hotel-approved-albany-spudshed-november-2026",
+ "image_credit": "Approved design render (architect OLK & Associates), via The Urban Developer",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Covered beer garden / alfresco behind the low brick wall (west wing)",
+   "polygon": [
+    [
+     0,
+     0.6267
+    ],
+    [
+     0.1187,
+     0.6267
+    ],
+    [
+     0.3625,
+     0.6444
+    ],
+    [
+     0.3625,
+     0.8267
+    ],
+    [
+     0.15,
+     0.84
+    ],
+    [
+     0,
+     0.8267
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 10,
+   "calc": "1200 ÷ (130 × 1.0 × 1.0) = 9.2 → 10",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.025,
+     "y": 0.6667,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0612,
+     "y": 0.6489,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0975,
+     "y": 0.6667,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1338,
+     "y": 0.6489,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.17,
+     "y": 0.6667,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2062,
+     "y": 0.6489,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2425,
+     "y": 0.6667,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2787,
+     "y": 0.6489,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.315,
+     "y": 0.6667,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3513,
+     "y": 0.6489,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Street render of the approved tavern; the west wing shows an outdoor area under a steel-post roof behind a low brick wall, read as the beer garden named in the approval. Area is an estimate of the part shown (no plan published). Heaters surface-mounted under the roof beams in two staggered lines over the tables; recheck count against the DA plans when available. Perth winter evenings are mild."
+}

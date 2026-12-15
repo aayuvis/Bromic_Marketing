@@ -1,0 +1,163 @@
+{
+ "id": "berlin-kranzler-eck-roof-terrace",
+ "name": "Kranzler Eck – Circolo Popolare roof terrace and Kranzler Deck",
+ "city": "berlin",
+ "market": "de",
+ "image": "berlin-kranzler-eck-roof-terrace.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://entwicklungsstadt.de/wp-content/uploads/2026/05/Visualisierung-Kranzler-Eck-©-Kranzler-Eck-Berlin-Kranzler-Eck-Berlin.jpg",
+ "image_page_url": "https://www.entwicklungsstadt.de/neustart-fuer-das-kranzler-eck-was-sich-hinter-der-beruehmten-fassade-veraendert/",
+ "image_credit": "Visualisation © Kranzler Eck Berlin, published by Entwicklungsstadt",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "First-floor dining balcony under the striped awning",
+   "polygon": [
+    [
+     0.0547,
+     0.5694
+    ],
+    [
+     0.1562,
+     0.4861
+    ],
+    [
+     0.4688,
+     0.6319
+    ],
+    [
+     0.4688,
+     0.8333
+    ],
+    [
+     0.0547,
+     0.6944
+    ]
+   ],
+   "area_ft2": 650,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 6,
+   "calc": "650 ÷ (160 × 1.0 × 0.7) = 5.8 → 6",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1992,
+     "y": 0.5583,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.2461,
+     "y": 0.5778,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.293,
+     "y": 0.5972,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.3398,
+     "y": 0.6153,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.3867,
+     "y": 0.6347,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.4336,
+     "y": 0.6542,
+     "angle_deg": 110
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Roof terrace dining beside the rotunda",
+   "polygon": [
+    [
+     0.2109,
+     0.4417
+    ],
+    [
+     0.2695,
+     0.4167
+    ],
+    [
+     0.332,
+     0.4167
+    ],
+    [
+     0.3438,
+     0.4792
+    ],
+    [
+     0.3125,
+     0.5167
+    ],
+    [
+     0.2227,
+     0.5
+    ]
+   ],
+   "area_ft2": 540,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 7,
+   "calc": "540 ÷ (143 × 0.85 × 0.7) = 6.3 → 7",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.2164,
+     "y": 0.4736,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2391,
+     "y": 0.4833,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2625,
+     "y": 0.4931,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2859,
+     "y": 0.5028,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3086,
+     "y": 0.5125,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2344,
+     "y": 0.4236,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2734,
+     "y": 0.4139,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "Laid out on the owner's published visualisation, not a scaled drawing: the balcony (about 60 m2) and the roof-terrace dining (about 50 m2) are estimates read from the tables and people in the picture. The balcony sits under a retractable striped awning, so partly covered; Tungsten mounted high on the facade behind the tables (the awning is fabric). The roof terrace is open; Platinum on slim posts at the railing and at the planter edge, aimed into the seating. The planted roof garden and the ground-floor awning terrace (bottom left, cut by the frame) are not laid out. Berlin heating evenings treated as cold. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

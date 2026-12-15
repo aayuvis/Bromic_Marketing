@@ -1,0 +1,100 @@
+{
+ "id": "hobart-lumina-tasman-hotel",
+ "name": "Lumina function centre, The Tasman Hotel",
+ "city": "hobart",
+ "market": "au",
+ "image": "hobart-lumina-tasman-hotel.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://shape.com.au/wp-content/uploads/2025/11/625303_N40_web.jpg",
+ "image_page_url": "https://shape.com.au/projects/lumina-function-centre-tasman-hotel/",
+ "image_credit": "Photo: SHAPE Australia project page, Lumina Function Centre, The Tasman Hotel",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Forecourt pre-function area in front of the glazed pavilion",
+   "polygon": [
+    [
+     0,
+     0.8254
+    ],
+    [
+     0.2116,
+     0.8016
+    ],
+    [
+     0.4868,
+     0.7937
+    ],
+    [
+     1,
+     0.8254
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate from photo (no scale)",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.595,
+   "count": 8,
+   "calc": "600 ÷ (215 × 0.85 × 0.7) = 4.7 → 5; seats 30 ÷ 4 = 8 → 8",
+   "mount": "freestanding, movable",
+   "heaters": [
+    {
+     "x": 0.119,
+     "y": 0.9112,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2302,
+     "y": 0.9082,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3413,
+     "y": 0.9053,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4524,
+     "y": 0.9023,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5635,
+     "y": 0.8993,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6746,
+     "y": 0.8963,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7857,
+     "y": 0.8934,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8968,
+     "y": 0.8904,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 30
+  }
+ ],
+ "total_heaters": 8,
+ "confidence": "low",
+ "notes": "Lumina is The Tasman's new pillarless timber function centre beside the hotel in Parliament Square (builder SHAPE Tasmania, design fjcstudio). The builder's photo shows the paved forecourt in front of the glazed pavilion, used for arrivals and pre-function. It is open with no structure to mount on, so freestanding gas heaters that can be moved for each event; the seats rule (about 30 standing or seated guests in the heated strip) sets the count. Area is an estimate from the photo (no scale). Hobart winter evenings: cold factor. Confirm with the venue and a licensed gas fitter."
+}

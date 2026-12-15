@@ -1,0 +1,75 @@
+{
+ "id": "antwerp-res-ban-nieuw-zuid-triple-living",
+ "name": "BAN, Nieuw Zuid (Shigeru Ban)",
+ "city": "antwerp",
+ "market": "bnl",
+ "image": "antwerp-res-ban-nieuw-zuid-triple-living.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://static-2026.dezeen.com/uploads/2022/12/ban-housing-antwerp-shigeru-ban-architecture_dezeen_2364_col_2.jpg",
+ "image_page_url": "https://www.dezeen.com/2022/12/09/shigeru-ban-antwerp-housing/",
+ "image_credit": "Visual of a terrace at BAN (Triple Living, via Dezeen)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Covered terrace (one apartment)",
+   "polygon": [
+    [
+     0.3,
+     0.9968
+    ],
+    [
+     0.8643,
+     0.9968
+    ],
+    [
+     0.6857,
+     0.686
+    ],
+    [
+     0.5929,
+     0.6324
+    ],
+    [
+     0.4286,
+     0.6324
+    ],
+    [
+     0.4,
+     0.6967
+    ]
+   ],
+   "area_ft2": 250,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 0.935,
+   "count": 3,
+   "calc": "250 ÷ (100 × 1.1 × 0.85) = 2.7 → 3",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.5,
+     "y": 0.1018,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4857,
+     "y": 0.2358,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.475,
+     "y": 0.3376,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 3,
+ "confidence": "low",
+ "notes": "Developer visual of one of BAN's deep covered terraces, facing Nieuw Zuid park. Covered by the slab above, so Tungsten 3000W surface-mounted on the soffit along the terrace's length, a slim heater for a residential balcony. One terrace is shown; the count is per terrace of this size. Area is an estimate (about 8 ft deep by 30 ft); no scale."
+}

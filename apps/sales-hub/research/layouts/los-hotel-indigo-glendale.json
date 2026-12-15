@@ -1,0 +1,199 @@
+{
+ "id": "los-hotel-indigo-glendale",
+ "name": "Hotel Indigo Glendale",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-hotel-indigo-glendale.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://la.urbanize.city/sites/default/files/styles/1140w/public/field/image/rendering-night-191217.jpg",
+ "image_page_url": "https://la.urbanize.city/post/hotel-indigo-rise-515-n-central-ave-glendale",
+ "image_credit": "Rendering of 515 N Central Ave (AC Martin design), via Urbanize LA",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Street-fronting courtyard (seating area)",
+   "polygon": [
+    [
+     0.364,
+     0.6861
+    ],
+    [
+     0.5263,
+     0.6671
+    ],
+    [
+     0.5482,
+     0.7624
+    ],
+    [
+     0.5088,
+     0.8132
+    ],
+    [
+     0.3684,
+     0.7751
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 5,
+   "calc": "600 ÷ (143 × 0.85 × 1.0) = 4.9 → 5",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.3728,
+     "y": 0.6925,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.4123,
+     "y": 0.6798,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.4561,
+     "y": 0.6734,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4956,
+     "y": 0.6709,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.5263,
+     "y": 0.6925,
+     "angle_deg": 225
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Corner café patio under the canopy",
+   "polygon": [
+    [
+     0.5395,
+     0.7497
+    ],
+    [
+     0.6798,
+     0.7433
+    ],
+    [
+     0.693,
+     0.8259
+    ],
+    [
+     0.5614,
+     0.8323
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 4,
+   "calc": "400 ÷ (130 × 1.0 × 1.0) = 3.1 → 4",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.5614,
+     "y": 0.7522,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6009,
+     "y": 0.7497,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6404,
+     "y": 0.7471,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6754,
+     "y": 0.7471,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Rooftop terrace under the pergola",
+   "polygon": [
+    [
+     0.5368,
+     0.3405
+    ],
+    [
+     0.7018,
+     0.3405
+    ],
+    [
+     0.7018,
+     0.3685
+    ],
+    [
+     0.5368,
+     0.3685
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 6,
+   "calc": "700 ÷ (130 × 1.0 × 1.0) = 5.4 → 6",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.5509,
+     "y": 0.3177,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5789,
+     "y": 0.3151,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.607,
+     "y": 0.3126,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6351,
+     "y": 0.31,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6632,
+     "y": 0.3088,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6895,
+     "y": 0.3075,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 15,
+ "confidence": "low",
+ "notes": "2019 night rendering published with the project (the building now under construction is seven storeys; details may have changed). Urbanize LA reports a pool deck and a U-shaped footprint wrapping a street-fronting courtyard; the pool deck is not visible here, so only the courtyard (heaters on posts among the trees), the corner café patio and the rooftop pergola terrace are laid out. All areas are estimates read from the rendering."
+}

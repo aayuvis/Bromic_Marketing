@@ -1,0 +1,121 @@
+{
+ "id": "brisbane-qld-ascot-alts-a007076963",
+ "name": "Alterations and additions, Ascot (A007076963)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-ascot-alts-a007076963.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=02CFC66085481A1C2BBD2E38F829392C&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007076963&type=plan_development_apps",
+ "image_credit": "Focus Architecture, approved plans (First Floor - Proposed, 1:100), via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 83.3,
+ "image_height_ft": 51.7,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Pool terrace (26.88 m2)",
+   "polygon": [
+    [
+     0.21,
+     0.129
+    ],
+    [
+     0.34,
+     0.129
+    ],
+    [
+     0.34,
+     0.556
+    ],
+    [
+     0.18,
+     0.556
+    ],
+    [
+     0.18,
+     0.323
+    ],
+    [
+     0.21,
+     0.323
+    ]
+   ],
+   "area_ft2": 289,
+   "area_basis": "dimensions",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 1,
+   "count": 2,
+   "calc": "289 ÷ (160 × 1 × 1) = 1.8 → 2",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.333,
+     "y": 0.26,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.333,
+     "y": 0.46,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Alfresco (33.36 m2)",
+   "polygon": [
+    [
+     0.66,
+     0.129
+    ],
+    [
+     0.778,
+     0.129
+    ],
+    [
+     0.778,
+     0.826
+    ],
+    [
+     0.66,
+     0.826
+    ]
+   ],
+   "area_ft2": 359,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 3,
+   "calc": "359 ÷ (130 × 1.1 × 1) = 2.5 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.72,
+     "y": 0.25,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.72,
+     "y": 0.48,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.72,
+     "y": 0.7,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "medium",
+ "notes": "Areas are the room areas printed on the plan: pool terrace 26.88 m2 (289 ft2) and alfresco 33.36 m2 (359 ft2). The alfresco has steel posts and is treated as covered (heaters recessed in its ceiling); the pool terrace is treated as partly covered, as research found, with two Tungsten 6000W on the bifold wall aimed across the seating, never over the pool. Covered status of both to confirm on the roof plan. Brisbane winter evenings treated as mild. Title block (owner and address) cropped out. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

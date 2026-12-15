@@ -1,0 +1,176 @@
+{
+ "id": "victoria-res-downtown-bp058756",
+ "name": "Harris Green Phase 1: 526-unit rental (23-storey tower A and podium)",
+ "city": "victoria-bc",
+ "market": "ca",
+ "image": "victoria-res-downtown-bp058756.jpg",
+ "image_kind": "site plan",
+ "image_source_url": "https://images-dh-production-baselayer.dailyhive.com/uploads/2023/04/harris-green-village-victoria-starlight-investments-5.jpg",
+ "image_page_url": "https://dailyhive.com/vancouver/harris-green-village-redevelopment-victoria-rental-housing-approved",
+ "image_credit": "Site plan: Harris Green Village (Starlight Investments), published by Daily Hive; cropped to the 900-block of Yates and enlarged",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "West podium amenity terrace (paved seating beside tower)",
+   "polygon": [
+    [
+     0.1865,
+     0.3241
+    ],
+    [
+     0.2421,
+     0.3241
+    ],
+    [
+     0.2421,
+     0.5833
+    ],
+    [
+     0.1865,
+     0.5833
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 7,
+   "calc": "700 ÷ (143 × 0.85 × 0.85) = 6.8 → 7",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1944,
+     "y": 0.3426,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1944,
+     "y": 0.413,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1944,
+     "y": 0.4852,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1944,
+     "y": 0.5556,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2381,
+     "y": 0.3426,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2381,
+     "y": 0.4407,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2381,
+     "y": 0.537,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "East podium amenity terrace (paved seating and tables)",
+   "polygon": [
+    [
+     0.746,
+     0.3333
+    ],
+    [
+     0.8714,
+     0.3333
+    ],
+    [
+     0.8714,
+     0.6074
+    ],
+    [
+     0.746,
+     0.6074
+    ]
+   ],
+   "area_ft2": 1100,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 11,
+   "calc": "1100 ÷ (143 × 0.85 × 0.85) = 10.6 → 11",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.75,
+     "y": 0.3519,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.75,
+     "y": 0.4315,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.75,
+     "y": 0.513,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.75,
+     "y": 0.5926,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7857,
+     "y": 0.3426,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8119,
+     "y": 0.3426,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8389,
+     "y": 0.3426,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8651,
+     "y": 0.3426,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7937,
+     "y": 0.6019,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.8294,
+     "y": 0.6019,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.8651,
+     "y": 0.6019,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 18,
+ "confidence": "low",
+ "notes": "Laid out on the rezoning site plan published with the approval (no scale bar; enlarged from a small image, so detail is soft). Starlight lists Phase 1 at 903 Yates Street, the 900-block shown here; one news report gives 1045 Yates instead, so confirm which block BP058756 covers before using this. Only the paved seating parts of the two podium-roof courtyards are heated (about 65 m2 and 100 m2, estimates); the planted gardens are not. Open to the sky: Platinum on the tower wall and on slim posts at the planting edge. Victoria heating evenings treated as cool. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

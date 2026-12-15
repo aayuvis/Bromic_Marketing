@@ -1,0 +1,244 @@
+{
+ "id": "brisbane-ile-ashgrove",
+ "name": "Ilé Ashgrove (Cielo Group)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-ile-ashgrove.jpg",
+ "image_kind": "roof plan",
+ "image_source_url": "https://brisbanedevelopment.com.au/wp-content/uploads/2025/06/Architectural-Plans_Final.pdf",
+ "image_page_url": "https://brisbanedevelopment.com.au/cielo-groups-retail-led-ile-ashgrove-development-approved-for-waterworks-road/",
+ "image_credit": "Zarch Architects, roof plan TP1.07 rev 8 (approved plans, Brisbane City Council A006642297), via Brisbane Development",
+ "scale_known": true,
+ "image_width_ft": 277.7,
+ "image_height_ft": 201.3,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Dining terrace under the roof canopy (west food and drink tenancy and open-air lobby)",
+   "polygon": [
+    [
+     0.1714,
+     0.4138
+    ],
+    [
+     0.3714,
+     0.4138
+    ],
+    [
+     0.4643,
+     0.4828
+    ],
+    [
+     0.4643,
+     0.6404
+    ],
+    [
+     0.4,
+     0.6798
+    ],
+    [
+     0.3143,
+     0.7241
+    ],
+    [
+     0.1714,
+     0.7094
+    ]
+   ],
+   "area_ft2": 3110,
+   "area_basis": "scale bar",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 1.1,
+   "count": 18,
+   "calc": "3110 ÷ (160 × 1.1 × 1.0) = 17.7 → 18",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.2,
+     "y": 0.4286,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2429,
+     "y": 0.4433,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2857,
+     "y": 0.4631,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3286,
+     "y": 0.4877,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3714,
+     "y": 0.5123,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4,
+     "y": 0.4384,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4143,
+     "y": 0.4828,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4536,
+     "y": 0.5123,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4286,
+     "y": 0.5567,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3893,
+     "y": 0.6404,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4571,
+     "y": 0.6453,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1929,
+     "y": 0.6404,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2357,
+     "y": 0.67,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2786,
+     "y": 0.6946,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3214,
+     "y": 0.7094,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3571,
+     "y": 0.6897,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.175,
+     "y": 0.5123,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.175,
+     "y": 0.5911,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool terrace lounge (between the pool and the roof line)",
+   "polygon": [
+    [
+     0.2357,
+     0.3448
+    ],
+    [
+     0.5643,
+     0.3399
+    ],
+    [
+     0.5643,
+     0.4039
+    ],
+    [
+     0.4,
+     0.4631
+    ],
+    [
+     0.2357,
+     0.4138
+    ]
+   ],
+   "area_ft2": 1719,
+   "area_basis": "scale bar",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.85,
+   "count": 10,
+   "calc": "1719 ÷ (215 × 0.85 × 1.0) = 9.4 → 10",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.25,
+     "y": 0.3892,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3143,
+     "y": 0.3547,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3071,
+     "y": 0.4187,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3607,
+     "y": 0.4335,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4036,
+     "y": 0.4384,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4286,
+     "y": 0.3448,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4393,
+     "y": 0.3793,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4786,
+     "y": 0.3744,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5179,
+     "y": 0.3793,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5571,
+     "y": 0.3793,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 40
+  }
+ ],
+ "total_heaters": 28,
+ "confidence": "medium",
+ "notes": "Scale from the drawing (1:250 on A3; the west tenancy polygon measures 118.7 m² against the plan's 119.9 m²). Zone A is the 419 m² outline under the 'line of roof over' less the 119.9 m² food and drink tenancy and the lift core, about 289 m² (3,110 ft²); the roof coverage sheet TP1.09 shows this area under the 871 m² roofed structure, so it is treated as covered and the heaters recess into the canopy soffit. Zone B is the lounger terrace south of the pool, open sky; lounger count about 40 read from the plan, so the gas count is set by area (10). The east pool terrace by the plunge pools and the second food and drink tenancy (202.8 m²) terrace are not sized here. Brisbane winter evenings taken as mild. Indicative only."
+}

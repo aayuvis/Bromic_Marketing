@@ -1,0 +1,373 @@
+{
+ "id": "chicago-161-north-clark-amenity-renovation-the-grey-and-the-hound",
+ "name": "161 North Clark amenity renovation (The Grey and The Hound)",
+ "city": "chicago",
+ "market": "us",
+ "image": "chicago-161-north-clark-amenity-renovation-the-grey-and-the-hound.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://chicagoyimby.com/wp-content/uploads/2026/11/161-N-Clark-08.jpg",
+ "image_page_url": "https://chicagoyimby.com/2026/11/loop-skyscraper-to-get-major-amenity-renovation.html",
+ "image_credit": "12th-floor rooftop patio rendering, 161 North Clark amenity renovation, via Chicago YIMBY",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Patio bar under the slatted canopy",
+   "polygon": [
+    [
+     0.38,
+     0.3282
+    ],
+    [
+     0.62,
+     0.3422
+    ],
+    [
+     0.615,
+     0.4609
+    ],
+    [
+     0.56,
+     0.4818
+    ],
+    [
+     0.42,
+     0.4469
+    ],
+    [
+     0.38,
+     0.3911
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 5,
+   "calc": "400 ÷ (130 × 1.0 × 0.7) = 4.4 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.42,
+     "y": 0.3492,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4625,
+     "y": 0.3534,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.505,
+     "y": 0.3575,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5475,
+     "y": 0.3617,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.59,
+     "y": 0.3659,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Sunken seating",
+   "polygon": [
+    [
+     0.43,
+     0.6564
+    ],
+    [
+     0.5,
+     0.5517
+    ],
+    [
+     0.64,
+     0.5517
+    ],
+    [
+     0.65,
+     0.6145
+    ],
+    [
+     0.56,
+     0.6564
+    ],
+    [
+     0.51,
+     0.7472
+    ],
+    [
+     0.43,
+     0.7542
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 6,
+   "calc": "500 ÷ (143 × 0.85 × 0.7) = 5.9 → 6",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.445,
+     "y": 0.6564,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.495,
+     "y": 0.5866,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.56,
+     "y": 0.5517,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.64,
+     "y": 0.5796,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.56,
+     "y": 0.6844,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.7472,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "West dining and lounge terrace along the facade",
+   "polygon": [
+    [
+     0.06,
+     0.7263
+    ],
+    [
+     0.395,
+     0.405
+    ],
+    [
+     0.46,
+     0.4469
+    ],
+    [
+     0.33,
+     0.5866
+    ],
+    [
+     0.32,
+     0.7402
+    ],
+    [
+     0.42,
+     0.838
+    ],
+    [
+     0.38,
+     0.852
+    ],
+    [
+     0.06,
+     0.7821
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 15,
+   "calc": "1200 ÷ (143 × 0.85 × 0.7) = 14.1 → 15",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1,
+     "y": 0.6844,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1207,
+     "y": 0.6649,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1414,
+     "y": 0.6455,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1621,
+     "y": 0.626,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1829,
+     "y": 0.6065,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2036,
+     "y": 0.5871,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2243,
+     "y": 0.5676,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.245,
+     "y": 0.5482,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2657,
+     "y": 0.5287,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2864,
+     "y": 0.5093,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3071,
+     "y": 0.4898,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3279,
+     "y": 0.4704,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3486,
+     "y": 0.4509,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3693,
+     "y": 0.4315,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.39,
+     "y": 0.412,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "North-east lounge and dining edge",
+   "polygon": [
+    [
+     0.655,
+     0.419
+    ],
+    [
+     0.66,
+     0.3492
+    ],
+    [
+     0.82,
+     0.2444
+    ],
+    [
+     0.96,
+     0.2793
+    ],
+    [
+     0.9,
+     0.3771
+    ],
+    [
+     0.78,
+     0.4469
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 9,
+   "calc": "700 ÷ (143 × 0.85 × 0.7) = 8.2 → 9",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.665,
+     "y": 0.3701,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7006,
+     "y": 0.357,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7362,
+     "y": 0.3439,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7719,
+     "y": 0.3308,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8075,
+     "y": 0.3177,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8431,
+     "y": 0.3046,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8788,
+     "y": 0.2916,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9144,
+     "y": 0.2785,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.95,
+     "y": 0.2654,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 35,
+ "confidence": "low",
+ "notes": "Aerial rendering of the 12th-floor patio: bar under a slatted canopy, sunken seating, dining and lounge along the facades. Areas are estimates from the furniture (no scale). Wall-mounted Platinum along the facades, surface-mounted Tungsten under the bar canopy, post-mounted Platinum at the open sunken seating. Chicago evenings sized as cold. Indicative layout, not a design."
+}

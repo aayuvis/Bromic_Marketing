@@ -1,0 +1,85 @@
+{
+ "id": "gold-monarch-place-imperial-square",
+ "name": "Monarch Place, Imperial Square",
+ "city": "gold-coast",
+ "market": "au",
+ "image": "gold-monarch-place-imperial-square.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://brisbanedevelopment.com.au/wp-content/uploads/2026/01/AZZU11827_Monarch-Place-Redesign_EA06_Penthouse-Terrace-1.jpg",
+ "image_page_url": "https://brisbanedevelopment.com.au/monarch-place-launched-as-part-of-azzuras-3-8-billion-imperial-square-project/",
+ "image_credit": "Monarch Place penthouse terrace render, Azzura Investments (via Brisbane Development)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Penthouse terrace under the roof overhang",
+   "polygon": [
+    [
+     0.0586,
+     0.8199
+    ],
+    [
+     0.3223,
+     0.7833
+    ],
+    [
+     0.918,
+     0.7321
+    ],
+    [
+     1,
+     0.7321
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 650,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 5,
+   "calc": "650 ÷ (130 × 1.0 × 1.0) = 5.0 → 5",
+   "mount": "ceiling surface",
+   "heaters": [
+    {
+     "x": 0.293,
+     "y": 0.0322,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4688,
+     "y": 0.0615,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.625,
+     "y": 0.1201,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7617,
+     "y": 0.1903,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8789,
+     "y": 0.2518,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "low",
+ "notes": "Developer's render of a penthouse terrace at Monarch Place, Southport; the deep curved roof overhang shades the deck. About 60 m2 of deck in view, an estimate (no scale). Five Tungsten Coastal 4000W surface-mounted on the overhang soffit along its edge (close to the Broadwater, so the Coastal variant). Gold Coast winter evenings are mild. The podium lagoon pool deck and the private dining terrace are not shown in a usable image."
+}

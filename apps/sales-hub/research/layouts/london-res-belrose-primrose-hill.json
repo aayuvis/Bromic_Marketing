@@ -1,0 +1,136 @@
+{
+ "id": "london-res-belrose-primrose-hill",
+ "name": "The Belrose (60 private flats), Primrose Hill",
+ "city": "london",
+ "market": "uk",
+ "image": "london-res-belrose-primrose-hill.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://standfirst-primeresi-production.imgix.net/uploads/2026/11/03.-251205-Belrose-NW3_Sun-006_Exterior_view-004_3k_cropped.jpg",
+ "image_page_url": "https://primeresi.com/500mn-anglo-spanish-jv-picks-nw3-for-debut-resi-scheme/",
+ "image_credit": "Developer's exterior rendering, published by PrimeResi",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Recessed corner loggias, left stack (5 flats shown)",
+   "polygon": [
+    [
+     0.0086,
+     0.1501
+    ],
+    [
+     0.1086,
+     0.1501
+    ],
+    [
+     0.1086,
+     0.7717
+    ],
+    [
+     0.0086,
+     0.7717
+    ]
+   ],
+   "area_ft2": 300,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 2000W",
+   "coverage_ft2": 65,
+   "factor": 0.935,
+   "count": 5,
+   "calc": "300 ÷ (65 × 1.1 × 0.85) = 4.9 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.0586,
+     "y": 0.1629,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.0586,
+     "y": 0.2915,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.0586,
+     "y": 0.4223,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.0586,
+     "y": 0.5509,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.0586,
+     "y": 0.6817,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Recessed loggias, centre stack (5 flats shown)",
+   "polygon": [
+    [
+     0.4693,
+     0.1501
+    ],
+    [
+     0.5693,
+     0.1501
+    ],
+    [
+     0.5693,
+     0.7717
+    ],
+    [
+     0.4693,
+     0.7717
+    ]
+   ],
+   "area_ft2": 300,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 2000W",
+   "coverage_ft2": 65,
+   "factor": 0.935,
+   "count": 5,
+   "calc": "300 ÷ (65 × 1.1 × 0.85) = 4.9 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.5193,
+     "y": 0.1629,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5193,
+     "y": 0.2915,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5193,
+     "y": 0.4223,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5193,
+     "y": 0.5509,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5193,
+     "y": 0.6817,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Laid out on the developer's street-elevation rendering (not to scale). The facade shows two stacks of recessed loggias; each loggia is estimated at about 60 ft2 (5 per stack = 300 ft2) and is roofed by the slab above, so it is covered, with one Tungsten 2000W ceiling-mounted per loggia, facing down. The same detail would repeat on every loggia in the 60-flat scheme; the corner balconies on the right and the roof terrace are not laid out. London evenings treated as cool. Each flat's heater runs on its own Affinity controller and the Bromic Smart-Heat app. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

@@ -1,0 +1,64 @@
+{
+ "id": "adelaide-hyde-park-da-25026151",
+ "name": "Alterations and additions, Hyde Park (DA 25026151)",
+ "city": "adelaide",
+ "market": "au",
+ "image": "adelaide-hyde-park-da-25026151.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://www.unley.sa.gov.au/files/assets/public/v/1/council/about-the-council/full-council-agendas-and-minutes/cap/final-cap-agenda-may-19-2026_redacted.pdf#page=64",
+ "image_page_url": "https://www.unley.sa.gov.au/files/assets/public/v/1/council/about-the-council/full-council-agendas-and-minutes/cap/final-cap-agenda-may-19-2026_redacted.pdf",
+ "image_credit": "Ettridge Building Design, proposed plan 1:100 (City of Unley CAP agenda, 19 May 2026)",
+ "scale_known": true,
+ "image_width_ft": 66.2,
+ "image_height_ft": 82.7,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Outdoor living with outdoor kitchen (flat roof on posts)",
+   "polygon": [
+    [
+     0.7571,
+     0.3679
+    ],
+    [
+     0.9688,
+     0.3679
+    ],
+    [
+     0.9688,
+     0.5679
+    ],
+    [
+     0.7571,
+     0.5679
+    ]
+   ],
+   "area_ft2": 229,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 2,
+   "calc": "229 ÷ (130 × 1.1 × 0.85) = 1.9 → 2",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.8625,
+     "y": 0.4214,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8625,
+     "y": 0.5179,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 2,
+ "confidence": "high",
+ "notes": "Area from the plan's own label: Outdoor living 5.2 × 4.1 m (21.3 m², 229 ft²), under a flat roof on posts beside the outdoor kitchen; scale checked against the 6000 and 5750 dimensions (1:100). The open pool surround (pool 8.0 × 3.5 m) is mostly planting on the landscape plan and is not sized. Adelaide winter evenings taken as cool. Crop leaves out the title block (client name and street address) and the street frontage."
+}

@@ -1,0 +1,152 @@
+{
+ "id": "berlin-motorworld-container-hotel",
+ "name": "Motorworld Manufaktur Berlin – container hotel and waterside restaurant",
+ "city": "berlin",
+ "market": "de",
+ "image": "berlin-motorworld-container-hotel.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://entwicklungsstadt.de/wp-content/uploads/2026/08/berlin-spandau-hotel-motorworld_copyright-motorworld.jpg",
+ "image_page_url": "https://www.entwicklungsstadt.de/container-haie-und-176-meter-hoehe-diese-hotels-veraendern-berlin/",
+ "image_credit": "Motorworld, aerial rendering (via Entwicklungsstadt Berlin); cropped to the waterside terrace",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Waterside restaurant terrace beside the bar building",
+   "polygon": [
+    [
+     0.605,
+     0.4288
+    ],
+    [
+     0.96,
+     0.454
+    ],
+    [
+     0.96,
+     0.5296
+    ],
+    [
+     0.87,
+     0.5549
+    ],
+    [
+     0.84,
+     0.7566
+    ],
+    [
+     0.83,
+     0.9269
+    ],
+    [
+     0.56,
+     0.8827
+    ],
+    [
+     0.56,
+     0.7818
+    ],
+    [
+     0.61,
+     0.6557
+    ]
+   ],
+   "area_ft2": 1600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7,
+   "count": 16,
+   "calc": "1600 ÷ (143 × 1.0 × 0.7) = 16.0 → 16",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.64,
+     "y": 0.4666,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.72,
+     "y": 0.4603,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8,
+     "y": 0.4691,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.88,
+     "y": 0.4767,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.64,
+     "y": 0.5549,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.74,
+     "y": 0.5612,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.85,
+     "y": 0.5422,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.64,
+     "y": 0.6431,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7,
+     "y": 0.662,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.78,
+     "y": 0.6557,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.64,
+     "y": 0.744,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.72,
+     "y": 0.7566,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.79,
+     "y": 0.744,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6,
+     "y": 0.8449,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.68,
+     "y": 0.8701,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.77,
+     "y": 0.8701,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 16,
+ "confidence": "low",
+ "notes": "Rendering without a scale. The terrace is drawn as a wider plaza; only the seating is sized, about 80 seats among the umbrellas (80 × 20 ft² = 1,600 ft²), counted as partly covered under the umbrellas. Platinum on posts among the table groups (freestanding gas would need 20 by the four-seats rule). The rooftop container decks are not sized (no shared deck published). Berlin winter evenings taken as cold; the crop leaves out the publisher's overlay graphic."
+}

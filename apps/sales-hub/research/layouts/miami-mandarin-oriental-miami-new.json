@@ -1,0 +1,76 @@
+{
+ "id": "miami-mandarin-oriental-miami-new",
+ "name": "The Residences at Mandarin Oriental, Miami",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-mandarin-oriental-miami-new.jpg",
+ "image_kind": "render",
+ "image_source_url": "https://floridayimby.com/wp-content/uploads/2026/09/Screenshot-2026-09-02-at-10.26.26-PM.png",
+ "image_page_url": "https://floridayimby.com/2026/09/sitework-starts-on-two-tower-mandarin-oriental-hotel-and-residences-at-750-claughton-island-dr-miami-fl.html",
+ "image_credit": "Rendering: Swire Properties, via Florida YIMBY (penthouse pool terrace)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Penthouse pool terrace lounge under the curved overhang",
+   "polygon": [
+    [
+     0,
+     0.7771
+    ],
+    [
+     0.1143,
+     0.6369
+    ],
+    [
+     0.2786,
+     0.6433
+    ],
+    [
+     0.2821,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 450,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 4,
+   "calc": "450 ÷ (130 × 1.0 × 1.0) = 3.5 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.1071,
+     "y": 0.2102,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.175,
+     "y": 0.2611,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.2321,
+     "y": 0.3057,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.2821,
+     "y": 0.3376,
+     "angle_deg": 100
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "low",
+ "notes": "Laid out on the developer's rendering of a penthouse pool terrace, not a drawing. The lounge deck between the glazing and the pool is estimated at about 3.5 m by 12 m (about 42 m2), read from the loungers in the render. The curved slab above shades the inner part of the deck: partly covered. Tungsten 4 kW recessed into the soffit of that overhang, along its edge, throwing onto the loungers. Coastal variant proposed for a high-rise on Biscayne Bay. Miami winter evenings: mild. The pool and the open far end of the terrace are not heated. Penthouse terraces differ by unit; this is one example."
+}

@@ -1,0 +1,90 @@
+{
+ "id": "adelaide-royal-hotel-kent-town",
+ "name": "Royal Hotel, Kent Town, with two residential towers",
+ "city": "adelaide",
+ "market": "au",
+ "image": "adelaide-royal-hotel-kent-town.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://s3.ap-southeast-2.amazonaws.com/www.urban.com.au/s3fs-public/field/image/Screenshot%202026-08-25%20at%202.23.41%E2%80%AFPM.png",
+ "image_page_url": "https://www.apartments.com.au/news/sa/palumbos-return-to-kent-town-strikes-early-chord-with-buyers",
+ "image_credit": "Rendering: Palumbo, published by Apartments.com.au / Urban",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Restored first-floor verandah balcony of the Royal Hotel",
+   "polygon": [
+    [
+     0.461,
+     0.7789
+    ],
+    [
+     0.5948,
+     0.7715
+    ],
+    [
+     0.9418,
+     0.7864
+    ],
+    [
+     0.9418,
+     0.819
+    ],
+    [
+     0.5948,
+     0.8086
+    ],
+    [
+     0.461,
+     0.8249
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 6,
+   "calc": "700 ÷ (130 × 1.1 × 0.85) = 5.8 → 6",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.4833,
+     "y": 0.7537,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5452,
+     "y": 0.7596,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.632,
+     "y": 0.7418,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7187,
+     "y": 0.7418,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8055,
+     "y": 0.7418,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8922,
+     "y": 0.7448,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Laid out on Palumbo's published rendering, not a scaled drawing. The heritage pub's wraparound first-floor verandah balcony (about 65 m2 over both street frontages, estimate) sits under the verandah roof, so it is treated as covered: Tungsten Series II recessed into the verandah ceiling between the posts, which keeps the heritage lacework clear. The pub's beer garden and the towers' amenity terraces reported by InDaily are not visible in this view and are not laid out. Adelaide heating evenings treated as cool. Confirm with the heritage architect before fixing anything to the verandah. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

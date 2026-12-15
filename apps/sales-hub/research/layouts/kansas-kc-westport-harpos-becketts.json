@@ -1,0 +1,166 @@
+{
+ "id": "kansas-kc-westport-harpos-becketts",
+ "name": "Former Harpo's, Westport (Beckett's owners)",
+ "city": "kansas-city",
+ "market": "us",
+ "image": "kansas-kc-westport-harpos-becketts.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/5c/59/49522c4046348b97fd6f4ce3c20e/harpos-06-1920x1271.jpg",
+ "image_page_url": "https://www.kcur.org/housing-development-section/2026-11-29/kansas-city-westport-becketts-harpos",
+ "image_credit": "The back patio at the former Harpo's, photo Joyce Smith / Startland News, via KCUR",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "West patio (umbrella tables by the building)",
+   "polygon": [
+    [
+     0,
+     0.6041
+    ],
+    [
+     0.5,
+     0.5825
+    ],
+    [
+     0.5571,
+     0.7335
+    ],
+    [
+     0,
+     0.863
+    ]
+   ],
+   "area_ft2": 753,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.595,
+   "count": 6,
+   "calc": "753 ÷ (215 × 0.85 × 0.7) = 5.9 → 6",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.0714,
+     "y": 0.6904,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1929,
+     "y": 0.6041,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3,
+     "y": 0.6688,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4357,
+     "y": 0.6041,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2357,
+     "y": 0.7551,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3786,
+     "y": 0.7443,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 24
+  },
+  {
+   "label": "East patio under the trees (towards the new upstairs deck)",
+   "polygon": [
+    [
+     0.65,
+     0.5771
+    ],
+    [
+     1,
+     0.5879
+    ],
+    [
+     1,
+     0.6904
+    ],
+    [
+     0.6571,
+     0.6526
+    ]
+   ],
+   "area_ft2": 1076,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.595,
+   "count": 10,
+   "calc": "1076 ÷ (215 × 0.85 × 0.7) = 8.4 → 9; seats 40 ÷ 4 = 10 → 10",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.6786,
+     "y": 0.6041,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7429,
+     "y": 0.5987,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8071,
+     "y": 0.6041,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8714,
+     "y": 0.6095,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9429,
+     "y": 0.6203,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7143,
+     "y": 0.658,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7857,
+     "y": 0.6634,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8571,
+     "y": 0.6688,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9286,
+     "y": 0.6742,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9929,
+     "y": 0.6472,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 40
+  }
+ ],
+ "total_heaters": 16,
+ "confidence": "low",
+ "notes": "Photo of the existing tree-shaded back patio, which the new owners plan to keep, with a new upstairs bar deck overlooking it (no drawings published). Areas are estimates from the photo (about 70 m² west, 100 m² east); seats counted from the tables shown (about 24 and 40), which sets the east count at 10. Under mature trees with no structure, freestanding gas heaters stand between the tables; keep clearances to branches and umbrellas. If the new deck adds a roof edge, ceiling-mounted electric along it would replace some of these. Kansas City evenings taken as cold. Indicative only."
+}

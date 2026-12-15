@@ -1,0 +1,139 @@
+{
+ "id": "berlin-030bln-covivio-alexanderplatz",
+ "name": "030BLN (Covivio tower, Alexanderplatz)",
+ "city": "berlin",
+ "market": "de",
+ "image": "berlin-030bln-covivio-alexanderplatz.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://entwicklungsstadt.de/wp-content/uploads/2026/05/Rooftop-Garden_Dachgarten-im-030BLN-Alexanderplatz-_-©-Visualisierung_-Covivio-scaled.jpg",
+ "image_page_url": "https://www.entwicklungsstadt.de/hochhaus-am-alexanderplatz-bekommt-identitaet-covivio-stellt-030bln-vor/",
+ "image_credit": "Rooftop garden visualisation © Covivio, via Entwicklungsstadt Berlin",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "West bench lounge under the parasols (base roof terrace)",
+   "polygon": [
+    [
+     0,
+     0.5964
+    ],
+    [
+     0.2571,
+     0.5964
+    ],
+    [
+     0.3357,
+     0.7107
+    ],
+    [
+     0.2571,
+     0.7614
+    ],
+    [
+     0.15,
+     0.9137
+    ],
+    [
+     0,
+     0.8883
+    ]
+   ],
+   "area_ft2": 377,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 5,
+   "calc": "377 ÷ (143 × 0.85 × 0.7) = 4.4 → 5",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.0429,
+     "y": 0.5774,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1286,
+     "y": 0.5711,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2143,
+     "y": 0.5774,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2714,
+     "y": 0.6853,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1429,
+     "y": 0.7614,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "East bench lounge under the parasols",
+   "polygon": [
+    [
+     0.7786,
+     0.5964
+    ],
+    [
+     1,
+     0.5901
+    ],
+    [
+     1,
+     0.7614
+    ],
+    [
+     0.7857,
+     0.7297
+    ]
+   ],
+   "area_ft2": 269,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 4,
+   "calc": "269 ÷ (143 × 0.85 × 0.7) = 3.2 → 4",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.7929,
+     "y": 0.5774,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8643,
+     "y": 0.5711,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9357,
+     "y": 0.5711,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9893,
+     "y": 0.6599,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Visualisation of the base-roof garden; research names about 2,500 m² of gastronomy and bar terrace there, but no plan with dimensions was found, so the two bench lounges shown are estimated at 35 m² and 25 m². No overhead structure except parasols: heaters go on slim posts set into the planters behind the benches (electric is preferred over bottled gas on a high-rise roof; a freestanding gas option would need the roof's fire approval). Each lounge on its own Affinity Smart-Heat Dimmer zone. Berlin evenings taken as cold. Indicative only."
+}

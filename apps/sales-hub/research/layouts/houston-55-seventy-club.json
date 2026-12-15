@@ -1,0 +1,157 @@
+{
+ "id": "houston-55-seventy-club",
+ "name": "55 Seventy Houston wine and social club",
+ "city": "houston",
+ "market": "us",
+ "image": "houston-55-seventy-club.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://offloadmedia.feverup.com/secrethouston.com/wp-content/uploads/2025/04/09054635/FotoJet-2025-04-09T124508.468.jpg",
+ "image_page_url": "https://secrethouston.com/55-seventy-clubhouse-rooftop-houston/",
+ "image_credit": "Rendering of the 55 Seventy clubhouse rooftop, published by Secret Houston",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Bar under the louvered roof",
+   "polygon": [
+    [
+     0,
+     0.6957
+    ],
+    [
+     0.275,
+     0.5839
+    ],
+    [
+     0.4,
+     0.5776
+    ],
+    [
+     1,
+     0.7702
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 5,
+   "calc": "600 ÷ (130 × 1.0 × 1.0) = 4.6 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.1667,
+     "y": 0.1491,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3583,
+     "y": 0.1863,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5333,
+     "y": 0.2174,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7083,
+     "y": 0.1988,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.875,
+     "y": 0.1739,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Open fire-pit lounge",
+   "polygon": [
+    [
+     0.275,
+     0.5839
+    ],
+    [
+     0.4,
+     0.559
+    ],
+    [
+     1,
+     0.5466
+    ],
+    [
+     1,
+     0.7453
+    ],
+    [
+     0.925,
+     0.6957
+    ],
+    [
+     0.325,
+     0.677
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "700 ÷ (143 × 0.85 × 1.0) = 5.8 → 6",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.375,
+     "y": 0.559,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5833,
+     "y": 0.5466,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7333,
+     "y": 0.5342,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9,
+     "y": 0.5217,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9833,
+     "y": 0.5839,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9583,
+     "y": 0.6957,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Published rendering of the rooftop terrace: a bar under a louvered roof in the foreground and an open fire-pit lounge on turf beyond, with downtown Houston behind. No scale: the bar area under the louvers is estimated at about 600 ft² and the open lounge in view at about 700 ft². Tungsten surface-mounted on the louver beams (partly covered); Platinum on posts at the lounge edge (open). Houston winter evenings taken as mild. The courtyard garden named in the research is not shown, so it is not sized."
+}

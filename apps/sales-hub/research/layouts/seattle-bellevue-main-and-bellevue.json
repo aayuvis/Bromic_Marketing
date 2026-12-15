@@ -1,0 +1,101 @@
+{
+ "id": "seattle-bellevue-main-and-bellevue",
+ "name": "Main & Bellevue (Phase 1)",
+ "city": "seattle",
+ "market": "us",
+ "image": "seattle-bellevue-main-and-bellevue.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://downtownbellevue.com/wp-content/uploads/2023/12/Screenshot-2023-12-06-at-4.46.56%E2%80%AFPM.jpg",
+ "image_page_url": "https://downtownbellevue.com/2023/12/07/renderings-three-tower-condo-project-main-street-bellevue-way/",
+ "image_credit": "Design-review rendering © Bosa Development, published by Downtown Bellevue Network (cropped to the podium amenity)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Podium residential amenity terrace under the folded roof",
+   "polygon": [
+    [
+     0.3,
+     0.7
+    ],
+    [
+     0.6,
+     0.66
+    ],
+    [
+     0.6,
+     0.78
+    ],
+    [
+     0.45,
+     0.86
+    ],
+    [
+     0.3,
+     0.77
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 9,
+   "calc": "1200 ÷ (160 × 1.0 × 0.85) = 8.8 → 9",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.345,
+     "y": 0.5647,
+     "angle_deg": 61
+    },
+    {
+     "x": 0.375,
+     "y": 0.5642,
+     "angle_deg": 68
+    },
+    {
+     "x": 0.405,
+     "y": 0.5636,
+     "angle_deg": 77
+    },
+    {
+     "x": 0.435,
+     "y": 0.5631,
+     "angle_deg": 86
+    },
+    {
+     "x": 0.465,
+     "y": 0.5625,
+     "angle_deg": 94
+    },
+    {
+     "x": 0.495,
+     "y": 0.5619,
+     "angle_deg": 103
+    },
+    {
+     "x": 0.525,
+     "y": 0.5614,
+     "angle_deg": 111
+    },
+    {
+     "x": 0.555,
+     "y": 0.5608,
+     "angle_deg": 119
+    },
+    {
+     "x": 0.585,
+     "y": 0.5603,
+     "angle_deg": 125
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Laid out on a 2023 design-review rendering of the podium (the scheme may have changed since). The amenity terrace in front of the two-level residential amenity is an estimate of about 1,200 ft², read from the figures on the deck. The folded roof oversails it, so partly covered: Tungsten Series II surface-mounted to the roof soffit along its front edge, aimed down over the deck (heaters drawn at the soffit). The ground-level plaza east of the tower is not laid out. Bellevue heating evenings treated as cool. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

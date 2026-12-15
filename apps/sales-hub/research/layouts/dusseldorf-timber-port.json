@@ -1,0 +1,114 @@
+{
+ "id": "dusseldorf-timber-port",
+ "name": "Timber Port",
+ "city": "dusseldorf",
+ "market": "de",
+ "image": "dusseldorf-timber-port.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://sop-architekten.de/fileadmin/sop/content/Projekte/Timber_Port/2119_UBM_Timberport_2023_Dachterrasse_sop.jpg",
+ "image_page_url": "https://sop-architekten.de/en/projects/timber-port-duesseldorf",
+ "image_credit": "Rendering © sop architekten / UBM Development",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Roof terrace under the slatted timber pergola (lounge and dining strip along the building)",
+   "polygon": [
+    [
+     0.4571,
+     1
+    ],
+    [
+     0.6143,
+     0.7143
+    ],
+    [
+     0.6786,
+     0.6643
+    ],
+    [
+     0.7143,
+     0.6286
+    ],
+    [
+     0.8286,
+     0.6286
+    ],
+    [
+     0.8857,
+     0.8
+    ],
+    [
+     0.9,
+     1
+    ]
+   ],
+   "area_ft2": 1076,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 10,
+   "calc": "1076 ÷ (130 × 1.0 × 0.85) = 9.7 → 10",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.7036,
+     "y": 0.05,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7179,
+     "y": 0.1143,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7286,
+     "y": 0.1714,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7371,
+     "y": 0.2171,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7429,
+     "y": 0.2571,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7479,
+     "y": 0.29,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7514,
+     "y": 0.3171,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7543,
+     "y": 0.3386,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7564,
+     "y": 0.3557,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7586,
+     "y": 0.37,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Laid out on the architects' roof-terrace rendering (sop architekten for UBM), not a scaled drawing. The pergola strip is taken as about 25 m by 4 m (100 m², estimated from the column bays and people). Heaters mount surface-fixed to the pergola beams in one line along its centre; the open planted lounge beside it is left out. Düsseldorf evenings are treated as cool. Confirm the terrace size and the pergola's structure with the drawings."
+}

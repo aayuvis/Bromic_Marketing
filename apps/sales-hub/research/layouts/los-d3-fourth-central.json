@@ -1,0 +1,140 @@
+{
+ "id": "los-d3-fourth-central",
+ "name": "Fourth & Central",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-d3-fourth-central.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://planning.lacity.gov/odocument/45e751ce-532a-4022-848f-923b3d254634/Initial_Study.pdf",
+ "image_page_url": "https://planning.lacity.gov/development-services/eir/fourth-central-project-2",
+ "image_credit": "Studio One Eleven, 2021: Figure 3-16, View of Central Courtyard, Fourth & Central Project Initial Study (LA City Planning), page 36",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Restaurant terrace (gabled pavilion)",
+   "polygon": [
+    [
+     0,
+     0.8252
+    ],
+    [
+     0.2143,
+     0.8252
+    ],
+    [
+     0.35,
+     0.8738
+    ],
+    [
+     0.35,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 5,
+   "calc": "500 ÷ (143 × 0.85 × 1.0) = 4.1 → 5",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.0229,
+     "y": 0.5467,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.0686,
+     "y": 0.5479,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.1143,
+     "y": 0.5492,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.16,
+     "y": 0.5504,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.2057,
+     "y": 0.5516,
+     "angle_deg": 30
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Café tables under umbrellas",
+   "polygon": [
+    [
+     0.6857,
+     0.7282
+    ],
+    [
+     1,
+     0.716
+    ],
+    [
+     1,
+     0.8374
+    ],
+    [
+     0.6857,
+     0.8374
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 5,
+   "calc": "600 ÷ (143 × 0.85 × 1.0) = 4.9 → 5",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.7357,
+     "y": 0.6851,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7929,
+     "y": 0.6839,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.85,
+     "y": 0.6826,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9071,
+     "y": 0.6814,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9643,
+     "y": 0.6802,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Rendering of the central courtyard from the project's Initial Study: restaurant tables in front of a gabled pavilion with a deep timber eave (left), and café tables under umbrellas along the building on the right. No scale: the restaurant terrace in view is estimated at about 500 ft² and the café tables at about 600 ft². Both open: Platinum on the pavilion eave facing the tables, and on slim posts along the café row. LA winter evenings taken as mild. The pool or courtyard decks in the research are not shown, so they are not sized."
+}

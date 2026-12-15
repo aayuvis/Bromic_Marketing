@@ -1,0 +1,280 @@
+{
+ "id": "los-d3-670-mesquit",
+ "name": "670 Mesquit",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-d3-670-mesquit.jpg",
+ "image_kind": "site plan",
+ "image_source_url": "https://la.urbanize.city/sites/default/files/styles/1140w/public/2024-11/670%20mesquit%202024%205.jpg",
+ "image_page_url": "https://la.urbanize.city/post/la-city-council-approves-bjarke-ingels-designed-670-mesquit-project",
+ "image_credit": "Site plan © BIG – Bjarke Ingels Group / Vella Group, published by Urbanize LA",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Building 2 residential terrace around the pool",
+   "polygon": [
+    [
+     0.505,
+     0.43
+    ],
+    [
+     0.6,
+     0.43
+    ],
+    [
+     0.6,
+     0.58
+    ],
+    [
+     0.505,
+     0.58
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 10,
+   "calc": "1200 ÷ (143 × 0.85 × 1.0) = 9.9 → 10",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.5318,
+     "y": 0.4375,
+     "angle_deg": 73
+    },
+    {
+     "x": 0.5759,
+     "y": 0.4375,
+     "angle_deg": 109
+    },
+    {
+     "x": 0.5952,
+     "y": 0.4622,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.5952,
+     "y": 0.5063,
+     "angle_deg": 182
+    },
+    {
+     "x": 0.5952,
+     "y": 0.5504,
+     "angle_deg": 227
+    },
+    {
+     "x": 0.5732,
+     "y": 0.5725,
+     "angle_deg": 253
+    },
+    {
+     "x": 0.5291,
+     "y": 0.5725,
+     "angle_deg": 289
+    },
+    {
+     "x": 0.5098,
+     "y": 0.5477,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.5098,
+     "y": 0.5036,
+     "angle_deg": 2
+    },
+    {
+     "x": 0.5098,
+     "y": 0.4596,
+     "angle_deg": 47
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Building 1 residential terrace",
+   "polygon": [
+    [
+     0.255,
+     0.43
+    ],
+    [
+     0.33,
+     0.43
+    ],
+    [
+     0.33,
+     0.58
+    ],
+    [
+     0.255,
+     0.58
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 9,
+   "calc": "1000 ÷ (143 × 0.85 × 1.0) = 8.2 → 9",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.2812,
+     "y": 0.4375,
+     "angle_deg": 81
+    },
+    {
+     "x": 0.3263,
+     "y": 0.4375,
+     "angle_deg": 117
+    },
+    {
+     "x": 0.3263,
+     "y": 0.4825,
+     "angle_deg": 146
+    },
+    {
+     "x": 0.3263,
+     "y": 0.5275,
+     "angle_deg": 214
+    },
+    {
+     "x": 0.3263,
+     "y": 0.5725,
+     "angle_deg": 243
+    },
+    {
+     "x": 0.2812,
+     "y": 0.5725,
+     "angle_deg": 279
+    },
+    {
+     "x": 0.2587,
+     "y": 0.55,
+     "angle_deg": 307
+    },
+    {
+     "x": 0.2587,
+     "y": 0.505,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2587,
+     "y": 0.46,
+     "angle_deg": 53
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Building 3 hotel terrace beside the pool",
+   "polygon": [
+    [
+     0.72,
+     0.43
+    ],
+    [
+     0.77,
+     0.43
+    ],
+    [
+     0.77,
+     0.6
+    ],
+    [
+     0.72,
+     0.6
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 13,
+   "calc": "1500 ÷ (143 × 0.85 × 1.0) = 12.3 → 13",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.7377,
+     "y": 0.4385,
+     "angle_deg": 85
+    },
+    {
+     "x": 0.7675,
+     "y": 0.4392,
+     "angle_deg": 107
+    },
+    {
+     "x": 0.7675,
+     "y": 0.4697,
+     "angle_deg": 116
+    },
+    {
+     "x": 0.7675,
+     "y": 0.5001,
+     "angle_deg": 147
+    },
+    {
+     "x": 0.7675,
+     "y": 0.5306,
+     "angle_deg": 215
+    },
+    {
+     "x": 0.7675,
+     "y": 0.561,
+     "angle_deg": 244
+    },
+    {
+     "x": 0.7675,
+     "y": 0.5915,
+     "angle_deg": 254
+    },
+    {
+     "x": 0.737,
+     "y": 0.5915,
+     "angle_deg": 276
+    },
+    {
+     "x": 0.7225,
+     "y": 0.5756,
+     "angle_deg": 290
+    },
+    {
+     "x": 0.7225,
+     "y": 0.5451,
+     "angle_deg": 307
+    },
+    {
+     "x": 0.7225,
+     "y": 0.5147,
+     "angle_deg": 1
+    },
+    {
+     "x": 0.7225,
+     "y": 0.4842,
+     "angle_deg": 54
+    },
+    {
+     "x": 0.7225,
+     "y": 0.4537,
+     "angle_deg": 70
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 32,
+ "confidence": "low",
+ "notes": "Laid out on the published site plan (cropped to the three towers' podium terraces). The plan has no scale bar, so each seating area is an estimate (about 1,000–1,500 ft² of furniture each, read against the tower footprints). The plan labels them residential terraces (buildings 1 and 2) and hotel terraces (building 3), each open to the sky with a pool beside it: Platinum on slim posts at the planters, aimed into the loungers. The elevated deck over the railyards, the river decks, the Mesquit Paseo and the West Garden are public open space with no structure and are not laid out. Los Angeles heating evenings treated as mild. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

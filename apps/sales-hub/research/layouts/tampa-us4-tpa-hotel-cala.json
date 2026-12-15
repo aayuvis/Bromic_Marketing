@@ -1,0 +1,187 @@
+{
+ "id": "tampa-us4-tpa-hotel-cala",
+ "name": "Hotel Cala (Curio Collection), Tampa Riverwalk",
+ "city": "tampa",
+ "market": "us",
+ "image": "tampa-us4-tpa-hotel-cala.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.hotelcalatampa.com/content/uploads/2026/10/CAL200-74-Pool-Rendering-Retouching-1480x1060.webp",
+ "image_page_url": "https://hotelcalatampa.com/",
+ "image_credit": "Hotel Cala pool rendering, hotelcalatampa.com (Rockwell Group redesign)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Riverfront pool deck lounger rows",
+   "polygon": [
+    [
+     0.0357,
+     0.6979
+    ],
+    [
+     0.0929,
+     0.6481
+    ],
+    [
+     0.5,
+     0.6381
+    ],
+    [
+     0.7714,
+     0.6381
+    ],
+    [
+     0.8857,
+     0.6979
+    ],
+    [
+     0.8929,
+     0.7428
+    ],
+    [
+     0.6143,
+     0.7099
+    ],
+    [
+     0.0429,
+     0.7627
+    ]
+   ],
+   "area_ft2": 1600,
+   "area_basis": "estimate: lounger rows on the pool deck; no scale on the rendering",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 15,
+   "calc": "1600 ÷ (130 × 0.85 × 1.0) = 14.5 → 15",
+   "mount": "wall under the podium soffit, posts at the east end",
+   "heaters": [
+    {
+     "x": 0.1,
+     "y": 0.5464,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.1607,
+     "y": 0.5464,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2214,
+     "y": 0.5464,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2821,
+     "y": 0.5464,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.3429,
+     "y": 0.5464,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4036,
+     "y": 0.5464,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4643,
+     "y": 0.5464,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.525,
+     "y": 0.5464,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.5857,
+     "y": 0.5464,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.6464,
+     "y": 0.5464,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.7071,
+     "y": 0.5464,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.7679,
+     "y": 0.5464,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8,
+     "y": 0.6381,
+     "angle_deg": 200
+    },
+    {
+     "x": 0.8429,
+     "y": 0.653,
+     "angle_deg": 200
+    },
+    {
+     "x": 0.8821,
+     "y": 0.6879,
+     "angle_deg": 200
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool deck lounge sofa nook",
+   "polygon": [
+    [
+     0.6429,
+     0.6231
+    ],
+    [
+     0.725,
+     0.6231
+    ],
+    [
+     0.725,
+     0.663
+    ],
+    [
+     0.6429,
+     0.663
+    ]
+   ],
+   "area_ft2": 200,
+   "area_basis": "estimate: one sofa group; no scale on the rendering",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 2,
+   "calc": "200 ÷ (130 × 0.85 × 1.0) = 1.8 → 2",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.6607,
+     "y": 0.5982,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.7071,
+     "y": 0.5982,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 17,
+ "confidence": "low",
+ "notes": "Official pool rendering from the hotel website; no plan or scale, so areas are estimates. Coastal variant chosen for the riverfront near Tampa Bay. Mild climate. The BarOnda / LAVO outdoor terrace is not in this view."
+}

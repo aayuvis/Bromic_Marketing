@@ -1,0 +1,75 @@
+{
+ "id": "brisbane-88-robertson",
+ "name": "88 Robertson (Goldfields office tower)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-88-robertson.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://brisbanedevelopment.com.au/wp-content/uploads/2026/10/07_rooftop_terrace.jpg",
+ "image_page_url": "https://brisbanedevelopment.com.au/construction-starts-goldfields-280-million-88-robertson-office-tower-fortitude-valley/",
+ "image_credit": "Goldfields / Cox Architecture rendering, via Brisbane Development",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Rooftop terrace pergola seating",
+   "polygon": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     0.8556
+    ],
+    [
+     0.4299,
+     0.6667
+    ],
+    [
+     0.6847,
+     0.6333
+    ],
+    [
+     0.7803,
+     0.7333
+    ],
+    [
+     0.7643,
+     1
+    ]
+   ],
+   "area_ft2": 350,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 3,
+   "calc": "350 ÷ (130 × 1.0 × 1.0) = 2.7 → 3",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.1752,
+     "y": 0.1733,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.3901,
+     "y": 0.2489,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.5971,
+     "y": 0.3111,
+     "angle_deg": 30
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 12
+  }
+ ],
+ "total_heaters": 3,
+ "confidence": "low",
+ "notes": "Rendering of the rooftop terrace pergola (perforated canopy over built-in bench seating). Area under the pergola is an estimate from the rendering (no scale); the separate rooftop restaurant and wintergardens are not shown in a plan. Heaters surface-mounted to the pergola's underside along the front beam, tilted toward the bench. Indicative only."
+}

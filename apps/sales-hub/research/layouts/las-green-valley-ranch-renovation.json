@@ -1,0 +1,120 @@
+{
+ "id": "las-green-valley-ranch-renovation",
+ "name": "Green Valley Ranch $200M renovation",
+ "city": "las-vegas",
+ "market": "us",
+ "image": "las-green-valley-ranch-renovation.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://imagenesyogonet.b-cdn.net/data/imagenes/2026/06/01/87891/1780318542-green-valley-ranch-renovacion-01-the-lawn.jpg",
+ "image_page_url": "https://www.yogonet.com/international/news/2026/06/01/122455-green-valley-ranch-unveils-renovated-convention-spaces-and-new-outdoor-venue-in-200-million-upgrade",
+ "image_credit": "Green Valley Ranch Resort's The Lawn, published by Yogonet",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "The Lawn event venue, visible part (tables and bar)",
+   "polygon": [
+    [
+     0,
+     0.7741
+    ],
+    [
+     0.3429,
+     0.6091
+    ],
+    [
+     0.6429,
+     0.5964
+    ],
+    [
+     1,
+     0.5964
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 1800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.7225,
+   "count": 12,
+   "calc": "1800 ÷ (215 × 0.85 × 0.85) = 11.6 → 12",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.0929,
+     "y": 0.8122,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2714,
+     "y": 0.7614,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4286,
+     "y": 0.7107,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5429,
+     "y": 0.6599,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7,
+     "y": 0.6345,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8429,
+     "y": 0.6599,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.95,
+     "y": 0.7107,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3929,
+     "y": 0.8883,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5286,
+     "y": 0.8122,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6857,
+     "y": 0.8122,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7714,
+     "y": 0.9391,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2357,
+     "y": 0.9391,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 30
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "medium",
+ "notes": "Laid out on the resort's photo of The Lawn, the new 5,000 sq ft outdoor event venue opened in the $200 million renovation (Yogonet). Only the part in view is laid out, about 1,800 sq ft and some 30 seats estimated from the tables; the whole lawn at the same density would need about 33 freestanding heaters by area. The lawn has no structure (string lights only), so freestanding gas between the tables, kept clear of the fire table and the bar. Henderson winter evenings treated as cool."
+}

@@ -1,0 +1,77 @@
+{
+ "id": "adelaide-challa-gardens-hotel",
+ "name": "Challa Gardens Hotel rebuild",
+ "city": "adelaide",
+ "market": "au",
+ "image": "adelaide-challa-gardens-hotel.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/3zpi3ZW4Su3rEFUBEAP10d/3c2c7e8afeb8644a08e97086dbb59964/Challa_Gardens_mid.jpg",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/challa-gardens-hotel-red-lion-revamp-plans-six-oclock-swill-public-comment-adelaide-sa",
+ "image_credit": "Challa Gardens Hotel proposal render, Studio Nine Architects (via The Urban Developer)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Upstairs lounge bar outdoor terrace (louvred pergola)",
+   "polygon": [
+    [
+     0.215,
+     0.44
+    ],
+    [
+     0.445,
+     0.44
+    ],
+    [
+     0.445,
+     0.5911
+    ],
+    [
+     0.215,
+     0.5911
+    ]
+   ],
+   "area_ft2": 520,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 5,
+   "calc": "520 ÷ (130 × 1.0 × 0.85) = 4.7 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.2375,
+     "y": 0.4711,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2838,
+     "y": 0.4711,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.33,
+     "y": 0.4711,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3762,
+     "y": 0.4711,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4225,
+     "y": 0.4711,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "low",
+ "notes": "Street-front render of the proposed rebuild (Studio Nine Architects). The upstairs lounge bar's outdoor terrace sits under a louvred pergola at left; about 12 x 4 m, an estimate from the render (no scale). Five Tungsten 4000W surface-mounted to the pergola beams. The ground-floor beer garden and outdoor dining (patronage rising from 170 to 370) sit behind the timber battens and are not visible in any published image; size them from the DA plans (City of Playford) when available."
+}

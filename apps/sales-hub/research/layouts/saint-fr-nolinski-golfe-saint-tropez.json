@@ -1,0 +1,100 @@
+{
+ "id": "saint-fr-nolinski-golfe-saint-tropez",
+ "name": "Nolinski Golfe de Saint-Tropez",
+ "city": "saint-tropez",
+ "market": "fr",
+ "image": "saint-fr-nolinski-golfe-saint-tropez.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.lhotellerie-restauration.fr/PublishedFiles/Image/9e20c06b/L/9e20c06b-b870ef5b-d2b5-492b-aea7-ca8bea9dd887.jpg",
+ "image_page_url": "https://www.lhotellerie-restauration.fr/actualite/apres-paris-et-venise-nolinski-s-installe-aux-portes-de-saint-tropez",
+ "image_credit": "Nolinski Golfe de Saint-Tropez render, Evok Collection (via L'Hôtellerie Restauration); enlarged 2x from a 640 px original",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Restaurant terrace under parasols in front of the bastide",
+   "polygon": [
+    [
+     0.2469,
+     0.655
+    ],
+    [
+     0.25,
+     0.555
+    ],
+    [
+     0.4688,
+     0.5375
+    ],
+    [
+     0.6875,
+     0.545
+    ],
+    [
+     0.6906,
+     0.655
+    ],
+    [
+     0.4688,
+     0.665
+    ]
+   ],
+   "area_ft2": 1130,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 1,
+   "count": 8,
+   "calc": "1130 ÷ (143 × 1.0 × 1.0) = 7.9 → 8",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.2969,
+     "y": 0.56,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.4062,
+     "y": 0.555,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5156,
+     "y": 0.555,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.625,
+     "y": 0.56,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.2734,
+     "y": 0.63,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.3828,
+     "y": 0.635,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.4922,
+     "y": 0.635,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.6016,
+     "y": 0.63,
+     "angle_deg": 45
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 8,
+ "confidence": "low",
+ "notes": "Operator's render of the pool garden and the restaurant terrace at the bastide (opening April 2027). The dining terrace sits under scalloped parasols between the pool deck and the house; about 15 x 7 m of tables in view (estimate, no scale). Eight Platinum 4500W on slim posts between the parasols, angled over the tables; the parasols count as partly covered. Var coast shoulder-season evenings are mild. The 18 m and 33 m pool decks and room terraces are not sized."
+}

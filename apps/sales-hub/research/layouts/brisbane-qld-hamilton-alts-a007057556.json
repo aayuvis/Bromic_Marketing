@@ -1,0 +1,180 @@
+{
+ "id": "brisbane-qld-hamilton-alts-a007057556",
+ "name": "Alterations and additions, Hamilton (A007057556)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-hamilton-alts-a007057556.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=AAAFE03401DD654CB785415BFC381026&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007057556&type=plan_development_apps",
+ "image_credit": "Clements Clarke Architects, plans referred to in the development approval (Ground Floor Plan - New Works, 1:100), via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 158.3,
+ "image_height_ft": 141.7,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Pavilion (9080 wide, roofed, on posts)",
+   "polygon": [
+    [
+     0.389,
+     0.141
+    ],
+    [
+     0.658,
+     0.141
+    ],
+    [
+     0.658,
+     0.238
+    ],
+    [
+     0.389,
+     0.238
+    ]
+   ],
+   "area_ft2": 410,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 3,
+   "calc": "410 ÷ (130 × 1.1 × 1) = 2.9 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.45,
+     "y": 0.19,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.523,
+     "y": 0.19,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.597,
+     "y": 0.19,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "North terrace under the roof line",
+   "polygon": [
+    [
+     0.341,
+     0.315
+    ],
+    [
+     0.653,
+     0.315
+    ],
+    [
+     0.653,
+     0.371
+    ],
+    [
+     0.341,
+     0.371
+    ]
+   ],
+   "area_ft2": 391,
+   "area_basis": "scale bar",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 3,
+   "calc": "391 ÷ (130 × 1.1 × 1) = 2.7 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.43,
+     "y": 0.343,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.52,
+     "y": 0.343,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.61,
+     "y": 0.343,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "West terrace under the roof line (L-shaped, beside great room and dining)",
+   "polygon": [
+    [
+     0.341,
+     0.371
+    ],
+    [
+     0.461,
+     0.371
+    ],
+    [
+     0.461,
+     0.47
+    ],
+    [
+     0.393,
+     0.47
+    ],
+    [
+     0.393,
+     0.647
+    ],
+    [
+     0.341,
+     0.647
+    ]
+   ],
+   "area_ft2": 473,
+   "area_basis": "scale bar",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 4,
+   "calc": "473 ÷ (130 × 1.1 × 1) = 3.3 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.42,
+     "y": 0.42,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.367,
+     "y": 0.49,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.367,
+     "y": 0.565,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.367,
+     "y": 0.63,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "medium",
+ "notes": "Sheet is 1:100 at A1 (checked against the 9360 and 4960 grid dimensions). Pavilion 9080 mm wide and about 4.2 m deep scaled; the terraces are measured to the \"line of roof over\" drawn on the plan, so all three zones are treated as covered and the heaters are recessed in the soffits. The lawn, the open patio by the lounge and the pool are left out. Brisbane winter evenings treated as mild. Title block (owner and address) cropped out. Heater angle = direction the heater faces, 0 = image right, 90 = image down (recessed heaters face down)."
+}

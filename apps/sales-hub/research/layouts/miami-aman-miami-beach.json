@@ -1,0 +1,113 @@
+{
+ "id": "miami-aman-miami-beach",
+ "name": "Aman Miami Beach (hotel and residences)",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-aman-miami-beach.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://floridayimby.com/wp-content/uploads/2024/10/domus-amanmiamibeachresidenceskengokuma-5.jpg.foto_.rmedium.jpeg",
+ "image_page_url": "https://floridayimby.com/2025/08/vertical-construction-now-underway-on-aman-residences-miami-beach.html",
+ "image_credit": "Rendering of Aman Residences Miami Beach (Kengo Kuma), via Florida YIMBY; cropped to the pool deck",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Oceanfront upper pool deck (lounge and cabana seating)",
+   "polygon": [
+    [
+     0.3,
+     0.3571
+    ],
+    [
+     0.3583,
+     0.3393
+    ],
+    [
+     0.5333,
+     0.3304
+    ],
+    [
+     0.5333,
+     0.4107
+    ],
+    [
+     0.5,
+     0.4554
+    ],
+    [
+     0.4167,
+     0.4732
+    ],
+    [
+     0.375,
+     0.5
+    ],
+    [
+     0.3,
+     0.4911
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 9,
+   "calc": "1200 ÷ (160 × 0.85 × 1.0) = 8.8 → 9",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.31,
+     "y": 0.375,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.31,
+     "y": 0.4554,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3458,
+     "y": 0.4786,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.375,
+     "y": 0.3482,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4167,
+     "y": 0.3393,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4667,
+     "y": 0.3357,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.5167,
+     "y": 0.3429,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.525,
+     "y": 0.4018,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5,
+     "y": 0.4464,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Developer rendering (Kengo Kuma design) cropped to the oceanfront pool deck. The seating area on the upper pool deck is an estimate read from the image (no scale). Oceanfront site, so the Tungsten Coastal variant on slim posts around the deck edge. The members' club terrace is not visible in any published image."
+}

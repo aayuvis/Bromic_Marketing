@@ -1,0 +1,131 @@
+{
+ "id": "austin-the-standard-austin",
+ "name": "The Standard, Austin",
+ "city": "austin",
+ "market": "us",
+ "image": "austin-the-standard-austin.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://imgproxy.divecdn.com/4zDmAekxKzHT-NwX4DZy08x9zL7M0HOt2PXLAdqxTe8/g:ce/rs:fill:1200:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Tb3V0aF9Db25ncmVzc19Ib3RlbF9Sb29mdG9wX1Bvb2wuanBn.webp",
+ "image_page_url": "https://www.hoteldive.com/news/hyatt-standard-hotel-brand-conversion-austin-texas/816384/",
+ "image_credit": "Photo of the South Congress Hotel rooftop pool, via Hotel Dive",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Covered pool bar under the upper storey",
+   "polygon": [
+    [
+     0.3958,
+     0.5
+    ],
+    [
+     0.5917,
+     0.5
+    ],
+    [
+     0.5917,
+     0.7111
+    ],
+    [
+     0.3958,
+     0.7111
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate from photo (no scale)",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 4,
+   "calc": "400 ÷ (130 × 1.1 × 0.85) = 3.3 → 4",
+   "mount": "recessed in the concrete soffit",
+   "heaters": [
+    {
+     "x": 0.4333,
+     "y": 0.5222,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4917,
+     "y": 0.5222,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.55,
+     "y": 0.5222,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4917,
+     "y": 0.5778,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pergola lounge in the foreground",
+   "polygon": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0.1333
+    ],
+    [
+     0,
+     0.1333
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate from photo (no scale)",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 5,
+   "calc": "500 ÷ (143 × 1.0 × 0.85) = 4.1 → 5",
+   "mount": "mounted to the pergola beams, angled 30° down",
+   "heaters": [
+    {
+     "x": 0.14,
+     "y": 0.1111,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.32,
+     "y": 0.1111,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.5,
+     "y": 0.1111,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.68,
+     "y": 0.1111,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.86,
+     "y": 0.1111,
+     "angle_deg": 30
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "The Standard, Austin converts the existing South Congress Hotel (1603 South Congress Ave); the announcement lists a rooftop pool and several bars and restaurants, opening spring 2027. No drawings of the renovation are published, so the photo of today's rooftop pool is the reference: the covered pool bar under the upper storey, and the timber pergola lounge in the foreground. Pool loungers are left unheated. Areas are estimates from the photo (no scale); the renovation may change the layout. Confirm with the drawings and a licensed electrician."
+}

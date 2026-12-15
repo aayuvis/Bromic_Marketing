@@ -1,0 +1,139 @@
+{
+ "id": "los-elevenoneeleven-culver",
+ "name": "ElevenOneEleven",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-elevenoneeleven-culver.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://la.urbanize.city/sites/default/files/styles/1140w/public/2026-11/elevenoneeleven2.jpg",
+ "image_page_url": "https://la.urbanize.city/post/construction-begins-mixed-use-project-11111-jefferson-blvd-culver-city",
+ "image_credit": "Public plaza rendering, ElevenOneEleven (11111 Jefferson Blvd, Culver City), via Urbanize LA",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Cafe patio beside the cafe pavilion",
+   "polygon": [
+    [
+     0.0614,
+     0.4569
+    ],
+    [
+     0.2939,
+     0.4517
+    ],
+    [
+     0.3026,
+     0.5517
+    ],
+    [
+     0.0614,
+     0.5603
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 4,
+   "calc": "400 ÷ (143 × 0.85 × 1.0) = 3.3 → 4",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.0921,
+     "y": 0.3362,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1535,
+     "y": 0.331,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2149,
+     "y": 0.3362,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2719,
+     "y": 0.3534,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Plaza bench seating in front of the retail frontage",
+   "polygon": [
+    [
+     0.4123,
+     0.4655
+    ],
+    [
+     0.9474,
+     0.4569
+    ],
+    [
+     0.9474,
+     0.6897
+    ],
+    [
+     0.7018,
+     0.7241
+    ],
+    [
+     0.5263,
+     0.6207
+    ],
+    [
+     0.4123,
+     0.569
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 5,
+   "calc": "500 ÷ (143 × 0.85 × 1.0) = 4.1 → 5",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.4561,
+     "y": 0.3931,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5614,
+     "y": 0.3931,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7632,
+     "y": 0.3931,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8421,
+     "y": 0.3931,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9123,
+     "y": 0.3931,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Rendering of the public plaza: a glazed cafe pavilion with patio tables, and stepped bench seating in front of the retail frontage. Areas are estimates from the furniture and people. Heaters wall-mounted on the cafe pavilion eave and on the retail frontage facing the benches (Platinum, open plaza). The assumed residents’ amenity deck is not shown and not sized. Indicative layout, not a design."
+}

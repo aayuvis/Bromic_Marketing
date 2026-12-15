@@ -1,0 +1,86 @@
+{
+ "id": "vancouver-rmd-landa-elmbridge-hotel",
+ "name": "Landa Global hotel, 6851-6871 Elmbridge Way, Richmond",
+ "city": "vancouver",
+ "market": "ca",
+ "image": "vancouver-rmd-landa-elmbridge-hotel.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images-dh-production-baselayer.dailyhive.com/uploads/2024/05/6851-6871-Elmbridge-Way-Richmond-Olympic-Oval-Hotel-Landa-Global-Arno-Matis-5.jpg",
+ "image_page_url": "https://dailyhive.com/vancouver/6851-6871-elmbridge-way-richmond-olympic-oval-hotel-landa-global",
+ "image_credit": "Rendering by Arno Matis Architecture for Landa Global, via Daily Hive",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Ground-level frontage under the podium overhang",
+   "polygon": [
+    [
+     0.1395,
+     0.7344
+    ],
+    [
+     0.493,
+     0.7283
+    ],
+    [
+     0.507,
+     0.814
+    ],
+    [
+     0.3721,
+     0.8225
+    ],
+    [
+     0.1395,
+     0.8176
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "800 ÷ (160 × 1.0 × 0.85) = 5.9 → 6",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.1628,
+     "y": 0.7197,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2279,
+     "y": 0.7197,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.293,
+     "y": 0.7173,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.3581,
+     "y": 0.7173,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4233,
+     "y": 0.716,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4884,
+     "y": 0.716,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Concept rendering of the hotel's entrance corner. Daily Hive reports a 34,000 sq ft podium-roof amenity, ground-level restaurant frontage and public plazas; only the frontage under the podium overhang is visible clearly enough to lay out, so the podium roof is left out. Area is an estimate from the rendering; Tungsten heaters surface-mounted to the overhang soffit. Richmond's winter evenings are cool."
+}

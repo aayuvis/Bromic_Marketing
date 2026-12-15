@@ -1,0 +1,120 @@
+{
+ "id": "melbourne-verso-place-vermont-south",
+ "name": "Verso Place, Vermont South",
+ "city": "melbourne",
+ "market": "au",
+ "image": "melbourne-verso-place-vermont-south.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://storage.ghost.io/c/4d/9c/4d9c471a-6e56-4215-8748-07c65963dd36/content/images/2026/08/image-16.png",
+ "image_page_url": "https://www.theweeklysource.com.au/keyton-starts-build-of-verso-place-in-vermont-south-melbourne/",
+ "image_credit": "Rendering of Verso Place (Keyton), via The Weekly SOURCE",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Covered entry porch and sitting area",
+   "polygon": [
+    [
+     0.575,
+     0.6188
+    ],
+    [
+     0.7375,
+     0.6188
+    ],
+    [
+     0.7375,
+     0.8
+    ],
+    [
+     0.6,
+     0.8125
+    ],
+    [
+     0.575,
+     0.7937
+    ]
+   ],
+   "area_ft2": 300,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 3,
+   "calc": "300 ÷ (130 × 1.1 × 0.85) = 2.5 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.6083,
+     "y": 0.615,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.6583,
+     "y": 0.615,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.7083,
+     "y": 0.615,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "First-floor terrace above the porch",
+   "polygon": [
+    [
+     0.5933,
+     0.535
+    ],
+    [
+     0.7067,
+     0.535
+    ],
+    [
+     0.7167,
+     0.5775
+    ],
+    [
+     0.5833,
+     0.5775
+    ]
+   ],
+   "area_ft2": 250,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7225,
+   "count": 3,
+   "calc": "250 ÷ (130 × 0.85 × 0.85) = 2.7 → 3",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.6167,
+     "y": 0.5062,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.65,
+     "y": 0.5062,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.6833,
+     "y": 0.5062,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Developer rendering of the retirement community's entrance. Research names a communal terrace / garden and a wellness centre courtyard; neither is shown, so only the covered entry porch (where residents sit by the bench) and the first-floor terrace above it are laid out. Areas are estimates read from the rendering (no scale). Melbourne evenings are cool."
+}

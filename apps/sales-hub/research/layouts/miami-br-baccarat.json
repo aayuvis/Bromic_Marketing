@@ -1,0 +1,157 @@
+{
+ "id": "miami-br-baccarat",
+ "name": "Baccarat Residences Miami",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-br-baccarat.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.miamicondoinvestments.com/wp-content/uploads/2021/02/Baccarat-Residences-Miami-Pool.jpg",
+ "image_page_url": "https://miamicondoinvestments.com/new-renderings-revealed-for-baccarat-residences-miami",
+ "image_credit": "Rendering: Related Group / Arquitectonica (watermark: Miami Condo Investments)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Riverfront pool deck, west loungers",
+   "polygon": [
+    [
+     0,
+     0.675
+    ],
+    [
+     0.0859,
+     0.65
+    ],
+    [
+     0.3672,
+     0.6438
+    ],
+    [
+     0.4219,
+     0.6687
+    ],
+    [
+     0.3125,
+     0.775
+    ],
+    [
+     0,
+     0.825
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "700 ÷ (143 × 0.85 × 1.0) = 5.8 → 6",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.0312,
+     "y": 0.6438,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.0938,
+     "y": 0.6312,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1562,
+     "y": 0.625,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2266,
+     "y": 0.625,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2891,
+     "y": 0.625,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3516,
+     "y": 0.6312,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Riverfront pool deck, east loungers",
+   "polygon": [
+    [
+     0.6719,
+     0.6562
+    ],
+    [
+     0.7812,
+     0.6438
+    ],
+    [
+     1,
+     0.6438
+    ],
+    [
+     1,
+     0.85
+    ],
+    [
+     0.875,
+     0.7625
+    ],
+    [
+     0.6797,
+     0.6813
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 5,
+   "calc": "600 ÷ (143 × 0.85 × 1.0) = 4.9 → 5",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.7266,
+     "y": 0.6312,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7812,
+     "y": 0.625,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8438,
+     "y": 0.625,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9062,
+     "y": 0.6312,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9766,
+     "y": 0.6375,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Laid out on the developer's published amenity-deck rendering, not a scaled drawing; the two lounger strips beside the infinity pool are estimates (about 65 m2 and 55 m2). Open deck with planting behind each strip: Platinum on slim posts in the planter line, aimed at the loungers (on a raised amenity deck, electric not gas). Miami heating evenings treated as mild. BD+C describes the 12th-level resort deck and its outdoor spa and summer kitchen, which are not in this view. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

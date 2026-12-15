@@ -1,0 +1,141 @@
+{
+ "id": "berlin-voco-berlin-alexanderplatz",
+ "name": "voco Berlin Alexanderplatz",
+ "city": "berlin",
+ "market": "de",
+ "image": "berlin-voco-berlin-alexanderplatz.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://entwicklungsstadt.de/wp-content/uploads/2025/06/Visualisierung-der-Dachterrasse-_-©-voco-Hotel-Berlin-Alexanderplatz-1200x675.jpg",
+ "image_page_url": "https://www.entwicklungsstadt.de/zehn-neue-dachterrassen-und-rooftop-spots-in-berlin/",
+ "image_credit": "Visualisation of the roof terrace, voco Hotel Berlin Alexanderplatz (via entwicklungsstadt.de)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Roof terrace lounge (part in view)",
+   "polygon": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     0.7704
+    ],
+    [
+     0.1333,
+     0.8
+    ],
+    [
+     0.25,
+     0.8
+    ],
+    [
+     0.3333,
+     0.763
+    ],
+    [
+     0.4167,
+     0.6889
+    ],
+    [
+     0.5833,
+     0.6667
+    ],
+    [
+     0.7917,
+     0.6963
+    ],
+    [
+     1,
+     0.8
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "area_ft2": 1100,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 13,
+   "calc": "1100 ÷ (143 × 0.85 × 0.7) = 12.9 → 13",
+   "mount": "wall (stair core) and posts along the balustrade, angled over the seating",
+   "heaters": [
+    {
+     "x": 0.05,
+     "y": 0.637,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2,
+     "y": 0.6667,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.35,
+     "y": 0.637,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.45,
+     "y": 0.6519,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5167,
+     "y": 0.6444,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5833,
+     "y": 0.6444,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.65,
+     "y": 0.6519,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7167,
+     "y": 0.6667,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7833,
+     "y": 0.6889,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.85,
+     "y": 0.7111,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9167,
+     "y": 0.7407,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9833,
+     "y": 0.7704,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4667,
+     "y": 0.8889,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "Developer's visualisation of the roof terrace on the new voco hotel, Mollstraße (perspective view, no scale). Open and exposed high above Berlin, so evenings are taken as cold. Area is an estimate of the deck in view. Platinum 4500W on the stair-core wall and on posts along the balustrade; the rooftop bar service area (zone B in the brief) is not shown in this view."
+}

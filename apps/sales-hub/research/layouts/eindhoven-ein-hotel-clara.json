@@ -1,0 +1,136 @@
+{
+ "id": "eindhoven-ein-hotel-clara",
+ "name": "Hotel Clara (former Clarissenklooster)",
+ "city": "eindhoven",
+ "market": "bnl",
+ "image": "eindhoven-ein-hotel-clara.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://huybregts-relou.nl/uploads/images/projects/_1700xAUTO_fit_center-center_82_none/CRA-Transformatie-Hotel-Clara-AI-04.jpg?v=1796981017",
+ "image_page_url": "https://huybregts-relou.nl/projecten/nieuwbouw-hotel-clara-eindhoven",
+ "image_credit": "Hotel Clara restaurant terrace rendering (CRA, via Huybregts Relou)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Restaurant terrace along the convent wall, under shade sails",
+   "polygon": [
+    [
+     0,
+     0.56
+    ],
+    [
+     0.6,
+     0.56
+    ],
+    [
+     0.68,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 5,
+   "calc": "600 ÷ (143 × 1.0 × 0.85) = 4.9 → 5",
+   "mount": "wall mounted on the brick facade, below the sails",
+   "heaters": [
+    {
+     "x": 0.05,
+     "y": 0.4,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.17,
+     "y": 0.42,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.29,
+     "y": 0.43,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.41,
+     "y": 0.44,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.52,
+     "y": 0.45,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Lounge and dining under the umbrellas",
+   "polygon": [
+    [
+     0.6,
+     0.56
+    ],
+    [
+     1,
+     0.56
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.68,
+     1
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 5,
+   "calc": "500 ÷ (143 × 0.85 × 0.85) = 4.8 → 5",
+   "mount": "pole mounted between the umbrellas",
+   "heaters": [
+    {
+     "x": 0.62,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.72,
+     "y": 0.48,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.84,
+     "y": 0.47,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.94,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8,
+     "y": 0.62,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Rendering of the restaurant terrace in the cloister garden. Areas are estimates from the rendering (no scale). Heaters are kept clear of the fabric sails and umbrellas; check clearances to the sails before mounting."
+}

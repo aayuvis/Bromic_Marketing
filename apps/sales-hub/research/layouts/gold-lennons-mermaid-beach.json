@@ -1,0 +1,89 @@
+{
+ "id": "gold-lennons-mermaid-beach",
+ "name": "Lennons, Mermaid Beach (Dankav)",
+ "city": "gold-coast",
+ "market": "au",
+ "image": "gold-lennons-mermaid-beach.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://wp.solsticemedia.com.au/wp-content/uploads/2026/11/TWE-Lennons-Renders-Final-12.jpg",
+ "image_page_url": "https://www.indailyqld.com.au/theweekendedition-goldcoast/design/2026/11/03/lennons-mermaid-beach",
+ "image_credit": "Lennons render (Dankav), via The Weekend Edition Gold Coast",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Restaurant and bar terrace under the slab and coffered roof",
+   "polygon": [
+    [
+     0.3357,
+     0.6163
+    ],
+    [
+     0.9,
+     0.6002
+    ],
+    [
+     1,
+     0.6431
+    ],
+    [
+     1,
+     0.7824
+    ],
+    [
+     0.8571,
+     0.7717
+    ],
+    [
+     0.6286,
+     0.7503
+    ],
+    [
+     0.3357,
+     0.7503
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 5,
+   "calc": "600 ÷ (130 × 1.0 × 1.0) = 4.6 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.4286,
+     "y": 0.4126,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5429,
+     "y": 0.4202,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6571,
+     "y": 0.4244,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7714,
+     "y": 0.4159,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8786,
+     "y": 0.4019,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "low",
+ "notes": "Render of the restaurant terrace at Lennons: dining tables under a slab overhang and a coffered roof, open to the garden on one side. Area is an estimate from the visible tables (no scale). Coastal site on the Gold Coast Highway at Mermaid Beach, so the Tungsten Coastal variant, surface-mounted on the soffit. The laneway dining and the pool deck are not in this view."
+}

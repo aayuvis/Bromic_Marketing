@@ -1,0 +1,64 @@
+{
+ "id": "brisbane-qld-auchenflower-alts-a007112660",
+ "name": "Alterations and additions, Auchenflower (A007112660)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-auchenflower-alts-a007112660.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=79DB28C970B212FA66CECE4EA2051A6A&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007112660&type=plan_development_apps",
+ "image_credit": "SPACE. building design & drafting, proposed first floor plan (approved plans, Brisbane City Council Development.i)",
+ "scale_known": true,
+ "image_width_ft": 55.5,
+ "image_height_ft": 47.2,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "First-floor deck beside dining and kitchen (outdoor kitchen)",
+   "polygon": [
+    [
+     0.4,
+     0.476
+    ],
+    [
+     0.605,
+     0.476
+    ],
+    [
+     0.605,
+     0.962
+    ],
+    [
+     0.4,
+     0.962
+    ]
+   ],
+   "area_ft2": 264,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 2,
+   "calc": "264 ÷ (130 × 1.1 × 1.0) = 1.8 → 2",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.5,
+     "y": 0.6,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.83,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 2,
+ "confidence": "high",
+ "notes": "Deck 3,500 wide (dimension on the plan); the seating part below the stair landing is about 7.0 m long (4,125 + 2,717 + walls), 24.5 m² = 264 ft². The proposed roof plan (sheet 14) carries the roof over the deck between grids 8 and 7, so it is taken as covered. The stair and landing at the north end are left out. Sheet 1:100 @ A3; image size from that scale. Brisbane winter evenings taken as mild."
+}

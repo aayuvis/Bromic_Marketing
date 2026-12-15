@@ -1,0 +1,196 @@
+{
+ "id": "antwerp-res-terhaven-kattendijkdok",
+ "name": "Terhaven, Kattendijkdok (67 homes)",
+ "city": "antwerp",
+ "market": "bnl",
+ "image": "antwerp-res-terhaven-kattendijkdok.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.architectura.be/media/5ugcqexl/foto1.jpg",
+ "image_page_url": "https://www.architectura.be/nl/projecten/terhaven/",
+ "image_credit": "Terhaven (bulk architecten / Dethier), image published by Architectura.be",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Set-back terraces above the fifth storey",
+   "polygon": [
+    [
+     0.2464,
+     0.4634
+    ],
+    [
+     0.7964,
+     0.4634
+    ],
+    [
+     0.7964,
+     0.5026
+    ],
+    [
+     0.2464,
+     0.5026
+    ]
+   ],
+   "area_ft2": 1300,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 3400W",
+   "coverage_ft2": 108,
+   "factor": 0.7225,
+   "count": 17,
+   "calc": "1300 ÷ (108 × 0.85 × 0.85) = 16.7 → 17",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.2727,
+     "y": 0.4504,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3038,
+     "y": 0.4504,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3349,
+     "y": 0.4504,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.366,
+     "y": 0.4504,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3971,
+     "y": 0.4504,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4282,
+     "y": 0.4504,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4592,
+     "y": 0.4504,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4903,
+     "y": 0.4504,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5214,
+     "y": 0.4504,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5525,
+     "y": 0.4504,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5836,
+     "y": 0.4504,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6147,
+     "y": 0.4504,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6458,
+     "y": 0.4504,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6769,
+     "y": 0.4504,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.708,
+     "y": 0.4504,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7391,
+     "y": 0.4504,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7702,
+     "y": 0.4504,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Café terrace on the square",
+   "polygon": [
+    [
+     0.6429,
+     0.7833
+    ],
+    [
+     0.8357,
+     0.7833
+    ],
+    [
+     0.8357,
+     0.8551
+    ],
+    [
+     0.6429,
+     0.8551
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 5,
+   "calc": "500 ÷ (143 × 0.85 × 0.85) = 4.8 → 5",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.6707,
+     "y": 0.7311,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6979,
+     "y": 0.7311,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.725,
+     "y": 0.7311,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7521,
+     "y": 0.7311,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7793,
+     "y": 0.7311,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 22,
+ "confidence": "low",
+ "notes": "Published image of the building on the Kattendijkdok: a long set-back terrace level above the fifth storey (split into private terraces) and a café terrace with umbrellas on the square at the dock corner. No scale: the set-back terraces are estimated at about 1,300 ft² in all (about 165 ft of facade × 8 ft deep) and the café terrace at about 500 ft². Both are open: Platinum on the set-back wall facing out, and on the ground-floor facade over the café tables. Antwerp evenings taken as cool. Counts are per the whole strip; per apartment each terrace would take its own share with its own controller."
+}

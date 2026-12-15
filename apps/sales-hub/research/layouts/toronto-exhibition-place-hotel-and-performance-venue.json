@@ -1,0 +1,121 @@
+{
+ "id": "toronto-exhibition-place-hotel-and-performance-venue",
+ "name": "Exhibition Place hotel and performance venue",
+ "city": "toronto",
+ "market": "ca",
+ "image": "toronto-exhibition-place-hotel-and-performance-venue.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://blogto-production2-baselayer-display.blogto.com/articles/20260225-hotel-venue-exhibition-place-toronto.jpg",
+ "image_page_url": "https://www.blogto.com/real-estate-toronto/2026/02/hotel-event-venue-toronto-exhibition-place/",
+ "image_credit": "Project rendering, via blogTO",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Sheltered forecourt under the entrance canopy (assumed area)",
+   "polygon": [
+    [
+     0.343,
+     0.74
+    ],
+    [
+     0.707,
+     0.75
+    ],
+    [
+     0.707,
+     0.804
+    ],
+    [
+     0.5,
+     0.815
+    ],
+    [
+     0.343,
+     0.793
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.77,
+   "count": 13,
+   "calc": "1,500 ÷ (160 × 1.1 × 0.7) = 12.2 → 13",
+   "mount": "ceiling",
+   "heaters": [
+    {
+     "x": 0.36,
+     "y": 0.655,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.388,
+     "y": 0.658,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.417,
+     "y": 0.661,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.445,
+     "y": 0.664,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.473,
+     "y": 0.667,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.502,
+     "y": 0.67,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.53,
+     "y": 0.673,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.558,
+     "y": 0.676,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.587,
+     "y": 0.679,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.615,
+     "y": 0.682,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.643,
+     "y": 0.685,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.672,
+     "y": 0.688,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7,
+     "y": 0.691,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "Rendering of the venue's entrance plaza. The folded canopy shelters the forecourt in front of the glazed lobby, where crowds gather before and after shows. No scale and no published area: the sheltered forecourt is assumed at about 140 m2 (1,500 ft2) and treated as covered. Tungsten 6000W heaters (for the high canopy) fixed to the canopy underside along its front edge. The open plaza beyond the canopy and any outdoor bars are not sized here. Toronto treated as cold. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

@@ -1,0 +1,281 @@
+{
+ "id": "seattle-u-village-quarterra",
+ "name": "Quarterra / MacNaughton apartments at former Burgermaster-Safeway site",
+ "city": "seattle",
+ "market": "us",
+ "image": "seattle-u-village-quarterra.jpg",
+ "image_kind": "plan",
+ "image_source_url": "https://web.seattle.gov/SDCI/ShapingSeattle/File/Get/9123955",
+ "image_page_url": "https://web.seattle.gov/SDCI/ShapingSeattle/File/Get/9123955",
+ "image_credit": "Quarterra / Encore Architects / Weisman Design Group, Recommendation meeting 10 Apr 2023, SDCI #3039169-LU, p.59 Landscape design overall Level 02 plan (cropped to the pool deck and amenity courtyards)",
+ "scale_known": true,
+ "image_width_ft": 284.5,
+ "image_height_ft": 315.3,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Pool deck lounger rows (Level 02)",
+   "polygon": [
+    [
+     0.3311,
+     0.7012
+    ],
+    [
+     0.4797,
+     0.6951
+    ],
+    [
+     0.5338,
+     0.9207
+    ],
+    [
+     0.3649,
+     0.9207
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate: lounger strips around the pool, from the plan's 25 ft scale bar (deck less the pool)",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7225,
+   "count": 11,
+   "calc": "1200 ÷ (160 × 0.85 × 0.85) = 10.4 → 11",
+   "mount": "post or pergola mount",
+   "heaters": [
+    {
+     "x": 0.3784,
+     "y": 0.7171,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4189,
+     "y": 0.7171,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4595,
+     "y": 0.7171,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.3514,
+     "y": 0.7683,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3514,
+     "y": 0.8171,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3514,
+     "y": 0.8659,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4973,
+     "y": 0.7463,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4973,
+     "y": 0.789,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5027,
+     "y": 0.8317,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5081,
+     "y": 0.8744,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5135,
+     "y": 0.9085,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Outdoor dining at The Hub",
+   "polygon": [
+    [
+     0.2635,
+     0.4573
+    ],
+    [
+     0.4122,
+     0.4573
+    ],
+    [
+     0.4459,
+     0.5122
+    ],
+    [
+     0.3986,
+     0.5427
+    ],
+    [
+     0.2703,
+     0.5366
+    ]
+   ],
+   "area_ft2": 1187,
+   "area_basis": "measured from the plan's 25 ft scale bar",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7225,
+   "count": 11,
+   "calc": "1187 ÷ (160 × 0.85 × 0.85) = 10.3 → 11",
+   "mount": "wall or post mount",
+   "heaters": [
+    {
+     "x": 0.277,
+     "y": 0.4695,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3176,
+     "y": 0.4659,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3581,
+     "y": 0.4659,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3986,
+     "y": 0.4695,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4257,
+     "y": 0.5061,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3919,
+     "y": 0.5341,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3514,
+     "y": 0.5341,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3108,
+     "y": 0.5341,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.277,
+     "y": 0.5268,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3176,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3716,
+     "y": 0.5,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "BBQ lounge",
+   "polygon": [
+    [
+     0.1081,
+     0.1159
+    ],
+    [
+     0.2703,
+     0.1098
+    ],
+    [
+     0.277,
+     0.1829
+    ],
+    [
+     0.1284,
+     0.1829
+    ]
+   ],
+   "area_ft2": 981,
+   "area_basis": "measured from the plan's 25 ft scale bar",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7225,
+   "count": 9,
+   "calc": "981 ÷ (160 × 0.85 × 0.85) = 8.5 → 9",
+   "mount": "wall or post mount",
+   "heaters": [
+    {
+     "x": 0.1216,
+     "y": 0.122,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1689,
+     "y": 0.1183,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2162,
+     "y": 0.1159,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2635,
+     "y": 0.1159,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1351,
+     "y": 0.1768,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1824,
+     "y": 0.1768,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2297,
+     "y": 0.1768,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2703,
+     "y": 0.1768,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1959,
+     "y": 0.1463,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 31,
+ "confidence": "medium",
+ "notes": "City of Seattle design review recommendation deck (public SDCI record). Scale from the 0-25-50-100 ft bar. The fire pit lounge and the activity lawn are left unheated (fire pit; lawn). Heater counts are sizing estimates for the Level 02 amenity deck only; the public plaza and any roof decks are not shown on this sheet."
+}

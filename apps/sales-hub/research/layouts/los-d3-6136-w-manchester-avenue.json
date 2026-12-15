@@ -1,0 +1,117 @@
+{
+ "id": "los-d3-6136-w-manchester-avenue",
+ "name": "6136 W. Manchester Avenue",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-d3-6136-w-manchester-avenue.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://la.urbanize.city/sites/default/files/2024-10/6136%20manchester%202024%201.jpg",
+ "image_page_url": "https://la.urbanize.city/project/6136-w-manchester-avenue",
+ "image_credit": "Rendering 'Retail plaza' by AC Martin, published by Urbanize LA",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Retail plaza dining under the double-height timber soffit",
+   "polygon": [
+    [
+     0.2143,
+     0.6889
+    ],
+    [
+     0.3071,
+     0.6429
+    ],
+    [
+     0.5429,
+     0.6429
+    ],
+    [
+     0.7857,
+     0.6659
+    ],
+    [
+     1,
+     0.7118
+    ],
+    [
+     1,
+     0.9185
+    ],
+    [
+     0.7857,
+     0.9185
+    ],
+    [
+     0.5,
+     0.8726
+    ],
+    [
+     0.2143,
+     0.8037
+    ]
+   ],
+   "area_ft2": 1290,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 1,
+   "count": 9,
+   "calc": "1290 ÷ (160 × 1.0 × 1.0) = 8.1 → 9",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.2357,
+     "y": 0.5052,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.3143,
+     "y": 0.5281,
+     "angle_deg": 60
+    },
+    {
+     "x": 0.4429,
+     "y": 0.5052,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5714,
+     "y": 0.4937,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6464,
+     "y": 0.5281,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.7429,
+     "y": 0.5052,
+     "angle_deg": 150
+    },
+    {
+     "x": 0.7929,
+     "y": 0.5511,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9429,
+     "y": 0.4822,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9286,
+     "y": 0.6429,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Laid out on AC Martin's rendering of the retail plaza (published by Urbanize LA). The dining area in view, about 1,290 sq ft, is an estimate from the tables and people. The plaza sits under a high timber soffit two storeys up, open at the sides, so partly covered; Tungsten 6000 W is wall-mounted on the brick piers and the concrete tree columns at a lower height, aimed into the tables. Los Angeles evenings treated as mild. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

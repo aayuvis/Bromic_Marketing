@@ -1,0 +1,155 @@
+{
+ "id": "new-american-yacht-club-renovation-and-expansion",
+ "name": "American Yacht Club renovation and expansion",
+ "city": "new-york-city",
+ "market": "us",
+ "image": "new-american-yacht-club-renovation-and-expansion.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://apconst.com/wp-content/uploads/2026/01/projslider_americanyachtclub-10.jpg",
+ "image_page_url": "https://apconst.com/portfolio-item/american-yacht-club/",
+ "image_credit": "Construction photo of the new timber pavilion (A.P. Construction project page)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Timber pavilion (roofed, open sides)",
+   "polygon": [
+    [
+     0.47,
+     0.2
+    ],
+    [
+     0.99,
+     0.22
+    ],
+    [
+     0.99,
+     0.78
+    ],
+    [
+     0.6,
+     0.8
+    ],
+    [
+     0.47,
+     0.75
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 8,
+   "calc": "700 ÷ (130 × 1.0 × 0.7) = 7.7 → 8",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.56,
+     "y": 0.33,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.68,
+     "y": 0.33,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8,
+     "y": 0.33,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.92,
+     "y": 0.33,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.53,
+     "y": 0.39,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.63,
+     "y": 0.39,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.73,
+     "y": 0.39,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.84,
+     "y": 0.39,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pergola walk along the clubhouse",
+   "polygon": [
+    [
+     0.03,
+     0.6
+    ],
+    [
+     0.45,
+     0.62
+    ],
+    [
+     0.47,
+     0.88
+    ],
+    [
+     0,
+     0.95
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 5,
+   "calc": "400 ÷ (130 × 1.0 × 0.7) = 4.4 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.08,
+     "y": 0.3,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.17,
+     "y": 0.31,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.26,
+     "y": 0.32,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.35,
+     "y": 0.33,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.42,
+     "y": 0.34,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "Construction photo from the contractor's project page: the new timber pavilion at the American Yacht Club (Rye, NY) and the pergola walk beside the building. Areas are estimates from the photo. A waterfront site, so Tungsten Coastal, surface-mounted to the timber beams. The dining terrace under the awning and the Beach House deck are not in this image. Evenings on the Sound are cold in the shoulder seasons, factor 0.7."
+}

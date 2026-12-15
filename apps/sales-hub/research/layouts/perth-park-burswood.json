@@ -1,0 +1,235 @@
+{
+ "id": "perth-park-burswood",
+ "name": "Perth Park (street circuit, amphitheatre, hospitality venue)",
+ "city": "perth",
+ "market": "au",
+ "image": "perth-park-burswood.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.victoriapark.wa.gov.au/council-meetings/special-council-meeting/special-council-meeting-23-march-2026/1174/documents/9.1.3_perth_park_context_report.pdf",
+ "image_page_url": "https://www.victoriapark.wa.gov.au/council-meetings/special-council-meeting/special-council-meeting-23-march-2026/1174/documents/9.1.3_perth_park_context_report.pdf",
+ "image_credit": "Perth Park Context Summary, Figure 5 'Hospitality venue' (for illustration only, subject to change), Town of Victoria Park council papers 23 March 2026",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Hospitality venue wraparound deck (visible front arc)",
+   "polygon": [
+    [
+     0.0403,
+     0.3763
+    ],
+    [
+     0.0494,
+     0.3915
+    ],
+    [
+     0.0756,
+     0.4068
+    ],
+    [
+     0.1179,
+     0.4186
+    ],
+    [
+     0.1724,
+     0.4288
+    ],
+    [
+     0.2359,
+     0.4356
+    ],
+    [
+     0.3044,
+     0.4373
+    ],
+    [
+     0.373,
+     0.4356
+    ],
+    [
+     0.4365,
+     0.4288
+    ],
+    [
+     0.4909,
+     0.4186
+    ],
+    [
+     0.5333,
+     0.4068
+    ],
+    [
+     0.5595,
+     0.3915
+    ],
+    [
+     0.5685,
+     0.3763
+    ],
+    [
+     0.5413,
+     0.3475
+    ],
+    [
+     0.5333,
+     0.3576
+    ],
+    [
+     0.5101,
+     0.3678
+    ],
+    [
+     0.4718,
+     0.3763
+    ],
+    [
+     0.4224,
+     0.3831
+    ],
+    [
+     0.3659,
+     0.3864
+    ],
+    [
+     0.3044,
+     0.3881
+    ],
+    [
+     0.2429,
+     0.3864
+    ],
+    [
+     0.1855,
+     0.3831
+    ],
+    [
+     0.1371,
+     0.3763
+    ],
+    [
+     0.0988,
+     0.3678
+    ],
+    [
+     0.0756,
+     0.3576
+    ],
+    [
+     0.0675,
+     0.3475
+    ]
+   ],
+   "area_ft2": 2034,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 19,
+   "calc": "2034 ÷ (130 × 1.0 × 0.85) = 18.4 → 19",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.0494,
+     "y": 0.3712,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0595,
+     "y": 0.3797,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0756,
+     "y": 0.3864,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0968,
+     "y": 0.3932,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.124,
+     "y": 0.4,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1542,
+     "y": 0.4051,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1885,
+     "y": 0.4102,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2258,
+     "y": 0.4136,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2651,
+     "y": 0.4153,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3044,
+     "y": 0.4153,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3438,
+     "y": 0.4153,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3831,
+     "y": 0.4136,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4204,
+     "y": 0.4102,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4546,
+     "y": 0.4051,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4849,
+     "y": 0.4,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5121,
+     "y": 0.3932,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5333,
+     "y": 0.3864,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5494,
+     "y": 0.3797,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5595,
+     "y": 0.3712,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 19,
+ "confidence": "low",
+ "notes": "State government illustration of the proposed hospitality venue (a private operator is still being chosen; design subject to change). The upper deck under the disc roof is the outdoor deck the report describes. Only the arc facing the camera is sized: about 63 m of deck at roughly 3 m deep (189 m²), an estimate from the illustration, not a drawing. Heaters surface-mounted to the roof soffit along the deck edge. The image is the report's own 496 px figure, enlarged. Indicative only."
+}

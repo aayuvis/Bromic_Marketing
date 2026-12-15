@@ -1,0 +1,109 @@
+{
+ "id": "vancouver-mishree-on-the-water",
+ "name": "Mishree on the Water (former Mahony's Tavern False Creek)",
+ "city": "vancouver",
+ "market": "ca",
+ "image": "vancouver-mishree-on-the-water.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://images-dh-production-baselayer.dailyhive.com/uploads/2025/06/Photo-2025-05-24-9-46-45-PM-2.jpg",
+ "image_page_url": "https://dailyhive.com/vancouver/bae-side-vancouver",
+ "image_credit": "Waterfront patio at 601 Stamps Landing during the 2025 pop-up, via Daily Hive",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Waterfront patio deck (to be extended and covered)",
+   "polygon": [
+    [
+     0,
+     0.6217
+    ],
+    [
+     0.1143,
+     0.5359
+    ],
+    [
+     0.5429,
+     0.2197
+    ],
+    [
+     0.9,
+     0.2465
+    ],
+    [
+     1,
+     0.4073
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 969,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 9,
+   "calc": "969 ÷ (130 × 1.0 × 0.85) = 8.8 → 9",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.1786,
+     "y": 0.6002,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4,
+     "y": 0.4502,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6143,
+     "y": 0.3215,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8429,
+     "y": 0.3537,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.95,
+     "y": 0.6002,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1071,
+     "y": 0.836,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4,
+     "y": 0.8574,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6643,
+     "y": 0.7717,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8929,
+     "y": 0.8789,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Photo of the existing False Creek waterfront patio (2025 pop-up); research says the new operator plans an extended, covered waterfront patio, but no drawings are published. The visible deck is estimated at about 90 m². Sized as partly covered for the planned roof; heaters surface-mount to its underside over the table rows, Coastal variant for the marina setting. Until the cover is built, the same positions work on posts at the railing. Vancouver evenings taken as cool. Indicative only."
+}

@@ -1,0 +1,117 @@
+{
+ "id": "nice-fr-nice-village-garibaldi",
+ "name": "Hôtel Village Garibaldi (4-star boutique hotel)",
+ "city": "nice",
+ "market": "fr",
+ "image": "nice-fr-nice-village-garibaldi.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://uploads.lebonbon.fr/source/2026/july/2093118/nouvel-hotel-garibaldi-nice_1_2000.jpg",
+ "image_page_url": "https://lebonbon.fr/nice/news/nouvel-hotel-4-etoiles-salle-sport-piscine-nice-2029/",
+ "image_credit": "Project visualisation published by Le Bonbon Nice",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Sunken patio restaurant terrace between the glazed bar and the pool",
+   "polygon": [
+    [
+     0.295,
+     0.6129
+    ],
+    [
+     0.75,
+     0.6129
+    ],
+    [
+     0.82,
+     0.8439
+    ],
+    [
+     0.19,
+     0.8439
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 13,
+   "calc": "1500 ÷ (143 × 1.0 × 0.85) = 12.3 → 13",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.35,
+     "y": 0.5901,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.44,
+     "y": 0.5901,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.53,
+     "y": 0.5901,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.62,
+     "y": 0.5901,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.71,
+     "y": 0.5901,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2664,
+     "y": 0.6472,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.2443,
+     "y": 0.7056,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.2214,
+     "y": 0.7627,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.1993,
+     "y": 0.8211,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.7607,
+     "y": 0.6472,
+     "angle_deg": 160
+    },
+    {
+     "x": 0.78,
+     "y": 0.7056,
+     "angle_deg": 160
+    },
+    {
+     "x": 0.7986,
+     "y": 0.7627,
+     "angle_deg": 160
+    },
+    {
+     "x": 0.8179,
+     "y": 0.8211,
+     "angle_deg": 160
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "Laid out on the published visualisation of the hotel's courtyard patio (Le Bonbon: 'un vaste patio avec piscine'), not a scaled drawing. The dining and lounge deck between the glazed ground floor and the pool is estimated at about 140 m2 (1,500 ft2) from the 12 or so tables and lounge groups shown, under market umbrellas, so partly covered. Platinum on the glazed walls on three sides, just below the roof slab edge, aimed down and across into the tables beneath the umbrella canopies; the pool lane in front is not heated. The rooftop named in the PSS-archi programme is not shown in any published image and is not laid out. Nice heating evenings treated as cool. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

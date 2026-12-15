@@ -440,8 +440,22 @@ coverage circles only when the scale is known, a legend of model × count per zo
 and the controls (an Affinity Smart-Heat On/Off or Dimmer controller, the Eclipse controller for Eclipse, and the Bromic Smart-Heat app; never a
 switch), labelled "Indicative layout, not a design. Confirm with the drawings and a licensed electrician." Download PNG draws it in the browser.
 The image stays in the browser (an object URL), sent only with that one Claude request; never saved, synced or uploaded. Not connected →
-`BZC.connectLine('claude')`. An optional `apps/sales-hub/layouts.js` (`window.LAYOUTS[project id]`: summary, zones, src) is loaded on first use
-and shows a layout on file with its source; a missing file is fine. Not reviewed.
+`BZC.connectLine('claude')`. Not reviewed.
+**Heater layouts on file** (phase 5, owner, 15 Dec 2026): precomputed layouts for pipeline projects, each a drawing (render, plan, site or
+landscape plan, aerial, photo) found on the open web with zones, heaters and the calculation model's sums. Owner decisions: **every** finished
+layout is shown, each labelled "Not reviewed" with its confidence; **the drawing is shown** (a third party's image, published on the public hub)
+with its credit and a link to its source page. Sources: `apps/sales-hub/research/layouts/<id>.json` (id = the pipeline's `p.id`; the pipeline's
+own name, city and market win) and `apps/sales-hub/layouts/<id>.jpg`. `node apps/sales-hub/tools/build-layouts.mjs [--from <dir>]` imports a
+batch (`--from`: checks each, copies the JSON, re-encodes the drawing to at most 1000 px), then writes `layouts.js` (`window.LAYOUTS`, lean,
+loaded only on a lead report that has one) and `layouts-ids.js` (`window.LAYOUT_IDS`); re-run it whenever layouts are added. It skips, and
+lists, a layout whose id is not a pipeline project, whose zone count is not its number of heaters, with a point outside 0–1, a model or
+coverage not in `data/product-facts.json` (Coastal is 4 and 6 kW only), a zone without an Affinity controller and the Smart-Heat app (Eclipse:
+the Eclipse controller) or controls that mention a switch; drawings no layout uses are deleted. The rail shows the drawing (lazy) with the
+overlay (zone outlines, heaters turned by their angle, coverage ellipses only when the scale is known: radius √(coverage ÷ π) ft through
+`wft`/`hft`), model × count and the sum per zone, the controls, the "Indicative layout" label, "Drawing: <credit>. Source: <link>" and the notes
+(collapsed); a tap opens it larger in the layout sheet (Download PNG carries the credit); "Sketch your own" stays. Cards and the lead report
+carry a "Layout" chip, and More has "Has heater layout" (`?hl=1`). The build leaves `research/layouts/` and the unused `pipeline.js` out of the
+published site, and `deploy.sh` refuses a site over 1,000 MB (GitHub Pages' limit is 1 GB).
 
 **Upgrade, phase 1 (owner, 11 Dec 2026: "do all"; "enough information on every page, but simple"):** every screen leads with the
 next call; detail sits one tap away (collapsed, a side panel or the full report); one row of filters, the rest under **More**; plain words.

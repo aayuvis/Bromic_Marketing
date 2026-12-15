@@ -1,0 +1,119 @@
+{
+ "id": "new-metropolitan-park-queens",
+ "name": "Metropolitan Park (Hard Rock casino, hotel and park)",
+ "city": "new-york-city",
+ "market": "us",
+ "image": "new-metropolitan-park-queens.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://thumbs.6sqft.com/wp-content/uploads/2026/12/02104814/Metropolitan-Park-October-Renderings-2.png",
+ "image_page_url": "https://www.6sqft.com/citi-field-casino-proposal-gains-key-design-approval/",
+ "image_credit": "Metropolitan Park October design renderings: the 'Park Overlook' (Hard Rock / Steve Cohen team), via 6sqft",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Park Overlook F&B seating (30 ft deep, bay in view)",
+   "polygon": [
+    [
+     0.1636,
+     0.7394
+    ],
+    [
+     0.3455,
+     0.6866
+    ],
+    [
+     0.4727,
+     0.625
+    ],
+    [
+     0.9636,
+     0.6426
+    ],
+    [
+     0.9636,
+     0.8451
+    ],
+    [
+     0.5455,
+     1
+    ],
+    [
+     0.1636,
+     1
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 11,
+   "calc": "900 ÷ (143 × 0.85 × 0.7) = 10.6 → 11",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.3136,
+     "y": 0.4401,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1864,
+     "y": 0.4489,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1273,
+     "y": 0.4577,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5199,
+     "y": 0.6175,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5778,
+     "y": 0.6202,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6358,
+     "y": 0.6228,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6937,
+     "y": 0.6254,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7517,
+     "y": 0.6281,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8097,
+     "y": 0.6307,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8676,
+     "y": 0.6334,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9256,
+     "y": 0.636,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Design-review rendering of the 'Park Overlook': its caption gives a 30'-0\" depth, activated by F&B vendors and public seating, open to the sky beyond a covered colonnade. Sized for the bay in view, about 30 ft deep × 30 ft (estimated length) = 900 ft²; the full overlook runs further along the resort front. Platinum on the colonnade columns and on posts along the balustrade. Hotel pool deck and event plaza not shown, not sized. Indicative layout, not a design."
+}

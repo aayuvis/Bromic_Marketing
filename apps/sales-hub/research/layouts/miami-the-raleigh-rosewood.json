@@ -1,0 +1,116 @@
+{
+ "id": "miami-the-raleigh-rosewood",
+ "name": "The Raleigh, A Rosewood Hotel & Residences",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-the-raleigh-rosewood.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://floridayimby.com/wp-content/uploads/2023/08/C13_Raleigh-Pool-Residents-Access-2048x1152-1.jpg",
+ "image_page_url": "https://floridayimby.com/2025/01/miami-beachs-the-raleigh-a-rosewood-hotel-residences-announces-residential-construction-milestones.html",
+ "image_credit": "The Raleigh residents' pool rendering (developer, via Florida YIMBY)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "West lounger group",
+   "polygon": [
+    [
+     0.1643,
+     0.6409
+    ],
+    [
+     0.3321,
+     0.6409
+    ],
+    [
+     0.3357,
+     0.6916
+    ],
+    [
+     0.1643,
+     0.6916
+    ]
+   ],
+   "area_ft2": 300,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 3,
+   "calc": "300 ÷ (130 × 0.85 × 1.0) = 2.7 → 3",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.1821,
+     "y": 0.6282,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.2464,
+     "y": 0.6282,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.3107,
+     "y": 0.6282,
+     "angle_deg": 30
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "East lounger group",
+   "polygon": [
+    [
+     0.6571,
+     0.6409
+    ],
+    [
+     0.8143,
+     0.6409
+    ],
+    [
+     0.8179,
+     0.6916
+    ],
+    [
+     0.6571,
+     0.6916
+    ]
+   ],
+   "area_ft2": 300,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 3,
+   "calc": "300 ÷ (130 × 0.85 × 1.0) = 2.7 → 3",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.6714,
+     "y": 0.6282,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.7357,
+     "y": 0.6282,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.8,
+     "y": 0.6282,
+     "angle_deg": 30
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Rendering of the residents' pool with two lounger groups under umbrellas along the far deck. Beachfront site, so Tungsten Smart-Heat Electric Series II Coastal 4000W on slim posts behind each group, tilted onto the loungers. The Langosteria beach club and the cabanas are not shown and are not laid out. Areas are estimates (no scale)."
+}

@@ -1,0 +1,166 @@
+{
+ "id": "perth-oceanside-two-rocks",
+ "name": "Oceanside Lifestyle Resort (Providence)",
+ "city": "perth",
+ "market": "au",
+ "image": "perth-oceanside-two-rocks.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/5l4Pk60Vs8S5PXE1TsaNUX/f98bb949f74046656cbeba1a5b0ce085/Two_Rocks_thumb.jpg",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/providence-gated-oceanside-lifestyle-resort-approved-two-rocks-perth-wa",
+ "image_credit": "Oceanside Lifestyle Resort country club render, Providence (via The Urban Developer)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Country club upper verandah (bar terrace)",
+   "polygon": [
+    [
+     0.2337,
+     0.38
+    ],
+    [
+     0.8424,
+     0.4133
+    ],
+    [
+     0.8424,
+     0.5
+    ],
+    [
+     0.2337,
+     0.5
+    ]
+   ],
+   "area_ft2": 970,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 8,
+   "calc": "970 ÷ (130 × 1.1 × 0.85) = 8.0 → 8",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.2609,
+     "y": 0.3417,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3391,
+     "y": 0.35,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4185,
+     "y": 0.36,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4978,
+     "y": 0.37,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5772,
+     "y": 0.3783,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6565,
+     "y": 0.3883,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7359,
+     "y": 0.3983,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8152,
+     "y": 0.4083,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Ground-floor covered terrace onto the lawn",
+   "polygon": [
+    [
+     0.2337,
+     0.53
+    ],
+    [
+     0.8315,
+     0.53
+    ],
+    [
+     0.8315,
+     0.7083
+    ],
+    [
+     0.2337,
+     0.7333
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 8,
+   "calc": "900 ÷ (130 × 1.1 × 0.85) = 7.4 → 8",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.2609,
+     "y": 0.5467,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.338,
+     "y": 0.5467,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4152,
+     "y": 0.5467,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4935,
+     "y": 0.5467,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5707,
+     "y": 0.5467,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6489,
+     "y": 0.5467,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7261,
+     "y": 0.5467,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8043,
+     "y": 0.5467,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 16,
+ "confidence": "low",
+ "notes": "Render of the country club building. Both terraces are deep covered verandahs; each about 28 m × 3 m, an estimate from the render (no scale or plan published). Tungsten 4000W surface-mounted to the verandah ceilings. Two Rocks is an exposed coastal site: the Coastal variant suits. The pool terrace and the bowling green verandah are not shown here."
+}

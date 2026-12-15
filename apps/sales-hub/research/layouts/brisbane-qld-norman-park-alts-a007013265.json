@@ -1,0 +1,121 @@
+{
+ "id": "brisbane-qld-norman-park-alts-a007013265",
+ "name": "Alterations and additions, Norman Park (A007013265)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-norman-park-alts-a007013265.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=BE98CAC011B04FAD647A9E75DB795ED4&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007013265&type=plan_development_apps",
+ "image_credit": "DAH.Architecture, Proposed Ground Floor (1:100 at A3), approved plans via Brisbane City Council Development.i (cropped to the outdoor areas)",
+ "scale_known": true,
+ "image_width_ft": 63.9,
+ "image_height_ft": 50,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Outdoor living under the concrete awning (lounge, fire pit, BBQ walk)",
+   "polygon": [
+    [
+     0.2652,
+     0.1056
+    ],
+    [
+     0.3348,
+     0.1056
+    ],
+    [
+     0.3348,
+     0.5778
+    ],
+    [
+     0.4322,
+     0.5778
+    ],
+    [
+     0.4322,
+     0.9111
+    ],
+    [
+     0.2652,
+     0.9111
+    ]
+   ],
+   "area_ft2": 283,
+   "area_basis": "scale bar",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1.1,
+   "count": 3,
+   "calc": "283 ÷ (100 × 1.1 × 1.0) = 2.6 → 3",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.3,
+     "y": 0.3333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3478,
+     "y": 0.6556,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3478,
+     "y": 0.8222,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Proposed pool deck under the new concrete roof",
+   "polygon": [
+    [
+     0.713,
+     0.6889
+    ],
+    [
+     0.9913,
+     0.6889
+    ],
+    [
+     0.9913,
+     0.8889
+    ],
+    [
+     0.713,
+     0.8889
+    ]
+   ],
+   "area_ft2": 229,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 2,
+   "calc": "229 ÷ (130 × 1.1 × 1.0) = 1.6 → 2",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.7913,
+     "y": 0.7111,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.913,
+     "y": 0.7111,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "high",
+ "notes": "Laid out on the approved ground-floor plan (1:100 at A3; scale from the plotted sheet, about 0.017 m a pixel). The pool deck area, 21.28 m2, is printed on the plan; the outdoor living strip is measured. Both sit under concrete (the 'line of concrete awning over' and the 'new concrete roof over' the pool deck), so Tungsten is surface mounted to the soffit; recessing would need a cavity the slab may not have. The open backyard lawn (91.66 m2) and the pool are not heated. Private home: cropped to the outdoor areas, with no names or street details."
+}

@@ -1,0 +1,90 @@
+{
+ "id": "washington-the-hazel-2250-8th-st-nw",
+ "name": "The Hazel (2250-2253 8th Street NW)",
+ "city": "washington-dc",
+ "market": "northeast",
+ "image": "washington-the-hazel-2250-8th-st-nw.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://dc.urbanize.city/sites/default/files/styles/2018_article_image_1140x538_retina/public/background/2026-11/Hazel_rendering_261028.jpg",
+ "image_page_url": "https://dc.urbanize.city/post/work-progresses-214m-mixed-use-project-near-howard-university",
+ "image_credit": "Project rendering as published by Urbanize DC",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Rooftop pergola lounge (penthouse amenity)",
+   "polygon": [
+    [
+     0.5218,
+     0.1413
+    ],
+    [
+     0.5529,
+     0.132
+    ],
+    [
+     0.5824,
+     0.105
+    ],
+    [
+     0.6071,
+     0.1097
+    ],
+    [
+     0.6012,
+     0.1394
+    ],
+    [
+     0.5412,
+     0.1543
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "600 ÷ (130 × 1.0 × 0.85) = 5.4 → 6",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.5282,
+     "y": 0.1422,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5412,
+     "y": 0.1375,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5541,
+     "y": 0.1329,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5735,
+     "y": 0.119,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5853,
+     "y": 0.1125,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5971,
+     "y": 0.1097,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Street rendering, no scale; the roof is seen edge-on. Research names a rooftop pool deck, a penthouse exterior amenity and courtyard roof-scapes. Only the rooftop pergola lounge in view is sized: an estimated 600 ft² under the pergola, partly covered, DC heating evenings cool. Tungsten surface-mounted on the pergola beams (two runs of three). The pool deck behind the parapet is not in view and is not counted. Indicative only."
+}

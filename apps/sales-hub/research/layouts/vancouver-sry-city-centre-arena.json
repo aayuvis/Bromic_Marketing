@@ -1,0 +1,186 @@
+{
+ "id": "vancouver-sry-city-centre-arena",
+ "name": "Surrey City Centre Arena and entertainment district",
+ "city": "vancouver",
+ "market": "ca",
+ "image": "vancouver-sry-city-centre-arena.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images-dh-production-baselayer.dailyhive.com/uploads/2024/06/10355-King-George-Boulevard-10388-City-Parkway-Surrey-Wesgroup-Civic-District-2024-21.jpg",
+ "image_page_url": "https://dailyhive.com/vancouver/vancouver-giants-surrey-city-centre-arena-new-renderings",
+ "image_credit": "Surrey event centre and civic plaza rendering (Wesgroup / City of Surrey, via Daily Hive)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Hotel restaurant patios under the podium canopy",
+   "polygon": [
+    [
+     0.07,
+     0.5
+    ],
+    [
+     0.48,
+     0.48
+    ],
+    [
+     0.48,
+     0.58
+    ],
+    [
+     0.07,
+     0.62
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 11,
+   "calc": "1200 ÷ (130 × 1.0 × 0.85) = 10.9 → 11",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.12,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.153,
+     "y": 0.485,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.186,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.219,
+     "y": 0.485,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.252,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.285,
+     "y": 0.485,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.318,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.351,
+     "y": 0.485,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.384,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.417,
+     "y": 0.485,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.45,
+     "y": 0.5,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Event-centre frontage patios under the red canopy",
+   "polygon": [
+    [
+     0.58,
+     0.52
+    ],
+    [
+     0.92,
+     0.53
+    ],
+    [
+     0.92,
+     0.64
+    ],
+    [
+     0.58,
+     0.6
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 9,
+   "calc": "900 ÷ (130 × 1.0 × 0.85) = 8.1 → 9",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.6,
+     "y": 0.515,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.636,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.672,
+     "y": 0.515,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.708,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.744,
+     "y": 0.515,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.78,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.816,
+     "y": 0.515,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.852,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.888,
+     "y": 0.515,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 20,
+ "confidence": "low",
+ "notes": "Rendering of the event-centre plaza at 10355 King George Blvd: restaurant patios run along the hotel podium under its canopy and along the arena frontage under the red canopy band. These are the research zones 'restaurant patios'; the open plaza itself is an event space and is not heated. Areas are estimates from the render. Surrey winter evenings are cool and wet: Tungsten Series II 4000W surface-mounted to the canopy undersides, each frontage on its own Affinity Smart-Heat Dimmer with the Bromic Smart-Heat app."
+}

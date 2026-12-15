@@ -1,0 +1,77 @@
+{
+ "id": "hamburg-eu3-kampnagel",
+ "name": "Kampnagel renovation and extension (EUR 168m)",
+ "city": "hamburg",
+ "market": "de",
+ "image": "hamburg-eu3-kampnagel.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://entwicklungsstadt.de/wp-content/uploads/2026/02/Kampnagel-Extension-_-©-Visualisierung_-Lacaton-Vassal.jpg",
+ "image_page_url": "https://www.entwicklungsstadt.de/168-millionen-euro-fuer-kampnagel-hamburg-startet-grosses-kulturprojekt/",
+ "image_credit": "Lacaton & Vassal, visualisation of the Kampnagel extension and forecourt (via Entwicklungsstadt)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Forecourt beer-garden tables under the umbrella",
+   "polygon": [
+    [
+     0.3438,
+     0.7708
+    ],
+    [
+     0.6055,
+     0.7708
+    ],
+    [
+     0.6172,
+     0.8542
+    ],
+    [
+     0.3359,
+     0.8542
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.7,
+   "count": 5,
+   "calc": "400 ÷ (215 × 1.0 × 0.7) = 2.7 → 3; seats 20 ÷ 4 = 5 → 5",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.3555,
+     "y": 0.8194,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4062,
+     "y": 0.8403,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4805,
+     "y": 0.8333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5469,
+     "y": 0.8194,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6016,
+     "y": 0.8333,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat On/Off + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "low",
+ "notes": "Rendering without a scale; the forecourt seating (beer-garden tables under a large umbrella) is estimated at about 20 seats, 400 ft². No structure to mount on, so Tungsten Smart-Heat Freestanding Gas, counted by the four-seats-a-heater rule. The galleries along the new extension are circulation and are not sized; the foyer bar terraces are not published. Hamburg winter evenings taken as cold."
+}

@@ -1,0 +1,64 @@
+{
+ "id": "brisbane-qld-norman-park-alts-a007091911",
+ "name": "Alterations and additions, Norman Park (A007091911)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-norman-park-alts-a007091911.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=136512C26E3AFA4B1B566B13979CA7E2&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007091911&type=plan_development_apps",
+ "image_credit": "Designworkz, proposed ground floor plan (approved plans, Brisbane City Council Development.i)",
+ "scale_known": true,
+ "image_width_ft": 55.5,
+ "image_height_ft": 44.4,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Patio and patio extension beside the pool",
+   "polygon": [
+    [
+     0.183,
+     0.18
+    ],
+    [
+     0.597,
+     0.18
+    ],
+    [
+     0.597,
+     0.41
+    ],
+    [
+     0.183,
+     0.41
+    ]
+   ],
+   "area_ft2": 312,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 1.1,
+   "count": 2,
+   "calc": "312 ÷ (160 × 1.1 × 1.0) = 1.8 → 2",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.288,
+     "y": 0.295,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.497,
+     "y": 0.295,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 2,
+ "confidence": "high",
+ "notes": "Area from the plan's dimensions: existing patio 3,600 + patio extension 3,480 wide × 4,100 deep = 29.0 m² (312 ft²). The plan shows the upper floor line over the patio, so it is taken as covered (soffit recess to be confirmed with the builder). One heater recessed in each bay. Sheet 1:100 @ A3; image width and height from that scale. Brisbane winter evenings taken as mild."
+}

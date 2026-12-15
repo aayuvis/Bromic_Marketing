@@ -1,0 +1,132 @@
+{
+ "id": "stockholm-tegelterrassen-kungsholmen",
+ "name": "Tegelterrassen, Västra Kungsholmen",
+ "city": "stockholm",
+ "market": "ne",
+ "image": "stockholm-tegelterrassen-kungsholmen.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://mb.cision.com/Public/1568/4093827/8bf1aaea215f208c_org.jpg",
+ "image_page_url": "https://news.cision.com/fabege/i/tegeltyerrassen---takterass,c3369691",
+ "image_credit": "Tegelterrassen roof terrace render, Fabege (Cision image bank)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Roof terrace dining deck (foreground seating)",
+   "polygon": [
+    [
+     0,
+     0.925
+    ],
+    [
+     0.2,
+     0.8016
+    ],
+    [
+     0.3429,
+     0.6578
+    ],
+    [
+     0.6429,
+     0.6372
+    ],
+    [
+     0.7143,
+     0.6578
+    ],
+    [
+     0.9,
+     0.6166
+    ],
+    [
+     1,
+     0.7194
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 970,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 12,
+   "calc": "970 ÷ (143 × 0.85 × 0.7) = 11.4 → 12",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.2143,
+     "y": 0.668,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.3,
+     "y": 0.629,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.4429,
+     "y": 0.6166,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5571,
+     "y": 0.6218,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.6429,
+     "y": 0.6475,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.7143,
+     "y": 0.6393,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.7857,
+     "y": 0.6012,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.8929,
+     "y": 0.6084,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.2714,
+     "y": 0.8839,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5,
+     "y": 0.8941,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.7143,
+     "y": 0.8222,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.9429,
+     "y": 0.7811,
+     "angle_deg": 45
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Developer's render of the roof terrace of the office project. About 90 m2 of dining deck is in the foreground (estimate, no scale); the terrace continues behind with umbrellas and more tables. No roof or walls to mount on, so twelve Platinum 4500W on slim posts set into the planters and deck edges, angled over the tables. Stockholm evenings are cold for most of the season. The ten office-floor terraces are not sized."
+}

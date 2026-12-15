@@ -1,0 +1,131 @@
+{
+ "id": "brisbane-qld-hamilton-alts-a007042444",
+ "name": "Alterations and additions, Hamilton (A007042444)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-hamilton-alts-a007042444.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=41688BB9C08D1DC0CABE07114786DDEF&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007042444&type=plan_development_apps",
+ "image_credit": "Approved plans, Level 1 floor plan A.P.1.01 (architect, via Brisbane City Council Development.i), cropped to the drawing",
+ "scale_known": true,
+ "image_width_ft": 101.8,
+ "image_height_ft": 66.8,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Covered terrace and outdoor kitchen",
+   "polygon": [
+    [
+     0.7021,
+     0.5673
+    ],
+    [
+     0.9247,
+     0.5486
+    ],
+    [
+     0.8961,
+     0.9289
+    ],
+    [
+     0.7021,
+     0.9289
+    ]
+   ],
+   "area_ft2": 525,
+   "area_basis": "scale bar",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 4,
+   "calc": "525 ÷ (130 × 1.1 × 1.0) = 3.7 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.761,
+     "y": 0.6733,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8511,
+     "y": 0.6671,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.761,
+     "y": 0.8354,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8511,
+     "y": 0.8354,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Patio and pool deck",
+   "polygon": [
+    [
+     0.3437,
+     0.5673
+    ],
+    [
+     0.4255,
+     0.5673
+    ],
+    [
+     0.4255,
+     0.8915
+    ],
+    [
+     0.09,
+     0.8915
+    ],
+    [
+     0.09,
+     0.8042
+    ],
+    [
+     0.3437,
+     0.8042
+    ]
+   ],
+   "area_ft2": 330,
+   "area_basis": "scale bar",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 3,
+   "calc": "330 ÷ (143 × 0.85 × 1.0) = 2.7 → 3",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.4239,
+     "y": 0.6484,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4239,
+     "y": 0.798,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2455,
+     "y": 0.8878,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "high",
+ "notes": "Level 1 plan of the approved set (1:100 on A3, rendered at 100 dpi, so 1 px = 25.4 mm; checked against the pool's 6.0 m dimension). Cropped to the drawing: title block, address and notes removed. The terrace with the 3.0 m dining table and outdoor kitchen sits under the structure above (covered): Tungsten 4000W recessed in its ceiling. The patio and pool deck are open: Platinum 4500W, two on the dining-room wall and one on a post at the pool deck. Areas measured from the plan."
+}

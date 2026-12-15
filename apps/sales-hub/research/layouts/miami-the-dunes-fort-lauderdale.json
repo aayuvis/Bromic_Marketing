@@ -1,0 +1,161 @@
+{
+ "id": "miami-the-dunes-fort-lauderdale",
+ "name": "The Dunes Fort Lauderdale, Autograph Collection",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-the-dunes-fort-lauderdale.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://media.assettype.com/resident/2025-08-15/prq5xfkr/DunesRendering8.8.25.jpg",
+ "image_page_url": "https://resident.com/real-estate/2025/08/16/the-dunes-fort-lauderdale-breaks-ground-as-citys-first-autograph-collection-hotel",
+ "image_credit": "Project rendering published by Resident with the groundbreaking announcement (cropped to the tower, roof and podium deck)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Rooftop bar terrace under the cantilevered roof canopy",
+   "polygon": [
+    [
+     0.1143,
+     0.1442
+    ],
+    [
+     0.4,
+     0.1231
+    ],
+    [
+     0.4371,
+     0.2308
+    ],
+    [
+     0.1143,
+     0.1875
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 6000W",
+   "coverage_ft2": 160,
+   "factor": 1.1,
+   "count": 7,
+   "calc": "1200 ÷ (160 × 1.1 × 1.0) = 6.8 → 7",
+   "mount": "surface-mounted to the canopy soffit",
+   "heaters": [
+    {
+     "x": 0.1429,
+     "y": 0.1442,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1893,
+     "y": 0.1413,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2357,
+     "y": 0.1385,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2821,
+     "y": 0.1356,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3286,
+     "y": 0.1327,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3714,
+     "y": 0.1298,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4107,
+     "y": 0.1538,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Third-floor pool deck bar and lounge (oceanfront edge)",
+   "polygon": [
+    [
+     0.5714,
+     0.8317
+    ],
+    [
+     0.8429,
+     0.8385
+    ],
+    [
+     0.8429,
+     0.8769
+    ],
+    [
+     0.5714,
+     0.8702
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 8,
+   "calc": "900 ÷ (143 × 0.85 × 1.0) = 7.4 → 8",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.5821,
+     "y": 0.8462,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6179,
+     "y": 0.8481,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6536,
+     "y": 0.85,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6893,
+     "y": 0.8519,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.725,
+     "y": 0.8538,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.7607,
+     "y": 0.8558,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.7964,
+     "y": 0.8577,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8321,
+     "y": 0.8596,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 15,
+ "confidence": "low",
+ "notes": "Laid out on the published exterior rendering, not a scaled drawing; both areas are estimates. Published coverage describes a third-floor pool and bar deck with Atlantic views and a rooftop bar. The rooftop terrace sits under the cantilevered roof canopy, so Tungsten Coastal 6 kW surface-mounted to the soffit (oceanfront salt air). The pool deck is open to the sky: Platinum 4.5 kW on posts along the deck edge, heating the bar and lounge seating only, about 900 ft2; the pool itself is left unheated. Fort Lauderdale winter evenings treated as mild. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

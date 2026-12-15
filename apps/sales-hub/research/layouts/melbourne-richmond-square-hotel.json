@@ -1,0 +1,105 @@
+{
+ "id": "melbourne-richmond-square-hotel",
+ "name": "Richmond Square precinct hotel (Carmine House)",
+ "city": "melbourne",
+ "market": "au",
+ "image": "melbourne-richmond-square-hotel.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://media.timeout.com/images/106416462/1372/772/image.jpg",
+ "image_page_url": "https://www.timeout.com/melbourne/news/melbourne-is-scoring-a-new-game-changing-hotel-as-part-of-the-330-million-richmond-square-precinct-061626",
+ "image_credit": "Richmond Square rendering published by Time Out Melbourne",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Podium-roof amenity terrace above the green-brick base (assumed residents' or hotel terrace)",
+   "polygon": [
+    [
+     0.1859,
+     0.7254
+    ],
+    [
+     0.5539,
+     0.5596
+    ],
+    [
+     0.6669,
+     0.671
+    ],
+    [
+     0.6633,
+     0.6218
+    ],
+    [
+     0.5539,
+     0.5246
+    ],
+    [
+     0.191,
+     0.6865
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 9,
+   "calc": "900 ÷ (143 × 0.85 × 0.85) = 8.7 → 9",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.2114,
+     "y": 0.6943,
+     "angle_deg": 300
+    },
+    {
+     "x": 0.2741,
+     "y": 0.6671,
+     "angle_deg": 300
+    },
+    {
+     "x": 0.3367,
+     "y": 0.6399,
+     "angle_deg": 300
+    },
+    {
+     "x": 0.3994,
+     "y": 0.6114,
+     "angle_deg": 300
+    },
+    {
+     "x": 0.4621,
+     "y": 0.5842,
+     "angle_deg": 300
+    },
+    {
+     "x": 0.5248,
+     "y": 0.557,
+     "angle_deg": 300
+    },
+    {
+     "x": 0.5831,
+     "y": 0.5725,
+     "angle_deg": 240
+    },
+    {
+     "x": 0.6195,
+     "y": 0.6075,
+     "angle_deg": 240
+    },
+    {
+     "x": 0.6523,
+     "y": 0.6399,
+     "angle_deg": 240
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Laid out on the published street-level rendering. The podium roof above the green-brick base is planted at its edge and its use is not published: treated as an open amenity terrace, about 900 ft2 of seating (estimate), Platinum 4.5 kW on posts set behind the planting and aimed inward. The red umbrellas at street level mark precinct dining, but the space is cut off at the bottom of the image and is not laid out. Melbourne evenings treated as cool. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

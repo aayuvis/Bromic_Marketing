@@ -170,7 +170,7 @@ html.bdload .top:after{opacity:1;background:linear-gradient(90deg,transparent,#E
 html.bdload #view .pkg,html.bdload #view .calls{opacity:.45;transition:opacity .2s}
 /* small Didot in the old blocks becomes the body face */
 .b1d b{font:600 var(--f20)/1.25 var(--sans)!important}
-.sprh .hnum:before{left:auto;right:-48px}
+.sprh .hnum:before{left:auto;right:-48px}@media (max-width:720px){.sprh .hnum:before{right:-8px;width:min(300px,80vw)}}
 .ib.call,.pj .ib.call{background:var(--btn-pri)!important;border-color:var(--btn-pri)!important;color:#fff!important}
 .top .sq{flex:none;width:40px;height:40px;padding:0;display:grid;place-items:center}
 .top .nmore{border-radius:999px}
@@ -523,7 +523,29 @@ svg.net .nic{pointer-events:none;opacity:.85}
 .hlleg{margin:var(--s2) 0;padding-left:0;list-style:none;display:grid;gap:var(--s2)}
 .hlleg>li{border-top:1px solid var(--line);padding-top:var(--s1)}.hlleg>li>b{display:block}.hlleg ul{list-style:none;margin:4px 0;padding:0}.hlleg ul li{display:flex;gap:6px;align-items:center}
 .hctl{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:var(--f14);color:var(--ink-2)}
-@media (max-width:900px){.hlm{inset:0;border-radius:0;padding:var(--s3) var(--s2)}.hlgrid{grid-template-columns:1fr}}
+
+/* heater layouts on file (phase 5): the hub's "Not reviewed" badge, the drawing in the rail, the larger view */
+.rvb{display:inline-flex;align-items:center;gap:5px;width:max-content;max-width:100%;font:600 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:4px 7px;border:1px solid;background:transparent;white-space:nowrap}
+.rvb-no{color:var(--flame-ink);border-color:var(--flame)}
+.hlbad{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:0 0 var(--s1)}
+.hlthumb{display:block;position:relative;cursor:zoom-in;border-radius:var(--radius-s);outline-offset:3px}
+.hlthumb:focus-visible{outline:2px solid var(--ink)}
+.hlzoom{position:absolute;right:8px;bottom:8px;display:inline-flex;gap:5px;align-items:center;font:600 var(--f12)/1 var(--sans);padding:6px 9px;border-radius:999px;background:rgba(19,17,18,.78);color:#fff}
+.hlimg img{background:var(--tile)}
+.hlwait{aspect-ratio:4/3;background:var(--tile)}
+.hlsum{font-size:var(--f14);margin:var(--s2) 0 0;color:var(--ink-2)}.hlsum b{font:400 var(--f20)/1 var(--serif);color:var(--ink)}
+.hlleg.sm{gap:var(--s1);margin:var(--s1) 0}.hlleg.sm>li{font-size:var(--f14)}
+.hlm1{display:flex;gap:6px;align-items:center;font-size:var(--f14)}.hlm1 .bi{color:var(--steel);flex:none}
+.hlleg .t{display:block;color:var(--steel)}.hlcalc{font-variant-numeric:tabular-nums}
+.hlpre .hctl,.hlv .hctl{margin:var(--s1) 0}.hlpre .hlnote{margin:var(--s1) 0}
+.hlcred{color:var(--steel);overflow-wrap:anywhere;margin:var(--s1) 0}.hlcred a{color:var(--ink)}
+.hlnotes{margin:var(--s1) 0 var(--s2);font-size:var(--f14)}.hlnotes summary{cursor:pointer;color:var(--ink);font-weight:600;min-height:32px;display:flex;align-items:center}
+.hlnotes p{margin:4px 0 0;color:var(--ink-2)}
+.hlpre{border:0;padding:0}
+.hlgrid.hlv{grid-template-columns:minmax(0,1fr) minmax(0,360px)}
+.hlchip{display:inline-flex;gap:4px;align-items:center}
+.hlctl,.hlpre .hlnote,.hlv .hlnote{flex-wrap:nowrap;align-items:flex-start}.hlctl .bi,.hlpre .hlnote .bi,.hlv .hlnote .bi{flex:none;margin-top:2px;color:var(--steel)}
+@media (max-width:900px){.hlm{inset:0;border-radius:0;padding:var(--s3) var(--s2)}.hlgrid,.hlgrid.hlv{grid-template-columns:1fr}}
 .hic.sm{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;border:1px solid var(--line-2);color:var(--steel);margin-bottom:4px}
 .rgauge{display:flex;gap:8px;align-items:center;margin:var(--s1) 0 4px;font:600 var(--f12)/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--steel)}
 .ovnums>div>.hic.sm,.kstrip>*>.hic.sm{display:grid}

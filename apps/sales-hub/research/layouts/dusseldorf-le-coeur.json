@@ -1,0 +1,113 @@
+{
+ "id": "dusseldorf-le-coeur",
+ "name": "Le Coeur",
+ "city": "dusseldorf",
+ "market": "de",
+ "image": "dusseldorf-le-coeur.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://le-coeur-duesseldorf.de/wp-content/uploads/2024/02/Le-Coeur-by-HINES_Terrace_H.jpg",
+ "image_page_url": "https://le-coeur-duesseldorf.de/",
+ "image_credit": "Le Coeur by Hines, roof terrace render (Hines, project website)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Tenant roof terrace (lounge and table seating)",
+   "polygon": [
+    [
+     0.0429,
+     0.8884
+    ],
+    [
+     0.3143,
+     0.8234
+    ],
+    [
+     0.3214,
+     0.7714
+    ],
+    [
+     0.6143,
+     0.7476
+    ],
+    [
+     0.7143,
+     0.7476
+    ],
+    [
+     1,
+     0.8667
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.0429,
+     1
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 9,
+   "calc": "900 ÷ (143 × 0.85 × 0.85) = 8.7 → 9",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.7607,
+     "y": 0.4659,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8286,
+     "y": 0.428,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9,
+     "y": 0.3954,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9679,
+     "y": 0.3629,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0679,
+     "y": 0.3575,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3714,
+     "y": 0.6501,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4714,
+     "y": 0.6479,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5714,
+     "y": 0.6457,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6714,
+     "y": 0.6436,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Hines render of one of Le Coeur's roof terraces on Königsallee: tables and a curved lounge sofa between planters, glass balustrade. Area is an estimate (no scale). Platinum wall-mounted on the office facade and the rotunda, plus post-mounted along the balustrade line. Le Coeur's other terraces and the open courtyard with gastronomy are separate zones; size them from the floor plans when tenants fit out."
+}

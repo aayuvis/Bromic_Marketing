@@ -1,0 +1,104 @@
+{
+ "id": "munich-eu3-lovt-werksviertel",
+ "name": "LOVT MUNICH (LOVT VISION and LOVT VIBE), Werksviertel",
+ "city": "munich",
+ "market": "eu3",
+ "image": "munich-eu3-lovt-werksviertel.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.studiovulkan.ch/app/uploads/2025/01/1_Studio_Vulkan_Munchen_LOVT_6117_©Nightnurse_Visualisierung_Platz_k2-1536x883.jpg",
+ "image_page_url": "https://www.studiovulkan.ch/en/projects/6117-lovt-munich/",
+ "image_credit": "Studio Vulkan (landscape) / Graft Architekten; visualisation © Nightnurse Images",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Arcade under the cantilevered roof, ground-floor plaza",
+   "polygon": [
+    [
+     0.625,
+     0.5661
+    ],
+    [
+     0.7161,
+     0.4755
+    ],
+    [
+     0.8464,
+     0.3736
+    ],
+    [
+     1,
+     0.2717
+    ],
+    [
+     1,
+     0.9998
+    ],
+    [
+     0.8138,
+     0.9284
+    ],
+    [
+     0.651,
+     0.8605
+    ]
+   ],
+   "area_ft2": 720,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 8,
+   "calc": "720 ÷ (130 × 1.1 × 0.7) = 7.2 → 8",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.651,
+     "y": 0.5231,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6868,
+     "y": 0.4982,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7259,
+     "y": 0.4699,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7682,
+     "y": 0.4416,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8138,
+     "y": 0.4099,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8626,
+     "y": 0.377,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9147,
+     "y": 0.3397,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9701,
+     "y": 0.2966,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 8,
+ "confidence": "low",
+ "notes": "Courtyard/plaza render from the landscape architect's project page; the walkable roof landscape (c. 8,000 m² per the City of Munich listing) has no published plan. Arcade area is an estimate from the render (about 60 ft × 12 ft visible); no scale. Heaters recessed in the soffit of the cantilevered roof along the glazing, aimed over the walkway and seating edge. Roof terraces and step seating to size once plans are public."
+}

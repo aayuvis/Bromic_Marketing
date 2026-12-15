@@ -1,0 +1,64 @@
+{
+ "id": "noosa-qld-yaroomba-new-pc25-08205",
+ "name": "New dwelling, Yaroomba (PC25/08205)",
+ "city": "noosa-sunshine-coast",
+ "market": "au",
+ "image": "noosa-qld-yaroomba-new-pc25-08205.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://publicdocs.scc.qld.gov.au/hpecmwebdrawer/Record/27592365/File/document",
+ "image_page_url": "https://developmenti.sunshinecoast.qld.gov.au/Home/ApplicationDetailsView?appNo=PC25/08205&type=plan_scc_building_apps",
+ "image_credit": "Ground floor plan, Pacific Blue Developments (Sunshine Coast Council Development.i record); title block with address and client cropped out",
+ "scale_known": true,
+ "image_width_ft": 115.8,
+ "image_height_ft": 90,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Alfresco under the main roof, beside the pool",
+   "polygon": [
+    [
+     0.6777,
+     0.5
+    ],
+    [
+     0.7906,
+     0.5
+    ],
+    [
+     0.7906,
+     0.6352
+    ],
+    [
+     0.6777,
+     0.6352
+    ]
+   ],
+   "area_ft2": 177,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 2,
+   "calc": "177 ÷ (130 × 1.1 × 1.0) = 1.2 → 2",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.7338,
+     "y": 0.537,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7338,
+     "y": 0.6,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 2,
+ "confidence": "high",
+ "notes": "Approved building plans at 1:100 on A3; the alfresco is 16.48 m² on the plan's own area schedule and sits under the main roof, opening to the pool. Two Tungsten 4000W recessed in the alfresco ceiling over the outdoor table. The owner's pergola and screen beside the dining room is outside the builder's scope and not sized."
+}

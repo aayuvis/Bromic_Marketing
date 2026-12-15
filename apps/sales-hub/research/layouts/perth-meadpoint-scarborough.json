@@ -1,0 +1,82 @@
+{
+ "id": "perth-meadpoint-scarborough",
+ "name": "Meadpoint build-to-rent tower",
+ "city": "perth",
+ "market": "au",
+ "image": "perth-meadpoint-scarborough.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/4A7pllGZeMnhu40SQ0hhwq/19c3af4decbcd78db3edc39eb27f4982/Scarborough_rooftop_pool.jpg",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/scarborough-wa-tower-across-west-coast-highway-observation-city-meadpoint-public-comment-approved",
+ "image_credit": "Rooftop pool rendering for Meadpoint, published by The Urban Developer",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Rooftop pool deck under the louvred canopy (deck around the pool, water excluded)",
+   "polygon": [
+    [
+     0,
+     0.7444
+    ],
+    [
+     1,
+     0.7444
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 6,
+   "calc": "700 ÷ (130 × 1.0 × 1.0) = 5.4 → 6",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.1625,
+     "y": 0.3333,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3625,
+     "y": 0.3733,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.525,
+     "y": 0.3733,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7,
+     "y": 0.3822,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.85,
+     "y": 0.4,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9625,
+     "y": 0.4111,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Laid out on the published rooftop pool rendering, not a scaled drawing. The deck area around the pool (about 65 m2, water excluded) is an estimate from the people and the balustrade run. The deck sits under a sculpted louvred canopy, taken as partly covered, with Tungsten 4 kW surface-mounted along the canopy soffit rim over the seating edges. Scarborough is beachfront, so the Coastal variant is used. The rooftop lounge and BBQ named in the research are not in this view. Perth heating evenings treated as mild. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

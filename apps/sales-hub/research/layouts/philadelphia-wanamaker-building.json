@@ -1,0 +1,353 @@
+{
+ "id": "philadelphia-wanamaker-building",
+ "name": "Wanamaker Building redevelopment (622 apartments, rooftop pool deck)",
+ "city": "philadelphia",
+ "market": "us3",
+ "image": "philadelphia-wanamaker-building.jpg",
+ "image_kind": "roof plan",
+ "image_source_url": "https://s3.amazonaws.com/eclipse-docs-pdfs/zoning/ZP-2025-006465.pdf",
+ "image_page_url": "https://jackphillyre.substack.com/p/breaking-permits-issued-for-wanamaker",
+ "image_credit": "JKRP Architects, zoning plan Z1.1 (roof), City of Philadelphia zoning permit ZP-2025-006465",
+ "scale_known": true,
+ "image_width_ft": 534.7,
+ "image_height_ft": 294.1,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "North roof deck over Market Street (proposed roof deck, el. 244')",
+   "polygon": [
+    [
+     0.0479,
+     0.0675
+    ],
+    [
+     0.2357,
+     0.0675
+    ],
+    [
+     0.2357,
+     0.1948
+    ],
+    [
+     0.0479,
+     0.1948
+    ]
+   ],
+   "area_ft2": 3759,
+   "area_basis": "scale bar",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7225,
+   "count": 33,
+   "calc": "3759 ÷ (160 × 0.85 × 0.85) = 32.5 → 33",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.0564,
+     "y": 0.0883,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0736,
+     "y": 0.0883,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0907,
+     "y": 0.0883,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1079,
+     "y": 0.0883,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.125,
+     "y": 0.0883,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1414,
+     "y": 0.0883,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1586,
+     "y": 0.0883,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1757,
+     "y": 0.0883,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1929,
+     "y": 0.0883,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.21,
+     "y": 0.0883,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2271,
+     "y": 0.0883,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0564,
+     "y": 0.1312,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0736,
+     "y": 0.1312,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0907,
+     "y": 0.1312,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1079,
+     "y": 0.1312,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.125,
+     "y": 0.1312,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1414,
+     "y": 0.1312,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1586,
+     "y": 0.1312,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1757,
+     "y": 0.1312,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1929,
+     "y": 0.1312,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.21,
+     "y": 0.1312,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2271,
+     "y": 0.1312,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0564,
+     "y": 0.174,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0736,
+     "y": 0.174,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0907,
+     "y": 0.174,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1079,
+     "y": 0.174,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.125,
+     "y": 0.174,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1414,
+     "y": 0.174,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1586,
+     "y": 0.174,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1757,
+     "y": 0.174,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1929,
+     "y": 0.174,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.21,
+     "y": 0.174,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2271,
+     "y": 0.174,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool deck (proposed roof deck and swimming pool, Market St / Juniper St corner)",
+   "polygon": [
+    [
+     0.05,
+     0.7506
+    ],
+    [
+     0.1986,
+     0.7506
+    ],
+    [
+     0.1986,
+     0.8961
+    ],
+    [
+     0.05,
+     0.8961
+    ]
+   ],
+   "area_ft2": 2300,
+   "area_basis": "scale bar",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7225,
+   "count": 20,
+   "calc": "2300 ÷ (160 × 0.85 × 0.85) = 19.9 → 20",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.0593,
+     "y": 0.7714,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0779,
+     "y": 0.7714,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0964,
+     "y": 0.7714,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.115,
+     "y": 0.7714,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1336,
+     "y": 0.7714,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1521,
+     "y": 0.7714,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1707,
+     "y": 0.7714,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1893,
+     "y": 0.7714,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0593,
+     "y": 0.8078,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0779,
+     "y": 0.8078,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0964,
+     "y": 0.8078,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.115,
+     "y": 0.8078,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1336,
+     "y": 0.8078,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1521,
+     "y": 0.8078,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1707,
+     "y": 0.8078,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1893,
+     "y": 0.8078,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1593,
+     "y": 0.8468,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1857,
+     "y": 0.8468,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1593,
+     "y": 0.8805,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1857,
+     "y": 0.8805,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 53,
+ "confidence": "medium",
+ "notes": "Scale from the 480.82 ft property line on the permit's roof plan. North deck measured about 100 × 37 ft. Pool deck about 80 × 43 ft less the pool (18 × 60 ft per the Inquirer) ≈ 2,300 ft². Whole decks sized; heating only the lounge and dining areas once the furniture plan is known would cut the count. Post mounts at the deck edges and between seating groups; confirm roof structure and parapet fixing."
+}

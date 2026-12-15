@@ -1,0 +1,87 @@
+{
+ "id": "perth-pullman-perth-airport",
+ "name": "Pullman Perth Airport",
+ "city": "perth",
+ "market": "au",
+ "image": "perth-pullman-perth-airport.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.buildaustralia.com.au/wp-content/uploads/2024/10/Compressed_Pullman_Perth_Airport-1536x921-1-1000x667-1.png",
+ "image_page_url": "https://www.buildaustralia.com.au/projects/perth-airport-announces-first-on-site-hotel-in-partnership-with-accor/",
+ "image_credit": "Rendering of Pullman Perth Airport (Perth Airport / Accor), via Build Australia",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Arrival forecourt / lobby terrace under the entry canopy",
+   "polygon": [
+    [
+     0.56,
+     0.7976
+    ],
+    [
+     0.8,
+     0.7886
+    ],
+    [
+     0.812,
+     0.8876
+    ],
+    [
+     0.56,
+     0.8966
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 7,
+   "calc": "900 ÷ (130 × 1.0 × 1.0) = 6.9 → 7",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.59,
+     "y": 0.7946,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.62,
+     "y": 0.7931,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.65,
+     "y": 0.7931,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.68,
+     "y": 0.7916,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.71,
+     "y": 0.7916,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.74,
+     "y": 0.7901,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.77,
+     "y": 0.7901,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Published rendering of the hotel's arrival front. The lobby terrace under the timber entry canopy is laid out; its area is an estimate read from the image (no scale). Tungsten heaters surface-mounted to the canopy soffit. The rooftop restaurant and bar terrace is out of frame in every published image, so it is not laid out."
+}

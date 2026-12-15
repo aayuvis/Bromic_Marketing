@@ -1,0 +1,198 @@
+{
+ "id": "aspen-us4-gorsuch-haus-lodge-lift-one-corridor",
+ "name": "Gorsuch Haus lodge (Lift One corridor)",
+ "city": "aspen-vail",
+ "market": "us",
+ "image": "aspen-us4-gorsuch-haus-lodge-lift-one-corridor.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.squarespace-cdn.com/content/v1/54f625a7e4b0c7ccfb48d321/1598468258322-SQRCNALALTNCCS6KKEJS/Gorsuch_Aerial_2020-7-30.jpg",
+ "image_page_url": "https://www.4240architecture.com/gorsuchhaus-hyatt-aspen-colorado/",
+ "image_credit": "Gorsuch Haus aerial rendering (July 2020), published by 4240 Architecture",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Slopeside apres deck and outdoor dining terrace at the lift base",
+   "polygon": [
+    [
+     0.3857,
+     0.529
+    ],
+    [
+     0.4286,
+     0.5
+    ],
+    [
+     0.5,
+     0.5435
+    ],
+    [
+     0.5786,
+     0.5942
+    ],
+    [
+     0.5714,
+     0.6812
+    ],
+    [
+     0.5429,
+     0.6957
+    ],
+    [
+     0.4429,
+     0.6522
+    ],
+    [
+     0.4,
+     0.6159
+    ]
+   ],
+   "area_ft2": 2400,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 26,
+   "calc": "2400 ÷ (160 × 0.85 × 0.7) = 25.2 → 26",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.4179,
+     "y": 0.5188,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.4307,
+     "y": 0.5261,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.4436,
+     "y": 0.5333,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.4564,
+     "y": 0.5391,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.4693,
+     "y": 0.5464,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.4821,
+     "y": 0.5536,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.4943,
+     "y": 0.5594,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.5071,
+     "y": 0.5667,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.52,
+     "y": 0.5739,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.5329,
+     "y": 0.5812,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.5457,
+     "y": 0.5884,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.5586,
+     "y": 0.5942,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.5714,
+     "y": 0.6014,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.4,
+     "y": 0.6116,
+     "angle_deg": 290
+    },
+    {
+     "x": 0.4121,
+     "y": 0.6188,
+     "angle_deg": 290
+    },
+    {
+     "x": 0.4236,
+     "y": 0.6246,
+     "angle_deg": 290
+    },
+    {
+     "x": 0.4357,
+     "y": 0.6319,
+     "angle_deg": 290
+    },
+    {
+     "x": 0.4479,
+     "y": 0.6391,
+     "angle_deg": 290
+    },
+    {
+     "x": 0.4593,
+     "y": 0.6449,
+     "angle_deg": 290
+    },
+    {
+     "x": 0.4714,
+     "y": 0.6522,
+     "angle_deg": 290
+    },
+    {
+     "x": 0.4836,
+     "y": 0.6594,
+     "angle_deg": 290
+    },
+    {
+     "x": 0.495,
+     "y": 0.6652,
+     "angle_deg": 290
+    },
+    {
+     "x": 0.5071,
+     "y": 0.6725,
+     "angle_deg": 290
+    },
+    {
+     "x": 0.5193,
+     "y": 0.6797,
+     "angle_deg": 290
+    },
+    {
+     "x": 0.5307,
+     "y": 0.6855,
+     "angle_deg": 290
+    },
+    {
+     "x": 0.5429,
+     "y": 0.6928,
+     "angle_deg": 290
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 26,
+ "confidence": "low",
+ "notes": "Laid out on the architect's 2020 aerial rendering, not a scaled drawing; the design may have changed since, and the research does not confirm the current scheme. The architect lists a World Cup apres deck and a restaurant with an outdoor dining terrace; the deck in front of the lodge base is taken as about 2,400 sq ft (estimate from the umbrellas and people). Open to the sky, so Tungsten 6 kW in two rows: on the lodge facade under the eaves facing out, and on posts along the deck's stone edge facing back in. The rooftop pool terrace named by the architect is not visible here. Aspen (about 8,000 ft) treated as cold. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

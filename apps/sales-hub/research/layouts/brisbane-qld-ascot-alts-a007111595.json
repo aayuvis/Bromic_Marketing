@@ -1,0 +1,74 @@
+{
+ "id": "brisbane-qld-ascot-alts-a007111595",
+ "name": "Alterations and additions, Ascot (A007111595)",
+ "city": "brisbane",
+ "market": "east",
+ "image": "brisbane-qld-ascot-alts-a007111595.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=E1B8E030D70E40C11C8E4A6E243276B8&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007111595&type=plan_development_apps",
+ "image_credit": "Architectural designer's DA drawings (proposed lower floor plan), via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 91.2,
+ "image_height_ft": 96.8,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Alfresco (deck above)",
+   "polygon": [
+    [
+     0.4991,
+     0.1282
+    ],
+    [
+     0.7985,
+     0.1282
+    ],
+    [
+     0.7985,
+     0.2778
+    ],
+    [
+     0.4991,
+     0.2778
+    ]
+   ],
+   "area_ft2": 437,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 4,
+   "calc": "437 ÷ (130 × 1.1 × 1.0) = 3.1 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.5672,
+     "y": 0.1667,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6897,
+     "y": 0.1667,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5672,
+     "y": 0.2479,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6897,
+     "y": 0.2479,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "medium",
+ "notes": "Area from the sheet's floor-area schedule (existing alfresco 40.6 m2); it sits under the upper deck ('deck above'), so covered; Tungsten recessed in the soffit around the 10-seat table. The pool named in the plan set is on another sheet and not laid out here; the front porch under the pergola is an entry, not sized. Brisbane winter evenings treated as mild. Title block (owner and address) cropped out. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

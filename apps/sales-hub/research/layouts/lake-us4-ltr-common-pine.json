@@ -1,0 +1,220 @@
+{
+ "id": "lake-us4-ltr-common-pine",
+ "name": "Common Pine (Truckee Railyard Hotel): mass-timber hotel with rooftop pool",
+ "city": "lake-tahoe-reno",
+ "market": "us",
+ "image": "lake-us4-ltr-common-pine.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://townoftruckee.box.com/s/pi95hyh26s34x7mwh140ai6sp5ktf0h3",
+ "image_page_url": "https://townoftruckee.com/654/Railyard-Hotel",
+ "image_credit": "Truckee Railyard Hotel, Level 04 floor plan, DLR Group (updated architectural plans, Town of Truckee planning page), cropped",
+ "scale_known": true,
+ "image_width_ft": 253.6,
+ "image_height_ft": 88,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Rooftop pool and spa deck (level 4)",
+   "polygon": [
+    [
+     0.0536,
+     0.6173
+    ],
+    [
+     0.375,
+     0.6173
+    ],
+    [
+     0.375,
+     0.7922
+    ],
+    [
+     0.2571,
+     0.7922
+    ],
+    [
+     0.2571,
+     0.9053
+    ],
+    [
+     0.0607,
+     0.9053
+    ],
+    [
+     0.0357,
+     0.679
+    ]
+   ],
+   "area_ft2": 1160,
+   "area_basis": "scale bar",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 14,
+   "calc": "1160 ÷ (143 × 0.85 × 0.7) = 13.6 → 14",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.0679,
+     "y": 0.6337,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1179,
+     "y": 0.6337,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1679,
+     "y": 0.6337,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2179,
+     "y": 0.6337,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2679,
+     "y": 0.6337,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3179,
+     "y": 0.6337,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3643,
+     "y": 0.6337,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0714,
+     "y": 0.8889,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1179,
+     "y": 0.8889,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1643,
+     "y": 0.8889,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2107,
+     "y": 0.8889,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2536,
+     "y": 0.8889,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3679,
+     "y": 0.7716,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2643,
+     "y": 0.7716,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Rooftop event terrace beside the bar (level 4)",
+   "polygon": [
+    [
+     0.3771,
+     0.6173
+    ],
+    [
+     0.5786,
+     0.6173
+    ],
+    [
+     0.5786,
+     0.7922
+    ],
+    [
+     0.3771,
+     0.7922
+    ]
+   ],
+   "area_ft2": 787,
+   "area_basis": "scale bar",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 10,
+   "calc": "787 ÷ (143 × 0.85 × 0.7) = 9.2 → 10",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.3929,
+     "y": 0.6337,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4393,
+     "y": 0.6337,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4857,
+     "y": 0.6337,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5321,
+     "y": 0.6337,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5714,
+     "y": 0.6337,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3929,
+     "y": 0.7778,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4393,
+     "y": 0.7778,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4857,
+     "y": 0.7778,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5321,
+     "y": 0.7778,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5714,
+     "y": 0.7778,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 24,
+ "confidence": "medium",
+ "notes": "Level 04 plan from the Town of Truckee's planning file (DLR Group, 8 May 2026). Scale checked against the drawn 10'-0\" step-back dimension (about 5.5 px a foot on this crop). Pool deck area is net of the pool and spa. Both terraces are open to the sky on the roof plan, so Platinum 4500W on the building wall and on posts at the parapet. The project page names the hotel Common Pine; the town file calls it the Truckee Railyard Hotel (same address and 60 keys)."
+}

@@ -1,0 +1,79 @@
+{
+ "id": "brisbane-qld-bardon-alts-a007017656",
+ "name": "Alterations and additions, Bardon (A007017656)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-bardon-alts-a007017656.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=C4D27CDC7E545BA5AFB92B8D01860C08&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007017656&type=plan_development_apps",
+ "image_credit": "CU Design, proposed lower floor plan DA-10 rev 3 (approved plans, Brisbane City Council A007017656), cropped to the plan",
+ "scale_known": true,
+ "image_width_ft": 143.6,
+ "image_height_ft": 68.1,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Alfresco under the upper deck (beside the pool)",
+   "polygon": [
+    [
+     0.2586,
+     0.2786
+    ],
+    [
+     0.3607,
+     0.2786
+    ],
+    [
+     0.3607,
+     0.753
+    ],
+    [
+     0.2586,
+     0.753
+    ]
+   ],
+   "area_ft2": 498,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1.1,
+   "count": 5,
+   "calc": "498 ÷ (100 × 1.1 × 1.0) = 4.5 → 5",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.3093,
+     "y": 0.3238,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3093,
+     "y": 0.4292,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3093,
+     "y": 0.5346,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3093,
+     "y": 0.6401,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3093,
+     "y": 0.7304,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "high",
+ "notes": "Alfresco is dimensioned 10.5 × 4.3 m on the plan (46.3 m² in the floor-area table; 498 ft² used). It sits under the new upper-floor deck ('roof under deck to provide waterproofing to alfresco below'), so it is covered; heaters recess into that soffit on the centre line, over the dining and lounge settings. 3 kW suits a domestic soffit height; confirm clearances. The open pool surround is not sized. Brisbane winter evenings taken as mild. Owner name and street address cropped out. Indicative only."
+}

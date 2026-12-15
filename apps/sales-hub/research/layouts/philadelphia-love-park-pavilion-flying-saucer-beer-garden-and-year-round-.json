@@ -1,0 +1,168 @@
+{
+ "id": "philadelphia-love-park-pavilion-flying-saucer-beer-garden-and-year-round-",
+ "name": "LOVE Park pavilion ('flying saucer') beer garden and year-round restaurant",
+ "city": "philadelphia",
+ "market": "us",
+ "image": "philadelphia-love-park-pavilion-flying-saucer-beer-garden-and-year-round-.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://media.nbcphiladelphia.com/2026/02/saucer.jpg",
+ "image_page_url": "https://www.nbcphiladelphia.com/news/local/broad-street-brewing-to-open-beer-garden-at-love-parks-saucer-city-says/4425624/",
+ "image_credit": "Photo: NBC10 Philadelphia (the LOVE Park 'saucer' pavilion)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Terrace ring under the saucer roof overhang (front half shown)",
+   "polygon": [
+    [
+     0.8821,
+     0.6345
+    ],
+    [
+     0.8693,
+     0.6497
+    ],
+    [
+     0.8307,
+     0.6624
+    ],
+    [
+     0.7693,
+     0.6751
+    ],
+    [
+     0.6893,
+     0.684
+    ],
+    [
+     0.5964,
+     0.6891
+    ],
+    [
+     0.4964,
+     0.6916
+    ],
+    [
+     0.3964,
+     0.6891
+    ],
+    [
+     0.3036,
+     0.684
+    ],
+    [
+     0.2236,
+     0.6751
+    ],
+    [
+     0.1621,
+     0.6624
+    ],
+    [
+     0.1236,
+     0.6497
+    ],
+    [
+     0.1107,
+     0.6345
+    ]
+   ],
+   "area_ft2": 1775,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 16,
+   "calc": "1775 ÷ (160 × 1.0 × 0.7) = 15.8 → 16",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.8307,
+     "y": 0.3058,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8179,
+     "y": 0.3287,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7929,
+     "y": 0.349,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7557,
+     "y": 0.368,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7093,
+     "y": 0.3845,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.655,
+     "y": 0.3972,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5936,
+     "y": 0.4061,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5293,
+     "y": 0.4112,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4636,
+     "y": 0.4112,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3993,
+     "y": 0.4061,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3379,
+     "y": 0.3972,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2836,
+     "y": 0.3845,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2371,
+     "y": 0.368,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2,
+     "y": 0.349,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.175,
+     "y": 0.3287,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1621,
+     "y": 0.3058,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 16,
+ "confidence": "low",
+ "notes": "Laid out on a news photo of the LOVE Park pavilion, not a drawing. The saucer's wide roof overhangs a raised terrace that rings the glass drum; that ring is the natural year-round seating. Only the half facing the camera is laid out: about 165 m2, estimated from an overall roof of roughly 26 m across over a drum of roughly 16 m (both read from the photo, not measured). Tungsten 6 kW recessed in the soffit on one ring between the glass and the rim; the far half would take about the same again. The open lawn and terrace beer garden around the pavilion (about 250 seats reported) are not sized here. Philadelphia winter evenings: cold. The pavilion is city-owned; fixings into the soffit need the city's approval."
+}

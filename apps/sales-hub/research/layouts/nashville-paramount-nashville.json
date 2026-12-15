@@ -1,0 +1,98 @@
+{
+ "id": "nashville-paramount-nashville",
+ "name": "Paramount",
+ "city": "nashville",
+ "market": "us",
+ "image": "nashville-paramount-nashville.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://img.bdcnetwork.com/files/base/ebm/bdcnetwork/image/2024/10/67180bdf180f6a79008ad56d-3_paramount20tower_28c2920goettsch20partners.png",
+ "image_page_url": "https://www.bdcnetwork.com/60-stories-paramount-multifamily-development-will-stand-nashvilles-tallest-high-rise",
+ "image_credit": "Rendering © Goettsch Partners, published by Building Design + Construction",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Amenity-deck fire-pit seating along the pool's front edge",
+   "polygon": [
+    [
+     0.2786,
+     0.6171
+    ],
+    [
+     0.4,
+     0.6057
+    ],
+    [
+     0.5,
+     0.6857
+    ],
+    [
+     0.6429,
+     0.6743
+    ],
+    [
+     0.6643,
+     0.8
+    ],
+    [
+     0.5143,
+     0.8
+    ],
+    [
+     0.4429,
+     0.7314
+    ],
+    [
+     0.3,
+     0.6857
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.7225,
+   "count": 6,
+   "calc": "900 ÷ (215 × 0.85 × 0.85) = 5.8 → 6",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.3,
+     "y": 0.64,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3893,
+     "y": 0.6457,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3429,
+     "y": 0.7029,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4571,
+     "y": 0.7143,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5714,
+     "y": 0.7314,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.8,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 16
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Laid out on Goettsch Partners' rendering of the pool deck on the Paramount podium (60 storeys, Nashville). Only the two fire-pit lounge groups along the front of the deck are laid out, about 900 sq ft and some 16 seats, estimated from the furniture; the loungers, the pool and the shaded cabanas at the back are not. With no structure over this edge, freestanding gas is placed around the groups, clear of the glass rail and the fire tables. Nashville evenings treated as cool."
+}

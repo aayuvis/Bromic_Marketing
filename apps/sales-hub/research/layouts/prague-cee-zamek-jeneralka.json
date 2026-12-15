@@ -1,0 +1,117 @@
+{
+ "id": "prague-cee-zamek-jeneralka",
+ "name": "zámek Jenerálka",
+ "city": "prague",
+ "market": "cee",
+ "image": "prague-cee-zamek-jeneralka.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://praha.camp/img/cache/2880/9495fa81e2a097dfdc86ac6cb99e6beba0a15ded09b1789f80a5c8500faff804",
+ "image_page_url": "https://praha.camp/en/prague-tomorrow/project/zamek-jeneralka",
+ "image_credit": "KKCG Real Estate Group, via CAMP Praha (praha.camp)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Chateau terrace behind the balustrade (estimate)",
+   "polygon": [
+    [
+     0.08,
+     0.7
+    ],
+    [
+     0.51,
+     0.7
+    ],
+    [
+     0.51,
+     0.79
+    ],
+    [
+     0.08,
+     0.79
+    ]
+   ],
+   "area_ft2": 1300,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.722,
+   "count": 13,
+   "calc": "1,300 ÷ (143 × 0.85 × 0.85) = 12.6 → 13",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.17,
+     "y": 0.715,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.197,
+     "y": 0.715,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.223,
+     "y": 0.715,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.249,
+     "y": 0.715,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.276,
+     "y": 0.715,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.302,
+     "y": 0.715,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.329,
+     "y": 0.715,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.356,
+     "y": 0.715,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.382,
+     "y": 0.715,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.408,
+     "y": 0.715,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.435,
+     "y": 0.715,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.462,
+     "y": 0.715,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.488,
+     "y": 0.715,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "Developer visualisation seen from below the terrace, so the terrace floor is not visible and there is no scale. The raised chateau terrace behind the brick balustrade is estimated at about 25 m along the facades by 5 m deep (about 1,300 ft2), open. Platinum heaters wall-mounted on the chateau facade above the ground-floor windows, aimed out over the terrace seating; spacing to set on the terrace plan. The glass pavilion is an interior and its overhang is not sized; the gardens are left out. Prague heating evenings treated as cool. Listed facade: fixings to agree with the heritage authority."
+}

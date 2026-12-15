@@ -1,0 +1,71 @@
+{
+ "id": "dusseldorf-pulsar",
+ "name": "Pulsar (offices, 110 serviced apartments, fitness)",
+ "city": "dusseldorf",
+ "market": "de",
+ "image": "dusseldorf-pulsar.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.duesseldorf-realestate.de/fileadmin/dre/media2/immobilienmarkt/80_Br_B%C3%BCrobauprojekte_A4quer_web_bf.pdf",
+ "image_page_url": "https://www.duesseldorf-realestate.de/fileadmin/dre/media2/immobilienmarkt/80_Br_B%C3%BCrobauprojekte_A4quer_web_bf.pdf",
+ "image_credit": "Pulsar roof terrace visualisation (© Atenor/AVP Becker), Düsseldorf office projects brochure p. 25, cropped",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Roof terrace lounge (skyline side)",
+   "polygon": [
+    [
+     0,
+     0.66
+    ],
+    [
+     0.365,
+     0.6
+    ],
+    [
+     0.5839,
+     0.6
+    ],
+    [
+     0.5839,
+     0.92
+    ],
+    [
+     0,
+     0.94
+    ]
+   ],
+   "area_ft2": 300,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 3,
+   "calc": "300 ÷ (143 × 0.85 × 0.85) = 2.9 → 3",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.0304,
+     "y": 0.51,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.365,
+     "y": 0.56,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5961,
+     "y": 0.58,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 3,
+ "confidence": "low",
+ "notes": "Brochure visualisation of one of the two skyline roof terraces: an open lounge with sofas, an umbrella and planters. Area of the lounge in view (about 300 ft²) is an estimate from the furniture. Open roof with no structure, so post-mounted Platinum at the edges of the seating, clear of the umbrella. The second terrace and the courtyard are not sized here. Indicative layout, not a design."
+}

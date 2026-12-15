@@ -1,0 +1,140 @@
+{
+ "id": "miami-1600-edgewater",
+ "name": "1600 Edgewater",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-1600-edgewater.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://floridayimby.com/wp-content/uploads/2026/08/IMG_5135.jpeg",
+ "image_page_url": "https://floridayimby.com/2026/08/41598.html",
+ "image_credit": "Rooftop pool deck rendering by Kobi Karp for Sabet, published by Florida YIMBY",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Pool-deck walkway along the glazed amenity wall (west side)",
+   "polygon": [
+    [
+     0.1506,
+     0.7507
+    ],
+    [
+     0.3313,
+     0.5898
+    ],
+    [
+     0.3614,
+     0.5898
+    ],
+    [
+     0.241,
+     0.8579
+    ],
+    [
+     0.0452,
+     0.8713
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "600 ÷ (130 × 0.85 × 1.0) = 5.4 → 6",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.3916,
+     "y": 0.3646,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.369,
+     "y": 0.3512,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.3389,
+     "y": 0.3351,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.3012,
+     "y": 0.315,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.256,
+     "y": 0.2882,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.2108,
+     "y": 0.2614,
+     "angle_deg": 135
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pergola lounge at the far end of the pool deck",
+   "polygon": [
+    [
+     0.3614,
+     0.4692
+    ],
+    [
+     0.5422,
+     0.4692
+    ],
+    [
+     0.5497,
+     0.5898
+    ],
+    [
+     0.3614,
+     0.5898
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 4,
+   "calc": "400 ÷ (130 × 1.0 × 1.0) = 3.1 → 4",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.3916,
+     "y": 0.4718,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4367,
+     "y": 0.4718,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4819,
+     "y": 0.4718,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5271,
+     "y": 0.4718,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Laid out on the published rooftop rendering, not a scaled drawing. Areas are estimates from the loungers and the pool. The walkway along the glazed amenity wall is mostly beyond the roof overhang, so it is taken as open, with Tungsten 4 kW mounted high on the facade under the overhang edge, aimed down over the walkway; the far-end lounge sits under white pergolas (partly covered), with Tungsten surface-mounted on the pergola beams. Biscayne Bay is close, so the Coastal variant is used. Loungers in the open sun are not heated. The rooftop restaurant terrace named in the research is not in this view. Miami heating evenings treated as mild. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

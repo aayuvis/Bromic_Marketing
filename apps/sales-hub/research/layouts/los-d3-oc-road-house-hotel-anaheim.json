@@ -1,0 +1,72 @@
+{
+ "id": "los-d3-oc-road-house-hotel-anaheim",
+ "name": "Road House Hotel Anaheim",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-d3-oc-road-house-hotel-anaheim.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://mickeyvisit.com/wp-content/uploads/2025/09/Road-House-Hotel-model-1536x945.png",
+ "image_page_url": "https://mickeyvisit.com/new-hotel-near-disneyland-construction-september-9-2025/",
+ "image_credit": "3D model image from the construction permit file (RH Anaheim Barn, LLC), published by MickeyVisit; cropped to the roof deck",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Rooftop bar under the timber pergola beside the pool deck",
+   "polygon": [
+    [
+     0.3419,
+     0.3167
+    ],
+    [
+     0.5403,
+     0.3267
+    ],
+    [
+     0.5403,
+     0.5667
+    ],
+    [
+     0.3419,
+     0.5933
+    ]
+   ],
+   "area_ft2": 344,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1,
+   "count": 4,
+   "calc": "344 ÷ (100 × 1.0 × 1.0) = 3.4 → 4",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.371,
+     "y": 0.34,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4194,
+     "y": 0.3433,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4677,
+     "y": 0.3467,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5129,
+     "y": 0.3533,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "low",
+ "notes": "Laid out on a low-resolution 3D model view from the permit file, not a scaled drawing; the crop shows the sixth-floor roof deck. The bar under the timber pergola is taken as about 8 m by 4 m (32 m², estimated from the window bays below); Tungsten heaters fix to the pergola beams over the bar seating. The open deck around the pool is left out, and nothing goes over the water. Anaheim evenings are treated as mild. Confirm the pergola size and bar layout with the roof plan."
+}

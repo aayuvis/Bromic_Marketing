@@ -1,0 +1,108 @@
+{
+ "id": "queenstown-st-regis-queenstown",
+ "name": "The St. Regis Queenstown",
+ "city": "queenstown",
+ "market": "nz",
+ "image": "queenstown-st-regis-queenstown.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://jetsetmag.com/wp-content/uploads/2026/03/rendering-st-regis-queenstown-790x528-2.webp",
+ "image_page_url": "https://jetsetmag.com/travel/resorts-and-spas/st-regis-to-debut-in-new-zealand-with-luxury-queenstown-hotel-opening-in-2027/",
+ "image_credit": "Rendering of The St. Regis Queenstown (Marriott International), via Jetset Magazine",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Top-floor terrace under the curved roof overhang",
+   "polygon": [
+    [
+     0.265,
+     0.3117
+    ],
+    [
+     0.35,
+     0.2768
+    ],
+    [
+     0.4667,
+     0.2681
+    ],
+    [
+     0.5833,
+     0.2993
+    ],
+    [
+     0.6042,
+     0.3392
+    ],
+    [
+     0.4667,
+     0.3267
+    ],
+    [
+     0.35,
+     0.3342
+    ],
+    [
+     0.265,
+     0.3616
+    ]
+   ],
+   "area_ft2": 850,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 8,
+   "calc": "850 ÷ (160 × 1.0 × 0.7) = 7.6 → 8",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.2792,
+     "y": 0.3092,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.3208,
+     "y": 0.2905,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.3667,
+     "y": 0.2768,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4125,
+     "y": 0.2706,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4583,
+     "y": 0.2681,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.5042,
+     "y": 0.2743,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.5458,
+     "y": 0.2855,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.5833,
+     "y": 0.2993,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 8,
+ "confidence": "low",
+ "notes": "Marriott's published rendering. The top floor carries a glazed terrace under the curved roof's deep overhang; which venue uses it (bar or event pre-function) is not published. Area is an estimate read from the rendering (no scale). Tungsten heaters surface-mounted to the overhang soffit; Queenstown evenings are cold most of the year, so the climate factor is 0.7."
+}

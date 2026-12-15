@@ -1,0 +1,90 @@
+{
+ "id": "san-stonebrae-clubhouse",
+ "name": "Stonebrae Country Club permanent clubhouse",
+ "city": "san-francisco-bay-area",
+ "market": "us",
+ "image_kind": "photo",
+ "image_source_url": "https://lusardi.wpenginepowered.com/wp-content/uploads/2021/09/0585_d810a_Stonebrae_Country_Club_Hayward_Commercial_Architecture_Photography_pan-1024x980.jpg",
+ "image_page_url": "https://lusardi.com/?p=6951",
+ "image_credit": "Stonebrae Country Club clubhouse terrace, project photograph (Lusardi Construction)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Clubhouse dining terrace in front of the timber-lined porch",
+   "polygon": [
+    [
+     0,
+     0.76
+    ],
+    [
+     0.15,
+     0.76
+    ],
+    [
+     0.8,
+     0.74
+    ],
+    [
+     1,
+     0.74
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.2,
+     "y": 0.3,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.42,
+     "y": 0.33,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.64,
+     "y": 0.33,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.03,
+     "y": 0.42,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.92,
+     "y": 0.42,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.82,
+     "y": 0.42,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "calc": "600 ÷ (143 × 0.85 × 0.85) = 5.8 → 6",
+   "seats": null,
+   "factor": 0.722,
+   "count": 6
+  }
+ ],
+ "confidence": "medium",
+ "notes": "Builder's photograph of the finished clubhouse terrace: dining tables with fire tables on an open deck in front of a tall timber-lined porch. Area is an estimate from the photo (no scale). Three heaters on the porch fascia and soffit edge, three on the flanking walls, all angled down over the tables. Lusardi's project page and Wikipedia indicate the clubhouse opened in 2014, so this is a retrofit opportunity rather than a new build.",
+ "total_heaters": 6,
+ "image": "san-stonebrae-clubhouse.jpg"
+}

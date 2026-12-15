@@ -1,0 +1,168 @@
+{
+ "id": "atlanta-medley-hotel-johns-creek",
+ "name": "Medley boutique hotel (Tribute Portfolio) with Chops Lobster Bar",
+ "city": "atlanta",
+ "market": "us",
+ "image": "atlanta-medley-hotel-johns-creek.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://atlanta.urbanize.city/sites/default/files/styles/2018_article_image_1140x538_retina/public/background/2026-09/The%20Hotel%20at%20Medley%20.png?itok=oUi5xkz5",
+ "image_page_url": "https://atlanta.urbanize.city/post/medley-chops-steakhouse-marriott-hotel-johns-creek-first-otp-location-anchor",
+ "image_credit": "The Hotel at Medley plaza rendering (developer, via Urbanize Atlanta)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Hotel restaurant and café patio (under the canopy)",
+   "polygon": [
+    [
+     0.1893,
+     0.5295
+    ],
+    [
+     0.3214,
+     0.5219
+    ],
+    [
+     0.325,
+     0.6354
+    ],
+    [
+     0.1893,
+     0.6505
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "600 ÷ (130 × 1.0 × 0.85) = 5.4 → 6",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.2065,
+     "y": 0.5318,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2268,
+     "y": 0.5303,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.247,
+     "y": 0.5287,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2673,
+     "y": 0.5272,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2875,
+     "y": 0.5257,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3077,
+     "y": 0.5242,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Plaza dining patio (red umbrellas)",
+   "polygon": [
+    [
+     0,
+     0.9985
+    ],
+    [
+     0.1286,
+     0.9985
+    ],
+    [
+     0.1536,
+     0.8472
+    ],
+    [
+     0.2036,
+     0.6808
+    ],
+    [
+     0.1714,
+     0.6808
+    ],
+    [
+     0.1071,
+     0.7867
+    ],
+    [
+     0,
+     0.9077
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 8,
+   "calc": "900 ÷ (143 × 1.0 × 0.85) = 7.4 → 8",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.0181,
+     "y": 0.7131,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.04,
+     "y": 0.6931,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0618,
+     "y": 0.673,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0837,
+     "y": 0.653,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1056,
+     "y": 0.6329,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1275,
+     "y": 0.6129,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1493,
+     "y": 0.5929,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1712,
+     "y": 0.5728,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 14,
+ "confidence": "low",
+ "notes": "Rendering of Medley's central plaza with the hotel's ground-floor restaurant and café facing it under a canopy, and a dining patio with red umbrellas on the left. Tungsten 4000W surface-mounted under the hotel canopy; Platinum 4500W wall-mounted on the left building above the umbrella patio. The render does not say which tenant runs the left patio; the hotel pool or amenity deck is not shown. Areas are estimates (no scale)."
+}

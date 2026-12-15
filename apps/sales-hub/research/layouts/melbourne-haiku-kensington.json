@@ -1,0 +1,182 @@
+{
+ "id": "melbourne-haiku-kensington",
+ "name": "Haiku Kensington build-to-rent",
+ "city": "melbourne",
+ "market": "au",
+ "image": "melbourne-haiku-kensington.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://s7d9.scene7.com/is/image/greystarprod/Kensington%20Render%20(1)",
+ "image_page_url": "https://www.greystar.com/business/about-greystar/newsroom/greystars-investment-in-australian-rental-housing",
+ "image_credit": "Kensington courtyard render published by Greystar",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Plunge pool deck beside the cabin",
+   "polygon": [
+    [
+     0.5,
+     0.5625
+    ],
+    [
+     0.5686,
+     0.523
+    ],
+    [
+     0.625,
+     0.5147
+    ],
+    [
+     0.7064,
+     0.5551
+    ],
+    [
+     0.675,
+     0.5956
+    ],
+    [
+     0.6,
+     0.6112
+    ],
+    [
+     0.5,
+     0.5956
+    ]
+   ],
+   "area_ft2": 450,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 5,
+   "calc": "450 ÷ (143 × 0.85 × 0.85) = 4.4 → 5",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.5129,
+     "y": 0.523,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.55,
+     "y": 0.5129,
+     "angle_deg": 60
+    },
+    {
+     "x": 0.5871,
+     "y": 0.4853,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6629,
+     "y": 0.4807,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.625,
+     "y": 0.5625,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Barbecue pergola at the end of the courtyard",
+   "polygon": [
+    [
+     0.7279,
+     0.4982
+    ],
+    [
+     0.8186,
+     0.4908
+    ],
+    [
+     0.825,
+     0.523
+    ],
+    [
+     0.7314,
+     0.5312
+    ]
+   ],
+   "area_ft2": 250,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 0.85,
+   "count": 3,
+   "calc": "250 ÷ (100 × 1.0 × 0.85) = 2.9 → 3",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.7471,
+     "y": 0.4825,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7779,
+     "y": 0.4825,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8093,
+     "y": 0.4853,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pergola seat beside the lawn (right)",
+   "polygon": [
+    [
+     0.8407,
+     0.6994
+    ],
+    [
+     0.9,
+     0.6994
+    ],
+    [
+     0.9,
+     0.9246
+    ],
+    [
+     0.8407,
+     0.9246
+    ]
+   ],
+   "area_ft2": 150,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 0.85,
+   "count": 2,
+   "calc": "150 ÷ (100 × 1.0 × 0.85) = 1.8 → 2",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.8686,
+     "y": 0.7279,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8721,
+     "y": 0.8125,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Laid out on Greystar's published courtyard render, not a scaled drawing; all areas are estimates from the furniture and paving. The plunge-pool deck is open, with Platinum on the brick wall, the cabin front and a post at the glass screen. The barbecue pergola and the timber pergola seat by the lawn are partly covered, with Tungsten fixed to the pergola beams. The lawn, yoga lawn and paths are not laid out. Melbourne heating evenings treated as cool. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

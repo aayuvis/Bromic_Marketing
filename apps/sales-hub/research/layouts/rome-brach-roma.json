@@ -1,0 +1,90 @@
+{
+ "id": "rome-brach-roma",
+ "name": "Brach Roma",
+ "city": "rome",
+ "market": "it",
+ "image": "rome-brach-roma.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://i0.wp.com/rumemagazine.com/wp-content/uploads/2026/04/1-1.jpg",
+ "image_page_url": "https://rumemagazine.com/hotels/brach-roma-rome-2027/",
+ "image_credit": "Brach Roma (Evok Collection) visualisation, via RUME Magazine",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Restaurant patio (courtyard under the tree, seen from the restaurant)",
+   "polygon": [
+    [
+     0.28,
+     0.86
+    ],
+    [
+     0.8,
+     0.88
+    ],
+    [
+     0.79,
+     0.58
+    ],
+    [
+     0.7,
+     0.55
+    ],
+    [
+     0.45,
+     0.56
+    ],
+    [
+     0.3,
+     0.6
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 6,
+   "calc": "600 ÷ (143 × 0.85 × 0.85) = 5.8 → 6",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.33,
+     "y": 0.43,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4,
+     "y": 0.44,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.45,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6,
+     "y": 0.46,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7,
+     "y": 0.45,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.76,
+     "y": 0.47,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 30
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Placed on the hotel's interior visualisation looking out to the courtyard patio, in perspective; no scale. The patio's size is not published: about 30 seats are estimated from the tables shown and the courtyard's visible extent, so 30 x 20 = 600 ft2 (estimate). Open courtyard; heaters on the brick courtyard walls and arcade above head height, clear of the tree canopy and the string lights. A finish to suit the Starck interior (black or a custom colour) would matter here. Rome evenings in the heating months taken as cool. The rooftop and the guest-room terraces are other zones, not drawn."
+}

@@ -1,0 +1,175 @@
+{
+ "id": "munich-res-isar-gaerten",
+ "name": "ISAR GÄRTEN, Herzogpark",
+ "city": "munich",
+ "market": "de",
+ "image": "munich-res-isar-gaerten.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.riedel-immobilien.de/wAssets/img/projekte/isar-gaerten-klassische-eleganz-im-noblen-herzogpark/bilder/sudansicht-stadtvilla-1.jpg",
+ "image_page_url": "https://riedel-immobilien.de/en/properties/new-developments/isar-gaerten-classic-elegance-in-the-prestigious-herzogpark-seven-exquisite-homes-ready-for-first-time-occupants.php",
+ "image_credit": "Riedel Immobilien marketing visualisation (south elevation, town villa)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Garden-level dining terrace",
+   "polygon": [
+    [
+     0.0107,
+     0.9571
+    ],
+    [
+     0.0786,
+     0.9057
+    ],
+    [
+     0.525,
+     0.9057
+    ],
+    [
+     0.5286,
+     0.9571
+    ]
+   ],
+   "area_ft2": 320,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 4,
+   "calc": "320 ÷ (160 × 0.85 × 0.7) = 3.4 → 4",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1429,
+     "y": 0.6163,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2571,
+     "y": 0.6163,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3714,
+     "y": 0.6163,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4929,
+     "y": 0.6163,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "First-floor terrace (west)",
+   "polygon": [
+    [
+     0.0964,
+     0.5702
+    ],
+    [
+     0.1321,
+     0.4909
+    ],
+    [
+     0.4571,
+     0.4909
+    ],
+    [
+     0.4643,
+     0.5702
+    ]
+   ],
+   "area_ft2": 250,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 3,
+   "calc": "250 ÷ (160 × 0.85 × 0.7) = 2.6 → 3",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.2107,
+     "y": 0.4073,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3607,
+     "y": 0.3751,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4429,
+     "y": 0.3751,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Second-floor terrace (centre)",
+   "polygon": [
+    [
+     0.3464,
+     0.3183
+    ],
+    [
+     0.3714,
+     0.2529
+    ],
+    [
+     0.7214,
+     0.2529
+    ],
+    [
+     0.7429,
+     0.3183
+    ]
+   ],
+   "area_ft2": 350,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 4,
+   "calc": "350 ÷ (160 × 0.85 × 0.7) = 3.7 → 4",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.4286,
+     "y": 0.1951,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5143,
+     "y": 0.1951,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6,
+     "y": 0.1951,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6857,
+     "y": 0.1951,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Developer's south-elevation visualisation of one town villa. No plans or scale published; terrace areas are estimates from the render (garden terrace about 30 m², upper terraces 23–33 m²). Heaters wall-mounted on the facade above each terrace's glazing, aimed over the seating. The penthouse roof terrace is mostly planted in the render and is left out until its layout is known. Munich evenings taken as cold."
+}

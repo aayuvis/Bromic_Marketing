@@ -1,0 +1,126 @@
+{
+ "id": "houston-ritz-carlton-2120-post-oak",
+ "name": "The Ritz-Carlton Houston and Residences",
+ "city": "houston",
+ "market": "us",
+ "image": "houston-ritz-carlton-2120-post-oak.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://media.assettype.com/resident/2026-03-06/qvbc6nxb/Copy-of-The-Ritz-Carlton-Residences-HoustonHotel-Courtyard-and-PoolThe-Boundary.jpg",
+ "image_page_url": "https://resident.com/press-releases/2026/03/06/a-new-landmark-rises-public-sales-launch-for-the-ritz-carlton-residences-houston",
+ "image_credit": "Rendering of the hotel courtyard and pool, The Boundary, published by Resident",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Poolside cabanas, left (covered pergola cabanas)",
+   "polygon": [
+    [
+     0,
+     0.5405
+    ],
+    [
+     0.2,
+     0.5405
+    ],
+    [
+     0.2042,
+     0.6757
+    ],
+    [
+     0,
+     0.6982
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1.1,
+   "count": 4,
+   "calc": "400 ÷ (100 × 1.1 × 1.0) = 3.6 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.025,
+     "y": 0.518,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.075,
+     "y": 0.5255,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.125,
+     "y": 0.5285,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.175,
+     "y": 0.533,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Poolside cabanas, right (covered pergola cabanas)",
+   "polygon": [
+    [
+     0.8,
+     0.5405
+    ],
+    [
+     1,
+     0.5255
+    ],
+    [
+     1,
+     0.6982
+    ],
+    [
+     0.8,
+     0.6757
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1.1,
+   "count": 4,
+   "calc": "400 ÷ (100 × 1.1 × 1.0) = 3.6 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.825,
+     "y": 0.533,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.875,
+     "y": 0.5285,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.925,
+     "y": 0.5225,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.975,
+     "y": 0.518,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 8,
+ "confidence": "low",
+ "notes": "Laid out on The Boundary's rendering of the hotel courtyard and pool (the pool deck is reported on level 9 of the 45-storey tower). Only the covered cabanas either side of the pool are laid out, about 400 sq ft a side, estimated from the loungers and umbrellas; the open loungers by the water are left unheated. Tungsten 3000 W recessed into each cabana roof. Houston evenings treated as mild. Angle 90 = facing down into the image."
+}

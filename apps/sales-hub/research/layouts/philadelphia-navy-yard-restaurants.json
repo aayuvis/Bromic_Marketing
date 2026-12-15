@@ -1,0 +1,113 @@
+{
+ "id": "philadelphia-navy-yard-restaurants",
+ "name": "Navy Yard restaurants at AVE Normandy and AVE Constitution (40K SF retail)",
+ "city": "philadelphia",
+ "market": "us",
+ "image": "philadelphia-navy-yard-restaurants.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://a-us.storyblok.com/f/571151439874644/2000x1500/b8e3c8f2b4/philadelphia-navy-yard-building.jpeg",
+ "image_page_url": "https://www.bisnow.com/news/philadelphia/mixed-use/navy-yard-restaurants-apartments-korman",
+ "image_credit": "AVE Navy Yard pool courtyard (photo published by Bisnow)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Pool-deck lounge and dining terrace",
+   "polygon": [
+    [
+     0.1286,
+     0.6286
+    ],
+    [
+     0.2714,
+     0.619
+    ],
+    [
+     0.4,
+     0.8381
+    ],
+    [
+     0.7929,
+     0.8
+    ],
+    [
+     0.8429,
+     0.9143
+    ],
+    [
+     0.8429,
+     1
+    ],
+    [
+     0.0143,
+     1
+    ],
+    [
+     0.0143,
+     0.7238
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 9,
+   "calc": "900 ÷ (143 × 0.85 × 0.85) = 8.7 → 9",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.0736,
+     "y": 0.7143,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1921,
+     "y": 0.7143,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.31,
+     "y": 0.7143,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0736,
+     "y": 0.9048,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1921,
+     "y": 0.9048,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.31,
+     "y": 0.9048,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4286,
+     "y": 0.9048,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5471,
+     "y": 0.9048,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.665,
+     "y": 0.9048,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Photo of the AVE Navy Yard residents' pool courtyard, the building that holds the restaurant space. The restaurants' own patios are not shown in any open image found; this zone is the open lounge and dining terrace beside the pool, about 900 sq ft, an estimate from the photo. Open to the sky, so Platinum 4500W on posts along the terrace edge. Which building (AVE Normandy or AVE Constitution) the photo shows is not stated by the source."
+}

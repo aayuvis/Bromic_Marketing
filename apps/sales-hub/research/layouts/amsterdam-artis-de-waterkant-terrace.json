@@ -1,0 +1,142 @@
+{
+ "id": "amsterdam-artis-de-waterkant-terrace",
+ "name": "ARTIS restaurant De Waterkant terrace",
+ "city": "amsterdam",
+ "market": "nl",
+ "image": "amsterdam-artis-de-waterkant-terrace.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://www.artis.nl/media/3iedvhyn/de-waterkant.jpg",
+ "image_page_url": "https://www.artis.nl/en/plan-your-visit/refreshments/de-waterkant",
+ "image_credit": "Photo of De Waterkant, ARTIS",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "De Waterkant terrace along the glass facade",
+   "polygon": [
+    [
+     0.3357,
+     0.6324
+    ],
+    [
+     0.4286,
+     0.6431
+    ],
+    [
+     0.7143,
+     0.686
+    ],
+    [
+     1,
+     0.7503
+    ],
+    [
+     1,
+     0.911
+    ],
+    [
+     0.8929,
+     0.8896
+    ],
+    [
+     0.6857,
+     0.8253
+    ],
+    [
+     0.4571,
+     0.7074
+    ],
+    [
+     0.3357,
+     0.6645
+    ]
+   ],
+   "area_ft2": 1399,
+   "area_basis": "research",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 14,
+   "calc": "1399 ÷ (143 × 0.85 × 0.85) = 13.5 → 14",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.4286,
+     "y": 0.6002,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.4714,
+     "y": 0.6077,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.5143,
+     "y": 0.6163,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.5571,
+     "y": 0.6249,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.6,
+     "y": 0.6334,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.6429,
+     "y": 0.642,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.6857,
+     "y": 0.6495,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.7286,
+     "y": 0.6581,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.7714,
+     "y": 0.6667,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.8143,
+     "y": 0.6752,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.8571,
+     "y": 0.6838,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.9,
+     "y": 0.6913,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.9429,
+     "y": 0.6999,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.9857,
+     "y": 0.7085,
+     "angle_deg": 110
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 14,
+ "confidence": "medium",
+ "notes": "Laid out on ARTIS's own photo of the existing De Waterkant terrace, which the 2026 permit notice says is being structurally altered, so the new layout may differ. The terrace is listed at 130 m2 for up to 150 people (venue listing). It is open apart from umbrellas, so Platinum is wall-mounted high on the timber facade columns along the terrace, aimed out over the tables and clear of the umbrellas. Amsterdam evenings treated as cool. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

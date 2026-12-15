@@ -1,0 +1,213 @@
+{
+ "id": "sydney-crossroads-hotel-refurbishment-and-short-stay-wing",
+ "name": "Crossroads Hotel refurbishment and short-stay wing",
+ "city": "sydney",
+ "market": "au",
+ "image": "sydney-crossroads-hotel-refurbishment-and-short-stay-wing.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://apps.planningportal.nsw.gov.au/prweb/PRRestService/DocMgmt/v1/PublicDocuments/DATA-WORKATTACH-FILE%20PEC-DPE-EP-WORK%20PPSSWC-519!20250820T015342.586%20GMT",
+ "image_page_url": "https://www.planningportal.nsw.gov.au/planning-panel/alterations-and-additions-existing-pub-crossroads-hotel",
+ "image_credit": "Ground Floor General Arrangement Plan DA1-1102, H&E Architects for Sonnel Hospitality (Attachment C, PPSSWC-519)",
+ "scale_known": true,
+ "image_width_ft": 316.8,
+ "image_height_ft": 221.8,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Beer Garden (new external dining with retractable roof, keynote 5)",
+   "polygon": [
+    [
+     0.2514,
+     0.2041
+    ],
+    [
+     0.5036,
+     0.2041
+    ],
+    [
+     0.5036,
+     0.3265
+    ],
+    [
+     0.2514,
+     0.3265
+    ]
+   ],
+   "area_ft2": 2170,
+   "area_basis": "dimensions",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 1,
+   "count": 14,
+   "calc": "2170 ÷ (160 × 1.0 × 1.0) = 13.6 → 14",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.2707,
+     "y": 0.2316,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3086,
+     "y": 0.2316,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3464,
+     "y": 0.2316,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.385,
+     "y": 0.2316,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4229,
+     "y": 0.2316,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4607,
+     "y": 0.2316,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4993,
+     "y": 0.2316,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2707,
+     "y": 0.2857,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3086,
+     "y": 0.2857,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3464,
+     "y": 0.2857,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.385,
+     "y": 0.2857,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4229,
+     "y": 0.2857,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4607,
+     "y": 0.2857,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4993,
+     "y": 0.2857,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Lounge Garden (new external dining with retractable roof, keynote 5)",
+   "polygon": [
+    [
+     0.2943,
+     0.6704
+    ],
+    [
+     0.5036,
+     0.6704
+    ],
+    [
+     0.5036,
+     0.7878
+    ],
+    [
+     0.2943,
+     0.7878
+    ]
+   ],
+   "area_ft2": 1726,
+   "area_basis": "dimensions",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 1,
+   "count": 11,
+   "calc": "1726 ÷ (160 × 1.0 × 1.0) = 10.8 → 11",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.3129,
+     "y": 0.6969,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.35,
+     "y": 0.6969,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3871,
+     "y": 0.6969,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4243,
+     "y": 0.6969,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4614,
+     "y": 0.6969,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4986,
+     "y": 0.6969,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.35,
+     "y": 0.75,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3871,
+     "y": 0.75,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4243,
+     "y": 0.75,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4614,
+     "y": 0.75,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4986,
+     "y": 0.75,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 25,
+ "confidence": "high",
+ "notes": "Laid out on the DA ground floor plan (DA1-1102) from the planning panel record. Scale from the structural grid (4,070 mm bays, grid 1 to 17 = 69.8 m). Both gardens are marked as new external dining with a retractable roof over (keynote 5), so they are taken as partly covered, with Tungsten 6 kW surface-mounted to the retractable-roof structure in an even grid over the tables. The Kids Area by the cafe and the Level 1 function terrace are not laid out. Sydney heating evenings treated as mild. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

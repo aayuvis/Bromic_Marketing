@@ -1,0 +1,107 @@
+{
+ "id": "miami-br-cipriani",
+ "name": "Cipriani Residences Miami",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-br-cipriani.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://floridayimby.com/wp-content/uploads/2026/04/EXT05_Pool_E3-2.jpg",
+ "image_page_url": "https://floridayimby.com/2026/04/cipriani-residences-miami-reaches-872-feet-becomes-miamis-tallest-residential-tower.html",
+ "image_credit": "Rendering: Cipriani Residences Miami (Arquitectonica; via Florida YIMBY, April 2026)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Pool bar and lounge under the tower soffit",
+   "polygon": [
+    [
+     0.22,
+     0.47
+    ],
+    [
+     0.82,
+     0.47
+    ],
+    [
+     0.82,
+     0.67
+    ],
+    [
+     0.22,
+     0.67
+    ]
+   ],
+   "area_ft2": 1440,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 11,
+   "calc": "1,440 ÷ (130 × 1.1 × 1) = 10.1 → 11",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.2655,
+     "y": 0.478,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3164,
+     "y": 0.478,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3673,
+     "y": 0.478,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4182,
+     "y": 0.478,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4691,
+     "y": 0.478,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.52,
+     "y": 0.478,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5709,
+     "y": 0.478,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6218,
+     "y": 0.478,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6727,
+     "y": 0.478,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7236,
+     "y": 0.478,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7745,
+     "y": 0.478,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Rendering of the pool deck amenity level. The heated zone is the bar and lounge seating under the tower's soffit, behind the umbrella line; its size is an estimate (about 90 ft along the colonnade × 16 ft deep, ~1,440 ft²) read from the six-column bay, not from a drawing. Heaters recessed in the wood soffit along its edge, one channel each on an Affinity Dimmer. The open, umbrella-shaded pool lounge in front is not sized (Miami evenings mild). Confirm on the amenity-level plans."
+}

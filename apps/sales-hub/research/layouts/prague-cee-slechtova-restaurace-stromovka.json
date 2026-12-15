@@ -1,0 +1,186 @@
+{
+ "id": "prague-cee-slechtova-restaurace-stromovka",
+ "name": "Šlechtova restaurace",
+ "city": "prague",
+ "market": "cee",
+ "image": "prague-cee-slechtova-restaurace-stromovka.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://praha.camp/img/cache/2880/23ab2a3160476ad5d06c94d5ec6d4c90f3ec7c6dd2ab32b8cad0eae940a65551",
+ "image_page_url": "https://praha.camp/en/prague-tomorrow/project/slechtova-restaurace",
+ "image_credit": "Capital City of Prague (MHMP), via CAMP Praha (praha.camp)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Arcade loggia under the balcony (estimate)",
+   "polygon": [
+    [
+     0.462,
+     0.545
+    ],
+    [
+     1,
+     0.545
+    ],
+    [
+     1,
+     0.71
+    ],
+    [
+     0.462,
+     0.71
+    ]
+   ],
+   "area_ft2": 904,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 8,
+   "calc": "904 ÷ (130 × 1.1 × 0.85) = 7.4 → 8",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.5,
+     "y": 0.57,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.57,
+     "y": 0.57,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.64,
+     "y": 0.57,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.71,
+     "y": 0.57,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.78,
+     "y": 0.57,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.85,
+     "y": 0.57,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.92,
+     "y": 0.57,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.98,
+     "y": 0.57,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Garden terrace under market umbrellas (estimate)",
+   "polygon": [
+    [
+     0.16,
+     0.63
+    ],
+    [
+     0.41,
+     0.63
+    ],
+    [
+     0.41,
+     0.715
+    ],
+    [
+     0.16,
+     0.715
+    ]
+   ],
+   "area_ft2": 960,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.85,
+   "count": 12,
+   "calc": "960 ÷ (215 × 1 × 0.85) = 5.3; seats 48 ÷ 4 = 12 → 12",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.18,
+     "y": 0.668,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.222,
+     "y": 0.7,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.264,
+     "y": 0.668,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.306,
+     "y": 0.7,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.348,
+     "y": 0.668,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.39,
+     "y": 0.7,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.201,
+     "y": 0.7,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.243,
+     "y": 0.668,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.285,
+     "y": 0.7,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.327,
+     "y": 0.668,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.369,
+     "y": 0.7,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.411,
+     "y": 0.668,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat On/Off + Bromic Smart-Heat app",
+   "seats": 48
+  }
+ ],
+ "total_heaters": 20,
+ "confidence": "low",
+ "notes": "Perspective view published by the City of Prague on CAMP's project page (photo-real; it may be a visualisation of the finished scheme). No scale: every area is an estimate. Arcade loggia: seven bays visible, assumed about 4 m a bay and 3 m deep (about 904 ft2), covered by the balcony above; heaters surface-mounted in each bay of the arcade ceiling. Garden terrace under market umbrellas: about 48 seats estimated from the umbrellas (960 ft2), no fixed structure, so Tungsten freestanding gas, counted at 4 seats a heater. The first-floor balcony terrace is a further zone if it is used for seating. Prague heating evenings treated as cool. Heater positions are drawn in perspective and are indicative only."
+}

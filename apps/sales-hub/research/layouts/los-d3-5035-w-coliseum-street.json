@@ -1,0 +1,142 @@
+{
+ "id": "los-d3-5035-w-coliseum-street",
+ "name": "5035 W Coliseum Street",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-d3-5035-w-coliseum-street.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://la.urbanize.city/sites/default/files/styles/1140w/public/2024-09/5035%20coliseum%202024%201.jpg?itok=NvlDbTVh",
+ "image_page_url": "https://la.urbanize.city/post/costco-anchored-project-adds-more-housing-5035-coliseum-st-baldwin-hills",
+ "image_credit": "Courtyard rendering published by Urbanize LA",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Bench seating at the back of the courtyard",
+   "polygon": [
+    [
+     0.5614,
+     0.663
+    ],
+    [
+     0.7895,
+     0.6552
+    ],
+    [
+     0.7939,
+     0.7332
+    ],
+    [
+     0.693,
+     0.7457
+    ],
+    [
+     0.5614,
+     0.7332
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 4,
+   "calc": "400 ÷ (143 × 0.85 × 1.0) = 3.3 → 4",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.6184,
+     "y": 0.5803,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6535,
+     "y": 0.5897,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6886,
+     "y": 0.5991,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7237,
+     "y": 0.6084,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Timber lounge deck with fire table",
+   "polygon": [
+    [
+     0.7105,
+     0.7332
+    ],
+    [
+     0.9035,
+     0.7098
+    ],
+    [
+     0.9649,
+     0.7332
+    ],
+    [
+     0.9649,
+     0.8112
+    ],
+    [
+     0.8772,
+     0.8736
+    ],
+    [
+     0.7895,
+     0.8736
+    ],
+    [
+     0.7281,
+     0.8112
+    ]
+   ],
+   "area_ft2": 450,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 4,
+   "calc": "450 ÷ (143 × 0.85 × 1.0) = 3.7 → 4",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.7281,
+     "y": 0.7332,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9211,
+     "y": 0.7098,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9561,
+     "y": 0.8112,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.7719,
+     "y": 0.8658,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 8,
+ "confidence": "low",
+ "notes": "Laid out on the residents' courtyard rendering Urbanize LA published; not a scaled drawing, so both areas are estimates read from the benches, chairs and the deck in the picture. Both seating areas are open: Platinum mounted on the low facade above the back bench seating and on slim posts at the corners of the timber deck, aimed into the chairs. The plaza and restaurant terraces assumed in the research are not in this view. Los Angeles heating evenings treated as mild. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

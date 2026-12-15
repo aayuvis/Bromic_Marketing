@@ -1,0 +1,221 @@
+{
+ "id": "salt-us4-slc-waldorf-deer-valley",
+ "name": "Waldorf Astoria Deer Valley Resort and Residences, Deer Valley East Village",
+ "city": "salt-lake-city",
+ "market": "us",
+ "image": "salt-us4-slc-waldorf-deer-valley.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://e1.nmcdn.io/assets/kpf2024/wp-content/uploads/2026/03/3508_1_000_N126_cropped_2400x1200.webp",
+ "image_page_url": "https://www.kpf.com/project/waldorf-astoria-deer-valley-resort-and-residences",
+ "image_credit": "Rendering: KPF for Extell Development / Hilton (downscaled)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Slope-side terrace under the cantilevered tower",
+   "polygon": [
+    [
+     0.5321,
+     0.7786
+    ],
+    [
+     0.8214,
+     0.7786
+    ],
+    [
+     0.8857,
+     0.8314
+    ],
+    [
+     0.5429,
+     0.8457
+    ]
+   ],
+   "area_ft2": 1800,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 17,
+   "calc": "1800 ÷ (160 × 1.0 × 0.7) = 16.1 → 17",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.5429,
+     "y": 0.7543,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.56,
+     "y": 0.7543,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5779,
+     "y": 0.7529,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.595,
+     "y": 0.7529,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6129,
+     "y": 0.7514,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.63,
+     "y": 0.7514,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6471,
+     "y": 0.7514,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.665,
+     "y": 0.75,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6821,
+     "y": 0.75,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6993,
+     "y": 0.75,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7171,
+     "y": 0.7486,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7343,
+     "y": 0.7486,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7514,
+     "y": 0.7486,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7693,
+     "y": 0.7471,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7864,
+     "y": 0.7471,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8043,
+     "y": 0.7457,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8214,
+     "y": 0.7457,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Podium roof deck above the arrival wing",
+   "polygon": [
+    [
+     0.2929,
+     0.6971
+    ],
+    [
+     0.5157,
+     0.7029
+    ],
+    [
+     0.5214,
+     0.7543
+    ],
+    [
+     0.3,
+     0.7486
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 10,
+   "calc": "800 ÷ (143 × 0.85 × 0.7) = 9.4 → 10",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.3036,
+     "y": 0.7043,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3443,
+     "y": 0.7057,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.385,
+     "y": 0.7086,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4257,
+     "y": 0.71,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4664,
+     "y": 0.7129,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5071,
+     "y": 0.7143,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3143,
+     "y": 0.7429,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3764,
+     "y": 0.7457,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4379,
+     "y": 0.7471,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5,
+     "y": 0.75,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 27,
+ "confidence": "low",
+ "notes": "Laid out on KPF's published rendering of the ski-in, ski-out resort; not a scaled drawing, so both areas are estimates. The slope-side terrace runs under the tower's cantilever for part of its length: the covered part (about 165 m2) is heated with Tungsten Series II recessed into the cantilever soffit; the open run to the right is not heated. The podium roof deck above the arrival wing (about 75 m2, open) gets Platinum on slim posts at the glass balustrade and the inner edge. Deer Valley heating evenings treated as cold (ski season). Confirm terrace levels and uses on the hotel plans. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

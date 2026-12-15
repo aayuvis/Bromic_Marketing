@@ -1,0 +1,77 @@
+{
+ "id": "melbourne-vasey-rsl-care-frankston-south",
+ "name": "Vasey RSL Care retirement village, 85 Overport Road, Frankston South",
+ "city": "melbourne",
+ "market": "au",
+ "image": "melbourne-vasey-rsl-care-frankston-south.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/37eeO0p2iWqhCDbBQ8uDS7/7ce5df1a164e38179612c6b4d0b86a7d/Vasey_RSL_Aged_Care_hero.jpg",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/vasey-rsl-care-frankston-retirement-village-approved",
+ "image_credit": "Vasey RSL Care Frankston South rendering (project team, via The Urban Developer)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Café terrace (under umbrellas)",
+   "polygon": [
+    [
+     0.6902,
+     0.6917
+    ],
+    [
+     1,
+     0.675
+    ],
+    [
+     1,
+     0.7833
+    ],
+    [
+     0.6957,
+     0.7833
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 5,
+   "calc": "600 ÷ (143 × 1.0 × 0.85) = 4.9 → 5",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.7174,
+     "y": 0.6533,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7772,
+     "y": 0.6533,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.837,
+     "y": 0.6533,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9022,
+     "y": 0.6533,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.962,
+     "y": 0.6533,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "low",
+ "notes": "Rendering of the village's central piazza with the café terrace under umbrellas along the right-hand building. Platinum Smart-Heat Electric 4500W wall-mounted on that facade above the umbrellas, covering the café tables. The open piazza (no structure to mount on) is left out of this layout. Area is an estimate from the render (no scale)."
+}

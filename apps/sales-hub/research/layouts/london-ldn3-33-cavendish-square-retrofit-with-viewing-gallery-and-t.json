@@ -1,0 +1,115 @@
+{
+ "id": "london-ldn3-33-cavendish-square-retrofit-with-viewing-gallery-and-t",
+ "name": "33 Cavendish Square retrofit with viewing gallery and terraces",
+ "city": "london",
+ "market": "uk",
+ "image": "london-ldn3-33-cavendish-square-retrofit-with-viewing-gallery-and-t.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://e1.nmcdn.io/assets/kpf2024/wp-content/uploads/2025/08/3340_1_000_N95_large-scaled.webp",
+ "image_page_url": "https://www.kpf.com/project/33-cavendish-square",
+ "image_credit": "Night view of 33 Cavendish Square from Oxford Street, KPF (cropped to the upper floors)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Setback terrace above the retained arched storey (Oxford Street corner)",
+   "polygon": [
+    [
+     0.1786,
+     0.8388
+    ],
+    [
+     0.4429,
+     0.675
+    ],
+    [
+     0.5429,
+     0.6815
+    ],
+    [
+     0.5714,
+     0.7602
+    ],
+    [
+     0.4,
+     0.7864
+    ],
+    [
+     0.2143,
+     0.8912
+    ]
+   ],
+   "area_ft2": 1076,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 11,
+   "calc": "1076 ÷ (143 × 0.85 × 0.85) = 10.4 → 11",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.2214,
+     "y": 0.7995,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.25,
+     "y": 0.7851,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2786,
+     "y": 0.772,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3071,
+     "y": 0.7575,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3357,
+     "y": 0.7444,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3643,
+     "y": 0.7313,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3929,
+     "y": 0.7169,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4214,
+     "y": 0.7038,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.45,
+     "y": 0.6894,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4786,
+     "y": 0.6763,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5071,
+     "y": 0.6619,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "KPF's night rendering shows a planted setback terrace above the retained building's arched top storey, below the new upper floors; the planning description names a viewing gallery and terraces, but no plans were found (the Westminster register was not opened). Only the corner run visible here is sized, about 25 m × 4 m = 100 m² (estimate), open to the sky. Heaters wall-mount on the base of the new floors, facing out over the seating; the upper viewing gallery's terrace is not sized. London evenings taken as cool. Indicative only."
+}

@@ -1,0 +1,97 @@
+{
+ "id": "copenhagen-marmormolen-ap-pension",
+ "name": "Marmormolen timber office building (AP Pension)",
+ "city": "copenhagen",
+ "market": "ne",
+ "image": "copenhagen-marmormolen-ap-pension.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://static-2026.dezeen.com/uploads/2021/11/henning-larsen-marmormolen-architecture-news_dezeen_2364_col_0.jpg",
+ "image_page_url": "https://www.dezeen.com/2021/11/25/henning-larsen-marmormolen-architecture-news/",
+ "image_credit": "Marmormolen waterfront plaza rendering (Henning Larsen), via Dezeen",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Eatery seating under the timber colonnade (waterfront plaza)",
+   "polygon": [
+    [
+     0,
+     0.6
+    ],
+    [
+     0.48,
+     0.6
+    ],
+    [
+     0.5,
+     0.79
+    ],
+    [
+     0,
+     0.8
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 9,
+   "calc": "900 ÷ (130 × 1.1 × 0.7) = 9.0 → 9",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.06,
+     "y": 0.37,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.16,
+     "y": 0.37,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.26,
+     "y": 0.37,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.36,
+     "y": 0.37,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.04,
+     "y": 0.44,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.13,
+     "y": 0.44,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.23,
+     "y": 0.44,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.33,
+     "y": 0.44,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.42,
+     "y": 0.44,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Henning Larsen's rendering of Marmormolen's waterfront plaza in Nordhavn: café seating under the deep timber colonnade at the building's corner, with open steps to the water in front. Only the colonnade is sized (covered, factor 1.1; area an estimate). Tungsten recessed into the timber soffit. Copenhagen evenings are cold, factor 0.7. The open steps, floor terraces and roof gardens are not sized here."
+}

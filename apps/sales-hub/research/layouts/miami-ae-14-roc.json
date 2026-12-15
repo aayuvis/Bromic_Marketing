@@ -1,0 +1,151 @@
+{
+ "id": "miami-ae-14-roc",
+ "name": "14 ROC",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-ae-14-roc.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://imgprd.condoblackbook.com/buildings/2277/images/100216401.webp",
+ "image_page_url": "https://www.condoblackbook.com/arts-entertainment-district/14-roc-miami",
+ "image_credit": "Artist conceptual rendering of the rooftop pool deck (developer's marketing), via Condo Black Book",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Loungers under the louvred pergola (rooftop lounge)",
+   "polygon": [
+    [
+     0.571,
+     0.4978
+    ],
+    [
+     1,
+     0.4905
+    ],
+    [
+     1,
+     0.593
+    ],
+    [
+     0.6589,
+     0.593
+    ],
+    [
+     0.571,
+     0.549
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 5,
+   "calc": "600 ÷ (130 × 1.0 × 1.0) = 4.6 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.5857,
+     "y": 0.2489,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6845,
+     "y": 0.2489,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7833,
+     "y": 0.2489,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8821,
+     "y": 0.2489,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.981,
+     "y": 0.2489,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Open pool deck loungers along the glass railing",
+   "polygon": [
+    [
+     0.1464,
+     0.7321
+    ],
+    [
+     0.41,
+     0.6149
+    ],
+    [
+     0.4319,
+     0.5051
+    ],
+    [
+     0.5344,
+     0.5051
+    ],
+    [
+     0.5344,
+     0.593
+    ],
+    [
+     0.4392,
+     0.7321
+    ],
+    [
+     0.5124,
+     1
+    ],
+    [
+     0.1464,
+     1
+    ]
+   ],
+   "area_ft2": 480,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 4,
+   "calc": "480 ÷ (143 × 0.85 × 1.0) = 3.9 → 4",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.0952,
+     "y": 0.6296,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2416,
+     "y": 0.593,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3807,
+     "y": 0.5637,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4392,
+     "y": 0.4978,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Laid out on the developer's artist conceptual rendering of the rooftop pool deck (via Condo Black Book); not a scaled drawing, so both areas are estimates read from the loungers (the pool is not heated). The loungers on the right sit under a louvred pergola (partly covered), so Tungsten 4000 W is surface-mounted to its beams; the open loungers by the glass railing get Platinum on slim posts at the railing, aimed in. The 5th-floor bar and grill deck named in listings is not in this view. Miami heating evenings treated as mild. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

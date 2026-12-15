@@ -1,0 +1,136 @@
+{
+ "id": "queenstown-waimarino-lodge",
+ "name": "Waimarino Lodge",
+ "city": "queenstown",
+ "market": "nz",
+ "image": "queenstown-waimarino-lodge.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.designboom.com/wp-content/uploads/2021/02/waimarino-lodge-still-waters-new-zealand-designboom-06.jpg",
+ "image_page_url": "https://www.designboom.com/architecture/waimarino-fearon-hay-architects-design-base-lodge-queenstown-new-zealand-02-25-2021/",
+ "image_credit": "Waimarino Lodge rendering (Design Base Architects / The B Group, render by Walker & Co, via designboom)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Restaurant outdoor dining under the lodge overhang",
+   "polygon": [
+    [
+     0,
+     0.54
+    ],
+    [
+     0.3,
+     0.56
+    ],
+    [
+     0.3,
+     0.7
+    ],
+    [
+     0,
+     0.7
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 5,
+   "calc": "500 ÷ (130 × 1.1 × 0.7) = 5.0 → 5",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.04,
+     "y": 0.42,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1,
+     "y": 0.43,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.16,
+     "y": 0.44,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.22,
+     "y": 0.45,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.13,
+     "y": 0.48,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Lounge pavilion behind the fire-pit deck",
+   "polygon": [
+    [
+     0.32,
+     0.5
+    ],
+    [
+     0.64,
+     0.5
+    ],
+    [
+     0.64,
+     0.62
+    ],
+    [
+     0.32,
+     0.62
+    ]
+   ],
+   "area_ft2": 450,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 5,
+   "calc": "450 ÷ (130 × 1.1 × 0.7) = 4.5 → 5",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.35,
+     "y": 0.39,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.41,
+     "y": 0.39,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.47,
+     "y": 0.39,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.53,
+     "y": 0.39,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.59,
+     "y": 0.39,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Concept rendering of the Waimarino Lodge restaurant terrace at Bobs Cove: outdoor dining under the lodge's deep overhang and a roofed lounge pavilion with a hanging fireplace. The open deck in front already has a fire pit and is left out; the villa decks are not sized. Areas are estimates from the render. Lake Wakatipu evenings are cold for most of the year. Tungsten Series II 4000W recessed in each soffit, black to match the dark timber, each zone on its own Affinity Smart-Heat Dimmer with the Bromic Smart-Heat app. The design dates from 2021; check the current drawings before quoting."
+}

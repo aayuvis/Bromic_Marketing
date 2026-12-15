@@ -1,0 +1,225 @@
+{
+ "id": "san-us4-hopper-bar-outdoor-bar-and-seating-210-s-castell-ave-new",
+ "name": "Hopper Bar outdoor bar and seating, 210 S Castell Ave, New Braunfels",
+ "city": "san-antonio",
+ "market": "us",
+ "image": "san-us4-hopper-bar-outdoor-bar-and-seating-210-s-castell-ave-new.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://sanantonio.culturemap.com/media-library/co-op-marketplace-new-braunfels.png?id=32107937&width=980",
+ "image_page_url": "https://sanantonio.culturemap.com/news/city-life/new-marketplace-development-set-to-transform-historic-downtown-new-braunfels-site",
+ "image_credit": "Mogas + Gonzalez Associated Architects, rendering of Co-Op Marketplace at 210 S Castell Ave (via CultureMap San Antonio, 2022)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Outdoor bar and seating (umbrella tables by the bar pavilion)",
+   "polygon": [
+    [
+     0.3673,
+     0.6102
+    ],
+    [
+     0.949,
+     0.5792
+    ],
+    [
+     1,
+     0.5974
+    ],
+    [
+     1,
+     0.7013
+    ],
+    [
+     0.6531,
+     0.6776
+    ],
+    [
+     0.3673,
+     0.6594
+    ]
+   ],
+   "area_ft2": 4580,
+   "area_basis": "published (TDLR TABS: 4,580 ft² outdoor bar and seating area)",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 1,
+   "count": 33,
+   "calc": "4580 ÷ (143 × 1.0 × 1.0) = 32.0 → 33",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.3847,
+     "y": 0.6102,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4184,
+     "y": 0.6102,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4531,
+     "y": 0.6102,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4867,
+     "y": 0.6102,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5214,
+     "y": 0.6102,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5551,
+     "y": 0.6102,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5898,
+     "y": 0.6102,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6235,
+     "y": 0.6102,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6582,
+     "y": 0.6102,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6918,
+     "y": 0.6102,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7265,
+     "y": 0.6102,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7602,
+     "y": 0.6102,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7949,
+     "y": 0.6102,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8286,
+     "y": 0.6102,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8633,
+     "y": 0.6102,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8969,
+     "y": 0.6102,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9316,
+     "y": 0.6102,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9653,
+     "y": 0.6102,
+     "angle_deg": 0
+    },
+    {
+     "x": 1,
+     "y": 0.6102,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5551,
+     "y": 0.6703,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5898,
+     "y": 0.6703,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6235,
+     "y": 0.6703,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6582,
+     "y": 0.6703,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6918,
+     "y": 0.6703,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7265,
+     "y": 0.6703,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7602,
+     "y": 0.6703,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7949,
+     "y": 0.6703,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8286,
+     "y": 0.6703,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8633,
+     "y": 0.6703,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8969,
+     "y": 0.6703,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9316,
+     "y": 0.6703,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9653,
+     "y": 0.6703,
+     "angle_deg": 0
+    },
+    {
+     "x": 1,
+     "y": 0.6703,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 33,
+ "confidence": "low",
+ "notes": "The area is the TDLR registration's 4,580 ft² outdoor bar and seating at 210 S Castell Ave. The image is the architect's 2022 rendering of the whole Co-Op Marketplace at that address; it does not say where Hopper Bar sits, so the umbrella seating beside the bar pavilion is marked as indicative only, and the heater positions are a spread, not a layout. Platinum on posts among the tables (umbrellas and the pavilion give part cover). New Braunfels winter evenings taken as mild."
+}

@@ -1,0 +1,168 @@
+{
+ "id": "sydney-castle-cove-golf-clubhouse-and-independent-living-units",
+ "name": "Castle Cove golf clubhouse and independent living units",
+ "city": "sydney",
+ "market": "au",
+ "image": "sydney-castle-cove-golf-clubhouse-and-independent-living-units.jpg",
+ "image_kind": "landscape plan",
+ "image_source_url": "https://apps.planningportal.nsw.gov.au/prweb/PRRestService/DocMgmt/v1/PublicDocuments/DATA-WORKATTACH-FILE%20PEC-DPE-EP-WORK%20PPSSNH-455!20250515T054214.540%20GMT",
+ "image_page_url": "https://www.planningportal.nsw.gov.au/planning-panel/registered-club-and-independent-living-units",
+ "image_credit": "Landscape plan L-04 Clubhouse Level 1 (Site Design + Studios, 12 Nov 2024), Sydney North Planning Panel PPSSNH-455, cropped",
+ "scale_known": true,
+ "image_width_ft": 277.5,
+ "image_height_ft": 121.1,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Clubhouse Level 1 dining terrace overlooking the course",
+   "polygon": [
+    [
+     0.1773,
+     0.3125
+    ],
+    [
+     0.5455,
+     0.3125
+    ],
+    [
+     0.5455,
+     0.4917
+    ],
+    [
+     0.1955,
+     0.4917
+    ],
+    [
+     0.1636,
+     0.4167
+    ]
+   ],
+   "area_ft2": 2235,
+   "area_basis": "scale bar",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 22,
+   "calc": "2235 ÷ (143 × 0.85 × 0.85) = 21.6 → 22",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.1955,
+     "y": 0.3042,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.23,
+     "y": 0.3042,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2645,
+     "y": 0.3042,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2991,
+     "y": 0.3042,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3336,
+     "y": 0.3042,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3682,
+     "y": 0.3042,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4027,
+     "y": 0.3042,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4373,
+     "y": 0.3042,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4718,
+     "y": 0.3042,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5064,
+     "y": 0.3042,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5409,
+     "y": 0.3042,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2136,
+     "y": 0.5,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.25,
+     "y": 0.5,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2864,
+     "y": 0.5,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3227,
+     "y": 0.5,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3591,
+     "y": 0.5,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3955,
+     "y": 0.5,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4318,
+     "y": 0.5,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4682,
+     "y": 0.5,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5045,
+     "y": 0.5,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5409,
+     "y": 0.5,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.1745,
+     "y": 0.4062,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 22,
+ "confidence": "medium",
+ "notes": "Measured on landscape drawing L-04 (Clubhouse Level 1, 1:300 at A3) from the planning panel's public documents, using its 15 m scale bar: the drawn table area of the terrace between grids 1 and 5 is about 208 m2 (2,235 ft2). The terrace continues east to grid 8 as circulation and is not heated. Treated as open to the sky (the plan shows no roof over the tables): Platinum on slim posts along the balustrade and on the clubhouse facade, aimed at the tables. Sydney heating evenings treated as cool. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

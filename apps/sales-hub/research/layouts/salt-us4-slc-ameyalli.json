@@ -1,0 +1,155 @@
+{
+ "id": "salt-us4-slc-ameyalli",
+ "name": "Ameyalli Resort & Spa by Appellation, Midway (phase two)",
+ "city": "salt-lake-city",
+ "market": "us",
+ "image": "salt-us4-slc-ameyalli.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://i0.wp.com/www.parkrecord.com/wp-content/uploads/2026/06/h6yopjEg.jpeg",
+ "image_page_url": "https://www.parkrecord.com/2026/06/19/hot-springs-wellness-healthy-eating-ameyalli-resort-breaks-ground-on-phase-two/",
+ "image_credit": "Hot-spring pool deck rendering for Ameyalli Resort & Spa (Overland Partners), published by The Park Record",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Curtained cabana pavilion across the hot-spring pool",
+   "polygon": [
+    [
+     0.3281,
+     0.5698
+    ],
+    [
+     0.6109,
+     0.5698
+    ],
+    [
+     0.6109,
+     0.6402
+    ],
+    [
+     0.3281,
+     0.6402
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 8,
+   "calc": "700 ÷ (130 × 1.0 × 0.7) = 7.7 → 8",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.3438,
+     "y": 0.5736,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3789,
+     "y": 0.5736,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4141,
+     "y": 0.5736,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4492,
+     "y": 0.5736,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4844,
+     "y": 0.5736,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5195,
+     "y": 0.5736,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5547,
+     "y": 0.5736,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5898,
+     "y": 0.5736,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Lounge seating in front of the corten pool pavilion",
+   "polygon": [
+    [
+     0.8281,
+     0.6466
+    ],
+    [
+     1,
+     0.6466
+    ],
+    [
+     1,
+     0.7426
+    ],
+    [
+     0.9219,
+     0.7298
+    ],
+    [
+     0.8281,
+     0.717
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 5,
+   "calc": "400 ÷ (143 × 0.85 × 0.7) = 4.7 → 5",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.8438,
+     "y": 0.5442,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8789,
+     "y": 0.5442,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9141,
+     "y": 0.5442,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9492,
+     "y": 0.5442,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9844,
+     "y": 0.5442,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "Laid out on the published pool-deck rendering, not a scaled drawing. Areas are estimates from the loungers, lounge chairs and pavilion bays. The cabana pavilion has a slatted roof and curtains, taken as partly covered, with Tungsten 4 kW surface-mounted on its top beam; the lounge chairs in front of the corten pool pavilion are open, with Platinum on the pavilion fascia aimed over them. The loungers on the open deck, the fire-pit and the left-hand terrace are not heated here, and the two restaurant terraces in the research are not in this view. Midway (Heber Valley, about 5,500 ft) evenings treated as cold. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

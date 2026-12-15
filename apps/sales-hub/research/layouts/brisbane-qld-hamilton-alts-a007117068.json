@@ -1,0 +1,69 @@
+{
+ "id": "brisbane-qld-hamilton-alts-a007117068",
+ "name": "Alterations and additions, Hamilton (A007117068)",
+ "city": "brisbane",
+ "market": "east",
+ "image": "brisbane-qld-hamilton-alts-a007117068.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=1315FC95144C10193E2907CB9A3B1408&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007117068&type=plan_development_apps",
+ "image_credit": "Architect's DA drawings (level 1 floor plan, new works), via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 74.4,
+ "image_height_ft": 71.5,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Verandah beside the foyer and study",
+   "polygon": [
+    [
+     0.371,
+     0.1943
+    ],
+    [
+     0.5456,
+     0.1943
+    ],
+    [
+     0.5456,
+     0.5371
+    ],
+    [
+     0.371,
+     0.5371
+    ]
+   ],
+   "area_ft2": 318,
+   "area_basis": "scale bar",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 3,
+   "calc": "318 ÷ (130 × 1.1 × 1.0) = 2.2 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.4588,
+     "y": 0.2514,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4588,
+     "y": 0.3657,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4588,
+     "y": 0.48,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 3,
+ "confidence": "low",
+ "notes": "Area scaled at 1:100 (checked against the 4,035 mm dimension), about 4.0 x 7.5 m. The strip is labelled 'verandah' on the existing-plan sheet of the same set, so treated as roofed. The existing pool is to be demolished in this scheme (demolition sheet), so no pool terrace is laid out; the new tea pavilion is drawn as a room and is not sized. Brisbane winter evenings treated as mild. Title block (owner and address) cropped out. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

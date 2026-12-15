@@ -1,0 +1,130 @@
+{
+ "id": "las-lv-hylo-park",
+ "name": "Hylo Park (former Texas Station / Fiesta Rancho site)",
+ "city": "las-vegas",
+ "market": "us",
+ "image": "las-lv-hylo-park.jpg",
+ "image_kind": "aerial",
+ "image_source_url": "https://ewscripps.brightspotcdn.com/67/5f/1a1d5a0b44568e421f6838b0f2a9/screenshot-2026-09-30-at-3-44-22-pm.png",
+ "image_page_url": "https://www.ktnv.com/neighborhoods/north-las-vegas/hylo-park-final-phase-moving-forward-in-north-las-vegas",
+ "image_credit": "Hylo Park North aerial rendering (Agora Realty / City of North Las Vegas), via KTNV",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Central plaza under the shade canopies (between the arena and the retail)",
+   "polygon": [
+    [
+     0.5,
+     0.3
+    ],
+    [
+     0.6,
+     0.27
+    ],
+    [
+     0.67,
+     0.36
+    ],
+    [
+     0.66,
+     0.48
+    ],
+    [
+     0.57,
+     0.52
+    ],
+    [
+     0.5,
+     0.42
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 14,
+   "calc": "1500 ÷ (130 × 1.0 × 0.85) = 13.6 → 14",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.53,
+     "y": 0.32,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.57,
+     "y": 0.32,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.61,
+     "y": 0.32,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.52,
+     "y": 0.37,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.56,
+     "y": 0.37,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6,
+     "y": 0.37,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.64,
+     "y": 0.37,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.53,
+     "y": 0.42,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.57,
+     "y": 0.42,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.61,
+     "y": 0.42,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.65,
+     "y": 0.42,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.56,
+     "y": 0.47,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6,
+     "y": 0.47,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.63,
+     "y": 0.47,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 14,
+ "confidence": "low",
+ "notes": "Low-resolution aerial rendering of Hylo Park North from a KTNV report (September 2026): the arena, the sports-field building and the retail village round a central plaza with shade canopies. Only the seating area under the canopies is sized (an estimate; no scale and a small image). Tungsten surface-mounted on the canopy frames. Las Vegas winter evenings are cool, factor 0.85. Restaurant patios in the retail village are not distinguishable at this resolution; ask for the developer's site plan before quoting."
+}

@@ -1,0 +1,64 @@
+{
+ "id": "brisbane-qld-fig-tree-pocket-alts-a007077480",
+ "name": "Alterations and additions, Fig Tree Pocket (A007077480)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-fig-tree-pocket-alts-a007077480.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=E471BFB686CEB3BA89E1A726B7ECD603&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007077480&type=plan_development_apps",
+ "image_credit": "Queensland Lifestyle Designs, approved plans (1344-03 Floor Plan), via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 128.3,
+ "image_height_ft": 77.5,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "New deck off the master bedroom (2500 x 4465)",
+   "polygon": [
+    [
+     0.75,
+     0.58
+    ],
+    [
+     0.814,
+     0.58
+    ],
+    [
+     0.814,
+     0.775
+    ],
+    [
+     0.75,
+     0.775
+    ]
+   ],
+   "area_ft2": 120,
+   "area_basis": "dimensions",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 0.85,
+   "count": 2,
+   "calc": "120 ÷ (100 × 1.0 × 0.85) = 1.4 → 2",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.758,
+     "y": 0.63,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.758,
+     "y": 0.73,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat On/Off controller + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 2,
+ "confidence": "medium",
+ "notes": "Deck 2.5 x 4.465 m = 11.2 m2 = 120 ft2 from the plan's dimensions; 1:100 drawing, crop about 39.1 x 23.6 m at that scale. Partly covered: the section notes a 1800 mm roof overhang over part of the deck. Heaters on the master bedroom wall facing the deck. The existing terrace off the meals area is not drawn with clear bounds and is left out. Brisbane evenings taken as cool."
+}

@@ -1,0 +1,110 @@
+{
+ "id": "luxembourg-lux-hotel-des-postes",
+ "name": "Hôtel des Postes (Storia hotel, Place Hamilius)",
+ "city": "luxembourg",
+ "market": "bnl",
+ "image": "luxembourg-lux-hotel-des-postes.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://assets.paperjam.lu/images/articles/futur-hotel-postes-ouvert-a-to/0.5/0.5/1056/704/343762.jpg",
+ "image_page_url": "https://paperjam.lu/article/lhotel-des-postes-ouvrira-mi-2026",
+ "image_credit": "Courtyard brasserie visualisation (POST Luxembourg / Artea), via Paperjam",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Arcaded courtyard brasserie and café (open to the sky)",
+   "polygon": [
+    [
+     0,
+     0.6792
+    ],
+    [
+     0.3372,
+     0.6503
+    ],
+    [
+     0.578,
+     0.6214
+    ],
+    [
+     1,
+     0.6214
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 807,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 10,
+   "calc": "807 ÷ (143 × 0.85 × 0.7) = 9.5 → 10",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.0578,
+     "y": 0.4118,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.183,
+     "y": 0.4191,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3083,
+     "y": 0.4263,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4287,
+     "y": 0.4335,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5395,
+     "y": 0.4335,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6166,
+     "y": 0.3468,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8285,
+     "y": 0.4335,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7322,
+     "y": 0.289,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9249,
+     "y": 0.2601,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9923,
+     "y": 0.4769,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Visualisation of the arcaded courtyard; no plan found. Only the seating shown is sized, about 75 m² (estimate); the courtyard reads as open to the sky (string lights, a glazed bar pavilion), so it is sized as open. Heaters wall-mount on the arcade piers and spandrels and on the bar pavilion's steel frame, angled onto the tables; on a listed façade, fixing points need the heritage consent. The rooftop restaurant terrace named in the research is not shown in any published image found. Luxembourg evenings taken as cold. Indicative only."
+}

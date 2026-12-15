@@ -1,0 +1,176 @@
+{
+ "id": "dallas-us3-polk-st-multifamily-richardson",
+ "name": "Polk Street Residences, 110 E Polk Street, Richardson",
+ "city": "dallas",
+ "market": "us",
+ "image": "dallas-us3-polk-st-multifamily-richardson.jpg",
+ "image_kind": "site plan",
+ "image_source_url": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/325223/2025_01_07_CPC_Packet.pdf",
+ "image_page_url": "https://richardsontx.new.swagit.com/videos/325223",
+ "image_credit": "Exhibit B-1 site plan, Polk Street Residences (WDG / High Street Residential), City of Richardson City Plan Commission packet, 7 Jan 2025, ZF 24-31",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Interior pool courtyard (private open space, 9,000 SF on the plan): heated seating",
+   "polygon": [
+    [
+     0.2892,
+     0.6173
+    ],
+    [
+     0.3975,
+     0.6173
+    ],
+    [
+     0.3975,
+     0.804
+    ],
+    [
+     0.2892,
+     0.804
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate: seating share of the 9,000 ft2 courtyard published on the site plan (the pool and planting take the rest)",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7225,
+   "count": 11,
+   "calc": "1200 ÷ (160 × 0.85 × 0.85) = 10.4 → 11",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.3,
+     "y": 0.6293,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3292,
+     "y": 0.6293,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3583,
+     "y": 0.6293,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3875,
+     "y": 0.6293,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3,
+     "y": 0.7947,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3292,
+     "y": 0.7947,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3583,
+     "y": 0.7947,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3875,
+     "y": 0.7947,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.295,
+     "y": 0.6667,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.295,
+     "y": 0.7133,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.295,
+     "y": 0.76,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Polk Street courtyard (private open space, 3,000 SF on the plan): heated seating",
+   "polygon": [
+    [
+     0.7692,
+     0.4413
+    ],
+    [
+     0.8517,
+     0.4413
+    ],
+    [
+     0.8517,
+     0.5467
+    ],
+    [
+     0.7692,
+     0.5467
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate: seating share of the 3,000 ft2 courtyard published on the site plan",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7225,
+   "count": 7,
+   "calc": "800 ÷ (160 × 0.85 × 0.85) = 6.9 → 7",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.7758,
+     "y": 0.46,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7758,
+     "y": 0.496,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7758,
+     "y": 0.532,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8458,
+     "y": 0.46,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8458,
+     "y": 0.496,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8458,
+     "y": 0.532,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.81,
+     "y": 0.5387,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 18,
+ "confidence": "medium",
+ "notes": "Laid out on the Special Development Plan site plan (Exhibit B-1) in the City Plan Commission packet for ZF 24-31. The plan gives the courtyards' sizes (9,000 and 3,000 SF); the staff report says these private courtyards typically hold a swimming pool, outdoor seating and passive recreation. Only the seating share is heated, estimated at 1,200 and 800 ft2. Tungsten 6000 W wall-mounted on the courtyard facades, facing in. Richardson winter evenings treated as cool. Angle 0 = facing right, 90 = down, 180 = left, 270 = up. Unit counts in the sources vary (275 to 281)."
+}

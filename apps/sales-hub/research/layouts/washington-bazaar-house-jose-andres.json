@@ -1,0 +1,86 @@
+{
+ "id": "washington-bazaar-house-jose-andres",
+ "name": "The Bazaar House by José Andrés",
+ "city": "washington-dc",
+ "market": "us",
+ "image": "washington-bazaar-house-jose-andres.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://dc.urbanize.city/sites/default/files/styles/950w/public/2024-10/3000%20M%20ST%20NW%20-%203.jpeg?itok=M3hGbkhA",
+ "image_page_url": "https://dc.urbanize.city/post/jose-andres-open-67-room-luxury-hotel-georgetown",
+ "image_credit": "Rendering of the hotel at 3000 M St NW, Georgetown, published by Urbanize DC",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Low-wing roof terrace (umbrellas, glass guard)",
+   "polygon": [
+    [
+     0.2526,
+     0.6673
+    ],
+    [
+     0.3158,
+     0.6228
+    ],
+    [
+     0.3947,
+     0.6228
+    ],
+    [
+     0.3947,
+     0.706
+    ],
+    [
+     0.2526,
+     0.7253
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 6,
+   "calc": "600 ÷ (143 × 0.85 × 0.85) = 5.8 → 6",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.3916,
+     "y": 0.6383,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3916,
+     "y": 0.6673,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3916,
+     "y": 0.6963,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3158,
+     "y": 0.6151,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3474,
+     "y": 0.6151,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3737,
+     "y": 0.6151,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Published exterior rendering. The only outdoor space it shows is a terrace with umbrellas and a glass guard on the roof of the low wing beside the main block; the penthouse Bazaar Club terrace and the M Street seating are not visible, so they are not sized. No scale: the visible terrace is estimated at about 600 ft², open. Platinum on the main block's wall along the back of the terrace, facing out. Washington evenings taken as cool. Whether this terrace belongs to the restaurant or the club is not stated."
+}

@@ -1,0 +1,349 @@
+{
+ "id": "calgary-scotia-place-event-centre",
+ "name": "Scotia Place (event centre) - plaza restaurants",
+ "city": "calgary",
+ "market": "ca",
+ "image": "calgary-scotia-place-event-centre.jpg",
+ "image_kind": "plan",
+ "image_source_url": "https://www.calgary.ca/content/dam/www/marketing/event-centre/24-11-22-Scotia-Place-Design-Brief.pdf",
+ "image_page_url": "https://www.calgary.ca/content/dam/www/marketing/event-centre/24-11-22-Scotia-Place-Design-Brief.pdf",
+ "image_credit": "Scotia Place Design Brief (City of Calgary, 22 Nov 2024), p. 32: Northwest Entry Plaza plan",
+ "scale_known": true,
+ "image_width_ft": 548.9,
+ "image_height_ft": 266.6,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Controlled patio, west tables (restaurant)",
+   "polygon": [
+    [
+     0.3679,
+     0.4265
+    ],
+    [
+     0.475,
+     0.4338
+    ],
+    [
+     0.4464,
+     0.4779
+    ],
+    [
+     0.4,
+     0.4809
+    ],
+    [
+     0.3786,
+     0.4706
+    ]
+   ],
+   "area_ft2": 614,
+   "area_basis": "measured from the plan's 13.5 m dimension",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 8,
+   "calc": "614 ÷ (143 × 0.85 × 0.7) = 7.2 → 8",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.3764,
+     "y": 0.4441,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3929,
+     "y": 0.4441,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.41,
+     "y": 0.4441,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4264,
+     "y": 0.4441,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4436,
+     "y": 0.4441,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.46,
+     "y": 0.4441,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.41,
+     "y": 0.4779,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4264,
+     "y": 0.4779,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Controlled patio, east tables (restaurant)",
+   "polygon": [
+    [
+     0.5571,
+     0.4118
+    ],
+    [
+     0.6429,
+     0.4485
+    ],
+    [
+     0.6643,
+     0.4706
+    ],
+    [
+     0.6429,
+     0.5176
+    ],
+    [
+     0.5571,
+     0.5441
+    ],
+    [
+     0.5357,
+     0.5
+    ]
+   ],
+   "area_ft2": 1579,
+   "area_basis": "measured from the plan's 13.5 m dimension",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 19,
+   "calc": "1579 ÷ (143 × 0.85 × 0.7) = 18.6 → 19",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.5614,
+     "y": 0.4294,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5786,
+     "y": 0.4294,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5957,
+     "y": 0.4294,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5443,
+     "y": 0.4647,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5614,
+     "y": 0.4647,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5786,
+     "y": 0.4647,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5957,
+     "y": 0.4647,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6129,
+     "y": 0.4647,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.63,
+     "y": 0.4647,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6471,
+     "y": 0.4647,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5443,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5614,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5786,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5957,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6129,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.63,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6471,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5614,
+     "y": 0.5353,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5786,
+     "y": 0.5353,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Open patio (food hall)",
+   "polygon": [
+    [
+     0.7143,
+     0.4338
+    ],
+    [
+     0.8357,
+     0.3971
+    ],
+    [
+     0.8357,
+     0.4809
+    ],
+    [
+     0.7143,
+     0.5029
+    ]
+   ],
+   "area_ft2": 1359,
+   "area_basis": "measured from the plan's 13.5 m dimension",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 16,
+   "calc": "1359 ÷ (143 × 0.85 × 0.7) = 16.0 → 16",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.7914,
+     "y": 0.4147,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8086,
+     "y": 0.4147,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8257,
+     "y": 0.4147,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7229,
+     "y": 0.45,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.74,
+     "y": 0.45,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7571,
+     "y": 0.45,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7743,
+     "y": 0.45,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7914,
+     "y": 0.45,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8086,
+     "y": 0.45,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8257,
+     "y": 0.45,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7229,
+     "y": 0.4853,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.74,
+     "y": 0.4853,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7571,
+     "y": 0.4853,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7743,
+     "y": 0.4853,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7914,
+     "y": 0.4853,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8086,
+     "y": 0.4853,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 43,
+ "confidence": "medium",
+ "notes": "City of Calgary design brief plan of the Northwest Entry Plaza, scaled from its 6.6 m + 6.9 m pedestrian-zone dimension (about 0.12 m a pixel). The controlled (licensed) patio and the food hall's open patio are drawn on the plan; the paved seating areas are measured, walkways and planters left out. Areas are estimates from a small plan. No canopy is drawn, so Platinum on posts among the tables. Calgary winter evenings taken as cold. The west and south plazas are not sized."
+}

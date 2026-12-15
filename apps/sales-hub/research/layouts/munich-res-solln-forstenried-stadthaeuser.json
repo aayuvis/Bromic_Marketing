@@ -1,0 +1,165 @@
+{
+ "id": "munich-res-solln-forstenried-stadthaeuser",
+ "name": "Design town houses, Solln-Forstenried",
+ "city": "munich",
+ "market": "de",
+ "image": "munich-res-solln-forstenried-stadthaeuser.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://s3-eu-west-1.amazonaws.com/pda-pro-pictures-projectpictures-8hecgpgpb9fo/105835231/483170bd-a413-4c4c-8e64-12740d7b4077.jpg",
+ "image_page_url": "https://www.neubaukompass.com/property/neubau-stadthauser-in-solln-forstenried-munchen/150723.html",
+ "image_credit": "Garden-side render of the town houses (Aurum Living / Atelier Ferraro), via Neubaukompass",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "West house garden terrace",
+   "polygon": [
+    [
+     0.1679,
+     0.7555
+    ],
+    [
+     0.3286,
+     0.7555
+    ],
+    [
+     0.3357,
+     0.7967
+    ],
+    [
+     0.1857,
+     0.7967
+    ]
+   ],
+   "area_ft2": 200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 3,
+   "calc": "200 ÷ (143 × 0.85 × 0.7) = 2.4 → 3",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1929,
+     "y": 0.6181,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2464,
+     "y": 0.6181,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3071,
+     "y": 0.6181,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Middle house garden terrace",
+   "polygon": [
+    [
+     0.4107,
+     0.7555
+    ],
+    [
+     0.5714,
+     0.7555
+    ],
+    [
+     0.5786,
+     0.7995
+    ],
+    [
+     0.4107,
+     0.7995
+    ]
+   ],
+   "area_ft2": 200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 3,
+   "calc": "200 ÷ (143 × 0.85 × 0.7) = 2.4 → 3",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.4357,
+     "y": 0.6181,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4929,
+     "y": 0.6181,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.55,
+     "y": 0.6181,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "East house garden terrace",
+   "polygon": [
+    [
+     0.6536,
+     0.7555
+    ],
+    [
+     0.8036,
+     0.7624
+    ],
+    [
+     0.8071,
+     0.794
+    ],
+    [
+     0.6536,
+     0.794
+    ]
+   ],
+   "area_ft2": 200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 3,
+   "calc": "200 ÷ (143 × 0.85 × 0.7) = 2.4 → 3",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.6786,
+     "y": 0.6181,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7357,
+     "y": 0.6181,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7893,
+     "y": 0.6181,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Garden-side render of the three town houses: each has a paved terrace off its living room (sliding doors), with dining or lounge furniture, opening onto the garden. Each terrace is an estimate of about 200 ft² (no scale). Platinum wall-mounted on the facade band above each set of doors, aimed at the terrace; each house gets its own controller and app control. The roof terraces and the terraces off upper rooms are not in this view."
+}

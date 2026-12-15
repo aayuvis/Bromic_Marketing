@@ -1,0 +1,69 @@
+{
+ "id": "brisbane-qld-hawthorne-alts-a007091502",
+ "name": "Alterations and additions, Hawthorne (A007091502)",
+ "city": "brisbane",
+ "market": "east",
+ "image": "brisbane-qld-hawthorne-alts-a007091502.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=75C33A7D304B2D22CBAFD8A82F56502C&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007091502&type=plan_development_apps",
+ "image_credit": "Building designer's approved plans (A-02-06, ground floor plan), Brisbane City Council Development.i record",
+ "scale_known": true,
+ "climate": "mild",
+ "image_width_ft": 138.6,
+ "image_height_ft": 56.4,
+ "zones": [
+  {
+   "label": "Ground alfresco (by the BBQ / outdoor kitchen)",
+   "polygon": [
+    [
+     0.549,
+     0.5332
+    ],
+    [
+     0.6777,
+     0.5332
+    ],
+    [
+     0.6777,
+     0.8272
+    ],
+    [
+     0.549,
+     0.8272
+    ]
+   ],
+   "area_ft2": 291,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1.1,
+   "count": 3,
+   "calc": "291 ÷ (100 × 1.1 × 1.0) = 2.6 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.6133,
+     "y": 0.5835,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6133,
+     "y": 0.6795,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6133,
+     "y": 0.7755,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 3,
+ "confidence": "medium",
+ "notes": "Sheet is 1:100 at A2. The alfresco seating beside the kitchen and BBQ / outdoor kitchen is 5,417 mm wide and about 5.0 m deep on the drawing (about 291 ft²); the sheet's area schedule gives 49.81 m² of ground alfresco in all, so a larger covered area may be available. Treated as covered (under the level above). The open fire-pit area and the pool area are left out. Brisbane winter evenings treated as mild. Owner names and address cropped out. Indicative only."
+}

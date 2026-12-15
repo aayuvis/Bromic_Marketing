@@ -1,0 +1,137 @@
+{
+ "id": "chicago-the-wayman-golf-club-with-rooftop-restaurant",
+ "name": "The Wayman golf club with rooftop restaurant",
+ "city": "chicago",
+ "market": "us",
+ "image": "chicago-the-wayman-golf-club-with-rooftop-restaurant.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://whatnow.com/wp-content/uploads/2026/10/The-Wayman-Chicago-1.jpeg",
+ "image_page_url": "https://whatnow.com/chicago/restaurants/new-the-wayman-golf-club-to-feature-clubhouse-and-rooftop-restaurant/",
+ "image_credit": "The Wayman street render (via Whatnow Chicago)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Street-front clubhouse terrace under the canopy",
+   "polygon": [
+    [
+     0.0167,
+     0.7331
+    ],
+    [
+     0.6833,
+     0.7331
+    ],
+    [
+     0.6833,
+     0.8305
+    ],
+    [
+     0.0167,
+     0.8305
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 17,
+   "calc": "1500 ÷ (130 × 1.0 × 0.7) = 16.5 → 17",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.0333,
+     "y": 0.7194,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0729,
+     "y": 0.7194,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1125,
+     "y": 0.7194,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1521,
+     "y": 0.7194,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1917,
+     "y": 0.7194,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2313,
+     "y": 0.7194,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2708,
+     "y": 0.7194,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3104,
+     "y": 0.7194,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.35,
+     "y": 0.7194,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3896,
+     "y": 0.7194,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4292,
+     "y": 0.7194,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4688,
+     "y": 0.7194,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5083,
+     "y": 0.7194,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5479,
+     "y": 0.7194,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5875,
+     "y": 0.7194,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6271,
+     "y": 0.7194,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6667,
+     "y": 0.7194,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 17,
+ "confidence": "low",
+ "notes": "Street render of 1015 W Wayman St. A raised terrace with tables runs along the front behind a railing, under the projecting first-floor canopy; about 35 x 4 m of seating (estimate, no scale). Seventeen Tungsten 4000W surface-mounted along the canopy soffit. Chicago winter evenings are cold. The rooftop restaurant is set back and only its parapet shows here; size it when a roof plan or rooftop render is published."
+}

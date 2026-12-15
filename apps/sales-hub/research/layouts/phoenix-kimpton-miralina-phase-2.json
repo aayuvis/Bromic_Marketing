@@ -1,0 +1,102 @@
+{
+ "id": "phoenix-kimpton-miralina-phase-2",
+ "name": "Kimpton Miralina Resort & Villas, Phase Two (Valley Villas, The Enclave, Katsuya)",
+ "city": "phoenix-scottsdale",
+ "market": "us",
+ "image": "phoenix-kimpton-miralina-phase-2.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://inbusiness-transfers.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/06/23073232/kimpton-miralina-Patio-1536x867.jpg",
+ "image_page_url": "https://inbusinessphx.com/travel-leisure/70m-paradise-valley-resort-transformation-enters-final-phase",
+ "image_credit": "Photo: Kimpton Miralina Resort & Villas, via InBusiness Phoenix",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Pergola dining patio along the restaurant (both sides of the fireplace)",
+   "polygon": [
+    [
+     0,
+     0.1266
+    ],
+    [
+     1,
+     0.1266
+    ],
+    [
+     1,
+     0.6835
+    ],
+    [
+     0,
+     0.6835
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate from photo (no scale)",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 10,
+   "calc": "1200 ÷ (143 × 1.0 × 0.85) = 9.9 → 10",
+   "mount": "mounted to the pergola beams, angled 30° down",
+   "heaters": [
+    {
+     "x": 0.0429,
+     "y": 0.1646,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.1214,
+     "y": 0.1646,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.2,
+     "y": 0.1646,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.2786,
+     "y": 0.1646,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.3571,
+     "y": 0.1646,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.6286,
+     "y": 0.1646,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.7143,
+     "y": 0.1646,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.8,
+     "y": 0.1646,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.8857,
+     "y": 0.1646,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.9714,
+     "y": 0.1646,
+     "angle_deg": 30
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "The photo, published with the June 2026 Phase Two announcement, shows a restaurant patio under a timber pergola with a stucco fireplace; it is the resort's existing style, not a Phase Two drawing (Phase Two adds the Valley Villas, The Enclave, an onsen-style pool complex and Katsuya; completion Q1 2027). Used as the reference for the pergola dining patios. Desert winter evenings: cool factor. Area is an estimate from the photo (no scale). The open lounge at the fireplace is left to the fire. Confirm with the drawings and a licensed electrician."
+}

@@ -1,0 +1,101 @@
+{
+ "id": "atlanta-caldwell",
+ "name": "Caldwell, Sandy Springs",
+ "city": "atlanta",
+ "market": "us",
+ "image": "atlanta-caldwell.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://atlanta.urbanize.city/sites/default/files/styles/1140w/public/2026-11/Caldwell%20Sandy%20Springs_PoolRendering_V2.png",
+ "image_page_url": "https://atlanta.urbanize.city/post/caldwell-sandy-springs-fresh-visuals-emerge-382-unit-project-georgia-400",
+ "image_credit": "Caldwell pool courtyard render, Kennedy Wilson / Dynamik Design (via Urbanize Atlanta)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Fireplace lounge and dining terrace (courtyard)",
+   "polygon": [
+    [
+     0.1053,
+     0.7878
+    ],
+    [
+     0.2632,
+     0.7098
+    ],
+    [
+     0.5614,
+     0.78
+    ],
+    [
+     0.5614,
+     1
+    ],
+    [
+     0.1053,
+     1
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 9,
+   "calc": "900 ÷ (143 × 0.85 × 0.85) = 8.7 → 9",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.1228,
+     "y": 0.8237,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.1798,
+     "y": 0.8081,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.25,
+     "y": 0.8144,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.2895,
+     "y": 0.7301,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.4912,
+     "y": 0.7644,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5395,
+     "y": 0.7832,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.1228,
+     "y": 0.975,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.2895,
+     "y": 0.9797,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.4912,
+     "y": 0.975,
+     "angle_deg": 45
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Courtyard render: the fireplace lounge and two dining tables in the foreground serve the pool. About 12 x 7 m of seating, an estimate (no scale). Nine Platinum 4500W on the string-light posts and on the brick fireplace screen walls, angled down over the sofas and tables; no roof here, so open. Atlanta winter evenings are cool. The pool deck loungers and the beer and wine garden are not sized."
+}

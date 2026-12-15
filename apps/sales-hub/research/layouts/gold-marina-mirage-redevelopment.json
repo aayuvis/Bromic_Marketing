@@ -1,0 +1,146 @@
+{
+ "id": "gold-marina-mirage-redevelopment",
+ "name": "Marina Mirage redevelopment and Luxury Collection hotel",
+ "city": "gold-coast",
+ "market": "au",
+ "image": "gold-marina-mirage-redevelopment.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://cdn.concreteplayground.com/content/uploads/2024/06/Marina-Mirage-Gold-Coast_04_render_Fraser-Partners_supplied-1536x864.jpg",
+ "image_page_url": "https://concreteplayground.com/brisbane/?p=963563",
+ "image_credit": "Marina Mirage redevelopment rendering (Fraser & Partners, supplied, via Concrete Playground)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Vaulted arcade on the marina plaza (dining edge)",
+   "polygon": [
+    [
+     0.64,
+     0.6
+    ],
+    [
+     0.99,
+     0.6
+    ],
+    [
+     0.99,
+     0.84
+    ],
+    [
+     0.64,
+     0.84
+    ]
+   ],
+   "area_ft2": 1400,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 6000W",
+   "coverage_ft2": 160,
+   "factor": 1.1,
+   "count": 8,
+   "calc": "1400 ÷ (160 × 1.1 × 1.0) = 8.0 → 8",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.69,
+     "y": 0.42,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.76,
+     "y": 0.4,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.83,
+     "y": 0.39,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9,
+     "y": 0.4,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.97,
+     "y": 0.42,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.72,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.83,
+     "y": 0.48,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.94,
+     "y": 0.5,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "First-floor terrace above the arches",
+   "polygon": [
+    [
+     0.33,
+     0.5
+    ],
+    [
+     0.53,
+     0.5
+    ],
+    [
+     0.53,
+     0.6
+    ],
+    [
+     0.33,
+     0.6
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 4,
+   "calc": "500 ÷ (130 × 1.1 × 1.0) = 3.5 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.36,
+     "y": 0.465,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.41,
+     "y": 0.465,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.46,
+     "y": 0.465,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.51,
+     "y": 0.465,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Fraser & Partners' rendering of the new Marina Mirage marina plaza: a vaulted arcade at ground level and a slab-covered terrace on the first floor of the restaurant pavilion. These map to the research zone 'marina-edge dining'; the hotel rooftop bar and pool are in other renders and are not sized here. Areas are estimates from the render. Main Beach is coastal with mild winter evenings, so Tungsten Series II Coastal: 6000W surface-mounted high on the arch soffits, 4000W recessed in the terrace soffit."
+}

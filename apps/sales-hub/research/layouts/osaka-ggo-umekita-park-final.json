@@ -1,0 +1,87 @@
+{
+ "id": "osaka-ggo-umekita-park-final",
+ "name": "Grand Green Osaka: Umekita Park final phase and full town opening (Umekita no Mori, AOI NAPOLI OMBRA)",
+ "city": "osaka",
+ "market": "jp",
+ "image": "osaka-ggo-umekita-park-final.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://asset.watch.impress.co.jp/img/trw/docs/2104/262/09_l.jpg",
+ "image_page_url": "https://travel.watch.impress.co.jp/docs/news/2104262.html",
+ "image_credit": "AOI NAPOLI OMBRA (provisional name) image, Grand Green Osaka developers JV (via Travel Watch)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Café-restaurant terrace under the pavilion overhang (AOI NAPOLI OMBRA)",
+   "polygon": [
+    [
+     0.45,
+     0.73
+    ],
+    [
+     0.72,
+     0.72
+    ],
+    [
+     0.72,
+     0.82
+    ],
+    [
+     0.45,
+     0.83
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 7,
+   "calc": "800 ÷ (130 × 1.1 × 0.85) = 6.6 → 7",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.47,
+     "y": 0.705,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.51,
+     "y": 0.705,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.55,
+     "y": 0.705,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.59,
+     "y": 0.705,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.63,
+     "y": 0.705,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.67,
+     "y": 0.705,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.71,
+     "y": 0.705,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "The developers' image of the Italian café-restaurant AOI NAPOLI OMBRA (provisional name) in Umekita no Mori shows outdoor tables under the overhang of the glazed pavilion, facing the park. Only that terrace is sized; its area is an estimate from the image. The 2,200 m² of park still to open and the Hirameki no Michi deck are public space and are not heated. Osaka winter evenings are cool. Tungsten Series II 4000W recessed in the overhang soffit on an Affinity Smart-Heat Dimmer with the Bromic Smart-Heat app."
+}

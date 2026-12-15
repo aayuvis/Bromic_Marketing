@@ -1,0 +1,97 @@
+{
+ "id": "oslo-tryvannstarnet",
+ "name": "Tryvannstårnet reopening - restaurants and rotating floor",
+ "city": "oslo",
+ "market": "no",
+ "image": "oslo-tryvannstarnet.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://image.estatenyheter.no/517468.webp?imageId=517468&width=2116&height=1208&format=jpg",
+ "image_page_url": "https://www.estatenyheter.no/christian-ringnes-eiendomsspar-oslo/restauranter-og-roterende-gulv-i-tryvannstarnet/517464",
+ "image_credit": "Photo © Eiendomsspar, published by Estate Nyheter (cropped to the tower and base pavilion)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Restaurant entrance terrace along the base pavilion",
+   "polygon": [
+    [
+     0.25,
+     0.8
+    ],
+    [
+     0.58,
+     0.8
+    ],
+    [
+     0.58,
+     0.87
+    ],
+    [
+     0.25,
+     0.87
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 9,
+   "calc": "800 ÷ (160 × 0.85 × 0.7) = 8.4 → 9",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.3244,
+     "y": 0.825,
+     "angle_deg": 6
+    },
+    {
+     "x": 0.3533,
+     "y": 0.825,
+     "angle_deg": 9
+    },
+    {
+     "x": 0.3822,
+     "y": 0.825,
+     "angle_deg": 17
+    },
+    {
+     "x": 0.4111,
+     "y": 0.825,
+     "angle_deg": 69
+    },
+    {
+     "x": 0.44,
+     "y": 0.825,
+     "angle_deg": 158
+    },
+    {
+     "x": 0.4689,
+     "y": 0.825,
+     "angle_deg": 169
+    },
+    {
+     "x": 0.4978,
+     "y": 0.825,
+     "angle_deg": 173
+    },
+    {
+     "x": 0.5267,
+     "y": 0.825,
+     "angle_deg": 175
+    },
+    {
+     "x": 0.5556,
+     "y": 0.825,
+     "angle_deg": 176
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Laid out on the owner's photo of the existing tower (no design drawing for the reopening was found): the entrance terrace in front of the low base pavilion is an assumed outdoor seating area of about 75 m² (800 ft²), an estimate from the pavilion's frontage. It is open, so Tungsten Series II mounted on the pavilion facade above head height, aimed out over the tables. The top viewing gallery is not laid out (no plan of its use was published). Tryvann sits high above the city: heating evenings treated as cold. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

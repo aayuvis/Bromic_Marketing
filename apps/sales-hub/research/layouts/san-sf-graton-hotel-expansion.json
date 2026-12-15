@@ -1,0 +1,308 @@
+{
+ "id": "san-sf-graton-hotel-expansion",
+ "name": "Graton Resort & Casino hotel expansion",
+ "city": "san-francisco-bay-area",
+ "market": "us",
+ "image": "san-sf-graton-hotel-expansion.jpg",
+ "image_kind": "site plan",
+ "image_source_url": "https://ceqanet.lci.ca.gov/2022040067/4/Attachment/PwJHSV",
+ "image_page_url": "https://ceqanet.lci.ca.gov/2022040067/4",
+ "image_credit": "Final Tribal EIR, Figure 3 Site Plan (BWA, 2022; Montrose Environmental; aerial Vivid Maxar), via CEQAnet; cropped to the new hotel wing and pool area",
+ "scale_known": true,
+ "image_width_ft": 780,
+ "image_height_ft": 600,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Cabana row on the new pool deck",
+   "polygon": [
+    [
+     0.3,
+     0.535
+    ],
+    [
+     0.4,
+     0.535
+    ],
+    [
+     0.4,
+     0.565
+    ],
+    [
+     0.3,
+     0.565
+    ]
+   ],
+   "area_ft2": 1400,
+   "area_basis": "scale bar",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 12,
+   "calc": "1400 ÷ (130 × 1.1 × 0.85) = 11.5 → 12",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.3042,
+     "y": 0.55,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3125,
+     "y": 0.55,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3208,
+     "y": 0.55,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3292,
+     "y": 0.55,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3375,
+     "y": 0.55,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3458,
+     "y": 0.55,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3542,
+     "y": 0.55,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3625,
+     "y": 0.55,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3708,
+     "y": 0.55,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3792,
+     "y": 0.55,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3875,
+     "y": 0.55,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3958,
+     "y": 0.55,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool-bar lounge seating",
+   "polygon": [
+    [
+     0.345,
+     0.45
+    ],
+    [
+     0.46,
+     0.45
+    ],
+    [
+     0.46,
+     0.51
+    ],
+    [
+     0.345,
+     0.51
+    ]
+   ],
+   "area_ft2": 3230,
+   "area_basis": "scale bar",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.722,
+   "count": 32,
+   "calc": "3230 ÷ (143 × 0.85 × 0.85) = 31.3 → 32",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.3546,
+     "y": 0.4524,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.3647,
+     "y": 0.4524,
+     "angle_deg": 36
+    },
+    {
+     "x": 0.3748,
+     "y": 0.4524,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.3848,
+     "y": 0.4524,
+     "angle_deg": 57
+    },
+    {
+     "x": 0.3949,
+     "y": 0.4524,
+     "angle_deg": 75
+    },
+    {
+     "x": 0.4049,
+     "y": 0.4524,
+     "angle_deg": 95
+    },
+    {
+     "x": 0.415,
+     "y": 0.4524,
+     "angle_deg": 114
+    },
+    {
+     "x": 0.4251,
+     "y": 0.4524,
+     "angle_deg": 129
+    },
+    {
+     "x": 0.4351,
+     "y": 0.4524,
+     "angle_deg": 140
+    },
+    {
+     "x": 0.4452,
+     "y": 0.4524,
+     "angle_deg": 147
+    },
+    {
+     "x": 0.4553,
+     "y": 0.4524,
+     "angle_deg": 152
+    },
+    {
+     "x": 0.4554,
+     "y": 0.4623,
+     "angle_deg": 162
+    },
+    {
+     "x": 0.4554,
+     "y": 0.4724,
+     "angle_deg": 172
+    },
+    {
+     "x": 0.4554,
+     "y": 0.4824,
+     "angle_deg": 183
+    },
+    {
+     "x": 0.4554,
+     "y": 0.4925,
+     "angle_deg": 193
+    },
+    {
+     "x": 0.4554,
+     "y": 0.5026,
+     "angle_deg": 203
+    },
+    {
+     "x": 0.4504,
+     "y": 0.5076,
+     "angle_deg": 210
+    },
+    {
+     "x": 0.4403,
+     "y": 0.5076,
+     "angle_deg": 216
+    },
+    {
+     "x": 0.4302,
+     "y": 0.5076,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.4202,
+     "y": 0.5076,
+     "angle_deg": 237
+    },
+    {
+     "x": 0.4101,
+     "y": 0.5076,
+     "angle_deg": 255
+    },
+    {
+     "x": 0.4001,
+     "y": 0.5076,
+     "angle_deg": 275
+    },
+    {
+     "x": 0.39,
+     "y": 0.5076,
+     "angle_deg": 294
+    },
+    {
+     "x": 0.3799,
+     "y": 0.5076,
+     "angle_deg": 309
+    },
+    {
+     "x": 0.3699,
+     "y": 0.5076,
+     "angle_deg": 320
+    },
+    {
+     "x": 0.3598,
+     "y": 0.5076,
+     "angle_deg": 327
+    },
+    {
+     "x": 0.3497,
+     "y": 0.5076,
+     "angle_deg": 332
+    },
+    {
+     "x": 0.3496,
+     "y": 0.4977,
+     "angle_deg": 342
+    },
+    {
+     "x": 0.3496,
+     "y": 0.4876,
+     "angle_deg": 352
+    },
+    {
+     "x": 0.3496,
+     "y": 0.4776,
+     "angle_deg": 3
+    },
+    {
+     "x": 0.3496,
+     "y": 0.4675,
+     "angle_deg": 13
+    },
+    {
+     "x": 0.3496,
+     "y": 0.4574,
+     "angle_deg": 23
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 44,
+ "confidence": "medium",
+ "notes": "Laid out on Figure 3 (Site Plan) of the project's Final Tribal EIR, scaled from its 0–300 ft bar (about 1.5 ft per pixel on the source sheet; the crop was enlarged 2x). The EIR lists a 25,000 ft² swimming pool area beside the new hotel wing; reports describe 12 private cabanas and a pool bar. The cabana row read from the plan (about 1,400 ft²) is covered: one Tungsten Series II 4000W recessed in each cabana roof, which the formula also gives. The lounge block by the pool bar (about 3,200 ft²) is open: Platinum on slim posts around it. The rest of the deck, the water and the rooftop restaurant terrace (on the casino expansion, outside this crop) are not laid out. Rohnert Park heating evenings treated as cool."
+}

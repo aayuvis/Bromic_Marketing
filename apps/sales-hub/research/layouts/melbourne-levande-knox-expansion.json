@@ -1,0 +1,86 @@
+{
+ "id": "melbourne-levande-knox-expansion",
+ "name": "Levande Knox expansion (172 units)",
+ "city": "melbourne",
+ "market": "au",
+ "image_kind": "rendering",
+ "image_source_url": "https://storage.ghost.io/c/4d/9c/4d9c471a-6e56-4215-8748-07c65963dd36/content/images/2026/06/Levande-knox.png",
+ "image_page_url": "https://www.theweeklysource.com.au/levande-granted-approval-to-add-172-units-to-knox-retirement-village/",
+ "image_credit": "Levande Knox approved-scheme render (Levande, via The Weekly Source)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Community hub colonnade and café terrace",
+   "polygon": [
+    [
+     0.15,
+     0.62
+    ],
+    [
+     0.6,
+     0.62
+    ],
+    [
+     0.6,
+     0.8
+    ],
+    [
+     0.3,
+     0.81
+    ],
+    [
+     0.15,
+     0.77
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.2,
+     "y": 0.59,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.27,
+     "y": 0.59,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.34,
+     "y": 0.59,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.41,
+     "y": 0.59,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.48,
+     "y": 0.59,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.55,
+     "y": 0.59,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "calc": "600 ÷ (130 × 1.0 × 0.85) = 5.4 → 6",
+   "seats": null,
+   "factor": 0.85,
+   "count": 6
+  }
+ ],
+ "confidence": "low",
+ "notes": "Render of the approved scheme's community hub: a deep canopy and colonnade along the glazed café front, with the arrival canopy beside it. Area is an estimate from the render (no scale). Heaters recessed into the colonnade soffit, one per bay, over the café seating. The residents' garden is not shown in this image.",
+ "total_heaters": 6,
+ "image": "melbourne-levande-knox-expansion.jpg"
+}

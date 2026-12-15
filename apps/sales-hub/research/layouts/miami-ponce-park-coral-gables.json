@@ -1,0 +1,101 @@
+{
+ "id": "miami-ponce-park-coral-gables",
+ "name": "Ponce Park",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-ponce-park-coral-gables.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://floridayimby.com/wp-content/uploads/2026/08/BINYAN_PON3638_PoncePark_S040_EXT_GLRestaurant_Final3500.jpg",
+ "image_page_url": "https://floridayimby.com/2026/08/new-amenity-renderings-revealed-for-ponce-park-at-3000-ponce-de-leon-boulevard-in-coral-gables.html",
+ "image_credit": "Binyan Studios rendering for Allen Morris Company, via Florida YIMBY",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Ground-floor restaurant terrace (Quintín)",
+   "polygon": [
+    [
+     0.0929,
+     0.6324
+    ],
+    [
+     0.8571,
+     0.686
+    ],
+    [
+     0.8786,
+     0.8574
+    ],
+    [
+     0,
+     0.8574
+    ],
+    [
+     0,
+     0.686
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 9,
+   "calc": "1000 ÷ (143 × 0.85 × 1.0) = 8.2 → 9",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1429,
+     "y": 0.4887,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2,
+     "y": 0.4812,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2571,
+     "y": 0.4748,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3214,
+     "y": 0.4662,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3893,
+     "y": 0.4577,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4929,
+     "y": 0.4448,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5929,
+     "y": 0.4319,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6893,
+     "y": 0.4202,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7786,
+     "y": 0.4094,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 24
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Developer rendering of the ground-floor restaurant terrace under the arcade awnings. Area is an estimate (about 40 ft of frontage × 25 ft deep); the awnings are fabric so the terrace is treated as open. Heaters wall-mounted on the stone piers just below the awnings, aimed at the tables; the deepest tables may need the layout confirmed against the site plan. Rooftop pool and garden lounge not sized. Indicative only."
+}

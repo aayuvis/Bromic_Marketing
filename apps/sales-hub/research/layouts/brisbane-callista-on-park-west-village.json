@@ -1,0 +1,158 @@
+{
+ "id": "brisbane-callista-on-park-west-village",
+ "name": "Callista on Park, West Village",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-callista-on-park-west-village.jpg",
+ "image_kind": "landscape plan",
+ "image_source_url": "https://brisbanedevelopment.com.au/wp-content/uploads/2022/10/Landscape-Plan.jpg",
+ "image_page_url": "https://brisbanedevelopment.com.au/sekisui-house-proposes-final-stage-of-west-village/",
+ "image_credit": "RPS, West Village Callista on Park Landscape Report (Issue C), 3.5 Roof Terrace, lodged with Brisbane City Council A006116369, via Brisbane Development",
+ "scale_known": true,
+ "image_width_ft": 257.2,
+ "image_height_ft": 196.8,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Conservatory kitchen and dining (3)",
+   "polygon": [
+    [
+     0.4,
+     0.1587
+    ],
+    [
+     0.6071,
+     0.1587
+    ],
+    [
+     0.6071,
+     0.2894
+    ],
+    [
+     0.4,
+     0.2894
+    ]
+   ],
+   "area_ft2": 1370,
+   "area_basis": "scale bar",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 11,
+   "calc": "1370 ÷ (130 × 1.0 × 1.0) = 10.5 → 11",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.4179,
+     "y": 0.1821,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4679,
+     "y": 0.1821,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5179,
+     "y": 0.1821,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5679,
+     "y": 0.1821,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4179,
+     "y": 0.2334,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4679,
+     "y": 0.2334,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5179,
+     "y": 0.2334,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5679,
+     "y": 0.2334,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4179,
+     "y": 0.2754,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4679,
+     "y": 0.2754,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5179,
+     "y": 0.2754,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool cabanas (7)",
+   "polygon": [
+    [
+     0.5157,
+     0.3922
+    ],
+    [
+     0.55,
+     0.3922
+    ],
+    [
+     0.55,
+     0.5742
+    ],
+    [
+     0.5157,
+     0.5742
+    ]
+   ],
+   "area_ft2": 316,
+   "area_basis": "scale bar",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 3,
+   "calc": "316 ÷ (143 × 0.85 × 1.0) = 2.6 → 3",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.5329,
+     "y": 0.422,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5329,
+     "y": 0.4827,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5329,
+     "y": 0.5434,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 14,
+ "confidence": "medium",
+ "notes": "Roof terrace landscape plan lodged in 2022 (1:200 at A3). Scale taken from the stated 1:200@A3 with the image read as the full A3 page (about 0.056 m a pixel), so areas are approximate; the design was revised in 2025, so confirm against the current drawings. Only the paved dining zone of the Conservatory and the pool cabanas are sized; planters, lawn and the pool are left out. Indicative only."
+}

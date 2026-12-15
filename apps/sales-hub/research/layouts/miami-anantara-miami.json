@@ -1,0 +1,176 @@
+{
+ "id": "miami-anantara-miami",
+ "name": "Anantara Miami Resort & Residences",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-anantara-miami.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://floridayimby.com/wp-content/uploads/2026/04/ca3b83_6c74657d910b4525aaa8f04367a6be84mv2.jpeg",
+ "image_page_url": "https://floridayimby.com/2026/04/anantara-miami-resort-residences-announced-for-3601-biscayne-boulevard-in-edgewater-miami.html",
+ "image_credit": "Rendering © Kohn Pedersen Fox / One Thousand, published by Florida YIMBY",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Upper podium lounge terrace (umbrellas and loungers, top left)",
+   "polygon": [
+    [
+     0.2,
+     0.6
+    ],
+    [
+     0.3,
+     0.58
+    ],
+    [
+     0.36,
+     0.62
+    ],
+    [
+     0.38,
+     0.66
+    ],
+    [
+     0.33,
+     0.7
+    ],
+    [
+     0.24,
+     0.69
+    ],
+    [
+     0.21,
+     0.65
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 8,
+   "calc": "900 ÷ (143 × 0.85 × 1.0) = 7.4 → 8",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.215,
+     "y": 0.615,
+     "angle_deg": 330
+    },
+    {
+     "x": 0.25,
+     "y": 0.595,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.29,
+     "y": 0.585,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.33,
+     "y": 0.6,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.365,
+     "y": 0.635,
+     "angle_deg": 150
+    },
+    {
+     "x": 0.35,
+     "y": 0.685,
+     "angle_deg": 220
+    },
+    {
+     "x": 0.29,
+     "y": 0.695,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.23,
+     "y": 0.675,
+     "angle_deg": 300
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Lower pool deck lounge (around the pools)",
+   "polygon": [
+    [
+     0.29,
+     0.72
+    ],
+    [
+     0.38,
+     0.7
+    ],
+    [
+     0.5,
+     0.71
+    ],
+    [
+     0.47,
+     0.8
+    ],
+    [
+     0.36,
+     0.83
+    ],
+    [
+     0.3,
+     0.78
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "700 ÷ (143 × 0.85 × 1.0) = 5.8 → 6",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.3,
+     "y": 0.73,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.37,
+     "y": 0.71,
+     "angle_deg": 80
+    },
+    {
+     "x": 0.46,
+     "y": 0.72,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.46,
+     "y": 0.79,
+     "angle_deg": 220
+    },
+    {
+     "x": 0.37,
+     "y": 0.82,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.31,
+     "y": 0.78,
+     "angle_deg": 320
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 14,
+ "confidence": "low",
+ "notes": "Laid out on the developer's published aerial rendering, not a scaled drawing; both areas are estimates read from the loungers and umbrellas in the picture. The podium amenity deck has an upper lounge terrace and a lower pool deck, both open to the sky, so Platinum on slim posts at the planter edges aimed into the seating. Miami heating evenings treated as mild. The ground-level garden and the bay-view restaurant terrace are not visible in this view and are not laid out. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

@@ -1,0 +1,134 @@
+{
+ "id": "berlin-res-neue-hakeburg-kleinmachnow",
+ "name": "New buildings at the Neue Hakeburg, Kleinmachnow",
+ "city": "berlin",
+ "market": "de",
+ "image": "berlin-res-neue-hakeburg-kleinmachnow.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://pictures.immobilienscout24.de/dims3/S3/http://s3-eu-west-1.amazonaws.com/pda-pro-pictures-projectpictures-8hecgpgpb9fo/59774883/2bf0e644-1307-4401-a823-c5ff003e2116.jpg",
+ "image_page_url": "https://www.neubaukompass.com/property/neubauten-an-der-neuen-hakeburg-kleinmachnow/132631.html",
+ "image_credit": "Developer visualisation of the new apartment buildings at the Neue Hakeburg, via Neubaukompass",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Ground-floor terrace under the projecting upper floor",
+   "polygon": [
+    [
+     0.3205,
+     0.67
+    ],
+    [
+     0.5128,
+     0.644
+    ],
+    [
+     0.5128,
+     0.896
+    ],
+    [
+     0.3205,
+     0.904
+    ]
+   ],
+   "area_ft2": 250,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 3,
+   "calc": "250 ÷ (130 × 1.1 × 0.7) = 2.5 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.359,
+     "y": 0.66,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4145,
+     "y": 0.656,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4701,
+     "y": 0.65,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Top-floor roof terrace (glass balustrade)",
+   "polygon": [
+    [
+     0.1496,
+     0.256
+    ],
+    [
+     0.3675,
+     0.13
+    ],
+    [
+     0.5709,
+     0.28
+    ],
+    [
+     0.5709,
+     0.344
+    ],
+    [
+     0.3675,
+     0.21
+    ],
+    [
+     0.1496,
+     0.316
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 5,
+   "calc": "400 ÷ (160 × 0.85 × 0.7) = 4.2 → 5",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1752,
+     "y": 0.236,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2479,
+     "y": 0.2,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3205,
+     "y": 0.164,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4017,
+     "y": 0.184,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4786,
+     "y": 0.22,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 8,
+ "confidence": "low",
+ "notes": "Developer visualisation of one of the new buildings at the Neue Hakeburg. Research names a lake-facing terrace, terraces off the living spaces and balconies; shown here are a ground-floor terrace (with lounge seating) under the projecting upper floor and a top-floor roof terrace behind a glass balustrade (each serving one apartment). Areas are estimates read from the image (no scale). Berlin evenings are cold, factor 0.7."
+}

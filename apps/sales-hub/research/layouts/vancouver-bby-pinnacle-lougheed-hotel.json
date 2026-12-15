@@ -1,0 +1,129 @@
+{
+ "id": "vancouver-bby-pinnacle-lougheed-hotel",
+ "name": "Pinnacle Lougheed Phase 1 hotel and sky restaurant, 3900 Grand Promenade",
+ "city": "vancouver",
+ "market": "west",
+ "image": "vancouver-bby-pinnacle-lougheed-hotel.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/04/pinnacle-lougheed-tower-burnaby-revised-hotel-restaurant-april-2026-1.jpg",
+ "image_page_url": "https://dailyhive.com/vancouver/pinnacle-lougheed-burnaby-hotel-restaurant-revised-concept",
+ "image_credit": "Developer's rendering of the podium amenity deck (rezoning submission to the City of Burnaby), published by Daily Hive",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Fire-table lounge at the edge of the timber canopy",
+   "polygon": [
+    [
+     0.15,
+     0.7132
+    ],
+    [
+     0.4333,
+     0.6984
+    ],
+    [
+     0.6583,
+     0.8024
+    ],
+    [
+     0.6583,
+     1
+    ],
+    [
+     0.25,
+     1
+    ],
+    [
+     0.1458,
+     0.9212
+    ]
+   ],
+   "area_ft2": 320,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 3,
+   "calc": "320 ÷ (130 × 1.0 × 0.85) = 2.9 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.1,
+     "y": 0.3195,
+     "angle_deg": 60
+    },
+    {
+     "x": 0.2,
+     "y": 0.2229,
+     "angle_deg": 60
+    },
+    {
+     "x": 0.2917,
+     "y": 0.1263,
+     "angle_deg": 60
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Lounge sofas along the hotel glazing",
+   "polygon": [
+    [
+     0.7333,
+     0.6241
+    ],
+    [
+     1,
+     0.6389
+    ],
+    [
+     1,
+     0.7429
+    ],
+    [
+     0.7333,
+     0.6909
+    ]
+   ],
+   "area_ft2": 377,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 4,
+   "calc": "377 ÷ (143 × 0.85 × 0.85) = 3.6 → 4",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.7542,
+     "y": 0.5022,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8208,
+     "y": 0.5022,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8875,
+     "y": 0.5022,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9542,
+     "y": 0.5022,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Laid out on the published rendering of the podium-roof pool deck, not a scaled drawing; both areas are estimates from the furniture (fire-table lounge about 30 m2, sofa lounge about 35 m2). The fire-table lounge sits at the edge of the timber soffit, so partly covered, with Tungsten recessed in the soffit along its edge; the sofa lounge is open, with Platinum high on the hotel facade above the glazing. Sun loungers and the pools are not heated. The L86 restaurant terrace is not shown in an image found. Vancouver (Burnaby) heating evenings treated as cool. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

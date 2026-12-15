@@ -1,0 +1,74 @@
+{
+ "id": "brisbane-qld-paddington-alts-a007063197",
+ "name": "Alterations and additions, Paddington (A007063197)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-paddington-alts-a007063197.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=CED904FBB0A331EA0563EB1B607E0E70&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007063197&type=plan_development_apps",
+ "image_credit": "Joe Adsett Architects, floor plan – ground floor (approved plans, Brisbane City Council Development.i)",
+ "scale_known": true,
+ "image_width_ft": 161.8,
+ "image_height_ft": 74.4,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Outdoor dining and outdoor living along the pool (building over)",
+   "polygon": [
+    [
+     0.241,
+     0.151
+    ],
+    [
+     0.318,
+     0.151
+    ],
+    [
+     0.318,
+     0.802
+    ],
+    [
+     0.241,
+     0.802
+    ]
+   ],
+   "area_ft2": 603,
+   "area_basis": "scale bar",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 1.1,
+   "count": 4,
+   "calc": "603 ÷ (160 × 1.1 × 1.0) = 3.4 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.279,
+     "y": 0.232,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.279,
+     "y": 0.394,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.279,
+     "y": 0.557,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.279,
+     "y": 0.719,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "medium",
+ "notes": "Scale taken from the plan's 7,745 setback dimension (sheet is 1:100 @ A1, supplied reduced). Outdoor dining and outdoor living measured at about 3.8 m × 14.8 m (56 m², 603 ft²), BBQ end included; the plan marks the line of the building above, so the strip is taken as covered. The open central courtyard (about 7 m × 7 m) could also be heated but is not sized here. Brisbane winter evenings taken as mild."
+}

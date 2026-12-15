@@ -1,0 +1,116 @@
+{
+ "id": "queenstown-wanaka-golf-club-clubhouse",
+ "name": "Wānaka Golf Club new clubhouse",
+ "city": "queenstown",
+ "market": "nz",
+ "image": "queenstown-wanaka-golf-club-clubhouse.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.odt.co.nz/view/acePublic/alias/contentid/1sf0n67c1mej8yqerb2/0/the-wanaka-golf-club-has-plans-to-replace-its-ageing-clubhouse-images-supplied-odt-graphic.jpeg?f=3%3A2",
+ "image_page_url": "https://www.odt.co.nz/regions/wanaka/golf-club-gets-board-backing-new-facility",
+ "image_credit": "Wānaka Golf Club concept render (supplied), cropped from an ODT graphic",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Covered hitting bays and entry verandah under the timber canopy",
+   "polygon": [
+    [
+     0.0143,
+     0.2568
+    ],
+    [
+     0.6857,
+     0.2162
+    ],
+    [
+     0.6857,
+     0.6757
+    ],
+    [
+     0.5,
+     0.7162
+    ],
+    [
+     0.0143,
+     0.5811
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 12,
+   "calc": "1200 ÷ (130 × 1.1 × 0.7) = 12.0 → 12",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.0357,
+     "y": 0.2486,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0914,
+     "y": 0.2486,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1471,
+     "y": 0.2486,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2029,
+     "y": 0.2486,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2586,
+     "y": 0.2486,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3143,
+     "y": 0.2486,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.37,
+     "y": 0.2405,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4257,
+     "y": 0.2405,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4814,
+     "y": 0.2405,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5371,
+     "y": 0.2405,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5929,
+     "y": 0.2405,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6486,
+     "y": 0.2405,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Concept render of the proposed clubhouse (the board backed the Minister's approval; detailed design to follow): a long timber canopy on raking posts over practice bays and the entry walk, the golf shop beside it. Areas are estimates (no scale). Tungsten surface-mounted on the canopy's underside. The upper-floor lounge and bar deck overlooking the course is in the QLDC concept plans but not visible here; add it once the design is out."
+}

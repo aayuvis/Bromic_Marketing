@@ -1,0 +1,72 @@
+{
+ "id": "auckland-simplicity-mt-albert-nwo",
+ "name": "Simplicity Living build-to-rent on Ngati Whatua Orakei land, Mt Albert",
+ "city": "auckland",
+ "market": "nz",
+ "image": "auckland-simplicity-mt-albert-nwo.jpg",
+ "image_kind": "render",
+ "image_source_url": "https://simplicity.kiwi/assets/Uploads/TePungaRender-copy.png",
+ "image_page_url": "https://simplicity.kiwi/learn/updates/simplicity-living-announces-development-on-ngati-whatua-orakei-land",
+ "image_credit": "Rendering of the wider Te Punga development, via Simplicity Living",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Covered terrace at the courtyard pavilion",
+   "polygon": [
+    [
+     0.4,
+     0.6008
+    ],
+    [
+     0.5944,
+     0.6008
+    ],
+    [
+     0.5944,
+     0.6561
+    ],
+    [
+     0.4,
+     0.6561
+    ]
+   ],
+   "area_ft2": 390,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1,
+   "count": 4,
+   "calc": "390 ÷ (100 × 1.0 × 1.0) = 3.9 → 4",
+   "mount": "ceiling surface",
+   "heaters": [
+    {
+     "x": 0.4278,
+     "y": 0.5949,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4778,
+     "y": 0.5949,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5278,
+     "y": 0.5949,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5722,
+     "y": 0.5949,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "low",
+ "notes": "Laid out on the published rendering of the wider Te Punga development (the image Simplicity Living used for its Mt Albert announcement), not a drawing of Simplicity's own buildings, which may differ. The flat-roofed pavilion at the end of the landscaped courtyard is taken as the residents' communal pavilion; its covered front terrace is estimated at about 12 m by 3 m (about 36 m2), read from the people and doors in the render. Tungsten 3 kW surface-mounted under the pavilion's roof edge. Auckland winter evenings: mild. The landscaped courtyard paths and lawns are not heated."
+}

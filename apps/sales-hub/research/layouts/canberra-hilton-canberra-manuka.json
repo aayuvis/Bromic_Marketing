@@ -1,0 +1,92 @@
+{
+ "id": "canberra-hilton-canberra-manuka",
+ "name": "Hilton Canberra Manuka (Manuka Hotel)",
+ "city": "canberra",
+ "market": "au",
+ "image": "canberra-hilton-canberra-manuka.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://region.com.au/wp-content/uploads/2026/11/manuka-hotel1-960x640.jpg",
+ "image_page_url": "https://region.com.au/tourism-coup-as-liangis-family-secures-hilton-for-its-grand-manuka-hotel-development/1014575/",
+ "image_credit": "Photo of the Franklin Street frontage under construction, Region Canberra",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Restaurant and bar terrace along the arched Franklin Street frontage",
+   "polygon": [
+    [
+     0.4571,
+     0.7309
+    ],
+    [
+     1,
+     0.7245
+    ],
+    [
+     1,
+     0.9379
+    ],
+    [
+     0.4571,
+     0.8991
+    ]
+   ],
+   "area_ft2": 646,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 8,
+   "calc": "646 ÷ (143 × 0.85 × 0.7) = 7.6 → 8",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.4971,
+     "y": 0.6843,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5636,
+     "y": 0.6818,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6293,
+     "y": 0.6792,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6957,
+     "y": 0.6766,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7614,
+     "y": 0.6753,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8279,
+     "y": 0.6727,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8936,
+     "y": 0.6701,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.96,
+     "y": 0.6675,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 8,
+ "confidence": "low",
+ "notes": "No plan or rendering of the outdoor areas was found; the image is a photo of the frontage during construction, with the forecourt behind hoarding. The terrace is assumed to run in front of the three arches and the bay window (about 20 m × 3 m = 60 m², estimate). Heaters wall-mount on the façade above the openings, pointing down onto the tables; check the heritage-style façade and awnings for clearances. The landscaped forecourt named in the research is not sized. Canberra evenings taken as cold. Indicative only."
+}

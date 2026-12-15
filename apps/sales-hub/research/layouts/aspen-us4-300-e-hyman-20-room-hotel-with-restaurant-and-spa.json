@@ -1,0 +1,165 @@
+{
+ "id": "aspen-us4-300-e-hyman-20-room-hotel-with-restaurant-and-spa",
+ "name": "300 E Hyman: 20-room hotel with restaurant and spa",
+ "city": "aspen-vail",
+ "market": "us",
+ "image": "aspen-us4-300-e-hyman-20-room-hotel-with-restaurant-and-spa.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://swiftmedia.s3.amazonaws.com/mountain.swiftcom.com/images/sites/5/2022/08/11024017/749fc1e1-e407-5de0-910c-b96109ad5023.jpg",
+ "image_page_url": "https://www.aspentimes.com/news/aspens-changing-landscape/",
+ "image_credit": "Architect's rendering of a rooftop pool in a new hotel on Hyman Avenue, published by The Aspen Times (2022)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Roof suite terrace 1 (left): lounge under the canopy",
+   "polygon": [
+    [
+     0.1143,
+     0.1189
+    ],
+    [
+     0.3071,
+     0.1189
+    ],
+    [
+     0.3357,
+     0.2913
+    ],
+    [
+     0.1357,
+     0.3448
+    ]
+   ],
+   "area_ft2": 250,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 3,
+   "calc": "250 ÷ (160 × 1.0 × 0.7) = 2.2 → 3",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.1571,
+     "y": 0.1284,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2179,
+     "y": 0.126,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2786,
+     "y": 0.1284,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Roof suite terrace 2 (middle): lounge beside the pool",
+   "polygon": [
+    [
+     0.3857,
+     0.113
+    ],
+    [
+     0.6,
+     0.1094
+    ],
+    [
+     0.6429,
+     0.214
+    ],
+    [
+     0.4071,
+     0.2794
+    ]
+   ],
+   "area_ft2": 250,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 3,
+   "calc": "250 ÷ (160 × 1.0 × 0.7) = 2.2 → 3",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.4214,
+     "y": 0.1189,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4929,
+     "y": 0.1153,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5643,
+     "y": 0.1165,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Roof suite terrace 3 (right): lounge beside the pool",
+   "polygon": [
+    [
+     0.6143,
+     0.0773
+    ],
+    [
+     0.9571,
+     0.1011
+    ],
+    [
+     0.9571,
+     0.22
+    ],
+    [
+     0.7143,
+     0.2319
+    ]
+   ],
+   "area_ft2": 250,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 3,
+   "calc": "250 ÷ (160 × 1.0 × 0.7) = 2.2 → 3",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.65,
+     "y": 0.0856,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7036,
+     "y": 0.0856,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7571,
+     "y": 0.0927,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Laid out on The Aspen Times' published rendering of 'a rooftop pool in a new hotel on Hyman Avenue', shown with Mark Hunt's downtown projects; the Crystal Palace at 300 E Hyman is his boutique hotel conversion, so the rendering is taken to be this project (to confirm with the architect). Reports describe roof suites each with a rooftop terrace of about 800 ft2 with its own pool and fire pit (RH CEO, Aspen Times, Sept 2022). The pools take much of each terrace, so the heated lounge is estimated at about 250 ft2 a terrace, partly covered. Tungsten 6000 W surface-mounted to the canopy and parapet edges, facing the lounge. Aspen treated as cold. Angle 90 = facing down into the image."
+}

@@ -1,0 +1,110 @@
+{
+ "id": "nashville-bourbon-steak-bar-and-terrace-renovation-jw-marriott-nashvil",
+ "name": "Bourbon Steak bar and terrace renovation, JW Marriott Nashville",
+ "city": "nashville",
+ "market": "us",
+ "image": "nashville-bourbon-steak-bar-and-terrace-renovation-jw-marriott-nashvil.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://nashvilleguru.com/officialwebsite/wp-content/uploads/2019/04/Bourbon-Steak-Nashville-26.jpg",
+ "image_page_url": "https://nashvilleguru.com/91855/bourbon-steak-nashville",
+ "image_credit": "Bourbon Steak terrace, 34th floor, JW Marriott Nashville (Nashville Guru, 2019)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Level-34 terrace (bar and high tables)",
+   "polygon": [
+    [
+     0.2143,
+     0.3215
+    ],
+    [
+     0.3357,
+     0.3537
+    ],
+    [
+     0.4571,
+     0.3859
+    ],
+    [
+     0.6286,
+     0.4823
+    ],
+    [
+     0.7143,
+     0.6002
+    ],
+    [
+     0.8429,
+     0.7503
+    ],
+    [
+     0.8429,
+     1
+    ],
+    [
+     0.3143,
+     1
+    ],
+    [
+     0.3429,
+     0.7717
+    ],
+    [
+     0.3143,
+     0.5145
+    ],
+    [
+     0.2357,
+     0.3537
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 6,
+   "calc": "700 ÷ (130 × 1.1 × 0.85) = 5.8 → 6",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.1345,
+     "y": 0.0268,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2464,
+     "y": 0.0268,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3583,
+     "y": 0.0268,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4702,
+     "y": 0.0268,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5821,
+     "y": 0.0268,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.694,
+     "y": 0.0268,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "medium",
+ "notes": "2019 photo of the existing 34th-floor terrace (before the current renovation): a curved bar counter and high tables under the roof, behind opening glass walls and a glass balustrade. Covered space, so Tungsten 4000W recessed in the ceiling (just out of frame at the top) in a row over the bar and tables. The renovation's new layout is not published; area is an estimate (no scale)."
+}

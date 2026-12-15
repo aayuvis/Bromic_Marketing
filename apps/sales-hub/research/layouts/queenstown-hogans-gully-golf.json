@@ -1,0 +1,146 @@
+{
+ "id": "queenstown-hogans-gully-golf",
+ "name": "Hogans Gully golf resort",
+ "city": "queenstown",
+ "market": "nz",
+ "image": "queenstown-hogans-gully-golf.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://assets.simpleviewinc.com/simpleview/image/upload/v1/clients/queenstownnz/Major_Developments_May_2026_73c045d2-e590-4060-8089-eb841dd4da04.pdf",
+ "image_page_url": "https://assets.simpleviewinc.com/simpleview/image/upload/v1/clients/queenstownnz/Major_Developments_May_2026_73c045d2-e590-4060-8089-eb841dd4da04.pdf",
+ "image_credit": "Project rendering on the Hogans Gully page of Destination Queenstown / Lake Wānaka Tourism 'Major Developments' (May 2026), page 14",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Clubhouse terrace under the long roof overhang",
+   "polygon": [
+    [
+     0.6083,
+     0.4438
+    ],
+    [
+     0.8708,
+     0.4438
+    ],
+    [
+     0.8708,
+     0.5251
+    ],
+    [
+     0.6083,
+     0.5251
+    ]
+   ],
+   "area_ft2": 646,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 6,
+   "calc": "646 ÷ (160 × 1.0 × 0.7) = 5.8 → 6",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.6292,
+     "y": 0.4379,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.675,
+     "y": 0.4379,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7208,
+     "y": 0.4379,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7667,
+     "y": 0.4379,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8125,
+     "y": 0.4379,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8583,
+     "y": 0.4379,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Stone-walled fire terrace (left)",
+   "polygon": [
+    [
+     0.1567,
+     0.5296
+    ],
+    [
+     0.395,
+     0.5296
+    ],
+    [
+     0.395,
+     0.5799
+    ],
+    [
+     0.1567,
+     0.5799
+    ]
+   ],
+   "area_ft2": 430,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 6,
+   "calc": "430 ÷ (143 × 0.85 × 0.7) = 5.1 → 6",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.175,
+     "y": 0.5325,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2167,
+     "y": 0.5325,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2583,
+     "y": 0.5325,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3,
+     "y": 0.5325,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3417,
+     "y": 0.5325,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3833,
+     "y": 0.5325,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Laid out on the published project rendering; the building shown is taken to be the clubhouse (the page does not label it) (enlarged 2x from a 600 px image), not a drawing: both areas are estimates (terrace under the roof about 60 m2, fire terrace about 40 m2). The clubhouse terrace sits under a deep roof overhang open to the view, so partly covered; Tungsten surface-mounted on the soffit along the overhang. The stone-walled terrace is open; Platinum on posts at its back edge, aimed toward the parapet. Research names the clubhouse (RM250680) but not its terraces; the rendering shows them. Queenstown heating evenings treated as cold. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

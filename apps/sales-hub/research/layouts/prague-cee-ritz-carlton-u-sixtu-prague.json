@@ -1,0 +1,134 @@
+{
+ "id": "prague-cee-ritz-carlton-u-sixtu-prague",
+ "name": "The Ritz-Carlton Prague (Hotel U Sixtu)",
+ "city": "prague",
+ "market": "cee",
+ "image": "prague-cee-ritz-carlton-u-sixtu-prague.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.wemakespaces.archi/media/cache/story_half/uploads/images/6880c4ca72a4a180365786.jpg",
+ "image_page_url": "https://wemakespaces.archi/cs/prace/hotel-u-sixtu",
+ "image_credit": "Hotel U Sixtu courtyard render, MS architekti (wemakespaces.archi)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Courtyard restaurant under the glass louvre canopy (visible length)",
+   "polygon": [
+    [
+     0,
+     0.8
+    ],
+    [
+     0.5,
+     0.7111
+    ],
+    [
+     0.7167,
+     0.6556
+    ],
+    [
+     0.8333,
+     0.6556
+    ],
+    [
+     1,
+     0.7778
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 1550,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 14,
+   "calc": "1550 ÷ (160 × 1.0 × 0.7) = 13.8 → 14",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1,
+     "y": 0.1778,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.25,
+     "y": 0.2622,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.375,
+     "y": 0.3333,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.475,
+     "y": 0.3911,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.5583,
+     "y": 0.4389,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.625,
+     "y": 0.4778,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.6833,
+     "y": 0.5089,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.9833,
+     "y": 0.3667,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.95,
+     "y": 0.4111,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.9167,
+     "y": 0.45,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.8917,
+     "y": 0.4778,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.8708,
+     "y": 0.5,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.8542,
+     "y": 0.5167,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.8417,
+     "y": 0.5311,
+     "angle_deg": 30
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 14,
+ "confidence": "low",
+ "notes": "Architect's render of the courtyard restaurant in the Old Town palace conversion. The courtyard is roofed by spaced glass louvres, so partly covered. About 18 x 8 m of dining in view, an estimate (no scale). Fourteen Tungsten 6000W wall-mounted on the two long walls below the canopy, angled 30 degrees down onto the tables; with the heritage facades, Eclipse could suit a design-led alternative. Prague winter evenings are cold. Other courtyards and the street terrace are not sized here."
+}

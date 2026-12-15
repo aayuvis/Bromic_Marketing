@@ -1,0 +1,228 @@
+{
+ "id": "phoenix-atari-hotel-fascination-street",
+ "name": "Atari Hotel and Fascination Street entertainment district",
+ "city": "phoenix-scottsdale",
+ "market": "us",
+ "image": "phoenix-atari-hotel-fascination-street.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.timeextension.com/888154cead6b6/ataris-grand-hotel-plan-is-reduced-to-a-single-glowing-monolith-of-light-and-motion-in-downtown-phoenix-3.large.jpg",
+ "image_page_url": "https://www.timeextension.com/news/2026/01/ataris-grand-hotel-plan-will-be-a-glowing-monolith-of-light-and-motion-in-downtown-phoenix",
+ "image_credit": "Aerial rendering of the pool deck released by Atari Hotels, published by Time Extension",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Pool deck bar and table terrace (south)",
+   "polygon": [
+    [
+     0.2188,
+     0.7503
+    ],
+    [
+     0.2344,
+     0.6565
+    ],
+    [
+     0.3203,
+     0.5862
+    ],
+    [
+     0.4062,
+     0.6096
+    ],
+    [
+     0.5,
+     0.7855
+    ],
+    [
+     0.6953,
+     0.7034
+    ],
+    [
+     0.7109,
+     0.7503
+    ],
+    [
+     0.5469,
+     0.8089
+    ],
+    [
+     0.4062,
+     0.8441
+    ],
+    [
+     0.2266,
+     0.8206
+    ]
+   ],
+   "area_ft2": 2000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 17,
+   "calc": "2000 ÷ (143 × 0.85 × 1.0) = 16.5 → 17",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.2266,
+     "y": 0.8206,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2578,
+     "y": 0.823,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2891,
+     "y": 0.8253,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3203,
+     "y": 0.8277,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3516,
+     "y": 0.83,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3828,
+     "y": 0.8324,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4141,
+     "y": 0.8347,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4453,
+     "y": 0.837,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4766,
+     "y": 0.8394,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5078,
+     "y": 0.7796,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5352,
+     "y": 0.7726,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5625,
+     "y": 0.7655,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5898,
+     "y": 0.7585,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6172,
+     "y": 0.7515,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6445,
+     "y": 0.7444,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3281,
+     "y": 0.6096,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3438,
+     "y": 0.7034,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Lounger deck by the tower (north-west)",
+   "polygon": [
+    [
+     0.25,
+     0.2286
+    ],
+    [
+     0.3125,
+     0.2169
+    ],
+    [
+     0.3828,
+     0.2462
+    ],
+    [
+     0.375,
+     0.3517
+    ],
+    [
+     0.3047,
+     0.3517
+    ],
+    [
+     0.2656,
+     0.3283
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 5,
+   "calc": "600 ÷ (143 × 0.85 × 1.0) = 4.9 → 5",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.2578,
+     "y": 0.2462,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2734,
+     "y": 0.2931,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.293,
+     "y": 0.34,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.375,
+     "y": 0.2521,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.3828,
+     "y": 0.3165,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 22,
+ "confidence": "low",
+ "notes": "Laid out on the aerial rendering of the rooftop pool deck that Atari Hotels released (published by Time Extension); not a scaled drawing, so both areas are estimates of the seating parts only, read from the tables and loungers (the pool itself is not heated). Both decks are open: Platinum on slim posts along the parapet edges and beside the bar, aimed into the seating. The district plaza and patios at street level are not in this view. Phoenix heating evenings treated as mild. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

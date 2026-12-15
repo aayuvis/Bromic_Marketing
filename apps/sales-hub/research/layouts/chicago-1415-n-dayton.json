@@ -1,0 +1,343 @@
+{
+ "id": "chicago-1415-n-dayton",
+ "name": "1415 N. Dayton",
+ "city": "chicago",
+ "market": "us",
+ "image": "chicago-1415-n-dayton.jpg",
+ "image_kind": "roof plan",
+ "image_source_url": "https://chicagoyimby.com/wp-content/uploads/2026/03/1415-North-Dayton-Street-05-2048x772.jpg",
+ "image_page_url": "https://chicagoyimby.com/2026/05/zoning-approved-for-lincoln-park-high-rise.html",
+ "image_credit": "Level 28 amenity deck plan © bKL Architecture, published by Chicago YIMBY",
+ "scale_known": true,
+ "image_width_ft": 183.2,
+ "image_height_ft": 257.3,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Level 28 pool-deck lounge (south, beside the pool)",
+   "polygon": [
+    [
+     0.4836,
+     0.6995
+    ],
+    [
+     0.9049,
+     0.6995
+    ],
+    [
+     0.9049,
+     0.8161
+    ],
+    [
+     0.4836,
+     0.8161
+    ]
+   ],
+   "area_ft2": 2320,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 25,
+   "calc": "2320 ÷ (160 × 0.85 × 0.7) = 24.4 → 25",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.5278,
+     "y": 0.7065,
+     "angle_deg": 17
+    },
+    {
+     "x": 0.5657,
+     "y": 0.7065,
+     "angle_deg": 22
+    },
+    {
+     "x": 0.6035,
+     "y": 0.7065,
+     "angle_deg": 29
+    },
+    {
+     "x": 0.6414,
+     "y": 0.7065,
+     "angle_deg": 44
+    },
+    {
+     "x": 0.6793,
+     "y": 0.7065,
+     "angle_deg": 74
+    },
+    {
+     "x": 0.7172,
+     "y": 0.7065,
+     "angle_deg": 114
+    },
+    {
+     "x": 0.755,
+     "y": 0.7065,
+     "angle_deg": 140
+    },
+    {
+     "x": 0.7929,
+     "y": 0.7065,
+     "angle_deg": 153
+    },
+    {
+     "x": 0.8308,
+     "y": 0.7065,
+     "angle_deg": 159
+    },
+    {
+     "x": 0.8686,
+     "y": 0.7065,
+     "angle_deg": 164
+    },
+    {
+     "x": 0.8796,
+     "y": 0.7334,
+     "angle_deg": 172
+    },
+    {
+     "x": 0.8796,
+     "y": 0.7712,
+     "angle_deg": 184
+    },
+    {
+     "x": 0.8796,
+     "y": 0.8091,
+     "angle_deg": 195
+    },
+    {
+     "x": 0.8418,
+     "y": 0.8091,
+     "angle_deg": 199
+    },
+    {
+     "x": 0.8039,
+     "y": 0.8091,
+     "angle_deg": 205
+    },
+    {
+     "x": 0.766,
+     "y": 0.8091,
+     "angle_deg": 216
+    },
+    {
+     "x": 0.7281,
+     "y": 0.8091,
+     "angle_deg": 237
+    },
+    {
+     "x": 0.6903,
+     "y": 0.8091,
+     "angle_deg": 274
+    },
+    {
+     "x": 0.6524,
+     "y": 0.8091,
+     "angle_deg": 309
+    },
+    {
+     "x": 0.6145,
+     "y": 0.8091,
+     "angle_deg": 327
+    },
+    {
+     "x": 0.5767,
+     "y": 0.8091,
+     "angle_deg": 336
+    },
+    {
+     "x": 0.5388,
+     "y": 0.8091,
+     "angle_deg": 342
+    },
+    {
+     "x": 0.5089,
+     "y": 0.8012,
+     "angle_deg": 347
+    },
+    {
+     "x": 0.5089,
+     "y": 0.7633,
+     "angle_deg": 358
+    },
+    {
+     "x": 0.5089,
+     "y": 0.7254,
+     "angle_deg": 10
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Level 28 east terrace off the amenity room",
+   "polygon": [
+    [
+     0.7049,
+     0.3951
+    ],
+    [
+     0.9049,
+     0.3951
+    ],
+    [
+     0.9049,
+     0.6541
+    ],
+    [
+     0.7049,
+     0.6541
+    ]
+   ],
+   "area_ft2": 2440,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 26,
+   "calc": "2440 ÷ (160 × 0.85 × 0.7) = 25.6 → 26",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.7324,
+     "y": 0.4106,
+     "angle_deg": 58
+    },
+    {
+     "x": 0.7635,
+     "y": 0.4106,
+     "angle_deg": 70
+    },
+    {
+     "x": 0.7946,
+     "y": 0.4106,
+     "angle_deg": 85
+    },
+    {
+     "x": 0.8256,
+     "y": 0.4106,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.8567,
+     "y": 0.4106,
+     "angle_deg": 114
+    },
+    {
+     "x": 0.8878,
+     "y": 0.4106,
+     "angle_deg": 126
+    },
+    {
+     "x": 0.8929,
+     "y": 0.4366,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.8929,
+     "y": 0.4677,
+     "angle_deg": 147
+    },
+    {
+     "x": 0.8929,
+     "y": 0.4987,
+     "angle_deg": 164
+    },
+    {
+     "x": 0.8929,
+     "y": 0.5298,
+     "angle_deg": 183
+    },
+    {
+     "x": 0.8929,
+     "y": 0.5609,
+     "angle_deg": 202
+    },
+    {
+     "x": 0.8929,
+     "y": 0.592,
+     "angle_deg": 217
+    },
+    {
+     "x": 0.8929,
+     "y": 0.623,
+     "angle_deg": 228
+    },
+    {
+     "x": 0.8774,
+     "y": 0.6386,
+     "angle_deg": 238
+    },
+    {
+     "x": 0.8463,
+     "y": 0.6386,
+     "angle_deg": 250
+    },
+    {
+     "x": 0.8152,
+     "y": 0.6386,
+     "angle_deg": 265
+    },
+    {
+     "x": 0.7842,
+     "y": 0.6386,
+     "angle_deg": 280
+    },
+    {
+     "x": 0.7531,
+     "y": 0.6386,
+     "angle_deg": 294
+    },
+    {
+     "x": 0.722,
+     "y": 0.6386,
+     "angle_deg": 306
+    },
+    {
+     "x": 0.7169,
+     "y": 0.6126,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.7169,
+     "y": 0.5815,
+     "angle_deg": 327
+    },
+    {
+     "x": 0.7169,
+     "y": 0.5505,
+     "angle_deg": 344
+    },
+    {
+     "x": 0.7169,
+     "y": 0.5194,
+     "angle_deg": 3
+    },
+    {
+     "x": 0.7169,
+     "y": 0.4883,
+     "angle_deg": 22
+    },
+    {
+     "x": 0.7169,
+     "y": 0.4572,
+     "angle_deg": 37
+    },
+    {
+     "x": 0.7169,
+     "y": 0.4262,
+     "angle_deg": 48
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 51,
+ "confidence": "medium",
+ "notes": "Laid out on the architect's level 28 amenity deck plan as published in the zoning submission. Scale read from its dimension strings (111'-1\" across the deck, 158'-5\" deep); the published sheet is slightly squeezed vertically, so horizontal and vertical scales were read separately. Only the two seating areas nearest the indoor amenity are laid out (the south pool-deck lounge and the east terrace); the narrow west and north deck strips and the podium amenity deck are not. Both are open to the sky: Tungsten Series II 6000W on the amenity wall and on slim posts at the parapet. Chicago heating evenings treated as cold, so the counts are high; a designer may heat only the furniture clusters. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

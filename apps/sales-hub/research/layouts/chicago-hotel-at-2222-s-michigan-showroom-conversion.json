@@ -1,0 +1,111 @@
+{
+ "id": "chicago-hotel-at-2222-s-michigan-showroom-conversion",
+ "name": "Hotel at 2222 S Michigan (showroom conversion)",
+ "city": "chicago",
+ "market": "us",
+ "image": "chicago-hotel-at-2222-s-michigan-showroom-conversion.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://chicago.urbanize.city/sites/default/files/2022-12/2222%20S.%20Michigan%20-%204%20-%20FitzGerald.jpg",
+ "image_page_url": "https://chicago.urbanize.city/project/2222-s-michigan",
+ "image_credit": "FitzGerald Associates rendering (2022 scheme), via Urbanize Chicago",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Level-4 roof deck pergola lounge with fireplace",
+   "polygon": [
+    [
+     0.44,
+     0.1541
+    ],
+    [
+     0.5236,
+     0.098
+    ],
+    [
+     0.7279,
+     0.2563
+    ],
+    [
+     0.655,
+     0.4524
+    ],
+    [
+     0.5029,
+     0.3081
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 11,
+   "calc": "1000 ÷ (130 × 1.0 × 0.7) = 11.0 → 11",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.4843,
+     "y": 0.1289,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5257,
+     "y": 0.1625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5671,
+     "y": 0.1961,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6086,
+     "y": 0.2297,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.65,
+     "y": 0.2633,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6914,
+     "y": 0.2983,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4664,
+     "y": 0.1905,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5114,
+     "y": 0.2283,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5564,
+     "y": 0.2675,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6014,
+     "y": 0.3053,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6471,
+     "y": 0.3445,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Rendering from the 2022 scheme (the 2025 hotel revision kept the roof deck and pool, but no new renderings were released). The 2022 level-4 plan labels the roof deck about 8,600 ft²; the slatted pergola lounge by the fireplace is an estimated 1,000 ft² of it. Heaters surface-mounted to the pergola's steel and timber beams in two lines; the open pool deck and the L1 event edge are not sized. Indicative only."
+}

@@ -1,0 +1,70 @@
+{
+ "id": "hamburg-res-beat-hafencity",
+ "name": "BEAT, TIDE quarter HafenCity",
+ "city": "hamburg",
+ "market": "de",
+ "image": "hamburg-res-beat-hafencity.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://pictures.immobilienscout24.de/dims3/S3/resize/1400x1400%3E/http://s3-eu-west-1.amazonaws.com/pda-pro-pictures-projectpictures-8hecgpgpb9fo/37732903/5513a868-7254-4e87-bbac-da2605f3a58b.png",
+ "image_page_url": "https://www.neubaukompass.com/property/beat-hamburg/147902.html",
+ "image_credit": "Developer's terrace visualisation (ICON Immobilien), via the Neubau Kompass listing",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Apartment roof terrace seating",
+   "polygon": [
+    [
+     0.3798,
+     0.5242
+    ],
+    [
+     0.7725,
+     0.5242
+    ],
+    [
+     0.8016,
+     0.6667
+    ],
+    [
+     0.6874,
+     1
+    ],
+    [
+     0.3577,
+     1
+    ],
+    [
+     0.3577,
+     0.7142
+    ]
+   ],
+   "area_ft2": 110,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 0.595,
+   "count": 2,
+   "calc": "110 ÷ (100 × 0.85 × 0.7) = 1.8 → 2",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.3457,
+     "y": 0.5833,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3457,
+     "y": 0.8,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 2,
+ "confidence": "low",
+ "notes": "Laid out on the developer's visualisation of one apartment terrace from the listing; not a scaled drawing. Only the paved seating corner (about 10 m2, estimated from the lounge chair and side table) is sized; the planted strip is not heated. The terrace is open to the sky on the water side, so two Tungsten 3000 W are wall-mounted on the facade beside the window, tilted down over the chairs; a smaller 2000 W model could suit a shallower loggia. Hamburg heating evenings treated as cold. One terrace shown; the same kit repeats per penthouse terrace once the plans give their sizes. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

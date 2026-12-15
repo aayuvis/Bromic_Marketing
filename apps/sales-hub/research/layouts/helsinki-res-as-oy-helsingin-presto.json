@@ -1,0 +1,62 @@
+{
+ "id": "helsinki-res-as-oy-helsingin-presto",
+ "name": "Asunto Oy Helsingin Presto (Palazzo block), Töölö",
+ "city": "helsinki",
+ "market": "ne",
+ "image": "helsinki-res-as-oy-helsingin-presto.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://aywebapiprod.blob.core.windows.net/aywebapiblobprod/images/8fac73d5-9901-41ba-819b-736f969917e6.jpg",
+ "image_page_url": "https://avainasunnot.fi/en/locations/asunto-oy-helsingin-presto",
+ "image_credit": "Avain Asunnot, Asunto Oy Helsingin Presto illustrative rendering ('suuntaa antava havainnekuva')",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Typical glazed loggia (per apartment)",
+   "polygon": [
+    [
+     0.192,
+     0.275
+    ],
+    [
+     0.4375,
+     0.3143
+    ],
+    [
+     0.4375,
+     0.3893
+    ],
+    [
+     0.192,
+     0.3443
+    ]
+   ],
+   "area_ft2": 75,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 2000W",
+   "coverage_ft2": 65,
+   "factor": 0.77,
+   "count": 2,
+   "calc": "75 ÷ (65 × 1.1 × 0.7) = 1.5 → 2",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.2634,
+     "y": 0.2871,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.375,
+     "y": 0.3057,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 2
+  }
+ ],
+ "total_heaters": 2,
+ "confidence": "low",
+ "notes": "Developer's illustrative rendering of the courtyard façade with glazed loggias. One typical loggia is sized (about 3.5 × 2 m, an estimate); the same two-heater set repeats per apartment that wants it. Glazed but opening, so treated as covered. The penthouse roof terraces are not shown in any public image found. Electrical capacity per apartment to be confirmed. Indicative only."
+}

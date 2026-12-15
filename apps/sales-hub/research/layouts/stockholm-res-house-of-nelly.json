@@ -1,0 +1,90 @@
+{
+ "id": "stockholm-res-house-of-nelly",
+ "name": "House of Nelly, Hornsbergs strand",
+ "city": "stockholm",
+ "market": "se",
+ "image": "stockholm-res-house-of-nelly.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.besqab.se/images/03a5f268-726e-4e21-a60f-cd96bb84480c/dt/house_of_nelly_terrace_100grid.jpg",
+ "image_page_url": "https://www.besqab.se/projekt/house-of-nelly/",
+ "image_credit": "House of Nelly penthouse terrace render (Besqab)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Penthouse roof terrace (dining and lounge)",
+   "polygon": [
+    [
+     0.0952,
+     0.597
+    ],
+    [
+     0.4392,
+     0.5544
+    ],
+    [
+     0.8419,
+     0.4797
+    ],
+    [
+     1,
+     0.4797
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.1098,
+     1
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 6,
+   "calc": "500 ÷ (143 × 0.85 × 0.7) = 5.9 → 6",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.0952,
+     "y": 0.549,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2489,
+     "y": 0.533,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.41,
+     "y": 0.5203,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5783,
+     "y": 0.5075,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7394,
+     "y": 0.4925,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9444,
+     "y": 0.3891,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Besqab render of a penthouse roof terrace at House of Nelly: a dining table for six, sun loungers and a lounge corner under an umbrella, railing on two sides and a privacy screen. Area is an estimate (no scale). No roof, so Platinum on posts at the railing line and one on the privacy screen. The garden terraces and the landscaped courtyard are other zones."
+}

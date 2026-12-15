@@ -1,0 +1,85 @@
+{
+ "id": "canberra-queanbeyan-leagues-club",
+ "name": "Queanbeyan Leagues Club redevelopment",
+ "city": "canberra",
+ "market": "au",
+ "image": "canberra-queanbeyan-leagues-club.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://region.com.au/wp-content/uploads/2024/04/Queanbeyan-Leagues.png",
+ "image_page_url": "https://region.com.au/queanbeyan-leagues-club-proposes-30-million-redevelopment/759657/",
+ "image_credit": "Artist's impression of the new Monaro Street streetscape, Queanbeyan Leagues Club redevelopment (via Region)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Street frontage outdoor seating under the first-floor overhang",
+   "polygon": [
+    [
+     0.3964,
+     0.6292
+    ],
+    [
+     0.5607,
+     0.6266
+    ],
+    [
+     0.5643,
+     0.665
+    ],
+    [
+     0.6821,
+     0.6586
+    ],
+    [
+     0.6821,
+     0.734
+    ],
+    [
+     0.3964,
+     0.7327
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7,
+   "count": 5,
+   "calc": "500 ÷ (143 × 1.0 × 0.7) = 5.0 → 5",
+   "mount": "ceiling",
+   "heaters": [
+    {
+     "x": 0.4214,
+     "y": 0.6394,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4714,
+     "y": 0.6394,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.525,
+     "y": 0.6394,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6107,
+     "y": 0.6714,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6571,
+     "y": 0.6714,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "low",
+ "notes": "Street-level artist's impression without a scale. The planted, overhung frontage behind the brick wall is read as the street frontage dining area (assumed in the record; the published glassed terrace faces Collett Street and is not shown). Estimated at about 500 ft² (25 seats at 20 ft² a seat). Platinum mounted under the first-floor overhang. Queanbeyan winter evenings taken as cold."
+}

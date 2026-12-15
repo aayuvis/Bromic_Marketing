@@ -1,0 +1,110 @@
+{
+ "id": "brisbane-sandstone-point-resort",
+ "name": "Sandstone Point Resort",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-sandstone-point-resort.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://brisbanedevelopment.com.au/wp-content/uploads/2025/08/Sandstone-Pt1.jpg",
+ "image_page_url": "https://brisbanedevelopment.com.au/comiskey-group-lodges-plans-for-250-million-resort-at-sandstone-point/",
+ "image_credit": "Sandstone Point resort render, Comiskey Group (via Brisbane Development)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Restaurant terrace island beside the lagoon pool (umbrellas)",
+   "polygon": [
+    [
+     0.5867,
+     0.6697
+    ],
+    [
+     0.66,
+     0.5664
+    ],
+    [
+     0.7867,
+     0.5664
+    ],
+    [
+     0.8667,
+     0.6015
+    ],
+    [
+     0.9133,
+     0.6937
+    ],
+    [
+     0.7333,
+     0.7068
+    ]
+   ],
+   "area_ft2": 1290,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 10,
+   "calc": "1290 ÷ (130 × 1.0 × 1.0) = 9.9 → 10",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.64,
+     "y": 0.5995,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6933,
+     "y": 0.5915,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7467,
+     "y": 0.5915,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8,
+     "y": 0.5995,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.85,
+     "y": 0.6135,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6133,
+     "y": 0.6737,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6733,
+     "y": 0.6837,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7333,
+     "y": 0.6897,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7933,
+     "y": 0.6897,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.86,
+     "y": 0.6857,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Developer's render of the proposed resort on the Pumicestone Passage. The restaurant terrace sits on an island in the lagoon pool under market umbrellas; about 120 m2 of tables, an estimate from the render (no scale). Ten Tungsten Coastal 4000W on slim posts around the island (waterfront site, no roof to mount to); umbrellas count as partly covered. Moreton Bay winter evenings are mild. The covered terrace under the stone arches at right and the swim-up bar are not sized."
+}

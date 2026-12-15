@@ -1,0 +1,149 @@
+{
+ "id": "minneapolis-amira-corcoran",
+ "name": "Amira Corcoran (active adult)",
+ "city": "minneapolis-saint-paul",
+ "market": "us",
+ "image": "minneapolis-amira-corcoran.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://rebusinessonline.com/wp-content/uploads/2026/03/amira-corcoran.jpg",
+ "image_page_url": "https://rebusinessonline.com/united-properties-begins-development-of-143-unit-active-adult-community-in-minnesota/",
+ "image_credit": "Amira Corcoran render, United Properties (via REBusinessOnline); enlarged 2x from a 460 px original",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Grilling terrace under the pergola by the clubhouse",
+   "polygon": [
+    [
+     0.387,
+     0.4783
+    ],
+    [
+     0.5326,
+     0.458
+    ],
+    [
+     0.5435,
+     0.5362
+    ],
+    [
+     0.4022,
+     0.5507
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 5,
+   "calc": "400 ÷ (130 × 1.0 × 0.7) = 4.4 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.413,
+     "y": 0.4928,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4413,
+     "y": 0.487,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4696,
+     "y": 0.4841,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4978,
+     "y": 0.4812,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5239,
+     "y": 0.4783,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool-side pergola cabanas",
+   "polygon": [
+    [
+     0.587,
+     0.5275
+    ],
+    [
+     0.7174,
+     0.4783
+    ],
+    [
+     0.8,
+     0.487
+    ],
+    [
+     0.8,
+     0.5275
+    ],
+    [
+     0.6957,
+     0.5652
+    ],
+    [
+     0.5978,
+     0.5652
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 6,
+   "calc": "500 ÷ (130 × 1.0 × 0.7) = 5.5 → 6",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.6152,
+     "y": 0.5391,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6478,
+     "y": 0.5304,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6804,
+     "y": 0.5217,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7065,
+     "y": 0.5072,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7391,
+     "y": 0.4986,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7717,
+     "y": 0.4928,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Small published render of the 143-unit active adult building. The pool and hot tub patio has two slatted pergola bays along the pool and a pergola-covered grilling terrace by the clubhouse; areas are estimates (no scale, small image). Tungsten 4000W surface-mounted to the pergola slats in each. Minneapolis evenings are cold for most of the season, so the open pool deck itself is left unheated."
+}

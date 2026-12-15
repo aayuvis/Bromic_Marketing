@@ -1,0 +1,173 @@
+{
+ "id": "gold-dreamworld-hotel-precinct",
+ "name": "Dreamworld hotel and entertainment precinct",
+ "city": "gold-coast",
+ "market": "au",
+ "image": "gold-dreamworld-hotel-precinct.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://brisbanedevelopment.com.au/wp-content/uploads/2026/11/dreamworld-hotel-entertainment-precinct-concept-aerial.jpg",
+ "image_page_url": "https://brisbanedevelopment.com.au/dreamworld-coomera-hotel-entertainment-precinct-masterplan-coast-entertainment/",
+ "image_credit": "Concept image of the Dreamworld hotel and entertainment precinct, Coast Entertainment (AI-generated concept from its 2026 AGM presentation, via Brisbane Development); cropped to the dining precinct",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Precinct dining terraces on the inner plaza",
+   "polygon": [
+    [
+     0.2857,
+     0.3318
+    ],
+    [
+     0.4571,
+     0.3616
+    ],
+    [
+     0.6714,
+     0.4073
+    ],
+    [
+     0.7857,
+     0.4577
+    ],
+    [
+     0.7857,
+     0.5217
+    ],
+    [
+     0.6714,
+     0.476
+    ],
+    [
+     0.4571,
+     0.4302
+    ],
+    [
+     0.2857,
+     0.4073
+    ]
+   ],
+   "area_ft2": 3000,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 1,
+   "count": 21,
+   "calc": "3000 ÷ (143 × 1.0 × 1.0) = 21.0 → 21",
+   "mount": "wall, on the shopfronts above the umbrella seating",
+   "heaters": [
+    {
+     "x": 0.2979,
+     "y": 0.3227,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3214,
+     "y": 0.3295,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.345,
+     "y": 0.3341,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3693,
+     "y": 0.3387,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3929,
+     "y": 0.3455,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4164,
+     "y": 0.3501,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4407,
+     "y": 0.3547,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4643,
+     "y": 0.3616,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4879,
+     "y": 0.3661,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5121,
+     "y": 0.373,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5357,
+     "y": 0.3776,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5593,
+     "y": 0.3822,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5836,
+     "y": 0.389,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6071,
+     "y": 0.3936,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6307,
+     "y": 0.4005,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.655,
+     "y": 0.405,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6786,
+     "y": 0.4096,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7021,
+     "y": 0.4165,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7264,
+     "y": 0.4211,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.75,
+     "y": 0.4256,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7736,
+     "y": 0.4325,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 21,
+ "confidence": "low",
+ "notes": "The developer's own image is an AI-generated concept of how the destination could look, not a design; treat the layout as a sizing exercise only. Area is an estimate of the umbrella seating along the inner plaza in front of the main precinct block (no scale). Gold Coast winter evenings taken as mild. Platinum 4500W on the shopfronts, angled over the seating. The hotel pool deck (top left of the source image) is left out of this crop until the hotel is designed."
+}

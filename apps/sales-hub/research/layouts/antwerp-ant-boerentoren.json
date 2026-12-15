@@ -1,0 +1,112 @@
+{
+ "id": "antwerp-ant-boerentoren",
+ "name": "Boerentoren (Libeskind transformation)",
+ "city": "antwerp",
+ "market": "be",
+ "image": "antwerp-ant-boerentoren.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://static-2026.dezeen.com/uploads/2025/06/studio-libeskind-boerentoren-office-conversion_dezeen_2364_col_1.jpg",
+ "image_page_url": "https://www.dezeen.com/2025/06/24/studio-libeskind-boerentoren-updated-plans-antwerp/",
+ "image_credit": "Studio Libeskind render of the Boerentoren, via Dezeen",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Raised public terrace along the podium facade (horeca and sculpture garden edge)",
+   "polygon": [
+    [
+     0.15,
+     0.7255
+    ],
+    [
+     0.7343,
+     0.7221
+    ],
+    [
+     0.7343,
+     0.7377
+    ],
+    [
+     0.15,
+     0.7429
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 12,
+   "calc": "1200 ÷ (143 × 0.85 × 0.85) = 11.6 → 12",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.2071,
+     "y": 0.7082,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2529,
+     "y": 0.7082,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2986,
+     "y": 0.7082,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3443,
+     "y": 0.7082,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.39,
+     "y": 0.7082,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4357,
+     "y": 0.7082,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4814,
+     "y": 0.7082,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5271,
+     "y": 0.7082,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5729,
+     "y": 0.7082,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6186,
+     "y": 0.7082,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6643,
+     "y": 0.7082,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.71,
+     "y": 0.7082,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Studio Libeskind render: a raised public terrace runs along the podium in front of the facade, below the glass viewing pavilion. The heated zone is the part of that terrace used for horeca seating; 1,200 ft² is an estimate (no scale, seating plan not published). Wall-mounted Platinum on the podium facade, aimed down onto the seating. The glass crown and the pavilion's open roof are left out until their use is set."
+}

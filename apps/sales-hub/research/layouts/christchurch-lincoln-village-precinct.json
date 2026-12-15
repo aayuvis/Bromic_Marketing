@@ -1,0 +1,173 @@
+{
+ "id": "christchurch-lincoln-village-precinct",
+ "name": "Lincoln village hospitality and shopping precinct (Gerald and Robert Streets)",
+ "city": "christchurch",
+ "market": "nz",
+ "image": "christchurch-lincoln-village-precinct.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.odt.co.nz/view/acePublic/alias/contentid/1sewuawtzz4jys1f4w9/1/the-lincoln-village-development-will-include-outdoor-dining-in-line-with-the-councils-plans-for.jpeg",
+ "image_page_url": "https://www.odt.co.nz/canterbury/selwyn/new-hospitality-shopping-precinct-aims-to-bring-back-village-vibe-pgjsp7s5",
+ "image_credit": "Rendering of the planned two-storey gastro restaurant (tenancy T5), supplied to the Otago Daily Times",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Street dining (Gerald Street frontage)",
+   "polygon": [
+    [
+     0.2143,
+     0.7614
+    ],
+    [
+     0.8143,
+     0.7614
+    ],
+    [
+     0.9571,
+     0.8883
+    ],
+    [
+     0.9571,
+     0.9772
+    ],
+    [
+     0.275,
+     0.9772
+    ],
+    [
+     0.2143,
+     0.8883
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 6,
+   "calc": "600 ÷ (143 × 0.85 × 0.85) = 5.8 → 6",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.3161,
+     "y": 0.6282,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.4054,
+     "y": 0.6282,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.4946,
+     "y": 0.6282,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.5839,
+     "y": 0.6282,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.6732,
+     "y": 0.6282,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.7625,
+     "y": 0.6282,
+     "angle_deg": 30
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "First-floor pergola terrace",
+   "polygon": [
+    [
+     0.1643,
+     0.349
+    ],
+    [
+     0.8107,
+     0.349
+    ],
+    [
+     0.8107,
+     0.5393
+    ],
+    [
+     0.2143,
+     0.5393
+    ],
+    [
+     0.1643,
+     0.5076
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 9,
+   "calc": "900 ÷ (130 × 1.0 × 0.85) = 8.1 → 9",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.2357,
+     "y": 0.3706,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3643,
+     "y": 0.3706,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4929,
+     "y": 0.3706,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6214,
+     "y": 0.3706,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.75,
+     "y": 0.3706,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3,
+     "y": 0.3325,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4286,
+     "y": 0.3325,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5571,
+     "y": 0.3325,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6857,
+     "y": 0.3325,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 15,
+ "confidence": "low",
+ "notes": "Developer's rendering of the stage 1 gastro restaurant: open street dining under umbrellas behind planters, and a first-floor terrace under a planted pergola. No scale: the street dining in view is estimated at about 600 ft² (around 50 × 12 ft) and the pergola terrace at about 900 ft² (around 50 × 18 ft). Platinum on the facade over the street tables (open); Tungsten on the pergola beams (partly covered). Christchurch evenings taken as cool. The published layout plan (T1–T14) has no dimensions beyond tenancy areas, so it was not used for sizing."
+}

@@ -1,0 +1,112 @@
+{
+ "id": "copenhagen-eu3-palads-hotel",
+ "name": "Hotel on top of Palads cinema (Nordisk Film / Cobe)",
+ "city": "copenhagen",
+ "market": "ne",
+ "image": "copenhagen-eu3-palads-hotel.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://estatemedia.dk/dk/wp-content/uploads/2026/04/fa7d7a0f-25d6-40f7-ab52-fdcc00b29fa4-w_960.jpeg",
+ "image_page_url": "https://estatemedia.dk/dk/2026/05/01/flertal-giver-det-endelige-groenne-lys-til-nyt-hotel-ovenpaa-palads/",
+ "image_credit": "Cobe (visualisation), via Estate Media",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Roof terrace / bar behind the arched frame (assumed)",
+   "polygon": [
+    [
+     0.32,
+     0.02
+    ],
+    [
+     0.48,
+     0.02
+    ],
+    [
+     0.48,
+     0.25
+    ],
+    [
+     0.32,
+     0.25
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.722,
+   "count": 12,
+   "calc": "1,200 ÷ (143 × 0.85 × 0.85) = 11.6 → 12",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.335,
+     "y": 0.12,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.362,
+     "y": 0.12,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.389,
+     "y": 0.12,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.416,
+     "y": 0.12,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.443,
+     "y": 0.12,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.47,
+     "y": 0.12,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.335,
+     "y": 0.21,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.362,
+     "y": 0.21,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.389,
+     "y": 0.21,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.416,
+     "y": 0.21,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.443,
+     "y": 0.21,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.47,
+     "y": 0.21,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Architect's street-level visualisation; the roof terrace sits behind the open double-height arched frame at the top of the new volume and its floor is not visible. No scale and no published area: the terrace is assumed at about 110 m2 (1,200 ft2), open to the sky. Platinum heaters on the inner faces of the arch piers, aimed down onto the seating, in two tiers to show the spread; actual positions follow the terrace plan. Copenhagen heating evenings treated as cool. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

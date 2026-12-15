@@ -1,0 +1,117 @@
+{
+ "id": "philadelphia-piazza-alta-phase-2",
+ "name": "Piazza Alta Phase II (431 units)",
+ "city": "philadelphia",
+ "market": "us",
+ "image": "philadelphia-piazza-alta-phase-2.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://a-us.storyblok.com/f/571151439874644/1609x1099/c823e6d4a1/68e437c42a42d-piazza-alta-phase-ii-rendering-credit-post-brothers.jpeg",
+ "image_page_url": "https://www.bisnow.com/news/philadelphia/multifamily/piazza-alta-construction-loan-post-brothers-affinius-capital-131254",
+ "image_credit": "Piazza Alta Phase II aerial rendering, credit Post Brothers, via Bisnow",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Pool deck lounge seating (north-east corner, umbrella tables)",
+   "polygon": [
+    [
+     0.7271,
+     0.5554
+    ],
+    [
+     0.7686,
+     0.5554
+    ],
+    [
+     0.7686,
+     0.5889
+    ],
+    [
+     0.7271,
+     0.5889
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.595,
+   "count": 13,
+   "calc": "1000 ÷ (215 × 0.85 × 0.7) = 7.8 → 8; seats 50 ÷ 4 = 13 → 13",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.7307,
+     "y": 0.5596,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.74,
+     "y": 0.5596,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7493,
+     "y": 0.5596,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7579,
+     "y": 0.5596,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7664,
+     "y": 0.5596,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7307,
+     "y": 0.5722,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.74,
+     "y": 0.5722,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7493,
+     "y": 0.5722,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7579,
+     "y": 0.5722,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7664,
+     "y": 0.5722,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7307,
+     "y": 0.5847,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.74,
+     "y": 0.5847,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7493,
+     "y": 0.5847,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 50
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "Aerial rendering of the scheme; the pool deck with its arcade frames is at the right. Only the umbrella-table lounge in the corner by the arcade is sized, at an estimated 40 × 25 ft (50 seats); open deck with no overhead structure, so freestanding gas, where the seat rule (4 seats a heater) sets the count. Cabanas and grilling stations are not sized. Gas on a roof deck needs the fire marshal's sign-off; an electric option on the arcade frames is the alternative. Indicative only."
+}

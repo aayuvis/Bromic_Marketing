@@ -1,0 +1,102 @@
+{
+ "id": "gold-bronze-on-chevron",
+ "name": "Bronze on Chevron",
+ "city": "gold-coast",
+ "market": "au",
+ "image": "gold-bronze-on-chevron.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/25jMVD25cIoy0V2YCb483x/3c4ce6334e4c9aacc729e1ac615e67c1/Untitled_design_-_2026-08-13T123135.710.jpg",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/broadbeach-tower-sells-out-chevron-island-project-on-the-rise-qld",
+ "image_credit": "Rendering of Bronze on Chevron published by The Urban Developer (cropped)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Podium-top pool deck and BBQ lounge (planted podium roof)",
+   "polygon": [
+    [
+     0.1821,
+     0.6217
+    ],
+    [
+     0.7179,
+     0.6614
+    ],
+    [
+     0.7179,
+     0.7037
+    ],
+    [
+     0.1821,
+     0.664
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 10,
+   "calc": "1000 ÷ (130 × 0.85 × 1.0) = 9.0 → 10",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.2071,
+     "y": 0.6442,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2621,
+     "y": 0.6481,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3164,
+     "y": 0.6534,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3714,
+     "y": 0.6574,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4264,
+     "y": 0.6614,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4807,
+     "y": 0.6653,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5357,
+     "y": 0.6693,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5907,
+     "y": 0.6733,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.645,
+     "y": 0.6772,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7,
+     "y": 0.6812,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Laid out on a street-level exterior rendering: the podium-top amenity deck (pool deck and BBQ areas, per published coverage) is seen only as its planted edge above the screened podium, so positions are indicative and the area (about 1,000 ft2 of BBQ and lounge seating, pool excluded) is an estimate. Open to the sky on Chevron Island near the Broadbeach coast, so Tungsten Coastal 4 kW on posts among the planters, aimed at the seating. A rooftop BBQ area at the top of the tower is not visible in this image and is not laid out. Gold Coast winter evenings treated as mild. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

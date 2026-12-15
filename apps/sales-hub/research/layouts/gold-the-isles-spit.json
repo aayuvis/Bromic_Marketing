@@ -1,0 +1,165 @@
+{
+ "id": "gold-the-isles-spit",
+ "name": "The Isles, Spit Southern Gateway",
+ "city": "gold-coast",
+ "market": "au",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/3xecYRnngUTeBLKcTav6GR/cecccb5e9bc0cf1163bc4d1ce3f39271/Untitled_design_-_2025-10-06T094007.158.jpg",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/the-spit-the-isles-gold-coast-ignite-projects",
+ "image_credit": "The Isles concept renders (Ignite Projects, via The Urban Developer); lower two panels of a composite",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Waterfront restaurant: perimeter dining deck under the canopy",
+   "polygon": [
+    [
+     0.04,
+     0.52
+    ],
+    [
+     0.4,
+     0.52
+    ],
+    [
+     0.41,
+     0.66
+    ],
+    [
+     0.04,
+     0.67
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.09,
+     "y": 0.41,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.14,
+     "y": 0.41,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.19,
+     "y": 0.41,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.24,
+     "y": 0.41,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.29,
+     "y": 0.41,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.34,
+     "y": 0.41,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.39,
+     "y": 0.41,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "calc": "900 ÷ (130 × 1.0 × 1.0) = 6.9 → 7",
+   "seats": null,
+   "factor": 1,
+   "count": 7
+  },
+  {
+   "label": "Marina bar deck: lounge under the curved canopy",
+   "polygon": [
+    [
+     0.51,
+     0.8
+    ],
+    [
+     0.6,
+     0.76
+    ],
+    [
+     0.93,
+     0.78
+    ],
+    [
+     0.94,
+     1
+    ],
+    [
+     0.51,
+     1
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 6000W",
+   "coverage_ft2": 160,
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.55,
+     "y": 0.28,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.61,
+     "y": 0.28,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.67,
+     "y": 0.28,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.73,
+     "y": 0.28,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.58,
+     "y": 0.4,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.65,
+     "y": 0.4,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.72,
+     "y": 0.4,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.78,
+     "y": 0.4,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "calc": "1200 ÷ (160 × 1.0 × 1.0) = 7.5 → 8",
+   "seats": null,
+   "factor": 1,
+   "count": 8
+  }
+ ],
+ "confidence": "low",
+ "notes": "Concept renders of the waterfront restaurant (left) and a marina bar lounge (right), cropped from the developer's composite. Both sit under deep curved canopies with open sides on the water, so heaters are recessed into the soffit at the canopy edge and the Coastal variant is used for the marina. Areas are estimates from the renders (no scale); the scheme is approved but not designed in detail.",
+ "total_heaters": 15,
+ "image": "gold-the-isles-spit.jpg"
+}

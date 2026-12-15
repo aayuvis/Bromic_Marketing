@@ -1,0 +1,69 @@
+{
+ "id": "brisbane-qld-highgate-hill-alts-a007062303",
+ "name": "Alterations and additions, Highgate Hill (A007062303)",
+ "city": "brisbane",
+ "market": "east",
+ "image": "brisbane-qld-highgate-hill-alts-a007062303.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=D5FB20F346B0A720FB45067AE688996C&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007062303&type=plan_development_apps",
+ "image_credit": "Building designer's DA drawings (first floor plan), via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 100.4,
+ "image_height_ft": 45.3,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Alfresco deck",
+   "polygon": [
+    [
+     0.0763,
+     0.2996
+    ],
+    [
+     0.4216,
+     0.2996
+    ],
+    [
+     0.4216,
+     0.6305
+    ],
+    [
+     0.0763,
+     0.6305
+    ]
+   ],
+   "area_ft2": 371,
+   "area_basis": "dimensions",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 3,
+   "calc": "371 ÷ (130 × 1.0 × 1.0) = 2.9 → 3",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.1469,
+     "y": 0.6121,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2498,
+     "y": 0.6121,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3527,
+     "y": 0.6121,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 3,
+ "confidence": "medium",
+ "notes": "Area from the sheet's area schedule (alfresco 34.49 m2), plan at 1:100. The drawing shows a new eave over the house wall but not whether the whole alfresco is roofed, so partly covered. Tungsten surface-mounted under the eave along the house wall, aimed out across the deck. The pool is marked not part of this approval and is not heated; the small front deck (14.91 m2) is left out. Brisbane winter evenings treated as mild. Title block (owner and address) cropped out. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

@@ -1,0 +1,180 @@
+{
+ "id": "los-4200-century-hotel-inglewood",
+ "name": "4200 Century hotel and condos",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-4200-century-hotel-inglewood.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://la.urbanize.city/sites/default/files/styles/1140w/public/2024-11/4200%20century%206.jpg?itok=ffNyjNRg",
+ "image_page_url": "https://la.urbanize.city/post/13-story-hotel-gets-green-light-4200-century-blvd-inglewood",
+ "image_credit": "Rooftop rendering of 4200 Century Blvd (project team, via Urbanize LA)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "East rooftop lounge (beside the pavilion)",
+   "polygon": [
+    [
+     0.693,
+     0.6013
+    ],
+    [
+     0.8772,
+     0.6013
+    ],
+    [
+     0.9298,
+     0.6944
+    ],
+    [
+     0.9035,
+     0.7392
+    ],
+    [
+     0.7018,
+     0.7392
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 8,
+   "calc": "900 ÷ (143 × 0.85 × 1.0) = 7.4 → 8",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.7018,
+     "y": 0.6146,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7588,
+     "y": 0.608,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8202,
+     "y": 0.608,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8728,
+     "y": 0.6146,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7105,
+     "y": 0.7276,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7719,
+     "y": 0.7309,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8333,
+     "y": 0.7309,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8965,
+     "y": 0.7176,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool-side lounger terrace (north edge)",
+   "polygon": [
+    [
+     0.386,
+     0.5814
+    ],
+    [
+     0.693,
+     0.5814
+    ],
+    [
+     0.6842,
+     0.6445
+    ],
+    [
+     0.3904,
+     0.6445
+    ]
+   ],
+   "area_ft2": 1100,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 10,
+   "calc": "1100 ÷ (143 × 0.85 × 1.0) = 9.0 → 10",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.4053,
+     "y": 0.5781,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4351,
+     "y": 0.5781,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4649,
+     "y": 0.5781,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4947,
+     "y": 0.5781,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5246,
+     "y": 0.5781,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5544,
+     "y": 0.5781,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5842,
+     "y": 0.5781,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.614,
+     "y": 0.5781,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6439,
+     "y": 0.5781,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6737,
+     "y": 0.5781,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 18,
+ "confidence": "low",
+ "notes": "Rendering of the rooftop pool deck. Open roof with no overhead structure, so Platinum Smart-Heat Electric 4500W on posts along the lounge edges (no gas on a roof). Areas are estimates from the render (no scale). The ground-level bar frontage is not shown and is left out."
+}

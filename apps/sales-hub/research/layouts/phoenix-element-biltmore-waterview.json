@@ -1,0 +1,231 @@
+{
+ "id": "phoenix-element-biltmore-waterview",
+ "name": "Element by Marriott Phoenix Biltmore (WaterView)",
+ "city": "phoenix-scottsdale",
+ "market": "us",
+ "image": "phoenix-element-biltmore-waterview.jpg",
+ "image_kind": "site plan",
+ "image_source_url": "https://azbex.com/wp-content/uploads/2026/12/PD-Element-WaterView.png",
+ "image_page_url": "https://azbex.com/planning-development/element-marriott-hotel-phoenix-biltmore/",
+ "image_credit": "Site plan for the Element hotel at WaterView (development team), via AZBEX",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Outdoor patio, seating and BBQ area (north-west face)",
+   "polygon": [
+    [
+     0.2581,
+     0.2511
+    ],
+    [
+     0.2913,
+     0.1944
+    ],
+    [
+     0.3355,
+     0.1603
+    ],
+    [
+     0.3628,
+     0.141
+    ],
+    [
+     0.3724,
+     0.1688
+    ],
+    [
+     0.2965,
+     0.2671
+    ],
+    [
+     0.2802,
+     0.2799
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 9,
+   "calc": "1000 ÷ (143 × 0.85 × 1.0) = 8.2 → 9",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.2987,
+     "y": 0.2521,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.3063,
+     "y": 0.242,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.314,
+     "y": 0.2318,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.3216,
+     "y": 0.2217,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.3293,
+     "y": 0.2115,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.3369,
+     "y": 0.2014,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.3446,
+     "y": 0.1912,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.3522,
+     "y": 0.1811,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.3599,
+     "y": 0.1709,
+     "angle_deg": 135
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool area: seating under the two canopies",
+   "polygon": [
+    [
+     0.2249,
+     0.4573
+    ],
+    [
+     0.2596,
+     0.4541
+    ],
+    [
+     0.2596,
+     0.4936
+    ],
+    [
+     0.2345,
+     0.4936
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 4,
+   "calc": "400 ÷ (130 × 1.0 × 1.0) = 3.1 → 4",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.236,
+     "y": 0.4669,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2493,
+     "y": 0.4829,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3156,
+     "y": 0.5128,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3282,
+     "y": 0.5288,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool deck loungers",
+   "polygon": [
+    [
+     0.2596,
+     0.4541
+    ],
+    [
+     0.2788,
+     0.438
+    ],
+    [
+     0.3451,
+     0.5321
+    ],
+    [
+     0.3097,
+     0.5769
+    ],
+    [
+     0.2434,
+     0.5288
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "700 ÷ (143 × 0.85 × 1.0) = 5.8 → 6",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.2817,
+     "y": 0.4444,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.2932,
+     "y": 0.4607,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.3047,
+     "y": 0.4769,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.3162,
+     "y": 0.4932,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.3277,
+     "y": 0.5094,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.3392,
+     "y": 0.5256,
+     "angle_deg": 225
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 19,
+ "confidence": "low",
+ "notes": "Site plan of the five-storey, 155-key Element by Westin at WaterView (AZBEX). It labels an outdoor patio with a canopy, an outdoor seating and BBQ area on the north-west face, and a pool area with two canopies and a hot tub on the south-west. No scale or dimensions are printed, so the areas are estimates. Platinum on the hotel walls for the open areas; Tungsten surface-mounted under the pool canopies. Phoenix winter evenings are mild, factor 1.0."
+}

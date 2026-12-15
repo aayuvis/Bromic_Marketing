@@ -1,0 +1,514 @@
+{
+ "id": "sydney-gledswood-hills-new-registered-club-and-golf-entertainment-f",
+ "name": "Gledswood Hills new registered club and golf entertainment facility",
+ "city": "sydney",
+ "market": "au",
+ "image": "sydney-gledswood-hills-new-registered-club-and-golf-entertainment-f.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://apps.planningportal.nsw.gov.au/prweb/PRRestService/DocMgmt/v1/PublicDocuments/DATA-WORKATTACH-FILE%20PEC-DPE-EP-WORK%20PPSSWC-409!20240922T234810.426%20GMT",
+ "image_page_url": "https://www.planningportal.nsw.gov.au/planning-panel/registered-club-and-recreation-facility-outdoor",
+ "image_credit": "Altis Architecture for Wests Group Macarthur (The Greens Golf Club), Ground Level Plan 01 - Club Building, attachment to the council assessment report, Sydney Western City Planning Panel (PPSSWC-409)",
+ "scale_known": true,
+ "image_width_ft": 408,
+ "image_height_ft": 150,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Driving bays, west (274 m2)",
+   "polygon": [
+    [
+     0.068,
+     0.049
+    ],
+    [
+     0.418,
+     0.078
+    ],
+    [
+     0.418,
+     0.272
+    ],
+    [
+     0.068,
+     0.263
+    ]
+   ],
+   "area_ft2": 2949,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.935,
+   "count": 20,
+   "calc": "2,949 ÷ (160 × 1.1 × 0.85) = 19.7 → 20",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.082,
+     "y": 0.107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.118,
+     "y": 0.107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.154,
+     "y": 0.107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.189,
+     "y": 0.107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.225,
+     "y": 0.107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.261,
+     "y": 0.107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.296,
+     "y": 0.107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.332,
+     "y": 0.107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.368,
+     "y": 0.107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.404,
+     "y": 0.107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.082,
+     "y": 0.214,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.118,
+     "y": 0.214,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.154,
+     "y": 0.214,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.189,
+     "y": 0.214,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.225,
+     "y": 0.214,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.261,
+     "y": 0.214,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.296,
+     "y": 0.214,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.332,
+     "y": 0.214,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.368,
+     "y": 0.214,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.404,
+     "y": 0.214,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Driving bays, east (275 m2)",
+   "polygon": [
+    [
+     0.525,
+     0.078
+    ],
+    [
+     0.875,
+     0.049
+    ],
+    [
+     0.875,
+     0.263
+    ],
+    [
+     0.525,
+     0.272
+    ]
+   ],
+   "area_ft2": 2960,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.935,
+   "count": 20,
+   "calc": "2,960 ÷ (160 × 1.1 × 0.85) = 19.8 → 20",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.539,
+     "y": 0.107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.575,
+     "y": 0.107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.611,
+     "y": 0.107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.646,
+     "y": 0.107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.682,
+     "y": 0.107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.718,
+     "y": 0.107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.754,
+     "y": 0.107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.789,
+     "y": 0.107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.825,
+     "y": 0.107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.861,
+     "y": 0.107,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.539,
+     "y": 0.214,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.575,
+     "y": 0.214,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.611,
+     "y": 0.214,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.646,
+     "y": 0.214,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.682,
+     "y": 0.214,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.718,
+     "y": 0.214,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.754,
+     "y": 0.214,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.789,
+     "y": 0.214,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.825,
+     "y": 0.214,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.861,
+     "y": 0.214,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Alfresco gaming (281 m2)",
+   "polygon": [
+    [
+     0.129,
+     0.71
+    ],
+    [
+     0.264,
+     0.71
+    ],
+    [
+     0.264,
+     0.788
+    ],
+    [
+     0.371,
+     0.788
+    ],
+    [
+     0.371,
+     0.914
+    ],
+    [
+     0.129,
+     0.914
+    ]
+   ],
+   "area_ft2": 3025,
+   "area_basis": "dimensions",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 23,
+   "calc": "3,025 ÷ (160 × 1 × 0.85) = 22.2 → 23",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.143,
+     "y": 0.749,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.169,
+     "y": 0.749,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.196,
+     "y": 0.749,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.222,
+     "y": 0.749,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.249,
+     "y": 0.749,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.143,
+     "y": 0.821,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.17,
+     "y": 0.821,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.196,
+     "y": 0.821,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.223,
+     "y": 0.821,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.25,
+     "y": 0.821,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.277,
+     "y": 0.821,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.304,
+     "y": 0.821,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.33,
+     "y": 0.821,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.357,
+     "y": 0.821,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.143,
+     "y": 0.885,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.17,
+     "y": 0.885,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.196,
+     "y": 0.885,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.223,
+     "y": 0.885,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.25,
+     "y": 0.885,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.277,
+     "y": 0.885,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.304,
+     "y": 0.885,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.33,
+     "y": 0.885,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.357,
+     "y": 0.885,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Adult terrace (83 m2)",
+   "polygon": [
+    [
+     0.043,
+     0.704
+    ],
+    [
+     0.113,
+     0.704
+    ],
+    [
+     0.113,
+     0.866
+    ],
+    [
+     0.043,
+     0.866
+    ]
+   ],
+   "area_ft2": 893,
+   "area_basis": "dimensions",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 7,
+   "calc": "893 ÷ (160 × 1 × 0.85) = 6.6 → 7",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.054,
+     "y": 0.73,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1,
+     "y": 0.73,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.054,
+     "y": 0.778,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1,
+     "y": 0.778,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.054,
+     "y": 0.827,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1,
+     "y": 0.827,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.077,
+     "y": 0.852,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 70,
+ "confidence": "medium",
+ "notes": "Plan drawn at 1:200 on A1 (cropped). Areas are the room areas printed on the plan: driving bays 274 m2 and 275 m2, alfresco gaming 281 m2, adult terrace 83 m2. Driving bays are treated as covered (under the building, open to the range), heaters recessed over the seating in two rows, about two a bay, never aimed down the range. Alfresco gaming and the adult terrace are treated as partly covered; confirm their roofs on the roof plan and sections. The outdoor family bistro (150 m2) and mini golf seating fall outside this crop and are not sized. Western Sydney winter evenings treated as cool. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

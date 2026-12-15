@@ -1,0 +1,90 @@
+{
+ "id": "los-d3-100-corporate-pointe-walk",
+ "name": "100 Corporate Pointe Walk",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-d3-100-corporate-pointe-walk.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://la.urbanize.city/sites/default/files/background/2025-04/100%20corporate%20pointe%202025.jpg",
+ "image_page_url": "https://la.urbanize.city/post/culver-city-planning-commission-approves-859-apartments",
+ "image_credit": "Project rendering (KFA / MJS for Alliance Residential), via Urbanize LA",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Ground-level plaza seating deck",
+   "polygon": [
+    [
+     0.3357,
+     0.7714
+    ],
+    [
+     0.3429,
+     0.7143
+    ],
+    [
+     0.5857,
+     0.7
+    ],
+    [
+     0.5929,
+     0.7429
+    ],
+    [
+     0.5143,
+     0.8
+    ],
+    [
+     0.3429,
+     0.8071
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "600 ÷ (215 × 0.85 × 1.0) = 3.3 → 4; seats 24 ÷ 4 = 6 → 6",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.3607,
+     "y": 0.7457,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4036,
+     "y": 0.7257,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.45,
+     "y": 0.7643,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4929,
+     "y": 0.7214,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5321,
+     "y": 0.7571,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5714,
+     "y": 0.7214,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 24
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Street rendering of the approved scheme; the plaza seating deck in front of the open ground floor is the only outdoor amenity shown (the resident amenity deck and pool are not visible). About 600 ft² and 24 seats is an estimate from the rendering; freestanding gas because the deck has no overhead structure; the seat rule (4 seats a heater) sets the count. Indicative only."
+}

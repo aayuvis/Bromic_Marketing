@@ -1,0 +1,109 @@
+{
+ "id": "berlin-cloud-one-upper-west",
+ "name": "The Cloud One Berlin Upper West (conversion of Motel One Upper West)",
+ "city": "berlin",
+ "market": "de",
+ "image": "berlin-cloud-one-upper-west.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://entwicklungsstadt.de/wp-content/uploads/2026/08/Motel-One-Berlin-Upper-West_copyright_Motel-One-Group-1.jpg",
+ "image_page_url": "https://www.entwicklungsstadt.de/grosser-umbau-im-upper-west-hotel-bekommt-ein-voellig-neues-konzept/",
+ "image_credit": "Photo © Motel One Group, published by Entwicklungsstadt",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "10th-floor roof terrace dining facing the Gedächtniskirche",
+   "polygon": [
+    [
+     0.1797,
+     0.8333
+    ],
+    [
+     0.3281,
+     0.7778
+    ],
+    [
+     0.5469,
+     0.7222
+    ],
+    [
+     0.7812,
+     0.7778
+    ],
+    [
+     1,
+     0.8889
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.2344,
+     1
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 9,
+   "calc": "700 ÷ (143 × 0.85 × 0.7) = 8.2 → 9",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.2344,
+     "y": 0.6944,
+     "angle_deg": 60
+    },
+    {
+     "x": 0.3281,
+     "y": 0.6833,
+     "angle_deg": 80
+    },
+    {
+     "x": 0.4219,
+     "y": 0.6806,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5078,
+     "y": 0.6861,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.5938,
+     "y": 0.6944,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.7422,
+     "y": 0.6528,
+     "angle_deg": 150
+    },
+    {
+     "x": 0.8281,
+     "y": 0.6597,
+     "angle_deg": 150
+    },
+    {
+     "x": 0.9141,
+     "y": 0.6667,
+     "angle_deg": 150
+    },
+    {
+     "x": 0.9844,
+     "y": 0.6736,
+     "angle_deg": 150
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Laid out on the operator's photo of the existing 10th-floor roof terrace, which Entwicklungsstadt reports is being redesigned in the conversion to The Cloud One; the new design has not been published, so this sizes the terrace as it is today. The dining area in view (about six tables) is estimated at 700 ft2; open, no roof. Platinum on slim posts at the glass balustrade (five) and on the dark louvred plant-room screen on the right (four), aimed into the tables; the planters and large lamps stay. Berlin heating evenings treated as cold. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

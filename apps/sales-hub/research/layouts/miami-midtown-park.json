@@ -1,0 +1,182 @@
+{
+ "id": "miami-midtown-park",
+ "name": "Midtown Park",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-midtown-park.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://floridayimby.com/wp-content/uploads/2025/10/Screenshot-2025-10-14-at-8.51.35-AM.png",
+ "image_page_url": "https://floridayimby.com/2025/10/plans-filed-with-miamis-urban-development-review-board-for-midtown-park-at-3055-north-miami-avenue-in-midtown.html",
+ "image_credit": "Rendering from the Urban Development Review Board submittal, published by Florida YIMBY",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Arcade dining under the podium",
+   "polygon": [
+    [
+     0.3571,
+     0.7995
+    ],
+    [
+     0.7143,
+     0.7995
+    ],
+    [
+     0.7143,
+     0.8806
+    ],
+    [
+     0.3571,
+     0.8806
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 7,
+   "calc": "900 ÷ (130 × 1.1 × 1.0) = 6.3 → 7",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.3786,
+     "y": 0.7092,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4321,
+     "y": 0.7092,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4857,
+     "y": 0.7092,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5393,
+     "y": 0.7092,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5929,
+     "y": 0.7092,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6464,
+     "y": 0.7092,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7,
+     "y": 0.7092,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Podium roof terrace under umbrellas",
+   "polygon": [
+    [
+     0.2929,
+     0.5852
+    ],
+    [
+     0.4286,
+     0.5446
+    ],
+    [
+     0.5714,
+     0.5098
+    ],
+    [
+     0.7143,
+     0.4867
+    ],
+    [
+     0.7286,
+     0.5446
+    ],
+    [
+     0.5714,
+     0.5736
+    ],
+    [
+     0.4286,
+     0.6025
+    ],
+    [
+     0.3,
+     0.6257
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 1,
+   "count": 9,
+   "calc": "1200 ÷ (143 × 1.0 × 1.0) = 8.4 → 9",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.3,
+     "y": 0.6083,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3527,
+     "y": 0.6004,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4054,
+     "y": 0.5924,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.458,
+     "y": 0.5844,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5107,
+     "y": 0.5765,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5634,
+     "y": 0.5685,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6161,
+     "y": 0.5605,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6687,
+     "y": 0.5526,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.7214,
+     "y": 0.5446,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 16,
+ "confidence": "low",
+ "notes": "Laid out on a rendering from the Urban Development Review Board submittal that Florida YIMBY published; not a scaled drawing, so both areas are estimates read from the tables, columns and umbrellas in the picture. The ground-floor arcade under the podium is covered, so Tungsten is recessed in its soffit between the columns; the podium terrace above is open with market umbrellas (partly covered), so Platinum on slim posts at the planted parapet, aimed back into the seating. The foreground cafe tables and the one-acre park's garden cafe are not sized here. Miami heating evenings treated as mild. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

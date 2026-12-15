@@ -1,0 +1,155 @@
+{
+ "id": "brisbane-park-hyatt-309-north-quay",
+ "name": "Park Hyatt Brisbane at 309 North Quay",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-park-hyatt-309-north-quay.jpg",
+ "image_kind": "landscape plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=FE374819C4CAEE7E2794115A74034DF0&fileName=Att%20C%20-%20Amended%20Landscape%20Concept%20Plan&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A006860648&type=plan_development_apps",
+ "image_credit": "Urbis, 309 North Quay Landscape Concept Report (Level 6 Plan, page 19), via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 295.6,
+ "image_height_ft": 255.6,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Level 6 podium pool deck: lounge terrace between the tower and the pool",
+   "polygon": [
+    [
+     0.068,
+     0.5
+    ],
+    [
+     0.113,
+     0.47
+    ],
+    [
+     0.436,
+     0.416
+    ],
+    [
+     0.451,
+     0.435
+    ],
+    [
+     0.421,
+     0.487
+    ],
+    [
+     0.248,
+     0.504
+    ],
+    [
+     0.188,
+     0.522
+    ],
+    [
+     0.113,
+     0.543
+    ]
+   ],
+   "area_ft2": 1712,
+   "area_basis": "scale bar",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 17,
+   "calc": "1712 ÷ (143 × 0.85 × 0.85) = 16.6 → 17",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.119,
+     "y": 0.466,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.161,
+     "y": 0.459,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.203,
+     "y": 0.453,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.246,
+     "y": 0.446,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.288,
+     "y": 0.439,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.33,
+     "y": 0.432,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.373,
+     "y": 0.426,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.415,
+     "y": 0.419,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.17,
+     "y": 0.519,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.208,
+     "y": 0.514,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.247,
+     "y": 0.509,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.286,
+     "y": 0.504,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.324,
+     "y": 0.499,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.363,
+     "y": 0.494,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.402,
+     "y": 0.489,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.09,
+     "y": 0.51,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.44,
+     "y": 0.45,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 17,
+ "confidence": "low",
+ "notes": "Landscape concept plan stated as 1:400 at A3 (rendered at 150 dpi, about 14.8 px a metre), so the crop covers about 90 x 78 m; the deck polygon scales to about 159 m2. Taken as open (only the tower's dashed 'tower over' line touches its north edge). Eight heaters on the podium facade facing the pool and seven on posts set into the pool-edge planting, plus one at each end; post positions would need the landscape architect. The cabana pods east of the pool and the sky deck (level 54, internal) are not heated here. The plan is a concept, so the deck shape may change. Brisbane evenings taken as cool."
+}

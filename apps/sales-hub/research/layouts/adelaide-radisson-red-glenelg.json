@@ -1,0 +1,102 @@
+{
+ "id": "adelaide-radisson-red-glenelg",
+ "name": "Radisson RED Glenelg, 1-7 Moseley Street",
+ "city": "adelaide",
+ "market": "au",
+ "image": "adelaide-radisson-red-glenelg.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/6WY2hJtWUogeRB6M9ROQp9/d9346d5d6ab079590e9d54261887364f/Radisson_Red_Glenelg.jpg",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/raddison-red-glenelg-adelaide-sa-approved-rooms-bookings",
+ "image_credit": "Applicant's rendering of the Alexandra Terrace frontage, via The Urban Developer",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Alexandra Terrace restaurant frontage (ground-floor verandah)",
+   "polygon": [
+    [
+     0.2375,
+     0.7727
+    ],
+    [
+     0.8,
+     0.7727
+    ],
+    [
+     0.8,
+     0.9091
+    ],
+    [
+     0.2375,
+     0.9091
+    ]
+   ],
+   "area_ft2": 807,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 0.85,
+   "count": 10,
+   "calc": "807 ÷ (100 × 1.0 × 0.85) = 9.5 → 10",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.2562,
+     "y": 0.7782,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3137,
+     "y": 0.7782,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3713,
+     "y": 0.7782,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4288,
+     "y": 0.7782,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4863,
+     "y": 0.7782,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.545,
+     "y": 0.7782,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6025,
+     "y": 0.7782,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.66,
+     "y": 0.7782,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7175,
+     "y": 0.7782,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.775,
+     "y": 0.7782,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Street-front rendering of the heritage Alexandra Terrace with the hotel tower behind. The ground-floor verandah under the iron balcony is taken as the restaurant frontage; its area is an estimate (about 30 m of frontage × 2.5 m deep = 75 m²), not measured. Heaters surface-mounted to the verandah soffit along its length; the rooftop bar and pool are not shown in any public image found. Heritage fabric: fixing details need the heritage adviser. Indicative only."
+}

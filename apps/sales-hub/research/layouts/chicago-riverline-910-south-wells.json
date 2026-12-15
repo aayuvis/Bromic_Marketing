@@ -1,0 +1,189 @@
+{
+ "id": "chicago-riverline-910-south-wells",
+ "name": "Riverline: 910 South Wells",
+ "city": "chicago",
+ "market": "us",
+ "image": "chicago-riverline-910-south-wells.jpg",
+ "image_kind": "site plan",
+ "image_source_url": "https://chicagoyimby.com/wp-content/uploads/2025/11/910-S-Wells-St-04-1024x685.jpg",
+ "image_page_url": "https://chicagoyimby.com/2025/11/renderings-revealed-for-910-south-wells-street-within-riverline.html",
+ "image_credit": "Gensler for CMK Companies, site plan (via Chicago YIMBY)",
+ "scale_known": true,
+ "image_width_ft": 404.5,
+ "image_height_ft": 270.6,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Exterior terrace off the amenity floor, facing the riverwalk",
+   "polygon": [
+    [
+     0.2324,
+     0.2847
+    ],
+    [
+     0.3047,
+     0.2847
+    ],
+    [
+     0.3047,
+     0.5985
+    ],
+    [
+     0.2324,
+     0.5985
+    ]
+   ],
+   "area_ft2": 2483,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 27,
+   "calc": "2483 ÷ (160 × 0.85 × 0.7) = 26.1 → 27",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.2988,
+     "y": 0.2993,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2988,
+     "y": 0.3212,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2988,
+     "y": 0.3431,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2988,
+     "y": 0.365,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2988,
+     "y": 0.3869,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2988,
+     "y": 0.4088,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2988,
+     "y": 0.4307,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2988,
+     "y": 0.4526,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2988,
+     "y": 0.4745,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2988,
+     "y": 0.4964,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2988,
+     "y": 0.5182,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2988,
+     "y": 0.5401,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2988,
+     "y": 0.562,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2988,
+     "y": 0.5839,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2383,
+     "y": 0.3066,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2383,
+     "y": 0.3285,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2383,
+     "y": 0.3518,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2383,
+     "y": 0.3737,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2383,
+     "y": 0.3971,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2383,
+     "y": 0.419,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2383,
+     "y": 0.4409,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2383,
+     "y": 0.4642,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2383,
+     "y": 0.4861,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2383,
+     "y": 0.5095,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2383,
+     "y": 0.5314,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2383,
+     "y": 0.5547,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2383,
+     "y": 0.5766,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 27,
+ "confidence": "medium",
+ "notes": "Scale taken from the plan's own property dimensions (255.35' along Taylor Street, 160.75' on the river side; they agree to within a few percent). The terrace is labelled 'Terrace (exterior)' beside the amenity space, about 29 × 85 ft; the whole terrace is sized as seating, so the count is an upper bound until the furniture plan is known. Tungsten 6000W on the amenity facade and on posts along the terrace edge. Chicago winter evenings taken as cold. The public riverwalk and landscaped walkway are not sized."
+}

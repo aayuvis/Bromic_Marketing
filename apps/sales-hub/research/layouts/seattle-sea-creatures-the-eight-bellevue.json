@@ -1,0 +1,91 @@
+{
+ "id": "seattle-sea-creatures-the-eight-bellevue",
+ "name": "Sea Creatures restaurant at The Eight",
+ "city": "seattle",
+ "market": "us",
+ "image": "seattle-sea-creatures-the-eight-bellevue.jpg",
+ "image_kind": "aerial",
+ "image_source_url": "https://downtownbellevue.com/wp-content/uploads/2026/10/TheEight_SundbergEsto_Ext_Hero_09-1920x1479.jpg",
+ "image_page_url": "https://downtownbellevue.com/2026/10/27/chef-renee-erickson-expands-sea-creatures-eastside-downtown-bellevue-restaurant/",
+ "image_credit": "The Eight, photo Sundberg / Esto, via Downtown Bellevue (cropped to the plaza)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Plaza-facing patio on the west side of the plaza pavilion",
+   "polygon": [
+    [
+     0.4,
+     0.6667
+    ],
+    [
+     0.5227,
+     0.6583
+    ],
+    [
+     0.55,
+     0.7833
+    ],
+    [
+     0.4545,
+     0.8167
+    ],
+    [
+     0.4,
+     0.75
+    ]
+   ],
+   "area_ft2": 646,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 7,
+   "calc": "646 ÷ (143 × 0.85 × 0.85) = 6.3 → 7",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.5273,
+     "y": 0.67,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5345,
+     "y": 0.7033,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5418,
+     "y": 0.7367,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5491,
+     "y": 0.7667,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4727,
+     "y": 0.8083,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4982,
+     "y": 0.7967,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5227,
+     "y": 0.7833,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Aerial photo of The Eight and its landscaped plaza on NE 8th Street; the research says the restaurant has a plaza-facing patio but no plan was found, and which frontage the restaurant takes is not confirmed. The patio is assumed on the paved plaza west of the dark-roofed pavilion, about 60 m² (estimate), open to the sky. Heaters fix under the pavilion's west eave and its glass entry canopy, angled onto the tables; if the patio is on the tower side, mount on the tower's colonnade soffit instead. Bellevue evenings taken as cool. Indicative only."
+}

@@ -1,0 +1,151 @@
+{
+ "id": "phoenix-cannon-beach-grand-hotel",
+ "name": "Cannon Beach grand hotel (lagoon)",
+ "city": "phoenix-scottsdale",
+ "market": "us",
+ "image": "phoenix-cannon-beach-grand-hotel.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://azbex.com/wp-content/uploads/2026/05/PD-Cannon-Beach-Hotel.png",
+ "image_page_url": "https://azbex.com/planning-development/luxury-hotel-proposed-for-cannon-beach-in-mesa/",
+ "image_credit": "Cannon Beach hotel rendering from the planning submittal, Mesa, via AZBEX",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Lagoon-side pergola cabanas",
+   "polygon": [
+    [
+     0.2864,
+     0.5712
+    ],
+    [
+     0.4982,
+     0.5629
+    ],
+    [
+     0.4982,
+     0.6374
+    ],
+    [
+     0.2864,
+     0.6424
+    ]
+   ],
+   "area_ft2": 576,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 5,
+   "calc": "576 ÷ (130 × 1.0 × 1.0) = 4.4 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.3114,
+     "y": 0.5722,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3523,
+     "y": 0.5709,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3932,
+     "y": 0.5695,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4341,
+     "y": 0.5682,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.475,
+     "y": 0.5669,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Partly covered rooftop terrace (west block)",
+   "polygon": [
+    [
+     0.1864,
+     0.3013
+    ],
+    [
+     0.3591,
+     0.298
+    ],
+    [
+     0.3591,
+     0.3311
+    ],
+    [
+     0.1864,
+     0.3394
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 1,
+   "count": 8,
+   "calc": "1200 ÷ (160 × 1.0 × 1.0) = 7.5 → 8",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.2011,
+     "y": 0.3077,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2216,
+     "y": 0.3073,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.242,
+     "y": 0.3069,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2625,
+     "y": 0.3065,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.283,
+     "y": 0.3061,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3034,
+     "y": 0.3057,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3239,
+     "y": 0.3053,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3443,
+     "y": 0.3048,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "Planning rendering from the lagoon: a lawn with loungers and a row of pergola cabanas in front of the hotel, and a partly shaded rooftop terrace on the west block. Areas are estimates from the loungers and the cabana frames. Tungsten surface-mounted on the cabana pergolas and on the rooftop shade structure; the open loungers on the lawn are left unheated. Indicative layout, not a design."
+}

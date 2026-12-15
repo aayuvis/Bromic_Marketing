@@ -1,0 +1,317 @@
+{
+ "id": "dallas-8300-douglas",
+ "name": "8300 Douglas (Preston Center)",
+ "city": "dallas-fort-worth",
+ "market": "us",
+ "image": "dallas-8300-douglas.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://s.hdnux.com/photos/01/62/35/10/30003748/3/rawImage.jpg",
+ "image_page_url": "https://www.dallasnews.com/business/real-estate/2025/10/08/major-preston-center-redo-to-bring-new-towers-by-2028/",
+ "image_credit": "Rendering © Ramrock Real Estate / Lincoln Property Company / HKS, published by The Dallas Morning News (cropped to the podium)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Rooftop park lounges around the pool (podium roof)",
+   "polygon": [
+    [
+     0.42,
+     0.2
+    ],
+    [
+     0.68,
+     0.14
+    ],
+    [
+     0.88,
+     0.22
+    ],
+    [
+     0.88,
+     0.42
+    ],
+    [
+     0.62,
+     0.38
+    ],
+    [
+     0.42,
+     0.3
+    ]
+   ],
+   "area_ft2": 2000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.722,
+   "count": 20,
+   "calc": "2000 ÷ (143 × 0.85 × 0.85) = 19.4 → 20",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.4706,
+     "y": 0.2013,
+     "angle_deg": 23
+    },
+    {
+     "x": 0.5259,
+     "y": 0.1885,
+     "angle_deg": 35
+    },
+    {
+     "x": 0.5812,
+     "y": 0.1758,
+     "angle_deg": 56
+    },
+    {
+     "x": 0.6365,
+     "y": 0.163,
+     "angle_deg": 83
+    },
+    {
+     "x": 0.6911,
+     "y": 0.1593,
+     "angle_deg": 109
+    },
+    {
+     "x": 0.7437,
+     "y": 0.1804,
+     "angle_deg": 134
+    },
+    {
+     "x": 0.7964,
+     "y": 0.2014,
+     "angle_deg": 153
+    },
+    {
+     "x": 0.8491,
+     "y": 0.2225,
+     "angle_deg": 165
+    },
+    {
+     "x": 0.857,
+     "y": 0.2739,
+     "angle_deg": 179
+    },
+    {
+     "x": 0.857,
+     "y": 0.3306,
+     "angle_deg": 195
+    },
+    {
+     "x": 0.857,
+     "y": 0.3873,
+     "angle_deg": 208
+    },
+    {
+     "x": 0.819,
+     "y": 0.3998,
+     "angle_deg": 216
+    },
+    {
+     "x": 0.763,
+     "y": 0.3912,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.7069,
+     "y": 0.3826,
+     "angle_deg": 242
+    },
+    {
+     "x": 0.6508,
+     "y": 0.3739,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5965,
+     "y": 0.3591,
+     "angle_deg": 303
+    },
+    {
+     "x": 0.5438,
+     "y": 0.338,
+     "angle_deg": 330
+    },
+    {
+     "x": 0.4911,
+     "y": 0.3169,
+     "angle_deg": 346
+    },
+    {
+     "x": 0.443,
+     "y": 0.2928,
+     "angle_deg": 356
+    },
+    {
+     "x": 0.443,
+     "y": 0.236,
+     "angle_deg": 11
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Office amenity terrace under the tower overhang (left)",
+   "polygon": [
+    [
+     0.12,
+     0.3
+    ],
+    [
+     0.36,
+     0.24
+    ],
+    [
+     0.36,
+     0.3
+    ],
+    [
+     0.22,
+     0.38
+    ],
+    [
+     0.12,
+     0.37
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 12,
+   "calc": "1500 ÷ (160 × 1.0 × 0.85) = 11.0 → 12",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.1392,
+     "y": 0.3077,
+     "angle_deg": 6
+    },
+    {
+     "x": 0.1575,
+     "y": 0.3031,
+     "angle_deg": 11
+    },
+    {
+     "x": 0.1758,
+     "y": 0.2985,
+     "angle_deg": 18
+    },
+    {
+     "x": 0.1942,
+     "y": 0.294,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.2125,
+     "y": 0.2894,
+     "angle_deg": 51
+    },
+    {
+     "x": 0.2308,
+     "y": 0.2848,
+     "angle_deg": 81
+    },
+    {
+     "x": 0.2492,
+     "y": 0.2802,
+     "angle_deg": 109
+    },
+    {
+     "x": 0.2675,
+     "y": 0.2756,
+     "angle_deg": 127
+    },
+    {
+     "x": 0.2858,
+     "y": 0.271,
+     "angle_deg": 137
+    },
+    {
+     "x": 0.3042,
+     "y": 0.2665,
+     "angle_deg": 143
+    },
+    {
+     "x": 0.3225,
+     "y": 0.2619,
+     "angle_deg": 147
+    },
+    {
+     "x": 0.3408,
+     "y": 0.2573,
+     "angle_deg": 150
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Street-level restaurant patio (lower right)",
+   "polygon": [
+    [
+     0.87,
+     0.74
+    ],
+    [
+     1,
+     0.74
+    ],
+    [
+     1,
+     0.87
+    ],
+    [
+     0.87,
+     0.87
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 5,
+   "calc": "600 ÷ (160 × 1.0 × 0.85) = 4.4 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.8915,
+     "y": 0.736,
+     "angle_deg": 58
+    },
+    {
+     "x": 0.9145,
+     "y": 0.738,
+     "angle_deg": 73
+    },
+    {
+     "x": 0.9375,
+     "y": 0.74,
+     "angle_deg": 92
+    },
+    {
+     "x": 0.9605,
+     "y": 0.742,
+     "angle_deg": 112
+    },
+    {
+     "x": 0.9835,
+     "y": 0.744,
+     "angle_deg": 128
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 37,
+ "confidence": "low",
+ "notes": "Laid out on the developer's published aerial rendering (cropped to the podium between the towers), not a scaled drawing; all areas are estimates from the furniture and people in view. The rooftop park is open: only its lounge seating around the pool is laid out, with Platinum on slim posts at the planters (the lawns and planted areas are not heated). The office amenity terrace sits under the tower's overhang and the street patio under its canopy, so both partly covered: Tungsten Series II surface-mounted along the soffit edge. Dallas heating evenings treated as cool. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

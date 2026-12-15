@@ -1,0 +1,86 @@
+{
+ "id": "provence-fr-prov-eden-cap-la-ciotat",
+ "name": "EDEN CAP Hotel, La Ciotat (Wilmotte & Associés)",
+ "city": "provence",
+ "market": "fr",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.wilmotte.com/wp-content/uploads/2026/03/WILMOTTE_FINAREAL-3.jpg",
+ "image_page_url": "https://www.wilmotte.com/en/?p=14973",
+ "image_credit": "EDEN CAP terrace render (Wilmotte & Associés)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Pool terrace lounge and bar under shade sails",
+   "polygon": [
+    [
+     0,
+     0.76
+    ],
+    [
+     0.6,
+     0.74
+    ],
+    [
+     0.88,
+     0.76
+    ],
+    [
+     0.88,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.19,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4,
+     "y": 0.47,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.58,
+     "y": 0.48,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.78,
+     "y": 0.52,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.72,
+     "y": 0.58,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.88,
+     "y": 0.58,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "calc": "800 ÷ (143 × 1.0 × 1.0) = 5.6 → 6",
+   "seats": null,
+   "factor": 1,
+   "count": 6
+  }
+ ],
+ "confidence": "low",
+ "notes": "Architect's render of the hotel's terrace lounge and bar beside the infinity pool, under fabric shade sails on a steel frame, looking over the bay. Area is an estimate from the render (no scale). Heaters mount on the steel posts, the frame beams below the sails and the back wall; clearance from the fabric sails must be checked against the installation manual. Suite terraces and the 250 m² green space are not shown in this image.",
+ "total_heaters": 6,
+ "image": "provence-fr-prov-eden-cap-la-ciotat.jpg"
+}

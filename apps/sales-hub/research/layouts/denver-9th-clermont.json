@@ -1,0 +1,268 @@
+{
+ "id": "denver-9th-clermont",
+ "name": "9th & Clermont (former VA hospital)",
+ "city": "denver",
+ "market": "us",
+ "image": "denver-9th-clermont.jpg",
+ "image_kind": "site plan",
+ "image_source_url": "https://naked-denver-images-prod.s3.amazonaws.com/images/content/d3a43d7a-edef-4e1a-8b06-44f11a8cd1c5.png",
+ "image_page_url": "https://www.nakeddenver.com/post/9th-clermont-gm-development-breaks-ground-on-493-unit-adaptive-reuse-of-former-va-hospital",
+ "image_credit": "9th & Clermont open-space site plan (GM Development), via Naked Denver",
+ "scale_known": true,
+ "image_width_ft": 790,
+ "image_height_ft": 790,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Open Space 8: café seating strip on the south frontage (east 50 ft of the 151 × 30.5 ft space)",
+   "polygon": [
+    [
+     0.4565,
+     0.7824
+    ],
+    [
+     0.5185,
+     0.7824
+    ],
+    [
+     0.5185,
+     0.8157
+    ],
+    [
+     0.4565,
+     0.8157
+    ]
+   ],
+   "area_ft2": 1525,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 18,
+   "calc": "1525 ÷ (143 × 0.85 × 0.7) = 17.9 → 18",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.4602,
+     "y": 0.788,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.467,
+     "y": 0.788,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4738,
+     "y": 0.788,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4807,
+     "y": 0.788,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4875,
+     "y": 0.788,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4943,
+     "y": 0.788,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5012,
+     "y": 0.788,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.508,
+     "y": 0.788,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5148,
+     "y": 0.788,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4602,
+     "y": 0.812,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.467,
+     "y": 0.812,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4738,
+     "y": 0.812,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4807,
+     "y": 0.812,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4875,
+     "y": 0.812,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4943,
+     "y": 0.812,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.5012,
+     "y": 0.812,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.508,
+     "y": 0.812,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.5148,
+     "y": 0.812,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Open Space 5: courtyard seating along the hospital's east wing (20 ft of the 58 × 75 ft court)",
+   "polygon": [
+    [
+     0.6111,
+     0.6074
+    ],
+    [
+     0.6361,
+     0.6074
+    ],
+    [
+     0.6361,
+     0.7083
+    ],
+    [
+     0.6111,
+     0.7083
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 18,
+   "calc": "1500 ÷ (143 × 0.85 × 0.7) = 17.6 → 18",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.6148,
+     "y": 0.613,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6148,
+     "y": 0.6241,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6148,
+     "y": 0.6352,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6148,
+     "y": 0.6463,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6148,
+     "y": 0.6574,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6148,
+     "y": 0.6685,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6148,
+     "y": 0.6796,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6148,
+     "y": 0.6907,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6148,
+     "y": 0.7019,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6352,
+     "y": 0.613,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6352,
+     "y": 0.6241,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6352,
+     "y": 0.6352,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6352,
+     "y": 0.6463,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6352,
+     "y": 0.6574,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6352,
+     "y": 0.6685,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6352,
+     "y": 0.6796,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6352,
+     "y": 0.6907,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6352,
+     "y": 0.7019,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 36,
+ "confidence": "medium",
+ "notes": "Open-space plan of the 9th & Clermont adaptive reuse with each space dimensioned (scale about 0.73 ft a pixel from the 140.7, 151.0 and 117.4 ft dimensions). Heated zones are seating strips inside two of the published open spaces, sized from the plan's dimensions; the rest of each plaza is left unheated. The rooftop pool deck named in research is not on this plan. Platinum 4500W in two rows (one on the facade, one on posts at the strip's edge). Denver evenings are cold, factor 0.7."
+}

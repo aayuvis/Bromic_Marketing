@@ -1,0 +1,185 @@
+{
+ "id": "amsterdam-hartje-noord-tower",
+ "name": "Hartje Noord tower, Buikslotermeerplein",
+ "city": "amsterdam",
+ "market": "bnl",
+ "image": "amsterdam-hartje-noord-tower.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.squarespace-cdn.com/content/v1/61e1c101f656752ad59e421d/2aca74b3-7390-4928-ac4d-d4ac0b0a6ae3/Axo+Hartje+Noord.png",
+ "image_page_url": "https://www.vmxarchitects.nl/architecture-urbanism/hartje-noord",
+ "image_credit": "Hartje Noord exploded axonometric, top level (VMX Architects), cropped and enlarged",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "West roof terrace (benches)",
+   "polygon": [
+    [
+     0.0667,
+     0.5
+    ],
+    [
+     0.1143,
+     0.4778
+    ],
+    [
+     0.4952,
+     0.7667
+    ],
+    [
+     0.5333,
+     0.9556
+    ],
+    [
+     0.3714,
+     0.8444
+    ],
+    [
+     0.0571,
+     0.6
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 8,
+   "calc": "800 ÷ (130 × 1.0 × 0.85) = 7.2 → 8",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.1286,
+     "y": 0.5431,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1762,
+     "y": 0.5847,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2238,
+     "y": 0.6264,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2714,
+     "y": 0.6681,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.319,
+     "y": 0.7097,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3667,
+     "y": 0.7514,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4143,
+     "y": 0.7931,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4619,
+     "y": 0.8347,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "East roof terrace (tables)",
+   "polygon": [
+    [
+     0.781,
+     0.4222
+    ],
+    [
+     0.9048,
+     0.4444
+    ],
+    [
+     0.9143,
+     0.7222
+    ],
+    [
+     0.8571,
+     0.9222
+    ],
+    [
+     0.7238,
+     0.9222
+    ],
+    [
+     0.7238,
+     0.7778
+    ],
+    [
+     0.819,
+     0.7111
+    ],
+    [
+     0.7905,
+     0.5
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 7,
+   "calc": "700 ÷ (130 × 1.0 × 0.85) = 6.3 → 7",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.8095,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8429,
+     "y": 0.5778,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8619,
+     "y": 0.6556,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8429,
+     "y": 0.7333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.821,
+     "y": 0.8111,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7905,
+     "y": 0.8778,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7429,
+     "y": 0.9056,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 15,
+ "confidence": "low",
+ "notes": "Top of VMX's exploded axonometric: the shared rooftop penthouse ringed by a roof terrace inside the tower's crown frame, under a solar roof. Tungsten 4000W surface-mounted under the crown frame over the two seating terraces (benches to the west, tables to the east). The red dashed lines are the diagram's own call-out. Areas are estimates (no scale on the axonometric); the green square at ground level is not laid out."
+}

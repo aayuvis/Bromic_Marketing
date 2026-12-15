@@ -1,0 +1,164 @@
+{
+ "id": "perth-st-martins-centre",
+ "name": "St Martins Centre redevelopment (hotel, pool club, sky bar)",
+ "city": "perth",
+ "market": "au",
+ "image": "perth-st-martins-centre.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/21Ql2ua4zjCOoixLJIcMYS/2f98c583c4affeafc3ae96c3bf8503b1/thumbnail.jpg",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/pool-club-hotel-for-kuwait-owned-st-martins-perth-offices-wa",
+ "image_credit": "Project rendering, via The Urban Developer",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "West pergola lounge (assumed area)",
+   "polygon": [
+    [
+     0,
+     0.5
+    ],
+    [
+     0.33,
+     0.6
+    ],
+    [
+     0.34,
+     0.7
+    ],
+    [
+     0.15,
+     0.78
+    ],
+    [
+     0,
+     0.8
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 7,
+   "calc": "800 ÷ (130 × 1 × 1) = 6.2 → 7",
+   "mount": "ceiling",
+   "heaters": [
+    {
+     "x": 0.03,
+     "y": 0.568,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.09,
+     "y": 0.583,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.15,
+     "y": 0.598,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2,
+     "y": 0.61,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.25,
+     "y": 0.623,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.29,
+     "y": 0.633,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.32,
+     "y": 0.64,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "East pergola lounge (assumed area)",
+   "polygon": [
+    [
+     0.64,
+     0.62
+    ],
+    [
+     1,
+     0.5
+    ],
+    [
+     1,
+     0.8
+    ],
+    [
+     0.85,
+     0.78
+    ],
+    [
+     0.64,
+     0.68
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 7,
+   "calc": "800 ÷ (130 × 1 × 1) = 6.2 → 7",
+   "mount": "ceiling",
+   "heaters": [
+    {
+     "x": 0.67,
+     "y": 0.654,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7,
+     "y": 0.644,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.74,
+     "y": 0.632,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.79,
+     "y": 0.616,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.84,
+     "y": 0.6,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9,
+     "y": 0.582,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.97,
+     "y": 0.56,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 14,
+ "confidence": "low",
+ "notes": "Rendering of the rooftop pool club. The lounger decks on each side of the pool sit under timber pergolas (partly covered). No scale and no published area: each pergola lounge is assumed at about 75 m2 (800 ft2). Tungsten heaters fixed to the pergola beams over the loungers; the open pool deck in front is left unheated. Perth evenings treated as mild. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

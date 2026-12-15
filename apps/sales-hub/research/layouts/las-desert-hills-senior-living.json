@@ -1,0 +1,213 @@
+{
+ "id": "las-desert-hills-senior-living",
+ "name": "Desert Hills Senior Living",
+ "city": "las-vegas",
+ "market": "us",
+ "image": "las-desert-hills-senior-living.jpg",
+ "image_kind": "site plan",
+ "image_source_url": "https://nevbex.com/wp-content/uploads/2026/09/Site-Plan-2.png",
+ "image_page_url": "https://nevbex.com/2026/09/15/desert-hills-senior-living-spring-valley/",
+ "image_credit": "Site plan published by NVBEX (Edgemark Development proposal, Spring Valley)",
+ "scale_known": true,
+ "image_width_ft": 741.8,
+ "image_height_ft": 393.1,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Covered cabana along the pool courtyard",
+   "polygon": [
+    [
+     0.6034,
+     0.2818
+    ],
+    [
+     0.7251,
+     0.2818
+    ],
+    [
+     0.7251,
+     0.315
+    ],
+    [
+     0.6034,
+     0.315
+    ]
+   ],
+   "area_ft2": 1180,
+   "area_basis": "scale bar",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.935,
+   "count": 8,
+   "calc": "1180 ÷ (160 × 1.1 × 0.85) = 7.9 → 8",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.611,
+     "y": 0.2991,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6262,
+     "y": 0.2991,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6413,
+     "y": 0.2991,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6565,
+     "y": 0.2991,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6717,
+     "y": 0.2991,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6868,
+     "y": 0.2991,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.702,
+     "y": 0.2991,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7172,
+     "y": 0.2991,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Covered bistro patio by the BBQ island",
+   "polygon": [
+    [
+     0.4916,
+     0.4306
+    ],
+    [
+     0.5972,
+     0.4306
+    ],
+    [
+     0.5972,
+     0.5087
+    ],
+    [
+     0.4916,
+     0.5087
+    ]
+   ],
+   "area_ft2": 2404,
+   "area_basis": "scale bar",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.935,
+   "count": 17,
+   "calc": "2404 ÷ (160 × 1.1 × 0.85) = 16.1 → 17",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.5008,
+     "y": 0.4465,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5184,
+     "y": 0.4465,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.536,
+     "y": 0.4465,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5536,
+     "y": 0.4465,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5712,
+     "y": 0.4465,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5888,
+     "y": 0.4465,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5008,
+     "y": 0.4697,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5184,
+     "y": 0.4697,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.536,
+     "y": 0.4697,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5536,
+     "y": 0.4697,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5712,
+     "y": 0.4697,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5888,
+     "y": 0.4697,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5092,
+     "y": 0.4928,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5268,
+     "y": 0.4928,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5444,
+     "y": 0.4928,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.562,
+     "y": 0.4928,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5796,
+     "y": 0.4928,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 25,
+ "confidence": "medium",
+ "notes": "Laid out on the site plan NVBEX published with the proposal; areas measured from the plan's scale bar (1 in = 20 ft; 40 ft = 70 px on this image, cross-checked against the 640 ft overall width). The covered cabana (about 90 x 13 ft) and the covered bistro patio (about 78 x 31 ft) are both labelled covered, so Tungsten is recessed in their ceilings in even rows. The open pool deck and the roof deck named in the research are not sized: the deck is mostly circulation around the pool and the roof deck is not on this sheet. Las Vegas winter evenings treated as cool. Sizing is for the whole labelled area; the furniture plan, once drawn, may trim the count. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

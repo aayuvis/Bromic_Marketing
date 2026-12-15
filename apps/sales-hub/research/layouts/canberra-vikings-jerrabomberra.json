@@ -1,0 +1,122 @@
+{
+ "id": "canberra-vikings-jerrabomberra",
+ "name": "Vikings club, Jerrabomberra (Poplars Precinct)",
+ "city": "canberra",
+ "market": "au",
+ "image": "canberra-vikings-jerrabomberra.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://region.com.au/wp-content/uploads/2026/07/vikings-polplar.jpg",
+ "image_page_url": "https://region.com.au/vikings-gets-tick-for-smaller-jerrabomberra-club-but-transparency-concerns-persist/1003099/",
+ "image_credit": "Rendering © Benson McCormack Architecture / Vikings, published by Region (cropped to the club)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Ground-floor dining terrace under the scalloped canopy",
+   "polygon": [
+    [
+     0.35,
+     0.4
+    ],
+    [
+     0.7,
+     0.4
+    ],
+    [
+     0.7,
+     0.52
+    ],
+    [
+     0.35,
+     0.52
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 14,
+   "calc": "1500 ÷ (160 × 1.0 × 0.7) = 13.4 → 14",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.3718,
+     "y": 0.405,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.3954,
+     "y": 0.405,
+     "angle_deg": 23
+    },
+    {
+     "x": 0.4189,
+     "y": 0.405,
+     "angle_deg": 27
+    },
+    {
+     "x": 0.4425,
+     "y": 0.405,
+     "angle_deg": 34
+    },
+    {
+     "x": 0.4661,
+     "y": 0.405,
+     "angle_deg": 43
+    },
+    {
+     "x": 0.4896,
+     "y": 0.405,
+     "angle_deg": 57
+    },
+    {
+     "x": 0.5132,
+     "y": 0.405,
+     "angle_deg": 78
+    },
+    {
+     "x": 0.5368,
+     "y": 0.405,
+     "angle_deg": 102
+    },
+    {
+     "x": 0.5604,
+     "y": 0.405,
+     "angle_deg": 123
+    },
+    {
+     "x": 0.5839,
+     "y": 0.405,
+     "angle_deg": 137
+    },
+    {
+     "x": 0.6075,
+     "y": 0.405,
+     "angle_deg": 146
+    },
+    {
+     "x": 0.6311,
+     "y": 0.405,
+     "angle_deg": 153
+    },
+    {
+     "x": 0.6546,
+     "y": 0.405,
+     "angle_deg": 157
+    },
+    {
+     "x": 0.6782,
+     "y": 0.405,
+     "angle_deg": 160
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 14,
+ "confidence": "low",
+ "notes": "Laid out on the published rendering of the approved (smaller) club, cropped to the building; a distant perspective, so the terrace is an estimate of about 140 m² (1,500 ft²) of tables along the glazed frontage. It sits under the scalloped canopy, open at the front, so partly covered: Tungsten Series II surface-mounted to the canopy soffit along its edge, aimed down over the tables. A beer garden is reported but not visible here and is not laid out. Jerrabomberra (Canberra region) heating evenings treated as cold. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

@@ -1,0 +1,122 @@
+{
+ "id": "los-d3-l-a-convention-center-expansion",
+ "name": "L.A. Convention Center expansion",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-d3-l-a-convention-center-expansion.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://la.urbanize.city/sites/default/files/styles/1140w/public/2025-09/600_0302_aerial_roof_fb_01_5k%20-%20edited.png",
+ "image_page_url": "https://la.urbanize.city/post/pico-blvd-closure-begins-work-ramps-la-convention-center-expansion",
+ "image_credit": "LA Convention Center expansion aerial render of the roof (via Urbanize LA)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Rooftop deck under the ring canopy (event and bar seating)",
+   "polygon": [
+    [
+     0.6754,
+     0.6468
+    ],
+    [
+     0.7939,
+     0.6357
+    ],
+    [
+     0.7939,
+     0.71
+    ],
+    [
+     0.6754,
+     0.7138
+    ]
+   ],
+   "area_ft2": 2400,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 1.1,
+   "count": 14,
+   "calc": "2400 ÷ (160 × 1.1 × 1.0) = 13.6 → 14",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.6825,
+     "y": 0.6561,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6906,
+     "y": 0.6561,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6988,
+     "y": 0.6561,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7069,
+     "y": 0.6561,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7151,
+     "y": 0.6561,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7232,
+     "y": 0.6561,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7314,
+     "y": 0.6561,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7396,
+     "y": 0.6561,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7477,
+     "y": 0.6561,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7559,
+     "y": 0.6561,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.764,
+     "y": 0.6561,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7722,
+     "y": 0.6561,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7804,
+     "y": 0.6561,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7885,
+     "y": 0.6561,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 14,
+ "confidence": "low",
+ "notes": "Aerial render of the expanded hall roof: a ring-shaped canopy wraps a sunken garden, and the far side of the ring shelters a deck with seating. About 2,400 ft2 of seating under the canopy is an estimate (the deck is small in this view, no scale). Fourteen Tungsten 6000W recessed into the canopy soffit along that edge. LA evenings are mild. The open garden and the public plaza are left unheated; re-size from the roof plan when the building permit set is public."
+}

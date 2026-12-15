@@ -1,0 +1,154 @@
+{
+ "id": "nelson-morrison-precinct-nelson",
+ "name": "Morrison precinct (former Morrison Square)",
+ "city": "nelson-marlborough",
+ "market": "nz",
+ "image": "nelson-morrison-precinct-nelson.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "http://www.bnz.co.nz/assets/blog/morrison.png",
+ "image_page_url": "https://www.bnz.co.nz/about-us/news/bnz-announces-anchor-tenancy-at-nelsons-new-morrison-precinct",
+ "image_credit": "Precinct rendering published by BNZ",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Courtyard dining tables in the foreground (no roof)",
+   "polygon": [
+    [
+     0.0214,
+     0.6494
+    ],
+    [
+     0.2857,
+     0.6385
+    ],
+    [
+     0.5143,
+     0.6602
+    ],
+    [
+     0.5143,
+     0.7576
+    ],
+    [
+     0.3,
+     0.8225
+    ],
+    [
+     0.0214,
+     0.7576
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.7225,
+   "count": 8,
+   "calc": "600 ÷ (215 × 0.85 × 0.85) = 3.9 → 4; seats 30 ÷ 4 = 8 → 8",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.0643,
+     "y": 0.6926,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1643,
+     "y": 0.6623,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.25,
+     "y": 0.6926,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3571,
+     "y": 0.6926,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4929,
+     "y": 0.6926,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1286,
+     "y": 0.7576,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2357,
+     "y": 0.7814,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3714,
+     "y": 0.7468,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Cafe tables under the colonnade overhang",
+   "polygon": [
+    [
+     0.3857,
+     0.6061
+    ],
+    [
+     0.5286,
+     0.6061
+    ],
+    [
+     0.5286,
+     0.6439
+    ],
+    [
+     0.3857,
+     0.6439
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 4,
+   "calc": "400 ÷ (130 × 1.1 × 0.85) = 3.3 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.4071,
+     "y": 0.5303,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4429,
+     "y": 0.5303,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4786,
+     "y": 0.5303,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5143,
+     "y": 0.5303,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Laid out on the precinct rendering published with BNZ's anchor-tenancy announcement, not a scaled drawing. The foreground courtyard tables (about 30 seats, an estimated 600 ft2) have no structure to mount on, so freestanding gas; the four-seats-a-heater rule sets the count at 8, more than the coverage sum of 4. The cafe tables under the deep overhang of the green-walled building are covered, about 400 ft2, with Tungsten recessed in the overhang soffit. The lawn and pedestrian lane are not laid out. Nelson heating evenings treated as cool. Heater angle = direction the heater faces, 0 = image right, 90 = image down; freestanding heaters radiate all round."
+}

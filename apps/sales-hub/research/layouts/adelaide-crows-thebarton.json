@@ -1,0 +1,107 @@
+{
+ "id": "adelaide-crows-thebarton",
+ "name": "Adelaide Crows headquarters, Thebarton Oval precinct",
+ "city": "adelaide",
+ "market": "au",
+ "image": "adelaide-crows-thebarton.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://www.austadiums.com/news/images/thebarton-oval-july-progress.jpg",
+ "image_page_url": "https://www.austadiums.com/news/1774/adelaide-crows-new-thebarton-headquarters-continues-to-take-shape",
+ "image_credit": "Photo: Austadiums (construction progress, aerial)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Upper balcony facing the oval, under the roof overhang",
+   "polygon": [
+    [
+     0.5142,
+     0.4696
+    ],
+    [
+     0.6392,
+     0.4889
+    ],
+    [
+     0.6392,
+     0.5037
+    ],
+    [
+     0.5192,
+     0.4844
+    ]
+   ],
+   "area_ft2": 1450,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 11,
+   "calc": "1450 ÷ (160 × 1.0 × 0.85) = 10.7 → 11",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.5167,
+     "y": 0.4533,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.5283,
+     "y": 0.4548,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.5408,
+     "y": 0.4563,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.5533,
+     "y": 0.4593,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.565,
+     "y": 0.4607,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.5767,
+     "y": 0.4622,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.5892,
+     "y": 0.4637,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.6017,
+     "y": 0.4652,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.6133,
+     "y": 0.4681,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.625,
+     "y": 0.4696,
+     "angle_deg": 100
+    },
+    {
+     "x": 0.6375,
+     "y": 0.4711,
+     "angle_deg": 100
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Laid out on an aerial construction photo, not a drawing. The headquarters has an upper-level balcony with a balustrade facing the oval under the roof overhang (the west wing, left of the glazed entry); it is the natural match-day viewing and hospitality deck. Estimated at about 45 m long by 3 m deep (about 135 m2), read from the building in the photo. Tungsten 6 kW recessed in the roof soffit along the balcony. The east wing's ground-floor glazing and the community forecourt are not sized: the photo does not show a deck there. Adelaide winter evenings: cool."
+}

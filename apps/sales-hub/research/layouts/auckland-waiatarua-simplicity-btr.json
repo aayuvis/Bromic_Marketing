@@ -1,0 +1,72 @@
+{
+ "id": "auckland-waiatarua-simplicity-btr",
+ "name": "Waiatarua build-to-rent (Simplicity Living), Ellerslie",
+ "city": "auckland",
+ "market": "nz",
+ "image": "auckland-waiatarua-simplicity-btr.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://simplicity.kiwi/assets/Uploads/SimplicityLiving_Waiatarua.jpg",
+ "image_page_url": "https://simplicity.kiwi/learn/updates/simplicity-living-remuera-announcement",
+ "image_credit": "Developer's rendering, Simplicity Living",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Ground-floor cafe umbrella seating between the buildings",
+   "polygon": [
+    [
+     0.288,
+     0.8007
+    ],
+    [
+     0.408,
+     0.8007
+    ],
+    [
+     0.408,
+     0.8577
+    ],
+    [
+     0.288,
+     0.8577
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 4,
+   "calc": "400 ÷ (143 × 0.85 × 1.0) = 3.3 → 4",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.298,
+     "y": 0.8221,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.333,
+     "y": 0.8114,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.368,
+     "y": 0.8114,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.402,
+     "y": 0.8221,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "low",
+ "notes": "Laid out on the developer's published street rendering (perspective, not to scale); the cafe seating under umbrellas at the foot of the left building is small in the image. Its area (about 400 ft2) is an estimate. It is open, so Platinum goes on posts at the corners and between the umbrellas. The residents' balconies are not laid out. Auckland treated as mild. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

@@ -1,0 +1,87 @@
+{
+ "id": "philadelphia-penns-landing-cap-restaurant",
+ "name": "I-95 cap park at Penn's Landing: mass timber restaurant pavilion",
+ "city": "philadelphia",
+ "market": "us",
+ "image": "philadelphia-penns-landing-cap-restaurant.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://kierantimberlake.com/wp-content/uploads/2024/04/Penns-Landing-4-scaled.jpg",
+ "image_page_url": "https://kierantimberlake.com/work/penns-landing-pavilion/",
+ "image_credit": "KieranTimberlake, Penn's Landing Pavilion rendering",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Open-air breezeway between pavilion and café (café seating)",
+   "polygon": [
+    [
+     0.3,
+     0.703
+    ],
+    [
+     0.686,
+     0.703
+    ],
+    [
+     0.614,
+     0.629
+    ],
+    [
+     0.389,
+     0.629
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.77,
+   "count": 7,
+   "calc": "800 ÷ (160 × 1.1 × 0.7) = 6.5 → 7",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.371,
+     "y": 0.509,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.443,
+     "y": 0.503,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.557,
+     "y": 0.503,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.629,
+     "y": 0.509,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.429,
+     "y": 0.546,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.549,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.571,
+     "y": 0.546,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Perspective rendering, no scale. The pavilion (about 13,500 sq ft, café, restrooms and an open-air pavilion, per published reports) has a roofed breezeway open at both ends; the café seating part of it is estimated at about 800 sq ft (40 seats) and taken as covered, with heaters recessed between the timber ribs (mass timber soffit: fixing and clearances to be checked with the architect). Philadelphia evenings taken as cold; the open ends make it windy, so more heaters may be needed at the ends. The plaza and ice rink are not heated."
+}

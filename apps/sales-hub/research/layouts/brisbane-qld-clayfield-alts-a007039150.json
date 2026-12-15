@@ -1,0 +1,118 @@
+{
+ "id": "brisbane-qld-clayfield-alts-a007039150",
+ "name": "Alterations and additions, Clayfield (A007039150)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-clayfield-alts-a007039150.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=FB15F697E3D3BBB2D7CD222FA5292443&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007039150&type=plan_development_apps",
+ "image_credit": "Ground floor plan - proposed, drawing A2.02 (Focus Architecture), approved plans via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 137.8,
+ "image_height_ft": 85.7,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Covered deck (42.41 m² on plan)",
+   "polygon": [
+    [
+     0.4286,
+     0.6782
+    ],
+    [
+     0.6429,
+     0.6782
+    ],
+    [
+     0.6429,
+     0.8598
+    ],
+    [
+     0.4286,
+     0.8598
+    ]
+   ],
+   "area_ft2": 456,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 4,
+   "calc": "456 ÷ (130 × 1.1 × 1.0) = 3.2 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.4571,
+     "y": 0.7678,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5093,
+     "y": 0.7678,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5621,
+     "y": 0.7678,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6143,
+     "y": 0.7678,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Open deck (24.04 m² on plan)",
+   "polygon": [
+    [
+     0.6429,
+     0.6782
+    ],
+    [
+     0.7464,
+     0.6782
+    ],
+    [
+     0.7464,
+     0.8598
+    ],
+    [
+     0.6429,
+     0.8598
+    ]
+   ],
+   "area_ft2": 259,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 2,
+   "calc": "259 ÷ (160 × 0.85 × 1.0) = 1.9 → 2",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.6486,
+     "y": 0.7184,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6486,
+     "y": 0.8184,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "high",
+ "notes": "Approved ground floor plan (1:100, A3) of a private home; title block with the address cropped off. Deck areas are as written on the plan. The covered deck takes four recessed Tungsten heaters in its ceiling; the open deck beyond takes two 6 kW Tungsten heaters mounted on the covered deck's edge beam facing east. Scale from the 1:100 drawing rendered at 100 dpi."
+}

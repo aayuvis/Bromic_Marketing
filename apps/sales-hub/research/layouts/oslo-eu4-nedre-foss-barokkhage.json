@@ -1,0 +1,248 @@
+{
+ "id": "oslo-eu4-nedre-foss-barokkhage",
+ "name": "Nedre Foss gård – recreated baroque garden with outdoor serving",
+ "city": "oslo",
+ "market": "ne",
+ "image": "oslo-eu4-nedre-foss-barokkhage.jpg",
+ "image_kind": "landscape plan",
+ "image_source_url": "https://innsyn.pbe.oslo.kommune.no/saksinnsyn/showfile.asp?jno=2026078664&fileid=900482696",
+ "image_page_url": "https://innsyn.pbe.oslo.kommune.no/saksinnsyn/casedet.asp?mode=all&caseno=202507898",
+ "image_credit": "Landskapsplan LO-001 rev G-04 (1:100 at A1), Nedre Foss gård – reetablering av barokkhage, Asplan Viak for Bellonahuset AS; Oslo PBE Saksinnsyn case 2025/07898",
+ "scale_known": true,
+ "image_width_ft": 128.1,
+ "image_height_ft": 104.2,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "West serving terrace beside the boundary wall",
+   "polygon": [
+    [
+     0.0894,
+     0.49
+    ],
+    [
+     0.2211,
+     0.49
+    ],
+    [
+     0.2211,
+     0.725
+    ],
+    [
+     0.0894,
+     0.725
+    ]
+   ],
+   "area_ft2": 413,
+   "area_basis": "scale bar",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.595,
+   "count": 6,
+   "calc": "413 ÷ (215 × 0.85 × 0.7) = 3.2 → 4; seats 21 ÷ 4 = 6 → 6",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.1098,
+     "y": 0.52,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1098,
+     "y": 0.605,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1098,
+     "y": 0.69,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2033,
+     "y": 0.52,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2033,
+     "y": 0.605,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2033,
+     "y": 0.69,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "West parterre: dining on gravel inside the hedge",
+   "polygon": [
+    [
+     0.2358,
+     0.452
+    ],
+    [
+     0.3886,
+     0.38
+    ],
+    [
+     0.4431,
+     0.5
+    ],
+    [
+     0.4228,
+     0.64
+    ],
+    [
+     0.3089,
+     0.668
+    ],
+    [
+     0.2398,
+     0.62
+    ]
+   ],
+   "area_ft2": 603,
+   "area_basis": "scale bar",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.595,
+   "count": 8,
+   "calc": "603 ÷ (215 × 0.85 × 0.7) = 4.7 → 5; seats 31 ÷ 4 = 8 → 8",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.252,
+     "y": 0.48,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3252,
+     "y": 0.44,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3902,
+     "y": 0.42,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2602,
+     "y": 0.56,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3415,
+     "y": 0.53,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4187,
+     "y": 0.52,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2764,
+     "y": 0.63,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.374,
+     "y": 0.64,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "East parterre: dining on gravel inside the hedge",
+   "polygon": [
+    [
+     0.5138,
+     0.272
+    ],
+    [
+     0.6927,
+     0.2
+    ],
+    [
+     0.7602,
+     0.39
+    ],
+    [
+     0.6683,
+     0.482
+    ],
+    [
+     0.6057,
+     0.455
+    ],
+    [
+     0.5203,
+     0.44
+    ]
+   ],
+   "area_ft2": 638,
+   "area_basis": "scale bar",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.595,
+   "count": 8,
+   "calc": "638 ÷ (215 × 0.85 × 0.7) = 5.0 → 5; seats 32 ÷ 4 = 8 → 8",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.5366,
+     "y": 0.3,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6179,
+     "y": 0.25,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6911,
+     "y": 0.235,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5366,
+     "y": 0.4,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6179,
+     "y": 0.33,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7154,
+     "y": 0.33,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7317,
+     "y": 0.4,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6504,
+     "y": 0.44,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 22,
+ "confidence": "medium",
+ "notes": "Laid out on the landscape plan from the frame-permit application (Asplan Viak, 1:100 at A1; scale taken from the plotted sheet, about 0.032 m a pixel). The companion sheet G-02 'Arealer for servering' marks this whole garden as serving area; heaters are sized only for the three table groups drawn on the plan (the gravel paths, stairs and planted slope are left out). The garden is a re-created 1778 baroque garden with no roof or posts to mount on, so freestanding gas is proposed, counted by the four-seats-a-heater rule from area ÷ 20 ft² a seat. A heritage garden may prefer electric on discreet posts; confirm with the landscape architect and Byantikvaren. Oslo evenings: cold."
+}

@@ -1,0 +1,77 @@
+{
+ "id": "phoenix-astria-tempe",
+ "name": "Astria Tempe",
+ "city": "phoenix-scottsdale",
+ "market": "us",
+ "image": "phoenix-astria-tempe.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://img.mfamerica.com/content/uploads/AST_RENDERINGS_Page_4_Image_0001.png",
+ "image_page_url": "https://www.mfamerica.com/projects/astria-tempe",
+ "image_credit": "Astria Tempe rooftop rendering, Mitsui Fudosan America project page",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Rooftop pool deck under the canopy",
+   "polygon": [
+    [
+     0.3714,
+     0.5929
+    ],
+    [
+     0.3714,
+     0.5
+    ],
+    [
+     0.9214,
+     0.4857
+    ],
+    [
+     0.9214,
+     0.6143
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 1,
+   "count": 5,
+   "calc": "800 ÷ (160 × 1.0 × 1.0) = 5.0 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.4071,
+     "y": 0.4357,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5214,
+     "y": 0.4286,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.65,
+     "y": 0.4171,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7714,
+     "y": 0.4214,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8786,
+     "y": 0.4143,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "low",
+ "notes": "Developer rendering of the rooftop pool deck under its cantilevered canopy. Seating area under the canopy (excluding the pool) is an estimate of 800 ft²; the canopy is high, so 6 kW heaters are surface-mounted to its underside along the front. The left-hand lounge terrace is not sized. Indicative only."
+}

@@ -1,0 +1,81 @@
+{
+ "id": "hamburg-res-pulse-hafencity",
+ "name": "PULSE, TIDE quarter HafenCity",
+ "city": "hamburg",
+ "market": "de",
+ "image": "hamburg-res-pulse-hafencity.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://wullkopf-eckelmann.de/wp/wp-content/uploads/2026/06/Expose_PULSE.pdf",
+ "image_page_url": "https://wullkopf-eckelmann.de/wp/wp-content/uploads/2026/06/Expose_PULSE.pdf",
+ "image_credit": "Rendering from the PULSE sales exposé (cover), Wullkopf & Eckelmann Immobilien",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Penthouse roof terrace under the cantilevered roof (lounge and dining)",
+   "polygon": [
+    [
+     0.1714,
+     0.7988
+    ],
+    [
+     0.1714,
+     0.6572
+    ],
+    [
+     0.3357,
+     0.6218
+    ],
+    [
+     0.7714,
+     0.6067
+    ],
+    [
+     0.7714,
+     0.7988
+    ]
+   ],
+   "area_ft2": 484,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 5,
+   "calc": "484 ÷ (130 × 1.1 × 0.7) = 4.8 → 5",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.2714,
+     "y": 0.4044,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4286,
+     "y": 0.4044,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6,
+     "y": 0.3943,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3571,
+     "y": 0.3033,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5429,
+     "y": 0.3033,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "low",
+ "notes": "Laid out on the cover rendering of the developer's sales exposé, not a drawing. The exposé says the two penthouses have 'weitläufige Dachterrassen' and private roof terraces and loggias; the covered part shown here (lounge and dining under the roof slab) is estimated at about 45 m2 from the furniture. Tungsten recessed into the roof soffit above the seating; the planted open terrace beyond the column is not laid out. Hamburg evenings treated as cold. Positions are drawn on the soffit in perspective; angle 90 = facing down into the image."
+}

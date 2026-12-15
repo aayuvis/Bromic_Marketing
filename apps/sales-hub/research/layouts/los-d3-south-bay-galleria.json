@@ -1,0 +1,170 @@
+{
+ "id": "los-d3-south-bay-galleria",
+ "name": "South Bay Galleria",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-d3-south-bay-galleria.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://la.urbanize.city/sites/default/files/styles/2018_article_image_1140x538_retina/public/background/2025-08/south%20bay%20social%20district%20phase%202%202.jpg",
+ "image_page_url": "https://la.urbanize.city/post/housing-planned-west-side-redondo-beachs-south-bay-galleria",
+ "image_credit": "Studio One Eleven aerial render of the west-side housing at South Bay Galleria, via Urbanize LA",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Pool courtyard lounge deck",
+   "polygon": [
+    [
+     0.5871,
+     0.4811
+    ],
+    [
+     0.6464,
+     0.472
+    ],
+    [
+     0.6871,
+     0.5219
+    ],
+    [
+     0.68,
+     0.6021
+    ],
+    [
+     0.5914,
+     0.6021
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 9,
+   "calc": "1000 ÷ (143 × 0.85 × 1.0) = 8.2 → 9",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.5929,
+     "y": 0.4992,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6143,
+     "y": 0.4811,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6393,
+     "y": 0.475,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6643,
+     "y": 0.4917,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6843,
+     "y": 0.5295,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6821,
+     "y": 0.5749,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6643,
+     "y": 0.5991,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6286,
+     "y": 0.6021,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5943,
+     "y": 0.5825,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Stepped terrace deck (centre, lounge furniture)",
+   "polygon": [
+    [
+     0.4393,
+     0.5295
+    ],
+    [
+     0.5929,
+     0.5219
+    ],
+    [
+     0.5964,
+     0.593
+    ],
+    [
+     0.4393,
+     0.5976
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 7,
+   "calc": "800 ÷ (143 × 0.85 × 1.0) = 6.6 → 7",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.45,
+     "y": 0.5325,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4714,
+     "y": 0.5295,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4929,
+     "y": 0.528,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5143,
+     "y": 0.5265,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5357,
+     "y": 0.525,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5607,
+     "y": 0.525,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5821,
+     "y": 0.525,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 16,
+ "confidence": "low",
+ "notes": "Studio One Eleven aerial render: a 350-unit building stepping down to townhomes on Kingsdale Avenue, with terrace decks and common courtyards in the steps (Urbanize LA). Two heated zones: the pool courtyard's lounge deck and the furnished terrace deck at the front of the middle step. Areas are estimates (no scale). Platinum wall-mounted on the walls around each space. The landscaped garden courtyard and the small pergola cabanas on the upper steps are left out."
+}

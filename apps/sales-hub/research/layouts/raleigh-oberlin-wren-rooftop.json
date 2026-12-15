@@ -1,0 +1,167 @@
+{
+ "id": "raleigh-oberlin-wren-rooftop",
+ "name": "The Oberlin Hotel and Wren Rooftop",
+ "city": "raleigh-durham",
+ "market": "us",
+ "image": "raleigh-oberlin-wren-rooftop.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://whatnow.com/wp-content/uploads/2026/07/Untitled-1200-x-675-px-1200-x-675-px-35.png",
+ "image_page_url": "https://whatnow.com/?p=416291",
+ "image_credit": "Oberlin Hotel rooftop terrace rendering (via What Now Raleigh)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Open roof terrace (umbrella seating)",
+   "polygon": [
+    [
+     0.0708,
+     0.4963
+    ],
+    [
+     0.25,
+     0.5111
+    ],
+    [
+     0.65,
+     0.5556
+    ],
+    [
+     0.6667,
+     0.5704
+    ],
+    [
+     0.6583,
+     0.8519
+    ],
+    [
+     0.1417,
+     0.7556
+    ],
+    [
+     0.0708,
+     0.6667
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 9,
+   "calc": "900 ÷ (143 × 0.85 × 0.85) = 8.7 → 9",
+   "mount": "wall (white parapet wall, angled down)",
+   "heaters": [
+    {
+     "x": 0.2583,
+     "y": 0.4,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3042,
+     "y": 0.403,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.35,
+     "y": 0.4059,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3958,
+     "y": 0.4089,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4417,
+     "y": 0.4119,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4917,
+     "y": 0.4148,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5417,
+     "y": 0.4178,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5875,
+     "y": 0.4207,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6333,
+     "y": 0.4237,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Covered terrace under the canopy",
+   "polygon": [
+    [
+     0.65,
+     0.2815
+    ],
+    [
+     1,
+     0.2815
+    ],
+    [
+     1,
+     0.4889
+    ],
+    [
+     0.9,
+     0.6963
+    ],
+    [
+     0.6667,
+     0.5704
+    ]
+   ],
+   "area_ft2": 580,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.935,
+   "count": 4,
+   "calc": "580 ÷ (160 × 1.1 × 0.85) = 3.9 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.7083,
+     "y": 0.2904,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7917,
+     "y": 0.2919,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.875,
+     "y": 0.2933,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9583,
+     "y": 0.2948,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "What Now's rendering of the Oberlin Hotel's sixth-floor rooftop (Wren). The open terrace has no overhead structure, so Platinum wall-mounted on the white wall above the windows, angled over the seating; the canopy-covered part takes Tungsten recessed in the soffit. Both areas are estimates from the rendering (no scale)."
+}

@@ -1,0 +1,142 @@
+{
+ "id": "christchurch-williams-on-worcester",
+ "name": "Williams on Worcester",
+ "city": "christchurch",
+ "market": "nz",
+ "image": "christchurch-williams-on-worcester.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://metropol.co.nz/wp-content/uploads/2026/06/Rooftop-Lounge-View-Sunset.jpg",
+ "image_page_url": "https://metropol.co.nz/tallest-build-since-the-quakes/",
+ "image_credit": "Rendering of the rooftop terrace, Williams Corporation, published by Metropol",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Rooftop dining under the pavilion roof overhang",
+   "polygon": [
+    [
+     0.6125,
+     0.4886
+    ],
+    [
+     0.8,
+     0.4659
+    ],
+    [
+     0.875,
+     0.4886
+    ],
+    [
+     0.875,
+     0.5682
+    ],
+    [
+     0.7,
+     0.6023
+    ],
+    [
+     0.6125,
+     0.5682
+    ]
+   ],
+   "area_ft2": 269,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 3,
+   "calc": "269 ÷ (130 × 1.0 × 0.7) = 3.0 → 3",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.675,
+     "y": 0.3341,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.75,
+     "y": 0.3341,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.825,
+     "y": 0.3364,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Rooftop lounge around the fire table, open",
+   "polygon": [
+    [
+     0.4125,
+     0.5682
+    ],
+    [
+     0.6,
+     0.5455
+    ],
+    [
+     0.675,
+     0.6023
+    ],
+    [
+     0.6625,
+     0.6818
+    ],
+    [
+     0.5,
+     0.6932
+    ],
+    [
+     0.4125,
+     0.6591
+    ]
+   ],
+   "area_ft2": 377,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 5,
+   "calc": "377 ÷ (143 × 0.85 × 0.7) = 4.4 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.375,
+     "y": 0.3295,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4375,
+     "y": 0.3341,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5,
+     "y": 0.3364,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5625,
+     "y": 0.3364,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6125,
+     "y": 0.3409,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 8,
+ "confidence": "low",
+ "notes": "Laid out on Williams Corporation's rendering of the tower's rooftop terrace (one of the amenities listed with the indoor pool, covered padel court and gym). The source image is only 800 px wide. Areas are estimates from the furniture: about 25 m2 of dining partly under the pavilion roof and about 35 m2 of open lounge around the fire table; the sun loungers are not laid out. Tungsten on the overhang soffit over the dining table; Platinum fixed under the roof edge aimed out over the lounge. Christchurch evenings treated as cold. Angle 90 = facing down into the image."
+}

@@ -1,0 +1,125 @@
+{
+ "id": "queenstown-lakeview-te-taumata-stage1",
+ "name": "Lakeview Te Taumata, Stage 1",
+ "city": "queenstown",
+ "market": "nz",
+ "image": "queenstown-lakeview-te-taumata-stage1.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://architectus.co.nz/wp-content/uploads/2024/03/05.-Exterior-Similar-Retail-2400x1536.jpg",
+ "image_page_url": "https://architectus.co.nz/work/lakeview-te-taumata/",
+ "image_credit": "Lakeview Te Taumata street-level render, Architectus",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Main entrance canopy over the retail / F&B frontage",
+   "polygon": [
+    [
+     0.3643,
+     0.6083
+    ],
+    [
+     0.7679,
+     0.5446
+    ],
+    [
+     0.7679,
+     0.6529
+    ],
+    [
+     0.45,
+     0.6562
+    ]
+   ],
+   "area_ft2": 390,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 4,
+   "calc": "390 ÷ (130 × 1.1 × 0.7) = 3.9 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.4571,
+     "y": 0.6116,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.55,
+     "y": 0.5993,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6429,
+     "y": 0.5882,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7286,
+     "y": 0.5781,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Lower canopy over the market frontage",
+   "polygon": [
+    [
+     0.2464,
+     0.6752
+    ],
+    [
+     0.4,
+     0.625
+    ],
+    [
+     0.45,
+     0.6417
+    ],
+    [
+     0.45,
+     0.6975
+    ],
+    [
+     0.3071,
+     0.6942
+    ]
+   ],
+   "area_ft2": 260,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 3,
+   "calc": "260 ÷ (130 × 1.1 × 0.7) = 2.6 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.3,
+     "y": 0.6752,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3571,
+     "y": 0.6641,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4143,
+     "y": 0.6585,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Architect's street-level render of the retail and food frontage. The deep timber-lined canopies (about 12 x 3 m and 8 x 3 m, estimates, no scale) give a covered spill-out strip for cafe tables. Tungsten 4000W recessed into each canopy soffit; Queenstown winter evenings are cold. The entrance plaza, podium amenity terraces and the co-living social terrace are not shown at a scale that can be sized from published images."
+}

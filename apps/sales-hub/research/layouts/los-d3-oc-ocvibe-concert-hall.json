@@ -1,0 +1,179 @@
+{
+ "id": "los-d3-oc-ocvibe-concert-hall",
+ "name": "OCVibe concert hall",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-d3-oc-ocvibe-concert-hall.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://populous.com/uploads/2026/03/ocvibe1440-1200x900-c-center.png",
+ "image_page_url": "https://populous.com/article/ocvibe-design-reveal",
+ "image_credit": "OCVIBE concert hall exterior rendering, Populous / OCVIBE",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Ground-floor café patio under the slatted soffit edge",
+   "polygon": [
+    [
+     0.2333,
+     0.8111
+    ],
+    [
+     0.6667,
+     0.8111
+    ],
+    [
+     0.675,
+     0.8778
+    ],
+    [
+     0.5,
+     0.9
+    ],
+    [
+     0.275,
+     0.8889
+    ],
+    [
+     0.2333,
+     0.8556
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 10,
+   "calc": "1200 ÷ (143 × 0.85 × 1.0) = 9.9 → 10",
+   "mount": "soffit edge, angled over the seating",
+   "heaters": [
+    {
+     "x": 0.25,
+     "y": 0.7978,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3,
+     "y": 0.7978,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.35,
+     "y": 0.7978,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4,
+     "y": 0.7978,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.45,
+     "y": 0.7978,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.7978,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5458,
+     "y": 0.7978,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6,
+     "y": 0.7778,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6583,
+     "y": 0.7778,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7167,
+     "y": 0.7778,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Upper-level terrace above the entry soffit (likely the club's outdoor terrace)",
+   "polygon": [
+    [
+     0.1583,
+     0.7244
+    ],
+    [
+     0.3833,
+     0.7167
+    ],
+    [
+     0.3917,
+     0.7422
+    ],
+    [
+     0.1583,
+     0.7556
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 7,
+   "calc": "800 ÷ (143 × 0.85 × 1.0) = 6.6 → 7",
+   "mount": "wall (facade behind the terrace)",
+   "heaters": [
+    {
+     "x": 0.1792,
+     "y": 0.7133,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2108,
+     "y": 0.7133,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2433,
+     "y": 0.7133,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.275,
+     "y": 0.7133,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3067,
+     "y": 0.7133,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3392,
+     "y": 0.7133,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3708,
+     "y": 0.7133,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 17,
+ "confidence": "low",
+ "notes": "Populous' exterior rendering of the 5,000-capacity OCVIBE concert hall (planned opening March 2027). The café patio sits in front of the entry under the edge of the slatted soffit; the upper ledge with people standing is likely the Gallagher Club's outdoor terrace (reported by Time Out), not confirmed. Both areas are estimates from the rendering (no scale). Anaheim evenings mild."
+}

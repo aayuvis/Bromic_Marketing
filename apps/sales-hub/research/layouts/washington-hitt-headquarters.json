@@ -1,0 +1,227 @@
+{
+ "id": "washington-hitt-headquarters",
+ "name": "HITT headquarters",
+ "city": "washington-dc",
+ "market": "us",
+ "image": "washington-hitt-headquarters.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://dc.urbanize.city/sites/default/files/styles/2018_article_image_1140x538_retina/public/background/2025-01/hitt%20contracting%201.jpg?itok=EkfhoKN_",
+ "image_page_url": "https://dc.urbanize.city/post/hitt-breaks-ground-dc-area-hq",
+ "image_credit": "Rendering (Gensler for HITT), published by Urbanize DC",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Second-floor terrace seating under the solar canopy",
+   "polygon": [
+    [
+     0.2357,
+     0.6278
+    ],
+    [
+     0.4,
+     0.6127
+    ],
+    [
+     0.6429,
+     0.6505
+    ],
+    [
+     0.6429,
+     0.708
+    ],
+    [
+     0.3214,
+     0.7141
+    ],
+    [
+     0.2357,
+     0.6687
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 15,
+   "calc": "1500 ÷ (143 × 0.85 × 0.85) = 14.5 → 15",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.2429,
+     "y": 0.6657,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2865,
+     "y": 0.6694,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3302,
+     "y": 0.6731,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3738,
+     "y": 0.6768,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4175,
+     "y": 0.6805,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4611,
+     "y": 0.6841,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5048,
+     "y": 0.6878,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5484,
+     "y": 0.6915,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5921,
+     "y": 0.6952,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6357,
+     "y": 0.6989,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2643,
+     "y": 0.6354,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2964,
+     "y": 0.6324,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3286,
+     "y": 0.6293,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3607,
+     "y": 0.6263,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3929,
+     "y": 0.6233,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Shade pavilion on the ground-floor plaza",
+   "polygon": [
+    [
+     0.775,
+     0.8094
+    ],
+    [
+     0.8429,
+     0.7716
+    ],
+    [
+     0.9607,
+     0.7867
+    ],
+    [
+     0.9786,
+     0.8396
+    ],
+    [
+     0.9071,
+     0.8775
+    ],
+    [
+     0.7857,
+     0.8472
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 10,
+   "calc": "1200 ÷ (130 × 1.1 × 0.85) = 9.9 → 10",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.7929,
+     "y": 0.7897,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8286,
+     "y": 0.7958,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8643,
+     "y": 0.8018,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9,
+     "y": 0.8079,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9357,
+     "y": 0.8139,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7857,
+     "y": 0.829,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8214,
+     "y": 0.8351,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8571,
+     "y": 0.8411,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8929,
+     "y": 0.8472,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9286,
+     "y": 0.8533,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 25,
+ "confidence": "low",
+ "notes": "Laid out on the rendering Urbanize DC published with the groundbreaking story (Gensler design); not a scaled drawing. The research gives the second-floor terrace as about one acre; only a 1,500 sq ft share for seating around the canopy columns is sized here, as an estimate. The solar canopy sits several storeys above the terrace, so the terrace is treated as open: Platinum on slim posts at the planted parapet and beside the building face, aimed into the seating. The plaza shade pavilion (right) has a solid roof, so Tungsten is surface-mounted under it. The roof deck named in the research is not in this view. Falls Church heating evenings treated as cool. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

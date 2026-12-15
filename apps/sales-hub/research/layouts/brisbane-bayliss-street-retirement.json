@@ -1,0 +1,137 @@
+{
+ "id": "brisbane-bayliss-street-retirement",
+ "name": "Toowong retirement tower (9-15 Bayliss Street)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-bayliss-street-retirement.jpg",
+ "image_kind": "landscape plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=F8D103B788DB792EC74EE54E2F37DAAF&fileName=LCP1&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A006885100&type=plan_development_apps",
+ "image_credit": "Roof terrace, landscape concept plan (approved), Urbis for 9-15 Bayliss Street (Brisbane City Council Development.i)",
+ "scale_known": true,
+ "image_width_ft": 259.5,
+ "image_height_ft": 183.5,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Roof terrace lounge and dining under the building above",
+   "polygon": [
+    [
+     0.5179,
+     0.2172
+    ],
+    [
+     0.6679,
+     0.2172
+    ],
+    [
+     0.6714,
+     0.5303
+    ],
+    [
+     0.45,
+     0.5303
+    ],
+    [
+     0.45,
+     0.4444
+    ],
+    [
+     0.5179,
+     0.4444
+    ]
+   ],
+   "area_ft2": 2515,
+   "area_basis": "scale bar",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 1.1,
+   "count": 15,
+   "calc": "2515 ÷ (160 × 1.1 × 1.0) = 14.3 → 15",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.5329,
+     "y": 0.2485,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5886,
+     "y": 0.2485,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6436,
+     "y": 0.2485,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5329,
+     "y": 0.3111,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5886,
+     "y": 0.3111,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6436,
+     "y": 0.3111,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5329,
+     "y": 0.3737,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5886,
+     "y": 0.3737,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6436,
+     "y": 0.3737,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5329,
+     "y": 0.4364,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5886,
+     "y": 0.4364,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6436,
+     "y": 0.4364,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4779,
+     "y": 0.499,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5329,
+     "y": 0.499,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5886,
+     "y": 0.499,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 15,
+ "confidence": "medium",
+ "notes": "Approved landscape concept plan (1:200 at A3; scale bar checked). The roof terrace's lounge and dining tables sit under the building above (blue dashed line), so the heaters recess into that soffit. Area measured from the plan, about 234 m². The open lawn and community garden to the east are left unheated. The level-2 pool terrace is on another sheet of the same plan set."
+}

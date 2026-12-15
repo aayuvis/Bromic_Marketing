@@ -1,0 +1,98 @@
+{
+ "id": "calgary-glenbow-rooftop-terrace",
+ "name": "Glenbow rooftop terrace",
+ "city": "calgary",
+ "market": "west",
+ "image": "calgary-glenbow-rooftop-terrace.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://glenbow.org/wp-content/uploads/2026/08/2025-09-exterior-view-pavilion-1-Maya-Lin-Studio.jpg",
+ "image_page_url": "https://www.glenbow.org/?p=10159",
+ "image_credit": "Maya Lin Studio rendering of the rooftop pavilion, published by Glenbow (glenbow.org)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Cafe terrace beside the rooftop pavilion",
+   "polygon": [
+    [
+     0.0429,
+     0.6224
+    ],
+    [
+     0.2143,
+     0.6294
+    ],
+    [
+     0.4571,
+     0.6294
+    ],
+    [
+     0.7143,
+     0.6154
+    ],
+    [
+     0.7571,
+     0.7832
+    ],
+    [
+     0.6571,
+     0.979
+    ],
+    [
+     0.2143,
+     0.9958
+    ],
+    [
+     0.0429,
+     0.7832
+    ]
+   ],
+   "area_ft2": 480,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Eclipse Smart-Heat Electric",
+   "coverage_ft2": 121,
+   "factor": 0.7,
+   "count": 6,
+   "calc": "480 ÷ (121 × 1.0 × 0.7) = 5.7 → 6",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.1071,
+     "y": 0.3105,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2,
+     "y": 0.3301,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3,
+     "y": 0.3357,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4,
+     "y": 0.3329,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4929,
+     "y": 0.3189,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5714,
+     "y": 0.3007,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Eclipse Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Laid out on the published rendering of the rooftop pavilion; the zone (about 24 seats, about 480 ft2, an estimate from the cafe tables shown) is the terrace in front of the curved pavilion, partly under its deep roof overhang, so partly covered. Eclipse surface-mounted along the underside of the overhang edge, aimed down and out over the tables. The open meadow walk beyond is not heated. Calgary evenings treated as cold. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

@@ -1,0 +1,113 @@
+{
+ "id": "gold-south-beach-andrews",
+ "name": "South Beach (Andrews Projects)",
+ "city": "gold-coast",
+ "market": "au",
+ "image": "gold-south-beach-andrews.jpg",
+ "image_kind": "aerial",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/7wcDD3BfBwWo5ifH4pskxL/cbebc9c9015c7e006e4e2abcc719e1b7/Untitled_design_-_2025-10-24T033929.753.jpg",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/andrews-projects-gold-coast-twin-towers-wellness-qld",
+ "image_credit": "Andrews Projects rendering (pool deck from above), via The Urban Developer",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Pool deck lounge terraces (around the pool, under umbrellas)",
+   "polygon": [
+    [
+     0.02,
+     0.22
+    ],
+    [
+     0.125,
+     0.22
+    ],
+    [
+     0.125,
+     0.68
+    ],
+    [
+     0.9,
+     0.68
+    ],
+    [
+     0.9,
+     0.22
+    ],
+    [
+     1,
+     0.22
+    ],
+    [
+     1,
+     0.96
+    ],
+    [
+     0.02,
+     0.96
+    ]
+   ],
+   "area_ft2": 1540,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.85,
+   "count": 9,
+   "calc": "1540 ÷ (215 × 0.85 × 1.0) = 8.4 → 9",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.07,
+     "y": 0.36,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.07,
+     "y": 0.6,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.93,
+     "y": 0.36,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.93,
+     "y": 0.6,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2,
+     "y": 0.86,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4,
+     "y": 0.82,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.55,
+     "y": 0.86,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.72,
+     "y": 0.86,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.87,
+     "y": 0.84,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat On/Off + Bromic Smart-Heat app",
+   "seats": 24
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Top-down render of one of the two outdoor pools. Using a sun lounger (about 2 m) as the yardstick the pool reads about 27 m × 8 m, and the paved lounge terraces around it about 143 m² (1,540 ft², estimate). About 24 loungers. No posts or walls at the deck edge, so freestanding gas between the lounger groups: 1,540 ÷ (215 × 0.85 × 1.0) = 8.4 → 9 (more than the 6 the seats need). Heat stays on the deck, not over the water."
+}

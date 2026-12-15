@@ -1,0 +1,154 @@
+{
+ "id": "hamburg-ingrids-hotel-club",
+ "name": "Ingrid's Hotel & Club (former Parkhotel Teufelsbrücke)",
+ "city": "hamburg",
+ "market": "de",
+ "image": "hamburg-ingrids-hotel-club.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.merian.de/uploads/media/jalag-content-image/06/17566-INGRIDS-Hotel-Club_Terrasse.jpg",
+ "image_page_url": "https://www.merian.de/deutschland/hamburg/hoteleroeffnung-ingrids",
+ "image_credit": "Terrace visual courtesy of Ingrid's Hotel & Club (PLP Hospitality), published by Merian",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Elbe terrace dining under the timber pergola",
+   "polygon": [
+    [
+     0.1172,
+     0.6389
+    ],
+    [
+     0.2344,
+     0.5486
+    ],
+    [
+     0.5,
+     0.5417
+    ],
+    [
+     0.7812,
+     0.5833
+    ],
+    [
+     1,
+     0.7778
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.0938,
+     1
+    ]
+   ],
+   "area_ft2": 2000,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 18,
+   "calc": "2000 ÷ (160 × 1.0 × 0.7) = 17.9 → 18",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.2578,
+     "y": 0.0833,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2383,
+     "y": 0.2014,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2289,
+     "y": 0.2583,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2234,
+     "y": 0.2903,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2203,
+     "y": 0.3125,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.218,
+     "y": 0.3278,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5469,
+     "y": 0.0972,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.425,
+     "y": 0.2111,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3672,
+     "y": 0.2639,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3328,
+     "y": 0.2958,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3109,
+     "y": 0.3167,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2945,
+     "y": 0.3319,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8438,
+     "y": 0.1528,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6164,
+     "y": 0.2458,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5078,
+     "y": 0.2917,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4445,
+     "y": 0.3167,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4031,
+     "y": 0.3347,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3742,
+     "y": 0.3458,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 18,
+ "confidence": "low",
+ "notes": "Laid out on the published terrace visual, not a scaled drawing. The area (about 185 m2) is an estimate from the run of tables, about three tables wide and seven deep. The terrace sits under an open timber-slatted pergola on steel beams, so it is taken as partly covered, with Tungsten 6 kW surface-mounted in three lines along the beams over the tables (spaced for the perspective). The members' club lounge named in the research is not in this view. Hamburg heating evenings treated as cold. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

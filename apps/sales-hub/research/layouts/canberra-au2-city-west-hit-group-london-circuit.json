@@ -1,0 +1,186 @@
+{
+ "id": "canberra-au2-city-west-hit-group-london-circuit",
+ "name": "City West student accommodation (formerly 230-room hotel), London Circuit and Farrell Place",
+ "city": "canberra",
+ "market": "au",
+ "image": "canberra-au2-city-west-hit-group-london-circuit.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://region.com.au/wp-content/uploads/2026/06/student-digs.jpg",
+ "image_page_url": "https://region.com.au/city-west-development-proposal-pivots-from-5-star-hotel-and-offices-to-student-digs/976604/",
+ "image_credit": "City West proposal rendering (applicant), via Region Canberra",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Podium-roof terrace under the tower's raised underside",
+   "polygon": [
+    [
+     0.24,
+     0.5
+    ],
+    [
+     0.88,
+     0.5
+    ],
+    [
+     0.88,
+     0.535
+    ],
+    [
+     0.24,
+     0.535
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 11,
+   "calc": "1000 ÷ (130 × 1.0 × 0.7) = 11.0 → 11",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.27,
+     "y": 0.505,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.329,
+     "y": 0.505,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.388,
+     "y": 0.505,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.447,
+     "y": 0.505,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.506,
+     "y": 0.505,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.565,
+     "y": 0.505,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.624,
+     "y": 0.505,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.683,
+     "y": 0.505,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.742,
+     "y": 0.505,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.801,
+     "y": 0.505,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.86,
+     "y": 0.505,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Ground-floor food and drink colonnade on London Circuit",
+   "polygon": [
+    [
+     0.2,
+     0.865
+    ],
+    [
+     0.88,
+     0.865
+    ],
+    [
+     0.88,
+     0.97
+    ],
+    [
+     0.2,
+     0.97
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 9,
+   "calc": "800 ÷ (130 × 1.0 × 0.7) = 8.8 → 9",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.25,
+     "y": 0.875,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.325,
+     "y": 0.875,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4,
+     "y": 0.875,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.475,
+     "y": 0.875,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.55,
+     "y": 0.875,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.625,
+     "y": 0.875,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7,
+     "y": 0.875,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.775,
+     "y": 0.875,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.85,
+     "y": 0.875,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 20,
+ "confidence": "low",
+ "notes": "Front elevation rendering of the City West proposal on London Circuit (Region Canberra, June 2026), now planned as student accommodation. The tower sits on columns above a planted podium roof, leaving a sheltered terrace level; the ground floor has a colonnade for food and drink. An elevation shows no depth, so both areas are estimates. Tungsten surface-mounted to the tower underside and the colonnade soffit. Canberra evenings are cold, factor 0.7. Whether the podium terrace is communal is not confirmed."
+}

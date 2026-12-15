@@ -1,0 +1,159 @@
+{
+ "id": "utrecht-utr-spark-smakkelaarspark",
+ "name": "Spark / Smakkelaarspark (Teahouse and Smakdak)",
+ "city": "utrecht",
+ "market": "bnl",
+ "image": "utrecht-utr-spark-smakkelaarspark.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://lingotto.nl/files/uploads/2022/10/Lingotto-Spark-3.jpg",
+ "image_page_url": "https://lingotto.nl/portfolio/spark",
+ "image_credit": "Rendering of Spark, Smakkelaarspark, published by Lingotto (cropped to the roof terraces)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Lower roof deck: timber terrace with dining tables",
+   "polygon": [
+    [
+     0.1778,
+     0.6481
+    ],
+    [
+     0.2667,
+     0.6151
+    ],
+    [
+     0.7778,
+     0.8003
+    ],
+    [
+     0.7778,
+     0.9921
+    ],
+    [
+     0.3667,
+     0.9921
+    ],
+    [
+     0.2222,
+     0.8069
+    ]
+   ],
+   "area_ft2": 970,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7225,
+   "count": 9,
+   "calc": "970 ÷ (160 × 0.85 × 0.85) = 8.4 → 9",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.2556,
+     "y": 0.6151,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.3189,
+     "y": 0.6389,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.3833,
+     "y": 0.6627,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.4467,
+     "y": 0.6865,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.5111,
+     "y": 0.7103,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.5744,
+     "y": 0.7341,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.6389,
+     "y": 0.7579,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.7022,
+     "y": 0.7817,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.7667,
+     "y": 0.8069,
+     "angle_deg": 120
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Top-floor roof café: terrace in front of the glazed pavilion",
+   "polygon": [
+    [
+     0.2667,
+     0.1653
+    ],
+    [
+     0.5889,
+     0.1852
+    ],
+    [
+     0.5889,
+     0.2381
+    ],
+    [
+     0.2667,
+     0.2183
+    ]
+   ],
+   "area_ft2": 430,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7225,
+   "count": 4,
+   "calc": "430 ÷ (160 × 0.85 × 0.85) = 3.7 → 4",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.3222,
+     "y": 0.1481,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4,
+     "y": 0.1534,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4778,
+     "y": 0.1574,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5556,
+     "y": 0.1627,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "Laid out on the developer's published evening rendering of Spark (Lingotto), cropped to the two roof terraces; not a scaled drawing. Areas are estimates from the tables and people shown: the lower timber roof deck with three dining tables (about 15 m by 6 m, 90 m2) and the strip in front of the glazed roof café under the red canopy (about 40 m2), which research links to the Smakdak rooftop café. Tungsten 6 kW on the brick facade above the deck, and surface mounted at the café canopy's edge. The park-level Teahouse colonnade is in another rendering and is not sized here. Utrecht evenings: cool."
+}

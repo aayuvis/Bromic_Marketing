@@ -1,0 +1,92 @@
+{
+ "id": "copenhagen-comwell-panoptikon",
+ "name": "Comwell hotel in the Panoptikon building",
+ "city": "copenhagen",
+ "market": "ne",
+ "image": "copenhagen-comwell-panoptikon.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://cdn.media.comwell.com/cdn/x6YxfjA4zZ76/panoptikon.webp",
+ "image_page_url": "https://www.comwell.com/en/news/comwell-to-open-high-end-hotel-in-the-heart-of-copenhagen-21102025",
+ "image_credit": "Comwell, aerial photo of the Panoptikon building before conversion",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Top-floor terrace along the glass balustrade (rooftop bar level)",
+   "polygon": [
+    [
+     0.44,
+     0.4616
+    ],
+    [
+     0.7543,
+     0.4426
+    ],
+    [
+     0.7564,
+     0.4571
+    ],
+    [
+     0.4414,
+     0.4761
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 8,
+   "calc": "800 ÷ (143 × 0.85 × 0.85) = 7.7 → 8",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.4643,
+     "y": 0.4553,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5029,
+     "y": 0.4526,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5421,
+     "y": 0.4508,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5807,
+     "y": 0.4481,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6193,
+     "y": 0.4463,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6579,
+     "y": 0.4444,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6971,
+     "y": 0.4417,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7357,
+     "y": 0.4399,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 8,
+ "confidence": "low",
+ "notes": "Photo of the existing building, before the hotel conversion; no plan is published. Comwell's announcement places a rooftop bar on the top (11th) floor with a terrace. The ledge behind the existing glass balustrade is read as that terrace and estimated at about 800 ft² (roughly 40 m by 2 m); the real terrace may differ once the design is published. Platinum wall-mounted on the top-floor facade. Copenhagen winter evenings taken as cool."
+}

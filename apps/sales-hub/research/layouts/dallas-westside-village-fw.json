@@ -1,0 +1,117 @@
+{
+ "id": "dallas-westside-village-fw",
+ "name": "Westside Village (Jewel Box office, restaurant, apartments)",
+ "city": "dallas-fort-worth",
+ "market": "us",
+ "image": "dallas-westside-village-fw.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://s.hdnux.com/photos/01/63/14/47/30198214/6/rawImage.jpg",
+ "image_page_url": "https://www.dallasnews.com/business/real-estate/2026/02/12/billions-in-fort-worth-projects-stockyard-icons-and-a-huge-bass-tied-development/",
+ "image_credit": "Westside Village render, Corgan / Larkspur Capital (via The Dallas Morning News)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Restaurant patio under the steel canopy",
+   "polygon": [
+    [
+     0.2929,
+     0.7438
+    ],
+    [
+     0.5736,
+     0.7653
+    ],
+    [
+     0.5736,
+     0.8532
+    ],
+    [
+     0.2929,
+     0.8607
+    ]
+   ],
+   "area_ft2": 1350,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 13,
+   "calc": "1350 ÷ (130 × 1.0 × 0.85) = 12.2 → 13",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.3171,
+     "y": 0.7492,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3379,
+     "y": 0.7503,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3586,
+     "y": 0.7524,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3793,
+     "y": 0.7535,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4007,
+     "y": 0.7556,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4214,
+     "y": 0.7578,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4421,
+     "y": 0.7588,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4629,
+     "y": 0.761,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4836,
+     "y": 0.7621,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5043,
+     "y": 0.7642,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.525,
+     "y": 0.7663,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5457,
+     "y": 0.7674,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5664,
+     "y": 0.7696,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "Render of the Jewel Box office building with the restaurant at its base: diners sit under a long steel canopy and spill past it. Patio taken as about 25 m × 5 m (1,350 ft²), an estimate from the render. Tungsten 4000W surface-mounted along the canopy's underside. The level-3 resident amenity deck is not in this view."
+}

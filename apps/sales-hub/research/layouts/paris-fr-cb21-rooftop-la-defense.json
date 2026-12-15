@@ -1,0 +1,109 @@
+{
+ "id": "paris-fr-cb21-rooftop-la-defense",
+ "name": "CB21 tower rooftop and restaurant (Covivio)",
+ "city": "paris",
+ "market": "fr",
+ "image": "paris-fr-cb21-rooftop-la-defense.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://cdn.sortiraparis.com/images/80/1467/1299559-un-immense-rooftop-de-500-m2-avec-resto-bistronopmique-se-prepare-a-la-defense.jpg",
+ "image_page_url": "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/349006-a-vast-500-square-meter-rooftop-with-a-bistronomic-restaurant-is-taking-shape-in-la-defense",
+ "image_credit": "Rendering of the CB21 rooftop (Covivio), published by Sortiraparis",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Rooftop dining tables between the pergola posts and the shade frame",
+   "polygon": [
+    [
+     0.3571,
+     0.6088
+    ],
+    [
+     0.4286,
+     0.5411
+    ],
+    [
+     0.6071,
+     0.5411
+    ],
+    [
+     0.7929,
+     0.6313
+    ],
+    [
+     0.7929,
+     0.7779
+    ],
+    [
+     0.6286,
+     0.7779
+    ],
+    [
+     0.3571,
+     0.7779
+    ]
+   ],
+   "area_ft2": 861,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 9,
+   "calc": "861 ÷ (143 × 0.85 × 0.85) = 8.3 → 9",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.2679,
+     "y": 0.451,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1929,
+     "y": 0.4735,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4357,
+     "y": 0.4171,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4929,
+     "y": 0.4284,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5607,
+     "y": 0.4171,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5964,
+     "y": 0.4115,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6821,
+     "y": 0.4284,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.7393,
+     "y": 0.372,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.85,
+     "y": 0.3382,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Laid out on Covivio's published rendering of the CB21 roof (reported as a 500 m2 rooftop with a bistronomic restaurant, opening 2027-2028). Only the dining area in view is laid out, about 80 m2 estimated from some 40 seats; the loungers, the bar terrace and the rest of the 500 m2 are not. The roof is open except a small fabric shade, so Platinum is mounted high on the existing black pergola and shade-frame posts and aimed into the tables. La Défense evenings treated as cool. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

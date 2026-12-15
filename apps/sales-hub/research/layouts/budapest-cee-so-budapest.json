@@ -1,0 +1,229 @@
+{
+ "id": "budapest-cee-so-budapest",
+ "name": "SO/ Budapest (former Sofitel Chain Bridge)",
+ "city": "budapest",
+ "market": "cee",
+ "image": "budapest-cee-so-budapest.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://front.global/wp-content/uploads/2026/03/Sofitel_render-by-Asymptote_Internal-use-only-2-web.jpg",
+ "image_page_url": "https://front.global/project/sofitel-budapest/",
+ "image_credit": "Asymptote render of SO/ Budapest, via Front (facade consultant)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Rooftop restaurant, club and panoramic bar terrace (glazed crown)",
+   "polygon": [
+    [
+     0.3771,
+     0.2728
+    ],
+    [
+     0.5786,
+     0.1929
+    ],
+    [
+     0.8464,
+     0.269
+    ],
+    [
+     0.8464,
+     0.3325
+    ],
+    [
+     0.3771,
+     0.3325
+    ]
+   ],
+   "area_ft2": 1800,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 17,
+   "calc": "1800 ÷ (160 × 1.0 × 0.7) = 16.1 → 17",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.4036,
+     "y": 0.2538,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.455,
+     "y": 0.2538,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5064,
+     "y": 0.2538,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5579,
+     "y": 0.2538,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6093,
+     "y": 0.2538,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6607,
+     "y": 0.2538,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7121,
+     "y": 0.2538,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7636,
+     "y": 0.2538,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.815,
+     "y": 0.2538,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4286,
+     "y": 0.302,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.48,
+     "y": 0.302,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5314,
+     "y": 0.302,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5829,
+     "y": 0.302,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6343,
+     "y": 0.302,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6857,
+     "y": 0.302,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7371,
+     "y": 0.302,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7886,
+     "y": 0.302,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Ground-floor restaurant terrace on Széchenyi Square",
+   "polygon": [
+    [
+     0.3857,
+     0.6853
+    ],
+    [
+     0.5429,
+     0.6599
+    ],
+    [
+     0.5643,
+     0.7424
+    ],
+    [
+     0.4286,
+     0.7614
+    ],
+    [
+     0.3857,
+     0.736
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 10,
+   "calc": "800 ÷ (143 × 0.85 × 0.7) = 9.4 → 10",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.3929,
+     "y": 0.6409,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4114,
+     "y": 0.6409,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.43,
+     "y": 0.6409,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4486,
+     "y": 0.6409,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4671,
+     "y": 0.6409,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4857,
+     "y": 0.6409,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5043,
+     "y": 0.6409,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5229,
+     "y": 0.6409,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5414,
+     "y": 0.6409,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.56,
+     "y": 0.6409,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 27,
+ "confidence": "low",
+ "notes": "Asymptote render of the rebuilt hotel on Széchenyi Square: a glazed rooftop crown (restaurant, club and bar) and a ground-floor terrace with umbrellas on the square. Areas are estimates (no scale; the rooftop seating plan is not published). Rooftop: Tungsten surface-mounted under the crown's roof structure. Square: Platinum wall-mounted under the first-floor overhang, aimed at the tables. The Dorottya Street entrance terrace is not visible in this view."
+}

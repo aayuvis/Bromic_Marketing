@@ -1,0 +1,64 @@
+{
+ "id": "noosa-qld-coolum-beach-new-mcu26-0083",
+ "name": "New dwelling, Coolum Beach (MCU26/0083)",
+ "city": "noosa-sunshine-coast",
+ "market": "au",
+ "image": "noosa-qld-coolum-beach-new-mcu26-0083.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://publicdocs.scc.qld.gov.au/hpecmwebdrawer/Record/28446397/File/document",
+ "image_page_url": "https://developmenti.sunshinecoast.qld.gov.au/Home/ApplicationDetailsView?appNo=MCU26/0083&type=plan_scc_development_apps",
+ "image_credit": "Floor plan AD7.02 (1:100) by Skild Building Design, lodged with Sunshine Coast Council (MCU26/0083); cropped to the pool and alfresco, title block removed",
+ "scale_known": true,
+ "image_width_ft": 72.7,
+ "image_height_ft": 32.6,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Alfresco beside the pool (under the main roof, dining table)",
+   "polygon": [
+    [
+     0.4026,
+     0.3663
+    ],
+    [
+     0.5577,
+     0.2726
+    ],
+    [
+     0.5577,
+     0.8893
+    ],
+    [
+     0.4026,
+     0.8893
+    ]
+   ],
+   "area_ft2": 209,
+   "area_basis": "scale bar",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1.1,
+   "count": 2,
+   "calc": "209 ÷ (100 × 1.1 × 1.0) = 1.9 → 2",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.4798,
+     "y": 0.5111,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4798,
+     "y": 0.7496,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 2,
+ "confidence": "high",
+ "notes": "Laid out on the designer's floor plan (1:100) from the lodged plan set; scale from the drawing's 10 m scale bar. The alfresco is about 3.4 m wide by 5.7 m deep (19 m²) inside the plan's 'line of roof over', with an eight-seat dining table; two Tungsten heaters recess into its ceiling over the table. The pool deck outside the roof line and the pool itself are left unheated. Coolum Beach evenings are treated as mild. Private home: the crop leaves out the title block, owners and street."
+}

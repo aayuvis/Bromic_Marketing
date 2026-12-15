@@ -1,0 +1,190 @@
+{
+ "id": "calgary-alva-the-edison",
+ "name": "Alva at The Edison",
+ "city": "calgary",
+ "market": "ca",
+ "image": "calgary-alva-the-edison.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images-dh-production-baselayer.dailyhive.com/uploads/2025/11/Alva-restaurant-patio-in-Calgary.png",
+ "image_page_url": "https://dailyhive.com/calgary/alva-calgary",
+ "image_credit": "Patio rendering published by Daily Hive (Alva, The Edison)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Raised patio tier under the canopy",
+   "polygon": [
+    [
+     0.04,
+     0.4545
+    ],
+    [
+     0.3,
+     0.2679
+    ],
+    [
+     0.64,
+     0.349
+    ],
+    [
+     0.64,
+     0.6494
+    ],
+    [
+     0.31,
+     0.6494
+    ],
+    [
+     0.3,
+     0.6981
+    ],
+    [
+     0.1,
+     0.6656
+    ],
+    [
+     0.04,
+     0.6494
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 8,
+   "calc": "800 ÷ (130 × 1.1 × 0.7) = 8.0 → 8",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.33,
+     "y": 0.3831,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.42,
+     "y": 0.3896,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.51,
+     "y": 0.3961,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6,
+     "y": 0.4026,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.08,
+     "y": 0.4513,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.145,
+     "y": 0.4351,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.205,
+     "y": 0.4205,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.26,
+     "y": 0.4075,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Street-level patio tier",
+   "polygon": [
+    [
+     0.31,
+     0.6656
+    ],
+    [
+     0.64,
+     0.6818
+    ],
+    [
+     1,
+     0.7143
+    ],
+    [
+     1,
+     0.8036
+    ],
+    [
+     0.64,
+     0.8117
+    ],
+    [
+     0.31,
+     0.7873
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 8,
+   "calc": "700 ÷ (160 × 0.85 × 0.7) = 7.4 → 8",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.345,
+     "y": 0.5844,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.425,
+     "y": 0.5844,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.505,
+     "y": 0.5844,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.585,
+     "y": 0.5844,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7,
+     "y": 0.5357,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.79,
+     "y": 0.5438,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.88,
+     "y": 0.5519,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.97,
+     "y": 0.5601,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 16,
+ "confidence": "low",
+ "notes": "Laid out on the patio rendering Daily Hive published, not a scaled drawing; both areas are estimates read from the tables in the picture. The research describes a raised tier under a canopy and an open street-level tier, which this view shows. The canopy is treated as covered, so Tungsten is surface-mounted to its beams over the raised tier; the open street tier gets Tungsten 6000 W mounted high on the dark screen wall and on the building's facade fins, tilted down into the seating. Calgary heating evenings treated as cold. The permit record (DP2025-04211) names a patio enclosure, which would change the cover factor once its drawings are seen. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

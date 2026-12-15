@@ -1,0 +1,81 @@
+{
+ "id": "san-franklin-station-hotel-napa",
+ "name": "Franklin Station Hotel (former Napa Post Office)",
+ "city": "san-francisco-bay-area",
+ "market": "us",
+ "image": "san-franklin-station-hotel-napa.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.squarespace-cdn.com/content/v1/5ffe159090a9e60c8cb43d57/1787262096476-9MF0TJ4F914NCWA11Z4U/Franklin+Station_F%26B+Corner.png",
+ "image_page_url": "https://www.bararch.com/franklin-station",
+ "image_credit": "BAR Architects & Interiors, Franklin Station F&B corner rendering",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Corner café and bar terrace under the canopy",
+   "polygon": [
+    [
+     0.02,
+     0.84
+    ],
+    [
+     0.7,
+     0.84
+    ],
+    [
+     0.95,
+     0.87
+    ],
+    [
+     0.95,
+     0.98
+    ],
+    [
+     0.02,
+     0.98
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 5,
+   "calc": "500 ÷ (130 × 1.1 × 0.85) = 4.1 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.18,
+     "y": 0.658,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.34,
+     "y": 0.664,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.67,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.66,
+     "y": 0.676,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.82,
+     "y": 0.682,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "low",
+ "notes": "BAR Architects' rendering of the F&B corner: café seating under a steel canopy, the bar opening onto it with folding glass doors. The canopy covers roughly 50 ft × 10 ft (~500 ft², an estimate from the bistro tables; no plan published). Tungsten 4000W surface-mounted under the canopy soffit, one row along its length. Napa winter evenings taken as cool. The rooftop café, bar and pool lounge named by BAR are not sized: no image of them is published."
+}

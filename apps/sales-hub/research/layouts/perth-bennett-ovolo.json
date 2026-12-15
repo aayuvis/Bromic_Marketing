@@ -1,0 +1,115 @@
+{
+ "id": "perth-bennett-ovolo",
+ "name": "The Bennett, Ovolo (a Wyndham hotel)",
+ "city": "perth",
+ "market": "au",
+ "image": "perth-bennett-ovolo.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.hotelmanagement.com.au/wp-content/uploads/2026/05/east-perth-180-perspective-2.jpg",
+ "image_page_url": "https://www.hotelmanagement.com.au/2026/05/07/wyndham-and-ovolo-to-launch-perth-boutique-hotel-in-franchise-partnership-debut/",
+ "image_credit": "180 Bennett Street perspective render (via Hotel Management)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Podium roof terrace behind the timber batten balustrade",
+   "polygon": [
+    [
+     0.375,
+     0.2844
+    ],
+    [
+     0.4333,
+     0.2578
+    ],
+    [
+     0.6583,
+     0.2111
+    ],
+    [
+     0.685,
+     0.2256
+    ],
+    [
+     0.685,
+     0.2622
+    ],
+    [
+     0.375,
+     0.3067
+    ]
+   ],
+   "area_ft2": 1290,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 11,
+   "calc": "1290 ÷ (143 × 0.85 × 1.0) = 10.6 → 11",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.4375,
+     "y": 0.2367,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4592,
+     "y": 0.2333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4808,
+     "y": 0.2289,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5025,
+     "y": 0.2244,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5242,
+     "y": 0.2211,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5458,
+     "y": 0.2178,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5675,
+     "y": 0.2133,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5892,
+     "y": 0.2089,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6108,
+     "y": 0.2056,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6325,
+     "y": 0.2022,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6542,
+     "y": 0.1978,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Street render of the 180 Bennett Street hotel. The podium roof terrace sits at the base of the tower behind a timber batten balustrade; seen edge-on, so its area (about 20 x 6 m) is an estimate. Eleven Platinum 4500W wall-mounted along the tower base above the terrace, angled down over the seating. Perth winter evenings are mild. The ground-floor bar/restaurant is enclosed behind glass in the render and is not sized."
+}

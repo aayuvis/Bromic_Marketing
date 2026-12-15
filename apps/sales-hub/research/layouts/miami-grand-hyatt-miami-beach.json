@@ -1,0 +1,169 @@
+{
+ "id": "miami-grand-hyatt-miami-beach",
+ "name": "Grand Hyatt Miami Beach (Convention Center hotel)",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-grand-hyatt-miami-beach.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://floridayimby.com/wp-content/uploads/2026/07/Grand-Hyatt-Miami-Beach-1-1536x1115.jpeg",
+ "image_page_url": "https://floridayimby.com/2026/07/construction-tops-out-on-17-story-grand-hyatt-miami-beach-convention-center-hotel.html",
+ "image_credit": "Rendering: Terra & Turnberry, via Florida YIMBY",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Covered terrace at the tower base, back of the Grand Lawn",
+   "polygon": [
+    [
+     0.3893,
+     0.4724
+    ],
+    [
+     0.6679,
+     0.4705
+    ],
+    [
+     0.6643,
+     0.5167
+    ],
+    [
+     0.3914,
+     0.5197
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate from rendering (no scale)",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 6000W",
+   "coverage_ft2": 160,
+   "factor": 1.1,
+   "count": 9,
+   "calc": "1500 ÷ (160 × 1.1 × 1.0) = 8.5 → 9",
+   "mount": "recessed in the soffit of the overhang",
+   "heaters": [
+    {
+     "x": 0.4143,
+     "y": 0.492,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4429,
+     "y": 0.4918,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4714,
+     "y": 0.4916,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.4914,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5286,
+     "y": 0.4911,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5571,
+     "y": 0.4909,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5857,
+     "y": 0.4907,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6143,
+     "y": 0.4905,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6429,
+     "y": 0.4903,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Round shade pergola lounge by the pools",
+   "polygon": [
+    [
+     0.5943,
+     0.5512
+    ],
+    [
+     0.6429,
+     0.5413
+    ],
+    [
+     0.6893,
+     0.5561
+    ],
+    [
+     0.6786,
+     0.5906
+    ],
+    [
+     0.6286,
+     0.6024
+    ],
+    [
+     0.5964,
+     0.5856
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate from rendering (no scale)",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 6,
+   "calc": "700 ÷ (130 × 1.0 × 1.0) = 5.4 → 6",
+   "mount": "mounted to the pergola beams, angled 15° in",
+   "heaters": [
+    {
+     "x": 0.6071,
+     "y": 0.5659,
+     "angle_deg": 15
+    },
+    {
+     "x": 0.625,
+     "y": 0.5531,
+     "angle_deg": 15
+    },
+    {
+     "x": 0.6464,
+     "y": 0.5512,
+     "angle_deg": 15
+    },
+    {
+     "x": 0.6679,
+     "y": 0.561,
+     "angle_deg": 15
+    },
+    {
+     "x": 0.6571,
+     "y": 0.5856,
+     "angle_deg": 15
+    },
+    {
+     "x": 0.625,
+     "y": 0.5906,
+     "angle_deg": 15
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 15,
+ "confidence": "low",
+ "notes": "Florida YIMBY (July 2026) reports an 8,000 ft² Grand Lawn on the fifth-floor rooftop amenity deck and two pools. The lawn and pool loungers are left unheated; heat goes where guests sit in the evening: the covered terrace under the tower's base at the back of the lawn, and the round shade pergola lounge beside the pools. Areas are estimates from the rendering (no scale). Oceanfront exposure, so the Coastal variant. Confirm with the drawings and a licensed electrician."
+}

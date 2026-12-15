@@ -1,0 +1,185 @@
+{
+ "id": "berlin-greco-steakhouse-fuerst-rooftop",
+ "name": "Greco Group steakhouse and bar with roof terrace, FÜRST",
+ "city": "berlin",
+ "market": "de",
+ "image": "berlin-greco-steakhouse-fuerst-rooftop.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://entwicklungsstadt.de/wp-content/uploads/2026/09/berlin-fuerst_copyright_KI-Visualisierung_Greco-Group.jpg",
+ "image_page_url": "https://www.entwicklungsstadt.de/fuerst-rooftop-am-kudamm-neues-steakhouse-soll-2027-eroeffnen/",
+ "image_credit": "AI visualisation of the FÜRST roof terrace, Greco Group (via Entwicklungsstadt Berlin)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Roof terrace dining under the side canopies (facing the Ku'damm)",
+   "polygon": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     0.5556
+    ],
+    [
+     0.3594,
+     0.4931
+    ],
+    [
+     0.625,
+     0.4931
+    ],
+    [
+     1,
+     0.5556
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "area_ft2": 2690,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 25,
+   "calc": "2690 ÷ (160 × 1.0 × 0.7) = 24.0 → 25",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.0312,
+     "y": 0.2431,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0781,
+     "y": 0.2528,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.125,
+     "y": 0.2639,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1719,
+     "y": 0.275,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2188,
+     "y": 0.2861,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2656,
+     "y": 0.2972,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3125,
+     "y": 0.3083,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0703,
+     "y": 0.1667,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1234,
+     "y": 0.1875,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1766,
+     "y": 0.2083,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2297,
+     "y": 0.2292,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2828,
+     "y": 0.25,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3359,
+     "y": 0.2708,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9688,
+     "y": 0.2431,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9125,
+     "y": 0.2556,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8562,
+     "y": 0.2681,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8,
+     "y": 0.2819,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7438,
+     "y": 0.2944,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6875,
+     "y": 0.3083,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9297,
+     "y": 0.1667,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8766,
+     "y": 0.1875,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8234,
+     "y": 0.2083,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7703,
+     "y": 0.2292,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7172,
+     "y": 0.25,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6641,
+     "y": 0.2708,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 25,
+ "confidence": "low",
+ "notes": "The operator's AI visualisation shows the roof terrace with deep canopies along both sides and an open centre over the fire pit. The terrace is published as about 500 m²; the view shows roughly half of it, so the zone is taken as 250 m² (estimate). Tungsten 6000W surface-mounted in two lines under each canopy soffit. A visualisation, not a design: confirm against the drawings once filed."
+}

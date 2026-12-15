@@ -1,0 +1,151 @@
+{
+ "id": "perth-collier-park-golf",
+ "name": "Collier Park Golf Course redevelopment",
+ "city": "perth",
+ "market": "au",
+ "image": "perth-collier-park-golf.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.golfwa.org.au/wp-content/uploads/2025/04/Collier-Park-concept-2.jpg",
+ "image_page_url": "https://www.golfwa.org.au/?p=50519",
+ "image_credit": "Collier Park concept render (City of South Perth / Clublinks; concept only), via Golf WA",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Restaurant and café terrace under the awnings",
+   "polygon": [
+    [
+     0.4167,
+     0.55
+    ],
+    [
+     0.9833,
+     0.5125
+    ],
+    [
+     0.9833,
+     0.6375
+    ],
+    [
+     0.4167,
+     0.6312
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 10,
+   "calc": "1200 ÷ (130 × 1.0 × 1.0) = 9.2 → 10",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.4375,
+     "y": 0.54,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4942,
+     "y": 0.5381,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5508,
+     "y": 0.5363,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6075,
+     "y": 0.5344,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6642,
+     "y": 0.5325,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7208,
+     "y": 0.5306,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7775,
+     "y": 0.5288,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8342,
+     "y": 0.5269,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8908,
+     "y": 0.525,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9475,
+     "y": 0.5231,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "First-floor function room deck",
+   "polygon": [
+    [
+     0.85,
+     0.4313
+    ],
+    [
+     0.9833,
+     0.4188
+    ],
+    [
+     0.9833,
+     0.4938
+    ],
+    [
+     0.85,
+     0.5
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 3,
+   "calc": "400 ÷ (130 × 1.1 × 1.0) = 2.8 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.8708,
+     "y": 0.4188,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9208,
+     "y": 0.4125,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9667,
+     "y": 0.4075,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "Concept render of the new two-storey hospitality building (Golf WA notes the images are concepts, not final designs): a ground-floor terrace with tables under green awnings and a first-floor deck under the roof overhang. Areas are estimates (no scale). Terrace: Tungsten surface-mounted under the awning line; deck: Tungsten recessed in the roof soffit. The double-storey driving range bays are a further zone not shown."
+}

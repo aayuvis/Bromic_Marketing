@@ -1,0 +1,102 @@
+{
+ "id": "vancouver-van-reliance-hornby-robson-hotel",
+ "name": "Reliance hotel and condo tower, 807-819 Hornby and 908-948 Robson",
+ "city": "vancouver",
+ "market": "ca",
+ "image": "vancouver-van-reliance-hornby-robson-hotel.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/08/807-819-Hornby-Street-908-948-Robson-Street-Vancouver-hotel-reliance-5.jpg",
+ "image_page_url": "https://dailyhive.com/vancouver/807-819-hornby-street-908-948-robson-street-vancouver-reliance-hotel-approved",
+ "image_credit": "SHoP Architects with Boniface Oleksiuk Politano for Reliance Properties, aerial rendering (via Daily Hive)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Podium terrace seating at the corner (hotel outdoor amenity)",
+   "polygon": [
+    [
+     0.5455,
+     0.5178
+    ],
+    [
+     0.5636,
+     0.4693
+    ],
+    [
+     0.6727,
+     0.3964
+    ],
+    [
+     0.7182,
+     0.2913
+    ],
+    [
+     0.7545,
+     0.2265
+    ],
+    [
+     0.8227,
+     0.2751
+    ],
+    [
+     0.7818,
+     0.3722
+    ],
+    [
+     0.7091,
+     0.4854
+    ],
+    [
+     0.6727,
+     0.5421
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 6,
+   "calc": "600 ÷ (143 × 0.85 × 0.85) = 5.8 → 6",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.5773,
+     "y": 0.4822,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6182,
+     "y": 0.4595,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6591,
+     "y": 0.4337,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6927,
+     "y": 0.3754,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7182,
+     "y": 0.3155,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.75,
+     "y": 0.2589,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Perspective rendering without a scale; the seating area beside the podium glazing is estimated at about 600 ft² (around 30 seats at 20 ft² a seat). The sources place the hotel's indoor and outdoor amenity on level 3; this podium terrace is read as that space. Platinum wall-mounted on the podium facade above the tables. Vancouver winter evenings taken as cool. The long Hornby-side ledge and the level 12 residents' terrace (not shown) are not sized."
+}

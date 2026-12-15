@@ -1,0 +1,96 @@
+{
+ "id": "houston-east-blocks-eado",
+ "name": "East Blocks (8th Wonder warehouses)",
+ "city": "houston",
+ "market": "us",
+ "image": "houston-east-blocks-eado.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://assets.rbl.ms/50472394/origin.jpg",
+ "image_page_url": "https://houston.culturemap.com/news/real-estate/east-blocks-eado-mixed-use",
+ "image_credit": "East Blocks street rendering (Pagewood and Wile Interests, via CultureMap Houston)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Raised front patio (warehouse dock)",
+   "polygon": [
+    [
+     0.6016,
+     0.6048
+    ],
+    [
+     0.9609,
+     0.6048
+    ],
+    [
+     0.9609,
+     0.661
+    ],
+    [
+     0.625,
+     0.6681
+    ],
+    [
+     0.6016,
+     0.654
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 8,
+   "calc": "900 ÷ (143 × 0.85 × 1.0) = 7.4 → 8",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.6238,
+     "y": 0.4951,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6604,
+     "y": 0.4951,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.697,
+     "y": 0.4951,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7336,
+     "y": 0.4951,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7703,
+     "y": 0.4951,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8069,
+     "y": 0.4951,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8435,
+     "y": 0.4951,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8801,
+     "y": 0.4951,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 8,
+ "confidence": "low",
+ "notes": "Developer rendering of a converted warehouse with a raised dock-height dining patio along its front (the name on the render is a placeholder). Platinum Smart-Heat Electric 4500W wall-mounted along the facade above the patio tables. The 8th Wonder brewery yard and the other patios are not laid out. Area is an estimate (no scale)."
+}

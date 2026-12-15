@@ -1,0 +1,144 @@
+{
+ "id": "washington-a-dorati-alpine-restaurant",
+ "name": "a.Dorati (Alpine restaurant)",
+ "city": "washington-dc",
+ "market": "us",
+ "image": "washington-a-dorati-alpine-restaurant.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://assets.urbanturf.com/dc/images/blog/2026/11/dorati.jpg",
+ "image_page_url": "https://dc.urbanturf.com/articles/blog/la_bonne_vache_takes_step_toward_reopening_centrolina_chef_plans_alpine_spo/25194",
+ "image_credit": "a.Dorati, rendering of the Cady's Alley patio (via UrbanTurf)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Tables along the restaurant front, under the awning",
+   "polygon": [
+    [
+     0.1375,
+     0.6508
+    ],
+    [
+     0.385,
+     0.5683
+    ],
+    [
+     0.4345,
+     0.6508
+    ],
+    [
+     0.33,
+     1
+    ],
+    [
+     0.1375,
+     1
+    ]
+   ],
+   "area_ft2": 300,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 3,
+   "calc": "300 ÷ (143 × 1.0 × 0.85) = 2.5 → 3",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1925,
+     "y": 0.3254,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.275,
+     "y": 0.3471,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3575,
+     "y": 0.3731,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Courtyard tables under umbrellas",
+   "polygon": [
+    [
+     0.385,
+     0.5683
+    ],
+    [
+     1,
+     0.5423
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.33,
+     1
+    ],
+    [
+     0.4345,
+     0.6508
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.85,
+   "count": 7,
+   "calc": "500 ÷ (215 × 1.0 × 0.85) = 2.7 → 3; seats 25 ÷ 4 = 7 → 7",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.418,
+     "y": 0.5748,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5391,
+     "y": 0.5813,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7316,
+     "y": 0.5683,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9296,
+     "y": 0.5597,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6161,
+     "y": 0.7592,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8086,
+     "y": 0.7158,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5061,
+     "y": 0.9111,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat On/Off + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Rendering without a scale; about 40 seats are drawn or implied, so the patio is estimated at 800 ft² (15 seats along the front, 25 in the courtyard). Umbrellas and the awning count as partly covered. The rendering shows generic pyramid patio heaters; this layout replaces them with Platinum on the facade under the awning and Tungsten Smart-Heat Freestanding Gas in the courtyard, whose count is set by the four-seats-a-heater rule. Washington DC winter evenings taken as cool."
+}

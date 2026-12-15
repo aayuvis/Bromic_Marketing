@@ -1,0 +1,179 @@
+{
+ "id": "denver-cherry-creek-west",
+ "name": "Cherry Creek West",
+ "city": "denver",
+ "market": "us",
+ "image": "denver-cherry-creek-west.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://businessden.com/wp-content/uploads/2023/06/CCW_Aerial_Closed-Street-scaled.jpg",
+ "image_page_url": "https://businessden.com/2023/06/12/new-renderings-of-cherry-creek-west-show-plans-for-interior-shared-street/",
+ "image_credit": "Rendering of Cherry Creek West's interior shared street (East West Partners), via BusinessDen",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Residential amenity terrace (lounge and dining)",
+   "polygon": [
+    [
+     0.025,
+     0.7424
+    ],
+    [
+     0.3357,
+     0.7424
+    ],
+    [
+     0.35,
+     0.7868
+    ],
+    [
+     0.35,
+     1
+    ],
+    [
+     0.025,
+     1
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 8,
+   "calc": "700 ÷ (160 × 0.85 × 0.7) = 7.4 → 8",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.0429,
+     "y": 0.7614,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1286,
+     "y": 0.7551,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2143,
+     "y": 0.7551,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3,
+     "y": 0.7551,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3357,
+     "y": 0.8376,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3357,
+     "y": 0.9391,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.0321,
+     "y": 0.8756,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.0321,
+     "y": 0.9772,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Upper-level restaurant terrace under the floor above",
+   "polygon": [
+    [
+     0.8,
+     0.5774
+    ],
+    [
+     1,
+     0.5964
+    ],
+    [
+     1,
+     0.7107
+    ],
+    [
+     0.95,
+     0.7043
+    ],
+    [
+     0.8,
+     0.6345
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 9,
+   "calc": "1000 ÷ (160 × 1.0 × 0.7) = 8.9 → 9",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.8107,
+     "y": 0.5647,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8357,
+     "y": 0.5685,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8607,
+     "y": 0.5723,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8857,
+     "y": 0.5761,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9107,
+     "y": 0.5799,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9357,
+     "y": 0.5838,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9607,
+     "y": 0.5876,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9857,
+     "y": 0.5914,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9964,
+     "y": 0.6091,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 17,
+ "confidence": "low",
+ "notes": "2023 developer rendering of the shared street at Cherry Creek West (design may have moved on). Laid out: a residential amenity terrace in the foreground and an upper-level restaurant terrace on the right whose seating sits under the floor above. No scale; both areas are estimates read from the rendering. Denver evenings are cold, so the climate factor is 0.7. The ground-floor patios under umbrellas and the park are left out."
+}

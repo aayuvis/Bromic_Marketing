@@ -1,0 +1,146 @@
+{
+ "id": "nashville-vanderbilt-hawkins-field-expansion",
+ "name": "Vanderbilt Hawkins Field right-field expansion",
+ "city": "nashville",
+ "market": "us",
+ "image": "nashville-vanderbilt-hawkins-field-expansion.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://storage.googleapis.com/vucommodores-prod/2025/10/High-SE-Corner-Fence-2_-copy.jpg",
+ "image_page_url": "https://vucommodores.com/new-day-for-hawkins-field-begins-now/",
+ "image_credit": "Hawkins Field right-field building rendering, Vanderbilt Athletics",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Roof-deck patio under the slatted canopy (bar and drink rail)",
+   "polygon": [
+    [
+     0.2679,
+     0.1906
+    ],
+    [
+     0.6071,
+     0.1715
+    ],
+    [
+     0.675,
+     0.2986
+    ],
+    [
+     0.3857,
+     0.3812
+    ],
+    [
+     0.2143,
+     0.2605
+    ]
+   ],
+   "area_ft2": 2400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 18,
+   "calc": "2400 ÷ (160 × 1.0 × 0.85) = 17.6 → 18",
+   "mount": "ceiling surface (canopy beams)",
+   "heaters": [
+    {
+     "x": 0.3,
+     "y": 0.2097,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3557,
+     "y": 0.2097,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4114,
+     "y": 0.2097,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4671,
+     "y": 0.2097,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5229,
+     "y": 0.2097,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5786,
+     "y": 0.2097,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3071,
+     "y": 0.2541,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3686,
+     "y": 0.2541,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.43,
+     "y": 0.2541,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4914,
+     "y": 0.2541,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5529,
+     "y": 0.2541,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6143,
+     "y": 0.2541,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3357,
+     "y": 0.2986,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3979,
+     "y": 0.2986,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.46,
+     "y": 0.2986,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5221,
+     "y": 0.2986,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5843,
+     "y": 0.2986,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6464,
+     "y": 0.2986,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 18,
+ "confidence": "low",
+ "notes": "Vanderbilt's rendering of the new 20,000 sq ft right-field building, whose roof deck carries a bar and patio under a slatted steel canopy. The canopy is treated as partly covered. Area is an estimate from the rendering (no scale). Early-season (February–March) evenings in Nashville taken as cool. Club spaces at the left-field wall and behind the plate are not in this image."
+}

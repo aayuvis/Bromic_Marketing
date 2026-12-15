@@ -1,0 +1,124 @@
+{
+ "id": "new-annabel-s-new-york",
+ "name": "Annabel's New York",
+ "city": "new-york-city",
+ "market": "us",
+ "image": "new-annabel-s-new-york.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260714/675-Hudson-Street.pdf",
+ "image_page_url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260714/675-Hudson-Street.pdf",
+ "image_credit": "Proposed fourth floor (rooftop addition) plan, BKSK Architects, LPC presentation 14 July 2026 (sheet 52)",
+ "scale_known": true,
+ "image_width_ft": 181.2,
+ "image_height_ft": 90.6,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Open roof terrace at the east tip of the rooftop addition",
+   "polygon": [
+    [
+     0.7837,
+     0.2222
+    ],
+    [
+     0.9089,
+     0.2104
+    ],
+    [
+     0.7911,
+     0.3556
+    ]
+   ],
+   "area_ft2": 138,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 2,
+   "calc": "138 ÷ (143 × 0.85 × 0.7) = 1.6 → 2",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.8067,
+     "y": 0.2563,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8526,
+     "y": 0.2563,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Indoor terrace under the operable glass roof panels",
+   "polygon": [
+    [
+     0.6222,
+     0.2341
+    ],
+    [
+     0.7807,
+     0.2222
+    ],
+    [
+     0.7911,
+     0.3556
+    ],
+    [
+     0.6222,
+     0.477
+    ]
+   ],
+   "area_ft2": 512,
+   "area_basis": "dimensions",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 6,
+   "calc": "512 ÷ (130 × 1.0 × 0.7) = 5.6 → 6",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.6474,
+     "y": 0.2726,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6985,
+     "y": 0.2726,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7496,
+     "y": 0.2726,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6474,
+     "y": 0.3748,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6985,
+     "y": 0.3748,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7496,
+     "y": 0.3748,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 8,
+ "confidence": "medium",
+ "notes": "Laid out on BKSK's revised fourth-floor plan for the rooftop addition, from the LPC presentation (July 2026). Scale from the 'approx. 160'-1\"' dimension on the sheet, so areas follow the plan's own approximate figures. The plan labels a terrace at the east tip and an indoor terrace beneath the operable glass roof panels; with panels open the indoor terrace behaves as partly covered, so Tungsten 4 kW surface-mounted to the roof frame; the open tip terrace takes Platinum on the pavilion wall and parapet. The main lounge under the glass roof is not laid out. New York heating evenings treated as cold. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

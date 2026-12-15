@@ -1,0 +1,116 @@
+{
+ "id": "saint-fr-le-mas-bellevue-oetker",
+ "name": "Le Mas Bellevue (Oetker Hotels)",
+ "city": "saint-tropez",
+ "market": "fr",
+ "image": "saint-fr-le-mas-bellevue-oetker.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.yonder.fr/sites/default/files/destinations/Mas%20Bellevue%201.jpg",
+ "image_page_url": "https://www.yonder.fr/hotels/openings/mas-bellevue-oetker-saint-tropez-2027",
+ "image_credit": "Le Mas Bellevue rendering (Oetker Hotels, via Yonder)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Terrace under the vine pergola, in front of the arcade below the pool",
+   "polygon": [
+    [
+     0.4,
+     0.72
+    ],
+    [
+     0.92,
+     0.71
+    ],
+    [
+     0.9,
+     0.86
+    ],
+    [
+     0.6,
+     0.9
+    ],
+    [
+     0.42,
+     0.86
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 12,
+   "calc": "1500 ÷ (130 × 1.0 × 1.0) = 11.5 → 12",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.42,
+     "y": 0.75,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.49,
+     "y": 0.75,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.56,
+     "y": 0.75,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.63,
+     "y": 0.75,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7,
+     "y": 0.75,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.77,
+     "y": 0.75,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.46,
+     "y": 0.81,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.53,
+     "y": 0.81,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6,
+     "y": 0.81,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.67,
+     "y": 0.81,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.74,
+     "y": 0.81,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.81,
+     "y": 0.81,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Oetker's rendering of Le Mas Bellevue shows the overflow pool deck (loungers, used by day) above a vaulted arcade fronted by a vine-covered pergola terrace, the likeliest restaurant and bar terrace for evenings. Only that terrace is sized; its area is an estimate from the render. Saint-Tropez evenings are mild outside high summer. Tungsten Series II 4000W surface-mounted to the pergola beams in two rows, on an Affinity Smart-Heat Dimmer with the Bromic Smart-Heat app; dark finish to sit inside the vine canopy."
+}

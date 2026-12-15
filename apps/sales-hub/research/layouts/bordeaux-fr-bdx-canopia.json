@@ -1,0 +1,210 @@
+{
+ "id": "bordeaux-fr-bdx-canopia",
+ "name": "Canopia (Apsys): rooftops, food market, spa and hotels by Gare Saint-Jean",
+ "city": "bordeaux",
+ "market": "fr",
+ "image": "bordeaux-fr-bdx-canopia.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://uploads.lebonbon.fr/source/2026/Bordeaux/Juin/canopia-rooftop-bordeaux.jpg",
+ "image_page_url": "https://lebonbon.fr/bordeaux/news/food-market-xxl-spa-geant-6-rooftops-100-boutiques-projet-canopia-se-precise-a-bordeaux/",
+ "image_credit": "Canopia festive rooftop rendering (Apsys, via Le Bonbon Bordeaux)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Rooftop bar pavilion (roofed, open sides)",
+   "polygon": [
+    [
+     0.3,
+     0.3
+    ],
+    [
+     0.66,
+     0.3
+    ],
+    [
+     0.66,
+     0.39
+    ],
+    [
+     0.3,
+     0.39
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 12,
+   "calc": "1500 ÷ (160 × 1.0 × 0.85) = 11.0 → 12",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.31,
+     "y": 0.34,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.342,
+     "y": 0.325,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.374,
+     "y": 0.34,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.406,
+     "y": 0.325,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.438,
+     "y": 0.34,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.47,
+     "y": 0.325,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.502,
+     "y": 0.34,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.534,
+     "y": 0.325,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.566,
+     "y": 0.34,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.598,
+     "y": 0.325,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.63,
+     "y": 0.34,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.662,
+     "y": 0.325,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Front seating terrace under umbrellas (heated part of the 1,700 m² roof)",
+   "polygon": [
+    [
+     0.24,
+     0.4
+    ],
+    [
+     0.75,
+     0.4
+    ],
+    [
+     0.77,
+     0.55
+    ],
+    [
+     0.6,
+     0.55
+    ],
+    [
+     0.24,
+     0.45
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 12,
+   "calc": "1200 ÷ (143 × 0.85 × 0.85) = 11.6 → 12",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.27,
+     "y": 0.42,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.36,
+     "y": 0.42,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.45,
+     "y": 0.42,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.54,
+     "y": 0.42,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.63,
+     "y": 0.42,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.72,
+     "y": 0.42,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4,
+     "y": 0.455,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.465,
+     "y": 0.467,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.53,
+     "y": 0.479,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.595,
+     "y": 0.491,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.66,
+     "y": 0.503,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.725,
+     "y": 0.515,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 24,
+ "confidence": "low",
+ "notes": "Apsys's rendering of the Canopia 'festive rooftop' on the Terrasses building. Le Bonbon gives the whole rooftop as 1,700 m² (about 18,300 ft²), far more than the seating shown; only the roofed bar pavilion and the front seating terrace are sized here, both as estimates from the render. Bordeaux evenings are cool. Tungsten 6000W surface-mounted under the pavilion roof; Platinum 4500W on slim posts among the umbrella tables; each zone on its own Affinity Smart-Heat Dimmer with the Bromic Smart-Heat app."
+}

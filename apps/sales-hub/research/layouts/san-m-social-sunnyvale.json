@@ -1,0 +1,257 @@
+{
+ "id": "san-m-social-sunnyvale",
+ "name": "M Social Hotel Sunnyvale",
+ "city": "san-francisco-bay-area",
+ "market": "us",
+ "image": "san-m-social-sunnyvale.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.msocial.com/mhb-media/msocial/version2/north-america/sunnyvale/m-social-hotel-sunnyvale/venues-page/mso-the-grove.jpeg",
+ "image_page_url": "https://www.msocial.com/sunnyvale/",
+ "image_credit": "Rendering: M Social Hotel Sunnyvale (Millennium Hotels and Resorts), venues page",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "The Grove, open-air interior courtyard",
+   "polygon": [
+    [
+     0,
+     0.7843
+    ],
+    [
+     0.1172,
+     0.7283
+    ],
+    [
+     0.4375,
+     0.6583
+    ],
+    [
+     0.4688,
+     0.7003
+    ],
+    [
+     0.6094,
+     0.7003
+    ],
+    [
+     0.6484,
+     0.6583
+    ],
+    [
+     1,
+     0.7283
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 4186,
+   "area_basis": "research",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7225,
+   "count": 37,
+   "calc": "4186 ÷ (160 × 0.85 × 0.85) = 36.2 → 37",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1172,
+     "y": 0.3501,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.1398,
+     "y": 0.3599,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.1633,
+     "y": 0.3711,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.1859,
+     "y": 0.381,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.2086,
+     "y": 0.3908,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.2313,
+     "y": 0.4006,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.2547,
+     "y": 0.4118,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.2773,
+     "y": 0.4216,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.3,
+     "y": 0.4314,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.3234,
+     "y": 0.4426,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.3461,
+     "y": 0.4524,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.3688,
+     "y": 0.4622,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.3914,
+     "y": 0.472,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.4148,
+     "y": 0.4832,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.4375,
+     "y": 0.493,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.9688,
+     "y": 0.3333,
+     "angle_deg": 160
+    },
+    {
+     "x": 0.9461,
+     "y": 0.3445,
+     "angle_deg": 160
+    },
+    {
+     "x": 0.9227,
+     "y": 0.3557,
+     "angle_deg": 160
+    },
+    {
+     "x": 0.9,
+     "y": 0.3669,
+     "angle_deg": 160
+    },
+    {
+     "x": 0.8773,
+     "y": 0.3782,
+     "angle_deg": 160
+    },
+    {
+     "x": 0.8547,
+     "y": 0.3894,
+     "angle_deg": 160
+    },
+    {
+     "x": 0.8313,
+     "y": 0.4006,
+     "angle_deg": 160
+    },
+    {
+     "x": 0.8086,
+     "y": 0.4118,
+     "angle_deg": 160
+    },
+    {
+     "x": 0.7859,
+     "y": 0.423,
+     "angle_deg": 160
+    },
+    {
+     "x": 0.7625,
+     "y": 0.4342,
+     "angle_deg": 160
+    },
+    {
+     "x": 0.7398,
+     "y": 0.4454,
+     "angle_deg": 160
+    },
+    {
+     "x": 0.7172,
+     "y": 0.4566,
+     "angle_deg": 160
+    },
+    {
+     "x": 0.6945,
+     "y": 0.4678,
+     "angle_deg": 160
+    },
+    {
+     "x": 0.6711,
+     "y": 0.479,
+     "angle_deg": 160
+    },
+    {
+     "x": 0.6484,
+     "y": 0.4902,
+     "angle_deg": 160
+    },
+    {
+     "x": 0.4688,
+     "y": 0.521,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4906,
+     "y": 0.521,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5133,
+     "y": 0.521,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5352,
+     "y": 0.521,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.557,
+     "y": 0.521,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5797,
+     "y": 0.521,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6016,
+     "y": 0.521,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 37,
+ "confidence": "medium",
+ "notes": "The Grove is published by the hotel as a 4,186 sq ft open-air courtyard for up to 400 guests; that figure is used for sizing. Laid out on the hotel's own rendering of the courtyard (not a scaled drawing). No roof over it, but tall walls on three sides: Tungsten Series II wall-mounted high on the two glazed side walls and the back wall, angled down into the seating, so the floor stays clear for events. Zoned on Affinity Dimmer controllers so the bar side, the lounge steps and the event floor can run separately. Sunnyvale heating evenings treated as cool. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

@@ -1,0 +1,87 @@
+{
+ "id": "miami-fontainebleau-outdoor-amenities",
+ "name": "Fontainebleau Miami Beach outdoor amenity redevelopment",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-fontainebleau-outdoor-amenities.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://floridayimby.com/wp-content/uploads/2026/02/IMG_0167-1536x882.png",
+ "image_page_url": "https://floridayimby.com/2026/02/historic-preservation-board-to-review-outdoor-amenity-redevelopment-at-fontainebleau-miami-beach-on-february-10.html",
+ "image_credit": "Fontainebleau outdoor amenity redevelopment rendering (Fontainebleau Development, via Florida YIMBY)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Pool bar and lounge under the curved deck soffit",
+   "polygon": [
+    [
+     0,
+     0.42
+    ],
+    [
+     0.47,
+     0.42
+    ],
+    [
+     0.47,
+     0.72
+    ],
+    [
+     0,
+     0.72
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 7,
+   "calc": "900 ÷ (130 × 1.1 × 1.0) = 6.3 → 7",
+   "mount": "recessed in the deck soffit",
+   "heaters": [
+    {
+     "x": 0.03,
+     "y": 0.43,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1,
+     "y": 0.43,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.17,
+     "y": 0.43,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.24,
+     "y": 0.43,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.31,
+     "y": 0.43,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.38,
+     "y": 0.43,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.45,
+     "y": 0.43,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Rendering from the Historic Preservation Board submission (Feb 2026). Only the covered pool bar lounge under the deck is sized; open pool grounds, lawn and water play are left unheated. Area is an estimate from the rendering (no scale). Oceanfront site, so the Coastal variant is used; mild climate factor (winter evenings only)."
+}

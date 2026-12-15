@@ -1,0 +1,129 @@
+{
+ "id": "brisbane-hamilton-grove",
+ "name": "Hamilton Grove precinct (five-star hotel)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-hamilton-grove.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://brisbanedevelopment.com.au/wp-content/uploads/2026/01/Hamilton-Grove-precinct_350kb.jpg",
+ "image_page_url": "https://brisbanedevelopment.com.au/hamilton-grove-proposal-unveiled-for-northshore-hamilton-site/",
+ "image_credit": "Rendering of the Hamilton Grove retail and dining plaza (Wentworth Equities), published by Brisbane Development",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Restaurant tables along the glazed frontage",
+   "polygon": [
+    [
+     0.7324,
+     0.6797
+    ],
+    [
+     0.8057,
+     0.6641
+    ],
+    [
+     1,
+     0.7031
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.8057,
+     1
+    ],
+    [
+     0.7568,
+     0.7812
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 4,
+   "calc": "400 ÷ (130 × 1.0 × 1.0) = 3.1 → 4",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.7812,
+     "y": 0.5391,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8594,
+     "y": 0.5469,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9277,
+     "y": 0.5508,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9863,
+     "y": 0.5625,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Garden café tables",
+   "polygon": [
+    [
+     0.1611,
+     0.6875
+    ],
+    [
+     0.2734,
+     0.6875
+    ],
+    [
+     0.293,
+     0.7812
+    ],
+    [
+     0.1611,
+     0.7812
+    ]
+   ],
+   "area_ft2": 250,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 3,
+   "calc": "250 ÷ (143 × 0.85 × 1.0) = 2.1 → 3",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.1709,
+     "y": 0.5938,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2246,
+     "y": 0.6016,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2783,
+     "y": 0.6094,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Developer's rendering of the ground-level retail and dining plaza. No scale: the restaurant tables along the glazed frontage on the right (under the building's overhang) are estimated at about 400 ft²; the café tables in the garden on the left at about 250 ft². Tungsten surface-mounted on the frontage soffit (partly covered); Platinum on slim posts in the planting for the café (open). Brisbane winter evenings taken as mild. The hotel pool deck and bar are not shown, so they are not sized."
+}

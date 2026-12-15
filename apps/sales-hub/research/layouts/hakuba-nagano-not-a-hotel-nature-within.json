@@ -1,0 +1,76 @@
+{
+ "id": "hakuba-nagano-not-a-hotel-nature-within",
+ "name": "NOT A HOTEL KITAKARUIZAWA \"NATURE WITHIN\" villa",
+ "city": "hakuba-nagano",
+ "market": "jp",
+ "image": "hakuba-nagano-not-a-hotel-nature-within.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.microcms-assets.io/assets/1a905fa32d0e4bb1b2f280ab2ee5451d/552df302d9824678ac2b633be70896b0/07_NW_UNF_View02.jpg",
+ "image_page_url": "https://nota.com/en/news/pressrelease-en-011/",
+ "image_credit": "Rendering © NOT A HOTEL (NATURE WITHIN, Kitakaruizawa)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Onsen-side deck under the villa's roof overhang (between the glass wall and the open-air bath)",
+   "polygon": [
+    [
+     0,
+     0.708
+    ],
+    [
+     0.2714,
+     0.6764
+    ],
+    [
+     0.4,
+     0.689
+    ],
+    [
+     0.3143,
+     0.7838
+    ],
+    [
+     0,
+     0.9229
+    ]
+   ],
+   "area_ft2": 388,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 4,
+   "calc": "388 ÷ (130 × 1.1 × 0.7) = 3.9 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.0571,
+     "y": 0.1896,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1429,
+     "y": 0.2402,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2286,
+     "y": 0.2845,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3143,
+     "y": 0.3161,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "low",
+ "notes": "Laid out on NOT A HOTEL's rendering of the villa's open-air bath, not a scaled drawing. The deck under the curved timber roof overhang is taken as about 12 m by 3 m (36 m², estimated from the door and the loungers); Tungsten heaters recess into the timber soffit near the eave, aimed at the deck. The two loungers out by the water sit beyond the roof and are left out; nothing goes over the bath. Kitakaruizawa evenings are treated as cold. Confirm the overhang depth and soffit build-up with the architect's drawings."
+}

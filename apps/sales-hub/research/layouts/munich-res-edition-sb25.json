@@ -1,0 +1,195 @@
+{
+ "id": "munich-res-edition-sb25",
+ "name": "EDITION SB25, Nymphenburg city villa",
+ "city": "munich",
+ "market": "de",
+ "image": "munich-res-edition-sb25.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.riedel-immobilien.de/wAssets/img/projekte/exklusives-neubau-ensemble-mit-zeitloser-architektur-nahe-schloss-nymphenburg/bilder/weblication/wThumbnails/stimmungsvolle-gartenansicht-in-der-abenddammerung-visualisierung-e2ec2961-db5257eb@1184w.jpg?1794109337",
+ "image_page_url": "https://riedel-immobilien.de/en/properties/new-developments/elegant-living-in-nymphenburg-a-newly-built-city-villa-comprising-five-stately-residences.php",
+ "image_credit": "Garden view at dusk (visualisation), published by Riedel Immobilien for the developer",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Garden terrace, west residence (ground floor)",
+   "polygon": [
+    [
+     0.211,
+     0.586
+    ],
+    [
+     0.532,
+     0.586
+    ],
+    [
+     0.532,
+     0.684
+    ],
+    [
+     0.211,
+     0.684
+    ]
+   ],
+   "area_ft2": 355,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 4,
+   "calc": "355 ÷ (130 × 1.0 × 0.7) = 3.9 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.253,
+     "y": 0.587,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.329,
+     "y": 0.587,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.405,
+     "y": 0.587,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.481,
+     "y": 0.587,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Garden terrace, east residence (ground floor)",
+   "polygon": [
+    [
+     0.532,
+     0.586
+    ],
+    [
+     0.815,
+     0.586
+    ],
+    [
+     0.815,
+     0.684
+    ],
+    [
+     0.532,
+     0.684
+    ]
+   ],
+   "area_ft2": 355,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 4,
+   "calc": "355 ÷ (130 × 1.0 × 0.7) = 3.9 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.583,
+     "y": 0.587,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.655,
+     "y": 0.587,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.726,
+     "y": 0.587,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.794,
+     "y": 0.587,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Upper-floor terrace under the roof overhang",
+   "polygon": [
+    [
+     0.188,
+     0.38
+    ],
+    [
+     0.849,
+     0.38
+    ],
+    [
+     0.849,
+     0.441
+    ],
+    [
+     0.188,
+     0.441
+    ]
+   ],
+   "area_ft2": 560,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 7,
+   "calc": "560 ÷ (130 × 1.0 × 0.7) = 6.2 → 7",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.22,
+     "y": 0.383,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.32,
+     "y": 0.383,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.419,
+     "y": 0.383,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.519,
+     "y": 0.383,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.619,
+     "y": 0.383,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.719,
+     "y": 0.383,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.819,
+     "y": 0.383,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 15,
+ "confidence": "low",
+ "notes": "Perspective rendering, no scale. Areas are estimates: each garden terrace about 3 m deep × 11 m (33 m²) under the projecting slab; the upper terrace about 2 m × 26 m (52 m²) under the roof overhang. Both are taken as partly covered (the overhang shades part of the depth), so Tungsten Series II is recessed in the soffits. The first-floor balconies and the penthouse roof terrace are further zones, not sized. Munich evenings taken as cold. Terrace sizes need the exposé floor plans."
+}

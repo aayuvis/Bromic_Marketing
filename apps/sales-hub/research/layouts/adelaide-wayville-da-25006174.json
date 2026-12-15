@@ -1,0 +1,116 @@
+{
+ "id": "adelaide-wayville-da-25006174",
+ "name": "Alterations and additions, Wayville (DA 25006174)",
+ "city": "adelaide",
+ "market": "au",
+ "image": "adelaide-wayville-da-25006174.jpg",
+ "image_kind": "site plan",
+ "image_source_url": "https://www.unley.sa.gov.au/files/assets/public/v/1/council/about-the-council/full-council-agendas-and-minutes/cap/cap-agenda-december-16-2025-redacted_1.pdf",
+ "image_page_url": "https://www.unley.sa.gov.au/files/assets/public/v/1/council/about-the-council/full-council-agendas-and-minutes/cap/cap-agenda-december-16-2025-redacted_1.pdf",
+ "image_credit": "Urban Habitats site plan (sheet 1.1), City of Unley CAP agenda 16 Dec 2025, p.20 (cropped)",
+ "scale_known": true,
+ "image_width_ft": 122.5,
+ "image_height_ft": 61.2,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Verandah / pergola off the dining room",
+   "polygon": [
+    [
+     0.564,
+     0.374
+    ],
+    [
+     0.679,
+     0.374
+    ],
+    [
+     0.679,
+     0.571
+    ],
+    [
+     0.564,
+     0.571
+    ]
+   ],
+   "area_ft2": 207,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 2,
+   "calc": "207 ÷ (130 × 1.1 × 0.85) = 1.7 → 2",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.597,
+     "y": 0.472,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.646,
+     "y": 0.472,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool terrace and lounge",
+   "polygon": [
+    [
+     0.68,
+     0.457
+    ],
+    [
+     0.707,
+     0.457
+    ],
+    [
+     0.707,
+     0.736
+    ],
+    [
+     0.779,
+     0.736
+    ],
+    [
+     0.779,
+     0.874
+    ],
+    [
+     0.68,
+     0.874
+    ]
+   ],
+   "area_ft2": 160,
+   "area_basis": "scale bar",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 2,
+   "calc": "160 ÷ (143 × 0.85 × 0.85) = 1.5 → 2",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.774,
+     "y": 0.77,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.774,
+     "y": 0.85,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "medium",
+ "notes": "Council report: verandah 4.7 m × 4.1 m (19.3 m²) beside a 2.5 m × 5 m pool; scale taken from the 945/4580/1460 mm dimension string (~37.5 px/m). Pergola: two recessed Tungsten 4 kW over the dining setting. Pool terrace paving measured from the plan; two Platinum 4500W on the new addition's west wall aimed at the lounge chairs. Private home: cropped to the lot, no street names."
+}

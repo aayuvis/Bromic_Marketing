@@ -1,0 +1,199 @@
+{
+ "id": "adelaide-heysen-hotel-mount-barker",
+ "name": "Heysen Hotel, Mount Barker",
+ "city": "adelaide",
+ "market": "au",
+ "image": "adelaide-heysen-hotel-mount-barker.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/3MrEMmqOTaVNbCFS4kAZL0/f0987cfa723b65e169fe04165d59c6ac/barker_hero.jpg",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/mount-barker-hotel-heysen-sa-piermont-da-amendments-public-comment",
+ "image_credit": "Heysen Hotel render (Folland Panozzo / Piermont, via The Urban Developer)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Upper terrace under the pergola roof (outdoor dining)",
+   "polygon": [
+    [
+     0.23,
+     0.37
+    ],
+    [
+     0.98,
+     0.37
+    ],
+    [
+     0.98,
+     0.52
+    ],
+    [
+     0.33,
+     0.52
+    ],
+    [
+     0.33,
+     0.47
+    ],
+    [
+     0.23,
+     0.47
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 14,
+   "calc": "1500 ÷ (160 × 1.0 × 0.7) = 13.4 → 14",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.26,
+     "y": 0.395,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.31,
+     "y": 0.395,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.36,
+     "y": 0.395,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.41,
+     "y": 0.395,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.46,
+     "y": 0.395,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.51,
+     "y": 0.395,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.56,
+     "y": 0.395,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.61,
+     "y": 0.395,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.66,
+     "y": 0.395,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.71,
+     "y": 0.395,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.76,
+     "y": 0.395,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.81,
+     "y": 0.395,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.87,
+     "y": 0.395,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.93,
+     "y": 0.395,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Open deck, west end (outdoor lounge under umbrellas)",
+   "polygon": [
+    [
+     0.1,
+     0.43
+    ],
+    [
+     0.23,
+     0.43
+    ],
+    [
+     0.23,
+     0.49
+    ],
+    [
+     0.1,
+     0.49
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.595,
+   "count": 7,
+   "calc": "500 ÷ (215 × 0.85 × 0.7) = 3.9 → 4; seats 25 ÷ 4 = 7 → 7",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.115,
+     "y": 0.465,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.135,
+     "y": 0.475,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.155,
+     "y": 0.465,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.175,
+     "y": 0.475,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.195,
+     "y": 0.465,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.215,
+     "y": 0.475,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.125,
+     "y": 0.45,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 21,
+ "confidence": "low",
+ "notes": "Street-front render of the amended Heysen Hotel DA. The upper level has a long terrace under an open-slatted pergola roof and an open deck with umbrellas at the west end; the published zones are outdoor dining and an outdoor lounge, mapped here to those two areas. Areas are estimates from the render (no scale). Mount Barker sits in the Adelaide Hills, colder on winter evenings than the city, so the cold factor is used. Pergola: Tungsten 6000W surface-mounted to the beams; open deck: freestanding gas (seat rule governs)."
+}

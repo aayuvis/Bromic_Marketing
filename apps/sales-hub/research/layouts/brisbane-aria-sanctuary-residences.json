@@ -1,0 +1,81 @@
+{
+ "id": "brisbane-aria-sanctuary-residences",
+ "name": "Sanctuary Residences (Aria)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-aria-sanctuary-residences.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://brisbanedevelopment.com.au/wp-content/uploads/2026/10/sanctuary-029_amenity_s460.jpg",
+ "image_page_url": "https://brisbanedevelopment.com.au/aria-sanctuary-residences-519-million-sales-seven-levels-amenity-melbourne-street-south-brisbane/",
+ "image_credit": "Binyan Studios for Aria Property Group (artist impression, subject to change); tower by Bates Smart",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Sky Bar terrace under the cantilevered canopy (Level 43)",
+   "polygon": [
+    [
+     0.109,
+     0.653
+    ],
+    [
+     0.417,
+     0.686
+    ],
+    [
+     0.835,
+     0.623
+    ],
+    [
+     0.823,
+     0.593
+    ],
+    [
+     0.412,
+     0.644
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 5,
+   "calc": "700 ÷ (130 × 1.1 × 1.0) = 4.9 → 5",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.2,
+     "y": 0.283,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.372,
+     "y": 0.306,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.515,
+     "y": 0.325,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.658,
+     "y": 0.344,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.789,
+     "y": 0.362,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "low",
+ "notes": "Perspective rendering, no scale. The Sky Bar (Level 43, per the article) opens onto a terrace under a deep cantilevered canopy; the seating strip under the canopy is estimated at about 700 sq ft (35 seats) and taken as covered, with Tungsten Series II recessed in the canopy soffit along its outer edge. The open lawn and banquette beyond the canopy and the Level 42 Rooftop Club lagoon pool deck and cabanas are further zones, not sized. Brisbane evenings taken as mild; wind exposure at Level 43 to be checked."
+}

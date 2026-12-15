@@ -1,0 +1,70 @@
+{
+ "id": "hakuba-dach-hakuba-villa-prince-karuizawa",
+ "name": "Villa Prince Karuizawa, East Wood area",
+ "city": "hakuba-nagano",
+ "market": "jp",
+ "image": "hakuba-dach-hakuba-villa-prince-karuizawa.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://asset.watch.impress.co.jp/img/trw/docs/2149/806/22_l.jpg",
+ "image_page_url": "https://travel.watch.impress.co.jp/docs/news/2149806.html",
+ "image_credit": "Villa Prince Karuizawa villa terrace rendering (Seibu Prince Hotels; launch press materials), via Travel Watch",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Covered villa terrace (one villa)",
+   "polygon": [
+    [
+     0.1458,
+     0.7953
+    ],
+    [
+     0.4688,
+     0.648
+    ],
+    [
+     0.7083,
+     0.648
+    ],
+    [
+     0.7708,
+     1
+    ],
+    [
+     0.0833,
+     1
+    ],
+    [
+     0.0625,
+     0.8837
+    ]
+   ],
+   "area_ft2": 150,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 0.77,
+   "count": 2,
+   "calc": "150 ÷ (100 × 1.1 × 0.7) = 1.9 → 2",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.4062,
+     "y": 0.162,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5938,
+     "y": 0.1399,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 2,
+ "confidence": "low",
+ "notes": "Launch rendering of a villa: a timber deck under the roof with a lattice screen and a four-seat dining table. Area (about 150 ft² of covered deck) is an estimate from the furniture; one villa type shown, of 41. Tungsten 3000 W recessed between the roof beams. The Mori no Terrace restaurant render shows a glazed interior, so its outdoor edge is not sized. Indicative layout, not a design."
+}

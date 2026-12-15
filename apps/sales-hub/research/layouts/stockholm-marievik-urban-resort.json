@@ -1,0 +1,151 @@
+{
+ "id": "stockholm-marievik-urban-resort",
+ "name": "Marievik urban resort and Liljeholmsbadet (Strawberry)",
+ "city": "stockholm",
+ "market": "ne",
+ "image": "stockholm-marievik-urban-resort.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://media.timeout.com/images/106455077/1536/864/image.jpg",
+ "image_page_url": "https://www.timeout.com/stockholm/news/stordalens-supersized-project-at-liljeholmskajen-a-vibrant-lifestyle-destination-100726",
+ "image_credit": "Rendering of Liljeholmsbadet, the floating bathhouse at Marievik (Strawberry, press image), via Time Out Stockholm",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Open lounge deck (west end)",
+   "polygon": [
+    [
+     0.0821,
+     0.6536
+    ],
+    [
+     0.4,
+     0.6536
+    ],
+    [
+     0.4,
+     0.6853
+    ],
+    [
+     0.0821,
+     0.6853
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 7,
+   "calc": "600 ÷ (160 × 0.85 × 0.7) = 6.3 → 7",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.127,
+     "y": 0.6282,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.1668,
+     "y": 0.6282,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.2066,
+     "y": 0.6282,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.2464,
+     "y": 0.6282,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.2862,
+     "y": 0.6282,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.326,
+     "y": 0.6282,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.3658,
+     "y": 0.6282,
+     "angle_deg": 30
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Dining strip under the eaves",
+   "polygon": [
+    [
+     0.4,
+     0.6497
+    ],
+    [
+     0.7143,
+     0.6497
+    ],
+    [
+     0.7143,
+     0.6789
+    ],
+    [
+     0.4,
+     0.6789
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 6,
+   "calc": "500 ÷ (130 × 1.0 × 0.7) = 5.5 → 6",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.4393,
+     "y": 0.4924,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.4893,
+     "y": 0.4924,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.5393,
+     "y": 0.4924,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.5893,
+     "y": 0.4924,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.6393,
+     "y": 0.4924,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.6893,
+     "y": 0.4924,
+     "angle_deg": 30
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "Press rendering of the restored floating bathhouse: an open lounge deck at its west end and a dining strip along the glazed front under the eaves. No scale: the lounge deck is estimated at about 600 ft² and the dining strip at about 500 ft². On the water, so the Tungsten Coastal variant: on posts at the back of the open lounge deck, and surface-mounted under the eaves over the dining strip (partly covered). Stockholm evenings taken as cold. The hotel's rooftop spa terraces (850 m² in the research) and rooftop bar are not shown here, so they are not sized."
+}

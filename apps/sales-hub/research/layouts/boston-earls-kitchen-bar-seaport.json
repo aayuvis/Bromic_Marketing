@@ -1,0 +1,114 @@
+{
+ "id": "boston-earls-kitchen-bar-seaport",
+ "name": "Earls Kitchen + Bar Seaport",
+ "city": "boston",
+ "market": "us",
+ "image": "boston-earls-kitchen-bar-seaport.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://whatnow.com/wp-content/uploads/2025/07/Copy-of-Untitled-Design-3-8.jpg",
+ "image_page_url": "https://whatnow.com/boston/restaurants/new-restaurant-and-bar-coming-to-seaports-commonwealth-pier-in-2027/",
+ "image_credit": "Rendering courtesy of Earls Kitchen + Bar (via What Now Boston)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Three-season enclosed patio (roofed pergola)",
+   "polygon": [
+    [
+     0.6125,
+     0.3333
+    ],
+    [
+     0.8333,
+     0.3185
+    ],
+    [
+     1,
+     0.4444
+    ],
+    [
+     1,
+     0.6519
+    ],
+    [
+     0.9167,
+     0.6815
+    ],
+    [
+     0.75,
+     0.7259
+    ],
+    [
+     0.6167,
+     0.6963
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.77,
+   "count": 10,
+   "calc": "1200 ÷ (160 × 1.1 × 0.7) = 9.7 → 10",
+   "mount": "ceiling surface (pergola roof beams)",
+   "heaters": [
+    {
+     "x": 0.6417,
+     "y": 0.397,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7,
+     "y": 0.403,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7583,
+     "y": 0.4119,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8167,
+     "y": 0.4237,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.875,
+     "y": 0.4356,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9333,
+     "y": 0.4474,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9833,
+     "y": 0.4593,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.725,
+     "y": 0.3733,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8333,
+     "y": 0.3881,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9417,
+     "y": 0.4119,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Earls' rendering of its Commonwealth Pier frontage. Research: a three-season enclosed patio plus an al fresco area open in summer, in a 9,800 sq ft restaurant. Only the start of the enclosed patio is in view, so its area is an estimate; Tungsten surface-mounted on the pergola roof beams, two lines. The summer-only al fresco area is left out."
+}

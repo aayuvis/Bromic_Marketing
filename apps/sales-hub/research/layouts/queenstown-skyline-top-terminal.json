@@ -1,0 +1,120 @@
+{
+ "id": "queenstown-skyline-top-terminal",
+ "name": "Skyline Queenstown Top Terminal redevelopment",
+ "city": "queenstown",
+ "market": "nz",
+ "image": "queenstown-skyline-top-terminal.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://assets.simpleviewinc.com/simpleview/image/upload/v1/clients/queenstownnz/Major_Developments_May_2026_73c045d2-e590-4060-8089-eb841dd4da04.pdf",
+ "image_page_url": "https://queenstown.skyline.co.nz/project-skyline/",
+ "image_credit": "Skyline rendering of the new Top Terminal, in Destination Queenstown Major Developments (May 2026), p.10",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Upper viewing deck wrapping the new building (under the roof line)",
+   "polygon": [
+    [
+     0.34,
+     0.405
+    ],
+    [
+     0.66,
+     0.41
+    ],
+    [
+     0.84,
+     0.405
+    ],
+    [
+     0.84,
+     0.43
+    ],
+    [
+     0.66,
+     0.448
+    ],
+    [
+     0.34,
+     0.425
+    ]
+   ],
+   "area_ft2": 1300,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 12,
+   "calc": "1300 ÷ (160 × 1.0 × 0.7) = 11.6 → 12",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.36,
+     "y": 0.398,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.401,
+     "y": 0.4,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.441,
+     "y": 0.401,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.482,
+     "y": 0.403,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.523,
+     "y": 0.405,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.564,
+     "y": 0.406,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.604,
+     "y": 0.408,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.645,
+     "y": 0.409,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.69,
+     "y": 0.405,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.73,
+     "y": 0.405,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.77,
+     "y": 0.405,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.81,
+     "y": 0.405,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Release: the extension building includes a larger viewing deck and new food and beverage venues; the building is fully electrified (no gas), so electric only. The deck in the render is about 2.5–3 m deep along the facade; area estimated at 120 m² (1,300 ft²). Twelve Tungsten 6 kW surface-mounted high on the facade/soffit along the deck. Cold alpine evenings (factor 0.7). The lower gondola arrival platform is left out."
+}

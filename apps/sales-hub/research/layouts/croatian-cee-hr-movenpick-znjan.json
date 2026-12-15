@@ -1,0 +1,193 @@
+{
+ "id": "croatian-cee-hr-movenpick-znjan",
+ "name": "Mövenpick Hotel Žnjan",
+ "city": "croatian-coast",
+ "market": "cee",
+ "image": "croatian-cee-hr-movenpick-znjan.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.tportal.hr/media/thumbnail/w1000/2181930.jpeg",
+ "image_page_url": "https://www.tportal.hr/biznis/clanak/gradevinski-bum-pod-marjanom-provjerili-smo-tko-ce-sve-graditi-hotele-u-splitu-foto-20240107",
+ "image_credit": "Future Mövenpick hotel, Žnjan, Split: rendering by Pulsar Arhitektura, via tportal.hr",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Rooftop terrace and lounge under the sail canopies",
+   "polygon": [
+    [
+     0.3,
+     0.427
+    ],
+    [
+     0.5,
+     0.4448
+    ],
+    [
+     0.7,
+     0.4128
+    ],
+    [
+     0.8,
+     0.427
+    ],
+    [
+     0.8,
+     0.4555
+    ],
+    [
+     0.5,
+     0.4662
+    ],
+    [
+     0.3,
+     0.452
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 6000W",
+   "coverage_ft2": 160,
+   "factor": 1,
+   "count": 10,
+   "calc": "1500 ÷ (160 × 1.0 × 1.0) = 9.4 → 10",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.334,
+     "y": 0.4375,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.382,
+     "y": 0.4372,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.43,
+     "y": 0.4368,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.478,
+     "y": 0.4365,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.526,
+     "y": 0.4361,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.574,
+     "y": 0.4358,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.622,
+     "y": 0.4354,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.67,
+     "y": 0.4351,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.718,
+     "y": 0.4347,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.766,
+     "y": 0.4343,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Ground-level terrace facing the promenade (east end)",
+   "polygon": [
+    [
+     0.635,
+     0.8221
+    ],
+    [
+     0.9,
+     0.8221
+    ],
+    [
+     0.905,
+     0.8754
+    ],
+    [
+     0.63,
+     0.8754
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 9,
+   "calc": "1200 ÷ (160 × 0.85 × 1.0) = 8.8 → 9",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.6542,
+     "y": 0.8043,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6825,
+     "y": 0.8043,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7108,
+     "y": 0.8043,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7392,
+     "y": 0.8043,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7675,
+     "y": 0.8043,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7958,
+     "y": 0.8043,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8242,
+     "y": 0.8043,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8525,
+     "y": 0.8043,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8808,
+     "y": 0.8043,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 19,
+ "confidence": "low",
+ "notes": "Architect’s street rendering: a roof terrace under tensile sail canopies along the top of the building, and a ground-level terrace with umbrellas at the east end facing the beach promenade. Areas are estimates (no scale; 156-room hotel). Beachfront site, so the Coastal variant; heaters on the canopy masts/posts on the roof and on the building edge at ground level. The infinity pool deck is not visible and not sized. Indicative layout, not a design."
+}

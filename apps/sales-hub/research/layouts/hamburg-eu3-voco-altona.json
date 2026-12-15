@@ -1,0 +1,87 @@
+{
+ "id": "hamburg-eu3-voco-altona",
+ "name": "voco Hamburg Altona (143 rooms)",
+ "city": "hamburg",
+ "market": "de",
+ "image": "hamburg-eu3-voco-altona.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://entwicklungsstadt.de/wp-content/uploads/2025/08/Visualisierung-voco-Hotel-Hamburg-Altona-©-GATE-Architecture-mbH.jpg",
+ "image_page_url": "https://www.entwicklungsstadt.de/voco-hotel-erstmals-in-hamburg-neuer-standort-in-altona-geplant/",
+ "image_credit": "Visualisation © GATE Architecture mbH, published by Entwicklungsstadt",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Street-front bar and restaurant terrace on Schleswiger Straße",
+   "polygon": [
+    [
+     0.42,
+     0.8
+    ],
+    [
+     0.72,
+     0.8
+    ],
+    [
+     0.72,
+     0.93
+    ],
+    [
+     0.42,
+     0.93
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 7,
+   "calc": "600 ÷ (160 × 0.85 × 0.7) = 6.3 → 7",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.4493,
+     "y": 0.775,
+     "angle_deg": 37
+    },
+    {
+     "x": 0.4879,
+     "y": 0.775,
+     "angle_deg": 48
+    },
+    {
+     "x": 0.5264,
+     "y": 0.775,
+     "angle_deg": 64
+    },
+    {
+     "x": 0.565,
+     "y": 0.775,
+     "angle_deg": 87
+    },
+    {
+     "x": 0.6036,
+     "y": 0.775,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.6421,
+     "y": 0.775,
+     "angle_deg": 129
+    },
+    {
+     "x": 0.6807,
+     "y": 0.775,
+     "angle_deg": 141
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Laid out on the architect's published street visualisation, not a scaled drawing. The terrace in front of the ground-floor bar is an estimate of about 55 m² (600 ft²): roughly 14 m of frontage by 4 m deep, read from the window bays and the tables. It is open, with market umbrellas, so Tungsten Series II wall-mounted on the fascia above the glazing, aimed down over the tables and clear of the umbrellas. The roof level shown is an enclosed glazed storey, so no roof terrace is laid out. Hamburg heating evenings treated as cold. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

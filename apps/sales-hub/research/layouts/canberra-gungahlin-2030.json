@@ -1,0 +1,112 @@
+{
+ "id": "canberra-gungahlin-2030",
+ "name": "Gungahlin 2030 (Englobo)",
+ "city": "canberra",
+ "market": "au",
+ "image": "canberra-gungahlin-2030.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://region.com.au/wp-content/uploads/2026/05/gun2030-1200x630.jpg",
+ "image_page_url": "https://region.com.au/185-million-da-lodged-for-gungahlin-town-centres-last-site-and-yes-a-cinema-is-in-the-mix/968699/",
+ "image_credit": "Rendering: Cox Architecture for Englobo, published by Region Canberra",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Hotel podium rooftop (pool and bar level)",
+   "polygon": [
+    [
+     0.25,
+     0.6714
+    ],
+    [
+     0.4733,
+     0.6762
+    ],
+    [
+     0.4767,
+     0.7143
+    ],
+    [
+     0.25,
+     0.7016
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 12,
+   "calc": "1000 ÷ (143 × 0.85 × 0.7) = 11.8 → 12",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.2583,
+     "y": 0.6714,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2883,
+     "y": 0.6714,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3175,
+     "y": 0.673,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3475,
+     "y": 0.673,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3775,
+     "y": 0.673,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4075,
+     "y": 0.673,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4367,
+     "y": 0.6746,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4667,
+     "y": 0.6746,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.275,
+     "y": 0.6984,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3333,
+     "y": 0.7,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3917,
+     "y": 0.7,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.45,
+     "y": 0.7016,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Laid out on the DA-stage rendering published by Region Canberra; the hotel's podium rooftop (with its pool and bar) is seen edge-on behind the glass balustrade, so the heated bar seating (about 90 m2) is an estimate and the pool is not heated. Open to the sky: Platinum on slim posts at the balustrade and the inner edge, aimed at the seating. The office roof terrace and the public plaza are not laid out. Canberra heating evenings treated as cold. Confirm the rooftop plan in the DA drawings. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

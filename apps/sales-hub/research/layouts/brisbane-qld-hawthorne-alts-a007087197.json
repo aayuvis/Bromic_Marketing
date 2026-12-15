@@ -1,0 +1,64 @@
+{
+ "id": "brisbane-qld-hawthorne-alts-a007087197",
+ "name": "Alterations and additions, Hawthorne (A007087197)",
+ "city": "brisbane",
+ "market": "east",
+ "image": "brisbane-qld-hawthorne-alts-a007087197.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=32C1C06030EC84F433F5C236FF3317E5&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007087197&type=plan_development_apps",
+ "image_credit": "Architect's DA drawings (ground floor plan, new works), via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 107.3,
+ "image_height_ft": 42.4,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Deck off the family room",
+   "polygon": [
+    [
+     0.8236,
+     0.0491
+    ],
+    [
+     0.9751,
+     0.0491
+    ],
+    [
+     0.9751,
+     0.3733
+    ],
+    [
+     0.8236,
+     0.3733
+    ]
+   ],
+   "area_ft2": 223,
+   "area_basis": "scale bar",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 2,
+   "calc": "223 ÷ (130 × 1.0 × 1.0) = 1.7 → 2",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.8625,
+     "y": 0.3654,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.9363,
+     "y": 0.3654,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 2,
+ "confidence": "medium",
+ "notes": "Deck area scaled from the drawing at 1:100 (checked against the 5,610 mm dimension), about 4.9 x 4.2 m. Whether the deck is roofed is not shown on this sheet; treated as partly covered (research). Tungsten mounted high on the house wall at the sliding doors, aimed out over the deck. The pool named in the plan set is on another sheet and not laid out. Brisbane winter evenings treated as mild. Title block (owner and address) cropped out. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

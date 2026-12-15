@@ -1,0 +1,191 @@
+{
+ "id": "chicago-backbeat-hotel-northalsted",
+ "name": "Backbeat Hotel",
+ "city": "chicago",
+ "market": "us",
+ "image": "chicago-backbeat-hotel-northalsted.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://img.bdcnetwork.com/files/base/ebm/bdcnetwork/image/2026/05/6a1520125c44c1e31fd602e2-sixth_level___pool_2.png",
+ "image_page_url": "https://www.bdcnetwork.com/building-sector-reports/hotel-facilities/article/55379740/boutique-hotel-to-arrive-in-chicagos-northalsted-neighborhood",
+ "image_credit": "Sixth-level pool deck rendering for the Backbeat Hotel, published by Building Design+Construction",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Rooftop lounge under the retractable roof",
+   "polygon": [
+    [
+     0,
+     0.6667
+    ],
+    [
+     0.2143,
+     0.5952
+    ],
+    [
+     0.5,
+     0.5714
+    ],
+    [
+     0.6143,
+     0.619
+    ],
+    [
+     0.6786,
+     0.7143
+    ],
+    [
+     0.6857,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 11,
+   "calc": "1200 ÷ (160 × 1.0 × 0.7) = 10.7 → 11",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.1071,
+     "y": 0.2024,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2714,
+     "y": 0.1548,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4429,
+     "y": 0.1429,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6143,
+     "y": 0.1667,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2,
+     "y": 0.2738,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3357,
+     "y": 0.2619,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4571,
+     "y": 0.256,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5857,
+     "y": 0.2679,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2857,
+     "y": 0.3155,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4,
+     "y": 0.3119,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5,
+     "y": 0.3119,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Rooftop cabanas (east side)",
+   "polygon": [
+    [
+     0.5643,
+     0.4167
+    ],
+    [
+     1,
+     0.2857
+    ],
+    [
+     1,
+     0.9286
+    ],
+    [
+     0.8214,
+     0.7619
+    ],
+    [
+     0.6857,
+     0.6667
+    ],
+    [
+     0.5714,
+     0.5595
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 6,
+   "calc": "600 ÷ (160 × 1.0 × 0.7) = 5.4 → 6",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.6214,
+     "y": 0.3786,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.6871,
+     "y": 0.3464,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.7529,
+     "y": 0.3155,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.8186,
+     "y": 0.2833,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.8843,
+     "y": 0.2524,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.95,
+     "y": 0.2202,
+     "angle_deg": 135
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 17,
+ "confidence": "low",
+ "notes": "Laid out on the published sixth-level rendering, not a scaled drawing. Areas are estimates read from the lounge chairs, side tables and cabana beds. The research records a retractable roof for all-season use; with the roof open the deck is exposed, so it is taken as partly covered, with Tungsten 6 kW surface-mounted to the roof frame over the lounge and on the beam line in front of the cabanas. The pool and loungers beyond are not heated here. Chicago heating evenings treated as cold. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

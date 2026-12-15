@@ -1,0 +1,254 @@
+{
+ "id": "wellington-pavilion",
+ "name": "Wellington Pavilion (Oriental Bay Band Rotunda)",
+ "city": "wellington",
+ "market": "nz",
+ "image": "wellington-pavilion.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://restaurantandcafe.co.nz/wp-content/uploads/2025/09/M02-The-Pavilion-Aerial-V5.jpg",
+ "image_page_url": "https://restaurantandcafe.co.nz/ben-bayly-eyes-up-wellington-pavilion/",
+ "image_credit": "Wellington Pavilion project visualisation (aerial), via Restaurant & Café",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Rooftop bar terrace (umbrella seating beside the rooftop bar)",
+   "polygon": [
+    [
+     0.246,
+     0.304
+    ],
+    [
+     0.314,
+     0.182
+    ],
+    [
+     0.379,
+     0.152
+    ],
+    [
+     0.6,
+     0.152
+    ],
+    [
+     0.621,
+     0.243
+    ],
+    [
+     0.586,
+     0.314
+    ],
+    [
+     0.429,
+     0.436
+    ],
+    [
+     0.314,
+     0.507
+    ],
+    [
+     0.246,
+     0.426
+    ]
+   ],
+   "area_ft2": 1600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 16,
+   "calc": "1600 ÷ (143 × 0.85 × 0.85) = 15.5 → 16",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.336,
+     "y": 0.208,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.389,
+     "y": 0.208,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.443,
+     "y": 0.208,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.496,
+     "y": 0.208,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.55,
+     "y": 0.208,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.604,
+     "y": 0.208,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.264,
+     "y": 0.344,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.304,
+     "y": 0.365,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.343,
+     "y": 0.385,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.382,
+     "y": 0.405,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.421,
+     "y": 0.426,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.45,
+     "y": 0.365,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.493,
+     "y": 0.336,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.536,
+     "y": 0.308,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.579,
+     "y": 0.28,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.621,
+     "y": 0.251,
+     "angle_deg": 120
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Eatery balcony under the striped awning",
+   "polygon": [
+    [
+     0.3,
+     0.699
+    ],
+    [
+     0.571,
+     0.648
+    ],
+    [
+     0.75,
+     0.567
+    ],
+    [
+     0.864,
+     0.446
+    ],
+    [
+     0.879,
+     0.385
+    ],
+    [
+     0.921,
+     0.486
+    ],
+    [
+     0.907,
+     0.567
+    ],
+    [
+     0.8,
+     0.689
+    ],
+    [
+     0.643,
+     0.77
+    ],
+    [
+     0.429,
+     0.811
+    ],
+    [
+     0.3,
+     0.831
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 8,
+   "calc": "800 ÷ (130 × 1.0 × 0.85) = 7.2 → 8",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.343,
+     "y": 0.699,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.429,
+     "y": 0.679,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.514,
+     "y": 0.659,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6,
+     "y": 0.628,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.679,
+     "y": 0.593,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.75,
+     "y": 0.547,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.814,
+     "y": 0.486,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.857,
+     "y": 0.426,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 24,
+ "confidence": "low",
+ "notes": "Placed on the project's aerial visualisation, in perspective; no scale. The operator's announcement gives a rooftop bar and terrace (reported as 220 m2 by the council release; one trade article prints 22 sqm) and a 560 m2 eatery and balcony. The rooftop terrace's outdoor seating is estimated at about 150 m2 (1,600 ft2) and the balcony at about 75 m2 (800 ft2): estimates. Rooftop open (umbrellas), heaters on slim posts at the planters; the balcony is partly covered by the retractable awning, heaters on the facade under it. The public promenade ring is left out. Heritage-listed building: fixings need the heritage consent. Wellington evenings taken as cool, and windy, which favours electric infrared."
+}

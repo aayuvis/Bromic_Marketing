@@ -1,0 +1,112 @@
+{
+ "id": "miami-continuum-waterfront-district",
+ "name": "Continuum Waterfront District",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-continuum-waterfront-district.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://floridayimby.com/wp-content/uploads/2025/06/ca3b83_d98c79cfcf8541c2bb033c465b5d0c5bmv2-2048x1024.jpg",
+ "image_page_url": "https://floridayimby.com/2026/05/developers-close-on-350-million-loan-for-continuum-waterfront-district-in-north-bay-village.html",
+ "image_credit": "Continuum Waterfront District render (Arquitectonica / Continuum), cropped to the waterfront, via Florida YIMBY",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Waterfront restaurant terrace on the bay promenade by the marina",
+   "polygon": [
+    [
+     0.42,
+     0.3939
+    ],
+    [
+     0.575,
+     0.3939
+    ],
+    [
+     0.575,
+     0.5
+    ],
+    [
+     0.42,
+     0.5
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 12,
+   "calc": "1500 ÷ (130 × 1.0 × 1.0) = 11.5 → 12",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.4271,
+     "y": 0.4333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.44,
+     "y": 0.4333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4529,
+     "y": 0.4333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4657,
+     "y": 0.4333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4786,
+     "y": 0.4333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4914,
+     "y": 0.4333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5043,
+     "y": 0.4333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5171,
+     "y": 0.4333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.53,
+     "y": 0.4333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5429,
+     "y": 0.4333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5557,
+     "y": 0.4333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5686,
+     "y": 0.4333,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Bay-side crop of the published render: a promenade along Biscayne Bay with a small marina in front of the mid-rise building; the waterfront restaurant terrace from the research sits on this edge. The render is too distant to show its canopy or seating, so position, area (1,500 ft²) and cover are estimates. Saltwater site, so the Tungsten Coastal variant, surface-mounted on the terrace canopy. Treat as a placeholder until a closer image or plan is published; the club pool deck is a further zone."
+}

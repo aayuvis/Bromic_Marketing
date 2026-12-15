@@ -1,0 +1,151 @@
+{
+ "id": "miami-mw-nomad",
+ "name": "NoMad Residences Wynwood",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-mw-nomad.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://floridayimby.com/wp-content/uploads/2024/10/Related-Wynwood-G40-02-Flamingo_Bar-01-5k-scaled.jpg",
+ "image_page_url": "https://floridayimby.com/2025/05/exterior-work-nears-completion-at-nomad-residences-wynwood-in-miami.html",
+ "image_credit": "Rendering of the rooftop Flamingo Bar, NoMad Residences Wynwood (Related Group), via Florida YIMBY",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Rooftop bar under the fabric canopy",
+   "polygon": [
+    [
+     0.045,
+     0.7008
+    ],
+    [
+     0.6771,
+     0.6352
+    ],
+    [
+     0.78,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 1.1,
+   "count": 7,
+   "calc": "1200 ÷ (160 × 1.1 × 1.0) = 6.8 → 7",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.1436,
+     "y": 0.0863,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2671,
+     "y": 0.1059,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.39,
+     "y": 0.1254,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5129,
+     "y": 0.145,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6157,
+     "y": 0.1657,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8414,
+     "y": 0.099,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9564,
+     "y": 0.0725,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Open rooftop terrace beyond the arch",
+   "polygon": [
+    [
+     0.6814,
+     0.5823
+    ],
+    [
+     1,
+     0.5489
+    ],
+    [
+     1,
+     0.8596
+    ],
+    [
+     0.6979,
+     0.7606
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "800 ÷ (160 × 0.85 × 1.0) = 5.9 → 6",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.735,
+     "y": 0.5293,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.7843,
+     "y": 0.5259,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8336,
+     "y": 0.5224,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8829,
+     "y": 0.519,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9321,
+     "y": 0.5155,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9814,
+     "y": 0.5121,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "Developer rendering of the rooftop Flamingo Bar at NoMad Residences Wynwood: a bar under a scalloped fabric canopy opening onto an open terrace with umbrellas. No scale; both areas are estimates read from the rendering. Covered bar: Tungsten heaters surface-mounted to the canopy's structure; open terrace: Tungsten heaters on posts along the planted parapet (Miami is mild, so these are for the cooler winter evenings)."
+}

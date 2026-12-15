@@ -1,0 +1,112 @@
+{
+ "id": "oslo-eu4-kloden-teater",
+ "name": "Kloden Teater – warehouse and office building converted to theatre",
+ "city": "oslo",
+ "market": "ne",
+ "image": "oslo-eu4-kloden-teater.jpg",
+ "image_kind": "landscape plan",
+ "image_source_url": "https://innsyn.pbe.oslo.kommune.no/saksinnsyn/showfile.asp?jno=2025056365&fileid=900505071",
+ "image_page_url": "https://innsyn.pbe.oslo.kommune.no/saksinnsyn/casedet.asp?mode=all&caseno=202507720",
+ "image_credit": "Transborder Studio, Utomhusplan D-05 (Kloden), PBE case 2025/07720",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Café outdoor seating on Kabelgata (12 tables)",
+   "polygon": [
+    [
+     0.304,
+     0.6
+    ],
+    [
+     0.461,
+     0.425
+    ],
+    [
+     0.5,
+     0.525
+    ],
+    [
+     0.343,
+     0.7
+    ]
+   ],
+   "area_ft2": 960,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.595,
+   "count": 12,
+   "calc": "960 ÷ (215 × 0.85 × 0.7) = 7.5; seats 48 ÷ 4 = 12 → 12",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.336,
+     "y": 0.63,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.361,
+     "y": 0.6,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.387,
+     "y": 0.57,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.413,
+     "y": 0.54,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.439,
+     "y": 0.51,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.464,
+     "y": 0.48,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.375,
+     "y": 0.668,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.399,
+     "y": 0.639,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.424,
+     "y": 0.61,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.448,
+     "y": 0.58,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.472,
+     "y": 0.551,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.496,
+     "y": 0.522,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat On/Off + Bromic Smart-Heat app",
+   "seats": 48
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Landscape plan D-05 shows outdoor seating on Kabelgata in front of the café entrance: twelve round tables drawn. The sheet is marked 1:200 at A1 but the file is A2, so no scale is used: about 48 seats (twelve tables of four) gives 960 ft2, an estimate. No roof or structure over the seating (the canopy, baldakin, is over the main entrance only), so Tungsten freestanding gas among the tables, at 4 seats a heater. Kept clear of the walkway (ferdselssone) along the facade. The roof area named in research is not on this sheet. Oslo heating evenings treated as cold."
+}

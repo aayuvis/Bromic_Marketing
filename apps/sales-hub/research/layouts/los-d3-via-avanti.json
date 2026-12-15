@@ -1,0 +1,84 @@
+{
+ "id": "los-d3-via-avanti",
+ "name": "Via Avanti",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-d3-via-avanti.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://la.urbanize.city/sites/default/files/styles/1140w/public/2022-10/via%20avanti%206.jpg",
+ "image_page_url": "https://la.urbanize.city/project/avanti",
+ "image_credit": "Via Avanti courtyard rendering (project team, via Urbanize LA)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Pergola dining terrace",
+   "polygon": [
+    [
+     0.3333,
+     0.6592
+    ],
+    [
+     0.5614,
+     0.6339
+    ],
+    [
+     0.9035,
+     0.6171
+    ],
+    [
+     0.9035,
+     0.676
+    ],
+    [
+     0.7544,
+     0.7013
+    ],
+    [
+     0.5614,
+     0.7083
+    ],
+    [
+     0.4035,
+     0.7013
+    ]
+   ],
+   "area_ft2": 450,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 4,
+   "calc": "450 ÷ (130 × 1.0 × 1.0) = 3.5 → 4",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.4123,
+     "y": 0.4839,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5263,
+     "y": 0.4741,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6491,
+     "y": 0.4628,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7719,
+     "y": 0.4628,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "low",
+ "notes": "Rendering of the residents' courtyard: a louvred pergola over an outdoor dining area beside a raised fire-pit lounge. Tungsten 4000W surface-mounted on the pergola's underside over the tables; the fire-pit lounge already has its own heat and is left out, as is the pool deck (not shown in a usable view). Area is an estimate from the render (no scale)."
+}

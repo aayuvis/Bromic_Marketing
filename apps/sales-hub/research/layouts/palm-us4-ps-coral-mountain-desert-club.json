@@ -1,0 +1,177 @@
+{
+ "id": "palm-us4-ps-coral-mountain-desert-club",
+ "name": "Coral Mountain Desert Club clubhouse (Hart Howerton)",
+ "city": "palm-springs",
+ "market": "us",
+ "image": "palm-us4-ps-coral-mountain-desert-club.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://gpsbusinessinsider.com/wp-content/uploads/2026/04/Coral-Mountain-driving-range-and-grill.webp",
+ "image_page_url": "https://gpsbusinessinsider.com/coral-mountain-desert-club-breaks-ground/",
+ "image_credit": "Coral Mountain driving range and grill render (Meriwether Companies, via GPS Business Insider)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Grill patio under the roof overhang",
+   "polygon": [
+    [
+     0.2996,
+     0.692
+    ],
+    [
+     0.2996,
+     0.5918
+    ],
+    [
+     0.6221,
+     0.5288
+    ],
+    [
+     0.6284,
+     0.5881
+    ],
+    [
+     0.572,
+     0.6623
+    ],
+    [
+     0.4666,
+     0.6753
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 7,
+   "calc": "900 ÷ (130 × 1.0 × 1.0) = 6.9 → 7",
+   "mount": "recessed in the overhang soffit",
+   "heaters": [
+    {
+     "x": 0.3225,
+     "y": 0.5288,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3664,
+     "y": 0.5269,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4113,
+     "y": 0.525,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4551,
+     "y": 0.5232,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.5213,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5449,
+     "y": 0.5195,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5887,
+     "y": 0.5176,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Open terrace in front of the grill",
+   "polygon": [
+    [
+     0.4885,
+     0.6865
+    ],
+    [
+     0.5783,
+     0.6605
+    ],
+    [
+     0.667,
+     0.6271
+    ],
+    [
+     0.7109,
+     0.6364
+    ],
+    [
+     0.667,
+     0.6679
+    ],
+    [
+     0.5783,
+     0.6957
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.85,
+   "count": 8,
+   "calc": "600 ÷ (215 × 0.85 × 1.0) = 3.3 → 4; seats 30 ÷ 4 = 8 → 8",
+   "mount": "freestanding among the seating",
+   "heaters": [
+    {
+     "x": 0.5219,
+     "y": 0.6642,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5553,
+     "y": 0.6568,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5887,
+     "y": 0.6494,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6221,
+     "y": 0.6419,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6555,
+     "y": 0.6345,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5449,
+     "y": 0.6827,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5939,
+     "y": 0.6735,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6441,
+     "y": 0.6605,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 15,
+ "confidence": "low",
+ "notes": "Developer render of the driving-range grill at the Coral Mountain Desert Club (perspective, no scale). Areas are estimates: a covered patio about 12 ft deep along roughly 75 ft of overhang, and an open terrace in front. Desert winter evenings taken as mild. Recessed Tungsten 4000W in the soffit; freestanding gas on the open terrace, held to four seats a heater (30 seats). The clubhouse dining terrace, pools and fire-pit lawns have no published image yet."
+}

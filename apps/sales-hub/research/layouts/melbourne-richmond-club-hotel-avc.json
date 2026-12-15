@@ -1,0 +1,337 @@
+{
+ "id": "melbourne-richmond-club-hotel-avc",
+ "name": "Richmond Club Hotel expansion (Australian Venue Co)",
+ "city": "melbourne",
+ "market": "au",
+ "image": "melbourne-richmond-club-hotel-avc.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/2C5KM83iEMINkGFG9k13Fd/a435c48e7d2f7835b92382bd7c5bd9c7/Australian_Venue_Co_Richmond_Hotel_expansion_Swan_Street.jpg?w=1500",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/australian-venue-co-richmond-club-hotel-redevelopment-pub-precinct-proposals",
+ "image_credit": "Richmond Club Hotel expansion rendering, Swan Street (Australian Venue Co), via The Urban Developer",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Mid-level covered terrace under the upper deck",
+   "polygon": [
+    [
+     0.5435,
+     0.4833
+    ],
+    [
+     1,
+     0.475
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.6522,
+     1
+    ],
+    [
+     0.5435,
+     0.7
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 10,
+   "calc": "1200 ÷ (130 × 1.1 × 0.85) = 9.9 → 10",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.6076,
+     "y": 0.4457,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6924,
+     "y": 0.4437,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7772,
+     "y": 0.4417,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.862,
+     "y": 0.4397,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9467,
+     "y": 0.4377,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6076,
+     "y": 0.4793,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6924,
+     "y": 0.478,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7772,
+     "y": 0.4767,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.862,
+     "y": 0.4753,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9467,
+     "y": 0.474,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Mid-level open terrace (west, umbrellas)",
+   "polygon": [
+    [
+     0.125,
+     0.6417
+    ],
+    [
+     0.2011,
+     0.5917
+    ],
+    [
+     0.5435,
+     0.5917
+    ],
+    [
+     0.5435,
+     0.7167
+    ],
+    [
+     0.125,
+     0.7167
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 7,
+   "calc": "700 ÷ (143 × 0.85 × 0.85) = 6.8 → 7",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.229,
+     "y": 0.5494,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2741,
+     "y": 0.5482,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3191,
+     "y": 0.547,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3641,
+     "y": 0.5458,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4092,
+     "y": 0.5446,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4542,
+     "y": 0.5435,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4992,
+     "y": 0.5423,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Rooftop terrace beside the glasshouse",
+   "polygon": [
+    [
+     0.1848,
+     0.375
+    ],
+    [
+     0.5435,
+     0.37
+    ],
+    [
+     0.5435,
+     0.43
+    ],
+    [
+     0.1739,
+     0.43
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 8,
+   "calc": "800 ÷ (143 × 0.85 × 0.85) = 7.7 → 8",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.212,
+     "y": 0.3798,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2554,
+     "y": 0.3794,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2989,
+     "y": 0.379,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3424,
+     "y": 0.3785,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3859,
+     "y": 0.3781,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4293,
+     "y": 0.3777,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4728,
+     "y": 0.3773,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5163,
+     "y": 0.3769,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Ground-level beer garden (partly under the mid-level slab)",
+   "polygon": [
+    [
+     0,
+     0.7833
+    ],
+    [
+     0.6087,
+     0.7833
+    ],
+    [
+     0.6522,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 10,
+   "calc": "1000 ÷ (130 × 1.0 × 0.85) = 9.05 → 10",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.0804,
+     "y": 0.7583,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1978,
+     "y": 0.7583,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3152,
+     "y": 0.7583,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4326,
+     "y": 0.7583,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.55,
+     "y": 0.7583,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0804,
+     "y": 0.7833,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1978,
+     "y": 0.7833,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3152,
+     "y": 0.7833,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4326,
+     "y": 0.7833,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.55,
+     "y": 0.7833,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 35,
+ "confidence": "medium",
+ "notes": "Rendering of the stacked beer garden: a ground-level garden partly under the mid-level slab, a mid-level terrace (open on the left, covered under the upper deck on the right) and a rooftop terrace with umbrellas beside a glasshouse. All areas are estimates from the tables and stools (no scale). Tungsten under slabs, Platinum on walls and balustrade posts where open to the sky. Indicative layout, not a design."
+}

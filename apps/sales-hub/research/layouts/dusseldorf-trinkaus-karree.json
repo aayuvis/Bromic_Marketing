@@ -1,0 +1,109 @@
+{
+ "id": "dusseldorf-trinkaus-karree",
+ "name": "TRINKAUS KARREE",
+ "city": "dusseldorf",
+ "market": "de",
+ "image": "dusseldorf-trinkaus-karree.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://trinkaus-karree.de/wp-content/uploads/2025/07/KAD_CourtYard.jpg",
+ "image_page_url": "https://www.trinkaus-karree.de/",
+ "image_credit": "Trinkaus Karree project website (Momeni / David Chipperfield Architects) courtyard visualisation",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Inner courtyard terrace along the ground-floor gastro/office facade",
+   "polygon": [
+    [
+     0.4286,
+     0.8
+    ],
+    [
+     0.6111,
+     0.7861
+    ],
+    [
+     0.8468,
+     0.7711
+    ],
+    [
+     0.796,
+     0.8428
+    ],
+    [
+     0.5413,
+     0.9
+    ],
+    [
+     0.4484,
+     0.8861
+    ],
+    [
+     0.4587,
+     0.8289
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 9,
+   "calc": "900 ÷ (143 × 0.85 × 0.85) = 8.7 → 9",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1992,
+     "y": 0.6722,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2548,
+     "y": 0.6806,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3103,
+     "y": 0.6883,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3659,
+     "y": 0.6967,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4214,
+     "y": 0.705,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.477,
+     "y": 0.7133,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5325,
+     "y": 0.7217,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5881,
+     "y": 0.7294,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6437,
+     "y": 0.7378,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Developer's courtyard visualisation; the research names a courtyard restaurant terrace. No plan or scale published, so the seating area is an estimate (about 900 ft² beside the facade). Platinum 4500W wall-mounted at first-floor slab level along the facade, aimed over the tables; the planters and paths stay unheated. Planted office terraces and balconies to size once floor plans with terraces are public."
+}

@@ -1,0 +1,197 @@
+{
+ "id": "houston-lily-river-oaks",
+ "name": "The Lily River Oaks and 2811 Kirby",
+ "city": "houston",
+ "market": "us",
+ "image": "houston-lily-river-oaks.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://assets.rbl.ms/65539856/origin.jpg",
+ "image_page_url": "https://houston.culturemap.com/news/real-estate/2811-kirby-high-rise-groundbreaking",
+ "image_credit": "Artist rendition of 2811 Kirby and The Lily River Oaks seventh-floor amenity deck (Southern Land Company), via CultureMap Houston",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Seventh-floor garden amenity deck (lounge and table seating)",
+   "polygon": [
+    [
+     0.35,
+     0.7018
+    ],
+    [
+     0.43,
+     0.6574
+    ],
+    [
+     0.5,
+     0.6129
+    ],
+    [
+     0.625,
+     0.6218
+    ],
+    [
+     0.625,
+     0.7107
+    ],
+    [
+     0.59,
+     0.7373
+    ],
+    [
+     0.425,
+     0.7107
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 9,
+   "calc": "1200 ÷ (160 × 0.85 × 1.0) = 8.8 → 9",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.36,
+     "y": 0.684,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4,
+     "y": 0.6624,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.44,
+     "y": 0.7107,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.48,
+     "y": 0.7195,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.52,
+     "y": 0.7272,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.56,
+     "y": 0.7297,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6,
+     "y": 0.7107,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6171,
+     "y": 0.6485,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.575,
+     "y": 0.6218,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "2811 Kirby rooftop terrace under the pergola",
+   "polygon": [
+    [
+     0.05,
+     0.2716
+    ],
+    [
+     0.33,
+     0.2132
+    ],
+    [
+     0.38,
+     0.2665
+    ],
+    [
+     0.38,
+     0.3325
+    ],
+    [
+     0.05,
+     0.3503
+    ]
+   ],
+   "area_ft2": 1600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 1,
+   "count": 10,
+   "calc": "1600 ÷ (160 × 1.0 × 1.0) = 10.0 → 10",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.07,
+     "y": 0.2716,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.115,
+     "y": 0.2627,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.16,
+     "y": 0.2538,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.205,
+     "y": 0.2437,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.25,
+     "y": 0.236,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.295,
+     "y": 0.2259,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.115,
+     "y": 0.2931,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.205,
+     "y": 0.2792,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.295,
+     "y": 0.2665,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.35,
+     "y": 0.2538,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 19,
+ "confidence": "low",
+ "notes": "Developer rendering of the seventh-floor garden deck shared by 2811 Kirby and The Lily River Oaks, with the office building's pergola roof terrace above. No scale; both areas are estimates of the seating parts read from the rendering. The garden deck takes Tungsten heaters on slim posts along the rail and planters; the pergola terrace takes Tungsten heaters surface-mounted to the pergola beams. The tower's rooftop spaces and the standalone restaurant patio are not shown."
+}

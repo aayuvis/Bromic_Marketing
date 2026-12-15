@@ -1,0 +1,344 @@
+{
+ "id": "chicago-1200-west-carroll",
+ "name": "1200 West Carroll",
+ "city": "chicago",
+ "market": "us",
+ "image": "chicago-1200-west-carroll.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://chicagoyimby.com/wp-content/uploads/2025/11/1200-W-Carroll-09-1536x901.jpg",
+ "image_page_url": "https://chicagoyimby.com/2025/11/plan-commission-approves-1200-w-carroll-avenue-in-fulton-market.html",
+ "image_credit": "Rendering © Thomas Roszak Architecture, published by Chicago YIMBY",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Retail patios under the steel canopies (boutique and cafe frontage)",
+   "polygon": [
+    [
+     0.395,
+     0.45
+    ],
+    [
+     0.735,
+     0.45
+    ],
+    [
+     0.735,
+     0.53
+    ],
+    [
+     0.395,
+     0.53
+    ]
+   ],
+   "area_ft2": 1400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 13,
+   "calc": "1400 ÷ (160 × 1.0 × 0.7) = 12.5 → 13",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.4193,
+     "y": 0.47,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4679,
+     "y": 0.47,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5164,
+     "y": 0.47,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.565,
+     "y": 0.47,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6136,
+     "y": 0.47,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6621,
+     "y": 0.47,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7107,
+     "y": 0.47,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4233,
+     "y": 0.51,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.48,
+     "y": 0.51,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5367,
+     "y": 0.51,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5933,
+     "y": 0.51,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.65,
+     "y": 0.51,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7067,
+     "y": 0.51,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Upper-level terrace with pergola (left)",
+   "polygon": [
+    [
+     0,
+     0.31
+    ],
+    [
+     0.25,
+     0.31
+    ],
+    [
+     0.25,
+     0.4
+    ],
+    [
+     0,
+     0.4
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 11,
+   "calc": "1200 ÷ (160 × 1.0 × 0.7) = 10.7 → 11",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.0208,
+     "y": 0.3325,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0625,
+     "y": 0.3325,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1042,
+     "y": 0.3325,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1458,
+     "y": 0.3325,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1875,
+     "y": 0.3325,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2292,
+     "y": 0.3325,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.025,
+     "y": 0.3775,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.075,
+     "y": 0.3775,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.125,
+     "y": 0.3775,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.175,
+     "y": 0.3775,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.225,
+     "y": 0.3775,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Bistro patio with umbrellas on the green",
+   "polygon": [
+    [
+     0.23,
+     0.49
+    ],
+    [
+     0.3,
+     0.49
+    ],
+    [
+     0.29,
+     0.6
+    ],
+    [
+     0.23,
+     0.6
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 6,
+   "calc": "500 ÷ (143 × 0.85 × 0.7) = 5.9 → 6",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.2595,
+     "y": 0.4955,
+     "angle_deg": 87
+    },
+    {
+     "x": 0.2948,
+     "y": 0.5113,
+     "angle_deg": 134
+    },
+    {
+     "x": 0.2901,
+     "y": 0.5636,
+     "angle_deg": 214
+    },
+    {
+     "x": 0.2657,
+     "y": 0.5945,
+     "angle_deg": 266
+    },
+    {
+     "x": 0.2333,
+     "y": 0.5744,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.2333,
+     "y": 0.5218,
+     "angle_deg": 38
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Cafe roof patio under the pergola",
+   "polygon": [
+    [
+     0.56,
+     0.35
+    ],
+    [
+     0.7,
+     0.35
+    ],
+    [
+     0.7,
+     0.4
+    ],
+    [
+     0.56,
+     0.4
+    ]
+   ],
+   "area_ft2": 850,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 8,
+   "calc": "850 ÷ (160 × 1.0 × 0.7) = 7.6 → 8",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.574,
+     "y": 0.3625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.602,
+     "y": 0.3625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.63,
+     "y": 0.3625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.658,
+     "y": 0.3625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.686,
+     "y": 0.3625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5833,
+     "y": 0.3875,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.63,
+     "y": 0.3875,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6767,
+     "y": 0.3875,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 38,
+ "confidence": "low",
+ "notes": "Laid out on the architect's published aerial rendering of Carroll Place, not a scaled drawing; every area is an estimate read from the tables, umbrellas and canopies in the picture. Canopied retail patios and the two pergola terraces are treated as partly covered (Tungsten Series II surface-mounted to the steel structure); the bistro's umbrella patio is open (Platinum on posts). The lawn itself, the freestanding pergolas on the green and the podium pool deck (not visible here) are not laid out. Chicago heating evenings treated as cold. Heater angle 0 for downward-facing canopy heaters."
+}

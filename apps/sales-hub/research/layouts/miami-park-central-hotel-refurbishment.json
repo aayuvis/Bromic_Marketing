@@ -1,0 +1,201 @@
+{
+ "id": "miami-park-central-hotel-refurbishment",
+ "name": "Park Central Hotel refurbishment",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-park-central-hotel-refurbishment.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://floridayimby.com/wp-content/uploads/2026/12/park-central.jpg",
+ "image_page_url": "https://floridayimby.com/2026/12/45-million-loan-provided-for-park-central-hotel-at-640-ocean-drive-in-miami-beach.html",
+ "image_credit": "Photo: Park Central Hotel, via Florida YIMBY",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Ocean Drive restaurant terrace under the blue awning",
+   "polygon": [
+    [
+     0.59,
+     0.775
+    ],
+    [
+     1,
+     0.765
+    ],
+    [
+     1,
+     0.905
+    ],
+    [
+     0.59,
+     0.865
+    ]
+   ],
+   "area_ft2": 1600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 6000W",
+   "coverage_ft2": 160,
+   "factor": 1,
+   "count": 10,
+   "calc": "1600 ÷ (160 × 1.0 × 1.0) = 10.0 → 10",
+   "mount": "under the awning fascia, tilted to the tables",
+   "heaters": [
+    {
+     "x": 0.62,
+     "y": 0.74,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.66,
+     "y": 0.74,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.7,
+     "y": 0.74,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.74,
+     "y": 0.74,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.78,
+     "y": 0.74,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.82,
+     "y": 0.74,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.86,
+     "y": 0.74,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.9,
+     "y": 0.74,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.94,
+     "y": 0.74,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.98,
+     "y": 0.74,
+     "angle_deg": 30
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Front porch seating under umbrellas, left of the entrance",
+   "polygon": [
+    [
+     0.11,
+     0.78
+    ],
+    [
+     0.56,
+     0.79
+    ],
+    [
+     0.56,
+     0.845
+    ],
+    [
+     0.11,
+     0.83
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.85,
+   "count": 13,
+   "calc": "1000 ÷ (215 × 0.85 × 1.0) = 5.5 → 6; seats 50 ÷ 4 = 13 → 13",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.1288,
+     "y": 0.7963,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2038,
+     "y": 0.7963,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2788,
+     "y": 0.7963,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3538,
+     "y": 0.7963,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4288,
+     "y": 0.7963,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5038,
+     "y": 0.7963,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1288,
+     "y": 0.8287,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1663,
+     "y": 0.8287,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2413,
+     "y": 0.8287,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3163,
+     "y": 0.8287,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3913,
+     "y": 0.8287,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4662,
+     "y": 0.8287,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5413,
+     "y": 0.8287,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat On/Off + Bromic Smart-Heat app",
+   "seats": 50
+  }
+ ],
+ "total_heaters": 23,
+ "confidence": "low",
+ "notes": "Photo of the existing hotel on Ocean Drive (the refurbishment is in design; no rendering or plan is public). It shows the Ocean Drive seating, one of the project's three zones; the rooftop and pool decks are not visible. Areas are estimates from the photo. Terrace under the awning: 1,600 ÷ (160 × 1.0 × 1.0) = 10 Tungsten 6 kW, Coastal variant for the beachfront. Porch under umbrellas, no structure to mount on: freestanding gas, area count 1,000 ÷ (215 × 0.85 × 1.0) = 5.5 → 6, seat count 50 ÷ 4 = 12.5 → 13; the larger, 13, is used. Miami is mild (factor 1.0). Re-size from the design drawings when they are published."
+}

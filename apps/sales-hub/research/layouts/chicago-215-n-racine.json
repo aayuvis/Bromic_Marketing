@@ -1,0 +1,269 @@
+{
+ "id": "chicago-215-n-racine",
+ "name": "215 N. Racine",
+ "city": "chicago",
+ "market": "us",
+ "image": "chicago-215-n-racine.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://chicagoyimby.com/wp-content/uploads/2026/01/215-n-racine-02.jpg",
+ "image_page_url": "https://chicagoyimby.com/2026/06/city-council-approves-fulton-market-residential-high-rise.html",
+ "image_credit": "Archeo Design Studio, amenity-level floor plan (via Chicago YIMBY)",
+ "scale_known": true,
+ "image_width_ft": 152.4,
+ "image_height_ft": 147.7,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Exterior amenity deck, north lounge (beside the pool)",
+   "polygon": [
+    [
+     0.1409,
+     0.136
+    ],
+    [
+     0.5818,
+     0.136
+    ],
+    [
+     0.5455,
+     0.2205
+    ],
+    [
+     0.4136,
+     0.2205
+    ],
+    [
+     0.4136,
+     0.3096
+    ],
+    [
+     0.1409,
+     0.3096
+    ]
+   ],
+   "area_ft2": 1351,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 16,
+   "calc": "1351 ÷ (143 × 0.85 × 0.7) = 15.9 → 16",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1636,
+     "y": 0.152,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2136,
+     "y": 0.152,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2636,
+     "y": 0.152,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.3136,
+     "y": 0.152,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.3636,
+     "y": 0.152,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4136,
+     "y": 0.152,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4636,
+     "y": 0.152,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.5136,
+     "y": 0.152,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.5636,
+     "y": 0.152,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.1527,
+     "y": 0.1876,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1527,
+     "y": 0.2345,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1527,
+     "y": 0.2814,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4027,
+     "y": 0.2392,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4027,
+     "y": 0.2814,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4545,
+     "y": 0.2317,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5182,
+     "y": 0.2317,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Exterior amenity deck, south lounge",
+   "polygon": [
+    [
+     0.1409,
+     0.7129
+    ],
+    [
+     0.4136,
+     0.7129
+    ],
+    [
+     0.4136,
+     0.8114
+    ],
+    [
+     0.5455,
+     0.8114
+    ],
+    [
+     0.5864,
+     0.8959
+    ],
+    [
+     0.1409,
+     0.8959
+    ]
+   ],
+   "area_ft2": 1413,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 17,
+   "calc": "1413 ÷ (143 × 0.85 × 0.7) = 16.6 → 17",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1636,
+     "y": 0.8818,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2091,
+     "y": 0.8818,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2545,
+     "y": 0.8818,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3,
+     "y": 0.8818,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3455,
+     "y": 0.8818,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3909,
+     "y": 0.8818,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4364,
+     "y": 0.8818,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4818,
+     "y": 0.8818,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5273,
+     "y": 0.8818,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5727,
+     "y": 0.8818,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1527,
+     "y": 0.7317,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1527,
+     "y": 0.7786,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1527,
+     "y": 0.8255,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4027,
+     "y": 0.7317,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4027,
+     "y": 0.7786,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4545,
+     "y": 0.8227,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.5182,
+     "y": 0.8227,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 33,
+ "confidence": "medium",
+ "notes": "Plan scaled from its own overall dimension (112'-8\"). The exterior amenity deck wraps the west side of the amenity floor around the pool; only the two lounge ends are sized (the pool and its edge are left out). Open roof deck, Chicago winter evenings taken as cold. Platinum mounted on the amenity building wall and on posts or the parapet line; zone outlines are this layout's reading of the plan, not the architect's furniture plan."
+}

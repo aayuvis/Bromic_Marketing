@@ -1,0 +1,120 @@
+{
+ "id": "tyrol-dach-hotel-zur-tenne-kitzbuehel",
+ "name": "Hotel Zur Tenne (rebuild)",
+ "city": "tyrol-ski",
+ "market": "de",
+ "image": "tyrol-dach-hotel-zur-tenne-kitzbuehel.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://img.diepresse.com/public/incoming/we1k5j-M2146_Vorderstadt-Nachtmittag.jpg/alternates/WEBP_FREE_1800/M2146_Vorderstadt%20Nachtmittag.jpg",
+ "image_page_url": "https://www.diepresse.com/20289426/zur-tenne-in-kitzbuehel-neubau-nach-120-jahre-altem-plan",
+ "image_credit": "Rendering © LSA Architekten München, published by Die Presse",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Vorderstadt street terrace in front of the hotel (umbrellas and canopy)",
+   "polygon": [
+    [
+     0,
+     0.835
+    ],
+    [
+     0.25,
+     0.8223
+    ],
+    [
+     0.62,
+     0.835
+    ],
+    [
+     0.62,
+     0.915
+    ],
+    [
+     0.25,
+     0.9505
+    ],
+    [
+     0,
+     0.9277
+    ]
+   ],
+   "area_ft2": 1290,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 12,
+   "calc": "1290 ÷ (160 × 1.0 × 0.7) = 11.5 → 12",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.05,
+     "y": 0.797,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1,
+     "y": 0.797,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.145,
+     "y": 0.797,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.235,
+     "y": 0.7957,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2807,
+     "y": 0.7957,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3264,
+     "y": 0.7957,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3721,
+     "y": 0.7957,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4171,
+     "y": 0.7957,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4629,
+     "y": 0.7957,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5086,
+     "y": 0.7957,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5543,
+     "y": 0.7957,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6,
+     "y": 0.7957,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Laid out on the architect's street rendering (LSA Architekten München), not a scaled drawing. The terrace runs along the Vorderstadt frontage under large umbrellas and the hotel's canopy; its area (about 30 m by 4 m, 120 m2) is estimated from the window bays and the people in the picture. Tungsten 6 kW mounted high on the facade above the ground-floor arches, throwing onto the tables; the left group sits under the corner building's canopy. A second rendering (Die Presse) shows the same terrace close up with an umbrella bar. Kitzbühel evenings: cold. The assumed bar terrace is the same space and is not counted twice. Heritage facade: mounting positions to be agreed with the architect and the Altstadt authorities."
+}

@@ -1,0 +1,76 @@
+{
+ "id": "seattle-springs-issaquah-highlands",
+ "name": "The Springs at Issaquah Highlands",
+ "city": "seattle",
+ "market": "us",
+ "image": "seattle-springs-issaquah-highlands.jpg",
+ "image_kind": "render",
+ "image_source_url": "https://www.gbdarchitects.com/wp-content/uploads/2025/11/the-springs-issaquag5.jpg",
+ "image_page_url": "https://www.gbdarchitects.com/portfolio-item/the-springs-at-issaquah-highlands/",
+ "image_credit": "GBD Architects, project rendering",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Roofed pavilion seating, resident garden",
+   "polygon": [
+    [
+     0.0143,
+     0.4716
+    ],
+    [
+     0.3429,
+     0.4877
+    ],
+    [
+     0.3357,
+     0.6431
+    ],
+    [
+     0.1286,
+     0.6699
+    ],
+    [
+     0.0143,
+     0.6324
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 4,
+   "calc": "400 ÷ (130 × 1.1 × 0.85) = 3.3 → 4",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.0429,
+     "y": 0.5038,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1143,
+     "y": 0.5038,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2,
+     "y": 0.4984,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2857,
+     "y": 0.4984,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "low",
+ "notes": "Rendering of the resident garden with putting green and a timber-roofed, open-sided pavilion. The pavilion is taken as about 20 x 20 ft, an estimate from the render; no plan was found. Tungsten 4000W surface-mounted to the pavilion's roof beams. The open lawn and string-lit garden are left unheated. Where the garden sits (courtyard or podium) is not confirmed."
+}

@@ -1,0 +1,166 @@
+{
+ "id": "dallas-stonebridge-ranch-beach-club",
+ "name": "Stonebridge Ranch Beach Club renovation",
+ "city": "dallas-fort-worth",
+ "market": "us",
+ "image": "dallas-stonebridge-ranch-beach-club.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://stonebridgeranch.com/wp-content/uploads/Renderings-as-of-3.4.26.pdf",
+ "image_page_url": "https://stonebridgeranch.com/beach-club/",
+ "image_credit": "Kimley-Horn rendering, page 7 of the renderings published by the Stonebridge Ranch Community Association (3.4.26)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Covered pavilion dining with the fireplace",
+   "polygon": [
+    [
+     0.285,
+     0.5402
+    ],
+    [
+     0.7,
+     0.4952
+    ],
+    [
+     0.88,
+     0.4952
+    ],
+    [
+     0.88,
+     0.6602
+    ],
+    [
+     0.56,
+     0.6602
+    ],
+    [
+     0.53,
+     0.7053
+    ],
+    [
+     0.4,
+     0.6452
+    ],
+    [
+     0.285,
+     0.5777
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 1.1,
+   "count": 7,
+   "calc": "1200 ÷ (160 × 1.1 × 1.0) = 6.8 → 7",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.33,
+     "y": 0.3601,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.42,
+     "y": 0.3537,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.52,
+     "y": 0.3483,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.61,
+     "y": 0.3516,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7,
+     "y": 0.3633,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.79,
+     "y": 0.3719,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.47,
+     "y": 0.4126,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Open lounge seating under the string lights",
+   "polygon": [
+    [
+     0.1,
+     0.5552
+    ],
+    [
+     0.285,
+     0.5402
+    ],
+    [
+     0.29,
+     0.6602
+    ],
+    [
+     0.24,
+     0.6602
+    ],
+    [
+     0.1,
+     0.6302
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 5,
+   "calc": "500 ÷ (143 × 0.85 × 1.0) = 4.1 → 5",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.11,
+     "y": 0.537,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.175,
+     "y": 0.5252,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.24,
+     "y": 0.5252,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.285,
+     "y": 0.6152,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.115,
+     "y": 0.6484,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Laid out on Kimley-Horn's published perspective of the new Beach Club pavilion (not to scale). The covered timber pavilion holds about ten dining tables beside a fireplace, estimated at 1,200 ft2; it is covered, so Tungsten is surface-mounted to the roof beams, aimed down at the tables. The open lounge to the left (about 500 ft2, estimate) takes Platinum on posts at its edges. Pool deck and cabanas are not laid out. McKinney (DFW) evenings treated as mild. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

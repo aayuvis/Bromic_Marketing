@@ -1,0 +1,69 @@
+{
+ "id": "brisbane-qld-bulimba-alts-a007110593",
+ "name": "Alterations and additions, Bulimba (A007110593)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-bulimba-alts-a007110593.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=F5DF223E8B3784A94BC10BF9439B816C&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007110593&type=plan_development_apps",
+ "image_credit": "Design 2B, approved plans (WD11 Proposed FF), via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 110.9,
+ "image_height_ft": 35.8,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "New deck with BBQ and outdoor dining (3524 x 7120)",
+   "polygon": [
+    [
+     0.759,
+     0.174
+    ],
+    [
+     0.865,
+     0.174
+    ],
+    [
+     0.865,
+     0.833
+    ],
+    [
+     0.759,
+     0.833
+    ]
+   ],
+   "area_ft2": 291,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 3,
+   "calc": "291 ÷ (130 × 1.1 × 0.85) = 2.4 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.812,
+     "y": 0.3,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.812,
+     "y": 0.5,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.812,
+     "y": 0.7,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 6
+  }
+ ],
+ "total_heaters": 3,
+ "confidence": "high",
+ "notes": "Deck 27 m2 (= 291 ft2) from the site plan's area table, matching 3.524 x 7.12 m on this sheet (1:100 at A3; crop about 33.8 x 10.9 m). Covered: the roof sheet shows new trusses over it with a ceiling lined on the rake, and louvred shutters on two sides. Seats = the 6-seat table drawn. The tiled area under the deck (ground floor, by the pool) could take a second zone later. Brisbane evenings taken as cool."
+}

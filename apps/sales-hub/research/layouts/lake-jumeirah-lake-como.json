@@ -1,0 +1,79 @@
+{
+ "id": "lake-jumeirah-lake-como",
+ "name": "Jumeirah Lake Como (ex Il Sereno)",
+ "city": "lake-como",
+ "market": "it",
+ "image": "lake-jumeirah-lake-como.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://static-2026.dezeen.com/uploads/2016/10/lake-como-hotel-patricia-urquiola-hotel-interior-italy_dezeen_2364_col_15.jpg",
+ "image_page_url": "https://www.dezeen.com/2016/10/25/patricia-urquiola-design-hotel-il-sereno-interiors-lake-como-italy/",
+ "image_credit": "Il Sereno suite terrace (photo credited by Dezeen to Patricia Parinejad), via Dezeen",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Suite terrace under the roof slab (open to the lake on two sides)",
+   "polygon": [
+    [
+     0.15,
+     0.72
+    ],
+    [
+     0.5,
+     0.68
+    ],
+    [
+     0.72,
+     0.64
+    ],
+    [
+     1,
+     0.66
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     0.85
+    ]
+   ],
+   "area_ft2": 250,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 0.935,
+   "count": 3,
+   "calc": "250 ÷ (100 × 1.1 × 0.85) = 2.7 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.28,
+     "y": 0.05,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.52,
+     "y": 0.09,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8,
+     "y": 0.07,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 3,
+ "confidence": "low",
+ "notes": "Photo of a suite terrace at Il Sereno, Torno (opened 2016, now Jumeirah Lake Como): a deep terrace under the concrete roof slab with timber fins, open to the lake on two sides. Covered, so the 1.1 cover factor; the area is an estimate. Tungsten 3000W recessed into the slab soffit over the two seating groups; the same layout repeats on each lake-facing suite. Lake Como evenings outside summer are cool, factor 0.85. The waterfront dining terrace and the infinity pool deck are not in this image."
+}

@@ -1,0 +1,136 @@
+{
+ "id": "san-castlewood-clubhouse",
+ "name": "The Club at Castlewood clubhouse modernisation and Sports Center",
+ "city": "san-francisco-bay-area",
+ "market": "us",
+ "image": "san-castlewood-clubhouse.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://clubandresortbusiness.com/wp-content/uploads/2021/04/Castlewood-Rendering.jpg",
+ "image_page_url": "https://clubandresortbusiness.com/the-club-at-castlewood-preps-for-16m-renovation/",
+ "image_credit": "Castlewood clubhouse renovation rendering (The Club at Castlewood, via Club + Resort Business)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Covered dining veranda along the clubhouse",
+   "polygon": [
+    [
+     0.72,
+     0.53
+    ],
+    [
+     1,
+     0.53
+    ],
+    [
+     1,
+     0.68
+    ],
+    [
+     0.72,
+     0.68
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 7,
+   "calc": "1000 ÷ (130 × 1.1 × 1.0) = 7.0 → 7",
+   "mount": "recessed in the veranda ceiling",
+   "heaters": [
+    {
+     "x": 0.74,
+     "y": 0.535,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.78,
+     "y": 0.535,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.82,
+     "y": 0.535,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.86,
+     "y": 0.535,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9,
+     "y": 0.535,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.94,
+     "y": 0.535,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.98,
+     "y": 0.535,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Arched entry loggia",
+   "polygon": [
+    [
+     0.55,
+     0.55
+    ],
+    [
+     0.72,
+     0.55
+    ],
+    [
+     0.72,
+     0.68
+    ],
+    [
+     0.55,
+     0.68
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 3,
+   "calc": "400 ÷ (130 × 1.1 × 1.0) = 2.8 → 3",
+   "mount": "recessed in the loggia ceiling",
+   "heaters": [
+    {
+     "x": 0.58,
+     "y": 0.555,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.635,
+     "y": 0.555,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.69,
+     "y": 0.555,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Rendering of the clubhouse renovation (published 2021). Areas are estimates from the rendering (no scale). The pool house deck named in the brief is not shown, so it is not sized. Porte-cochere on the left is a drive-through and is left unheated."
+}

@@ -1,0 +1,125 @@
+{
+ "id": "amsterdam-the-july-vivaldi",
+ "name": "The July Zuidas (former Holiday Inn, De Boelelaan)",
+ "city": "amsterdam",
+ "market": "nl",
+ "image": "amsterdam-the-july-vivaldi.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://zuidas.nl/wp-content/uploads/2026/02/The-July-terras-aan-het-water-1.jpg",
+ "image_page_url": "https://zuidas.nl/en/blog/2026/02/27/vivaldi-neighbourhood-to-welcome-apartment-hotel-the-july/",
+ "image_credit": "Visualisation of The July's waterside terrace (Zuidas, February 2026)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Waterside restaurant terrace under the first-floor cantilever",
+   "polygon": [
+    [
+     0.4016,
+     0.7549
+    ],
+    [
+     0.6024,
+     0.7922
+    ],
+    [
+     0.9438,
+     0.7474
+    ],
+    [
+     0.9538,
+     0.7025
+    ],
+    [
+     0.6024,
+     0.6876
+    ],
+    [
+     0.4016,
+     0.7025
+    ]
+   ],
+   "area_ft2": 1507,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.77,
+   "count": 13,
+   "calc": "1,507 ÷ (160 × 1.1 × 0.7) = 12.2 → 13",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.5773,
+     "y": 0.6338,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5364,
+     "y": 0.6323,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5036,
+     "y": 0.631,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4732,
+     "y": 0.6299,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4444,
+     "y": 0.6288,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4167,
+     "y": 0.6278,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6526,
+     "y": 0.6398,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7259,
+     "y": 0.6452,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7759,
+     "y": 0.6489,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8198,
+     "y": 0.6522,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.86,
+     "y": 0.6552,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8978,
+     "y": 0.658,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9337,
+     "y": 0.6607,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "Visualisation of the ground-floor restaurant and bar with its waterside terrace, sheltered by the cantilevered first floor. No plan is published; the covered strip is estimated at about 35 m along both frontages × 4 m (140 m², ~1,507 ft²). Tungsten 6000W recessed in the white soffit in one run along each frontage, close to the glass line so the heat falls on the tables. Amsterdam evenings taken as cold. The first-floor cantilever terraces and the open public garden areas are not sized. The 1960s building (Bodon and Ploeger) is being restored: confirm soffit fixings with the architect."
+}

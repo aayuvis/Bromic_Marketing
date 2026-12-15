@@ -1,0 +1,201 @@
+{
+ "id": "chicago-30-north-lasalle-conversion",
+ "name": "30 North LaSalle residential conversion",
+ "city": "chicago",
+ "market": "us",
+ "image": "chicago-30-north-lasalle-conversion.jpg",
+ "image_kind": "plan",
+ "image_source_url": "https://chicagoyimby.com/wp-content/uploads/2025/04/30-N-LaSalle-02-scaled.jpg",
+ "image_page_url": "https://chicagoyimby.com/2026/01/partial-funding-approved-for-conversion-of-30-n-lasalle.html",
+ "image_credit": "Proposed level 11 residential amenity plan from the developer's presentation, published by Chicago YIMBY",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Level 11 terrace, long side along the lounge",
+   "polygon": [
+    [
+     0.35,
+     0.1078
+    ],
+    [
+     0.8846,
+     0.1078
+    ],
+    [
+     0.8846,
+     0.2087
+    ],
+    [
+     0.35,
+     0.2087
+    ]
+   ],
+   "area_ft2": 1650,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.77,
+   "count": 14,
+   "calc": "1650 ÷ (160 × 1.1 × 0.7) = 13.4 → 14",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.39,
+     "y": 0.1304,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.46,
+     "y": 0.1304,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.53,
+     "y": 0.1304,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6,
+     "y": 0.1304,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.67,
+     "y": 0.1304,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.74,
+     "y": 0.1304,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.81,
+     "y": 0.1304,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4246,
+     "y": 0.1861,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4954,
+     "y": 0.1861,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5646,
+     "y": 0.1861,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6354,
+     "y": 0.1861,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7046,
+     "y": 0.1861,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7754,
+     "y": 0.1861,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8446,
+     "y": 0.1861,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Level 11 terrace, short side beside the party room",
+   "polygon": [
+    [
+     0.8,
+     0.2087
+    ],
+    [
+     0.8846,
+     0.2087
+    ],
+    [
+     0.8846,
+     0.6217
+    ],
+    [
+     0.8,
+     0.6217
+    ]
+   ],
+   "area_ft2": 1060,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.77,
+   "count": 9,
+   "calc": "1060 ÷ (160 × 1.1 × 0.7) = 8.6 → 9",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.8423,
+     "y": 0.2435,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8423,
+     "y": 0.2861,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8423,
+     "y": 0.3287,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8423,
+     "y": 0.3722,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8423,
+     "y": 0.4148,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8423,
+     "y": 0.4574,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8423,
+     "y": 0.5009,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8423,
+     "y": 0.5435,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8423,
+     "y": 0.587,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 23,
+ "confidence": "low",
+ "notes": "Laid out on the proposed level 11 amenity plan (no dimensions published, so the scale is unknown). The terrace is an L-shaped loggia cut into the tower, with residential floors above, so it is treated as covered and takes Tungsten surface-mounted to the soffit, facing down. Areas assume the floor plate is about 150 ft across (an estimate: about 1,650 ft2 along the lounge and 1,060 ft2 beside the party room); confirm with the drawings. Chicago treated as cold. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

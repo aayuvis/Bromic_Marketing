@@ -1,0 +1,141 @@
+{
+ "id": "amsterdam-mahler-1-zuidas",
+ "name": "Mahler 1 (Zudo phase 1)",
+ "city": "amsterdam",
+ "market": "bnl",
+ "image": "amsterdam-mahler-1-zuidas.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://zuidas.nl/wp-content/uploads/2024/07/20240612-Mahler-02.jpg",
+ "image_page_url": "https://zuidas.nl/en/construction-project/mahler-1/",
+ "image_credit": "Visualisation: 3XN / ICON Real Estate, published by Zuidas (City of Amsterdam)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Upper office terrace under the tower overhang",
+   "polygon": [
+    [
+     0.5509,
+     0.3901
+    ],
+    [
+     0.8423,
+     0.3901
+    ],
+    [
+     0.8423,
+     0.4682
+    ],
+    [
+     0.5509,
+     0.4682
+    ]
+   ],
+   "area_ft2": 650,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "650 ÷ (130 × 1.0 × 0.85) = 5.9 → 6",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.5829,
+     "y": 0.386,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6343,
+     "y": 0.386,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6857,
+     "y": 0.386,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7371,
+     "y": 0.386,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7886,
+     "y": 0.386,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8286,
+     "y": 0.386,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Stepped office terrace (lower right)",
+   "polygon": [
+    [
+     0.8457,
+     0.4764
+    ],
+    [
+     1,
+     0.4764
+    ],
+    [
+     1,
+     0.5996
+    ],
+    [
+     0.8457,
+     0.5996
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 5,
+   "calc": "500 ÷ (143 × 0.85 × 0.85) = 4.8 → 5",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.8594,
+     "y": 0.5031,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8594,
+     "y": 0.5647,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9029,
+     "y": 0.4846,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9486,
+     "y": 0.4846,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.992,
+     "y": 0.4846,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Laid out on 3XN's published visualisation, not a scaled drawing; terrace areas are estimates (about 60 m2 and 45 m2 of usable floor between the planters). The upper terrace sits under the projecting tower floors, so partly covered: Tungsten Series II surface-mounted to the soffit edge above the seating. The lower stepped terrace is open to the sky: Platinum on the facade behind it, aimed outward. Planting beds take part of each ledge; confirm the seating zones on the drawings. Amsterdam heating evenings treated as cool. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

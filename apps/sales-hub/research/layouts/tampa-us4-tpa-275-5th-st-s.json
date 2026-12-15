@@ -1,0 +1,72 @@
+{
+ "id": "tampa-us4-tpa-275-5th-st-s",
+ "name": "275 5th St S (24 stories, 373 units, St. Petersburg)",
+ "city": "tampa-st-petersburg",
+ "market": "us",
+ "image": "tampa-us4-tpa-275-5th-st-s.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://floridayimby.com/wp-content/uploads/2026/06/Screenshot-2026-06-26-at-12.08.41-PM.png",
+ "image_page_url": "https://floridayimby.com/2026/06/construction-set-to-start-on-24-story-tower-at-275-5th-street-south-st-petersburg-florida.html",
+ "image_credit": "Project rendering (Place Architecture / Focus), via Florida YIMBY",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Podium amenity deck, corner pergola lounge",
+   "polygon": [
+    [
+     0.1087,
+     0.5942
+    ],
+    [
+     0.2534,
+     0.5942
+    ],
+    [
+     0.2534,
+     0.6502
+    ],
+    [
+     0.1087,
+     0.6502
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 4,
+   "calc": "500 ÷ (130 × 1.0 × 1.0) = 3.8 → 4",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.1256,
+     "y": 0.6009,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1637,
+     "y": 0.6009,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2018,
+     "y": 0.6009,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2399,
+     "y": 0.6009,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "low",
+ "notes": "Street-level rendering of the tower; the podium amenity deck sits on the garage podium and only its pergola structures show above the parapet. The corner pergola lounge is sized at an estimated 500 ft² (no plan found). Heaters surface-mounted under the pergola roof. The central pavilion and open deck are not sized. Indicative only."
+}

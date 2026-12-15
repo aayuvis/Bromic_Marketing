@@ -1,0 +1,69 @@
+{
+ "id": "brisbane-qld-sherwood-alts-a007038390",
+ "name": "Alterations and additions, Sherwood (A007038390)",
+ "city": "brisbane",
+ "market": "au",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=EEE64FF2A5C42FDC97F31BE018FED54B&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007038390&type=plan_development_apps",
+ "image_credit": "Billy Dawson Architects, ground floor plan - proposed (DD.2002), approved plans, Brisbane City Council Development.i; cropped to the pool area",
+ "scale_known": true,
+ "image_width_ft": 60.4,
+ "image_height_ft": 60.4,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Covered outdoor room beside the pool (pool house: dining, built-in seat, BBQ)",
+   "polygon": [
+    [
+     0.028,
+     0.248
+    ],
+    [
+     0.184,
+     0.248
+    ],
+    [
+     0.184,
+     0.676
+    ],
+    [
+     0.028,
+     0.676
+    ]
+   ],
+   "area_ft2": 244,
+   "area_basis": "scale bar",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.106,
+     "y": 0.312,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.106,
+     "y": 0.46,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.106,
+     "y": 0.607,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "calc": "244 ÷ (100 × 1.1 × 1.0) = 2.2 → 3",
+   "seats": null,
+   "factor": 1.1,
+   "count": 3
+  }
+ ],
+ "confidence": "high",
+ "notes": "Approved ground floor plan at 1:100 on A3 (measured at 150 dpi: 1 px = 16.9 mm; checked against the 10,025 mm pool-side dimension). The covered outdoor room under the new pool house roof measures about 2.9 m × 7.9 m (≈244 ft²), open to the pool on one side. Three heaters recessed in its ceiling along the length, over the dining table and the BBQ. Heat stays on the covered edge, not over the pool; the open pool terrace and the patio colonnade are left out. Owner names, street and house number are cropped out.",
+ "total_heaters": 3,
+ "image": "brisbane-qld-sherwood-alts-a007038390.jpg"
+}

@@ -1,0 +1,131 @@
+{
+ "id": "perth-alinea-shenton-park",
+ "name": "Alinea Over 55s village stage 1",
+ "city": "perth",
+ "market": "au",
+ "image": "perth-alinea-shenton-park.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/2YVevLQQEubLOzftb0QP9O/4dc3ddf5aa68b0835e5fc047c0669047/Shenton_Park_feature.jpg",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/alinea-plans-lifestyle-village-for-wa-quadriplegic-centre-shenton-park-perth-wa",
+ "image_credit": "Alinea Shenton Park external rendering (SPH Architecture and Interiors), via The Urban Developer",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Covered link colonnade across the rear of the courtyard",
+   "polygon": [
+    [
+     0.2571,
+     0.7317
+    ],
+    [
+     0.5714,
+     0.7317
+    ],
+    [
+     0.5714,
+     0.816
+    ],
+    [
+     0.2571,
+     0.816
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 5,
+   "calc": "600 ÷ (130 × 1.1 × 0.85) = 4.9 → 5",
+   "mount": "ceiling surface (colonnade soffit)",
+   "heaters": [
+    {
+     "x": 0.2929,
+     "y": 0.747,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3571,
+     "y": 0.747,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4214,
+     "y": 0.747,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4857,
+     "y": 0.747,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.55,
+     "y": 0.747,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Ground-floor verandah under the west wing",
+   "polygon": [
+    [
+     0.1179,
+     0.6791
+    ],
+    [
+     0.2571,
+     0.7317
+    ],
+    [
+     0.2571,
+     0.816
+    ],
+    [
+     0.1179,
+     0.8434
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 4,
+   "calc": "400 ÷ (130 × 1.1 × 0.85) = 3.3 → 4",
+   "mount": "ceiling surface (soffit)",
+   "heaters": [
+    {
+     "x": 0.1393,
+     "y": 0.7065,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1786,
+     "y": 0.7185,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2143,
+     "y": 0.7273,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2464,
+     "y": 0.736,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Courtyard rendering of the first stage (two apartment buildings, 46 apartments, SPH Architecture and Interiors). The communal outdoor rooms that can take heat are the covered link colonnade at the back and the covered verandah under the west wing; areas are estimates (no scale). The open garden is left unheated. Perth evenings taken as cool."
+}

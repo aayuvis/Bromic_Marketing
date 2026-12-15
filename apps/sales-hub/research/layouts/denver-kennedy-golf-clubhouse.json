@@ -1,0 +1,176 @@
+{
+ "id": "denver-kennedy-golf-clubhouse",
+ "name": "Kennedy Golf Course new clubhouse and restaurant",
+ "city": "denver",
+ "market": "us",
+ "image": "denver-kennedy-golf-clubhouse.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://coloradoavidgolfer.com/wp-content/uploads/2026/01/mail1.jpeg",
+ "image_page_url": "https://coloradoavidgolfer.com/denver-golf-wants-your-input-on-clubhouse-design-for-kennedy-golf-course/",
+ "image_credit": "Denver Golf clubhouse concept (one of four put to a public vote), published by Colorado AvidGolfer",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Covered restaurant porch (west wing)",
+   "polygon": [
+    [
+     0.0458,
+     0.6186
+    ],
+    [
+     0.3708,
+     0.6186
+    ],
+    [
+     0.3708,
+     0.7464
+    ],
+    [
+     0.0458,
+     0.7464
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 9,
+   "calc": "900 ÷ (130 × 1.1 × 0.7) = 9.0 → 9",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.0708,
+     "y": 0.5464,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1067,
+     "y": 0.5464,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1425,
+     "y": 0.5464,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1783,
+     "y": 0.5464,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2142,
+     "y": 0.5464,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.25,
+     "y": 0.5464,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2858,
+     "y": 0.5464,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3217,
+     "y": 0.5464,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3575,
+     "y": 0.5464,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Umbrella patio in front of the clubhouse",
+   "polygon": [
+    [
+     0.2875,
+     0.701
+    ],
+    [
+     0.5125,
+     0.701
+    ],
+    [
+     0.5125,
+     0.8082
+    ],
+    [
+     0.2875,
+     0.8082
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 9,
+   "calc": "700 ÷ (143 × 0.85 × 0.7) = 8.2 → 9",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.3792,
+     "y": 0.6186,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.4208,
+     "y": 0.6186,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.4625,
+     "y": 0.6227,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.5,
+     "y": 0.6227,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.3,
+     "y": 0.8144,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.35,
+     "y": 0.8186,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4,
+     "y": 0.8206,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.45,
+     "y": 0.8206,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5,
+     "y": 0.8165,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 18,
+ "confidence": "low",
+ "notes": "Laid out on one of the four clubhouse concepts Denver Golf put to a public vote in January 2026; which design goes ahead is not confirmed here, so treat this as indicative for any scheme with a covered porch and an open patio. Not a scaled drawing: the covered porch (about 15 tables, est. 900 ft2) takes Tungsten recessed in the porch ceiling; the umbrella patio (est. 700 ft2) takes Platinum on the clubhouse wall and on slim posts at the patio edge, aimed into the tables. The small terrace by the glazed wing (right) is not laid out. Denver heating evenings treated as cold. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

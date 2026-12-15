@@ -1,0 +1,108 @@
+{
+ "id": "brisbane-qld-bardon-alts-a007117709",
+ "name": "Alterations and additions, Bardon (A007117709)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-bardon-alts-a007117709.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=6A35597BD295F46F69A3443C00C28F00&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007117709&type=plan_development_apps",
+ "image_credit": "Sibling, proposed floor plan (approved plans, Brisbane City Council Development.i)",
+ "scale_known": true,
+ "image_width_ft": 61,
+ "image_height_ft": 38.8,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Primary deck (dining)",
+   "polygon": [
+    [
+     0.289,
+     0.211
+    ],
+    [
+     0.479,
+     0.211
+    ],
+    [
+     0.479,
+     0.547
+    ],
+    [
+     0.289,
+     0.547
+    ]
+   ],
+   "area_ft2": 150,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 3400W",
+   "coverage_ft2": 108,
+   "factor": 0.85,
+   "count": 2,
+   "calc": "150 ÷ (108 × 0.85 × 1.0) = 1.6 → 2",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.292,
+     "y": 0.31,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.476,
+     "y": 0.31,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Cooking deck and amphitheatre seating (verandah roof over)",
+   "polygon": [
+    [
+     0.479,
+     0.304
+    ],
+    [
+     0.763,
+     0.304
+    ],
+    [
+     0.763,
+     0.547
+    ],
+    [
+     0.479,
+     0.547
+    ]
+   ],
+   "area_ft2": 164,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1.1,
+   "count": 2,
+   "calc": "164 ÷ (100 × 1.1 × 1.0) = 1.5 → 2",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.57,
+     "y": 0.42,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7,
+     "y": 0.42,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat On/Off + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "medium",
+ "notes": "Dimensions on the plan: primary deck 3,500 wide × about 4.0 m deep (13.9 m², 150 ft²); cooking deck and amphitheatre seating 5,309 wide × about 2.9 m (15.2 m², 164 ft²), depths scaled from the 16,472 overall dimension. The plan notes a lightweight verandah roof overhead from the BBQ eastwards (covered); the primary deck shows no roof (open), so its heaters go on its corner posts. Brisbane winter evenings taken as mild."
+}

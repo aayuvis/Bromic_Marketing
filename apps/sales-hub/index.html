@@ -750,7 +750,7 @@ window.SHX = { esc, lnk, host, M, CLIM, homeBtn, citiesOf, worldBlock };
 addEventListener('bdparts', () => { NPC = null; NPCS = {}; });
 const h0 = (location.hash || '').split('?')[0].split('/'), m0 = window.BDGEO0(), mp = h0[1] === 'p' && window.BDMKT(h0[2]);
 Promise.all([window.BDLOAD(m0), mp && mp !== m0 && m0 !== 'all' ? window.BDLOAD(mp) : 0]).then(() => window.PIPE_OVERLAY || 0).then(() => {
-const s1 = document.createElement('script'); s1.src = 'pipe.js'; s1.onload = () => { const s2 = document.createElement('script'); s2.src = 'bd2.js'; s2.onload = s2.onerror = () => { const s3 = document.createElement('script'); s3.src = 'mine.js'; s3.onload = s3.onerror = () => { const s4 = document.createElement('script'); s4.src = 'layout.js'; s4.onload = s4.onerror = () => { PV.bind(route); route(); }; document.body.appendChild(s4); }; document.body.appendChild(s3); }; document.body.appendChild(s2); }; document.body.appendChild(s1);
+const s1 = document.createElement('script'); s1.src = 'pipe.js'; s1.onload = () => { const s2 = document.createElement('script'); s2.src = 'bd2.js'; s2.onload = s2.onerror = () => { const s3 = document.createElement('script'); s3.src = 'mine.js'; s3.onload = s3.onerror = () => { const s4 = document.createElement('script'); s4.src = 'layouts-ids.js'; s4.onload = s4.onerror = () => { const s5 = document.createElement('script'); s5.src = 'layout.js'; s5.onload = s5.onerror = () => { PV.bind(route); route(); }; document.body.appendChild(s5); }; document.body.appendChild(s4); }; document.body.appendChild(s3); }; document.body.appendChild(s2); }; document.body.appendChild(s1);
 });
 const view = document.getElementById('view');
 function route() {

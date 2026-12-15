@@ -1,0 +1,250 @@
+{
+ "id": "cannes-fr-sax-riviera-antibes",
+ "name": "Hôtel SAX Riviera, Antibes",
+ "city": "cannes",
+ "market": "fr",
+ "image": "cannes-fr-sax-riviera-antibes.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.yonder.fr/sites/default/files/styles/lg-insert/public/contenu/destinations/SAX%20Riviera.jpg?itok=HuK97L_j",
+ "image_page_url": "https://www.yonder.fr/hotels/openings/hotel-sax-riviera-antibes-2028",
+ "image_credit": "SAX group projection, via Yonder.fr (hotel opening 2028)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Rooftop pool deck loungers",
+   "polygon": [
+    [
+     0.3545,
+     0.3159
+    ],
+    [
+     0.3636,
+     0.2747
+    ],
+    [
+     0.7182,
+     0.261
+    ],
+    [
+     0.7136,
+     0.2949
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate: lounger row along the rooftop pool; no scale on the rendering",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "600 ÷ (130 × 0.85 × 1.0) = 5.4 → 6",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.3818,
+     "y": 0.2747,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4455,
+     "y": 0.272,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.5091,
+     "y": 0.2692,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.5727,
+     "y": 0.2665,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.6364,
+     "y": 0.2647,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.7,
+     "y": 0.2628,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Rooftop bar under the pergola",
+   "polygon": [
+    [
+     0.5364,
+     0.3571
+    ],
+    [
+     0.7545,
+     0.3114
+    ],
+    [
+     0.8,
+     0.3205
+    ],
+    [
+     0.7909,
+     0.3755
+    ],
+    [
+     0.6,
+     0.4304
+    ],
+    [
+     0.5455,
+     0.4121
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate: area under the pergola roof; no scale on the rendering",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 5,
+   "calc": "600 ÷ (130 × 1.0 × 1.0) = 4.6 → 5",
+   "mount": "pergola beam",
+   "heaters": [
+    {
+     "x": 0.5636,
+     "y": 0.3663,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6273,
+     "y": 0.3526,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6909,
+     "y": 0.3388,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7545,
+     "y": 0.3251,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6545,
+     "y": 0.3938,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Rooftop restaurant terrace (open, along the planted parapet)",
+   "polygon": [
+    [
+     0.6,
+     0.4304
+    ],
+    [
+     0.7909,
+     0.3755
+    ],
+    [
+     0.9182,
+     0.3617
+    ],
+    [
+     0.9273,
+     0.3846
+    ],
+    [
+     0.7545,
+     0.4762
+    ],
+    [
+     0.6364,
+     0.5266
+    ],
+    [
+     0.5818,
+     0.5128
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate: dining tables between the pergola and the parapet; no scale on the rendering",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 11,
+   "calc": "1200 ÷ (130 × 0.85 × 1.0) = 10.9 → 11",
+   "mount": "post along the parapet planters",
+   "heaters": [
+    {
+     "x": 0.6,
+     "y": 0.5128,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.6518,
+     "y": 0.4918,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.7027,
+     "y": 0.4698,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.7545,
+     "y": 0.4487,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.8064,
+     "y": 0.4277,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.8573,
+     "y": 0.4057,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.9091,
+     "y": 0.3846,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.8182,
+     "y": 0.3681,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8727,
+     "y": 0.3681,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7182,
+     "y": 0.4167,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6545,
+     "y": 0.4414,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 22,
+ "confidence": "low",
+ "notes": "Marketing projection only (no plan or scale); areas are estimates of the seating shown. Coastal variant chosen for the seafront Antibes location. Mild climate. The ground-floor restaurant terrace is not shown in this view."
+}

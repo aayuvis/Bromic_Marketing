@@ -1,0 +1,186 @@
+{
+ "id": "nashville-1740-division",
+ "name": "1740 Division",
+ "city": "nashville",
+ "market": "us",
+ "image": "nashville-1740-division.jpg",
+ "image_kind": "aerial",
+ "image_source_url": "https://res.cloudinary.com/wp-prd/images/f_auto,q_auto/v1790198914/Marston-Music-Row-3840x2160-05/Marston-Music-Row-3840x2160-05.jpg",
+ "image_page_url": "https://norr.com/project/1740-division-st/",
+ "image_credit": "NORR project photograph, Marston Music Row (1740 Division St) roof deck from above (cropped)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Louvred pergola cabana beside the pool",
+   "polygon": [
+    [
+     0.3,
+     0.58
+    ],
+    [
+     0.41,
+     0.58
+    ],
+    [
+     0.41,
+     0.82
+    ],
+    [
+     0.3,
+     0.82
+    ]
+   ],
+   "area_ft2": 670,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 7,
+   "calc": "670 ÷ (130 × 1.0 × 0.85) = 6.1 → 7",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.3183,
+     "y": 0.62,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.355,
+     "y": 0.62,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3183,
+     "y": 0.7,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.355,
+     "y": 0.7,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3917,
+     "y": 0.7,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.355,
+     "y": 0.78,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3917,
+     "y": 0.78,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Rooftop lounge terrace (central paved court)",
+   "polygon": [
+    [
+     0.51,
+     0.47
+    ],
+    [
+     0.69,
+     0.47
+    ],
+    [
+     0.69,
+     0.69
+    ],
+    [
+     0.51,
+     0.69
+    ]
+   ],
+   "area_ft2": 1330,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 13,
+   "calc": "1330 ÷ (143 × 0.85 × 0.85) = 12.9 → 13",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.5154,
+     "y": 0.499,
+     "angle_deg": 25
+    },
+    {
+     "x": 0.5154,
+     "y": 0.5438,
+     "angle_deg": 12
+    },
+    {
+     "x": 0.5154,
+     "y": 0.5887,
+     "angle_deg": 357
+    },
+    {
+     "x": 0.5154,
+     "y": 0.6335,
+     "angle_deg": 343
+    },
+    {
+     "x": 0.5154,
+     "y": 0.6783,
+     "angle_deg": 331
+    },
+    {
+     "x": 0.5552,
+     "y": 0.6834,
+     "angle_deg": 312
+    },
+    {
+     "x": 0.6,
+     "y": 0.6834,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6448,
+     "y": 0.6834,
+     "angle_deg": 228
+    },
+    {
+     "x": 0.6846,
+     "y": 0.6783,
+     "angle_deg": 209
+    },
+    {
+     "x": 0.6846,
+     "y": 0.6335,
+     "angle_deg": 197
+    },
+    {
+     "x": 0.6846,
+     "y": 0.5887,
+     "angle_deg": 183
+    },
+    {
+     "x": 0.6846,
+     "y": 0.5438,
+     "angle_deg": 168
+    },
+    {
+     "x": 0.6846,
+     "y": 0.499,
+     "angle_deg": 155
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 20,
+ "confidence": "medium",
+ "notes": "NORR photograph of the finished roof (the 1740-division-st page is NORR's Marston Music Row, 20 storeys). Areas are estimates: taking the pool at about 14 m long gives about 20 px/m, so the louvred cabana is about 62 m² (670 ft²) and the central lounge court about 123 m² (1,330 ft²). Cabana: seven Tungsten 4 kW surface-mounted to the louvre beams. Lounge court: thirteen Platinum 4500W on the walls of the two roof amenity blocks and the planter edge. The open pool deck itself is left unheated."
+}

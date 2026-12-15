@@ -1,0 +1,125 @@
+{
+ "id": "providence-us4-pvd-bellevue-hotel",
+ "name": "The Bellevue Hotel (91 keys, Bellevue Ave, Newport)",
+ "city": "providence-newport",
+ "market": "us",
+ "image": "providence-us4-pvd-bellevue-hotel.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://symphony.cdn.tambourine.com/procaccanti-companies/media/procaccianti--bellevue-approvals-685429cc8a9fb.pdf",
+ "image_page_url": "https://www.hospitalitynet.org/announcement/41012792/procaccianti-companies-secures-final-approvals-for-the-bellevue-hotel-in-newport-rhode-island",
+ "image_credit": "\"Event Garden\" rendering, Procaccianti Companies / Centerbrook (from Procaccianti's approvals release PDF); caption band cropped",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Event garden dining (paved court in view)",
+   "polygon": [
+    [
+     0.163,
+     1
+    ],
+    [
+     0.8,
+     1
+    ],
+    [
+     0.792,
+     0.766
+    ],
+    [
+     0.725,
+     0.757
+    ],
+    [
+     0.275,
+     0.757
+    ],
+    [
+     0.15,
+     0.785
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.595,
+   "count": 13,
+   "calc": "1,000 ÷ (215 × 0.85 × 0.7) = 7.8; seats 50 ÷ 4 = 13 → 13",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.215,
+     "y": 0.8,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3,
+     "y": 0.785,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.45,
+     "y": 0.775,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.585,
+     "y": 0.775,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7,
+     "y": 0.785,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.76,
+     "y": 0.8,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.23,
+     "y": 0.9,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4,
+     "y": 0.88,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.53,
+     "y": 0.88,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.65,
+     "y": 0.9,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.32,
+     "y": 0.97,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.96,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.68,
+     "y": 0.97,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 50
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "Procaccianti's rendering of the event garden, the open court inside the three wings. Press reports an additional 5,000 gross ft² for the exterior court; the paved dining area in view is estimated at about 1,000 ft² (about 50 seats at 20 ft² a seat), labelled an estimate. Open court, no fixed cover, so freestanding gas: area gives 8 heaters, the 4-seats-a-heater rule gives 13, so 13. If the arcade along the back wing is used for seating, wall-mounted Platinum under it would cut the freestanding count. Newport winters taken as cold. Positions are pictured for count only; confirm on the approved site plan."
+}

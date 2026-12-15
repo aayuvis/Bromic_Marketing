@@ -1,0 +1,77 @@
+{
+ "id": "prague-cee-rezidence-na-plzence",
+ "name": "Rezidence Na Plzeňce",
+ "city": "prague",
+ "market": "cee",
+ "image": "prague-cee-rezidence-na-plzence.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://praha.camp/img/cache/2880/ec94f512f1cf27a3067d1fdb27755d6493c5e884f6505006a9dba89056e58224",
+ "image_page_url": "https://praha.camp/en/prague-tomorrow/project/rezidence-na-plzence",
+ "image_credit": "Investor's / architect's visualisation as published on CAMP's Praha zítra? project record (Prague Institute of Planning and Development)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Corner loggias (five in view, one per floor)",
+   "polygon": [
+    [
+     0.5878,
+     0.1589
+    ],
+    [
+     0.6819,
+     0.1589
+    ],
+    [
+     0.6819,
+     0.6783
+    ],
+    [
+     0.5878,
+     0.6783
+    ]
+   ],
+   "area_ft2": 485,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 5,
+   "calc": "485 ÷ (130 × 1.1 × 0.7) = 4.8 → 5",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.6323,
+     "y": 0.1828,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6323,
+     "y": 0.2894,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6323,
+     "y": 0.3928,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6323,
+     "y": 0.5,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6323,
+     "y": 0.6033,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer (one per loggia) + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "low",
+ "notes": "Street rendering, no scale. The research zone is 'terraces'; the rendering shows a stack of curved corner loggias (five in view) and a roof terrace with a railing at the top (not sized). Each corner loggia estimated at about 97 ft² (about 4.5 m of curved frontage by 2 m deep), so five are 485 ft². Loggias are covered by the slab above; Prague winter evenings treated as cold. One Tungsten recessed in each loggia ceiling (one per apartment; each has its own controller). Indicative only."
+}

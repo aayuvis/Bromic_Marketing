@@ -1,0 +1,92 @@
+{
+ "id": "kansas-black-veatch-world-headquarters",
+ "name": "Black & Veatch world headquarters",
+ "city": "kansas-city",
+ "market": "us",
+ "image": "kansas-black-veatch-world-headquarters.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/ra4n3chqj29u/6WxpasUVWZRJoD1XLrt6Xp/434893903c8470b82ff17e1e2661b294/Courtyard_3.png",
+ "image_page_url": "https://www.bv.com/about-us/kansas-city",
+ "image_credit": "Black & Veatch rendering \"BV new world headquarters courtyard\" (bv.com)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Courtyard café seating under the tree grove",
+   "polygon": [
+    [
+     0.5,
+     0.77
+    ],
+    [
+     0.95,
+     0.77
+    ],
+    [
+     0.98,
+     1
+    ],
+    [
+     0.48,
+     1
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.595,
+   "count": 8,
+   "calc": "1000 ÷ (215 × 0.85 × 0.7) = 7.8 → 8",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.5217,
+     "y": 0.8275,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6883,
+     "y": 0.8275,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7717,
+     "y": 0.8275,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9383,
+     "y": 0.8275,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5217,
+     "y": 0.9425,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6883,
+     "y": 0.9425,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7717,
+     "y": 0.9425,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9383,
+     "y": 0.9425,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat On/Off + Bromic Smart-Heat app",
+   "seats": 24
+  }
+ ],
+ "total_heaters": 8,
+ "confidence": "low",
+ "notes": "Company rendering of the new HQ courtyard: café tables and bench seating under a tree grove, open to the sky and away from the facades. The seating area is about 93 m² (1,000 ft², estimate) with about six tables of four. No structure to mount on, so freestanding gas: 1,000 ÷ (215 × 0.85 × 0.7) = 7.8 → 8 (more than the 6 the seats need). Kansas City evenings are cold (factor 0.7). The office terraces are not shown in a usable view."
+}

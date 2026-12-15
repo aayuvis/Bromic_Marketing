@@ -1,0 +1,141 @@
+{
+ "id": "munich-arena",
+ "name": "Munich Arena",
+ "city": "munich",
+ "market": "de",
+ "image": "munich-arena.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://populous.com/uploads/2025/05/Munich-Arena_2-1200x900-c-center.jpg",
+ "image_page_url": "https://populous.com/project/muccc-arena",
+ "image_credit": "Munich Arena entrance rendering (Populous)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Covered entrance queuing under the concourse overhang",
+   "polygon": [
+    [
+     0.375,
+     0.6167
+    ],
+    [
+     0.8333,
+     0.6167
+    ],
+    [
+     0.8333,
+     0.6667
+    ],
+    [
+     0.8208,
+     0.7111
+    ],
+    [
+     0.375,
+     0.7111
+    ]
+   ],
+   "area_ft2": 2000,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.77,
+   "count": 17,
+   "calc": "2000 ÷ (160 × 1.1 × 0.7) = 16.2 → 17",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.3833,
+     "y": 0.6089,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4375,
+     "y": 0.6089,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4917,
+     "y": 0.6089,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5458,
+     "y": 0.6089,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6,
+     "y": 0.6089,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6542,
+     "y": 0.6089,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7083,
+     "y": 0.6089,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7625,
+     "y": 0.6089,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8167,
+     "y": 0.6089,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4083,
+     "y": 0.6289,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4631,
+     "y": 0.6289,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5178,
+     "y": 0.6289,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5726,
+     "y": 0.6289,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6273,
+     "y": 0.6289,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6821,
+     "y": 0.6289,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7368,
+     "y": 0.6289,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7916,
+     "y": 0.6289,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 17,
+ "confidence": "low",
+ "notes": "Populous's rendering of the main entrance: the concourse above cantilevers over the doors, giving a covered queuing strip in front of the glazed entrance. Tungsten 6000W recessed in the soffit in two rows over the queue lanes. The beer garden named in research is not shown and is not laid out here. Area is an estimate (about 100 ft of frontage by 20 ft under cover); no scale on the render."
+}

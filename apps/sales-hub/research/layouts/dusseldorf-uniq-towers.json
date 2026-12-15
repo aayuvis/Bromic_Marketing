@@ -1,0 +1,131 @@
+{
+ "id": "dusseldorf-uniq-towers",
+ "name": "UNIQ TOWERS",
+ "city": "dusseldorf",
+ "market": "de",
+ "image": "dusseldorf-uniq-towers.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.uniqtowers.com/wp-content/uploads/2022/05/uniq-towers-buerogebaeude-einer-neuen-generation-am-medienhafen-duesseldorf-schmal.jpg",
+ "image_page_url": "https://www.uniqtowers.com/",
+ "image_credit": "Rendering © MOMENI Group, uniqtowers.com",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Ground-floor gastronomy terrace on the public plaza (parasols)",
+   "polygon": [
+    [
+     0,
+     0.74
+    ],
+    [
+     0.1,
+     0.72
+    ],
+    [
+     0.45,
+     0.72
+    ],
+    [
+     0.43,
+     0.97
+    ],
+    [
+     0,
+     0.97
+    ]
+   ],
+   "area_ft2": 1400,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.7225,
+   "count": 15,
+   "calc": "1400 ÷ (215 × 0.85 × 0.85) = 9.0 → 10; seats 60 ÷ 4 = 15 → 15",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.0281,
+     "y": 0.7825,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0844,
+     "y": 0.7825,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1406,
+     "y": 0.7825,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1969,
+     "y": 0.7825,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2531,
+     "y": 0.7825,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3094,
+     "y": 0.7825,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3656,
+     "y": 0.7825,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0281,
+     "y": 0.9075,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0844,
+     "y": 0.9075,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1406,
+     "y": 0.9075,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1969,
+     "y": 0.9075,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2531,
+     "y": 0.9075,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3094,
+     "y": 0.9075,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3656,
+     "y": 0.9075,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4219,
+     "y": 0.9075,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat On/Off + Bromic Smart-Heat app",
+   "seats": 60
+  }
+ ],
+ "total_heaters": 15,
+ "confidence": "low",
+ "notes": "Developer rendering of the plaza (half the site is public squares; gastronomy at ground floor). About 15 tables of four (60 seats) under parasols on roughly 130 m² (1,400 ft², estimate). No fixed structure, so freestanding gas, sized by seats (60 ÷ 4 = 15). The four roof terraces are not shown in a usable view and are left out."
+}

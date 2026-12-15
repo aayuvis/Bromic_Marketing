@@ -1,0 +1,155 @@
+{
+ "id": "prague-cee-vila-eleve",
+ "name": "Vila Élevé",
+ "city": "prague",
+ "market": "cee",
+ "image": "prague-cee-vila-eleve.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://praha.camp/img/cache/2880/65384678b2eed66b4b7bbaec407d09d0a8a64f18af7a6382bbc424a469eb441a",
+ "image_page_url": "https://praha.camp/en/prague-tomorrow/project/vila-eleve",
+ "image_credit": "OTA atelier for Delta PD, rendering (CAMP, Prague Tomorrow? project record)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Garden terrace under the louvred pergola (ground floor)",
+   "polygon": [
+    [
+     0.25,
+     0.7543
+    ],
+    [
+     0.3871,
+     0.7543
+    ],
+    [
+     0.3871,
+     0.875
+    ],
+    [
+     0.25,
+     0.875
+    ]
+   ],
+   "area_ft2": 110,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 0.7,
+   "count": 2,
+   "calc": "110 ÷ (100 × 1.0 × 0.7) = 1.6 → 2",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.2871,
+     "y": 0.765,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3543,
+     "y": 0.765,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Penthouse terrace under the pergola",
+   "polygon": [
+    [
+     0.625,
+     0.2957
+    ],
+    [
+     0.6914,
+     0.2957
+    ],
+    [
+     0.6914,
+     0.3486
+    ],
+    [
+     0.625,
+     0.3486
+    ]
+   ],
+   "area_ft2": 130,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 0.7,
+   "count": 2,
+   "calc": "130 ÷ (100 × 1.0 × 0.7) = 1.9 → 2",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.6436,
+     "y": 0.3064,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.675,
+     "y": 0.3064,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Stepped terrace, first floor (west)",
+   "polygon": [
+    [
+     0.1414,
+     0.69
+    ],
+    [
+     0.2793,
+     0.69
+    ],
+    [
+     0.2793,
+     0.7186
+    ],
+    [
+     0.1414,
+     0.7186
+    ]
+   ],
+   "area_ft2": 160,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 3400W",
+   "coverage_ft2": 108,
+   "factor": 0.595,
+   "count": 3,
+   "calc": "160 ÷ (108 × 0.85 × 0.7) = 2.5 → 3",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.2129,
+     "y": 0.6664,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2414,
+     "y": 0.6664,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2707,
+     "y": 0.6664,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Rendering without a scale; sizes estimated from the window bays (about 4 m across the central glazing): the ground-floor pergola terrace about 3.3 × 3 m, the penthouse pergola terrace about 12 m², and the occupied first-floor stepped terrace about 15 m². The other stepped terraces and roof gardens are private and not sized. Tungsten surface-mounted on the pergola frames; Platinum on the wall above the stepped terrace. Prague winter evenings taken as cold."
+}

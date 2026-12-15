@@ -1,0 +1,91 @@
+{
+ "id": "kansas-morningstar-senior-living-of-leawood",
+ "name": "MorningStar Senior Living of Leawood",
+ "city": "kansas-city",
+ "market": "us",
+ "image": "kansas-morningstar-senior-living-of-leawood.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.johnsoncountypost.com/wp-content/uploads/2023/12/MorningStar-Leawood.jpg",
+ "image_page_url": "https://johnsoncountypost.com/?p=219168",
+ "image_credit": "MorningStar Senior Living of Leawood rendering shown to the Leawood Planning Commission, via Johnson County Post",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Outdoor dining patio under the pergola roof",
+   "polygon": [
+    [
+     0.0696,
+     0.4972
+    ],
+    [
+     0.2532,
+     0.4839
+    ],
+    [
+     0.2595,
+     0.6357
+    ],
+    [
+     0.1139,
+     0.6546
+    ],
+    [
+     0.0696,
+     0.6262
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 7,
+   "calc": "600 ÷ (130 × 1.0 × 0.7) = 6.6 → 7",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.0911,
+     "y": 0.5047,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1418,
+     "y": 0.5009,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1924,
+     "y": 0.4972,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.243,
+     "y": 0.4934,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1165,
+     "y": 0.5313,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1671,
+     "y": 0.5275,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2177,
+     "y": 0.5237,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 20
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Rendering shown at the planning stage; the dining patio is under the roofed pergola at the left of the building. About 600 ft² is an estimate from the rendering (no site plan found). Heaters surface-mounted under the pergola roof in two staggered rows; for residents, a Dimmer allows gentle heat. Grilling area and butterfly garden not shown. Indicative only."
+}

@@ -1,0 +1,99 @@
+{
+ "id": "oslo-eu4-torggata-bad-venue",
+ "name": "Torggata Bad – concert, food-hall and conference venue (Oslo Street Food building)",
+ "city": "oslo",
+ "market": "no",
+ "image": "oslo-eu4-torggata-bad-venue.jpg",
+ "image_kind": "site plan",
+ "image_source_url": "https://innsyn.pbe.oslo.kommune.no/saksinnsyn/showfile.asp?jno=2025543426&fileid=11858903",
+ "image_page_url": "https://innsyn.pbe.oslo.kommune.no/saksinnsyn/casedet.asp?mode=all&caseno=202550395",
+ "image_credit": "Situasjonsplan for Torggata 16 outdoor serving, Mellbye Arkitektur Interiør, on Plan- og bygningsetaten's base map (case 2025/50395, revised 29.04.2025)",
+ "scale_known": true,
+ "image_width_ft": 173.6,
+ "image_height_ft": 157.1,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Winter outdoor serving along the Torggata facade (blue)",
+   "polygon": [
+    [
+     0.2143,
+     0.6947
+    ],
+    [
+     0.4798,
+     0.3197
+    ],
+    [
+     0.5244,
+     0.3583
+    ],
+    [
+     0.2589,
+     0.7333
+    ]
+   ],
+   "area_ft2": 754,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 9,
+   "calc": "754 ÷ (143 × 0.85 × 0.7) = 8.9 → 9",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.2328,
+     "y": 0.6771,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2623,
+     "y": 0.6355,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2918,
+     "y": 0.5938,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3213,
+     "y": 0.5521,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3508,
+     "y": 0.5105,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3803,
+     "y": 0.4688,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4098,
+     "y": 0.4271,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4393,
+     "y": 0.3855,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4688,
+     "y": 0.3438,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "medium",
+ "notes": "Site plan from the outdoor-serving case: blue is the winter boundary, red the summer one. The winter strip is dimensioned 23,355 × 3,000 mm (70 m², ~754 ft²); the short return at its north end is left out. Open to the sky on the pavement, so Platinum 4500W on the Torggata 16 facade above the serving area, evenly along the strip and tilted toward the street. Oslo winter evenings taken as cold. The summer extension (32,830 mm strip and the 7,400 mm corner) is not sized, and the event spill-out area is not shown on any published plan. Facade fixings need the Byantikvaren's agreement (heritage consultation on file)."
+}

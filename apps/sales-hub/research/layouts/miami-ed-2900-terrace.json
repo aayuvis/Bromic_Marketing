@@ -1,0 +1,121 @@
+{
+ "id": "miami-ed-2900-terrace",
+ "name": "2900 Terrace",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-ed-2900-terrace.jpg",
+ "image_kind": "render",
+ "image_source_url": "https://floridayimby.com/wp-content/uploads/2025/11/Oak-Row_v04_14.11.2023_modified-scaled.jpg",
+ "image_page_url": "https://floridayimby.com/2025/11/oak-row-equities-and-lndmrk-development-break-ground-on-2900-terrace-in-miamis-edgewater-neighborhood.html",
+ "image_credit": "Rendering: Oak Row Equities and LNDMRK Development, via Florida YIMBY",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Plaza cafe seating under umbrellas",
+   "polygon": [
+    [
+     0.1786,
+     0.523
+    ],
+    [
+     0.2214,
+     0.5102
+    ],
+    [
+     0.2964,
+     0.5676
+    ],
+    [
+     0.3857,
+     0.6186
+    ],
+    [
+     0.3786,
+     0.6633
+    ],
+    [
+     0.3143,
+     0.6633
+    ],
+    [
+     0.2893,
+     0.7015
+    ],
+    [
+     0.2357,
+     0.6952
+    ],
+    [
+     0.2,
+     0.6696
+    ],
+    [
+     0.1821,
+     0.6122
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 9,
+   "calc": "1200 ÷ (160 × 0.85 × 1.0) = 8.8 → 9",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.2107,
+     "y": 0.5485,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2357,
+     "y": 0.5804,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2679,
+     "y": 0.5804,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2464,
+     "y": 0.6224,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2143,
+     "y": 0.6531,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2857,
+     "y": 0.6314,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3071,
+     "y": 0.6441,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.35,
+     "y": 0.6441,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2643,
+     "y": 0.6824,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Laid out on the developer's aerial rendering of the ground-floor plaza, not a drawing. About ten umbrella tables of four sit in the plaza beside the restaurant frontage: roughly 110 m2 of seating with its aisles, estimated from the tables and people in the render. Open to the sky (umbrellas only), so cover 0.85. Tungsten 6 kW on posts set between the umbrellas, not under them. Miami winter evenings: mild. Freestanding gas would need about 15 heaters for 60 seats, so electric on posts is shown. The podium pool deck and cabanas at the top of the picture are not sized here."
+}

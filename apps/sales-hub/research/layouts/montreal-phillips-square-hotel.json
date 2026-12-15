@@ -1,0 +1,122 @@
+{
+ "id": "montreal-phillips-square-hotel",
+ "name": "Square Phillips phase 3 hotel (Oktodev)",
+ "city": "montreal",
+ "market": "ca",
+ "image": "montreal-phillips-square-hotel.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://squall.nyc3.digitaloceanspaces.com/media/posts/2026092312-oktodev-hotel.jpg",
+ "image_page_url": "https://renx.ca/oktodev-to-build-90m-luxury-hotel-in-final-phase-of-montreals-square-phillips",
+ "image_credit": "Project rendering (Oktodev), via RENX",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Rooftop café-terrasse, 14th-floor roof (assumed area)",
+   "polygon": [
+    [
+     0.375,
+     0.4
+    ],
+    [
+     0.58,
+     0.4
+    ],
+    [
+     0.58,
+     0.445
+    ],
+    [
+     0.375,
+     0.445
+    ]
+   ],
+   "area_ft2": 1300,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 14,
+   "calc": "1,300 ÷ (160 × 0.85 × 0.7) = 13.7 → 14",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.385,
+     "y": 0.405,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.399,
+     "y": 0.405,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.413,
+     "y": 0.405,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.428,
+     "y": 0.405,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.442,
+     "y": 0.405,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.456,
+     "y": 0.405,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.47,
+     "y": 0.405,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.485,
+     "y": 0.405,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.499,
+     "y": 0.405,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.513,
+     "y": 0.405,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.527,
+     "y": 0.405,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.542,
+     "y": 0.405,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.556,
+     "y": 0.405,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.57,
+     "y": 0.405,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 14,
+ "confidence": "low",
+ "notes": "Dusk rendering of the hotel (outlined in white) in its block. The rooftop café-terrasse approved for the 14th-floor roof (Ville-Marie dossier 1267303005) reads as the planted strip in front of the set-back glazed top storey; at this distance its layout cannot be seen. No scale and no published area: the terrace is assumed at about 120 m2 (1,300 ft2) and treated as open, per the research zone (the roof slab's overhang may give part of it cover). Tungsten 6000W heaters wall-mounted at the head of the glazed top storey, under the slab edge, facing out over the tables. Montreal treated as cold. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

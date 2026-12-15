@@ -1,0 +1,264 @@
+{
+ "id": "nashville-hoxton-nashville",
+ "name": "The Hoxton, Nashville",
+ "city": "nashville",
+ "market": "us",
+ "image": "nashville-hoxton-nashville.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.sleepermagazine.com/wp-content/uploads/2025/05/The-Hoxton-Nashville-Rooftop.jpg",
+ "image_page_url": "https://www.sleepermagazine.com/stories/projects/ennismore-sets-sights-on-nashville-for-the-hoxton/",
+ "image_credit": "Rendering courtesy of Ennismore, published by Sleeper",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Eighth-floor bar lounge under the louvred pergola",
+   "polygon": [
+    [
+     0.1,
+     0.0107
+    ],
+    [
+     0.3571,
+     0.0429
+    ],
+    [
+     0.3714,
+     0.1072
+    ],
+    [
+     0.3143,
+     0.2465
+    ],
+    [
+     0.2143,
+     0.2572
+    ],
+    [
+     0.1429,
+     0.2036
+    ]
+   ],
+   "area_ft2": 875,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 8,
+   "calc": "875 ÷ (130 × 1.0 × 0.85) = 7.9 → 8",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.1357,
+     "y": 0.0643,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1857,
+     "y": 0.0429,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2357,
+     "y": 0.0536,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2929,
+     "y": 0.0643,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1643,
+     "y": 0.1608,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2143,
+     "y": 0.1501,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2643,
+     "y": 0.1393,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3143,
+     "y": 0.1501,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Poolside restaurant dining tables (east of the pool)",
+   "polygon": [
+    [
+     0.4571,
+     0.2144
+    ],
+    [
+     0.5429,
+     0.1929
+    ],
+    [
+     0.6857,
+     0.268
+    ],
+    [
+     0.6714,
+     0.3537
+    ],
+    [
+     0.5714,
+     0.3537
+    ],
+    [
+     0.4714,
+     0.3108
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7225,
+   "count": 7,
+   "calc": "800 ÷ (160 × 0.85 × 0.85) = 6.9 → 7",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.4857,
+     "y": 0.2465,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5429,
+     "y": 0.2251,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6143,
+     "y": 0.2572,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6643,
+     "y": 0.3001,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.5143,
+     "y": 0.3108,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5714,
+     "y": 0.3215,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6286,
+     "y": 0.3376,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Events terrace on the lower roof (umbrella tables)",
+   "polygon": [
+    [
+     0.1,
+     0.4287
+    ],
+    [
+     0.1714,
+     0.418
+    ],
+    [
+     0.2429,
+     0.6002
+    ],
+    [
+     0.25,
+     0.686
+    ],
+    [
+     0.1786,
+     0.6967
+    ],
+    [
+     0.1357,
+     0.5573
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 9,
+   "calc": "900 ÷ (143 × 0.85 × 0.85) = 8.7 → 9",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1821,
+     "y": 0.4287,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.19,
+     "y": 0.4598,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.1986,
+     "y": 0.4909,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2064,
+     "y": 0.5209,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2143,
+     "y": 0.552,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2221,
+     "y": 0.5831,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.23,
+     "y": 0.6131,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2386,
+     "y": 0.6442,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2464,
+     "y": 0.6752,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 24,
+ "confidence": "low",
+ "notes": "Laid out on the published rooftop rendering, not a scaled drawing. Areas are estimates read from the umbrellas (about 9 ft across), loungers and tables. The pergola bar is partly covered, so Tungsten 4 kW on the pergola beams; the poolside dining tables have no structure, so Tungsten 6 kW on slim posts among the umbrellas (freestanding gas is not a fit on an eighth-floor pool deck); the lower events terrace is open with Platinum along the brick wall it backs onto. Loungers around the pool are left unheated. Nashville heating evenings treated as cool. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

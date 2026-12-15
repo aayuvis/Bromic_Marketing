@@ -1,0 +1,177 @@
+{
+ "id": "sacramento-us4-sac-srfc-stadium",
+ "name": "Sacramento Republic FC stadium, Railyards (20,000 seats)",
+ "city": "sacramento",
+ "market": "us",
+ "image": "sacramento-us4-sac-srfc-stadium.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://sfyimby.com/wp-content/uploads/2026/03/Sacramento-Republic-FC-stadium-aerial-view-rendering-by-MANICA.jpg",
+ "image_page_url": "https://sfyimby.com/2026/03/new-building-permits-filed-for-sacramento-soccer-stadium.html",
+ "image_credit": "Sacramento Republic FC stadium aerial rendering by MANICA (via SFYIMBY)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Supporters plaza: picnic-table seating beside the lawn",
+   "polygon": [
+    [
+     0.7664,
+     0.7728
+    ],
+    [
+     0.89,
+     0.7602
+    ],
+    [
+     0.9,
+     0.8553
+    ],
+    [
+     0.7736,
+     0.8617
+    ]
+   ],
+   "area_ft2": 2000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.7225,
+   "count": 25,
+   "calc": "2000 ÷ (215 × 0.85 × 0.85) = 12.9 → 13; seats 100 ÷ 4 = 25 → 25",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.7736,
+     "y": 0.7766,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7886,
+     "y": 0.7766,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8036,
+     "y": 0.7766,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8186,
+     "y": 0.7766,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8329,
+     "y": 0.7766,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8479,
+     "y": 0.7766,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8629,
+     "y": 0.7766,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8779,
+     "y": 0.7766,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7736,
+     "y": 0.8109,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7886,
+     "y": 0.8109,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8036,
+     "y": 0.8109,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8186,
+     "y": 0.8109,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8329,
+     "y": 0.8109,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8479,
+     "y": 0.8109,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8629,
+     "y": 0.8109,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8779,
+     "y": 0.8109,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8929,
+     "y": 0.8109,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7736,
+     "y": 0.8452,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7886,
+     "y": 0.8452,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8036,
+     "y": 0.8452,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8186,
+     "y": 0.8452,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8329,
+     "y": 0.8452,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8479,
+     "y": 0.8452,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8629,
+     "y": 0.8452,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8779,
+     "y": 0.8452,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat On/Off + Bromic Smart-Heat app",
+   "seats": 100
+  }
+ ],
+ "total_heaters": 25,
+ "confidence": "low",
+ "notes": "MANICA's aerial shows the supporters plaza at the stadium's south-east corner, with a lawn and a cluster of picnic tables. Only the table cluster is heated: about 2,000 ft² and 100 seats, an estimate from the render (no scale). Open with no structure, so freestanding gas; the seat rule (100 ÷ 4 = 25) sets the count. The suite and club terraces under the roof edge are not visible in this view: size them from the permit drawings."
+}

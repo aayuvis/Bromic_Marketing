@@ -1,0 +1,110 @@
+{
+ "id": "fukuoka-hakata-shin-mitsui-building-rebuild",
+ "name": "Hakata Shin-Mitsui Building rebuild",
+ "city": "fukuoka",
+ "market": "jp",
+ "image": "fukuoka-hakata-shin-mitsui-building-rebuild.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.city.fukuoka.lg.jp/jutaku-toshi/kaihatsu/toshi/documents/260603_shinmitui_release.pdf",
+ "image_page_url": "https://www.city.fukuoka.lg.jp/jutaku-toshi/kaihatsu/toshi/HAKATA_CONNECTED.html",
+ "image_credit": "Rooftop lounge image perspective (Mitsui Fudosan / SMBC release, 3 June 2026, page 3), via City of Fukuoka",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Tenant rooftop lounge deck",
+   "polygon": [
+    [
+     0.206,
+     0.8049
+    ],
+    [
+     0.3159,
+     0.639
+    ],
+    [
+     0.4533,
+     0.5244
+    ],
+    [
+     0.6593,
+     0.4634
+    ],
+    [
+     0.8104,
+     0.4585
+    ],
+    [
+     0.8242,
+     0.8049
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 10,
+   "calc": "1000 ÷ (143 × 0.85 × 0.85) = 9.7 → 10",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.2404,
+     "y": 0.7317,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3159,
+     "y": 0.6463,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3984,
+     "y": 0.5659,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4876,
+     "y": 0.5171,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5769,
+     "y": 0.4829,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6662,
+     "y": 0.4683,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7486,
+     "y": 0.4634,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8036,
+     "y": 0.5244,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8104,
+     "y": 0.639,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8104,
+     "y": 0.7439,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Release perspective of the tenants-only rooftop lounge (timber deck, benches, glass balustrade) on the 13-storey office (site 1,960 m², completion 2028). The deck's size is not published; 1,000 ft² is an estimate of the seating part. No roof over it, so Platinum on posts at the balustrade line, aimed inwards. Floor balconies (one per floor) and the ground plaza are other zones; the image is the developer's image perspective, subject to change."
+}

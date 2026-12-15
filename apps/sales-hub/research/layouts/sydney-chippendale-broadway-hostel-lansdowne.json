@@ -1,0 +1,283 @@
+{
+ "id": "sydney-chippendale-broadway-hostel-lansdowne",
+ "name": "184-200 Broadway hostel and Lansdowne Hotel rooftop",
+ "city": "sydney",
+ "market": "au",
+ "image": "sydney-chippendale-broadway-hostel-lansdowne.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://meetings.cityofsydney.nsw.gov.au/documents/s96899/Development%20Application%20184-200%20Broadway%20Chippendale%20-%20D20241165.pdf",
+ "image_page_url": "https://meetings.cityofsydney.nsw.gov.au/documents/s96899/Development%20Application%20184-200%20Broadway%20Chippendale%20-%20D20241165.pdf",
+ "image_credit": "Proposed level 5 plan (Figure 11), City of Sydney Local Planning Panel report D/2024/1165, 20 August 2025; drawings by Durbach Block Jaggers",
+ "scale_known": true,
+ "image_width_ft": 190.2,
+ "image_height_ft": 136,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Rooftop bar garden: paved dining terrace (north strip and west curve)",
+   "polygon": [
+    [
+     0.1237,
+     0.1153
+    ],
+    [
+     0.7997,
+     0.1153
+    ],
+    [
+     0.7997,
+     0.2514
+    ],
+    [
+     0.3561,
+     0.2514
+    ],
+    [
+     0.3561,
+     0.3749
+    ],
+    [
+     0.3133,
+     0.3979
+    ],
+    [
+     0.1979,
+     0.3979
+    ],
+    [
+     0.1319,
+     0.346
+    ],
+    [
+     0.1237,
+     0.2307
+    ]
+   ],
+   "area_ft2": 3180,
+   "area_basis": "scale bar",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7225,
+   "count": 28,
+   "calc": "3180 ÷ (160 × 0.85 × 0.85) = 27.5 → 28",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.1566,
+     "y": 0.1269,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2135,
+     "y": 0.1269,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2704,
+     "y": 0.1269,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3273,
+     "y": 0.1269,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3842,
+     "y": 0.1269,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4411,
+     "y": 0.1269,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4979,
+     "y": 0.1269,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5548,
+     "y": 0.1269,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6117,
+     "y": 0.1269,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6686,
+     "y": 0.1269,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7255,
+     "y": 0.1269,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7832,
+     "y": 0.1269,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3875,
+     "y": 0.2422,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4312,
+     "y": 0.2422,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4749,
+     "y": 0.2422,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5194,
+     "y": 0.2422,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5631,
+     "y": 0.2422,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6068,
+     "y": 0.2422,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6513,
+     "y": 0.2422,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.695,
+     "y": 0.2422,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.7387,
+     "y": 0.2422,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.7832,
+     "y": 0.2422,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.136,
+     "y": 0.1845,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.136,
+     "y": 0.2595,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1525,
+     "y": 0.3345,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.2061,
+     "y": 0.3864,
+     "angle_deg": 300
+    },
+    {
+     "x": 0.2721,
+     "y": 0.3899,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3421,
+     "y": 0.346,
+     "angle_deg": 220
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Bar terrace under the awning (east strip)",
+   "polygon": [
+    [
+     0.8038,
+     0.173
+    ],
+    [
+     0.8533,
+     0.173
+    ],
+    [
+     0.8533,
+     0.7324
+    ],
+    [
+     0.8038,
+     0.7324
+    ]
+   ],
+   "area_ft2": 716,
+   "area_basis": "scale bar",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 7,
+   "calc": "716 ÷ (130 × 1.0 × 0.85) = 6.5 → 7",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.8475,
+     "y": 0.2076,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8475,
+     "y": 0.2895,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8475,
+     "y": 0.3725,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8475,
+     "y": 0.4556,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8475,
+     "y": 0.5375,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8475,
+     "y": 0.6205,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8475,
+     "y": 0.7036,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 35,
+ "confidence": "medium",
+ "notes": "Laid out on the level 5 plan in the council's assessment report; the drawing has no scale bar, so the scale comes from the 7,650 mm dimension at the bottom right (about 0.048 m a pixel), which agrees with the report's 49 m Broadway frontage. Areas are measured from that scale on the paved terrace (the planted beds, trees and the light-well voids are left out) and on the strip marked 'awning over' beside the bar. The report approves a 250-person rooftop bar with acoustic walls and outdoor trading to midnight. The plan's furniture is marked 'indicative layout'. Heater spacing is indicative only; the Lansdowne pub's separate rooftop venue is not on this sheet and is not sized here."
+}

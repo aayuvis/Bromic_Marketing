@@ -1,0 +1,99 @@
+{
+ "id": "vancouver-van-1105-granville-bonnis-hotel",
+ "name": "Bonnis hotel and rental tower, 1105-1109 Granville St",
+ "city": "vancouver",
+ "market": "ca",
+ "image": "vancouver-van-1105-granville-bonnis-hotel.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/01/1105-1109-Granville-Street-Vancouver-hotel-1.jpg",
+ "image_page_url": "https://dailyhive.com/vancouver/1105-1109-granville-street-helmcken-vancouver-hotel-bonnis-properties",
+ "image_credit": "Concept of 1105-1109 Granville St., Vancouver (Perkins&Will / Bonnis Properties), via Daily Hive",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Podium-roof restaurant patio (under the soffit)",
+   "polygon": [
+    [
+     0.1182,
+     0.947
+    ],
+    [
+     0.4273,
+     0.6652
+    ],
+    [
+     0.6545,
+     0.6652
+    ],
+    [
+     0.8818,
+     0.8117
+    ],
+    [
+     1,
+     0.9019
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.1182,
+     1
+    ]
+   ],
+   "area_ft2": 750,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 7,
+   "calc": "750 ÷ (130 × 1.1 × 0.85) = 6.2 → 7",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.4727,
+     "y": 0.3551,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5909,
+     "y": 0.3551,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4364,
+     "y": 0.2593,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6182,
+     "y": 0.2593,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3909,
+     "y": 0.1353,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5364,
+     "y": 0.1353,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6727,
+     "y": 0.1353,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Concept rendering of the restaurant patio on the roof of the heritage base podium, under the tower's wood soffit, with glass guard to Granville Street. No scale: the covered patio in view is estimated at about 750 ft² (around 15 × 50 ft). Covered, so Tungsten recessed into the soffit in rows over the lounge and dining edge. Vancouver evenings taken as cool. The 35th-level rooftop amenity deck named in the article is not shown, so it is not sized."
+}

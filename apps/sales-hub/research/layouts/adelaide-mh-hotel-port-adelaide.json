@@ -1,0 +1,97 @@
+{
+ "id": "adelaide-mh-hotel-port-adelaide",
+ "name": "MH Hotel (former Marine and Harbours Building)",
+ "city": "adelaide",
+ "market": "au",
+ "image": "adelaide-mh-hotel-port-adelaide.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.dockone.com.au/content/uploads/2023/03/EXTERIOR_STREET-min-scaled.jpg",
+ "image_page_url": "https://www.dockone.com.au/mh-hotel/",
+ "image_credit": "MH Hotel exterior rendering, Dock One (Kite Projects)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Rooftop bar under the timber roof (bifolds open)",
+   "polygon": [
+    [
+     0.05,
+     0.24
+    ],
+    [
+     0.43,
+     0.12
+    ],
+    [
+     0.59,
+     0.52
+    ],
+    [
+     0.05,
+     0.52
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 9,
+   "calc": "1200 ÷ (160 × 1.0 × 0.85) = 8.8 → 9",
+   "mount": "ceiling",
+   "heaters": [
+    {
+     "x": 0.08,
+     "y": 0.33,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.14,
+     "y": 0.351,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2,
+     "y": 0.373,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.26,
+     "y": 0.394,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.32,
+     "y": 0.415,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.38,
+     "y": 0.436,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.44,
+     "y": 0.458,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.479,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.56,
+     "y": 0.5,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Cropped to the roof of the MH Hotel rendering on Dock One's page. The rooftop bar sits under the timber-batten roof; research says it has bifolds that open to the weather, so it is treated as partly covered. Area is an estimate from the rendering (no scale). Tungsten recessed or surface-mounted in the soffit along the open edge. The open-air cinema and floating suite decks are not in this image."
+}

@@ -1,0 +1,61 @@
+{
+ "id": "tokyo-nohga-shinjuku-gyoen",
+ "name": "NOHGA Hotel Shinjuku Gyoen",
+ "city": "tokyo",
+ "market": "jp",
+ "image": "tokyo-nohga-shinjuku-gyoen.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://media.timeout.com/images/106459042/1372/772/image.jpg",
+ "image_page_url": "https://www.timeout.com/tokyo/news/a-hotel-overlooking-one-of-tokyos-best-green-spaces-is-opening-in-2027-102126",
+ "image_credit": "NOHGA Shinjuku Gyoen guest-room balcony render (Nomura Real Estate, via Time Out Tokyo)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Guest-room balcony (one typical room)",
+   "polygon": [
+    [
+     0.5102,
+     1
+    ],
+    [
+     0.6778,
+     0.7746
+    ],
+    [
+     0.7106,
+     0.7642
+    ],
+    [
+     1,
+     0.8938
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "area_ft2": 65,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 0.85,
+   "count": 1,
+   "calc": "65 ÷ (100 × 1.0 × 0.85) = 0.8 → 1",
+   "mount": "recessed in the timber soffit above the seating",
+   "heaters": [
+    {
+     "x": 0.8382,
+     "y": 0.1231,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 1,
+ "confidence": "low",
+ "notes": "Render of a typical garden-facing guest-room balcony (every room has one, per Time Out Tokyo). Timber soffit and side wall, open glass-balustrade front, so partly covered. No scale: about 1.8 m by 3.4 m estimated from the furniture. Tokyo winter evenings taken as cool. One recessed Tungsten 3000W per balcony; multiply by the room count once known. The 13th-floor rooftop bar terrace has no published image."
+}

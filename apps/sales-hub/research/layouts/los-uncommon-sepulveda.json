@@ -1,0 +1,80 @@
+{
+ "id": "los-uncommon-sepulveda",
+ "name": "Uncommon Sepulveda",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-uncommon-sepulveda.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.squarespace-cdn.com/content/v1/69c58cfa3947af0679c990a4/9d40d9d9-ee16-4135-a9a3-a9285e0ed845/courtyard-02_iq.jpg",
+ "image_page_url": "https://www.worksarchitecture.net/work/sepulveda",
+ "image_credit": "Rendering © Works Progress Architecture",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Amenity deck: barbecue bar and bleacher seating under the slatted shade pavilion",
+   "polygon": [
+    [
+     0.4,
+     0.8132
+    ],
+    [
+     0.4571,
+     0.7116
+    ],
+    [
+     0.7143,
+     0.6925
+    ],
+    [
+     0.8214,
+     0.7624
+    ],
+    [
+     0.7143,
+     0.8767
+    ],
+    [
+     0.4643,
+     0.8895
+    ]
+   ],
+   "area_ft2": 377,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1,
+   "count": 4,
+   "calc": "377 ÷ (100 × 1.0 × 1.0) = 3.8 → 4",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.4929,
+     "y": 0.4003,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5786,
+     "y": 0.3812,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6607,
+     "y": 0.3812,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7393,
+     "y": 0.3621,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "low",
+ "notes": "Laid out on the architect's amenity-deck rendering, not a scaled drawing. The shade pavilion over the barbecue bar and the timber bleachers is taken as about 7 m by 5 m (35 m², estimated from the bar stools and people); heaters fix to the underside of its frame, one line over the bar and seating. The open lounge chairs in the foreground and the rooftop deck named in the plans are not shown here and are left out. Los Angeles evenings are treated as mild."
+}

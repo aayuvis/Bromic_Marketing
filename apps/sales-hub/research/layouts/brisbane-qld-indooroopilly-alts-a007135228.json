@@ -1,0 +1,69 @@
+{
+ "id": "brisbane-qld-indooroopilly-alts-a007135228",
+ "name": "Alterations and additions, Indooroopilly (A007135228)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-indooroopilly-alts-a007135228.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=FC82EEA121B3319D8FDDB2753F8B2CD4&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007135228&type=plan_development_apps",
+ "image_credit": "Big House Little House, approved plans (page 08 Proposed - Upper Floor), via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 109.2,
+ "image_height_ft": 64.2,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Upper deck with outdoor dining (off the lounge)",
+   "polygon": [
+    [
+     0.727,
+     0.48
+    ],
+    [
+     0.897,
+     0.48
+    ],
+    [
+     0.897,
+     0.883
+    ],
+    [
+     0.727,
+     0.883
+    ]
+   ],
+   "area_ft2": 411,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.935,
+   "count": 3,
+   "calc": "411 ÷ (160 × 1.1 × 0.85) = 2.7 → 3",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.76,
+     "y": 0.62,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.86,
+     "y": 0.62,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.81,
+     "y": 0.8,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 8
+  }
+ ],
+ "total_heaters": 3,
+ "confidence": "medium",
+ "notes": "Area from the plan's building-area schedule (upper deck 38.2 m2 = 411 ft2); 1:100 at A3 with a scale bar, crop about 33.3 x 19.6 m. Taken as covered: a dashed roof line is drawn over the deck (to be confirmed on the roof plan). Seats = the 8-seat table drawn. The bedroom balcony and the ground-floor pool patio (12.1 m2) are not heated in this layout. Brisbane evenings taken as cool."
+}

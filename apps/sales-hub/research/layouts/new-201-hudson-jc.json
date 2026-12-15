@@ -1,0 +1,179 @@
+{
+ "id": "new-201-hudson-jc",
+ "name": "201 Hudson Street (Urby)",
+ "city": "new-york-city",
+ "market": "us",
+ "image_kind": "rendering",
+ "image_source_url": "https://jerseydigs.com/wp-content/uploads/2022/07/urby-jersey-city-phase-2-rendering-2.jpg",
+ "image_page_url": "https://jerseydigs.com/jersey-city-urby-phase-two-renderings/",
+ "image_credit": "Jersey City Urby phase two aerial render (HLW International, via Jersey Digs); cropped to the podium roofs",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Podium pool deck: lounge seating along the back and east edges",
+   "polygon": [
+    [
+     0.66,
+     0.4
+    ],
+    [
+     0.85,
+     0.4
+    ],
+    [
+     0.85,
+     0.58
+    ],
+    [
+     0.81,
+     0.58
+    ],
+    [
+     0.81,
+     0.44
+    ],
+    [
+     0.66,
+     0.44
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.68,
+     "y": 0.415,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.704,
+     "y": 0.415,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.728,
+     "y": 0.415,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.752,
+     "y": 0.415,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.776,
+     "y": 0.415,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8,
+     "y": 0.415,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.835,
+     "y": 0.45,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.835,
+     "y": 0.475,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.835,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.835,
+     "y": 0.525,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.835,
+     "y": 0.55,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "calc": "900 ÷ (143 × 0.85 × 0.7) = 10.6 → 11",
+   "seats": null,
+   "factor": 0.595,
+   "count": 11
+  },
+  {
+   "label": "Podium roof garden seating (west podium)",
+   "polygon": [
+    [
+     0.29,
+     0.46
+    ],
+    [
+     0.41,
+     0.45
+    ],
+    [
+     0.42,
+     0.56
+    ],
+    [
+     0.29,
+     0.56
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.3,
+     "y": 0.47,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.35,
+     "y": 0.46,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4,
+     "y": 0.46,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.41,
+     "y": 0.52,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.36,
+     "y": 0.55,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3,
+     "y": 0.54,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat On/Off + Bromic Smart-Heat app",
+   "calc": "500 ÷ (143 × 0.85 × 0.7) = 5.9 → 6",
+   "seats": null,
+   "factor": 0.595,
+   "count": 6
+  }
+ ],
+ "confidence": "low",
+ "notes": "Aerial render from the phase-two approval (2022), which may predate the current design: a podium roof with a pool, umbrellas and loungers, and a planted podium roof garden with seating. Published amenities include a resort-style pool and a roof deck. Areas are estimates from the render (no scale); only the seating edges are heated, not the pool. Open roofs, so Platinum heaters on posts; Jersey City evenings are cold.",
+ "total_heaters": 17,
+ "image": "new-201-hudson-jc.jpg"
+}

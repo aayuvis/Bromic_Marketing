@@ -1,0 +1,243 @@
+{
+ "id": "chicago-maple-meadows-golf-clubhouse-and-patio",
+ "name": "Maple Meadows golf clubhouse and patio",
+ "city": "chicago",
+ "market": "us",
+ "image": "chicago-maple-meadows-golf-clubhouse-and-patio.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://www.dupageforest.org/hubfs/DuPage2022/What%20We%20Do/Master%20Plan%20and%20Capital%20Projects/Project%20Related%20PDFs/DRAFT%20MAM%20Master%20Plan%202023-11-17.pdf",
+ "image_page_url": "https://www.dupageforest.org/what-we-do/projects/maple-meadows",
+ "image_credit": "New Covered Pavilion and Patio Plan, Charles Vincent George Architects, Appendix B of the DuPage Forest Preserve District draft Maple Meadows master plan (Nov 2023), p. 45",
+ "scale_known": true,
+ "image_width_ft": 130.1,
+ "image_height_ft": 69.1,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "New covered event pavilion (57 x 32 ft, 12 tables, 96 seats)",
+   "polygon": [
+    [
+     0.0999,
+     0.2146
+    ],
+    [
+     0.5054,
+     0.2146
+    ],
+    [
+     0.5054,
+     0.6843
+    ],
+    [
+     0.0999,
+     0.6843
+    ]
+   ],
+   "area_ft2": 1880,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.77,
+   "count": 16,
+   "calc": "1880 ÷ (160 × 1.1 × 0.7) = 15.3 → 16",
+   "mount": "ceiling surface (between the open web trusses)",
+   "heaters": [
+    {
+     "x": 0.147,
+     "y": 0.2737,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2527,
+     "y": 0.2737,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3633,
+     "y": 0.2737,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4583,
+     "y": 0.2737,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.147,
+     "y": 0.3904,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2527,
+     "y": 0.3904,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3633,
+     "y": 0.3904,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4583,
+     "y": 0.3904,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.147,
+     "y": 0.507,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2527,
+     "y": 0.507,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3633,
+     "y": 0.507,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4583,
+     "y": 0.507,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.147,
+     "y": 0.6252,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2527,
+     "y": 0.6252,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3633,
+     "y": 0.6252,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4583,
+     "y": 0.6252,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 96
+  },
+  {
+   "label": "New open patio (60 x 30 ft, two-sided fireplace)",
+   "polygon": [
+    [
+     0.5054,
+     0.2146
+    ],
+    [
+     0.9686,
+     0.2146
+    ],
+    [
+     0.9686,
+     0.6641
+    ],
+    [
+     0.5054,
+     0.6641
+    ]
+   ],
+   "area_ft2": 1800,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.595,
+   "count": 15,
+   "calc": "1800 ÷ (215 × 0.85 × 0.7) = 14.1 → 15",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.621,
+     "y": 0.2675,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6945,
+     "y": 0.2675,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7688,
+     "y": 0.2675,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8423,
+     "y": 0.2675,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9216,
+     "y": 0.2675,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.621,
+     "y": 0.4401,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6945,
+     "y": 0.4401,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7688,
+     "y": 0.4401,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8423,
+     "y": 0.4401,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9216,
+     "y": 0.4401,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.621,
+     "y": 0.6143,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6945,
+     "y": 0.6143,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7688,
+     "y": 0.6143,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8423,
+     "y": 0.6143,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9216,
+     "y": 0.6143,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 48
+  }
+ ],
+ "total_heaters": 31,
+ "confidence": "medium",
+ "notes": "Plan from the district's 2023 design study (Appendix B), with stated sizes: pavilion 57'-0\" x 32'-0\" (text: 1,880 SF, 96 seats) and patio 60'-0\" x 30'-0\" (6 tables shown, about 48 seats). Scale taken from those dimensions. Research says Woodhouse Tinucci Architects were later hired for the clubhouse work, so the final layout may differ. The open patio has no structure, so freestanding gas (area governs: 15). Chicago evenings cold."
+}

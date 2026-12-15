@@ -1,0 +1,77 @@
+{
+ "id": "stockholm-hotel-indigo-kvarnholmen",
+ "name": "Hotel Indigo Stockholm - Kvarnholmen",
+ "city": "stockholm",
+ "market": "ne",
+ "image_kind": "rendering",
+ "image_source_url": "https://hotelsmag.com/wp-content/uploads/2026/06/swedish-debut-for-hotel-indigo-by-ihg-highres-1.jpg",
+ "image_page_url": "https://hotelsmag.com/news/ihg-hotels-resorts-brings-first-hotel-indigo-to-sweden/",
+ "image_credit": "Hotel Indigo Stockholm - Kvarnholmen render (concept and architecture: Urban Responsibility AB; via Hotels magazine)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Entrance canopy lounge (outdoor seating under the deep canopy)",
+   "polygon": [
+    [
+     0.33,
+     0.8
+    ],
+    [
+     0.62,
+     0.8
+    ],
+    [
+     0.66,
+     0.88
+    ],
+    [
+     0.33,
+     0.89
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.36,
+     "y": 0.505,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.43,
+     "y": 0.515,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.525,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.57,
+     "y": 0.535,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.64,
+     "y": 0.545,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "calc": "400 ÷ (130 × 1.0 × 0.7) = 4.4 → 5",
+   "seats": null,
+   "factor": 0.7,
+   "count": 5
+  }
+ ],
+ "confidence": "low",
+ "notes": "Exterior render of the converted industrial building at dusk: a deep canopy over the entrance with lounge seating and planters beneath it. Area is an estimate from the render (no scale). Heaters recessed in the canopy soffit along its length. The published rooftop pool and terrace and the waterfront restaurant are not shown in an available image; this canopy lounge is the outdoor seating the render does show.",
+ "total_heaters": 5,
+ "image": "stockholm-hotel-indigo-kvarnholmen.jpg"
+}

@@ -1,0 +1,489 @@
+{
+ "id": "oslo-eu4-waldemar-thranes-25-uteservering",
+ "name": "Falck Ytters plass / Waldemar Thranes gate 25 – outdoor serving, outdoor areas and façades",
+ "city": "oslo",
+ "market": "ne",
+ "image": "oslo-eu4-waldemar-thranes-25-uteservering.jpg",
+ "image_kind": "site plan",
+ "image_source_url": "https://innsyn.pbe.oslo.kommune.no/saksinnsyn/showfile.asp?jno=2026108675&fileid=901501833",
+ "image_page_url": "https://innsyn.pbe.oslo.kommune.no/saksinnsyn/casedet.asp?mode=all&caseno=202611751",
+ "image_credit": "Situation map for the pre-application meeting (Situasjonskart, 1:1000, map base © Plan- og bygningsetaten, Oslo kommune), via PBE Saksinnsyn",
+ "scale_known": true,
+ "image_width_ft": 395.3,
+ "image_height_ft": 281.8,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Uteareal 01 – serving area at the north corner",
+   "polygon": [
+    [
+     0.5757,
+     0.1162
+    ],
+    [
+     0.6157,
+     0.1553
+    ],
+    [
+     0.6514,
+     0.2124
+    ],
+    [
+     0.6186,
+     0.2625
+    ],
+    [
+     0.57,
+     0.2004
+    ]
+   ],
+   "area_ft2": 678,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 8,
+   "calc": "678 ÷ (160 × 0.85 × 0.7) = 7.1 → 8",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.5743,
+     "y": 0.2074,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.58,
+     "y": 0.2144,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.5864,
+     "y": 0.2214,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.5921,
+     "y": 0.2295,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.5979,
+     "y": 0.2365,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.6036,
+     "y": 0.2445,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.61,
+     "y": 0.2515,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.6157,
+     "y": 0.2585,
+     "angle_deg": 315
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Uteareal 02 – serving strip along Waldemar Thranes gate",
+   "polygon": [
+    [
+     0.1357,
+     0.6774
+    ],
+    [
+     0.5536,
+     0.1042
+    ],
+    [
+     0.5729,
+     0.1904
+    ],
+    [
+     0.55,
+     0.2244
+    ],
+    [
+     0.4929,
+     0.2265
+    ],
+    [
+     0.1543,
+     0.7034
+    ]
+   ],
+   "area_ft2": 2527,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 27,
+   "calc": "2527 ÷ (160 × 0.85 × 0.7) = 26.5 → 27",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1607,
+     "y": 0.6864,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.1757,
+     "y": 0.6643,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.1907,
+     "y": 0.6423,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.2057,
+     "y": 0.6202,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.2207,
+     "y": 0.5982,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.2357,
+     "y": 0.5762,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.2514,
+     "y": 0.5541,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.2664,
+     "y": 0.5321,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.2814,
+     "y": 0.51,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.2964,
+     "y": 0.488,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.3114,
+     "y": 0.4659,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.3264,
+     "y": 0.4439,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.3421,
+     "y": 0.4218,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.3571,
+     "y": 0.3998,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.3721,
+     "y": 0.3778,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.3871,
+     "y": 0.3557,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.4021,
+     "y": 0.3337,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.4171,
+     "y": 0.3116,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.4329,
+     "y": 0.2896,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.4479,
+     "y": 0.2675,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.4629,
+     "y": 0.2455,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.4779,
+     "y": 0.2234,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.4929,
+     "y": 0.2014,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.5079,
+     "y": 0.1794,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.5286,
+     "y": 0.1733,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.5429,
+     "y": 0.1764,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.5571,
+     "y": 0.1794,
+     "angle_deg": 225
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Uteareal 03 – corner serving area (Ungers gate)",
+   "polygon": [
+    [
+     0.0679,
+     0.7715
+    ],
+    [
+     0.1357,
+     0.6733
+    ],
+    [
+     0.1557,
+     0.7034
+    ],
+    [
+     0.1871,
+     0.7495
+    ],
+    [
+     0.1714,
+     0.7735
+    ],
+    [
+     0.19,
+     0.8236
+    ],
+    [
+     0.1386,
+     0.8918
+    ],
+    [
+     0.0714,
+     0.8016
+    ]
+   ],
+   "area_ft2": 1633,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 18,
+   "calc": "1633 ÷ (160 × 0.85 × 0.7) = 17.2 → 18",
+   "mount": "wall and post",
+   "heaters": [
+    {
+     "x": 0.1571,
+     "y": 0.7194,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.1607,
+     "y": 0.7315,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.1643,
+     "y": 0.7435,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.1679,
+     "y": 0.7555,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.1714,
+     "y": 0.7675,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.175,
+     "y": 0.7796,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.1786,
+     "y": 0.7916,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.1821,
+     "y": 0.8036,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.1857,
+     "y": 0.8156,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.0814,
+     "y": 0.7986,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.0879,
+     "y": 0.8086,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.0943,
+     "y": 0.8176,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.1007,
+     "y": 0.8277,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.1071,
+     "y": 0.8377,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.1136,
+     "y": 0.8477,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.12,
+     "y": 0.8577,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.1264,
+     "y": 0.8667,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.1329,
+     "y": 0.8768,
+     "angle_deg": 315
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Uteareal 04 – serving area on Bjerregaards gate",
+   "polygon": [
+    [
+     0.6843,
+     0.8497
+    ],
+    [
+     0.7786,
+     0.7154
+    ],
+    [
+     0.7986,
+     0.7415
+    ],
+    [
+     0.7036,
+     0.8798
+    ]
+   ],
+   "area_ft2": 678,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 8,
+   "calc": "678 ÷ (160 × 0.85 × 0.7) = 7.1 → 8",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.6914,
+     "y": 0.8437,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.7029,
+     "y": 0.8267,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.715,
+     "y": 0.8096,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.7264,
+     "y": 0.7926,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.7379,
+     "y": 0.7766,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.7493,
+     "y": 0.7595,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.7614,
+     "y": 0.7425,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.7729,
+     "y": 0.7255,
+     "angle_deg": 45
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 61,
+ "confidence": "medium",
+ "notes": "Areas are the ones written on the municipality's situation map for the pre-application meeting (Uteareal 01 63 m2, 02 234.8 m2, 03 151.7 m2, 04 63 m2; map at 1:1000 with a 100 m scale bar). Each whole area is sized, as the model asks for the seating area and the seating layout is not yet drawn; once tables are placed the count can be sized on the seating alone and will fall. Open street-side serving in Oslo (cold evenings) needs a lot of heat: Tungsten 6000 W on the facade, aimed into the seating; for the deep Uteareal 03 a second row on posts at the kerb side. The building is not named here; the case is a pre-application (forhåndskonferanse) for outdoor serving, outdoor areas and facade changes. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

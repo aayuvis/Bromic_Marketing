@@ -1,0 +1,115 @@
+{
+ "id": "san-the-spear-rooftop",
+ "name": "The Spear rooftop bar, restaurant and event space (88 Spear Street)",
+ "city": "san-francisco-bay-area",
+ "market": "us",
+ "image": "san-the-spear-rooftop.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://media.assettype.com/resident/2026-01-15/ttzrz1m4/25THES1.PNG",
+ "image_page_url": "https://resident.com/press-releases/2026/01/18/presidio-bay-and-please-management-unveil-10000-square-foot-rooftop-at-the-spear",
+ "image_credit": "Rendering \"Rooftop Bar Outdoor Patio\", Presidio Bay / Please Management release via Resident",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Rooftop bar outdoor dining patio (under the baffled canopy and along the glass edge)",
+   "polygon": [
+    [
+     0,
+     0.8
+    ],
+    [
+     0.32,
+     0.66
+    ],
+    [
+     0.5,
+     0.6
+    ],
+    [
+     0.6,
+     0.6
+    ],
+    [
+     0.72,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 1160,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 11,
+   "calc": "1160 ÷ (130 × 1.0 × 0.85) = 10.5 → 11",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.37,
+     "y": 0.03,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.42,
+     "y": 0.11,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.47,
+     "y": 0.18,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.52,
+     "y": 0.25,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.575,
+     "y": 0.31,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.625,
+     "y": 0.355,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.8,
+     "y": 0.05,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.78,
+     "y": 0.13,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.765,
+     "y": 0.2,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.755,
+     "y": 0.26,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.745,
+     "y": 0.31,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Release rendering captioned \"Rooftop Bar Outdoor Patio\" on the 10,000 sq ft rooftop. The visible dining strip runs about 18 m along the bay view at about 6 m deep (about 108 m², 1,160 ft², estimate), part under a baffled canopy. Eleven Tungsten 4 kW surface-mounted: six on the canopy edge beam aimed out over the glass-side tables, five on the canopy ceiling near the facade. The firepit lounge and event terrace are other views and are not sized here."
+}

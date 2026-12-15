@@ -1,0 +1,346 @@
+{
+ "id": "los-d3-321-w-ocean-boulevard",
+ "name": "321 W. Ocean Boulevard",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-d3-321-w-ocean-boulevard.jpg",
+ "image_kind": "site plan",
+ "image_source_url": "https://la.urbanize.city/sites/default/files/2026-03/321%20w%20ocean%202026%208.jpg",
+ "image_page_url": "https://la.urbanize.city/post/new-plan-housing-321-w-ocean-blvd-long-beach-civic-center",
+ "image_credit": "Mill Creek Residential / TCA Architects site plan, via Urbanize LA",
+ "scale_known": true,
+ "image_width_ft": 311.1,
+ "image_height_ft": 505.6,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "North sky lounge roof terrace (trellis)",
+   "polygon": [
+    [
+     0.6025,
+     0.2877
+    ],
+    [
+     0.7425,
+     0.2877
+    ],
+    [
+     0.7425,
+     0.3477
+    ],
+    [
+     0.6025,
+     0.3477
+    ]
+   ],
+   "area_ft2": 1321,
+   "area_basis": "scale bar",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 11,
+   "calc": "1321 ÷ (130 × 1.0 × 1.0) = 10.2 → 11",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.62,
+     "y": 0.2977,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.655,
+     "y": 0.2977,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.69,
+     "y": 0.2977,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.725,
+     "y": 0.2977,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.62,
+     "y": 0.3177,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.655,
+     "y": 0.3177,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.69,
+     "y": 0.3177,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.725,
+     "y": 0.3177,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.62,
+     "y": 0.3377,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.655,
+     "y": 0.3377,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.69,
+     "y": 0.3377,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "North podium pool deck, cabana and lounger row",
+   "polygon": [
+    [
+     0.25,
+     0.0615
+    ],
+    [
+     0.445,
+     0.0615
+    ],
+    [
+     0.445,
+     0.0954
+    ],
+    [
+     0.25,
+     0.0954
+    ]
+   ],
+   "area_ft2": 1038,
+   "area_basis": "scale bar",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 8,
+   "calc": "1038 ÷ (130 × 1.0 × 1.0) = 8.0 → 8",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.275,
+     "y": 0.07,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3225,
+     "y": 0.07,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3725,
+     "y": 0.07,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.42,
+     "y": 0.07,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.275,
+     "y": 0.0869,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3225,
+     "y": 0.0869,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3725,
+     "y": 0.0869,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.42,
+     "y": 0.0869,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "South podium pool deck, cabana and lounger row",
+   "polygon": [
+    [
+     0.2375,
+     0.6338
+    ],
+    [
+     0.425,
+     0.6338
+    ],
+    [
+     0.425,
+     0.6692
+    ],
+    [
+     0.2375,
+     0.6692
+    ]
+   ],
+   "area_ft2": 1044,
+   "area_basis": "scale bar",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 9,
+   "calc": "1044 ÷ (130 × 1.0 × 1.0) = 8.0 → 9",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.2562,
+     "y": 0.6431,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2938,
+     "y": 0.6431,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3312,
+     "y": 0.6431,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3688,
+     "y": 0.6431,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4062,
+     "y": 0.6431,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2562,
+     "y": 0.66,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2938,
+     "y": 0.66,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3312,
+     "y": 0.66,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3688,
+     "y": 0.66,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "South sky lounge roof terrace (trellis)",
+   "polygon": [
+    [
+     0.595,
+     0.9077
+    ],
+    [
+     0.755,
+     0.9077
+    ],
+    [
+     0.755,
+     0.9585
+    ],
+    [
+     0.595,
+     0.9585
+    ]
+   ],
+   "area_ft2": 1278,
+   "area_basis": "scale bar",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 10,
+   "calc": "1278 ÷ (130 × 1.0 × 1.0) = 9.8 → 10",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.6112,
+     "y": 0.92,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6425,
+     "y": 0.92,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.675,
+     "y": 0.92,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7075,
+     "y": 0.92,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7388,
+     "y": 0.92,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6112,
+     "y": 0.9462,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6425,
+     "y": 0.9462,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.675,
+     "y": 0.9462,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7075,
+     "y": 0.9462,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7388,
+     "y": 0.9462,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 38,
+ "confidence": "medium",
+ "notes": "Crop of the published site plan (east half, enlarged 2×). Scale from the labelled 28 ft fire lane, cross-checked against the north sky lounge (labelled 1,184 SF). Sky lounge terraces sit under a trellis; pool-deck zones are the cabana and lounger rows only, not the whole podium courtyards (about 4,000 ft² of deck each, to size once furniture plans are out). Heaters surface-mounted to the trellis and cabana frames; Long Beach evenings are mild."
+}

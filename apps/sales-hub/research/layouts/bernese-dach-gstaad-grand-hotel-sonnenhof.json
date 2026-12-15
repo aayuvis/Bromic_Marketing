@@ -1,0 +1,83 @@
+{
+ "id": "bernese-dach-gstaad-grand-hotel-sonnenhof",
+ "name": "Grand Hotel Sonnenhof (Hotel Solsana conversion)",
+ "city": "bernese-ski",
+ "market": "de",
+ "image_kind": "rendering",
+ "image_source_url": "https://cdn.mos.cms.futurecdn.net/u5FqbWbhGkuZ7QgL36uXAD-1920-80.jpg",
+ "image_page_url": "https://www.wallpaper.com/travel/hotels/herzog-and-de-meuron-to-reimagine-a-historic-alpine-hotel-above-gstaad",
+ "image_credit": "Grand Hotel Sonnenhof suite loggia render (Herzog & de Meuron, via Wallpaper*)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Suite loggia: sitting bay and dining bay behind the timber balustrade",
+   "polygon": [
+    [
+     0,
+     0.8
+    ],
+    [
+     0.13,
+     0.79
+    ],
+    [
+     0.34,
+     0.7
+    ],
+    [
+     0.63,
+     0.7
+    ],
+    [
+     0.82,
+     0.66
+    ],
+    [
+     1,
+     0.85
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 200,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.62,
+     "y": 0.1,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.62,
+     "y": 0.22,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.385,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "calc": "200 ÷ (100 × 1.1 × 0.7) = 2.6 → 3",
+   "seats": null,
+   "factor": 0.77,
+   "count": 3
+  }
+ ],
+ "confidence": "low",
+ "notes": "Architect's render of a typical suite loggia in the converted hotel: a timber-lined covered balcony, open on one side behind a timber balustrade, with a dining bay through the arch. Area is an estimate from the render (no scale) and applies per loggia; Wallpaper* reports that rooms have balconies or terraces. Heaters surface-mounted on the timber ceiling, two in the sitting bay and one over the dining table; clearances to the timber lining must be checked against the installation manual. The hotel garden terraces are not shown in a published image.",
+ "total_heaters": 3,
+ "image": "bernese-dach-gstaad-grand-hotel-sonnenhof.jpg"
+}

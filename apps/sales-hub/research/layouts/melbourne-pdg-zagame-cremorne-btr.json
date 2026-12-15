@@ -1,0 +1,98 @@
+{
+ "id": "melbourne-pdg-zagame-cremorne-btr",
+ "name": "Cremorne build-to-rent, 1 Stephenson Street (PDG and Zagame)",
+ "city": "melbourne",
+ "market": "au",
+ "image": "melbourne-pdg-zagame-cremorne-btr.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://media2.architecturemedia.net/site_media/media/cache/11/57/1157338bc675602317b2b2a3bfbb02cf.png",
+ "image_page_url": "https://architectureau.com/articles/cremornes-first-build-to-rent-development-to-introduce-263-new-apartments/",
+ "image_credit": "1 Stephenson Street, Cremorne, ground-floor rendering, Six Degrees Architects (via ArchitectureAU)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Covered ground-floor arcade and through-link by the café",
+   "polygon": [
+    [
+     0.0362,
+     1
+    ],
+    [
+     0.0724,
+     0.6935
+    ],
+    [
+     0.1568,
+     0.6452
+    ],
+    [
+     0.3136,
+     0.6774
+    ],
+    [
+     0.3981,
+     0.7581
+    ],
+    [
+     0.5066,
+     0.871
+    ],
+    [
+     0.7358,
+     0.9677
+    ],
+    [
+     0.7358,
+     1
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 6,
+   "calc": "700 ÷ (130 × 1.1 × 0.85) = 5.8 → 6",
+   "mount": "ceiling surface (timber and concrete soffits)",
+   "heaters": [
+    {
+     "x": 0.1086,
+     "y": 0.0726,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2654,
+     "y": 0.1129,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2111,
+     "y": 0.379,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4704,
+     "y": 0.029,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.579,
+     "y": 0.0452,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6876,
+     "y": 0.0645,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Six Degrees Architects' rendering of the covered ground-floor arcade beside the café at the 16-storey, 263-apartment build-to-rent tower. Area is an estimate from the rendering (no scale). Tungsten surface-mounted under the timber link soffit and the concrete slab at the street edge. Melbourne evenings taken as cool. Rooftop or podium amenity decks are not shown in the published images."
+}

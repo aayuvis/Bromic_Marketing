@@ -1,0 +1,145 @@
+{
+ "id": "sydney-kent-street-499-hotel",
+ "name": "499-501 Kent Street hotel (Universal File warehouse)",
+ "city": "sydney",
+ "market": "au",
+ "image": "sydney-kent-street-499-hotel.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://meetings.cityofsydney.nsw.gov.au/documents/s85578/Development%20Application%20499-501%20Kent%20Street%20Sydney%20-%20D2023868.pdf",
+ "image_page_url": "https://meetings.cityofsydney.nsw.gov.au/documents/s85578/Development%20Application%20499-501%20Kent%20Street%20Sydney%20-%20D2023868.pdf",
+ "image_credit": "City of Sydney DA assessment report D/2023/868, Figure 21 'Proposed pool level' (SJB scheme)",
+ "scale_known": true,
+ "image_width_ft": 158.3,
+ "image_height_ft": 93.3,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Rooftop bar outdoor terrace (west and north of the enclosed oval bar)",
+   "polygon": [
+    [
+     0.103,
+     0.212
+    ],
+    [
+     0.21,
+     0.091
+    ],
+    [
+     0.42,
+     0.083
+    ],
+    [
+     0.42,
+     0.273
+    ],
+    [
+     0.339,
+     0.288
+    ],
+    [
+     0.321,
+     0.182
+    ],
+    [
+     0.268,
+     0.144
+    ],
+    [
+     0.219,
+     0.197
+    ],
+    [
+     0.21,
+     0.742
+    ],
+    [
+     0.076,
+     0.742
+    ],
+    [
+     0.071,
+     0.515
+    ],
+    [
+     0.134,
+     0.455
+    ],
+    [
+     0.103,
+     0.379
+    ]
+   ],
+   "area_ft2": 1100,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 11,
+   "calc": "1100 ÷ (143 × 0.85 × 0.85) = 10.6 → 11",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.198,
+     "y": 0.273,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.198,
+     "y": 0.394,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.198,
+     "y": 0.515,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.198,
+     "y": 0.636,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.107,
+     "y": 0.258,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.107,
+     "y": 0.394,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.098,
+     "y": 0.667,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.268,
+     "y": 0.109,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.357,
+     "y": 0.109,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.402,
+     "y": 0.227,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.223,
+     "y": 0.144,
+     "angle_deg": 45
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 47
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "The image is a low-resolution figure from the council's assessment report, upscaled 2x; scale taken from the 35,490 mm grid dimension (about 11.6 px a metre on the original figure), so the crop covers about 48.2 x 28.4 m and the terrace area (about 100 m2) is an estimate. The report gives the rooftop bar 127 patrons with bi-fold doors open and 80 once they close at 10pm, so about 47 are outside: used as seats (47 x 20 = 940 ft2, close to the scaled area). Open to the sky; heaters on the oval bar's outer wall, the west parapet and posts at the pool edge. Pool deck loungers not heated. Sydney evenings taken as cool."
+}

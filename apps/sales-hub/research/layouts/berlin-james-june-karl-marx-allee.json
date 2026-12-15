@@ -1,0 +1,107 @@
+{
+ "id": "berlin-james-june-karl-marx-allee",
+ "name": "James June beer garden and year-round restaurant (former Café Warschau)",
+ "city": "berlin",
+ "market": "de",
+ "image": "berlin-james-june-karl-marx-allee.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://entwicklungsstadt.de/wp-content/uploads/2025/11/Biergarten-James-June_Karl-Marx-Allee-c-Schwalbe-Singer-Gbr-.jpg",
+ "image_page_url": "https://www.entwicklungsstadt.de/rueckkehr-in-die-1970er-jahre-so-wird-der-biergarten-james-june-an-der-karl-marx-allee-umgebaut/",
+ "image_credit": "Visualisation: Schwalbe-Singer GbR (via Entwicklungsstadt Berlin, November 2025)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Forecourt under the Ausschank canopy",
+   "polygon": [
+    [
+     0.26,
+     0.5
+    ],
+    [
+     0.72,
+     0.5
+    ],
+    [
+     0.72,
+     0.66
+    ],
+    [
+     0.26,
+     0.66
+    ]
+   ],
+   "area_ft2": 1075,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 11,
+   "calc": "1,075 ÷ (130 × 1.1 × 0.7) = 10.7 → 11",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.315,
+     "y": 0.475,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.385,
+     "y": 0.475,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.455,
+     "y": 0.475,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.525,
+     "y": 0.475,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.595,
+     "y": 0.475,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.665,
+     "y": 0.475,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.338,
+     "y": 0.495,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.414,
+     "y": 0.495,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.49,
+     "y": 0.495,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.566,
+     "y": 0.495,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.642,
+     "y": 0.495,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Schwalbe-Singer's visualisation of the restored beer garden. The zone sized is the covered forecourt under the flat concrete canopy in front of the bar and restaurant, where tables can sit through the cold months; about 20 × 5 m (~1,075 ft²) is an estimate from the column bays, not from a drawing. Tungsten 4000W recessed in the canopy soffit in two runs. The building is listed: fixings and cabling need the heritage authority's consent. Berlin evenings taken as cold. The open beer garden around the fountain is summer seating and is not sized (freestanding gas there would follow the 4-seats rule)."
+}

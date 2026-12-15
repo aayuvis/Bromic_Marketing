@@ -1,0 +1,101 @@
+{
+ "id": "boston-dgh-seaport-anchor-street-hotel",
+ "name": "DGH Seaport hotel, Anchor Street (third hotel of the Aloft/Element campus)",
+ "city": "boston",
+ "market": "us",
+ "image": "boston-dgh-seaport-anchor-street-hotel.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://bdc2020.o0bc.com/wp-content/uploads/2026/02/Entry-Render-699618592dae5.jpg",
+ "image_page_url": "https://www.boston.com/travel/neighborhoods/2026/02/18/a-new-hotel-has-been-approved-in-bostons-seaport/",
+ "image_credit": "Entry render (DGH Hotel JV / JCJ Architecture), via Boston.com",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Indoor/outdoor lobby bar patio on the Anchor Street entry plaza",
+   "polygon": [
+    [
+     0.0352,
+     0.7388
+    ],
+    [
+     0.5477,
+     0.719
+    ],
+    [
+     0.5634,
+     0.8443
+    ],
+    [
+     0.3599,
+     0.9103
+    ],
+    [
+     0.0352,
+     0.9235
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 9,
+   "calc": "700 ÷ (143 × 0.85 × 0.7) = 8.2 → 9",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.0548,
+     "y": 0.6662,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1111,
+     "y": 0.653,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1674,
+     "y": 0.6662,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2238,
+     "y": 0.653,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2801,
+     "y": 0.6662,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3365,
+     "y": 0.653,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3928,
+     "y": 0.6662,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4491,
+     "y": 0.653,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5055,
+     "y": 0.6662,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Entry render: lounge seating and tables on the patio of the indoor/outdoor lobby bar, under string lights, with the entry canopy high above. Area is an estimate from the furniture shown (no scale). The canopy is too high to heat from, so Platinum on posts along the patio (where the string-light poles stand). The rooftop space is published but not shown; add it when its plan is out."
+}

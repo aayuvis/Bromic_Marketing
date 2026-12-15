@@ -1,0 +1,77 @@
+{
+ "id": "graubunden-dach-andermatt-the-alpinist",
+ "name": "The Alpinist, Andermatt",
+ "city": "graubunden-ski",
+ "market": "de",
+ "image": "graubunden-dach-andermatt-the-alpinist.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://ik.imagekit.io/andermatt/tr:w-2000/wp-content/uploads/2026/02/ARM3384_TheAlpinist_S050_EXT_Arrival_R04.jpg",
+ "image_page_url": "https://www.andermatt-swissalps.ch/en/andermatter/the-alpinist-andermatts-next-landmark/",
+ "image_credit": "Arrival visualisation published by Andermatt Swiss Alps (architects Nau2 and Holzer Kobler Architekturen)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Arrival canopy: waiting lounges with fire bowls either side of the entrance",
+   "polygon": [
+    [
+     0,
+     0.8281
+    ],
+    [
+     0.8929,
+     0.8281
+    ],
+    [
+     0.8929,
+     0.9224
+    ],
+    [
+     0,
+     0.9434
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.77,
+   "count": 5,
+   "calc": "600 ÷ (160 × 1.1 × 0.7) = 4.9 → 5",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.165,
+     "y": 0.543,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.28,
+     "y": 0.5472,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5,
+     "y": 0.5398,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.775,
+     "y": 0.543,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8857,
+     "y": 0.5472,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "low",
+ "notes": "Laid out on the developer's published arrival visualisation, not a scaled drawing. The deep green-roofed porte-cochere canopy is solid, so covered; the seating strip along the lobby glazing (two lounge groups with fire bowls and the entrance between them) is estimated at about 600 ft2. Tungsten 6000W recessed into the canopy soffit above each lounge and one above the doors, in line with the downlights; the soffit looks about 4 to 5 m high, which suits the 6 kW model. The panoramic rooftop pool and spa terraces named by the developer are not shown in a usable image and are not laid out. Andermatt (about 1,450 m) heating evenings treated as cold. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

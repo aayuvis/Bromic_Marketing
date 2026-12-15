@@ -1,0 +1,188 @@
+{
+ "id": "kansas-kc-clear-creek-village",
+ "name": "Clear Creek Village (182-room boutique hotel, four waterfront restaurants)",
+ "city": "kansas-city",
+ "market": "us",
+ "image": "kansas-kc-clear-creek-village.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://d1mkb6pb09f3c7.cloudfront.net/wp-content/uploads/2026/11/cc_venue.webp",
+ "image_page_url": "https://johnsoncountypost.com/2026/11/17/shawnee-commission-clear-creek-village-301920/",
+ "image_credit": "Outdoor venue rendering from City of Shawnee documents (developer's submission), via Johnson County Post",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Restaurant covered porch on the plaza (left)",
+   "polygon": [
+    [
+     0.12,
+     0.469
+    ],
+    [
+     0.304,
+     0.319
+    ],
+    [
+     0.332,
+     0.356
+    ],
+    [
+     0.332,
+     0.563
+    ],
+    [
+     0.177,
+     0.619
+    ],
+    [
+     0.12,
+     0.6
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 8,
+   "calc": "800 ÷ (130 × 1.1 × 0.7) = 8.0 → 8",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.139,
+     "y": 0.484,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.194,
+     "y": 0.447,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.248,
+     "y": 0.409,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.303,
+     "y": 0.371,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.154,
+     "y": 0.544,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.209,
+     "y": 0.507,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.263,
+     "y": 0.469,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.318,
+     "y": 0.432,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Brewery patio on the plaza (right)",
+   "polygon": [
+    [
+     0.744,
+     0.403
+    ],
+    [
+     0.835,
+     0.394
+    ],
+    [
+     0.911,
+     0.826
+    ],
+    [
+     0.81,
+     0.835
+    ],
+    [
+     0.757,
+     0.619
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 10,
+   "calc": "800 ÷ (143 × 0.85 × 0.7) = 9.4 → 10",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.82,
+     "y": 0.441,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.828,
+     "y": 0.48,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.835,
+     "y": 0.52,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.843,
+     "y": 0.559,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.851,
+     "y": 0.598,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.858,
+     "y": 0.638,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.866,
+     "y": 0.677,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.873,
+     "y": 0.717,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.881,
+     "y": 0.756,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.889,
+     "y": 0.795,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 18,
+ "confidence": "low",
+ "notes": "Perspective rendering, no scale: the two restaurant patios on the event plaza are estimated at about 800 sq ft (about 40 seats) each. The published 16,600 sq ft plaza is lawn, stage and event space and is not heated here; heat goes where people sit to eat and drink. Left porch is roofed in the rendering (covered, recessed Tungsten in the porch ceiling); the brewery patio is open (Platinum on the brewery façade). Kansas City evenings in the shoulder seasons taken as cold. Patio sizes, the other two waterfront restaurants and the hotel terrace need the site plan."
+}

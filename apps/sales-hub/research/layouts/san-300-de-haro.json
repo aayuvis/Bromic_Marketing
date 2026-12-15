@@ -1,0 +1,121 @@
+{
+ "id": "san-300-de-haro",
+ "name": "300 De Haro Street apartments",
+ "city": "san-francisco-bay-area",
+ "market": "us",
+ "image": "san-300-de-haro.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://assets2.sfstandard.com/image/994911177489/image_46bq46h9np6qfaiq6j7n6u243g/-S1200x800-FPNG",
+ "image_page_url": "https://sfstandard.com/2026/12/02/dm-development-micro-apartments-potrero-hill/",
+ "image_credit": "300 De Haro Street roof under construction, photo via The San Francisco Standard (Dec 2026)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Rooftop deck under the sky-lounge overhang",
+   "polygon": [
+    [
+     0,
+     0.75
+    ],
+    [
+     0.6125,
+     0.75
+    ],
+    [
+     0.8333,
+     0.9
+    ],
+    [
+     0.8333,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 13,
+   "calc": "1500 ÷ (143 × 1.0 × 0.85) = 12.3 → 13",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.05,
+     "y": 0.685,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0958,
+     "y": 0.69,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1417,
+     "y": 0.695,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1875,
+     "y": 0.7013,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2333,
+     "y": 0.7063,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2792,
+     "y": 0.7113,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.325,
+     "y": 0.7175,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3708,
+     "y": 0.7225,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4167,
+     "y": 0.7275,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4625,
+     "y": 0.7338,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5083,
+     "y": 0.7388,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5542,
+     "y": 0.7438,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6,
+     "y": 0.75,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "Press photo of the roof during construction: the rooftop deck runs along the wrapped sky-lounge wall, partly under the upper level's overhang, with city views. About 1,500 ft² is an estimate (no plan published). Platinum 4500W fixed under the overhang soffit, aimed out over the deck seating. The heater line follows the overhang; fittings and the deck layout are not yet visible in the photo."
+}

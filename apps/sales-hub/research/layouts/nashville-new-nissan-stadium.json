@@ -1,0 +1,347 @@
+{
+ "id": "nashville-new-nissan-stadium",
+ "name": "New Nissan Stadium (Tennessee Titans)",
+ "city": "nashville",
+ "market": "us",
+ "image": "nashville-new-nissan-stadium.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://nissanstadium.com/wp-content/uploads/NNS-Titans-Low_3-1024x576-1.webp",
+ "image_page_url": "https://nissanstadium.com/news/new-nissan-stadium-special-event-spaces-revealed/",
+ "image_credit": "Rendering © MANICA / Tennessee Titans, published by Nissan Stadium",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Upper-concourse terrace, southwest stretch in view (under the roof overhang)",
+   "polygon": [
+    [
+     0,
+     0.42
+    ],
+    [
+     0.88,
+     0.47
+    ],
+    [
+     0.87,
+     0.6
+    ],
+    [
+     0,
+     0.68
+    ]
+   ],
+   "area_ft2": 8000,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 59,
+   "calc": "8000 ÷ (160 × 1.0 × 0.85) = 58.8 → 59",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.034,
+     "y": 0.4803,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.062,
+     "y": 0.481,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.09,
+     "y": 0.4817,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.118,
+     "y": 0.4823,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.146,
+     "y": 0.483,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.174,
+     "y": 0.4837,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.202,
+     "y": 0.4843,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.23,
+     "y": 0.485,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.258,
+     "y": 0.4857,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.286,
+     "y": 0.4863,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.314,
+     "y": 0.487,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.342,
+     "y": 0.4877,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.37,
+     "y": 0.4883,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.398,
+     "y": 0.489,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.426,
+     "y": 0.4897,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.454,
+     "y": 0.4903,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.482,
+     "y": 0.491,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.51,
+     "y": 0.4917,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.538,
+     "y": 0.4923,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.566,
+     "y": 0.493,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.594,
+     "y": 0.4937,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.622,
+     "y": 0.4943,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.65,
+     "y": 0.495,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.678,
+     "y": 0.4957,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.706,
+     "y": 0.4963,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.734,
+     "y": 0.497,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.762,
+     "y": 0.4977,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.79,
+     "y": 0.4983,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.818,
+     "y": 0.499,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.846,
+     "y": 0.4997,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.034,
+     "y": 0.5597,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.062,
+     "y": 0.559,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.09,
+     "y": 0.5583,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.118,
+     "y": 0.5577,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.146,
+     "y": 0.557,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.174,
+     "y": 0.5563,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.202,
+     "y": 0.5557,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.23,
+     "y": 0.555,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.258,
+     "y": 0.5543,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.286,
+     "y": 0.5537,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.314,
+     "y": 0.553,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.342,
+     "y": 0.5523,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.37,
+     "y": 0.5517,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.398,
+     "y": 0.551,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.426,
+     "y": 0.5503,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.454,
+     "y": 0.5497,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.482,
+     "y": 0.549,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.51,
+     "y": 0.5483,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.538,
+     "y": 0.5477,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.566,
+     "y": 0.547,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.594,
+     "y": 0.5463,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.622,
+     "y": 0.5457,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.65,
+     "y": 0.545,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.678,
+     "y": 0.5443,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.706,
+     "y": 0.5437,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.734,
+     "y": 0.543,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.762,
+     "y": 0.5423,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.79,
+     "y": 0.5417,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.818,
+     "y": 0.541,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 59,
+ "confidence": "low",
+ "notes": "Laid out on the team's published rendering of the southwest facade. The whole upper-concourse terrace is reported at nearly 60,000 ft² (ENR) and wraps the bowl; only the stretch in view is laid out, estimated at about 8,000 ft² (a band roughly 25 ft deep under the roof overhang along the visible facade). The band under the overhang is partly covered: Tungsten Series II recessed in the overhang soffit in two rows, one near the facade and one toward the planters (heaters are shown over the floor they warm). The open outer edge beyond the overhang, the club terraces, porches and the South Plaza are not laid out; at the same density the full terrace would need several hundred heaters, so a real scheme would heat chosen bays. Nashville heating evenings treated as cool."
+}

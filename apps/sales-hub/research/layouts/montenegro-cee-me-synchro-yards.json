@@ -1,0 +1,89 @@
+{
+ "id": "montenegro-cee-me-synchro-yards",
+ "name": "Synchro Yards, Porto Montenegro",
+ "city": "montenegro-coast",
+ "market": "cee",
+ "image": "montenegro-cee-me-synchro-yards.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://wpassets.s3.ap-southeast-2.amazonaws.com/wp-content/uploads/2024/07/05025421/440733_Synchro_Porto_Montenegro_N9_screenhd.jpg",
+ "image_page_url": "https://www.woodsbagot.com/projects/synchro-yards-porto-montenegro/",
+ "image_credit": "Rendering of Synchro Yards (AERIS) roof terrace, Woods Bagot",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "AERIS roof terrace: dining beside the green roof",
+   "polygon": [
+    [
+     0.7429,
+     0.4355
+    ],
+    [
+     0.95,
+     0.4851
+    ],
+    [
+     1,
+     0.5182
+    ],
+    [
+     1,
+     0.6615
+    ],
+    [
+     0.9214,
+     0.6505
+    ],
+    [
+     0.7929,
+     0.5733
+    ],
+    [
+     0.7393,
+     0.5182
+    ]
+   ],
+   "area_ft2": 520,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7225,
+   "count": 5,
+   "calc": "520 ÷ (160 × 0.85 × 0.85) = 4.5 → 5",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.7571,
+     "y": 0.4631,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.8429,
+     "y": 0.4741,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9429,
+     "y": 0.5182,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.7714,
+     "y": 0.5513,
+     "angle_deg": 330
+    },
+    {
+     "x": 0.9643,
+     "y": 0.634,
+     "angle_deg": 210
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "low",
+ "notes": "Laid out on Woods Bagot's published rendering of the AERIS residential building's roof, not a scaled drawing. Heated: the roof dining terrace with the long table (about 6 m by 8 m, 48 m2, estimated from the table for ten). The pool deck loungers and the smaller terrace on the left are not heated. Waterfront on the Bay of Kotor, so the Tungsten Smart-Heat Electric Series II Coastal variant is proposed, on slim posts at the planter edge and the glass balustrade (no roof to mount to). The press-reported beach club, restaurant terraces and hotel roof are not shown on the architect's page and are not sized. Bay of Kotor winter evenings: taken as cool."
+}

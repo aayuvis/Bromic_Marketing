@@ -1,0 +1,139 @@
+{
+ "id": "warsaw-cee-canopy-hilton-warsaw-wilcza",
+ "name": "Canopy by Hilton Warsaw (Wilcza 50/52)",
+ "city": "warsaw",
+ "market": "cee",
+ "image": "warsaw-cee-canopy-hilton-warsaw-wilcza.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.whitemad.pl/wp-content/uploads/2023/10/Canopy-by-Hilton-Warsaw-Rendering-1-2048x1366.jpg",
+ "image_page_url": "https://www.whitemad.pl/?p=205492",
+ "image_credit": "Canopy by Hilton Warsaw rendering (TFG Hotels / Hilton, via Whitemad), cropped to the upper floors",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Roof terrace / skybar under the curved roof frame",
+   "polygon": [
+    [
+     0.52,
+     0.335
+    ],
+    [
+     0.67,
+     0.185
+    ],
+    [
+     0.72,
+     0.165
+    ],
+    [
+     0.765,
+     0.205
+    ],
+    [
+     0.78,
+     0.3
+    ],
+    [
+     0.73,
+     0.24
+    ],
+    [
+     0.62,
+     0.295
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 15,
+   "calc": "1200 ÷ (143 × 0.85 × 0.7) = 14.1 → 15",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.5491,
+     "y": 0.3005,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5674,
+     "y": 0.2815,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5857,
+     "y": 0.2625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.604,
+     "y": 0.2435,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6223,
+     "y": 0.2245,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6406,
+     "y": 0.2056,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6589,
+     "y": 0.1866,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6796,
+     "y": 0.1712,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7041,
+     "y": 0.1614,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7265,
+     "y": 0.1615,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7451,
+     "y": 0.1801,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7638,
+     "y": 0.1988,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7677,
+     "y": 0.2245,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7706,
+     "y": 0.2507,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7735,
+     "y": 0.2769,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 15,
+ "confidence": "low",
+ "notes": "Hilton's published rendering shows a roof terrace on the corner of Wilcza and the cross street, framed by a curved metal roof frame (no roof cover). The roof deck itself is not visible from street level, so the zone is drawn at roof level and its area is an estimate. Warsaw evenings are cold for most of the season. Platinum 4500W fixed to the frame's posts and beams, aimed down onto the seating, with an Affinity Smart-Heat Dimmer and the Bromic Smart-Heat app. The ground-floor spill-out (assumed in research) is below this crop and is not sized."
+}

@@ -1,0 +1,81 @@
+{
+ "id": "los-onni-5700-wilshire",
+ "name": "Onni twin towers, 5700 Wilshire (Wilshire Courtyard)",
+ "city": "los-angeles",
+ "market": "west",
+ "image": "los-onni-5700-wilshire.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://la.urbanize.city/sites/default/files/styles/1140w/public/2026-05/wilshire%20courtyard%202026%205.jpg",
+ "image_page_url": "https://la.urbanize.city/post/onni-group-plans-twin-67-story-towers-5700-wilshire-blvd",
+ "image_credit": "Onni Group's rendering of the street courtyard, as published by Urbanize LA",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Street courtyard: restaurant seating along the arcade",
+   "polygon": [
+    [
+     0,
+     0.7013
+    ],
+    [
+     0.3158,
+     0.6872
+    ],
+    [
+     0.3465,
+     0.7854
+    ],
+    [
+     0.1316,
+     0.8247
+    ],
+    [
+     0,
+     0.8303
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 5,
+   "calc": "600 ÷ (130 × 1.0 × 1.0) = 4.6 → 5",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.0351,
+     "y": 0.6704,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0965,
+     "y": 0.6676,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1579,
+     "y": 0.6648,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2193,
+     "y": 0.662,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2807,
+     "y": 0.6592,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 30
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "low",
+ "notes": "Night rendering, no scale. Research names pool decks and street courtyards; the rendering shows restaurant seating along the arched ground floor of the left-hand building, under umbrellas and the building edge. Estimated 30 seats = 600 ft², partly covered, LA evenings mild. Tungsten surface-mounted on the façade above the arcade, angled down; on posts or umbrellas' line if the façade cannot take them. The pool decks are not in view. Indicative only."
+}

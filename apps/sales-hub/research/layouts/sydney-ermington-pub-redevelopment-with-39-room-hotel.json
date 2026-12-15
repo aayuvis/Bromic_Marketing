@@ -1,0 +1,139 @@
+{
+ "id": "sydney-ermington-pub-redevelopment-with-39-room-hotel",
+ "name": "Ermington pub redevelopment with 39-room hotel",
+ "city": "sydney",
+ "market": "au",
+ "image": "sydney-ermington-pub-redevelopment-with-39-room-hotel.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://apps.planningportal.nsw.gov.au/prweb/PRRestService/DocMgmt/v1/PublicDocuments/DATA-WORKATTACH-FILE%20PEC-DPE-EP-WORK%20PPSSCC-726!20251118T054026.599%20GMT#page=17",
+ "image_page_url": "https://www.planningportal.nsw.gov.au/planning-panel/four-storey-hotel",
+ "image_credit": "H&E Architects, AD1-1103 Level 01 Plan - Proposed (Rev 10), Sydney Central City Planning Panel PPSSCC-726, Attachment 2",
+ "scale_known": true,
+ "image_width_ft": 107.9,
+ "image_height_ft": 96.9,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Level 01 beer garden",
+   "polygon": [
+    [
+     0.3487,
+     0.1143
+    ],
+    [
+     0.7885,
+     0.1143
+    ],
+    [
+     0.7885,
+     0.5855
+    ],
+    [
+     0.3487,
+     0.5855
+    ]
+   ],
+   "area_ft2": 2185,
+   "area_basis": "dimensions",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 17,
+   "calc": "2,185 ÷ (160 × 1 × 0.85) = 16.1 → 17",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.391,
+     "y": 0.1999,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4615,
+     "y": 0.1999,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5321,
+     "y": 0.1999,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6026,
+     "y": 0.1999,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6731,
+     "y": 0.1999,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7436,
+     "y": 0.1999,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.391,
+     "y": 0.357,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4615,
+     "y": 0.357,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5321,
+     "y": 0.357,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6026,
+     "y": 0.357,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6731,
+     "y": 0.357,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7436,
+     "y": 0.357,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4103,
+     "y": 0.5141,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4936,
+     "y": 0.5141,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5705,
+     "y": 0.5141,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6538,
+     "y": 0.5141,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7308,
+     "y": 0.5141,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 17,
+ "confidence": "medium",
+ "notes": "Scale from the plan's grid dimensions (C to B 15,100 mm, 1 to 2 15,600 mm). The Level 01 beer garden between grids C and B and from grid 1 to the bar is about 14.6 × 13.9 m (203 m², ~2,185 ft²), booths included. The plan marks a 'line of roof over' with skylights, so it is sized as partly covered and the heaters go in that roof structure over the booths and tables, in three rows. Sydney winter evenings taken as cool. Not sized: the ground-floor café seating, the mezzanine smoking terrace and the east balcony (no seating drawn). Final roof type (fixed, louvred or retractable) to confirm on the sections."
+}

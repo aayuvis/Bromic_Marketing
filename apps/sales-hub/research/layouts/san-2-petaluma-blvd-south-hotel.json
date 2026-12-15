@@ -1,0 +1,149 @@
+{
+ "id": "san-2-petaluma-blvd-south-hotel",
+ "name": "2 Petaluma Boulevard South hotel",
+ "city": "san-francisco-bay-area",
+ "market": "us",
+ "image": "san-2-petaluma-blvd-south-hotel.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://sfyimby.com/wp-content/uploads/2026/02/2-Petaluma-Boulevard-South-corner-view-rendering-by-Page-Southerland-Page.jpg",
+ "image_page_url": "https://sfyimby.com/2026/02/updated-hotel-plans-for-2-petaluma-boulevard-south-petaluma.html",
+ "image_credit": "Rendering by Page Southerland Page, published by SF YIMBY",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Rooftop restaurant deck under the timber-lattice corner frame",
+   "polygon": [
+    [
+     0.32,
+     0.368
+    ],
+    [
+     0.6036,
+     0.272
+    ],
+    [
+     0.6664,
+     0.336
+    ],
+    [
+     0.6664,
+     0.368
+    ],
+    [
+     0.6036,
+     0.32
+    ],
+    [
+     0.32,
+     0.4034
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 7,
+   "calc": "900 ÷ (160 × 1.0 × 0.85) = 6.6 → 7",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.36,
+     "y": 0.3143,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4264,
+     "y": 0.256,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4864,
+     "y": 0.2297,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.54,
+     "y": 0.208,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.62,
+     "y": 0.2137,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6436,
+     "y": 0.2297,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.66,
+     "y": 0.2503,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Ground-floor restaurant patio at the corner, under the floor above",
+   "polygon": [
+    [
+     0.3964,
+     0.768
+    ],
+    [
+     0.6,
+     0.7943
+    ],
+    [
+     0.6,
+     0.8446
+    ],
+    [
+     0.3964,
+     0.824
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 4,
+   "calc": "400 ÷ (130 × 1.1 × 0.85) = 3.3 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.42,
+     "y": 0.6937,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4736,
+     "y": 0.6983,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5264,
+     "y": 0.704,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.58,
+     "y": 0.7097,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Laid out on the architect's corner rendering published by SF YIMBY, not a scaled drawing. SF YIMBY reports the restaurant is split between the ground floor and a rooftop deck. The rooftop deck at the corner sits under a timber lattice within the top frame, so partly covered; its seating is estimated at 900 ft2, with Tungsten 6000W surface-mounted to the lattice and frame soffit. The ground-floor tables behind the planters sit beneath the second floor, so covered; about 400 ft2, with Tungsten 4000W recessed in that soffit. Petaluma heating evenings treated as cool. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

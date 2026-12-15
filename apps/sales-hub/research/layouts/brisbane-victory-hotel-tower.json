@@ -1,0 +1,191 @@
+{
+ "id": "brisbane-victory-hotel-tower",
+ "name": "Victory Hotel tower (Victory Tower)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-victory-hotel-tower.jpg",
+ "image_kind": "landscape plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=35BBE0A51FB4C4259060D22FEDE021D7&fileName=Plans_Final%20LCP1&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A006934633&type=plan_development_apps",
+ "image_credit": "Wild Studio, landscape concept plan (Level 50 - Rooftop Bar, page 29), via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 120,
+ "image_height_ft": 79.2,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Level 50 rooftop bar: main lounge around the bar counter",
+   "polygon": [
+    [
+     0.292,
+     0.137
+    ],
+    [
+     0.729,
+     0.137
+    ],
+    [
+     0.729,
+     0.295
+    ],
+    [
+     0.781,
+     0.295
+    ],
+    [
+     0.781,
+     0.532
+    ],
+    [
+     0.16,
+     0.532
+    ]
+   ],
+   "area_ft2": 1744,
+   "area_basis": "scale bar",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 15,
+   "calc": "1744 ÷ (143 × 1.0 × 0.85) = 14.3 → 15",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.333,
+     "y": 0.15,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.417,
+     "y": 0.15,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5,
+     "y": 0.15,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.583,
+     "y": 0.15,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.667,
+     "y": 0.15,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.258,
+     "y": 0.236,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.226,
+     "y": 0.335,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.192,
+     "y": 0.433,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.278,
+     "y": 0.52,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.375,
+     "y": 0.52,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.465,
+     "y": 0.52,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.569,
+     "y": 0.52,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.771,
+     "y": 0.347,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.771,
+     "y": 0.442,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.72,
+     "y": 0.2,
+     "angle_deg": 135
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Level 50 rooftop bar: east terrace by the lifts",
+   "polygon": [
+    [
+     0.622,
+     0.532
+    ],
+    [
+     0.781,
+     0.532
+    ],
+    [
+     0.781,
+     0.842
+    ],
+    [
+     0.622,
+     0.842
+    ]
+   ],
+   "area_ft2": 471,
+   "area_basis": "scale bar",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 4,
+   "calc": "471 ÷ (143 × 1.0 × 0.85) = 3.9 → 4",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.771,
+     "y": 0.589,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.771,
+     "y": 0.747,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.627,
+     "y": 0.589,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.627,
+     "y": 0.747,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 19,
+ "confidence": "medium",
+ "notes": "Landscape concept plan at 1:100 on A3 with a 5 m scale bar; crop about 36.6 x 24.1 m. Areas scaled: the main lounge about 162 m2 after the bar counter and stair core are taken out, the east terrace about 44 m2. The plan labels 'roof over' along the edges and over part of the deck, so the bar is taken as partly covered (the architect's roof plan was not checked); level 50 is exposed, so heaters go on the facade frame and core walls. Brisbane evenings taken as cool. The pool deck (level 38) and level 3 alfresco bar are other zones on the same plan set."
+}

@@ -1,0 +1,122 @@
+{
+ "id": "antwerp-ant-smaakhaven",
+ "name": "Smaakhaven (Flemish Culinary Centre, Loodswezen)",
+ "city": "antwerp",
+ "market": "bnl",
+ "image": "antwerp-ant-smaakhaven.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://neutelings-riedijk.com/wp-content/uploads/2024/09/Smaakhaven-1400x953.jpg",
+ "image_page_url": "https://neutelings-riedijk.com/?p=2897",
+ "image_credit": "Neutelings Riedijk Architects (photo of the Loodswezen building today)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Quay-side dining terrace (forecourt in front of the Loodswezen)",
+   "polygon": [
+    [
+     0.2143,
+     0.9003
+    ],
+    [
+     0.7643,
+     0.9003
+    ],
+    [
+     0.7679,
+     0.9969
+    ],
+    [
+     0.1071,
+     0.9969
+    ]
+   ],
+   "area_ft2": 1076,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.7225,
+   "count": 14,
+   "calc": "1076 ÷ (215 × 0.85 × 0.85) = 6.9 → 7; seats 54 ÷ 4 = 14 → 14",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.3143,
+     "y": 0.9213,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3857,
+     "y": 0.9213,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4571,
+     "y": 0.9213,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5286,
+     "y": 0.9213,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6,
+     "y": 0.9213,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6714,
+     "y": 0.9213,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7429,
+     "y": 0.9213,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2571,
+     "y": 0.9738,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3321,
+     "y": 0.9738,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4071,
+     "y": 0.9738,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4821,
+     "y": 0.9738,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5571,
+     "y": 0.9738,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6321,
+     "y": 0.9738,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7071,
+     "y": 0.9738,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 54
+  }
+ ],
+ "total_heaters": 14,
+ "confidence": "low",
+ "notes": "Photo of the existing Loodswezen building and its forecourt from the design team's page; Smaakhaven is still in design and no terrace plan is public. A terrace of about 100 m² (54 seats) on the forecourt is an estimate; with no structure to mount on, freestanding gas, where the seat rule (4 seats a heater) gives 14. Heritage building: confirm with the design team and the heritage brief. Indicative only."
+}

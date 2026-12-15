@@ -1,0 +1,64 @@
+{
+ "id": "brisbane-qld-red-hill-alts-a007121686",
+ "name": "Alterations and additions, Red Hill (A007121686)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-red-hill-alts-a007121686.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=428C5F22CB1A28FCE08F5F872D21AA93&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007121686&type=plan_development_apps",
+ "image_credit": "MP3 Design, DA lodgement plans (Proposed Ground Floor Plan), via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 125,
+ "image_height_ft": 58.3,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Patio with outdoor dining (about 5.3 x 3.4 m)",
+   "polygon": [
+    [
+     0.633,
+     0.286
+    ],
+    [
+     0.773,
+     0.286
+    ],
+    [
+     0.773,
+     0.479
+    ],
+    [
+     0.633,
+     0.479
+    ]
+   ],
+   "area_ft2": 194,
+   "area_basis": "scale bar",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 2,
+   "calc": "194 ÷ (130 × 0.85 × 1) = 1.8 → 2",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.68,
+     "y": 0.47,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.735,
+     "y": 0.47,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 6
+  }
+ ],
+ "total_heaters": 2,
+ "confidence": "medium",
+ "notes": "Sheet is 1:100 at A3 (checked against the 6.00 x 6.00 carport). Patio beside the concrete ledge seat scaled at about 5.3 x 3.4 m (about 194 ft2) with an outdoor table for six; no roof is drawn over it, so it is treated as open. Two Tungsten heaters wall-mounted on the dining wall, aimed back across the table, never over the semi-above-ground pool. The deck by the laundry is a stair landing and is not sized. Brisbane winter evenings treated as mild. Title block (owner and address) cropped out. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

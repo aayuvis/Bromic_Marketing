@@ -1,0 +1,194 @@
+{
+ "id": "chicago-111-west-monroe-hotel-and-residences-monroe-club",
+ "name": "111 West Monroe (hotel and residences, Monroe Club)",
+ "city": "chicago",
+ "market": "us",
+ "image_kind": "rendering",
+ "image_source_url": "https://chicagoyimby.com/wp-content/uploads/2025/07/111-W-Monroe-03-1536x895.jpg",
+ "image_page_url": "https://chicagoyimby.com/2026/06/funding-advances-for-conversion-of-111-west-monroe-street-in-loop.html",
+ "image_credit": "111 West Monroe rooftop render (developer, via Chicago YIMBY); cropped to the roof",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Monroe Club lounge terrace along the clubhouse frontage",
+   "polygon": [
+    [
+     0.46,
+     0.36
+    ],
+    [
+     0.8,
+     0.41
+    ],
+    [
+     0.86,
+     0.6
+    ],
+    [
+     0.55,
+     0.63
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.46,
+     "y": 0.335,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.528,
+     "y": 0.348,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.596,
+     "y": 0.361,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.664,
+     "y": 0.374,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.732,
+     "y": 0.387,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8,
+     "y": 0.4,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.58,
+     "y": 0.61,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.66,
+     "y": 0.61,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.74,
+     "y": 0.61,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.82,
+     "y": 0.61,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "calc": "900 ÷ (160 × 0.85 × 0.7) = 9.5 → 10",
+   "seats": null,
+   "factor": 0.595,
+   "count": 10
+  },
+  {
+   "label": "Monroe Club pool deck",
+   "polygon": [
+    [
+     0.1,
+     0.42
+    ],
+    [
+     0.4,
+     0.36
+    ],
+    [
+     0.44,
+     0.55
+    ],
+    [
+     0.3,
+     0.6
+    ],
+    [
+     0.12,
+     0.52
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.15,
+     "y": 0.4,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.24,
+     "y": 0.38,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.33,
+     "y": 0.37,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.41,
+     "y": 0.36,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.12,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2,
+     "y": 0.53,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.28,
+     "y": 0.56,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.36,
+     "y": 0.59,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.44,
+     "y": 0.47,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.09,
+     "y": 0.45,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "calc": "800 ÷ (143 × 0.85 × 0.7) = 9.4 → 10",
+   "seats": null,
+   "factor": 0.595,
+   "count": 10
+  }
+ ],
+ "confidence": "low",
+ "notes": "Developer render of the Monroe Club roof: a pool deck and a lounge terrace in front of the glazed clubhouse. Areas are estimates from the render (no scale). Lounge: six Tungsten heaters surface-mounted under the clubhouse roof overhang and four on posts at the parapet, tilted over the seating. Pool deck: Platinum heaters on posts around the loungers. Chicago evenings are cold, so the cold factor is used; the roof is fully open.",
+ "total_heaters": 20,
+ "image": "chicago-111-west-monroe-hotel-and-residences-monroe-club.jpg"
+}

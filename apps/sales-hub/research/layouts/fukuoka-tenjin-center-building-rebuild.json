@@ -1,0 +1,154 @@
+{
+ "id": "fukuoka-tenjin-center-building-rebuild",
+ "name": "(Provisional) Fukuoka Tenjin Center Building rebuild",
+ "city": "fukuoka",
+ "market": "jp",
+ "image": "fukuoka-tenjin-center-building-rebuild.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.nomura-re.co.jp/creleases/n2025121606506.pdf",
+ "image_page_url": "https://www.nomura-re.co.jp/creleases/n2025121606506.pdf",
+ "image_credit": "Nomura Real Estate / Takenaka press release, 16 Dec 2025: rooftop tenant terrace lounge perspective (enlarged 2×)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Deck under the rooftop canopy (21F tenant terrace lounge)",
+   "polygon": [
+    [
+     0.7114,
+     0.694
+    ],
+    [
+     1,
+     0.6856
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.7927,
+     1
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 4,
+   "calc": "400 ÷ (130 × 1.0 × 0.85) = 3.6 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.7317,
+     "y": 0.2843,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.874,
+     "y": 0.2341,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8333,
+     "y": 0.388,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9654,
+     "y": 0.3595,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Open lawn and bench seating along the louvred screen wall",
+   "polygon": [
+    [
+     0.1016,
+     0.7692
+    ],
+    [
+     0.4167,
+     0.7023
+    ],
+    [
+     0.6098,
+     0.7023
+    ],
+    [
+     0.5691,
+     0.8696
+    ],
+    [
+     0.4573,
+     1
+    ],
+    [
+     0.1423,
+     1
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 8,
+   "calc": "800 ÷ (143 × 0.85 × 0.85) = 7.7 → 8",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.0661,
+     "y": 0.5535,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1169,
+     "y": 0.5585,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1677,
+     "y": 0.5619,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2185,
+     "y": 0.5669,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2693,
+     "y": 0.5702,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3201,
+     "y": 0.5753,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3709,
+     "y": 0.5786,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4217,
+     "y": 0.5836,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Press-release perspective of the 21st-floor tenant-only terrace lounge overlooking Hakata Bay. No plan or scale published; areas are estimates of the seating shown. Tungsten recessed in the canopy soffit over the covered deck; Platinum wall-mounted on the screen wall facing the lawn and benches. Rooftop wind exposure in winter may favour heating the covered deck first. Fukuoka winter evenings taken as cool."
+}

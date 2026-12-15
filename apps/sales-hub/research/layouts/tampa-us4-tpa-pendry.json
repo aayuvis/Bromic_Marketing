@@ -1,0 +1,163 @@
+{
+ "id": "tampa-us4-tpa-pendry",
+ "name": "Pendry Tampa (220 keys and 200 residences, 38 stories)",
+ "city": "tampa-st-petersburg",
+ "market": "us",
+ "image": "tampa-us4-tpa-pendry.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://thatssotampa.com/wp-content/uploads/2023/07/UL-ThePendryResidences-08-Rooftop_Pool-1-1-1536x845.jpg",
+ "image_page_url": "https://thatssotampa.com/pendry-tampa-restaurants-riverwalk/",
+ "image_credit": "The Pendry Residences Tampa rooftop pool render (Two Roads Development), via That's So Tampa",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Front pergola cabana lounge",
+   "polygon": [
+    [
+     0.6107,
+     0.4286
+    ],
+    [
+     0.8536,
+     0.4481
+    ],
+    [
+     0.85,
+     0.8312
+    ],
+    [
+     0.7571,
+     0.8312
+    ],
+    [
+     0.6143,
+     0.7013
+    ]
+   ],
+   "area_ft2": 200,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1,
+   "count": 2,
+   "calc": "200 ÷ (100 × 1.0 × 1.0) = 2.0 → 2",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.6857,
+     "y": 0.4481,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7929,
+     "y": 0.4571,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Rear pergola lounge by the pool",
+   "polygon": [
+    [
+     0.4107,
+     0.3636
+    ],
+    [
+     0.525,
+     0.3766
+    ],
+    [
+     0.525,
+     0.4481
+    ],
+    [
+     0.4107,
+     0.4481
+    ]
+   ],
+   "area_ft2": 200,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1,
+   "count": 2,
+   "calc": "200 ÷ (100 × 1.0 × 1.0) = 2.0 → 2",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.4393,
+     "y": 0.3766,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4964,
+     "y": 0.3805,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Lounge seating along the building (pool deck, west side)",
+   "polygon": [
+    [
+     0.0429,
+     0.7013
+    ],
+    [
+     0.1429,
+     0.6753
+    ],
+    [
+     0.2429,
+     0.7273
+    ],
+    [
+     0.2429,
+     1
+    ],
+    [
+     0.0429,
+     1
+    ]
+   ],
+   "area_ft2": 300,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 3,
+   "calc": "300 ÷ (143 × 0.85 × 1.0) = 2.5 → 3",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.0286,
+     "y": 0.3896,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0786,
+     "y": 0.3636,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1286,
+     "y": 0.3403,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Developer render of the rooftop pool deck at Pendry Tampa / The Pendry Residences: lap pool, spa, loungers and two timber pergolas with lounge seating. Areas are estimates (no scale). Pergolas: Tungsten recessed into each pergola roof. The lounge area along the building: Platinum wall-mounted on the building face above. The Riverwalk restaurant terrace and poolside dining are separate zones not shown here."
+}

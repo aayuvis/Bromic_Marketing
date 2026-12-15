@@ -1,0 +1,145 @@
+{
+ "id": "miami-fouquets-miami-design-district",
+ "name": "Fouquet's Miami Hotel & Residences",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-fouquets-miami-design-district.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://floridayimby.com/wp-content/uploads/2026/10/IMG_7205.jpeg",
+ "image_page_url": "https://floridayimby.com/2026/10/permits-filed-for-fouquets-miami-at-3995-n-miami-avenue-in-miami-design-district.html",
+ "image_credit": "Rooftop amenity rendering (development team), via Florida YIMBY",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Rooftop lounge under the louvred pergola",
+   "polygon": [
+    [
+     0,
+     0.58
+    ],
+    [
+     0.47,
+     0.6
+    ],
+    [
+     0.47,
+     0.99
+    ],
+    [
+     0,
+     0.99
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 5,
+   "calc": "600 ÷ (130 × 1.0 × 1.0) = 4.6 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.06,
+     "y": 0.4,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.17,
+     "y": 0.41,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.28,
+     "y": 0.42,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.39,
+     "y": 0.42,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.22,
+     "y": 0.31,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Open rooftop lounge by the parapet",
+   "polygon": [
+    [
+     0.47,
+     0.62
+    ],
+    [
+     0.85,
+     0.62
+    ],
+    [
+     0.99,
+     0.75
+    ],
+    [
+     0.99,
+     0.99
+    ],
+    [
+     0.47,
+     0.99
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "700 ÷ (143 × 0.85 × 1.0) = 5.8 → 6",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.45,
+     "y": 0.64,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.56,
+     "y": 0.64,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.67,
+     "y": 0.64,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.78,
+     "y": 0.65,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9,
+     "y": 0.78,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.96,
+     "y": 0.9,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Rendering of the rooftop lounge at Fouquet's Miami (Florida YIMBY, permits filed October 2026). The louvred pergola shelters the left half; the right half is open to the parapet. Areas are estimates from the render. Tungsten surface-mounted to the pergola beams; Platinum on posts along the parapet for the open lounge. Miami's cooler evenings are mild, factor 1.0. The rooftop pool deck and the brasserie terrace are not shown in this image."
+}

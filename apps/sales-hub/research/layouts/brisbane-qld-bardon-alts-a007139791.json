@@ -1,0 +1,108 @@
+{
+ "id": "brisbane-qld-bardon-alts-a007139791",
+ "name": "Alterations and additions, Bardon (A007139791)",
+ "city": "brisbane",
+ "market": "east",
+ "image": "brisbane-qld-bardon-alts-a007139791.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=D637D8485A11DCED20CC57BC4F785003&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007139791&type=plan_development_apps",
+ "image_credit": "Architectural designer's DA drawings (proposed lower floor plan), via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 137.5,
+ "image_height_ft": 63.9,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Alfresco deck (roof above)",
+   "polygon": [
+    [
+     0.7129,
+     0.3072
+    ],
+    [
+     0.795,
+     0.3072
+    ],
+    [
+     0.795,
+     0.5991
+    ],
+    [
+     0.7129,
+     0.5991
+    ]
+   ],
+   "area_ft2": 201,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 2,
+   "calc": "201 ÷ (130 × 1.1 × 1.0) = 1.4 → 2",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.7543,
+     "y": 0.384,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7543,
+     "y": 0.53,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool terrace seating by the fire pit",
+   "polygon": [
+    [
+     0.7979,
+     0.4608
+    ],
+    [
+     0.92,
+     0.4608
+    ],
+    [
+     0.92,
+     0.6068
+    ],
+    [
+     0.7979,
+     0.6068
+    ]
+   ],
+   "area_ft2": 158,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 3400W",
+   "coverage_ft2": 108,
+   "factor": 0.85,
+   "count": 2,
+   "calc": "158 ÷ (108 × 0.85 × 1.0) = 1.7 → 2",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.9171,
+     "y": 0.4946,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9171,
+     "y": 0.5806,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "medium",
+ "notes": "Areas from the drawing's dimensions (alfresco deck marked 5.5 x 3.4 m; terrace 5.24 m wide x about 2.8 m scaled from the 31,490 mm overall dimension). Alfresco shown under 'roof above', so covered; Tungsten recessed in the alfresco ceiling. Pool terrace seating is open; Platinum on posts or the screen at the east (boundary) edge behind the seat, aimed back across the seating, never over the water. Brisbane winter evenings treated as mild. Title block (owner and address) cropped out. Heater angle = direction the heater faces, degrees, 0 = image right, 90 = image down."
+}

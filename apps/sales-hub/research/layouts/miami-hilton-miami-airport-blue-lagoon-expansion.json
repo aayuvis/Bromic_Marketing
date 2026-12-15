@@ -1,0 +1,227 @@
+{
+ "id": "miami-hilton-miami-airport-blue-lagoon-expansion",
+ "name": "Hilton Miami Airport Blue Lagoon expansion",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-hilton-miami-airport-blue-lagoon-expansion.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://floridayimby.com/wp-content/uploads/2026/06/Screenshot-2026-06-07-at-10.30.10-PM.png",
+ "image_page_url": "https://floridayimby.com/2026/06/rezoning-sought-for-1000-key-expansion-of-hilton-miami-airport-blue-lagoon-at-5101-blue-lagoon-drive.html",
+ "image_credit": "Rendering by Behar Font & Partners, published by Florida YIMBY",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Pool deck cabana, front left (louvred pergola)",
+   "polygon": [
+    [
+     0.4929,
+     0.7511
+    ],
+    [
+     0.6464,
+     0.6974
+    ],
+    [
+     0.6464,
+     0.8369
+    ],
+    [
+     0.5429,
+     0.8637
+    ],
+    [
+     0.4929,
+     0.8155
+    ]
+   ],
+   "area_ft2": 150,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1,
+   "count": 2,
+   "calc": "150 ÷ (100 × 1.0 × 1.0) = 1.5 → 2",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.5393,
+     "y": 0.6867,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6071,
+     "y": 0.6738,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool deck cabana, front right (louvred pergola)",
+   "polygon": [
+    [
+     0.6536,
+     0.7296
+    ],
+    [
+     0.8107,
+     0.6867
+    ],
+    [
+     0.8107,
+     0.8155
+    ],
+    [
+     0.75,
+     0.8476
+    ],
+    [
+     0.6536,
+     0.794
+    ]
+   ],
+   "area_ft2": 150,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1,
+   "count": 2,
+   "calc": "150 ÷ (100 × 1.0 × 1.0) = 1.5 → 2",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.7,
+     "y": 0.6674,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7643,
+     "y": 0.6567,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Five cabanas along the far parapet",
+   "polygon": [
+    [
+     0.1871,
+     0.4721
+    ],
+    [
+     0.4571,
+     0.4485
+    ],
+    [
+     0.4571,
+     0.4989
+    ],
+    [
+     0.1871,
+     0.5311
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1,
+   "count": 5,
+   "calc": "500 ÷ (100 × 1.0 × 1.0) = 5.0 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.2071,
+     "y": 0.4785,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2843,
+     "y": 0.4721,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3357,
+     "y": 0.4657,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3914,
+     "y": 0.4614,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4357,
+     "y": 0.4571,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Lounge seating with fire table (bottom right)",
+   "polygon": [
+    [
+     0.6643,
+     0.8584
+    ],
+    [
+     1,
+     0.8155
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.6643,
+     1
+    ]
+   ],
+   "area_ft2": 420,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 4,
+   "calc": "420 ÷ (143 × 0.85 × 1.0) = 3.5 → 4",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.6893,
+     "y": 0.8637,
+     "angle_deg": 60
+    },
+    {
+     "x": 0.7929,
+     "y": 0.853,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8929,
+     "y": 0.8423,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9893,
+     "y": 0.8315,
+     "angle_deg": 120
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 13,
+ "confidence": "low",
+ "notes": "Laid out on the architect's published pool-deck rendering for the sixth-floor amenity deck, not a scaled drawing: cabana and lounge areas are estimates from the furniture (about 12 x 12 ft a cabana). The cabanas have slatted pergola roofs, so partly covered, with Tungsten surface-mounted under the slats; the open lounge gets Platinum on slim posts aimed into the seating. Sun loungers along the pool are not laid out (day use). Which tower this deck belongs to is not stated in the article; the research names a sixth-floor pool deck on each tower, so the same layout would repeat. Miami heating evenings treated as mild. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

@@ -1,0 +1,87 @@
+{
+ "id": "canberra-au2-yass-commercial-hotel-rebuild",
+ "name": "Commercial Hotel rebuild, Yass ($20m)",
+ "city": "canberra",
+ "market": "au",
+ "image": "canberra-au2-yass-commercial-hotel-rebuild.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://region.com.au/wp-content/uploads/2025/10/170-186-Comur-Street.png",
+ "image_page_url": "https://region.com.au/heres-cheers-to-20m-plan-to-bring-yasss-historic-commercial-hotel-back-to-life/918224/",
+ "image_credit": "Rendering of 170-186 Comur Street, Yass (Darren Mah Design), published by Region",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Ground-floor verandah along the bistro and bar frontage",
+   "polygon": [
+    [
+     0.4214,
+     0.7395
+    ],
+    [
+     0.8929,
+     0.7395
+    ],
+    [
+     0.8929,
+     0.8574
+    ],
+    [
+     0.4214,
+     0.8789
+    ]
+   ],
+   "area_ft2": 646,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 7,
+   "calc": "646 ÷ (130 × 1.1 × 0.7) = 6.5 → 7",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.45,
+     "y": 0.716,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.51,
+     "y": 0.716,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5693,
+     "y": 0.716,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.63,
+     "y": 0.716,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6893,
+     "y": 0.716,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.75,
+     "y": 0.716,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.81,
+     "y": 0.716,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Laid out on the published rendering of the $20 million Commercial Hotel rebuild (DA: bar, bistro, function room and restaurant on the ground floor, accommodation above). The research has no outdoor dining area on record; this lays out the verandah under the first-floor balcony along the bar and bistro frontage, about 60 m2 estimated from the bays, as the space that could take tables (footpath dining needs the council's approval). Tungsten surface-mounted to the balcony soffit between the posts. Yass winter evenings treated as cold. Angle 90 = facing down into the image."
+}

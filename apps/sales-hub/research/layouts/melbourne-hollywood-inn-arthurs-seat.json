@@ -1,0 +1,175 @@
+{
+ "id": "melbourne-hollywood-inn-arthurs-seat",
+ "name": "The Hollywood Inn, Arthurs Seat",
+ "city": "melbourne",
+ "market": "au",
+ "image": "melbourne-hollywood-inn-arthurs-seat.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://cdn.broadsheet.com.au/images/2026/11/10/HollywoodInn_Oct2026_072_Credit_NickRichards-33c935a224.webp",
+ "image_page_url": "https://www.broadsheet.com.au/melbourne/food-and-drink/article/coming-soon-a-mornington-peninsula-bar-and-bistro-with-striking-views",
+ "image_credit": "Hollywood Inn terrace, photo by Nick Richards, via Broadsheet",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Bay-view terrace: high tables along the parapet",
+   "polygon": [
+    [
+     0,
+     0.52
+    ],
+    [
+     0.58,
+     0.5
+    ],
+    [
+     0.6,
+     0.66
+    ],
+    [
+     0.3,
+     0.7
+    ],
+    [
+     0,
+     0.68
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 11,
+   "calc": "900 ÷ (143 × 0.85 × 0.7) = 10.6 → 11",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.02,
+     "y": 0.585,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.074,
+     "y": 0.58,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.128,
+     "y": 0.575,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.182,
+     "y": 0.57,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.236,
+     "y": 0.565,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.29,
+     "y": 0.56,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.344,
+     "y": 0.555,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.398,
+     "y": 0.55,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.452,
+     "y": 0.545,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.506,
+     "y": 0.54,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.56,
+     "y": 0.535,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Kiosk seating (round the heritage kiosk)",
+   "polygon": [
+    [
+     0.6,
+     0.5
+    ],
+    [
+     0.97,
+     0.5
+    ],
+    [
+     0.97,
+     0.66
+    ],
+    [
+     0.6,
+     0.66
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 6,
+   "calc": "500 ÷ (143 × 0.85 × 0.7) = 5.9 → 6",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.62,
+     "y": 0.47,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7,
+     "y": 0.455,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.78,
+     "y": 0.47,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.81,
+     "y": 0.55,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.88,
+     "y": 0.55,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.95,
+     "y": 0.56,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 17,
+ "confidence": "low",
+ "notes": "Photo (October 2026) of the restored terrace at the Hollywood Inn, Arthurs Seat: high tables along the bay-view parapet under festoon poles, and the heritage kiosk with seating round it. Open to the sky; areas are estimates from the photo. Platinum on posts along the parapet (alongside the festoon poles) and on the kiosk walls and posts. The summit is exposed and evenings are cold, factor 0.7."
+}

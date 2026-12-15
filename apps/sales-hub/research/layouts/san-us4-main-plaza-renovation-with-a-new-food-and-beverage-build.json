@@ -1,0 +1,170 @@
+{
+ "id": "san-us4-main-plaza-renovation-with-a-new-food-and-beverage-build",
+ "name": "Main Plaza renovation with a new food and beverage building",
+ "city": "san-antonio",
+ "market": "us",
+ "image": "san-us4-main-plaza-renovation-with-a-new-food-and-beverage-build.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://sanantonio.culturemap.com/media-library/main-plaza-san-antonio-conceptual-renderings.jpg?id=65005557",
+ "image_page_url": "https://sanantonio.culturemap.com/news/city-life/main-plaza-new-improvement-plans",
+ "image_credit": "City of San Antonio, Main Plaza conceptual rendering (February 2026 open house), via CultureMap San Antonio",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Café seating under the cantilevered roof",
+   "polygon": [
+    [
+     0.4571,
+     0.3146
+    ],
+    [
+     0.5143,
+     0.2955
+    ],
+    [
+     0.7857,
+     0.286
+    ],
+    [
+     0.7857,
+     0.3289
+    ],
+    [
+     0.5,
+     0.348
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 1,
+   "count": 6,
+   "calc": "900 ÷ (160 × 1.0 × 1.0) = 5.6 → 6",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.5179,
+     "y": 0.2169,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5679,
+     "y": 0.2159,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6179,
+     "y": 0.215,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6679,
+     "y": 0.214,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7179,
+     "y": 0.2131,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7679,
+     "y": 0.2121,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Plaza tables in front of the pavilion",
+   "polygon": [
+    [
+     0.4929,
+     0.3527
+    ],
+    [
+     0.7571,
+     0.3337
+    ],
+    [
+     0.7571,
+     0.4433
+    ],
+    [
+     0.5286,
+     0.4433
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.85,
+   "count": 10,
+   "calc": "800 ÷ (215 × 0.85 × 1.0) = 4.4 → 5; seats 40 ÷ 4 = 10 → 10",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.5429,
+     "y": 0.3765,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5929,
+     "y": 0.3746,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6429,
+     "y": 0.3727,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6929,
+     "y": 0.3708,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7429,
+     "y": 0.3689,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5571,
+     "y": 0.4242,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6071,
+     "y": 0.4223,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6571,
+     "y": 0.4204,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7071,
+     "y": 0.4185,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.75,
+     "y": 0.4166,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 40
+  }
+ ],
+ "total_heaters": 16,
+ "confidence": "low",
+ "notes": "City's conceptual rendering of Main Plaza with the new food and beverage pavilion under a cantilevered timber roof, café seating under the roof and tables on the plaza in front. Conceptual: the design may change. No scale: the seating under the canopy is estimated at about 900 ft² and the tables in front at about 800 ft². Tungsten surface-mounted under the cantilevered roof (partly covered); the open tables have no structure, so Tungsten freestanding gas, counted by seats (≤ 4 each). San Antonio winter evenings taken as mild. The lawn is left unheated."
+}

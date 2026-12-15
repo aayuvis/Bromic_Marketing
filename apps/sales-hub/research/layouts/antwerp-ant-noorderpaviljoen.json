@@ -1,0 +1,176 @@
+{
+ "id": "antwerp-ant-noorderpaviljoen",
+ "name": "Noorderpaviljoen (Scheldekaaien café-restaurant)",
+ "city": "antwerp",
+ "market": "bnl",
+ "image": "antwerp-ant-noorderpaviljoen.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://www.agvespa.be/sites/default/files/styles/max_1080p/public/2026-03/noorderterras_csigridspinnox.jpg",
+ "image_page_url": "https://www.agvespa.be/projecten/noorderpaviljoen",
+ "image_credit": "AG Vespa, Noorderpaviljoen project page",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Riverside terrace on the quay (published ~230 m²)",
+   "polygon": [
+    [
+     0,
+     0.78
+    ],
+    [
+     0.55,
+     0.76
+    ],
+    [
+     0.62,
+     0.9
+    ],
+    [
+     0.3,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 2476,
+   "area_basis": "published (AG Vespa: +/- 230 m²)",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 24,
+   "calc": "2476 ÷ (143 × 0.85 × 0.85) = 24.0 → 24",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.04,
+     "y": 0.82,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.11,
+     "y": 0.82,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.18,
+     "y": 0.82,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.25,
+     "y": 0.82,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.32,
+     "y": 0.82,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.39,
+     "y": 0.82,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.46,
+     "y": 0.82,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.53,
+     "y": 0.82,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.04,
+     "y": 0.89,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.11,
+     "y": 0.89,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.18,
+     "y": 0.89,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.25,
+     "y": 0.89,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.32,
+     "y": 0.89,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.39,
+     "y": 0.89,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.46,
+     "y": 0.89,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.53,
+     "y": 0.89,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.04,
+     "y": 0.96,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.11,
+     "y": 0.96,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.18,
+     "y": 0.96,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.25,
+     "y": 0.96,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.32,
+     "y": 0.96,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.39,
+     "y": 0.96,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.46,
+     "y": 0.96,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.53,
+     "y": 0.96,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 24,
+ "confidence": "low",
+ "notes": "Photo of the pavilion and the cobbled quay from AG Vespa's project page (the operator call for a leaseholder). The terrace area is AG Vespa's published usable outdoor space of about 230 m² (2,476 ft²); its outline on the quay is drawn from the photo and is indicative. Platinum on posts suits a quay with no wall run; the covered edge / canopy zone is not sized because its area is not published."
+}

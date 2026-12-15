@@ -1,0 +1,204 @@
+{
+ "id": "aspen-us4-434-e-cooper-ground-level-restaurant-restructure",
+ "name": "434 E Cooper: ground-level restaurant restructure",
+ "city": "aspen-vail",
+ "market": "us",
+ "image": "aspen-us4-434-e-cooper-ground-level-restaurant-restructure.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://d3n9y02raazwpg.cloudfront.net/cityofaspen/0060d2f0-c7b6-4bd5-a5f7-8f98438913a4-d668032e-018e-40d4-8c31-74b5cb43dc4c-1662741743.pdf",
+ "image_page_url": "https://d3n9y02raazwpg.cloudfront.net/cityofaspen/0060d2f0-c7b6-4bd5-a5f7-8f98438913a4-d668032e-018e-40d4-8c31-74b5cb43dc4c-1662741743.pdf",
+ "image_credit": "Proposed 2nd floor plan, May 20 2022, 422-434 E. Cooper (modif architecture), City of Aspen HPC agenda packet, p.124",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Second-floor outdoor terrace along Cooper Avenue and the corner",
+   "polygon": [
+    [
+     0.3404,
+     0.7191
+    ],
+    [
+     0.6894,
+     0.7112
+    ],
+    [
+     0.8138,
+     0.5843
+    ],
+    [
+     0.9468,
+     0.5843
+    ],
+    [
+     0.9468,
+     0.8539
+    ],
+    [
+     0.3404,
+     0.8539
+    ]
+   ],
+   "area_ft2": 1400,
+   "area_basis": "measured from the plan at its stated 1/25 in = 1 ft scale (estimate)",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 15,
+   "calc": "1400 ÷ (160 × 0.85 × 0.7) = 14.7 → 15",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.3564,
+     "y": 0.7281,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3963,
+     "y": 0.7281,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4362,
+     "y": 0.7281,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4761,
+     "y": 0.7281,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.516,
+     "y": 0.7281,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5559,
+     "y": 0.7281,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5957,
+     "y": 0.7281,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6356,
+     "y": 0.7281,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6755,
+     "y": 0.7281,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7234,
+     "y": 0.6742,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.7606,
+     "y": 0.6348,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.7979,
+     "y": 0.5955,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.9362,
+     "y": 0.6292,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9362,
+     "y": 0.7022,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9362,
+     "y": 0.7865,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Second-floor outdoor terrace along Galena Street",
+   "polygon": [
+    [
+     0.8138,
+     0.2079
+    ],
+    [
+     0.9468,
+     0.2079
+    ],
+    [
+     0.9468,
+     0.5843
+    ],
+    [
+     0.8138,
+     0.5843
+    ]
+   ],
+   "area_ft2": 650,
+   "area_basis": "measured from the plan at its stated 1/25 in = 1 ft scale (estimate)",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 7,
+   "calc": "650 ÷ (160 × 0.85 × 0.7) = 6.8 → 7",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.8277,
+     "y": 0.236,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8277,
+     "y": 0.2899,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8277,
+     "y": 0.3438,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8277,
+     "y": 0.3978,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8277,
+     "y": 0.4517,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8277,
+     "y": 0.5056,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8277,
+     "y": 0.5596,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 22,
+ "confidence": "medium",
+ "notes": "Laid out on the proposed second-floor plan (May 2022) in the City of Aspen HPC packet for 422-434 E. Cooper; the outdoor terrace is the perimeter seating strip outside the red line, labelled OUTDOOR TERRACE in the floor-area sheets. Areas measured from the plan at its stated scale (about 8 px a foot at 200 dpi; the building's 110.9 ft frontage checks it) and rounded: estimates. Change order 0085-2026-BCHO removes the canopy at the terrace doors, so the terrace is taken as open. Tungsten 6000 W surface-mounted to the building wall along the perimeter line and to the outer piers at the corner, facing the tables. Aspen treated as cold. Angle 0 = facing right, 90 = facing down."
+}

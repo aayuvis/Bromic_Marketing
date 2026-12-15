@@ -1,0 +1,116 @@
+{
+ "id": "gold-devine-over-55-southport",
+ "name": "Over-55 resort living towers, 60 Marine Parade (David Devine)",
+ "city": "gold-coast",
+ "market": "au",
+ "image": "gold-devine-over-55-southport.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://brisbanedevelopment.com.au/wp-content/uploads/2026/03/image-2026-03-04T233255.660.jpg",
+ "image_page_url": "https://brisbanedevelopment.com.au/1-5-billion-over-55-resort-living-proposal-lodged-for-southport-broadwater/",
+ "image_credit": "Street-front dining pavilion rendering (DKO for David Devine), via Brisbane Development",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Upper dining balcony under the pavilion roof",
+   "polygon": [
+    [
+     0.4786,
+     0.3348
+    ],
+    [
+     0.7857,
+     0.3348
+    ],
+    [
+     0.85,
+     0.4688
+    ],
+    [
+     0.4286,
+     0.4688
+    ]
+   ],
+   "area_ft2": 323,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1.1,
+   "count": 3,
+   "calc": "323 ÷ (100 × 1.1 × 1.0) = 2.9 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.5286,
+     "y": 0.3181,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6286,
+     "y": 0.3181,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7286,
+     "y": 0.3181,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Ground-floor dining frontage under the cantilevered slab",
+   "polygon": [
+    [
+     0.4857,
+     0.5078
+    ],
+    [
+     0.85,
+     0.5078
+    ],
+    [
+     0.7929,
+     0.798
+    ],
+    [
+     0.4857,
+     0.798
+    ]
+   ],
+   "area_ft2": 323,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1.1,
+   "count": 3,
+   "calc": "323 ÷ (100 × 1.1 × 1.0) = 2.9 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.5357,
+     "y": 0.519,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6429,
+     "y": 0.519,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.75,
+     "y": 0.519,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "The rendering shows the podium dining pavilion on the street front; the plans PDF the article linked is no longer online, so there is no scale. Areas are estimates: about 12 m of frontage by 2.5 m under the upper roof overhang and the same under the ground-floor slab (30 m² each). Whether the upper balcony is open-sided or enclosed by glass is not clear from the image; it is sized as a covered terrace. The towers' rooftop wellness spaces and mid-tower terraces named in the research are not shown here. Gold Coast evenings taken as mild. Indicative only."
+}

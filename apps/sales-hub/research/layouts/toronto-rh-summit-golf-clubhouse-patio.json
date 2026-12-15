@@ -1,0 +1,168 @@
+{
+ "id": "toronto-rh-summit-golf-clubhouse-patio",
+ "name": "Summit Golf and Country Club clubhouse addition and patio expansion",
+ "city": "toronto",
+ "market": "ca",
+ "image": "toronto-rh-summit-golf-clubhouse-patio.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://static.wixstatic.com/media/a9cb5a_42e066fbfc6f4542a2469c959a060286~mv2.jpeg",
+ "image_page_url": "https://www.daltonbuild.com/projects/summit-golf-club/clubhouse-renovations-&-addition",
+ "image_credit": "Dalton Build, site photo of the Summit Golf Club clubhouse portico and patio during the renovation and addition",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Covered verandah (portico)",
+   "polygon": [
+    [
+     0.1286,
+     0.7905
+    ],
+    [
+     0.2143,
+     0.7524
+    ],
+    [
+     0.5429,
+     0.619
+    ],
+    [
+     0.7571,
+     0.6095
+    ],
+    [
+     0.7571,
+     0.6571
+    ],
+    [
+     0.3,
+     0.8571
+    ],
+    [
+     0.2143,
+     0.8667
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 4,
+   "calc": "400 ÷ (130 × 1.1 × 0.7) = 4.0 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.1643,
+     "y": 0.1048,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4,
+     "y": 0.1429,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6071,
+     "y": 0.2048,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7214,
+     "y": 0.2476,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Open paved patio",
+   "polygon": [
+    [
+     0.3571,
+     1
+    ],
+    [
+     0.7571,
+     0.6571
+    ],
+    [
+     1,
+     0.6857
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 10,
+   "calc": "800 ÷ (143 × 0.85 × 0.7) = 9.4 → 10",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.5143,
+     "y": 0.1667,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6071,
+     "y": 0.1952,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7,
+     "y": 0.2333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7857,
+     "y": 0.2714,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8214,
+     "y": 0.6667,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9286,
+     "y": 0.6714,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9964,
+     "y": 0.7429,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9964,
+     "y": 0.8762,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8929,
+     "y": 0.9905,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6429,
+     "y": 0.9905,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 14,
+ "confidence": "low",
+ "notes": "Contractor's site photo of the existing clubhouse: a columned portico (covered verandah) and the open paved patio beside it, during the works. The expanded patio's design (PRE-23-0091) is not published, so this sizes the patio as it stands. No scale: the covered verandah in view is estimated at about 400 ft² and the open patio at about 800 ft². Tungsten recessed into the portico soffit; Platinum on the portico fascia and on posts round the open patio. Richmond Hill evenings taken as cold."
+}

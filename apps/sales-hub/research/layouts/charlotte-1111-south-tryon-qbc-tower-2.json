@@ -1,0 +1,144 @@
+{
+ "id": "charlotte-1111-south-tryon-qbc-tower-2",
+ "name": "1111 South Tryon (Queensbridge Collective), tower 2",
+ "city": "charlotte",
+ "market": "us",
+ "image": "charlotte-1111-south-tryon-qbc-tower-2.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://images.squarespace-cdn.com/content/v1/5f472f2c6f9b366ecdb3a2fa/1786997147805-51LUX5HJDLUQGT0PMRE5/00805_021.jpg",
+ "image_page_url": "https://riversideid.com/portfolio/qbc",
+ "image_credit": "Riverside Investment & Development, project page 1111 South Tryon (photo of the podium amenity deck)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Podium amenity deck: pergola lounge",
+   "polygon": [
+    [
+     0.275,
+     0.4667
+    ],
+    [
+     0.2893,
+     0.3967
+    ],
+    [
+     0.4,
+     0.4033
+    ],
+    [
+     0.4129,
+     0.4867
+    ],
+    [
+     0.2857,
+     0.5033
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate from the image, scaled by the pickleball courts beside it",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 5,
+   "calc": "500 ÷ (130 × 1.0 × 0.85) = 4.5 → 5",
+   "mount": "suspended",
+   "heaters": [
+    {
+     "x": 0.3071,
+     "y": 0.4167,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3393,
+     "y": 0.4117,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3714,
+     "y": 0.4167,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3214,
+     "y": 0.47,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3786,
+     "y": 0.4667,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Podium amenity deck: open lounge beside the pergola",
+   "polygon": [
+    [
+     0.4,
+     0.4083
+    ],
+    [
+     0.4607,
+     0.3967
+    ],
+    [
+     0.4679,
+     0.5
+    ],
+    [
+     0.4179,
+     0.5367
+    ],
+    [
+     0.4036,
+     0.5
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate from the image",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.7225,
+   "count": 5,
+   "calc": "400 ÷ (215 × 0.85 × 0.85) = 2.6 → 3; seats 20 ÷ 4 = 5 → 5",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.4179,
+     "y": 0.4367,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4429,
+     "y": 0.425,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4536,
+     "y": 0.475,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4286,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4107,
+     "y": 0.475,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 20
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Laid out on a photo of the podium amenity deck published on the developer's 1111 South Tryon project page; the page does not say which tower the deck belongs to, so it may show the first tower's deck rather than tower 2's (to confirm). Areas estimated from the image against the pickleball courts (about 20 x 44 ft each): estimates. Tungsten 4000 W suspended from the pergola frame over the lounge; freestanding gas for the open lounge, counted by seats (400 ft2 / 20 = 20 seats, 4 a heater = 5, more than by area). Charlotte winter evenings treated as cool. Angle 90 = facing down; freestanding heaters have no aim."
+}

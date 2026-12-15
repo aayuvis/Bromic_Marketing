@@ -1,0 +1,82 @@
+{
+ "id": "osaka-mitsui-garden-dojimahama",
+ "name": "Mitsui Garden Hotel Osaka Dojimahama Premier (Park Tower Osaka Dojimahama)",
+ "city": "osaka",
+ "market": "jp",
+ "image": "osaka-mitsui-garden-dojimahama.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://asset.watch.impress.co.jp/img/trw/docs/2136/156/04_l.jpg",
+ "image_page_url": "https://travel.watch.impress.co.jp/docs/news/2136156.html",
+ "image_credit": "25th-floor terrace rendering (Mitsui Fudosan, via Travel Watch)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "25F river-view terrace (beyond the glass)",
+   "polygon": [
+    [
+     0.2552,
+     0.5486
+    ],
+    [
+     0.7292,
+     0.5486
+    ],
+    [
+     0.7292,
+     0.625
+    ],
+    [
+     0.2552,
+     0.625
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "600 ÷ (130 × 1.0 × 0.85) = 5.4 → 6",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.3082,
+     "y": 0.3639,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3828,
+     "y": 0.3639,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4575,
+     "y": 0.3639,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5321,
+     "y": 0.3639,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6068,
+     "y": 0.3639,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6814,
+     "y": 0.3639,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Rendering of the 25th-floor lounge looking out through the glass onto the river-view terrace, which sits under the slatted timber canopy that runs out from the lounge ceiling. The lounge in the foreground is indoors; only the terrace beyond the glass is laid out. Tungsten 4000W surface-mounted under the slatted canopy. Area is an estimate (no scale); the BABEL restaurant terrace and room balconies are not shown."
+}

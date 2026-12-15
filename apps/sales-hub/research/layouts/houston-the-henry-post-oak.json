@@ -1,0 +1,147 @@
+{
+ "id": "houston-the-henry-post-oak",
+ "name": "The Henry, Central Park Post Oak",
+ "city": "houston",
+ "market": "us",
+ "image": "houston-the-henry-post-oak.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://realtynewsreport.com/wp-content/uploads/2026/06/Central-Park-Post-Oak-Phase-2-Retail-2-Rendering-Courtesy-of-Midway-scaled.jpg",
+ "image_page_url": "https://realtynewsreport.com/post-oaks-newest-dining-destination-adds-restaurants/",
+ "image_credit": "Central Park Post Oak Phase II rendering, courtesy Midway, via Realty News Report",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Green-facing restaurant patio under the building overhang",
+   "polygon": [
+    [
+     0.2857,
+     0.5857
+    ],
+    [
+     0.7929,
+     0.5857
+    ],
+    [
+     0.7929,
+     0.7786
+    ],
+    [
+     0.2857,
+     0.7786
+    ]
+   ],
+   "area_ft2": 2445,
+   "area_basis": "research",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 19,
+   "calc": "2445 ÷ (130 × 1.0 × 1.0) = 18.8 → 19",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.3143,
+     "y": 0.5786,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.34,
+     "y": 0.5786,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3657,
+     "y": 0.5786,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3914,
+     "y": 0.5786,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4171,
+     "y": 0.5786,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4436,
+     "y": 0.5786,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4693,
+     "y": 0.5786,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.495,
+     "y": 0.5786,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5207,
+     "y": 0.5786,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5464,
+     "y": 0.5786,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5721,
+     "y": 0.5786,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5979,
+     "y": 0.5786,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6236,
+     "y": 0.5786,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6493,
+     "y": 0.5786,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6757,
+     "y": 0.5786,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7014,
+     "y": 0.5786,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7271,
+     "y": 0.5786,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7529,
+     "y": 0.5786,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7786,
+     "y": 0.5786,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 19,
+ "confidence": "low",
+ "notes": "Developer rendering of the Phase II restaurant building facing the green at Central Park Post Oak. The rendering does not name its tenants, so it may not be The Henry's own building; it shows the kind of patio the Henry will have (a green-facing patio). Area is the TDLR filing's 2,445 ft² outdoor patio for The Henry. Heaters surface-mounted along the edge of the upper-floor overhang; tables beyond the overhang would need the layout checked against the tenant drawings. Indicative only."
+}

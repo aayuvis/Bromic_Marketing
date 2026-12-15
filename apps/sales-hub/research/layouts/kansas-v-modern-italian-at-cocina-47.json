@@ -1,0 +1,179 @@
+{
+ "id": "kansas-v-modern-italian-at-cocina-47",
+ "name": "V Modern Italian at Cocina 47",
+ "city": "kansas-city",
+ "market": "us",
+ "image": "kansas-v-modern-italian-at-cocina-47.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://npr-brightspot.s3.amazonaws.com/03/4d/a5ac9dd648e0a2557c05c45c892f/cocina-47-v-modern-italian-01-1920x1283.jpg",
+ "image_page_url": "https://www.kcur.org/housing-development-section/2026-07-26/kansas-city-plaza-cocina-47-v-modern-italian-restaurant",
+ "image_credit": "Cocina 47 / V Modern Italian render (Drake Development), via KCUR",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Second-floor covered dining patio over 47th Street",
+   "polygon": [
+    [
+     0.2036,
+     0.5823
+    ],
+    [
+     0.525,
+     0.5556
+    ],
+    [
+     0.525,
+     0.6517
+    ],
+    [
+     0.2036,
+     0.7051
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 8,
+   "calc": "800 ÷ (130 × 1.1 × 0.7) = 8.0 → 8",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.2214,
+     "y": 0.5769,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2629,
+     "y": 0.5769,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3043,
+     "y": 0.5769,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3457,
+     "y": 0.5769,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3871,
+     "y": 0.5769,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4286,
+     "y": 0.5769,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.47,
+     "y": 0.5769,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5114,
+     "y": 0.5769,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Third-floor terrace overlooking the Plaza",
+   "polygon": [
+    [
+     0.2357,
+     0.5556
+    ],
+    [
+     0.5286,
+     0.4808
+    ],
+    [
+     0.7286,
+     0.4167
+    ],
+    [
+     0.7357,
+     0.438
+    ],
+    [
+     0.5286,
+     0.5128
+    ],
+    [
+     0.2357,
+     0.5823
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 9,
+   "calc": "700 ÷ (143 × 0.85 × 0.7) = 8.2 → 9",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.3214,
+     "y": 0.4573,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3714,
+     "y": 0.453,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4214,
+     "y": 0.4487,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4714,
+     "y": 0.4444,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5214,
+     "y": 0.4402,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5714,
+     "y": 0.4359,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6214,
+     "y": 0.4316,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6714,
+     "y": 0.4274,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7214,
+     "y": 0.4231,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 17,
+ "confidence": "low",
+ "notes": "Night render of Cocina 47 on West 47th Street: a second-floor dining patio behind a glass balustrade under the floor above, and an upper terrace with planters on the parapet. KCUR: 'patios overlooking the Plaza and bustling 47th street'. Areas are estimates (no scale). Second floor: Tungsten recessed into the soffit. Upper terrace: Platinum wall-mounted above the windows. Which patios V Modern Italian takes is not confirmed."
+}

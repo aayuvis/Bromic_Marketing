@@ -1,0 +1,604 @@
+{
+ "id": "chicago-salt-shed-amphitheater-expansion",
+ "name": "Salt Shed amphitheater expansion",
+ "city": "chicago",
+ "market": "us",
+ "image": "chicago-salt-shed-amphitheater-expansion.jpg",
+ "image_kind": "site plan",
+ "image_source_url": "https://chicagoyimby.com/wp-content/uploads/2026/10/Salt-Shed-02-scaled.jpg",
+ "image_page_url": "https://chicagoyimby.com/2026/10/details-revealed-for-salt-shed-amphitheater-expansion.html",
+ "image_credit": "Site plan for Blue Star Properties, published by Chicago YIMBY",
+ "scale_known": true,
+ "image_width_ft": 882,
+ "image_height_ft": 544.9,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "VIP grandstand (south edge, on N. Magnolia Ave)",
+   "polygon": [
+    [
+     0.5071,
+     0.7838
+    ],
+    [
+     0.5286,
+     0.7329
+    ],
+    [
+     0.55,
+     0.7399
+    ],
+    [
+     0.5714,
+     0.7306
+    ],
+    [
+     0.5929,
+     0.7399
+    ],
+    [
+     0.6143,
+     0.7306
+    ],
+    [
+     0.6321,
+     0.7353
+    ],
+    [
+     0.6893,
+     0.7838
+    ]
+   ],
+   "area_ft2": 3354,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 36,
+   "calc": "3354 ÷ (160 × 0.85 × 0.7) = 35.2 → 36",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.5343,
+     "y": 0.7399,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5457,
+     "y": 0.7399,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5564,
+     "y": 0.7399,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5671,
+     "y": 0.7399,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5786,
+     "y": 0.7399,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5893,
+     "y": 0.7399,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6114,
+     "y": 0.7399,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6221,
+     "y": 0.7399,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6329,
+     "y": 0.7399,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5236,
+     "y": 0.7572,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5343,
+     "y": 0.7572,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5457,
+     "y": 0.7572,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5564,
+     "y": 0.7572,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5671,
+     "y": 0.7572,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5786,
+     "y": 0.7572,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5893,
+     "y": 0.7572,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6,
+     "y": 0.7572,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6114,
+     "y": 0.7572,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6329,
+     "y": 0.7572,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6443,
+     "y": 0.7572,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.655,
+     "y": 0.7572,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5129,
+     "y": 0.7746,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5236,
+     "y": 0.7746,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5343,
+     "y": 0.7746,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5457,
+     "y": 0.7746,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5564,
+     "y": 0.7746,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5671,
+     "y": 0.7746,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5786,
+     "y": 0.7746,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5893,
+     "y": 0.7746,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6,
+     "y": 0.7746,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6221,
+     "y": 0.7746,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6329,
+     "y": 0.7746,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6443,
+     "y": 0.7746,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.655,
+     "y": 0.7746,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6657,
+     "y": 0.7746,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6764,
+     "y": 0.7746,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "GA deck, south-east (beside the box office)",
+   "polygon": [
+    [
+     0.7643,
+     0.6474
+    ],
+    [
+     0.7964,
+     0.6474
+    ],
+    [
+     0.7836,
+     0.7838
+    ],
+    [
+     0.6929,
+     0.7838
+    ],
+    [
+     0.725,
+     0.7283
+    ],
+    [
+     0.7464,
+     0.6821
+    ]
+   ],
+   "area_ft2": 3946,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 42,
+   "calc": "3946 ÷ (160 × 0.85 × 0.7) = 41.4 → 42",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.7643,
+     "y": 0.6566,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.775,
+     "y": 0.6566,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7864,
+     "y": 0.6566,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7536,
+     "y": 0.674,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7643,
+     "y": 0.674,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.775,
+     "y": 0.674,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7864,
+     "y": 0.674,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7536,
+     "y": 0.6913,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7643,
+     "y": 0.6913,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.775,
+     "y": 0.6913,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7864,
+     "y": 0.6913,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7421,
+     "y": 0.7098,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7536,
+     "y": 0.7098,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7643,
+     "y": 0.7098,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.775,
+     "y": 0.7098,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7864,
+     "y": 0.7098,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7314,
+     "y": 0.7272,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7421,
+     "y": 0.7272,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7536,
+     "y": 0.7272,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7643,
+     "y": 0.7272,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.775,
+     "y": 0.7272,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.72,
+     "y": 0.7457,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7314,
+     "y": 0.7457,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7421,
+     "y": 0.7457,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7536,
+     "y": 0.7457,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7643,
+     "y": 0.7457,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.775,
+     "y": 0.7457,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7864,
+     "y": 0.7457,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7093,
+     "y": 0.763,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.72,
+     "y": 0.763,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7314,
+     "y": 0.763,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7421,
+     "y": 0.763,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7536,
+     "y": 0.763,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7643,
+     "y": 0.763,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.775,
+     "y": 0.763,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7093,
+     "y": 0.7803,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.72,
+     "y": 0.7803,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7314,
+     "y": 0.7803,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7421,
+     "y": 0.7803,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7536,
+     "y": 0.7803,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7643,
+     "y": 0.7803,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.775,
+     "y": 0.7803,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "GA deck, north-east (top of the GA berm)",
+   "polygon": [
+    [
+     0.7393,
+     0.3029
+    ],
+    [
+     0.7607,
+     0.2948
+    ],
+    [
+     0.7786,
+     0.3468
+    ],
+    [
+     0.7857,
+     0.4046
+    ],
+    [
+     0.7679,
+     0.4069
+    ],
+    [
+     0.7607,
+     0.3584
+    ]
+   ],
+   "area_ft2": 1081,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.595,
+   "count": 12,
+   "calc": "1081 ÷ (160 × 0.85 × 0.7) = 11.4 → 12",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.745,
+     "y": 0.304,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7557,
+     "y": 0.304,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7557,
+     "y": 0.3214,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7664,
+     "y": 0.3214,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7557,
+     "y": 0.3387,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7664,
+     "y": 0.3387,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7664,
+     "y": 0.3561,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7771,
+     "y": 0.3561,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7664,
+     "y": 0.3734,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7771,
+     "y": 0.3734,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7664,
+     "y": 0.3908,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7771,
+     "y": 0.3908,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 90,
+ "confidence": "medium",
+ "notes": "Laid out on the published site plan; scale from the dimension string along N. Magnolia Ave (79'-10\", 117'-11\", 313'-0\"), about 0.63 ft a pixel. The VIP grandstand and the two GA standing decks are the open raised areas where people stand still longest; Tungsten 6 kW on posts and rails, aimed into the deck. The general-admission lawn and the berms are not heated. A concert season runs into cool spring and autumn evenings, so Chicago is treated as cold. Polygons follow the plan's outlines by eye and are indicative. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

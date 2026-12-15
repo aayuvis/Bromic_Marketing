@@ -1,0 +1,87 @@
+{
+ "id": "washington-1250-maryland-ave-sw",
+ "name": "1250 Maryland Avenue SW (428 units)",
+ "city": "washington-dc",
+ "market": "us",
+ "image": "washington-1250-maryland-ave-sw.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://cfa.gov/system/files/meeting-materials/9-SL%2025-021-Portals1-1250-MD-Ave-SW_pres.pdf",
+ "image_page_url": "https://cfa.gov/system/files/meeting-materials/9-SL%2025-021-Portals1-1250-MD-Ave-SW_pres.pdf",
+ "image_credit": "Level 11 floor plan (Floor Plans, p.55), Beyer Blinder Belle, US Commission of Fine Arts submission, 20 Feb 2025; cropped to the amenity terrace",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Level 11 amenity terrace: lounge under the overhead trellis (dashed grid, tables)",
+   "polygon": [
+    [
+     0.3226,
+     0.4
+    ],
+    [
+     0.5484,
+     0.3417
+    ],
+    [
+     0.5968,
+     0.5
+    ],
+    [
+     0.3952,
+     0.5667
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 7,
+   "calc": "900 ÷ (160 × 1.0 × 0.85) = 6.6 → 7",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.379,
+     "y": 0.4367,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4565,
+     "y": 0.4167,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.529,
+     "y": 0.3967,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4032,
+     "y": 0.5083,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4806,
+     "y": 0.4883,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5565,
+     "y": 0.4667,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4677,
+     "y": 0.5367,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Laid out on the architect's Level 11 floor plan from the CFA submission; the sheet has no scale bar, so the trellis lounge (about 30 ft by 30 ft, 900 ft²) is an estimate from the furniture. Heaters fix to the overhead trellis over the seating. The pool and the open lounger strip are left unheated; the plan's own note says the terrace layout is preliminary. Washington evenings in the shoulder seasons are treated as cool. Confirm the trellis structure and terrace size on the enlarged roof plan."
+}

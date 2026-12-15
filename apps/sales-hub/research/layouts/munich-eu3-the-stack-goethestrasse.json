@@ -1,0 +1,211 @@
+{
+ "id": "munich-eu3-the-stack-goethestrasse",
+ "name": "The Stack, Goethestraße 11",
+ "city": "munich",
+ "market": "de",
+ "image": "munich-eu3-the-stack-goethestrasse.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.the-stack-munich.com/wp-content/uploads/2023/05/SCHWANTHALER_Exterior_Vogel_230309_001_WEB.jpg",
+ "image_page_url": "https://www.the-stack-munich.com/",
+ "image_credit": "Aerial rendering, THE STACK project website (Accumulata Real Estate / Wilmotte & Associés), cropped",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Roof terrace under the street-front canopy (long front)",
+   "polygon": [
+    [
+     0.1583,
+     0.525
+    ],
+    [
+     0.51,
+     0.7
+    ],
+    [
+     0.51,
+     0.7688
+    ],
+    [
+     0.15,
+     0.6
+    ]
+   ],
+   "area_ft2": 1507,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 14,
+   "calc": "1507 ÷ (160 × 1.0 × 0.7) = 13.5 → 14",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.1783,
+     "y": 0.5813,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2025,
+     "y": 0.5925,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2267,
+     "y": 0.605,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2508,
+     "y": 0.6175,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.275,
+     "y": 0.6288,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2992,
+     "y": 0.6412,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3233,
+     "y": 0.6538,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3475,
+     "y": 0.665,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3717,
+     "y": 0.6775,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3958,
+     "y": 0.69,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.42,
+     "y": 0.7013,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4442,
+     "y": 0.7137,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4683,
+     "y": 0.7262,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4925,
+     "y": 0.7375,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Roof terrace under the street-front canopy (side front)",
+   "polygon": [
+    [
+     0.5125,
+     0.7
+    ],
+    [
+     0.8,
+     0.4813
+    ],
+    [
+     0.8167,
+     0.5375
+    ],
+    [
+     0.5167,
+     0.7688
+    ]
+   ],
+   "area_ft2": 1130,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 11,
+   "calc": "1130 ÷ (160 × 1.0 × 0.7) = 10.1 → 11",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.5417,
+     "y": 0.7212,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5658,
+     "y": 0.7025,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5908,
+     "y": 0.6825,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.615,
+     "y": 0.6637,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.64,
+     "y": 0.6438,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.665,
+     "y": 0.625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6892,
+     "y": 0.6062,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7142,
+     "y": 0.5863,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7383,
+     "y": 0.5675,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7633,
+     "y": 0.5475,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7875,
+     "y": 0.5288,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 25,
+ "confidence": "low",
+ "notes": "The listing gives a 1,200 m² roof terrace (Dachterrassenfläche); no plan with dimensions was found, so areas are estimates read from the rendering: the shaded strip under the perimeter canopy, about 3.5 m deep, on roughly 40 m of the long front (140 m²) and 30 m of the side front (105 m²). Both treated as partly covered (canopy overhead, open sides). Heaters surface-mount to the canopy's underside along its centre line; confirm mounting height for 6 kW (or step down to 4 kW at a lower soffit). The open planted roof garden behind is not sized. Munich evenings taken as cold. Indicative only."
+}

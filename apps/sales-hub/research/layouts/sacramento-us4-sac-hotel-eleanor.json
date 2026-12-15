@@ -1,0 +1,72 @@
+{
+ "id": "sacramento-us4-sac-hotel-eleanor",
+ "name": "Hotel Eleanor, 700 J Street (Capitol National Bank conversion) with the Oak Room",
+ "city": "sacramento",
+ "market": "us",
+ "image": "sacramento-us4-sac-hotel-eleanor.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://sfyimby.com/wp-content/uploads/2024/12/Hotel-Eleanor-at-700-J-Street-rendering-by-HRGA.jpg",
+ "image_page_url": "https://sfyimby.com/2026/05/hotel-eleanor-adaptive-reuse-project-700-j-street-in-sacramento-projected-to-open-by-end-of-year.html",
+ "image_credit": "Hotel Eleanor at 700 J Street, rendering by HRGA, via SF YIMBY",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Oak Room sidewalk seating (assumed)",
+   "polygon": [
+    [
+     0.22,
+     0.86
+    ],
+    [
+     0.56,
+     0.86
+    ],
+    [
+     0.56,
+     0.93
+    ],
+    [
+     0.22,
+     0.93
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate (assumed zone)",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 4,
+   "calc": "400 ÷ (143 × 0.85 × 1.0) = 3.3 → 4",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.29,
+     "y": 0.57,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.35,
+     "y": 0.57,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.42,
+     "y": 0.57,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.49,
+     "y": 0.57,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "low",
+ "notes": "Cropped to the street level of HRGA's rendering, where the Oak Room entrance is signed. No outdoor seating is drawn and none is published: the sidewalk seating along the Oak Room frontage is an assumption (about 400 ft², subject to an encroachment permit). The rendering shows no canopy, so it is treated as open; Platinum wall-mounted on the piers between the arched windows. The vault bar is indoors and not sized."
+}

@@ -1,0 +1,153 @@
+{
+ "id": "gold-northern-sun-tavern",
+ "name": "Northern Sun Tavern, Pimpama",
+ "city": "gold-coast",
+ "market": "au",
+ "image": "gold-northern-sun-tavern.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/403sd3NXPn97By2kDM49gd/f9c8477a3b2fcd4694c41d3fa24c2ad2/gold_coast_pub_920px.jpg",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/gold-coast-suns-pimpama-tavern-plan-qld-baycrown",
+ "image_credit": "Beer garden rendering published by The Urban Developer",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Beer garden tables under the slatted timber pergola",
+   "polygon": [
+    [
+     0.1957,
+     0.75
+    ],
+    [
+     0.3587,
+     0.575
+    ],
+    [
+     0.6522,
+     0.575
+    ],
+    [
+     0.7609,
+     0.7833
+    ],
+    [
+     0.6957,
+     0.9333
+    ],
+    [
+     0.2609,
+     0.9333
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 8,
+   "calc": "1000 ÷ (130 × 1.0 × 1.0) = 7.7 → 8",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.2337,
+     "y": 0.2667,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.3098,
+     "y": 0.3333,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.3533,
+     "y": 0.375,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.3804,
+     "y": 0.4,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.6957,
+     "y": 0.2833,
+     "angle_deg": 150
+    },
+    {
+     "x": 0.6196,
+     "y": 0.35,
+     "angle_deg": 150
+    },
+    {
+     "x": 0.5761,
+     "y": 0.3867,
+     "angle_deg": 150
+    },
+    {
+     "x": 0.5489,
+     "y": 0.4083,
+     "angle_deg": 150
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Umbrella tables beside the pergola (right)",
+   "polygon": [
+    [
+     0.7609,
+     0.7833
+    ],
+    [
+     1,
+     0.6833
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.6957,
+     1
+    ],
+    [
+     0.6957,
+     0.9333
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 1,
+   "count": 3,
+   "calc": "400 ÷ (143 × 1.0 × 1.0) = 2.8 → 3",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.7663,
+     "y": 0.475,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.8641,
+     "y": 0.4917,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.6522,
+     "y": 0.5,
+     "angle_deg": 20
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Laid out on the published beer-garden rendering, not a scaled drawing. The pergola dining (about eight long tables, some 50 seats) is estimated at 1,000 ft2; the slatted timber roof makes it partly covered, so Tungsten is surface-mounted to the pergola beams on both sides, aimed in across the tables. The umbrella tables to the right (about 400 ft2) take Platinum on the outer pergola posts. The verandah along the brick building and the stage corner are not laid out. Gold Coast heating evenings treated as mild. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

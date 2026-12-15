@@ -1,0 +1,215 @@
+{
+ "id": "chicago-marielle-on-the-park",
+ "name": "Marielle on the Park (23 S. Sangamon)",
+ "city": "chicago",
+ "market": "us",
+ "image": "chicago-marielle-on-the-park.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://esadesign.com/wp-content/uploads/2026/10/Marielle-on-the-Park_07.jpg",
+ "image_page_url": "https://esadesign.com/portfolio/23-s-sangamon/",
+ "image_credit": "Rendering, Eckenhoff Saunders (portfolio page, Marielle on the Park)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Pool deck loungers along the amenity facade",
+   "polygon": [
+    [
+     0.0929,
+     0.6859
+    ],
+    [
+     0.4,
+     0.5761
+    ],
+    [
+     0.65,
+     0.5693
+    ],
+    [
+     0.6536,
+     0.6241
+    ],
+    [
+     0.4,
+     0.6722
+    ],
+    [
+     0.3,
+     0.7682
+    ],
+    [
+     0.0929,
+     0.7682
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 6,
+   "calc": "500 ÷ (143 × 0.85 × 0.7) = 5.9 → 6",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1643,
+     "y": 0.5898,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2571,
+     "y": 0.5624,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3357,
+     "y": 0.5418,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4286,
+     "y": 0.5281,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5143,
+     "y": 0.5281,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5929,
+     "y": 0.5281,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Lounge seating at the far railing",
+   "polygon": [
+    [
+     0.5929,
+     0.535
+    ],
+    [
+     0.7143,
+     0.524
+    ],
+    [
+     0.775,
+     0.5377
+    ],
+    [
+     0.775,
+     0.6104
+    ],
+    [
+     0.5929,
+     0.6104
+    ]
+   ],
+   "area_ft2": 300,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 4,
+   "calc": "300 ÷ (143 × 0.85 × 0.7) = 3.5 → 4",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.6071,
+     "y": 0.524,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6643,
+     "y": 0.5185,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7214,
+     "y": 0.5213,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7714,
+     "y": 0.5322,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Built-in banquette along the parapet",
+   "polygon": [
+    [
+     0.7857,
+     0.6036
+    ],
+    [
+     0.9214,
+     0.5624
+    ],
+    [
+     0.9214,
+     1
+    ],
+    [
+     0.7714,
+     1
+    ],
+    [
+     0.7571,
+     0.7682
+    ]
+   ],
+   "area_ft2": 350,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 5,
+   "calc": "350 ÷ (143 × 0.85 × 0.7) = 4.1 → 5",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.9071,
+     "y": 0.6036,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9143,
+     "y": 0.6927,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9157,
+     "y": 0.7819,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9179,
+     "y": 0.8779,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.92,
+     "y": 0.9671,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 15,
+ "confidence": "low",
+ "notes": "Laid out on Eckenhoff Saunders' published rendering of the fourth-floor amenity deck with pool, not a scaled drawing. Areas are estimates read from the loungers and seating in the picture (pool water itself not counted). All three zones are open; Chicago heating evenings treated as cold. Platinum on the amenity facade above the loungers and on slim posts at the railing and parapet, aimed into the seating. The dog run named in the research is not in this view. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

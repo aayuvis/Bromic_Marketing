@@ -1,0 +1,139 @@
+{
+ "id": "vancouver-rmd-duck-island-entertainment-district",
+ "name": "Duck Island entertainment district (Richmond Night Market site)",
+ "city": "vancouver",
+ "market": "ca",
+ "image": "vancouver-rmd-duck-island-entertainment-district.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images-dh-production-baselayer.dailyhive.com/uploads/2024/05/international-plaza-duck-isalnd-richmond-night-market-2012-concept-1.jpg",
+ "image_page_url": "https://dailyhive.com/vancouver/richmond-night-market-development-international-plaza-duck-island",
+ "image_credit": "International Plaza on Duck Island concept rendering (developer and design team, via Daily Hive)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Riverfront plaza dining",
+   "polygon": [
+    [
+     0.6093,
+     0.5952
+    ],
+    [
+     0.6512,
+     0.5878
+    ],
+    [
+     0.7349,
+     0.5952
+    ],
+    [
+     0.7535,
+     0.8036
+    ],
+    [
+     0.7581,
+     0.8259
+    ],
+    [
+     0.5674,
+     0.7887
+    ],
+    [
+     0.5953,
+     0.6994
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.7225,
+   "count": 15,
+   "calc": "1200 ÷ (215 × 0.85 × 0.85) = 7.7 → 8; seats 60 ÷ 4 = 15 → 15",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.6442,
+     "y": 0.6176,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6674,
+     "y": 0.6176,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6907,
+     "y": 0.6176,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.714,
+     "y": 0.6176,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6372,
+     "y": 0.6771,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6651,
+     "y": 0.6771,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.693,
+     "y": 0.6771,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7209,
+     "y": 0.6771,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6221,
+     "y": 0.7366,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.657,
+     "y": 0.7366,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6919,
+     "y": 0.7366,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7267,
+     "y": 0.7366,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6202,
+     "y": 0.7961,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6698,
+     "y": 0.7961,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7194,
+     "y": 0.7961,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 60
+  }
+ ],
+ "total_heaters": 15,
+ "confidence": "low",
+ "notes": "Concept rendering of the riverfront plaza beside the entertainment venue, with café tables under umbrellas on the paved plaza. Daily Hive's file name labels it a concept image, so the approved scheme may differ. No structure to mount on, so Tungsten Smart-Heat Freestanding Gas spread through the table area; the seat rule (one heater per 4 seats) sets the count. The hotel terraces and the venue's elevated terrace are not laid out. Area is an estimate (no scale)."
+}

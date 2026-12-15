@@ -1,0 +1,136 @@
+{
+ "id": "austin-cedar-park-marriott-convention",
+ "name": "Cedar Park Marriott Hotel and Convention Center",
+ "city": "austin",
+ "market": "us",
+ "image": "austin-cedar-park-marriott-convention.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://cadencemcshane.com/wp-content/uploads/2026/04/CP-Exterior-View_4-1200x667.jpg",
+ "image_page_url": "https://cadencemcshane.com/portfolio/cedar-park-hotel-and-convention-center/",
+ "image_credit": "Cedar Park Marriott Hotel and Convention Center rendering (Luminaut / Great Lakes Capital), Cadence McShane project page",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Pool deck covered pavilion",
+   "polygon": [
+    [
+     0.2233,
+     0.6672
+    ],
+    [
+     0.3083,
+     0.7076
+    ],
+    [
+     0.3083,
+     0.7646
+    ],
+    [
+     0.225,
+     0.7646
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 3,
+   "calc": "400 ÷ (130 × 1.1 × 1.0) = 2.8 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.2433,
+     "y": 0.6777,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.265,
+     "y": 0.6972,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.285,
+     "y": 0.7166,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool deck lounge under the back trellis",
+   "polygon": [
+    [
+     0.3017,
+     0.6297
+    ],
+    [
+     0.4917,
+     0.5772
+    ],
+    [
+     0.5,
+     0.6027
+    ],
+    [
+     0.3083,
+     0.6672
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 7,
+   "calc": "900 ÷ (130 × 1.0 × 1.0) = 6.9 → 7",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.3042,
+     "y": 0.6207,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.335,
+     "y": 0.6132,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3667,
+     "y": 0.6042,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3983,
+     "y": 0.5967,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4292,
+     "y": 0.5877,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.46,
+     "y": 0.5802,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4917,
+     "y": 0.5727,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Contractor's aerial rendering of the hotel's podium pool deck. The roofed pavilion (about 20 × 20 ft) and the lounge strip under the trellis along the back wall (about 75 × 12 ft) are estimates from the rendering; no deck plan found. The pergola over the pool and the conference terrace and restaurant patio are not sized. Indicative only."
+}

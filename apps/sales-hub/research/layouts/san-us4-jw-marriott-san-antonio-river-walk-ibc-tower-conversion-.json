@@ -1,0 +1,277 @@
+{
+ "id": "san-us4-jw-marriott-san-antonio-river-walk-ibc-tower-conversion-",
+ "name": "JW Marriott San Antonio River Walk (IBC tower conversion), 130 E Travis St",
+ "city": "san-antonio",
+ "market": "us",
+ "image": "san-us4-jw-marriott-san-antonio-river-walk-ibc-tower-conversion-.jpg",
+ "image_kind": "roof plan",
+ "image_source_url": "https://gis.sanantonio.gov/OHPSystemDocs/api/Attachments/GetRequestAttachment/%7BD0F9F399-0000-C714-A78B-7F4615ADAA9C%7D",
+ "image_page_url": "https://sanantonioreport.org/plans-show-jw-marriott-river-walk-hotel-san-antonio/",
+ "image_credit": "HKS / Dimension, Level 14 overall plan SD2.16 (10/17/2025), OHP conceptual review submission, City of San Antonio",
+ "scale_known": true,
+ "image_width_ft": 185.6,
+ "image_height_ft": 141.9,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Pool bar lounge (Level 14 roof)",
+   "polygon": [
+    [
+     0.2498,
+     0.0285
+    ],
+    [
+     0.3751,
+     0.0285
+    ],
+    [
+     0.3751,
+     0.2304
+    ],
+    [
+     0.2498,
+     0.2304
+    ]
+   ],
+   "area_ft2": 898,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 8,
+   "calc": "898 ÷ (143 × 0.85 × 1.0) = 7.4 → 8",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.2571,
+     "y": 0.0476,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2571,
+     "y": 0.1342,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2571,
+     "y": 0.2114,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3161,
+     "y": 0.0381,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3678,
+     "y": 0.0581,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3678,
+     "y": 0.1438,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3525,
+     "y": 0.2209,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3015,
+     "y": 0.2209,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool cabanas (5)",
+   "polygon": [
+    [
+     0.4705,
+     0.3943
+    ],
+    [
+     0.7348,
+     0.3943
+    ],
+    [
+     0.7348,
+     0.4704
+    ],
+    [
+     0.4705,
+     0.4704
+    ]
+   ],
+   "area_ft2": 535,
+   "area_basis": "scale bar",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1.1,
+   "count": 5,
+   "calc": "535 ÷ (100 × 1.1 × 1.0) = 4.9 → 5",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.4996,
+     "y": 0.4345,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5538,
+     "y": 0.4345,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6071,
+     "y": 0.4345,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6589,
+     "y": 0.4345,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7098,
+     "y": 0.4345,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Event terrace",
+   "polygon": [
+    [
+     0.7421,
+     0.4905
+    ],
+    [
+     0.9038,
+     0.4905
+    ],
+    [
+     0.9038,
+     0.9704
+    ],
+    [
+     0.7421,
+     0.9704
+    ]
+   ],
+   "area_ft2": 2163,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 18,
+   "calc": "2163 ÷ (143 × 0.85 × 1.0) = 17.8 → 18",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.7526,
+     "y": 0.5285,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7526,
+     "y": 0.5793,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7526,
+     "y": 0.63,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7526,
+     "y": 0.6797,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7526,
+     "y": 0.7304,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7526,
+     "y": 0.7812,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7526,
+     "y": 0.8309,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7526,
+     "y": 0.8816,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7526,
+     "y": 0.9323,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8933,
+     "y": 0.5285,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8933,
+     "y": 0.5793,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8933,
+     "y": 0.63,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8933,
+     "y": 0.6797,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8933,
+     "y": 0.7304,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8933,
+     "y": 0.7812,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8933,
+     "y": 0.8309,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8933,
+     "y": 0.8816,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8933,
+     "y": 0.9323,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 31,
+ "confidence": "medium",
+ "notes": "Level 14 plan from the OHP conceptual review set (October 2025), drawn with a scale bar; areas for the pool bar lounge (898 SF) and event terrace (2,163 SF) are the plan's own. The cabanas are five covered bays along the pool deck, measured from the scale bar (about 535 SF together), one recessed heater each. The lounge and event terrace are open to the sky: heaters on slim posts or the parapet and on the event-space wall, two rows down the terrace. The open pool deck itself (5,358 SF including the pool) is not heated. San Antonio evenings taken as mild. Design may have changed at final approval (May 2026). Indicative only."
+}

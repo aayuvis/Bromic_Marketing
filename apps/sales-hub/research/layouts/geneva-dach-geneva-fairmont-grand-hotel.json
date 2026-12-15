@@ -1,0 +1,102 @@
+{
+ "id": "geneva-dach-geneva-fairmont-grand-hotel",
+ "name": "Fairmont Grand Hotel Geneva: full renovation",
+ "city": "geneva",
+ "market": "de",
+ "image": "geneva-dach-geneva-fairmont-grand-hotel.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://www.pss-archi.eu/photos/membres/1460/l/2020/06/1592680342jutb.jpg",
+ "image_page_url": "https://www.pss-archi.eu/immeubles/CH-6621-73024.html",
+ "image_credit": "Photo: PSS-Archi member photo (2020, before the renovation)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Restaurant terrace under the glass canopy on the quai",
+   "polygon": [
+    [
+     0.3922,
+     0.6527
+    ],
+    [
+     0.6863,
+     0.6527
+    ],
+    [
+     0.6912,
+     0.7337
+    ],
+    [
+     0.3873,
+     0.7402
+    ]
+   ],
+   "area_ft2": 1075,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 10,
+   "calc": "1075 ÷ (160 × 1.0 × 0.7) = 9.6 → 10",
+   "mount": "ceiling surface",
+   "heaters": [
+    {
+     "x": 0.402,
+     "y": 0.6031,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4333,
+     "y": 0.6031,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4647,
+     "y": 0.6031,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4971,
+     "y": 0.6031,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5284,
+     "y": 0.6031,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5598,
+     "y": 0.6031,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5912,
+     "y": 0.6031,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6235,
+     "y": 0.6031,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6549,
+     "y": 0.6031,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6863,
+     "y": 0.6031,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Laid out on a 2020 street photo of the hotel before its renovation, not a drawing; the renovated frontage may differ. The ground-floor restaurants open onto a pavement terrace under the continuous glass canopy along the Quai du Mont-Blanc, with umbrellas in front. The terrace in front of the restaurant bays is estimated at about 25 m by 4 m (about 100 m2), read from the bays and umbrellas. Partly covered by the canopy. Tungsten 6 kW surface-mounted under the canopy along its length. Geneva winter evenings: cold. Terraces on the public pavement need the city's permit for fixings and use."
+}

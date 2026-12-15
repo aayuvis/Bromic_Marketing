@@ -1,0 +1,72 @@
+{
+ "id": "prague-cee-groag-residence",
+ "name": "Groag Residence",
+ "city": "prague",
+ "market": "cz",
+ "image": "prague-cee-groag-residence.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://praha.camp/img/cache/2880/bd07dc84d2c2276e8f2beec43f22df80ba9ba1c4b864a57b97885bb6d4ecebc4",
+ "image_page_url": "https://praha.camp/en/prague-tomorrow/project/groag-residence",
+ "image_credit": "Groag Residence visualisation (CAMP Praha zítra project record; architects Plus One / L&Z atelier, developer Conti Development)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Garden-level dining terrace",
+   "polygon": [
+    [
+     0.538,
+     0.6599
+    ],
+    [
+     0.83,
+     0.6599
+    ],
+    [
+     0.83,
+     0.7104
+    ],
+    [
+     0.538,
+     0.7104
+    ]
+   ],
+   "area_ft2": 300,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 4,
+   "calc": "300 ÷ (143 × 0.85 × 0.7) = 3.5 → 4",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.575,
+     "y": 0.5606,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.635,
+     "y": 0.5606,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.695,
+     "y": 0.5606,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.75,
+     "y": 0.5606,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "low",
+ "notes": "Garden-side visualisation of the villa. The heated zone is the dining terrace with the ten-seat table at the foot of the stone base; about 7 × 4 m (~300 ft²) estimated from the table and railing, no plan published. Open to the sky except the balcony edge, so Platinum 4500W on the stone base above the terrace doors, tilted down over the table. Prague evenings taken as cold. Not sized: the garden lounge terrace on the left, the lower-level patio and the curved penthouse roof terrace (the record names penthouse terraces; their size is not published)."
+}

@@ -1,0 +1,336 @@
+{
+ "id": "vancouver-800-granville-commodore",
+ "name": "800 Granville redevelopment (Commodore block)",
+ "city": "vancouver",
+ "market": "ca",
+ "image": "vancouver-800-granville-commodore.jpg",
+ "image_kind": "roof plan",
+ "image_source_url": "https://images-dh-production-baselayer.dailyhive.com/uploads/2025/03/800-876-Granville-Street-Vancouver-revision-bonnis-march-2025-design-3.jpg",
+ "image_page_url": "https://dailyhive.com/vancouver/800-granville-vancouver-bonnis-properties-rezoning-approved",
+ "image_credit": "Podium roof plan, Perkins&Will for Bonnis Properties (March 2025 revision), published by Daily Hive",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Podium rooftop restaurant terrace (tables between the planters, Robson end)",
+   "polygon": [
+    [
+     0.4982,
+     0.3986
+    ],
+    [
+     0.5955,
+     0.3986
+    ],
+    [
+     0.6409,
+     0.5979
+    ],
+    [
+     0.4982,
+     0.5979
+    ]
+   ],
+   "area_ft2": 3800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 37,
+   "calc": "3800 ÷ (143 × 0.85 × 0.85) = 36.8 → 37",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.5073,
+     "y": 0.4159,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5255,
+     "y": 0.4159,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5445,
+     "y": 0.4159,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5627,
+     "y": 0.4159,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5809,
+     "y": 0.4159,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5991,
+     "y": 0.4159,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5255,
+     "y": 0.4506,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5445,
+     "y": 0.4506,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5627,
+     "y": 0.4506,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5809,
+     "y": 0.4506,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5991,
+     "y": 0.4506,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5073,
+     "y": 0.487,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5255,
+     "y": 0.487,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5445,
+     "y": 0.487,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5627,
+     "y": 0.487,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5809,
+     "y": 0.487,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5991,
+     "y": 0.487,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5073,
+     "y": 0.5217,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5255,
+     "y": 0.5217,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5627,
+     "y": 0.5217,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5809,
+     "y": 0.5217,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5991,
+     "y": 0.5217,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6182,
+     "y": 0.5217,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5073,
+     "y": 0.5563,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5255,
+     "y": 0.5563,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5445,
+     "y": 0.5563,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5627,
+     "y": 0.5563,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5809,
+     "y": 0.5563,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5991,
+     "y": 0.5563,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6182,
+     "y": 0.5563,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5073,
+     "y": 0.591,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5445,
+     "y": 0.591,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5627,
+     "y": 0.591,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5809,
+     "y": 0.591,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5991,
+     "y": 0.591,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6182,
+     "y": 0.591,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6364,
+     "y": 0.591,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Residents' outdoor kitchen and dining deck (Smithe end)",
+   "polygon": [
+    [
+     0.1364,
+     0.4939
+    ],
+    [
+     0.2018,
+     0.4939
+    ],
+    [
+     0.2018,
+     0.6153
+    ],
+    [
+     0.1364,
+     0.6153
+    ]
+   ],
+   "area_ft2": 1260,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 13,
+   "calc": "1260 ÷ (143 × 0.85 × 0.85) = 12.2 → 13",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.1455,
+     "y": 0.5113,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1636,
+     "y": 0.5113,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1991,
+     "y": 0.5113,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1455,
+     "y": 0.5459,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1636,
+     "y": 0.5459,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1809,
+     "y": 0.5459,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1991,
+     "y": 0.5459,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1636,
+     "y": 0.5789,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1809,
+     "y": 0.5789,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1991,
+     "y": 0.5789,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1455,
+     "y": 0.6135,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1809,
+     "y": 0.6135,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1991,
+     "y": 0.6135,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 50,
+ "confidence": "low",
+ "notes": "Laid out on the published podium roof plan; no scale bar on the image. Areas are estimates at about 0.5 ft a pixel, read from the tables, stairs and lift cores; they sit within the 17,000 sq ft of outdoor patios, terraces and event space the research records. The restaurant terrace is drawn as open with tables among planters, so Platinum on slim posts between the planters; the residents' outdoor kitchen deck the same. The paler band and the long dining rows over the Commodore roof and the south edge are not laid out until the levels are confirmed. Vancouver heating evenings treated as cool. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

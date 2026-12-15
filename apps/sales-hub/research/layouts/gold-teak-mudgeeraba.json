@@ -1,0 +1,109 @@
+{
+ "id": "gold-teak-mudgeeraba",
+ "name": "TEAK Mudgeeraba and Australian German Club beer hall",
+ "city": "gold",
+ "market": "au",
+ "image": "gold-teak-mudgeeraba.jpg",
+ "image_kind": "render",
+ "image_source_url": "https://wp.solsticemedia.com.au/wp-content/uploads/2026/02/TWE-Teak-Mudgeeraba-Render-2-Teak.jpg",
+ "image_page_url": "https://www.indailyqld.com.au/theweekendedition-goldcoast/design/2026/02/18/teak-mudgeeraba",
+ "image_credit": "Render: TEAK Mudgeeraba, via The Weekend Edition (InDaily Queensland)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Covered veranda deck along the beer hall glazing",
+   "polygon": [
+    [
+     0,
+     1
+    ],
+    [
+     0.8929,
+     1
+    ],
+    [
+     0.8679,
+     0.8896
+    ],
+    [
+     0.4,
+     0.6484
+    ],
+    [
+     0.2143,
+     0.5841
+    ],
+    [
+     0.1071,
+     0.5305
+    ],
+    [
+     0,
+     0.5573
+    ]
+   ],
+   "area_ft2": 1075,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 9,
+   "calc": "1075 ÷ (130 × 1.0 × 1.0) = 8.3 → 9",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.85,
+     "y": 0.2004,
+     "angle_deg": 150
+    },
+    {
+     "x": 0.6757,
+     "y": 0.2594,
+     "angle_deg": 150
+    },
+    {
+     "x": 0.56,
+     "y": 0.298,
+     "angle_deg": 150
+    },
+    {
+     "x": 0.4843,
+     "y": 0.3237,
+     "angle_deg": 150
+    },
+    {
+     "x": 0.4264,
+     "y": 0.343,
+     "angle_deg": 150
+    },
+    {
+     "x": 0.3857,
+     "y": 0.3569,
+     "angle_deg": 150
+    },
+    {
+     "x": 0.3514,
+     "y": 0.3687,
+     "angle_deg": 150
+    },
+    {
+     "x": 0.3279,
+     "y": 0.3762,
+     "angle_deg": 150
+    },
+    {
+     "x": 0.305,
+     "y": 0.3837,
+     "angle_deg": 150
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Laid out on the architect's render of the veranda deck that runs along the glazed beer hall, not a drawing. The deck is estimated at about 4 m deep by 25 m long (about 100 m2), read from the tables and chairs in the render: roughly 14 tables of four. The roof covers the deck but the outer edge is open to the garden, so it is treated as partly covered. Tungsten 4 kW wall-mounted on the glazing frame's head beam, angled down over the tables, spaced evenly along the deck (closer together in the picture only because of perspective). Gold Coast winter evenings: mild. The interior beer hall and the bottleshop frontage are not sized here."
+}

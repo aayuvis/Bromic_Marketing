@@ -1,0 +1,110 @@
+{
+ "id": "los-d3-menlo-hotel",
+ "name": "Menlo Hotel",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-d3-menlo-hotel.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://la.urbanize.city/sites/default/files/styles/2018_article_image_1140x538/public/background/2025-07/11410%20menlo%20ave%201.jpg",
+ "image_page_url": "https://la.urbanize.city/project/menlo-hotel",
+ "image_credit": "Rendering: project team, published by Urbanize LA",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Roof terrace around the top-floor glass pavilion",
+   "polygon": [
+    [
+     0.2193,
+     0.1487
+    ],
+    [
+     0.2719,
+     0.0855
+    ],
+    [
+     0.7456,
+     0.0855
+    ],
+    [
+     0.7939,
+     0.1487
+    ],
+    [
+     0.5702,
+     0.2268
+    ],
+    [
+     0.4211,
+     0.2268
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 10,
+   "calc": "1200 ÷ (143 × 0.85 × 1.0) = 9.9 → 10",
+   "mount": "parapet or post, facing the terrace",
+   "heaters": [
+    {
+     "x": 0.25,
+     "y": 0.1338,
+     "angle_deg": -90
+    },
+    {
+     "x": 0.3026,
+     "y": 0.1487,
+     "angle_deg": -90
+    },
+    {
+     "x": 0.3553,
+     "y": 0.1617,
+     "angle_deg": -90
+    },
+    {
+     "x": 0.4053,
+     "y": 0.1747,
+     "angle_deg": -90
+    },
+    {
+     "x": 0.4649,
+     "y": 0.2007,
+     "angle_deg": -90
+    },
+    {
+     "x": 0.5263,
+     "y": 0.2007,
+     "angle_deg": -90
+    },
+    {
+     "x": 0.5833,
+     "y": 0.1784,
+     "angle_deg": -90
+    },
+    {
+     "x": 0.6447,
+     "y": 0.1636,
+     "angle_deg": -90
+    },
+    {
+     "x": 0.7061,
+     "y": 0.1487,
+     "angle_deg": -90
+    },
+    {
+     "x": 0.7632,
+     "y": 0.1357,
+     "angle_deg": -90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Laid out on the published massing rendering of the 57-room hotel at 11410 Menlo Ave, Hawthorne, not a drawing. The rendering shows a set-back glass pavilion on the roof with an open terrace between it and the parapet on the two street sides; the terrace looks narrow in this view and its size is not published and is estimated at about 1,200 ft2. Hawthorne evenings treated as mild. The restaurant terrace or patio named in the research is not identifiable in this view and is not laid out. Confirm the roof terrace plan, the parapet fixing and power with the architect. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

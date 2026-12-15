@@ -1,0 +1,132 @@
+{
+ "id": "dusseldorf-eu3-curve-helmholtzstrasse",
+ "name": "CURVE office building",
+ "city": "dusseldorf",
+ "market": "de",
+ "image": "dusseldorf-eu3-curve-helmholtzstrasse.jpg",
+ "image_kind": "aerial",
+ "image_source_url": "https://cms.assetphysics.com/wp-content/uploads/2026/05/beckenduesseldorfcurvefotografmaxleitner_1779209762-scaled.jpg",
+ "image_page_url": "https://assetphysics.com/de/becken-vermietet-an-hitzler-ingenieure-in-seinem-duesseldorfer-bueroneubau-curve",
+ "image_credit": "CURVE, Düsseldorf, aerial photo Max Leitner for Becken, via Asset Physics (cropped)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Tenant terrace along the recessed top storey (curved street front)",
+   "polygon": [
+    [
+     0.0464,
+     0.5202
+    ],
+    [
+     0.3086,
+     0.4697
+    ],
+    [
+     0.4614,
+     0.4154
+    ],
+    [
+     0.5457,
+     0.5202
+    ],
+    [
+     0.6307,
+     0.4457
+    ],
+    [
+     0.8,
+     0.3851
+    ],
+    [
+     0.9693,
+     0.4747
+    ],
+    [
+     0.9693,
+     0.5644
+    ],
+    [
+     0.8,
+     0.4899
+    ],
+    [
+     0.6307,
+     0.5505
+    ],
+    [
+     0.5457,
+     0.6098
+    ],
+    [
+     0.4614,
+     0.5202
+    ],
+    [
+     0.3086,
+     0.5644
+    ],
+    [
+     0.0464,
+     0.625
+    ]
+   ],
+   "area_ft2": 807,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 8,
+   "calc": "807 ÷ (143 × 0.85 × 0.85) = 7.8 → 8",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1221,
+     "y": 0.5707,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2407,
+     "y": 0.5505,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3593,
+     "y": 0.5114,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4693,
+     "y": 0.4747,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5964,
+     "y": 0.529,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.715,
+     "y": 0.4899,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8336,
+     "y": 0.4697,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.935,
+     "y": 0.5114,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 8,
+ "confidence": "low",
+ "notes": "Aerial photo of the completed building; the top storey is set back behind the curved red façade, forming a terrace strip along the street front. Tenant terraces are named in the research but not published; the seating part is estimated at about 30 m × 2.5 m = 75 m² (one tenant's run), open to the sky. Heaters wall-mount on the recessed top-storey façade above the doors, pointing out over the terrace. Courtyard-level terraces are not sized. Düsseldorf evenings taken as cool. Indicative only."
+}

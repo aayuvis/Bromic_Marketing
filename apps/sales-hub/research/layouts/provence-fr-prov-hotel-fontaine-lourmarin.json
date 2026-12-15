@@ -1,0 +1,90 @@
+{
+ "id": "provence-fr-prov-hotel-fontaine-lourmarin",
+ "name": "Hôtel de la Fontaine, Lourmarin (5-star)",
+ "city": "provence",
+ "market": "fr",
+ "image": "provence-fr-prov-hotel-fontaine-lourmarin.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://provence-alpes-cotedazur.com/app/uploads/crt-paca/2026/03/Dossier-de-presse-Hospitalite-Quoi-de-Neuf-en-Provence-Alpes-Cote-dAzur-en-2026.pdf",
+ "image_page_url": "https://provence-alpes-cotedazur.com/app/uploads/crt-paca/2026/03/Dossier-de-presse-Hospitalite-Quoi-de-Neuf-en-Provence-Alpes-Cote-dAzur-en-2026.pdf",
+ "image_credit": "Image of the inner courtyard (© DR), Provence-Alpes-Côte d'Azur tourism press kit 2026, page 20",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Courtyard restaurant terrace",
+   "polygon": [
+    [
+     0.0112,
+     0.9541
+    ],
+    [
+     0.1966,
+     0.7339
+    ],
+    [
+     0.9663,
+     0.7339
+    ],
+    [
+     1,
+     0.9541
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.0112,
+     1
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 6,
+   "calc": "600 ÷ (143 × 0.85 × 0.85) = 5.8 → 6",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.0674,
+     "y": 0.3119,
+     "angle_deg": 60
+    },
+    {
+     "x": 0.2191,
+     "y": 0.3761,
+     "angle_deg": 60
+    },
+    {
+     "x": 0.3371,
+     "y": 0.3211,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.6966,
+     "y": 0.3119,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8652,
+     "y": 0.3303,
+     "angle_deg": 210
+    },
+    {
+     "x": 0.9775,
+     "y": 0.3303,
+     "angle_deg": 240
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Image of the inner courtyard from the regional tourism press kit; the hotel reopens 18 March 2027 with L'Olivae restaurant under the vaults extended by a terrace on the courtyard (about 60 covers inside and out, per the hotel's release). The open-air seating area is an estimate (no scale). Platinum heaters are wall-mounted high on the courtyard's stone walls, clear of windows; mounting on a historic facade needs the heritage approval the building requires. The terrace on the square (Comptoir) is not shown."
+}

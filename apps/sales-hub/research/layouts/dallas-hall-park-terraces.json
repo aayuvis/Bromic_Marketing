@@ -1,0 +1,189 @@
+{
+ "id": "dallas-hall-park-terraces",
+ "name": "The Terraces, HALL Park",
+ "city": "dallas-fort-worth",
+ "market": "us",
+ "image": "dallas-hall-park-terraces.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://a-us.storyblok.com/f/571151439874644/1295x883/c75db84748/6a1748f1cbdef-22-the-terraces-and-kaleidoscope-park-hero.png",
+ "image_page_url": "https://www.bisnow.com/news/dallas-ft-worth/office/new-office-tower-to-kick-off-next-phase-of-7b-hall-park-redevelopment-in-frisco-134747",
+ "image_credit": "The Terraces and Kaleidoscope Park render, HALL Group (via Bisnow)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Upper setback terrace facing the park",
+   "polygon": [
+    [
+     0.4571,
+     0.2922
+    ],
+    [
+     0.5776,
+     0.2854
+    ],
+    [
+     0.5776,
+     0.3171
+    ],
+    [
+     0.4571,
+     0.3216
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 12,
+   "calc": "1200 ÷ (143 × 0.85 × 0.85) = 11.6 → 12",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.4633,
+     "y": 0.2967,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.4731,
+     "y": 0.2967,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.4829,
+     "y": 0.2967,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.4927,
+     "y": 0.2967,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5025,
+     "y": 0.2967,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5124,
+     "y": 0.2967,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5222,
+     "y": 0.2967,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.532,
+     "y": 0.2967,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5418,
+     "y": 0.2967,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5516,
+     "y": 0.2967,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5614,
+     "y": 0.2967,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5712,
+     "y": 0.2967,
+     "angle_deg": 45
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Ground-floor bistro patio (umbrellas)",
+   "polygon": [
+    [
+     0.4903,
+     0.6342
+    ],
+    [
+     0.5405,
+     0.6116
+    ],
+    [
+     0.5985,
+     0.6116
+    ],
+    [
+     0.5946,
+     0.6682
+    ],
+    [
+     0.5328,
+     0.6738
+    ],
+    [
+     0.4942,
+     0.6625
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 7,
+   "calc": "800 ÷ (143 × 1.0 × 0.85) = 6.6 → 7",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.5019,
+     "y": 0.6285,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5251,
+     "y": 0.6229,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5483,
+     "y": 0.6206,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5714,
+     "y": 0.6206,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5097,
+     "y": 0.6569,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5405,
+     "y": 0.6569,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5753,
+     "y": 0.6512,
+     "angle_deg": 45
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 19,
+ "confidence": "low",
+ "notes": "Developer render of the 10-storey office tower over Kaleidoscope Park. The upper setback terrace faces the park (about 1,200 ft2, estimate) and is heated by twelve Platinum 4500W on the facade above it; the bistro patio at the park corner sits under umbrellas (about 800 ft2, estimate), with seven Platinum 4500W on posts. No scale in the render. Frisco winter evenings are cool. The private terraces on every floor are small and not sized one by one."
+}

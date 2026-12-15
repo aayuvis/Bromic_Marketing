@@ -1,0 +1,87 @@
+{
+ "id": "los-d3-550-s-shatto-place",
+ "name": "550 S. Shatto Place",
+ "city": "los-angeles",
+ "market": "us",
+ "image_kind": "rendering",
+ "image_source_url": "https://la.urbanize.city/sites/default/files/styles/1140w/public/2024-07/550%20shatto%202024%206.jpg",
+ "image_page_url": "https://la.urbanize.city/project/550-s-shatto-place",
+ "image_credit": "550 S. Shatto Place render (applicant, via Urbanize LA)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Podium amenity terrace in the recessed opening above the entrance",
+   "polygon": [
+    [
+     0.42,
+     0.6
+    ],
+    [
+     0.65,
+     0.6
+    ],
+    [
+     0.62,
+     0.48
+    ],
+    [
+     0.46,
+     0.48
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.45,
+     "y": 0.32,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.52,
+     "y": 0.32,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.59,
+     "y": 0.32,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.47,
+     "y": 0.355,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.54,
+     "y": 0.355,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.61,
+     "y": 0.355,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.54,
+     "y": 0.385,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "calc": "900 ÷ (130 × 1.1 × 1.0) = 6.3 → 7",
+   "seats": null,
+   "factor": 1.1,
+   "count": 7
+  }
+ ],
+ "confidence": "low",
+ "notes": "Street-front render of the approved scheme. A double-height recessed opening above the ground-floor entrance holds a planted terrace behind a slatted balustrade, roofed by the floors above; it is read here as the amenity deck (the sources do not name it). Area is an estimate from the render (no scale). Heaters recessed in the soffit of the opening. Any roof or pool deck is not shown in a published image.",
+ "total_heaters": 7,
+ "image": "los-d3-550-s-shatto-place.jpg"
+}

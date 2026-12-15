@@ -1,0 +1,160 @@
+{
+ "id": "greek-cee-rosewood-blue-palace",
+ "name": "Rosewood Blue Palace, Elounda",
+ "city": "greek-islands",
+ "market": "cee",
+ "image": "greek-cee-rosewood-blue-palace.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://greekcitytimes.com/wp-content/uploads/2026/11/IMG_9489.jpeg",
+ "image_page_url": "https://greekcitytimes.com/2026/11/25/crete-blue-palace-rosewood-resort-2027/",
+ "image_credit": "Blue Palace, Elounda (image published with the Rosewood 2027 article), via Greek City Times",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Arcade lounge deck under the timber roof (partly covered)",
+   "polygon": [
+    [
+     0.47,
+     0.78
+    ],
+    [
+     0.47,
+     0.66
+    ],
+    [
+     1,
+     0.62
+    ],
+    [
+     1,
+     0.98
+    ],
+    [
+     0.78,
+     0.98
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 1,
+   "count": 6,
+   "calc": "800 ÷ (143 × 1.0 × 1.0) = 5.6 → 6",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.56,
+     "y": 0.55,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.665,
+     "y": 0.55,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.72,
+     "y": 0.55,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.81,
+     "y": 0.55,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.885,
+     "y": 0.55,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.975,
+     "y": 0.55,
+     "angle_deg": 225
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Open sea-view terrace beyond the arches",
+   "polygon": [
+    [
+     0.19,
+     0.64
+    ],
+    [
+     0.46,
+     0.64
+    ],
+    [
+     0.46,
+     0.79
+    ],
+    [
+     0.2,
+     0.77
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 8,
+   "calc": "900 ÷ (143 × 0.85 × 1.0) = 7.4 → 8",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.215,
+     "y": 0.64,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.25,
+     "y": 0.64,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.285,
+     "y": 0.64,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.32,
+     "y": 0.64,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.355,
+     "y": 0.64,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.39,
+     "y": 0.64,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.425,
+     "y": 0.64,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.455,
+     "y": 0.64,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 14,
+ "confidence": "low",
+ "notes": "Image from the Greek City Times article on the Rosewood conversion; it appears to show the existing Blue Palace arcade bar and terrace, which may change in the refit. Areas are estimates from the image (no scale). Arcade lounge under the timber roof is open-sided, so partly covered; Platinum wall-mounted on the arcade piers. The open terrace beyond gets Platinum on posts."
+}

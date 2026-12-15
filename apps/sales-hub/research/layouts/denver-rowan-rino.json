@@ -1,0 +1,86 @@
+{
+ "id": "denver-rowan-rino",
+ "name": "Rowan",
+ "city": "denver",
+ "market": "us",
+ "image": "denver-rowan-rino.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://sararch.com/wp-content/uploads/2026/08/03_38th-Walnut_1440.jpg",
+ "image_page_url": "https://sararch.com/?p=6479",
+ "image_credit": "Rendering, Shears Adkins Rockmore (project page, 3875 Walnut / Rowan)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Covered corner patio under the timber soffit",
+   "polygon": [
+    [
+     0.1786,
+     0.5627
+    ],
+    [
+     0.4643,
+     0.5499
+    ],
+    [
+     0.4929,
+     0.665
+    ],
+    [
+     0.2571,
+     0.6969
+    ],
+    [
+     0.1786,
+     0.6522
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 6,
+   "calc": "600 ÷ (130 × 1.1 × 0.7) = 6.0 → 6",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.2143,
+     "y": 0.3261,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3,
+     "y": 0.3427,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3857,
+     "y": 0.3606,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2571,
+     "y": 0.39,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3357,
+     "y": 0.4028,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4143,
+     "y": 0.4156,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Laid out on the architect's published rendering of the ground-floor corner, where restaurant tables sit under the building's timber soffit between the columns; not a scaled drawing, so the area is an estimate read from the tables. The patio is under a solid soffit (covered), so Tungsten 4000 W is recessed in two rows over the seating. The Level 5 year-round pool deck and the Level 16 view deck named in the research are not in any published view seen, so they are not laid out. Denver heating evenings treated as cold. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

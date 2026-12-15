@@ -1,0 +1,67 @@
+{
+ "id": "athens-cee-riviera-tower",
+ "name": "Riviera Tower (The Ellinikon)",
+ "city": "athens",
+ "market": "cee",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.designboom.com/wp-content/uploads/2021/07/foster-partners-athenian-coastal-development-first-green-high-rise-building-greece-designboom-10.jpg",
+ "image_page_url": "https://www.designboom.com/architecture/foster-partners-coastal-masterplan-first-green-high-rise-building-greece-07-08-2021/",
+ "image_credit": "Riviera Tower terraces visualisation (Foster + Partners, via designboom)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Typical residence terrace (curved planted terrace under the slab above)",
+   "polygon": [
+    [
+     0.62,
+     0.44
+    ],
+    [
+     0.97,
+     0.44
+    ],
+    [
+     0.97,
+     0.55
+    ],
+    [
+     0.62,
+     0.55
+    ]
+   ],
+   "area_ft2": 350,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.68,
+     "y": 0.355,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.78,
+     "y": 0.355,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.88,
+     "y": 0.355,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "calc": "350 ÷ (130 × 1.0 × 1.0) = 2.7 → 3",
+   "seats": null,
+   "factor": 1,
+   "count": 3
+  }
+ ],
+ "confidence": "low",
+ "notes": "Architect's visualisation of the tower's curved, deeply planted residence terraces either side of the green spine. One typical terrace is laid out; area is an estimate from the image (no scale) and the layout repeats per terrace. Heaters recessed in the soffit of the slab above, using the Coastal variant for the seafront exposure at height. The amenity pool visible at the base of the spine is not laid out (heat is not put over open water).",
+ "total_heaters": 3,
+ "image": "athens-cee-riviera-tower.jpg"
+}

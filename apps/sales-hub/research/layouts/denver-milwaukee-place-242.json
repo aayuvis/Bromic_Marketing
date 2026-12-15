@@ -1,0 +1,127 @@
+{
+ "id": "denver-milwaukee-place-242",
+ "name": "Milwaukee Place (242 Milwaukee)",
+ "city": "denver",
+ "market": "us",
+ "image": "denver-milwaukee-place-242.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.squarespace-cdn.com/content/v1/54f625a7e4b0c7ccfb48d321/9a03cb82-4ff7-4fdc-a74a-7c7841674ce4/242M+-+Level+6+Terrace+Option+1.jpg",
+ "image_page_url": "https://www.4240architecture.com/milwaukee-place/",
+ "image_credit": "4240 Architecture rendering \"242M Level 6 Terrace Option 1\"",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Level 6 tenant terrace (lounge and communal tables)",
+   "polygon": [
+    [
+     0.1,
+     0.65
+    ],
+    [
+     0.9,
+     0.65
+    ],
+    [
+     0.96,
+     0.74
+    ],
+    [
+     0.04,
+     0.74
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 15,
+   "calc": "1200 ÷ (143 × 0.85 × 0.7) = 14.1 → 15",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1,
+     "y": 0.5,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1571,
+     "y": 0.5,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2143,
+     "y": 0.5,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2714,
+     "y": 0.5,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3286,
+     "y": 0.5,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3857,
+     "y": 0.5,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4429,
+     "y": 0.5,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5,
+     "y": 0.5,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5571,
+     "y": 0.5,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6143,
+     "y": 0.5,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6714,
+     "y": 0.5,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7286,
+     "y": 0.5,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7857,
+     "y": 0.5,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8429,
+     "y": 0.5,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9,
+     "y": 0.5,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 15,
+ "confidence": "low",
+ "notes": "Architect rendering of the private sixth-floor terrace (published). The paved strip runs the length of the facade, about 28 m × 4 m (about 112 m², 1,200 ft², estimate). Fifteen Platinum 4500W on the brick piers and spandrel band above the terrace doors, aimed down over the lounge and tables. Denver evenings are cold (factor 0.7). The ground-level patio is not in this view."
+}

@@ -1,0 +1,158 @@
+{
+ "id": "brisbane-hotel-terminus",
+ "name": "Hotel Terminus (former Fox Hotel)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-hotel-terminus.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://brisbanedevelopment.com.au/wp-content/uploads/2025/12/Fox-Rooftop-1.jpg",
+ "image_page_url": "https://brisbanedevelopment.com.au/hotel-terminus-set-to-return-as-south-brisbane-icon-reawakens/",
+ "image_credit": "Fox Rooftop rendering for Ghanem Hospitality, published by Brisbane Development",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Fox Rooftop lounge in front of the bar (under the soffit)",
+   "polygon": [
+    [
+     0,
+     0.7107
+    ],
+    [
+     0.2429,
+     0.5964
+    ],
+    [
+     0.6714,
+     0.5964
+    ],
+    [
+     0.8571,
+     0.7614
+    ],
+    [
+     0.8714,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 7,
+   "calc": "1000 ÷ (130 × 1.1 × 1.0) = 7.0 → 7",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.0857,
+     "y": 0.2728,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2357,
+     "y": 0.2982,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3857,
+     "y": 0.3173,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5429,
+     "y": 0.3236,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6643,
+     "y": 0.3046,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1643,
+     "y": 0.1904,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4643,
+     "y": 0.2221,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Rail-side high tables (city edge, under the overhang)",
+   "polygon": [
+    [
+     0.6714,
+     0.5076
+    ],
+    [
+     1,
+     0.5076
+    ],
+    [
+     1,
+     0.7107
+    ],
+    [
+     0.8571,
+     0.7107
+    ],
+    [
+     0.6857,
+     0.5964
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 5,
+   "calc": "600 ÷ (130 × 1.0 × 1.0) = 4.6 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.7143,
+     "y": 0.3871,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7643,
+     "y": 0.3807,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8143,
+     "y": 0.3744,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8643,
+     "y": 0.368,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9143,
+     "y": 0.3617,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Laid out on the published Fox Rooftop rendering, not a scaled drawing. Areas are estimates read from the lounge chairs, bar stools and the bar. The lounge sits under the tower soffit, so Tungsten 4 kW recessed into the soffit over the seating (part of that ceiling is above the camera; dots mark the nearest visible soffit). The high tables along the city edge sit under the overhang at the right, taken as partly covered, with Tungsten surface-mounted on the overhang edge. Brisbane heating evenings treated as mild. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

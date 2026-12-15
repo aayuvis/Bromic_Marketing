@@ -1,0 +1,103 @@
+{
+ "id": "brussels-gem-pepiniere-aparthotel",
+ "name": "GEM, Rue de la Pépinière: 36 apartments and 20 aparthotel studios",
+ "city": "brussels",
+ "market": "be",
+ "image": "brussels-gem-pepiniere-aparthotel.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.eaglestone.be/site/assets/files/2919/press_release_gem_eaglestone.pdf",
+ "image_page_url": "https://www.eaglestone.be/en/press/eaglestone-belgium-obtient-le-feu-vert-pour-gem-un-projet-mixte-de-logement-et-apparthotel/",
+ "image_credit": "Rear-garden rendering of GEM (Odyssée visual), Eaglestone Belgium press release, 18 Jun 2024",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Ground-floor garden terraces facing the rear park",
+   "polygon": [
+    [
+     0.156,
+     0.775
+    ],
+    [
+     0.494,
+     0.775
+    ],
+    [
+     0.494,
+     0.795
+    ],
+    [
+     0.844,
+     0.795
+    ],
+    [
+     0.844,
+     0.845
+    ],
+    [
+     0.494,
+     0.845
+    ],
+    [
+     0.494,
+     0.825
+    ],
+    [
+     0.156,
+     0.825
+    ]
+   ],
+   "area_ft2": 650,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 7,
+   "calc": "650 ÷ (143 × 0.85 × 0.85) = 6.3 → 7",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.18,
+     "y": 0.782,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.287,
+     "y": 0.782,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.393,
+     "y": 0.782,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5,
+     "y": 0.802,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.607,
+     "y": 0.802,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.713,
+     "y": 0.802,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.82,
+     "y": 0.802,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Rendering of the rear facade over the private park (press release: \"a pleasant park at the rear of the building\"). Ground-floor terraces estimated at about 60 m² (650 ft²) along the visible run; no plan or scale. Seven Platinum 4500W on the facade above the terrace doors, aimed down onto the seating; the park lawn itself is not heated."
+}

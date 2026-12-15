@@ -1,0 +1,136 @@
+{
+ "id": "los-d3-236-n-central-ave",
+ "name": "236 N. Central Ave",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-d3-236-n-central-ave.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://la.urbanize.city/sites/default/files/styles/2018_article_image_1140x538_retina/public/background/2025-10/236%20central%202025%2010.jpg",
+ "image_page_url": "https://la.urbanize.city/post/glendale-reconsiders-plan-sears-redevelopment-236-n-central-ave",
+ "image_credit": "236 N. Central Ave, Glendale: 2025 project rendering (cropped), via Urbanize LA",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Podium pool deck under the pergola",
+   "polygon": [
+    [
+     0.36,
+     0.7342
+    ],
+    [
+     0.6,
+     0.7286
+    ],
+    [
+     0.6,
+     0.8178
+    ],
+    [
+     0.36,
+     0.8271
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 5,
+   "calc": "600 ÷ (130 × 1.0 × 1.0) = 4.6 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.385,
+     "y": 0.7491,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4313,
+     "y": 0.7481,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4775,
+     "y": 0.7472,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5238,
+     "y": 0.7463,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.57,
+     "y": 0.7454,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Roof terrace (west block)",
+   "polygon": [
+    [
+     0.09,
+     0.3717
+    ],
+    [
+     0.335,
+     0.3717
+    ],
+    [
+     0.335,
+     0.4126
+    ],
+    [
+     0.09,
+     0.4126
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 5,
+   "calc": "600 ÷ (143 × 0.85 × 1.0) = 4.9 → 5",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.11,
+     "y": 0.381,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1625,
+     "y": 0.381,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.215,
+     "y": 0.381,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2675,
+     "y": 0.381,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.32,
+     "y": 0.381,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Street-level rendering (cropped) shows a podium pool deck with a trellis/pergola and planted roof terraces. Zones and areas are estimates read from the rendering; no plan was found. Tungsten surface-mounted on the pergola; Platinum post-mounted on the open roof terrace. Indicative layout, not a design."
+}

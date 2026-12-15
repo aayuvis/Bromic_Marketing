@@ -1,0 +1,104 @@
+{
+ "id": "oslo-savoy-1918-expansion",
+ "name": "Savoy 1918 expansion into Kristian Augusts gate 11 (Heimr Collection)",
+ "city": "oslo",
+ "market": "ne",
+ "image": "oslo-savoy-1918-expansion.jpg",
+ "image_kind": "site plan",
+ "image_source_url": "https://innsyn.pbe.oslo.kommune.no/saksinnsyn/showfile.asp?jno=2026007624&fileid=900583519",
+ "image_page_url": "https://innsyn.pbe.oslo.kommune.no/saksinnsyn/casedet.asp?mode=all&caseno=202521268",
+ "image_credit": "Kritt Arkitekter, A0001 Situasjonskart (map base Plan- og bygningsetaten, Oslo kommune), PBE case 2025/21268",
+ "scale_known": true,
+ "image_width_ft": 157.5,
+ "image_height_ft": 168,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Courtyard (bakgård), about 7.5 x 13.2 m",
+   "polygon": [
+    [
+     0.54,
+     0.395
+    ],
+    [
+     0.68,
+     0.46
+    ],
+    [
+     0.547,
+     0.695
+    ],
+    [
+     0.407,
+     0.621
+    ]
+   ],
+   "area_ft2": 1066,
+   "area_basis": "scale bar",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 10,
+   "calc": "1,066 ÷ (160 × 1 × 0.7) = 9.5 → 10",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.536,
+     "y": 0.423,
+     "angle_deg": 29
+    },
+    {
+     "x": 0.657,
+     "y": 0.479,
+     "angle_deg": 209
+    },
+    {
+     "x": 0.509,
+     "y": 0.468,
+     "angle_deg": 29
+    },
+    {
+     "x": 0.631,
+     "y": 0.525,
+     "angle_deg": 209
+    },
+    {
+     "x": 0.483,
+     "y": 0.513,
+     "angle_deg": 29
+    },
+    {
+     "x": 0.604,
+     "y": 0.573,
+     "angle_deg": 209
+    },
+    {
+     "x": 0.456,
+     "y": 0.558,
+     "angle_deg": 29
+    },
+    {
+     "x": 0.577,
+     "y": 0.62,
+     "angle_deg": 209
+    },
+    {
+     "x": 0.429,
+     "y": 0.604,
+     "angle_deg": 29
+    },
+    {
+     "x": 0.551,
+     "y": 0.667,
+     "angle_deg": 209
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Situasjonskart at 1:500 with a 100 m scale bar (cropped to the site; about 15.6 px a metre). The courtyard (bakgard) inside 209/158 measures about 7.5 x 13.2 m (about 1,066 ft2); research describes it as partly covered, so it is treated as partly covered, heaters wall-mounted on the two long courtyard walls aimed across. The separate roof over the outdoor stage (case 2025/16089) sits at the north end of the site and is not sized here; Café Watt's street frontage is left out. Oslo heating evenings treated as cold. The map shows no building detail, so heater positions are indicative only."
+}

@@ -1,0 +1,101 @@
+{
+ "id": "berlin-spreepark-eierhaeuschen",
+ "name": "Spreepark and Eierhäuschen restaurant and beer garden",
+ "city": "berlin",
+ "market": "de",
+ "image": "berlin-spreepark-eierhaeuschen.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://entwicklungsstadt.de/wp-content/uploads/2025/06/Eierhaeuschen-am-Spreepark-©-Foto-ENTWICKLUNGSSTADT-2.jpg",
+ "image_page_url": "https://www.entwicklungsstadt.de/restaurant-im-eierhaeuschen-neuer-betreiber-und-eroeffnungstermin-stehen-fest/",
+ "image_credit": "Photo © ENTWICKLUNGSSTADT (Eierhäuschen am Spreepark)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Raised restaurant terrace under the steel-framed canopy",
+   "polygon": [
+    [
+     0.168,
+     0.6528
+    ],
+    [
+     0.6875,
+     0.6111
+    ],
+    [
+     0.6875,
+     0.6944
+    ],
+    [
+     0.2891,
+     0.7708
+    ],
+    [
+     0.168,
+     0.75
+    ]
+   ],
+   "area_ft2": 775,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 9,
+   "calc": "775 ÷ (130 × 1.0 × 0.7) = 8.5 → 9",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.3516,
+     "y": 0.2431,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4359,
+     "y": 0.3,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5195,
+     "y": 0.3583,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6031,
+     "y": 0.4153,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6875,
+     "y": 0.4722,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2812,
+     "y": 0.3125,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3961,
+     "y": 0.3681,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5102,
+     "y": 0.4236,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.625,
+     "y": 0.4792,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Laid out on a press photo of the restored Eierhäuschen (Entwicklungsstadt, June 2025), not a drawing. Heated: the raised terrace along the brick restaurant under the new steel-framed fabric canopy, open at the sides, about 18 m by 4 m (72 m2), estimated from the window bays and people. Tungsten 4 kW surface mounted to the canopy's steel beams in two lines (wall side and post side); the canopy's ability to carry the heaters and the fabric's clearance must be checked. The open beer garden with umbrellas and picnic tables (another photo) and the Werkhalle event area are not sized here. Listed building: mounting to the brick facade avoided. Berlin evenings: cold."
+}

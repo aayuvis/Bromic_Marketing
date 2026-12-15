@@ -1,0 +1,210 @@
+{
+ "id": "dallas-stockyards-resort-160m",
+ "name": "Stockyards $160M resort (two hotels)",
+ "city": "dallas-fort-worth",
+ "market": "us",
+ "image": "dallas-stockyards-resort-160m.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://hotelonline-csp.nyc3.digitaloceanspaces.com/articles/019fd850-623d-717b-826e-ea9983e091c9/featured_image/woodbine-fort-worth-stockyards-national-historic-district-rendering-08062026.jpg",
+ "image_page_url": "https://www.hotel-online.com/news/delightful-development-and-woodbine-announce-new-160m-mixed-use-hotel-and-resort-in-fort-worth-stockyards-national-historic-district",
+ "image_credit": "Rendering, Delightful Development and Woodbine Development (via Hotel Online)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Street-corner dining patio (ground floor)",
+   "polygon": [
+    [
+     0.3821,
+     0.6645
+    ],
+    [
+     0.725,
+     0.6538
+    ],
+    [
+     0.725,
+     0.7288
+    ],
+    [
+     0.5714,
+     0.7395
+    ],
+    [
+     0.3821,
+     0.7074
+    ]
+   ],
+   "area_ft2": 1600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 14,
+   "calc": "1600 ÷ (143 × 0.85 × 1.0) = 13.2 → 14",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.3857,
+     "y": 0.6688,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4115,
+     "y": 0.6688,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4374,
+     "y": 0.6688,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4632,
+     "y": 0.6688,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.489,
+     "y": 0.6688,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5148,
+     "y": 0.6688,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5407,
+     "y": 0.6688,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5665,
+     "y": 0.6688,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5923,
+     "y": 0.6688,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6181,
+     "y": 0.6688,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.644,
+     "y": 0.6688,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6698,
+     "y": 0.6688,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6956,
+     "y": 0.6688,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7214,
+     "y": 0.6688,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Second-floor restaurant terrace",
+   "polygon": [
+    [
+     0.5429,
+     0.5573
+    ],
+    [
+     0.725,
+     0.552
+    ],
+    [
+     0.725,
+     0.6002
+    ],
+    [
+     0.5429,
+     0.6056
+    ]
+   ],
+   "area_ft2": 1100,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 10,
+   "calc": "1100 ÷ (143 × 0.85 × 1.0) = 9.0 → 10",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.5536,
+     "y": 0.5659,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5714,
+     "y": 0.5659,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5893,
+     "y": 0.5659,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6071,
+     "y": 0.5659,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.625,
+     "y": 0.5659,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6429,
+     "y": 0.5659,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6607,
+     "y": 0.5659,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6786,
+     "y": 0.5659,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6964,
+     "y": 0.5659,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7143,
+     "y": 0.5659,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 24,
+ "confidence": "low",
+ "notes": "The developers' announcement rendering shows a corner dining patio with umbrellas at Main and 23rd streets and a restaurant terrace on the second floor above it; no site plan was found. Areas are estimates from the rendering (patio about 36 m x 4.2 m, terrace about 24 m x 4.3 m), both open to the sky. Heaters wall-mount on the facade and terrace parapet wall facing the seating. Fort Worth winters taken as mild. Rooftop seen on the second hotel at right is not sized. Indicative only."
+}

@@ -1,0 +1,91 @@
+{
+ "id": "perth-radisson-perth-scq",
+ "name": "Radisson Perth, Sydney Charles Quarter",
+ "city": "perth",
+ "market": "au",
+ "image": "perth-radisson-perth-scq.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/3UBZxTcIwHW5b7CZlE5N9a/a343c0e26781184cc5dc6867707c3b7d/MID_W_PERTH_MID.jpg",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/west-perth-pickle-district-sydney-charles-quarter",
+ "image_credit": "Sydney Charles Quarter pool deck rendering (project team, via The Urban Developer), cropped from a three-panel image",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Pergola lounger strip beside the pool",
+   "polygon": [
+    [
+     0.3053,
+     0.7276
+    ],
+    [
+     1,
+     0.6716
+    ],
+    [
+     1,
+     0.8769
+    ],
+    [
+     0.7634,
+     0.8507
+    ],
+    [
+     0.3053,
+     0.8022
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 7,
+   "calc": "700 ÷ (130 × 0.85 × 1.0) = 6.3 → 7",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.3771,
+     "y": 0.5592,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.4698,
+     "y": 0.5432,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.5625,
+     "y": 0.5272,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.6552,
+     "y": 0.5112,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.7479,
+     "y": 0.4952,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.8406,
+     "y": 0.4792,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.9333,
+     "y": 0.4632,
+     "angle_deg": 30
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Cropped from the precinct's published three-panel rendering: a pool deck with a steel pergola over a row of loungers. The source does not say which building of the precinct the pool deck belongs to; research lists a pool deck for the Radisson. Tungsten 4000W surface-mounted on the pergola beams, angled down onto the loungers; the pergola is beams only, so the zone is treated as open. Area is an estimate from the render (no scale); the source image is small."
+}

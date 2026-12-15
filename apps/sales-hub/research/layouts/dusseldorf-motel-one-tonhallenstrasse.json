@@ -1,0 +1,115 @@
+{
+ "id": "dusseldorf-motel-one-tonhallenstrasse",
+ "name": "Motel One Tonhallenstraße (former Karstadt Sports site)",
+ "city": "dusseldorf",
+ "market": "de",
+ "image": "dusseldorf-motel-one-tonhallenstrasse.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.quantum.ag/media/cache/editorialassets/03_Projektentwicklung/2028-Tonhallenstraße/88153/4-QTM_Turnhallenstrass_Cam02_Dachterrasse2024_Final_4K_24f70b2400106f0946faa2d8ed6c1bc4.jpg",
+ "image_page_url": "https://www.quantum.ag/projekte/tonhallenstrasse",
+ "image_credit": "Tonhallenstraße roof terrace rendering (Quantum Immobilien)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Skybar roof terrace",
+   "polygon": [
+    [
+     0,
+     0.58
+    ],
+    [
+     0.55,
+     0.55
+    ],
+    [
+     0.85,
+     0.56
+    ],
+    [
+     0.8,
+     0.75
+    ],
+    [
+     0.7,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 1100,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 11,
+   "calc": "1100 ÷ (143 × 0.85 × 0.85) = 10.6 → 11",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.04,
+     "y": 0.12,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.13,
+     "y": 0.15,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.22,
+     "y": 0.18,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.31,
+     "y": 0.2,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4,
+     "y": 0.23,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.48,
+     "y": 0.25,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.58,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.66,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.74,
+     "y": 0.5,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.82,
+     "y": 0.51,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9,
+     "y": 0.53,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Quantum's rendering of the roof terrace beside the Motel One skybar at Tonhallenstraße. The terrace is open; the area is an estimate from the render. Düsseldorf evenings are cool. Platinum 4500W: six on the skybar's colonnade under the cornice, angled down over the lounge seating, and five on slim posts along the planter edge on the far side, all on one Affinity Smart-Heat Dimmer zone with the Bromic Smart-Heat app."
+}

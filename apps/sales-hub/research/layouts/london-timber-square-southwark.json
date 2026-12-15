@@ -1,0 +1,180 @@
+{
+ "id": "london-timber-square-southwark",
+ "name": "Timber Square",
+ "city": "london",
+ "market": "uk",
+ "image": "london-timber-square-southwark.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://content.landsec.com/media/wgio4jw2/timber-square-club-terrace-west-facing.jpg?width=1600",
+ "image_page_url": "https://www.landsec.com/properties/timber-square-london-se1",
+ "image_credit": "Timber Square club terrace, west-facing (Landsec)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Dining tables beside the clubroom glazing",
+   "polygon": [
+    [
+     0,
+     0.66
+    ],
+    [
+     0.42,
+     0.66
+    ],
+    [
+     0.47,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 8,
+   "calc": "800 ÷ (143 × 0.85 × 0.85) = 7.7 → 8",
+   "mount": "pole mounted, angled toward tables",
+   "heaters": [
+    {
+     "x": 0.03,
+     "y": 0.62,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.13,
+     "y": 0.64,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.24,
+     "y": 0.65,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.34,
+     "y": 0.66,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.07,
+     "y": 0.8,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2,
+     "y": 0.84,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.33,
+     "y": 0.86,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.44,
+     "y": 0.92,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Lounge seating along the planted edge",
+   "polygon": [
+    [
+     0.38,
+     0.66
+    ],
+    [
+     0.75,
+     0.66
+    ],
+    [
+     1,
+     0.74
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.47,
+     1
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 10,
+   "calc": "1000 ÷ (143 × 0.85 × 0.85) = 9.7 → 10",
+   "mount": "pole mounted in the planters, angled toward seating",
+   "heaters": [
+    {
+     "x": 0.42,
+     "y": 0.66,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.66,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.58,
+     "y": 0.66,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.66,
+     "y": 0.67,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.74,
+     "y": 0.68,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.82,
+     "y": 0.71,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9,
+     "y": 0.73,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.98,
+     "y": 0.75,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6,
+     "y": 0.95,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.86,
+     "y": 0.97,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 18,
+ "confidence": "low",
+ "notes": "Photo of the completed Print building club terrace at Timber Square, used as the outdoor space for the scheme. Areas are estimates from the photo (no scale); only the visible part of the terrace is sized. Open rooftop with no overhead structure, so pole-mounted Platinum heaters are proposed; count to be confirmed against the roof plan."
+}

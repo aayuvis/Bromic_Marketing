@@ -1,0 +1,144 @@
+{
+ "id": "kyoto-the-thousand-hiei-muino-okuyama",
+ "name": "THE THOUSAND HIEI - Muino Okuyama (former L'Hotel de Hiei)",
+ "city": "kyoto",
+ "market": "jp",
+ "image": "kyoto-the-thousand-hiei-muino-okuyama.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://prcdn.freetls.fastly.net/release_image/83761/654/83761-654-8bdefac2024993fe64fa0f3580d01c31-3900x2167.jpg",
+ "image_page_url": "https://www.zaikei.co.jp/releases/3427789/",
+ "image_credit": "Image perspective of the water-basin terrace (水盤テラス), Keihan Hotels & Resorts press release, 12 May 2026 (via PR TIMES / Zaikei)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Timber pavilion over the basin edge",
+   "polygon": [
+    [
+     0.4929,
+     0.5784
+    ],
+    [
+     0.7857,
+     0.5784
+    ],
+    [
+     0.7857,
+     0.8997
+    ],
+    [
+     0.4929,
+     0.8997
+    ]
+   ],
+   "area_ft2": 215,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.77,
+   "count": 2,
+   "calc": "215 ÷ (160 × 1.1 × 0.7) = 1.7 → 2",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.5714,
+     "y": 0.5938,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7071,
+     "y": 0.5938,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Stone terrace and daybed niches along the concrete wall",
+   "polygon": [
+    [
+     0,
+     0.8355
+    ],
+    [
+     0.3143,
+     0.8226
+    ],
+    [
+     0.4286,
+     0.7969
+    ],
+    [
+     0.4571,
+     0.8997
+    ],
+    [
+     0.4286,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 645,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 8,
+   "calc": "645 ÷ (143 × 0.85 × 0.7) = 7.6 → 8",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.0214,
+     "y": 0.6684,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0679,
+     "y": 0.6684,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1214,
+     "y": 0.6427,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2143,
+     "y": 0.6427,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3,
+     "y": 0.6427,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3393,
+     "y": 0.6684,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3786,
+     "y": 0.6748,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4036,
+     "y": 0.6812,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Laid out on the operator's published image perspective of the water-basin terrace, not a scaled drawing; the release names the terrace but gives no areas. The pavilion (about 4.5 m square, 20 m2) and the stone terrace with daybed niches beside the board-formed concrete wall (about 15 m by 4 m, 60 m2) are estimates from the people and lanterns in the picture. Heaters: Tungsten 6 kW surface mounted to the pavilion's timber beams; Platinum 4.5 kW on the concrete wall and fins, throwing onto the daybeds and the terrace. The open basin and the terrace edge facing the view are not heated. The hotel sits on the Mt Hiei ridge (about 800 m), so evenings are taken as cold. The plan is at a planning stage and may change (release)."
+}

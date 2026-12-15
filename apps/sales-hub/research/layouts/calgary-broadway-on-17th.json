@@ -1,0 +1,82 @@
+{
+ "id": "calgary-broadway-on-17th",
+ "name": "Broadway on 17th (Vesta Properties)",
+ "city": "calgary",
+ "market": "ca",
+ "image": "calgary-broadway-on-17th.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/05/MixCollage-15-May-2026-10-18-AM-2258.jpg",
+ "image_page_url": "https://dailyhive.com/calgary/calgary-downtown-broadway-residential-building",
+ "image_credit": "Broadway on 17th rendering (street level, Broadway Plaza), via Daily Hive",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Restaurant sidewalk patio (Broadway Plaza frontage)",
+   "polygon": [
+    [
+     0.26,
+     0.8
+    ],
+    [
+     0.46,
+     0.8
+    ],
+    [
+     0.48,
+     0.89
+    ],
+    [
+     0.24,
+     0.89
+    ]
+   ],
+   "area_ft2": 480,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 6,
+   "calc": "480 ÷ (143 × 0.85 × 0.7) = 5.6 → 6",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.285,
+     "y": 0.7,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.315,
+     "y": 0.7,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.345,
+     "y": 0.7,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.375,
+     "y": 0.7,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.405,
+     "y": 0.7,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.435,
+     "y": 0.7,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Cropped from a Daily Hive collage of the developer's renderings. The street-level restaurant frontage in Broadway Plaza is shown; a patio is not drawn, so the sidewalk patio in front of the restaurant (about 40 × 12 ft) is an estimate. Platinum wall-mounted under the frontage canopy. The Level 46 Fireside Sky Lounge and podium courtyards are further opportunities not shown here."
+}

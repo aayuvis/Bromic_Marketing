@@ -1,0 +1,85 @@
+{
+ "id": "kyoto-res-city-house-kyoto-nijojo",
+ "name": "City House Kyoto Nijojo",
+ "city": "kyoto",
+ "market": "jp",
+ "image": "kyoto-res-city-house-kyoto-nijojo.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "http://www.athome.co.jp/mansion/shinchiku/cimages/project_detail_slide/2475/thm/123793_88938_L.jpg?ts=c6970445f407d1a5b08df8d4d9e9f6be",
+ "image_page_url": "https://www.athome.co.jp/mansion/shinchiku/123793/",
+ "image_credit": "Exterior rendering (外観完成予想図), Sumitomo Realty & Development, via at home",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Top-floor corner terrace under the eaves (one residence in view)",
+   "polygon": [
+    [
+     0.0781,
+     0.655
+    ],
+    [
+     0.3038,
+     0.58
+    ],
+    [
+     0.434,
+     0.6125
+    ],
+    [
+     0.434,
+     0.645
+    ],
+    [
+     0.3038,
+     0.615
+    ],
+    [
+     0.0781,
+     0.685
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 0.85,
+   "count": 5,
+   "calc": "400 ÷ (100 × 1.0 × 0.85) = 4.7 → 5",
+   "mount": "recessed in the eave soffit above the terrace",
+   "heaters": [
+    {
+     "x": 0.1215,
+     "y": 0.625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.191,
+     "y": 0.6,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2604,
+     "y": 0.575,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3472,
+     "y": 0.565,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.408,
+     "y": 0.59,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "low",
+ "notes": "Marketing render of the condominium's lower south block: deep terraces wrap the corners under wide eaves. Small image, no scale: the top-floor corner terrace is estimated at about 2 m deep along 18 m of the two faces. Covered by the eave with an open front, so partly covered; Kyoto winters taken as cool. Recessed Tungsten 3000W in the soffit. The other terraces and the private roof terraces repeat the same per residence."
+}

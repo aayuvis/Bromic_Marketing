@@ -1,0 +1,128 @@
+{
+ "id": "st-us4-2350-chouteau-avenue-phase-2-6-storey-apartments",
+ "name": "2350 Chouteau Avenue phase 2: 6-storey apartments",
+ "city": "st-louis",
+ "market": "central",
+ "image": "st-us4-2350-chouteau-avenue-phase-2-6-storey-apartments.jpg",
+ "image_kind": "site plan",
+ "image_source_url": "https://www.stlouis-mo.gov/government/departments/planning/cultural-resources/preservation-board/Documents/upload/Preservation-Board-Final-Agenda-07-27-26-3.pdf",
+ "image_page_url": "https://www.stlouis-mo.gov/government/departments/planning/cultural-resources/preservation-board/",
+ "image_credit": "Killeen Studio Architects, proposed development site plan, in the City of St. Louis Preservation Board agenda (27 Jul 2026)",
+ "scale_known": true,
+ "image_width_ft": 278,
+ "image_height_ft": 344.2,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Pool deck lounge at the head of the pool",
+   "polygon": [
+    [
+     0.5667,
+     0.6354
+    ],
+    [
+     0.6933,
+     0.6354
+    ],
+    [
+     0.6933,
+     0.6692
+    ],
+    [
+     0.5667,
+     0.6692
+    ]
+   ],
+   "area_ft2": 410,
+   "area_basis": "scale bar",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 5,
+   "calc": "410 ÷ (143 × 0.85 × 0.7) = 4.8 → 5",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.5714,
+     "y": 0.6246,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.601,
+     "y": 0.6246,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6305,
+     "y": 0.6246,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.66,
+     "y": 0.6246,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6895,
+     "y": 0.6246,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool-side cabanas (three)",
+   "polygon": [
+    [
+     0.4933,
+     0.7
+    ],
+    [
+     0.5448,
+     0.7
+    ],
+    [
+     0.5448,
+     0.8092
+    ],
+    [
+     0.4933,
+     0.8092
+    ]
+   ],
+   "area_ft2": 300,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 3,
+   "calc": "300 ÷ (160 × 1.0 × 0.7) = 2.7 → 3",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.519,
+     "y": 0.7192,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.519,
+     "y": 0.7546,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.519,
+     "y": 0.79,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 8,
+ "confidence": "low",
+ "notes": "Scale from the site plan's own dimensions (172'-9 3/4\" frontage and 282'-2 1/4\" depth agree at about 0.66 ft a pixel of the source image; the final image is that plan enlarged 2.5x). The amenity is not named in the permit record; the drawing shows a courtyard and a pool deck with loungers and three cabanas. Lounge area scaled (about 35 x 12 ft); cabanas estimated at about 10 x 10 ft each, one Tungsten under each canopy. Platinum on the building wall over the lounge, aimed at the loungers, not over the water. St. Louis heating evenings treated as cold. Preliminary review drawing: layout may change. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

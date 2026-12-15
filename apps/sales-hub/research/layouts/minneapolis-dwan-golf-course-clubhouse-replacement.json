@@ -1,0 +1,183 @@
+{
+ "id": "minneapolis-dwan-golf-course-clubhouse-replacement",
+ "name": "Dwan Golf Course clubhouse replacement",
+ "city": "minneapolis-saint-paul",
+ "market": "us",
+ "image": "minneapolis-dwan-golf-course-clubhouse-replacement.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.bloomingtonmn.gov/sites/default/files/2022-01/dwan-improvements-2022.pdf",
+ "image_page_url": "https://www.bloomingtonmn.gov/sites/default/files/2022-01/dwan-improvements-2022.pdf",
+ "image_credit": "HGA conceptual design, City of Bloomington, Dwan Golf Course improvements (Local Option Sales Tax request, 2022)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Lounge patio (open)",
+   "polygon": [
+    [
+     0,
+     0.8736
+    ],
+    [
+     0.1071,
+     0.7332
+    ],
+    [
+     0.4286,
+     0.6552
+    ],
+    [
+     0.7857,
+     0.6474
+    ],
+    [
+     1,
+     0.6864
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate from rendering (no scale)",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 8,
+   "calc": "600 ÷ (143 × 0.85 × 0.7) = 7.1 → 8",
+   "mount": "pole-mounted at patio edge, angled 30° in",
+   "heaters": [
+    {
+     "x": 0.1009,
+     "y": 0.9214,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.217,
+     "y": 0.8922,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.333,
+     "y": 0.8629,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.4491,
+     "y": 0.8337,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.5652,
+     "y": 0.8044,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.6813,
+     "y": 0.7752,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.7973,
+     "y": 0.7459,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.9134,
+     "y": 0.7167,
+     "angle_deg": 30
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Covered dining terrace under overhang",
+   "polygon": [
+    [
+     0.5643,
+     0.2652
+    ],
+    [
+     0.875,
+     0.2886
+    ],
+    [
+     0.875,
+     0.4368
+    ],
+    [
+     0.5643,
+     0.468
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate from rendering (no scale)",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 9,
+   "calc": "900 ÷ (130 × 1.1 × 0.7) = 9.0 → 9",
+   "mount": "recessed in soffit",
+   "heaters": [
+    {
+     "x": 0.5944,
+     "y": 0.2968,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6262,
+     "y": 0.2977,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6579,
+     "y": 0.2986,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6897,
+     "y": 0.2994,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7214,
+     "y": 0.3003,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7532,
+     "y": 0.3012,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7849,
+     "y": 0.302,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8167,
+     "y": 0.3029,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8484,
+     "y": 0.3038,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 17,
+ "confidence": "low",
+ "notes": "2022 conceptual rendering by HGA; the city document states an outdoor patio dining area and indoor dining for 120. No plan or scale published, so both areas are estimates from the rendering. The lounge patio is open lawn-side paving: Platinum 4500W on slim poles at its edge, angled in. The dining terrace sits under the deep roof overhang on the right: Tungsten Series II 4000W recessed in the soffit. Confirm with the final drawings and a licensed electrician."
+}

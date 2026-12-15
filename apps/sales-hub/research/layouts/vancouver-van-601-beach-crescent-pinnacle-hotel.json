@@ -1,0 +1,275 @@
+{
+ "id": "vancouver-van-601-beach-crescent-pinnacle-hotel",
+ "name": "Pinnacle International hotel tower, 601 Beach Crescent (Granville Bridge)",
+ "city": "vancouver",
+ "market": "ca",
+ "image": "vancouver-van-601-beach-crescent-pinnacle-hotel.jpg",
+ "image_kind": "roof plan",
+ "image_source_url": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/04/601-beach-crescent-vancouver-pinnacle-hotel-tower-2026-3.jpg",
+ "image_page_url": "https://dailyhive.com/vancouver/601-beach-crescent-vancouver-condo-hotel-pinnacle-international-tower-revised-concept",
+ "image_credit": "Rooftop hotel outdoor amenity plan from the rezoning submission, published by Daily Hive",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "West lounge terrace (sofa groupings)",
+   "polygon": [
+    [
+     0.1727,
+     0.135
+    ],
+    [
+     0.3091,
+     0.135
+    ],
+    [
+     0.3091,
+     0.7477
+    ],
+    [
+     0.1727,
+     0.7477
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 15,
+   "calc": "1500 ÷ (143 × 0.85 × 0.85) = 14.5 → 15",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.1455,
+     "y": 0.1558,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1455,
+     "y": 0.2025,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1455,
+     "y": 0.2492,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1455,
+     "y": 0.296,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1455,
+     "y": 0.3427,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1455,
+     "y": 0.3894,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1455,
+     "y": 0.4361,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1455,
+     "y": 0.4829,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3273,
+     "y": 0.1765,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.3273,
+     "y": 0.2648,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.3273,
+     "y": 0.3531,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.3273,
+     "y": 0.4413,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.3273,
+     "y": 0.5296,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.3273,
+     "y": 0.6179,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.3273,
+     "y": 0.7061,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Dining terrace by the BBQ",
+   "polygon": [
+    [
+     0.3545,
+     0.6646
+    ],
+    [
+     0.6364,
+     0.6646
+    ],
+    [
+     0.6364,
+     0.8307
+    ],
+    [
+     0.3545,
+     0.8307
+    ]
+   ],
+   "area_ft2": 840,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 9,
+   "calc": "840 ÷ (143 × 0.85 × 0.85) = 8.1 → 9",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.3636,
+     "y": 0.6542,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4318,
+     "y": 0.6542,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5,
+     "y": 0.6542,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5682,
+     "y": 0.6542,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6364,
+     "y": 0.6542,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3818,
+     "y": 0.8463,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4591,
+     "y": 0.8463,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5364,
+     "y": 0.8463,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6136,
+     "y": 0.8463,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Pool loungers",
+   "polygon": [
+    [
+     0.6364,
+     0.6646
+    ],
+    [
+     0.8636,
+     0.6646
+    ],
+    [
+     0.8636,
+     0.8307
+    ],
+    [
+     0.6364,
+     0.8307
+    ]
+   ],
+   "area_ft2": 680,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 7,
+   "calc": "680 ÷ (143 × 0.85 × 0.85) = 6.6 → 7",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.65,
+     "y": 0.675,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.65,
+     "y": 0.7269,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.65,
+     "y": 0.7788,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.65,
+     "y": 0.8307,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8727,
+     "y": 0.675,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8727,
+     "y": 0.7373,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.8727,
+     "y": 0.7996,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 31,
+ "confidence": "low",
+ "notes": "Laid out on the rooftop hotel outdoor-amenity plan from the rezoning submission (published by Daily Hive). The plan carries no usable scale bar here, so areas are estimates taken from the furniture (a chaise read as about 6.5 ft gives roughly 0.13 ft per pixel). All three zones are open roof deck: Platinum on slim posts at the planter edges and between the seating groups, aimed into the sofas, dining tables and loungers. The hot tub, the running track and the circulation are not heated. The tower-top destination restaurant and the L9 pool deck named in the research are on other sheets. Vancouver heating evenings treated as cool. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

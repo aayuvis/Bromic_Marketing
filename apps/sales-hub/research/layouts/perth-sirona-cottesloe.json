@@ -1,0 +1,72 @@
+{
+ "id": "perth-sirona-cottesloe",
+ "name": "Cottesloe town centre (Sirona Urban), 7-11 Station Street",
+ "city": "perth",
+ "market": "southwest",
+ "image": "perth-sirona-cottesloe.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/5G36bPp1vgFeRyENd2oC1j/79a9be659b29ceb9d05235cc9ad8da4a/Sirona-Urban-Station-Street-2.jpg",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/sirona-urban-cottesloe-double-tower-approval",
+ "image_credit": "Sirona Urban's rendering of the Station Street frontage, as published by The Urban Developer",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Street / laneway dining at the arcade (right of hotel entrance)",
+   "polygon": [
+    [
+     0.5125,
+     0.8622
+    ],
+    [
+     0.765,
+     0.8444
+    ],
+    [
+     0.7688,
+     0.9778
+    ],
+    [
+     0.5062,
+     0.9889
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 4,
+   "calc": "400 ÷ (130 × 1.0 × 1.0) = 3.1 → 4",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.54,
+     "y": 0.84,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.6025,
+     "y": 0.8356,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.665,
+     "y": 0.8311,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.7312,
+     "y": 0.8267,
+     "angle_deg": 45
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 20
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "low",
+ "notes": "Street rendering, no scale; source image only 800 px wide. Research names laneway dining and a hotel rooftop/amenity (not in view). Sized: the dining in front of the arched ground floor to the right of the hotel entrance, about 20 seats in view = an estimated 400 ft², partly covered (arcade and canopy edge, open beyond), Perth winter evenings mild. Tungsten surface-mounted on the arcade soffit / façade, angled to the tables. Indicative only."
+}

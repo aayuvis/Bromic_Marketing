@@ -1,0 +1,156 @@
+{
+ "id": "nashville-gaylord-opryland-sports-bar-and-meeting-expansion",
+ "name": "Gaylord Opryland sports bar and meeting expansion",
+ "city": "nashville",
+ "market": "us",
+ "image": "nashville-gaylord-opryland-sports-bar-and-meeting-expansion.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://newschannel9.com/resources/media2/16x9/2700/1320/0x141/90/a1132e62-c046-460b-ba3b-e6113935bad4-ExteriorOutdoor.jpg",
+ "image_page_url": "https://newschannel9.com/newsletter-daily/gaylord-opryland-resort-foundry-fieldhouse-sports-bar-taproom-700-seat-sports-bar-taproom-tasting-room-beer-garden-nashville-tennessee",
+ "image_credit": "Foundry Fieldhouse exterior, Gaylord Opryland (resort photo via NewsChannel 9)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Upper covered terrace (steel canopy)",
+   "polygon": [
+    [
+     0.3864,
+     0.2355
+    ],
+    [
+     0.8674,
+     0.1548
+    ],
+    [
+     0.8674,
+     0.4576
+    ],
+    [
+     0.3864,
+     0.4643
+    ]
+   ],
+   "area_ft2": 840,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 7,
+   "calc": "840 ÷ (130 × 1.1 × 0.85) = 6.9 → 7",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.4242,
+     "y": 0.2692,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4924,
+     "y": 0.2692,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5606,
+     "y": 0.2692,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6288,
+     "y": 0.2692,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.697,
+     "y": 0.2692,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7652,
+     "y": 0.2692,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8333,
+     "y": 0.2692,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Lower covered terrace under the upper deck",
+   "polygon": [
+    [
+     0.3864,
+     0.4711
+    ],
+    [
+     0.8598,
+     0.4643
+    ],
+    [
+     0.8598,
+     0.7739
+    ],
+    [
+     0.3864,
+     0.7739
+    ]
+   ],
+   "area_ft2": 840,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 7,
+   "calc": "840 ÷ (130 × 1.1 × 0.85) = 6.9 → 7",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.4242,
+     "y": 0.4872,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4924,
+     "y": 0.4872,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5606,
+     "y": 0.4872,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6288,
+     "y": 0.4872,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.697,
+     "y": 0.4872,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7652,
+     "y": 0.4872,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8333,
+     "y": 0.4872,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 14,
+ "confidence": "medium",
+ "notes": "Foundry Fieldhouse opened in April 2026; the photo shows the two covered terraces named in the permits, one above the other, facing the lawn. Each taken as about 60 × 14 ft (three structural bays), an estimate from the photo. Upper terrace: Tungsten 4000W surface-mounted to the canopy beams beside the ceiling fans. Lower terrace: recessed in the deck soffit above. The 3,000 ft², 60-seat beer garden (published) is elsewhere on the site and not in this view."
+}

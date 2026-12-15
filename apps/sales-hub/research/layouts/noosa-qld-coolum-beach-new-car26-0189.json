@@ -1,0 +1,74 @@
+{
+ "id": "noosa-qld-coolum-beach-new-car26-0189",
+ "name": "New dwelling, Coolum Beach (CAR26/0189)",
+ "city": "noosa-sunshine-coast",
+ "market": "au",
+ "image": "noosa-qld-coolum-beach-new-car26-0189.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://publicdocs.scc.qld.gov.au/hpecmwebdrawer/Record/28257548/File/document",
+ "image_page_url": "https://developmenti.sunshinecoast.qld.gov.au/Home/ApplicationDetailsView?appNo=CAR26/0189&type=plan_scc_building_apps",
+ "image_credit": "Floor plan 03 (working drawings, 1:100) from the builder's plan set lodged with Sunshine Coast Council; cropped, title block removed",
+ "scale_known": true,
+ "image_width_ft": 77.8,
+ "image_height_ft": 62,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Alfresco (covered, plasterboard ceiling) beside the living room",
+   "polygon": [
+    [
+     0.8199,
+     0.1667
+    ],
+    [
+     0.97,
+     0.1667
+    ],
+    [
+     0.97,
+     0.754
+    ],
+    [
+     0.8199,
+     0.754
+    ]
+   ],
+   "area_ft2": 395,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1.1,
+   "count": 4,
+   "calc": "395 ÷ (100 × 1.1 × 1.0) = 3.6 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.895,
+     "y": 0.2419,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.895,
+     "y": 0.3898,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.895,
+     "y": 0.5376,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.895,
+     "y": 0.6788,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "high",
+ "notes": "Laid out on the builder's ground floor plan (1:100); scale from the 22,510 mm overall dimension, checked against the 3,428 mm carport dimension. The alfresco is 36.72 m² in the plan's own area schedule, under the main roof with a plasterboard ceiling, so Tungsten heaters recess into that ceiling in a line along its length. The future pool is outside the drawing and is not heated. Coolum Beach evenings are treated as mild. Private home: crop leaves out the title block, client and street."
+}

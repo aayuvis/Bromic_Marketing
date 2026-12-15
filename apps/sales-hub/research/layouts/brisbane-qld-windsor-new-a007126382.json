@@ -1,0 +1,113 @@
+{
+ "id": "brisbane-qld-windsor-new-a007126382",
+ "name": "New dwelling, Windsor (A007126382)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-windsor-new-a007126382.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=12F69274D0922A7048FA191FAF111CA2&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007126382&type=plan_development_apps",
+ "image_credit": "Proposed ground floor plan by the project architect (approved plans, Brisbane City Council Development.i)",
+ "scale_known": true,
+ "image_width_ft": 61.1,
+ "image_height_ft": 48.9,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Outdoor dining with BBQ",
+   "polygon": [
+    [
+     0.145,
+     0.347
+    ],
+    [
+     0.393,
+     0.347
+    ],
+    [
+     0.393,
+     0.807
+    ],
+    [
+     0.145,
+     0.807
+    ]
+   ],
+   "area_ft2": 340,
+   "area_basis": "scale bar",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 3,
+   "calc": "340 ÷ (130 × 1.1 × 1.0) = 2.4 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.27,
+     "y": 0.423,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.27,
+     "y": 0.576,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.27,
+     "y": 0.73,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Outdoor lounge",
+   "polygon": [
+    [
+     0.15,
+     0.114
+    ],
+    [
+     0.393,
+     0.114
+    ],
+    [
+     0.393,
+     0.347
+    ],
+    [
+     0.15,
+     0.347
+    ]
+   ],
+   "area_ft2": 169,
+   "area_basis": "scale bar",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1,
+   "count": 2,
+   "calc": "169 ÷ (100 × 1.0 × 1.0) = 1.7 → 2",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.24,
+     "y": 0.125,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.33,
+     "y": 0.125,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat On/Off + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "medium",
+ "notes": "Sheet marked 1:100 @ A3; areas measured from that scale (outdoor dining about 4.6 m × 6.9 m, outdoor lounge about 4.5 m × 3.5 m). Cover is assumed from the plan: columns at the dining corners suggest a roof over it (covered); the lounge is taken as partly covered. Pool deck and green roof not heated. Brisbane winter evenings taken as mild. Heater positions indicative."
+}

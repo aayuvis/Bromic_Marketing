@@ -1,0 +1,238 @@
+{
+ "id": "canberra-capital-property-city-hill",
+ "name": "Capital Property Group City Hill site",
+ "city": "canberra",
+ "market": "au",
+ "image": "canberra-capital-property-city-hill.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://canberradaily.com.au/wp-content/uploads/2025/01/Section-121-The-green-facing-Knowles-Place-1.jpg",
+ "image_page_url": "https://canberradaily.com.au/canberras-city-centre-to-expand-south-after-66m-sale/",
+ "image_credit": "Rendering of the Section 121 green facing Knowles Place, published by Canberra Daily",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Dining under the colonnade",
+   "polygon": [
+    [
+     0.7833,
+     0.5779
+    ],
+    [
+     1,
+     0.5254
+    ],
+    [
+     1,
+     0.7356
+    ],
+    [
+     0.8,
+     0.7093
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.77,
+   "count": 5,
+   "calc": "500 ÷ (130 × 1.1 × 0.7) = 5.0 → 5",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.8083,
+     "y": 0.5604,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.85,
+     "y": 0.5464,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8917,
+     "y": 0.5342,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9333,
+     "y": 0.5219,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.975,
+     "y": 0.5114,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Open dining on the green in front of the colonnade",
+   "polygon": [
+    [
+     0.7083,
+     0.7005
+    ],
+    [
+     0.9417,
+     0.718
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.725,
+     1
+    ],
+    [
+     0.7,
+     0.8231
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 11,
+   "calc": "900 ÷ (143 × 0.85 × 0.7) = 10.6 → 11",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.8,
+     "y": 0.6305,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8417,
+     "y": 0.627,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8833,
+     "y": 0.6217,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.925,
+     "y": 0.6165,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9667,
+     "y": 0.613,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7083,
+     "y": 0.7356,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7167,
+     "y": 0.8231,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7208,
+     "y": 0.9107,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7292,
+     "y": 0.9895,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9833,
+     "y": 0.8231,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9917,
+     "y": 0.9457,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Ground-floor dining along the west building",
+   "polygon": [
+    [
+     0,
+     0.718
+    ],
+    [
+     0.1917,
+     0.7005
+    ],
+    [
+     0.2,
+     0.8406
+    ],
+    [
+     0.1,
+     0.8757
+    ],
+    [
+     0,
+     0.8844
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 6,
+   "calc": "500 ÷ (143 × 0.85 × 0.7) = 5.9 → 6",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.0125,
+     "y": 0.6042,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.0458,
+     "y": 0.6042,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.0792,
+     "y": 0.6095,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1125,
+     "y": 0.613,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1458,
+     "y": 0.6165,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1792,
+     "y": 0.6217,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 22,
+ "confidence": "low",
+ "notes": "Laid out on the Section 121 rendering Canberra Daily published with the sale story (the green facing Knowles Place); not a scaled drawing, so every area is an estimate read from the tables in the picture. The colonnade on the right is covered, so Tungsten is recessed in its soffit; the open tables in front of it get Platinum mounted on the colonnade piers and on slim posts at the edge of the green; the tables along the west building get Platinum on its facade. The hotel terraces assumed in the research are not in this view. Canberra heating evenings treated as cold. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

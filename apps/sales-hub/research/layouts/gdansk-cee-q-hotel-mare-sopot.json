@@ -1,0 +1,107 @@
+{
+ "id": "gdansk-cee-q-hotel-mare-sopot",
+ "name": "Q Hotel Mare Sopot, Haffnera 89",
+ "city": "gdansk",
+ "market": "pl",
+ "image": "gdansk-cee-q-hotel-mare-sopot.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://u.profitroom.pl/2019-qhotels-pl/thumb/1928x1000/uploads/Sopot/Sopotscreen_1.jpg",
+ "image_page_url": "https://www.qhotels.pl/en/q-hotel-plus-sopot-under-construction-page-414519",
+ "image_credit": "Visualisation © Q Hotels, published on qhotels.pl",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Restaurant terrace with umbrellas beside the hotel wing",
+   "polygon": [
+    [
+     0.29,
+     0.22
+    ],
+    [
+     0.34,
+     0.22
+    ],
+    [
+     0.34,
+     0.32
+    ],
+    [
+     0.285,
+     0.33
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 11,
+   "calc": "900 ÷ (143 × 0.85 × 0.7) = 10.6 → 11",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.3053,
+     "y": 0.2253,
+     "angle_deg": 80
+    },
+    {
+     "x": 0.3312,
+     "y": 0.2253,
+     "angle_deg": 110
+    },
+    {
+     "x": 0.3374,
+     "y": 0.2449,
+     "angle_deg": 131
+    },
+    {
+     "x": 0.3374,
+     "y": 0.2707,
+     "angle_deg": 176
+    },
+    {
+     "x": 0.3374,
+     "y": 0.2966,
+     "angle_deg": 226
+    },
+    {
+     "x": 0.3303,
+     "y": 0.3165,
+     "angle_deg": 249
+    },
+    {
+     "x": 0.3048,
+     "y": 0.3212,
+     "angle_deg": 280
+    },
+    {
+     "x": 0.2883,
+     "y": 0.3157,
+     "angle_deg": 301
+    },
+    {
+     "x": 0.2894,
+     "y": 0.2898,
+     "angle_deg": 325
+    },
+    {
+     "x": 0.2906,
+     "y": 0.264,
+     "angle_deg": 20
+    },
+    {
+     "x": 0.2918,
+     "y": 0.2382,
+     "angle_deg": 57
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Laid out on the operator's published aerial visualisation. The one outdoor dining area in view, the umbrella terrace between the hotel wings, is an estimate of about 85 m² (900 ft²). It is open: Platinum on slim posts around the edge and on the facade, aimed in, clear of the umbrellas. The green roofs carry plant, not seating, and no roof terrace or spa garden seating is visible, so neither is laid out. Sopot (Baltic coast) heating evenings treated as cold. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

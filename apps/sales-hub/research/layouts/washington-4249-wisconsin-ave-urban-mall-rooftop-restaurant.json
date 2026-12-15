@@ -1,0 +1,185 @@
+{
+ "id": "washington-4249-wisconsin-ave-urban-mall-rooftop-restaurant",
+ "name": "4249 Wisconsin Ave 'urban mall' rooftop restaurant",
+ "city": "washington-dc",
+ "market": "us",
+ "image": "washington-4249-wisconsin-ave-urban-mall-rooftop-restaurant.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://assets.urbanturf.com/dc/images/blog/2026/11/nesso-1.jpg",
+ "image_page_url": "https://dc.urbanturf.com/articles/blog/renderings_show_revised_plans_for_tenleytowns_old-bank_urban_mall/25208",
+ "image_credit": "Rendering © Nesso Plaza development team, published by UrbanTurf DC",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Rooftop restaurant deck under the retractable awnings",
+   "polygon": [
+    [
+     0.33,
+     0.1
+    ],
+    [
+     0.57,
+     0.12
+    ],
+    [
+     0.95,
+     0.27
+    ],
+    [
+     0.96,
+     0.38
+    ],
+    [
+     0.33,
+     0.21
+    ]
+   ],
+   "area_ft2": 1600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 12,
+   "calc": "1600 ÷ (160 × 1.0 × 0.85) = 11.8 → 12",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.3742,
+     "y": 0.1419,
+     "angle_deg": 16
+    },
+    {
+     "x": 0.4225,
+     "y": 0.1556,
+     "angle_deg": 16
+    },
+    {
+     "x": 0.4708,
+     "y": 0.1694,
+     "angle_deg": 17
+    },
+    {
+     "x": 0.5192,
+     "y": 0.1831,
+     "angle_deg": 17
+    },
+    {
+     "x": 0.5675,
+     "y": 0.1969,
+     "angle_deg": 18
+    },
+    {
+     "x": 0.6158,
+     "y": 0.2106,
+     "angle_deg": 24
+    },
+    {
+     "x": 0.6642,
+     "y": 0.2244,
+     "angle_deg": 193
+    },
+    {
+     "x": 0.7125,
+     "y": 0.2381,
+     "angle_deg": 195
+    },
+    {
+     "x": 0.7608,
+     "y": 0.2519,
+     "angle_deg": 195
+    },
+    {
+     "x": 0.8092,
+     "y": 0.2656,
+     "angle_deg": 195
+    },
+    {
+     "x": 0.8575,
+     "y": 0.2794,
+     "angle_deg": 195
+    },
+    {
+     "x": 0.9058,
+     "y": 0.2931,
+     "angle_deg": 196
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Second-floor front balcony",
+   "polygon": [
+    [
+     0.31,
+     0.49
+    ],
+    [
+     0.82,
+     0.53
+    ],
+    [
+     0.83,
+     0.6
+    ],
+    [
+     0.31,
+     0.56
+    ]
+   ],
+   "area_ft2": 720,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.722,
+   "count": 7,
+   "calc": "720 ÷ (143 × 0.85 × 0.85) = 7.0 → 7",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.3736,
+     "y": 0.4782,
+     "angle_deg": 19
+    },
+    {
+     "x": 0.4407,
+     "y": 0.4846,
+     "angle_deg": 25
+    },
+    {
+     "x": 0.5079,
+     "y": 0.4911,
+     "angle_deg": 42
+    },
+    {
+     "x": 0.575,
+     "y": 0.4975,
+     "angle_deg": 99
+    },
+    {
+     "x": 0.6421,
+     "y": 0.5039,
+     "angle_deg": 151
+    },
+    {
+     "x": 0.7093,
+     "y": 0.5104,
+     "angle_deg": 166
+    },
+    {
+     "x": 0.7764,
+     "y": 0.5168,
+     "angle_deg": 172
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 19,
+ "confidence": "low",
+ "notes": "Laid out on the developer's published street rendering of the revised scheme, not a scaled drawing; both areas are estimates from the facade bays and the figures (about 1,600 ft² of roof dining, a balcony about 90 ft long by 8 ft). The roof deck sits under retractable awnings on a fixed frame, so partly covered: Tungsten Series II surface-mounted on the fixed frame along the back of the deck, never to the fabric. The second-floor balcony is open: Platinum on the facade above the windows, aimed down into the balcony. The enclosed rooftop addition is indoor and not laid out. Washington heating evenings treated as cool. Heater angle 0 for heaters facing straight down."
+}

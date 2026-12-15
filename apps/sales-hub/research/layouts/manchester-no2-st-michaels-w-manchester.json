@@ -1,0 +1,105 @@
+{
+ "id": "manchester-no2-st-michaels-w-manchester",
+ "name": "No2 St Michael's: W Manchester hotel, W Residences and Pasture restaurants",
+ "city": "manchester",
+ "market": "uk",
+ "image": "manchester-no2-st-michaels-w-manchester.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.placenorthwest.co.uk/wp-content/uploads/Terrace-Pasture-Restaurant-Group-p-Truth-PR.jpg",
+ "image_page_url": "https://www.placenorthwest.co.uk/restaurant-line-up-in-for-manchesters-no2-st-michaels/",
+ "image_credit": "Terrace visual, Pasture Restaurant Group (via Place North West)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Terrace (Pasture's all-day outdoor dining) under the striped canopy",
+   "polygon": [
+    [
+     0,
+     0.62
+    ],
+    [
+     0.4,
+     0.55
+    ],
+    [
+     0.75,
+     0.57
+    ],
+    [
+     1,
+     0.62
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 9,
+   "calc": "800 ÷ (130 × 1 × 0.7) = 8.8 → 9",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.17,
+     "y": 0.2675,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.31,
+     "y": 0.3025,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.45,
+     "y": 0.3375,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6617,
+     "y": 0.345,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.785,
+     "y": 0.315,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9083,
+     "y": 0.285,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6167,
+     "y": 0.1033,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.75,
+     "y": 0.09,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8833,
+     "y": 0.0767,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 40
+  }
+ ],
+ "total_heaters": 9,
+ "confidence": "low",
+ "notes": "Pasture Restaurant Group's visual of Terrace, its all-day outdoor dining venue at St Michael's. No plan is published; the area is about 40 covers at 20 ft² a seat (~800 ft²), counted from the visual. The fabric canopy is treated as a part cover. Tungsten 4000W surface-mounted to the canopy's beam lines in three runs, kept clear of the fabric (confirm clearances to the awning with the canopy maker). Manchester evenings taken as cold. If Terrace is fully enclosed in the final design it needs no outdoor heating; W WET deck and The Abercromby frontage are not sized."
+}

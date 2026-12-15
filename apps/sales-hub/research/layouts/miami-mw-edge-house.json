@@ -1,0 +1,85 @@
+{
+ "id": "miami-mw-edge-house",
+ "name": "Edge House Miami",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-mw-edge-house.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://floridayimby.com/wp-content/uploads/2025/01/14_Edge-House_Pool-Bar-scaled.jpg",
+ "image_page_url": "https://floridayimby.com/2025/01/new-renderings-unveil-amenities-for-57-story-edge-house-miami-in-edgewater.html",
+ "image_credit": "Rendering of the Edge House Miami pool bar (Grupo T&C), published by Florida YIMBY",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Pool bar and lounge (under the overhang)",
+   "polygon": [
+    [
+     0,
+     0.7487
+    ],
+    [
+     0.4429,
+     0.6853
+    ],
+    [
+     0.8143,
+     0.6599
+    ],
+    [
+     1,
+     0.6853
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 5,
+   "calc": "600 ÷ (130 × 1.0 × 1.0) = 4.6 → 5",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.2143,
+     "y": 0.2157,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4,
+     "y": 0.2221,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5143,
+     "y": 0.4188,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7786,
+     "y": 0.4188,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9,
+     "y": 0.1269,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "low",
+ "notes": "Developer's rendering of the pool bar and lounge on the amenity deck (reported as the 9th-floor pool deck), under the tower's double-height overhang with the pool beyond. No scale: the bar and lounge are estimated at about 600 ft², taken as partly covered (open on the pool side). Tungsten recessed into the bar alcove ceiling and wall-mounted high on the stone piers and the soffit edge, angled down to the lounge. Miami winter evenings taken as mild. The open pool deck, cabanas and BBQ area (other renderings in the same set) are not sized here."
+}

@@ -1,0 +1,233 @@
+{
+ "id": "dallas-northwood-club-clubhouse",
+ "name": "Northwood Club clubhouse",
+ "city": "dallas",
+ "market": "us",
+ "image": "dallas-northwood-club-clubhouse.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://dallascityhall.com/government/Boards-and-Commissions/Board-of-Adjustment/DCH%20Documents/zoning-board/_Pending%20Case%20Log/BOA-25-000103_Application%20Materials.pdf",
+ "image_page_url": "https://dallascityhall.com/government/Boards-and-Commissions/Board-of-Adjustment/DCH%20Documents/zoning-board/_Pending%20Case%20Log/BOA-25-000103_Application%20Materials.pdf",
+ "image_credit": "Overall floor plan, main level, sheet A2.21 (Marsh and Associates, design development 2025), Dallas Board of Adjustment case BOA-25-000103 application, p.8",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Covered terrace 213 beside the open bar",
+   "polygon": [
+    [
+     0.0783,
+     0.549
+    ],
+    [
+     0.1486,
+     0.549
+    ],
+    [
+     0.1486,
+     0.799
+    ],
+    [
+     0.2609,
+     0.799
+    ],
+    [
+     0.2609,
+     0.8431
+    ],
+    [
+     0.0783,
+     0.8431
+    ]
+   ],
+   "area_ft2": 1100,
+   "area_basis": "measured from the plan at its stated 3/32 in = 1 ft scale (estimate)",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.935,
+   "count": 8,
+   "calc": "1100 ÷ (160 × 1.1 × 0.85) = 7.4 → 8",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.1087,
+     "y": 0.5882,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1087,
+     "y": 0.6348,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1087,
+     "y": 0.6814,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1087,
+     "y": 0.7279,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1087,
+     "y": 0.7745,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1667,
+     "y": 0.8235,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.2101,
+     "y": 0.8235,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.25,
+     "y": 0.8235,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Covered terrace 224 along Dining A and B",
+   "polygon": [
+    [
+     0.2609,
+     0.799
+    ],
+    [
+     0.6957,
+     0.799
+    ],
+    [
+     0.6957,
+     0.8676
+    ],
+    [
+     0.2609,
+     0.8676
+    ]
+   ],
+   "area_ft2": 1300,
+   "area_basis": "measured from the plan at its stated 3/32 in = 1 ft scale (estimate)",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.935,
+   "count": 9,
+   "calc": "1300 ÷ (160 × 1.1 × 0.85) = 8.7 → 9",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.2862,
+     "y": 0.851,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3341,
+     "y": 0.851,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.3819,
+     "y": 0.851,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4297,
+     "y": 0.851,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4775,
+     "y": 0.851,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5254,
+     "y": 0.851,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5732,
+     "y": 0.851,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.621,
+     "y": 0.851,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.6688,
+     "y": 0.851,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Covered terrace 232 off the men's 19th hole",
+   "polygon": [
+    [
+     0.7609,
+     0.799
+    ],
+    [
+     0.9493,
+     0.799
+    ],
+    [
+     0.9493,
+     0.8676
+    ],
+    [
+     0.7609,
+     0.8676
+    ]
+   ],
+   "area_ft2": 575,
+   "area_basis": "measured from the plan at its stated 3/32 in = 1 ft scale (estimate)",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.935,
+   "count": 4,
+   "calc": "575 ÷ (160 × 1.1 × 0.85) = 3.8 → 4",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.7862,
+     "y": 0.851,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.8312,
+     "y": 0.851,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.8761,
+     "y": 0.851,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.921,
+     "y": 0.851,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 21,
+ "confidence": "medium",
+ "notes": "Laid out on the main-level plan (A2.21, design development, Nov 2025) filed with the club's Board of Adjustment application; the three covered terraces are labelled on the plan (213, 224, 232). Areas measured from the plan at its stated 3/32 in = 1 ft scale (about 5.6 px a foot in this image) and rounded: estimates. The plan is marked preliminary, not for construction. Tungsten 6000 W surface-mounted to the terrace soffit along the outer column line, facing the building. Dallas winter evenings treated as cool. Angle 0 = facing right, 270 = facing up."
+}

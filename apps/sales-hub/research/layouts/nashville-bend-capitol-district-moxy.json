@@ -1,0 +1,242 @@
+{
+ "id": "nashville-bend-capitol-district-moxy",
+ "name": "The Bend at Capitol District (Moxy, The Delle, residences)",
+ "city": "nashville",
+ "market": "us",
+ "image": "nashville-bend-capitol-district-moxy.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://bucketeer-d57e4b8a-9958-49c4-a7a0-a1659858cb32.s3.amazonaws.com/brightspot-migration/3a/80/c5cd9af041398d6b216d74b8d8a9/nashtoday-the-bend-at-capitol-view-march-2025-0.png",
+ "image_page_url": "https://nashtoday.6amcity.com/real-estate/the-bend-at-capitol-district-updates",
+ "image_credit": "S9 Architecture, aerial rendering of the Moxy building (via Nashville Today / 6AM City)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Moxy rooftop dining terrace (umbrella tables)",
+   "polygon": [
+    [
+     0.0914,
+     0.2194
+    ],
+    [
+     0.1893,
+     0.1714
+    ],
+    [
+     0.2143,
+     0.2041
+    ],
+    [
+     0.2143,
+     0.2602
+    ],
+    [
+     0.1321,
+     0.2806
+    ],
+    [
+     0.0914,
+     0.2571
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 8,
+   "calc": "800 ÷ (143 × 0.85 × 0.85) = 7.7 → 8",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.0964,
+     "y": 0.2296,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.12,
+     "y": 0.2357,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1429,
+     "y": 0.2429,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1657,
+     "y": 0.249,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1893,
+     "y": 0.2551,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1536,
+     "y": 0.1888,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.18,
+     "y": 0.1939,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2071,
+     "y": 0.199,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Rooftop lounge under the canopy",
+   "polygon": [
+    [
+     0.1914,
+     0.1531
+    ],
+    [
+     0.3714,
+     0.1306
+    ],
+    [
+     0.38,
+     0.2194
+    ],
+    [
+     0.2143,
+     0.2327
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 5,
+   "calc": "600 ÷ (130 × 1.1 × 0.85) = 4.9 → 5",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.2143,
+     "y": 0.1837,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.25,
+     "y": 0.1796,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2857,
+     "y": 0.1755,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3214,
+     "y": 0.1724,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3571,
+     "y": 0.1684,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Street-level restaurant patio",
+   "polygon": [
+    [
+     0.2,
+     0.8112
+    ],
+    [
+     0.3571,
+     0.7776
+    ],
+    [
+     0.4964,
+     0.898
+    ],
+    [
+     0.4679,
+     0.9949
+    ],
+    [
+     0.2714,
+     0.9949
+    ]
+   ],
+   "area_ft2": 900,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 9,
+   "calc": "900 ÷ (143 × 0.85 × 0.85) = 8.7 → 9",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.3071,
+     "y": 0.7857,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.33,
+     "y": 0.8,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3536,
+     "y": 0.8153,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3771,
+     "y": 0.8296,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4,
+     "y": 0.8449,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4229,
+     "y": 0.8592,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4464,
+     "y": 0.8735,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.47,
+     "y": 0.8888,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4929,
+     "y": 0.9031,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 22,
+ "confidence": "low",
+ "notes": "Aerial rendering without a scale. Areas are estimates from the furniture drawn: about 40 seats on the rooftop dining terrace (800 ft²), a lounge under the rooftop canopy of about 600 ft², and about 45 seats on the street-level patio (900 ft²). The pool deck itself is left unheated. Platinum on posts at the parapet and on the facade above the patio; Tungsten recessed in the canopy soffit. Nashville winter evenings taken as cool."
+}

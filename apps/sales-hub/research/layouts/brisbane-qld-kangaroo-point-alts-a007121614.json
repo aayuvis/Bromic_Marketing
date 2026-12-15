@@ -1,0 +1,69 @@
+{
+ "id": "brisbane-qld-kangaroo-point-alts-a007121614",
+ "name": "Alterations and additions, Kangaroo Point (A007121614)",
+ "city": "brisbane",
+ "market": "east",
+ "image": "brisbane-qld-kangaroo-point-alts-a007121614.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=AD431442A8EEA87A996AFC0041D9DC33&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007121614&type=plan_development_apps",
+ "image_credit": "Building designer's BA drawings (ground level plan), via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 121,
+ "image_height_ft": 42.6,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Outdoor entertainment area beside the pool",
+   "polygon": [
+    [
+     0.5843,
+     0.1014
+    ],
+    [
+     0.6843,
+     0.1014
+    ],
+    [
+     0.6843,
+     0.7728
+    ],
+    [
+     0.5843,
+     0.7728
+    ]
+   ],
+   "area_ft2": 346,
+   "area_basis": "scale bar",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 3,
+   "calc": "346 ÷ (130 × 1.0 × 1.0) = 2.7 → 3",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.5871,
+     "y": 0.2272,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5871,
+     "y": 0.4422,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5871,
+     "y": 0.6592,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 3,
+ "confidence": "medium",
+ "notes": "Area scaled at 1:100 (width matches the 3,750 mm dimension), about 3.7 x 8.7 m. The outdoor entertainment area sits at ground level off the living/dining room of a raised house; whether it is fully under the floor above is not shown, so partly covered. Tungsten mounted high on the living-room wall, aimed out across the area, not over the pool. Brisbane winter evenings treated as mild. Title block (owner and address) cropped out. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

@@ -1,0 +1,345 @@
+{
+ "id": "los-6800-sunset-hollywood",
+ "name": "6800 Sunset",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-6800-sunset-hollywood.jpg",
+ "image_kind": "landscape plan",
+ "image_source_url": "https://planning.lacity.gov/plndoc/Staff_Reports/2026/02-03-2026/CPC_2023_6705.pdf#page=130",
+ "image_page_url": "https://planning.lacity.gov/plndoc/Staff_Reports/2026/02-03-2026/CPC_2023_6705.pdf",
+ "image_credit": "OJB Landscape Architecture / Gensler, sheet L0.42 Level 42 construction plan (Exhibit A, LA City Planning staff report CPC-2023-6705)",
+ "scale_known": true,
+ "image_width_ft": 125.9,
+ "image_height_ft": 125.9,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "North-west lounge and fire pit",
+   "polygon": [
+    [
+     0.025,
+     0.025
+    ],
+    [
+     0.347,
+     0.025
+    ],
+    [
+     0.347,
+     0.254
+    ],
+    [
+     0.025,
+     0.254
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "700 ÷ (143 × 0.85 × 1.0) = 5.8 → 6",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1,
+     "y": 0.096,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.318,
+     "y": 0.103,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.1,
+     "y": 0.24,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.144,
+     "y": 0.256,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.22,
+     "y": 0.256,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.292,
+     "y": 0.256,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "North-east lounge and dining",
+   "polygon": [
+    [
+     0.975,
+     0.025
+    ],
+    [
+     0.653,
+     0.025
+    ],
+    [
+     0.653,
+     0.254
+    ],
+    [
+     0.975,
+     0.254
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "700 ÷ (143 × 0.85 × 1.0) = 5.8 → 6",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.9,
+     "y": 0.096,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.682,
+     "y": 0.103,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.9,
+     "y": 0.24,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.856,
+     "y": 0.256,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.78,
+     "y": 0.256,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.708,
+     "y": 0.256,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "South-west dining room (outdoor)",
+   "polygon": [
+    [
+     0.025,
+     0.733
+    ],
+    [
+     0.347,
+     0.733
+    ],
+    [
+     0.347,
+     0.975
+    ],
+    [
+     0.025,
+     0.975
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "700 ÷ (143 × 0.85 × 1.0) = 5.8 → 6",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1,
+     "y": 0.748,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.1,
+     "y": 0.892,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.318,
+     "y": 0.886,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.144,
+     "y": 0.731,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.22,
+     "y": 0.731,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.292,
+     "y": 0.731,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "South-east dining and fire pit",
+   "polygon": [
+    [
+     0.975,
+     0.733
+    ],
+    [
+     0.653,
+     0.733
+    ],
+    [
+     0.653,
+     0.975
+    ],
+    [
+     0.975,
+     0.975
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "700 ÷ (143 × 0.85 × 1.0) = 5.8 → 6",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.9,
+     "y": 0.748,
+     "angle_deg": 135
+    },
+    {
+     "x": 0.9,
+     "y": 0.892,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.682,
+     "y": 0.886,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.856,
+     "y": 0.731,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.78,
+     "y": 0.731,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.708,
+     "y": 0.731,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Outdoor kitchen and sky bar",
+   "polygon": [
+    [
+     0.347,
+     0.695
+    ],
+    [
+     0.653,
+     0.695
+    ],
+    [
+     0.653,
+     0.932
+    ],
+    [
+     0.347,
+     0.932
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 7,
+   "calc": "800 ÷ (143 × 0.85 × 1.0) = 6.6 → 7",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.381,
+     "y": 0.702,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5,
+     "y": 0.702,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.619,
+     "y": 0.702,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.364,
+     "y": 0.881,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.458,
+     "y": 0.881,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.542,
+     "y": 0.881,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.636,
+     "y": 0.881,
+     "angle_deg": 270
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 31,
+ "confidence": "medium",
+ "notes": "Level 42 roof: the staff report gives 3,724 sq ft of common open space (pool deck) at Level 42; the sheet legend names outdoor kitchen, sky bar, dining room, lounge, overlook, spa and fire pit. Sheet scale 1/16\" = 1'-0\" on a 36 × 24 in sheet gives the image size; seating areas per zone are estimates (planting excluded) that together come to about the 3,724 sq ft published. All zones taken as open; LA evenings mild. Heaters on the core walls and the columns shown on the plan (black rectangles); a 42nd-floor roof is windy, so mounting and wind exposure need checking. The north spa courts are not heated. The 11,112 sq ft Level 8 roof deck of the senior building is a further zone, not sized here."
+}

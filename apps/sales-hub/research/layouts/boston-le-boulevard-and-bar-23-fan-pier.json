@@ -1,0 +1,122 @@
+{
+ "id": "boston-le-boulevard-and-bar-23-fan-pier",
+ "name": "Le Boulevard and Bar 23, Fan Pier",
+ "city": "boston",
+ "market": "us",
+ "image": "boston-le-boulevard-and-bar-23-fan-pier.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://whatnow.com/wp-content/uploads/2026/04/LBE2.jpg",
+ "image_page_url": "https://whatnow.com/?p=388929",
+ "image_credit": "Rendering of Le Boulevard, Fan Pier, published by What Now Boston",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Le Boulevard patio under the awnings along the facade (behind the planters)",
+   "polygon": [
+    [
+     0,
+     0.563
+    ],
+    [
+     0.7667,
+     0.563
+    ],
+    [
+     0.7667,
+     0.6074
+    ],
+    [
+     0,
+     0.6667
+    ]
+   ],
+   "area_ft2": 1507,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 14,
+   "calc": "1507 ÷ (160 × 1.0 × 0.7) = 13.5 → 14",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.025,
+     "y": 0.4904,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1017,
+     "y": 0.4933,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1758,
+     "y": 0.4978,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2475,
+     "y": 0.5007,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3167,
+     "y": 0.5052,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3825,
+     "y": 0.5081,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.445,
+     "y": 0.5111,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5042,
+     "y": 0.5141,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.56,
+     "y": 0.517,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6108,
+     "y": 0.5185,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6567,
+     "y": 0.5215,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6975,
+     "y": 0.523,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.73,
+     "y": 0.5244,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.75,
+     "y": 0.5259,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 14,
+ "confidence": "low",
+ "notes": "Laid out on the published rendering of Le Boulevard's frontage, not a scaled drawing. The patio behind the planters is taken as about 35 m long by 4 m deep (140 m², estimated from the awning bays and the window grid); Tungsten heaters fix to the facade under the awnings in one line, spaced evenly in plan (closer together on the image as the patio recedes). Bar 23's frontage is not shown separately and is left out. Boston evenings are treated as cold. Confirm the patio's depth and the awning structure with the permit drawings."
+}

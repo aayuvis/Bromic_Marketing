@@ -1,0 +1,89 @@
+{
+ "id": "adelaide-unley-da-25021099",
+ "name": "Alterations and additions, Unley (DA 25021099)",
+ "city": "adelaide",
+ "market": "au",
+ "image": "adelaide-unley-da-25021099.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://www.unley.sa.gov.au/files/assets/public/v/1/council/about-the-council/full-council-agendas-and-minutes/cap/cap-agenda-january-28-2026-final_redacted.pdf",
+ "image_page_url": "https://www.unley.sa.gov.au/files/assets/public/v/1/council/about-the-council/full-council-agendas-and-minutes/cap/cap-agenda-january-28-2026-final_redacted.pdf",
+ "image_credit": "Architects Ink, ground floor plan (1:200), City of Unley CAP agenda 28 January 2026, item 4.1 (agenda p. 28)",
+ "scale_known": true,
+ "image_width_ft": 153.9,
+ "image_height_ft": 140.3,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Pool-side garden terrace between the pool and the new living wing",
+   "polygon": [
+    [
+     0.1961,
+     0.4516
+    ],
+    [
+     0.451,
+     0.4516
+    ],
+    [
+     0.451,
+     0.5806
+    ],
+    [
+     0.1961,
+     0.5806
+    ]
+   ],
+   "area_ft2": 710,
+   "area_basis": "dimensions",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 7,
+   "calc": "710 ÷ (143 × 0.85 × 0.85) = 6.9 → 7",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.2108,
+     "y": 0.5753,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.248,
+     "y": 0.5753,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2863,
+     "y": 0.5753,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3235,
+     "y": 0.5753,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3608,
+     "y": 0.5753,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.399,
+     "y": 0.5753,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4363,
+     "y": 0.5753,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "medium",
+ "notes": "Crop of the ground-floor plan in the council agenda (street labels and title block cut). Scale from the plan's 12.00 m and 7.50 m dimensions (about 21.75 px per metre on this crop). The terrace between the pool and the living/dining wall measures about 12 × 5.5 m. Platinum 4500W wall-mounted on the north-facing living wall, aimed back over the seating; the 70 m² upper-level terrace on the next sheet is a further zone to size (about 6–7 heaters on the same basis)."
+}

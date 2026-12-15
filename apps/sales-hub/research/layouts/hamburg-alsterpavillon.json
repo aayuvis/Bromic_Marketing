@@ -1,0 +1,136 @@
+{
+ "id": "hamburg-alsterpavillon",
+ "name": "Alsterpavillon – Hanseatische Brasserie",
+ "city": "hamburg",
+ "market": "de",
+ "image": "hamburg-alsterpavillon.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://entwicklungsstadt.de/wp-content/uploads/2026/07/hamburg-alsterpavillon-visualisierung_copyright_moka-studio-2.jpg",
+ "image_page_url": "https://www.entwicklungsstadt.de/der-alsterpavillon-kehrt-zurueck-doch-vieles-wird-anders-als-zuvor/",
+ "image_credit": "MOKA Studio (visualisation), via ENTWICKLUNGSSTADT",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "New roof terrace (80 seats or up to 150 standing)",
+   "polygon": [
+    [
+     0.18,
+     0.527
+    ],
+    [
+     0.26,
+     0.473
+    ],
+    [
+     0.74,
+     0.481
+    ],
+    [
+     0.745,
+     0.559
+    ],
+    [
+     0.18,
+     0.565
+    ]
+   ],
+   "area_ft2": 1600,
+   "area_basis": "research",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 16,
+   "calc": "1600 ÷ (143 × 0.85 × 0.85) = 15.5 → 16",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.227,
+     "y": 0.543,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.28,
+     "y": 0.543,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.333,
+     "y": 0.543,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.386,
+     "y": 0.543,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.439,
+     "y": 0.543,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.491,
+     "y": 0.543,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.544,
+     "y": 0.543,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.598,
+     "y": 0.543,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.65,
+     "y": 0.543,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.704,
+     "y": 0.543,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.335,
+     "y": 0.486,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.405,
+     "y": 0.486,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.475,
+     "y": 0.486,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.545,
+     "y": 0.486,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.615,
+     "y": 0.486,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.685,
+     "y": 0.486,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 80
+  }
+ ],
+ "total_heaters": 16,
+ "confidence": "medium",
+ "notes": "Seats from the building permit M-BP-2401-2025 (Transparenzportal): roof terrace with 80 seats or up to 150 standing; area = 80 x 20 ft2 = 1,600 ft2. The permit lists a roof-terrace floor plan (DACHTERRASSE_20260804_V03.pdf) that is not published, so the layout is placed on the architect's visualisation, in perspective: positions are indicative. Open to the sky (umbrellas only). Ten heaters on slim posts along the glass balustrade and six along the inner edge, aimed at the tables. Hamburg evenings taken as cool. A listed building: heater posts need the heritage authority's agreement."
+}

@@ -1,0 +1,174 @@
+{
+ "id": "brisbane-arcadia-parkside-yeronga-building-four",
+ "name": "Arcadia Retirement Living fourth building, Parkside Yeronga",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-arcadia-parkside-yeronga-building-four.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://storage.ghost.io/c/4d/9c/4d9c471a-6e56-4215-8748-07c65963dd36/content/images/size/w1600/2025/11/Arcadia-extension.png",
+ "image_page_url": "https://www.theweeklysource.com.au/rretireaustralia-approved-to-extend-arcadia-retirement-living-at-parkside-yeronga-brisbane/",
+ "image_credit": "Artist's impression of the new building (RetireAustralia), via The Weekly Source",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Wellness terrace on the lower wing roof (planted)",
+   "polygon": [
+    [
+     0.0893,
+     0.3723
+    ],
+    [
+     0.2357,
+     0.276
+    ],
+    [
+     0.3179,
+     0.2632
+    ],
+    [
+     0.3179,
+     0.3081
+    ],
+    [
+     0.2357,
+     0.3273
+    ],
+    [
+     0.0893,
+     0.4108
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 9,
+   "calc": "1000 ÷ (143 × 0.85 × 1.0) = 8.2 → 9",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1893,
+     "y": 0.2567,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2107,
+     "y": 0.2555,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2321,
+     "y": 0.2542,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2536,
+     "y": 0.2529,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.275,
+     "y": 0.2516,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2964,
+     "y": 0.2503,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.325,
+     "y": 0.2632,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3464,
+     "y": 0.2567,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3679,
+     "y": 0.2516,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Rooftop BBQ and bar behind the timber screens",
+   "polygon": [
+    [
+     0.175,
+     0.1605
+    ],
+    [
+     0.3714,
+     0.0513
+    ],
+    [
+     0.3857,
+     0
+    ],
+    [
+     0.175,
+     0.077
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 7,
+   "calc": "800 ÷ (130 × 1.0 × 1.0) = 6.2 → 7",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.2143,
+     "y": 0.0899,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2393,
+     "y": 0.086,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2643,
+     "y": 0.0822,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2893,
+     "y": 0.0783,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3143,
+     "y": 0.0745,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3393,
+     "y": 0.0706,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3643,
+     "y": 0.0668,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 16,
+ "confidence": "low",
+ "notes": "Artist's impression of Arcadia's approved fourth building: a planted terrace on the roof of the lower wing and a top level behind vertical timber screens under the roof frame. The zones are the research's wellness terrace and rooftop BBQ and bar; matching them to these two spaces is an inference from the render. Areas are estimates (no scale). Terrace: Platinum wall-mounted on the tower face behind it. Rooftop: Tungsten surface-mounted under the roof frame."
+}

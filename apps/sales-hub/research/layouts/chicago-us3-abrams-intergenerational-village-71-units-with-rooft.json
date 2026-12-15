@@ -1,0 +1,72 @@
+{
+ "id": "chicago-us3-abrams-intergenerational-village-71-units-with-rooft",
+ "name": "Abrams Intergenerational Village, 71 units with rooftop terrace, 5300 S Calumet Avenue",
+ "city": "chicago",
+ "market": "us",
+ "image": "chicago-us3-abrams-intergenerational-village-71-units-with-rooft.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://chicagoyimby.com/wp-content/uploads/2024/03/5300-S-Calumet-Ave-01.png",
+ "image_page_url": "https://chicagoyimby.com/?p=69996",
+ "image_credit": "Moody Nolan, rendering of 5300 S Calumet Avenue (via Chicago YIMBY)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Rooftop terrace in the yellow-framed loggia (top floor, glass balustrade)",
+   "polygon": [
+    [
+     0.3629,
+     0.3215
+    ],
+    [
+     0.4336,
+     0.2905
+    ],
+    [
+     0.4336,
+     0.3149
+    ],
+    [
+     0.3629,
+     0.3681
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7,
+   "count": 4,
+   "calc": "400 ÷ (143 × 1.0 × 0.7) = 4.0 → 4",
+   "mount": "ceiling",
+   "heaters": [
+    {
+     "x": 0.3729,
+     "y": 0.3237,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3914,
+     "y": 0.3149,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.41,
+     "y": 0.306,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4271,
+     "y": 0.2982,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "low",
+ "notes": "Street-level rendering without a scale; the permit names a rooftop terrace, and the yellow-framed loggia with a glass balustrade on the top floor is read as that terrace. Seen from the street only, so its size is estimated at about 400 ft² (around 40 ft by 10 ft). Platinum mounted under the yellow canopy soffit. Chicago winter evenings taken as cold. Any open roof deck behind the parapet is not visible and not sized."
+}

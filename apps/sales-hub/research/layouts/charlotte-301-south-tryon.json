@@ -1,0 +1,334 @@
+{
+ "id": "charlotte-301-south-tryon",
+ "name": "301 South Tryon (Two Wells Fargo Center conversion)",
+ "city": "charlotte",
+ "market": "us",
+ "image": "charlotte-301-south-tryon.jpg",
+ "image_kind": "aerial",
+ "image_source_url": "https://img.ctykit.com/cdn/nc-charlotte-ccp/images/301-south-tryon.jpg",
+ "image_page_url": "https://www.charlottecentercity.org/project/301-south-tryon",
+ "image_credit": "Aerial rendering, image: Riverside Investment & Development, via Charlotte Center City Partners",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Lower plaza dining deck around the pavilion",
+   "polygon": [
+    [
+     0.4932,
+     0.7379
+    ],
+    [
+     0.6348,
+     0.732
+    ],
+    [
+     0.6494,
+     0.8146
+    ],
+    [
+     0.6348,
+     0.8914
+    ],
+    [
+     0.498,
+     0.8973
+    ],
+    [
+     0.4834,
+     0.8146
+    ]
+   ],
+   "area_ft2": 1600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 16,
+   "calc": "1600 ÷ (143 × 0.85 × 0.85) = 15.5 → 16",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.5869,
+     "y": 0.8182,
+     "angle_deg": 23
+    },
+    {
+     "x": 0.5645,
+     "y": 0.8394,
+     "angle_deg": 68
+    },
+    {
+     "x": 0.5332,
+     "y": 0.8394,
+     "angle_deg": 112
+    },
+    {
+     "x": 0.5107,
+     "y": 0.8182,
+     "angle_deg": 158
+    },
+    {
+     "x": 0.5107,
+     "y": 0.7875,
+     "angle_deg": 202
+    },
+    {
+     "x": 0.5332,
+     "y": 0.7662,
+     "angle_deg": 247
+    },
+    {
+     "x": 0.5645,
+     "y": 0.7662,
+     "angle_deg": 293
+    },
+    {
+     "x": 0.5869,
+     "y": 0.7875,
+     "angle_deg": 337
+    },
+    {
+     "x": 0.6445,
+     "y": 0.8146,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.6211,
+     "y": 0.8725,
+     "angle_deg": 225
+    },
+    {
+     "x": 0.5645,
+     "y": 0.8973,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.5078,
+     "y": 0.8725,
+     "angle_deg": 315
+    },
+    {
+     "x": 0.4844,
+     "y": 0.8146,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5078,
+     "y": 0.7568,
+     "angle_deg": 45
+    },
+    {
+     "x": 0.5645,
+     "y": 0.732,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6211,
+     "y": 0.7568,
+     "angle_deg": 135
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Upper plaza tables by the glass atrium",
+   "polygon": [
+    [
+     0.3857,
+     0.4841
+    ],
+    [
+     0.459,
+     0.4664
+    ],
+    [
+     0.5078,
+     0.5018
+    ],
+    [
+     0.4932,
+     0.5549
+    ],
+    [
+     0.3906,
+     0.5785
+    ],
+    [
+     0.3809,
+     0.5313
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 10,
+   "calc": "1000 ÷ (143 × 0.85 × 0.85) = 9.7 → 10",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.501,
+     "y": 0.5218,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.4902,
+     "y": 0.5478,
+     "angle_deg": 216
+    },
+    {
+     "x": 0.4619,
+     "y": 0.5643,
+     "angle_deg": 252
+    },
+    {
+     "x": 0.4268,
+     "y": 0.5643,
+     "angle_deg": 288
+    },
+    {
+     "x": 0.3984,
+     "y": 0.5478,
+     "angle_deg": 324
+    },
+    {
+     "x": 0.3877,
+     "y": 0.5218,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3984,
+     "y": 0.4959,
+     "angle_deg": 36
+    },
+    {
+     "x": 0.4268,
+     "y": 0.4793,
+     "angle_deg": 72
+    },
+    {
+     "x": 0.4619,
+     "y": 0.4793,
+     "angle_deg": 108
+    },
+    {
+     "x": 0.4902,
+     "y": 0.4959,
+     "angle_deg": 144
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Rooftop pool deck",
+   "polygon": [
+    [
+     0.3906,
+     0.1004
+    ],
+    [
+     0.459,
+     0.0685
+    ],
+    [
+     0.5469,
+     0.0968
+    ],
+    [
+     0.5322,
+     0.1558
+    ],
+    [
+     0.459,
+     0.1511
+    ],
+    [
+     0.3984,
+     0.137
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 12,
+   "calc": "1200 ÷ (143 × 0.85 × 0.85) = 11.6 → 12",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.5371,
+     "y": 0.1157,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.5273,
+     "y": 0.1334,
+     "angle_deg": 210
+    },
+    {
+     "x": 0.502,
+     "y": 0.1464,
+     "angle_deg": 240
+    },
+    {
+     "x": 0.4668,
+     "y": 0.1511,
+     "angle_deg": 270
+    },
+    {
+     "x": 0.4316,
+     "y": 0.1464,
+     "angle_deg": 300
+    },
+    {
+     "x": 0.4062,
+     "y": 0.1334,
+     "angle_deg": 330
+    },
+    {
+     "x": 0.3965,
+     "y": 0.1157,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4062,
+     "y": 0.098,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.4316,
+     "y": 0.085,
+     "angle_deg": 60
+    },
+    {
+     "x": 0.4668,
+     "y": 0.0803,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.502,
+     "y": 0.085,
+     "angle_deg": 120
+    },
+    {
+     "x": 0.5273,
+     "y": 0.098,
+     "angle_deg": 150
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 38,
+ "confidence": "low",
+ "notes": "Laid out on the developer's aerial rendering of the reimagined plaza, published by Charlotte Center City Partners; not a scaled drawing, so the areas are estimates of the seating parts only (the lawn, planting and walks are not heated). All three zones are open: Platinum on the plaza pavilion's edges and on slim posts around the dining deck, around the upper-plaza tables and around the pool deck loungers, each aimed into the seating. The rooftop pool deck is shown on the low-rise building at the top of the image; whether it belongs to this scheme is to confirm. Charlotte heating evenings treated as cool. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

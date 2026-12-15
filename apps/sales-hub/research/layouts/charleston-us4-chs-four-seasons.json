@@ -1,0 +1,82 @@
+{
+ "id": "charleston-us4-chs-four-seasons",
+ "name": "Four Seasons Hotel and Residences Charleston (139 rooms, 36 residences)",
+ "city": "charleston",
+ "market": "us",
+ "image": "charleston-us4-chs-four-seasons.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://imgproxy.divecdn.com/8h0cWiD_lmtu6tt2o3YR_QeDgAHz_JQ9LQWti7GFZJg/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Gb3VyU2Vhc29uc19DaGFybGVzdG9uLmpwZw==.webp",
+ "image_page_url": "https://www.hoteldive.com/news/fourseasons-charleston-hotel-residences/749918/",
+ "image_credit": "Four Seasons Hotel and Residences Charleston rendering (Morris Adjmi Architects for Strategic Property), via Hotel Dive",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Ground-floor arcade terrace (restaurant edge)",
+   "polygon": [
+    [
+     0.24,
+     0.9704
+    ],
+    [
+     0.25,
+     0.6963
+    ],
+    [
+     0.41,
+     0.7674
+    ],
+    [
+     0.4125,
+     0.9156
+    ]
+   ],
+   "area_ft2": 720,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 6,
+   "calc": "720 ÷ (130 × 1.1 × 1.0) = 5.0 → 6",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.2625,
+     "y": 0.6904,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2917,
+     "y": 0.7022,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3208,
+     "y": 0.7156,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3483,
+     "y": 0.7274,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.375,
+     "y": 0.7378,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4,
+     "y": 0.7496,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 20
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Developer rendering of the entry court; the arcade under the left building has café tables. Treated as the restaurant terrace: an estimated 60 × 12 ft covered arcade, heaters recessed in the arcade soffit. Pool cabanas and other terraces are not shown and not sized. Historic-district design review applies to anything visible. Indicative only."
+}

@@ -1,0 +1,81 @@
+{
+ "id": "brisbane-qld-paddington-alts-a007133910",
+ "name": "Alterations and additions, Paddington (A007133910)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-paddington-alts-a007133910.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=9D2ED57A3DEC702E5A27E95F779F3145&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007133910&type=plan_development_apps",
+ "image_credit": "DAHA (Dah Architecture), plans referred to in the development approval (First floor, 1:100), via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 70.8,
+ "image_height_ft": 38.3,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Timber deck off living room (splayed)",
+   "polygon": [
+    [
+     0.538,
+     0.267
+    ],
+    [
+     0.724,
+     0.267
+    ],
+    [
+     0.724,
+     0.533
+    ],
+    [
+     0.571,
+     0.924
+    ],
+    [
+     0.441,
+     0.924
+    ],
+    [
+     0.441,
+     0.696
+    ],
+    [
+     0.538,
+     0.696
+    ]
+   ],
+   "area_ft2": 310,
+   "area_basis": "scale bar",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 3,
+   "calc": "310 ÷ (130 × 0.85 × 1) = 2.8 → 3",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.545,
+     "y": 0.36,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.545,
+     "y": 0.58,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.715,
+     "y": 0.28,
+     "angle_deg": 135
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 3,
+ "confidence": "medium",
+ "notes": "Sheet is 1:100 at A3 (checked against the 6,095 grid E-F). The timber deck off the living room is a splayed shape, measured from the plan at about 28.8 m2 (310 ft2); no roof is drawn over it (the clear polycarbonate roof section is over the kitchen bench, not the deck), so it is treated as open. Two Tungsten heaters on the living-room wall and one on a post at the outer corner, all aimed into the deck. The courtyard by the patio room is small and left out. Brisbane winter evenings treated as mild. Title block (owner and address) not in the crop. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

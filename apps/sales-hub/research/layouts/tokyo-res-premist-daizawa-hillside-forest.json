@@ -1,0 +1,62 @@
+{
+ "id": "tokyo-res-premist-daizawa-hillside-forest",
+ "name": "Premist Daizawa Hillside Forest",
+ "city": "tokyo",
+ "market": "jp",
+ "image": "tokyo-res-premist-daizawa-hillside-forest.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.athome.co.jp/mansion/shinchiku/cimages/project_detail_slide/2478/thm/123933_88009_L.jpg",
+ "image_page_url": "https://www.athome.co.jp/mansion/shinchiku/123933/",
+ "image_credit": "Daiwa House Industry, rendering of a garden terrace (via at home listing)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Garden terrace off the living space (timber deck, part under the eave)",
+   "polygon": [
+    [
+     0,
+     0.8625
+    ],
+    [
+     1,
+     0.8625
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 160,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 0.85,
+   "count": 2,
+   "calc": "160 ÷ (100 × 1.0 × 0.85) = 1.9 → 2",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.7,
+     "y": 0.295,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.925,
+     "y": 0.275,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 2,
+ "confidence": "low",
+ "notes": "Listing rendering of one apartment's garden terrace, no scale; deck estimated at about 15 m² (160 ft²), part under the eave, so partly covered. Tungsten surface-mounted under the eave and on the stone pier, facing the deck. The private roof terraces in the programme would be sized per apartment once plans are published. Tokyo winter evenings taken as cool."
+}

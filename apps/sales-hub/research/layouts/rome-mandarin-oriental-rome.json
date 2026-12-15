@@ -1,0 +1,107 @@
+{
+ "id": "rome-mandarin-oriental-rome",
+ "name": "Mandarin Oriental, Rome (Villini Sallustiani)",
+ "city": "rome",
+ "market": "it",
+ "image": "rome-mandarin-oriental-rome.jpg",
+ "image_kind": "landscape plan",
+ "image_source_url": "https://i2.res.24o.it/images2010/S24/Documenti/2024/05/17/Immagini/Ritagli/masterplanVilliniSallustiani-k1tD--1440x752@IlSole24Ore-Web.jpg",
+ "image_page_url": "https://en.ilsole24ore.com/art/rome-villini-sallustiani-opens-luxury-hotel-mandarin-oriental-AFZdPM2D",
+ "image_credit": "Villini Sallustiani masterplan (via Il Sole 24 Ore)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Garden dining terrace under the awning (al fresco dining)",
+   "polygon": [
+    [
+     0.2743,
+     0.5081
+    ],
+    [
+     0.325,
+     0.5081
+    ],
+    [
+     0.3264,
+     0.5692
+    ],
+    [
+     0.2743,
+     0.5692
+    ]
+   ],
+   "area_ft2": 1130,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 11,
+   "calc": "1130 ÷ (130 × 1.0 × 0.85) = 10.2 → 11",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.2778,
+     "y": 0.512,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2903,
+     "y": 0.512,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3028,
+     "y": 0.512,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3153,
+     "y": 0.512,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2778,
+     "y": 0.5347,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2917,
+     "y": 0.5347,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3056,
+     "y": 0.5347,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3194,
+     "y": 0.5347,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2812,
+     "y": 0.5586,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2986,
+     "y": 0.5586,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.316,
+     "y": 0.5586,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Published masterplan of the Villini Sallustiani hotel. The al fresco dining terrace sits in the garden in front of the main building's south face, part under a white awning with long tables; about 13 x 8 m, an estimate taken from the pool and street widths (the plan has no scale bar). Eleven Tungsten 4000W surface-mounted to the awning frame and its posts. Rome shoulder-season evenings are cool. The rooftop Mandarin Bar, the pool deck (umbrellas) and private suite gardens are not sized."
+}

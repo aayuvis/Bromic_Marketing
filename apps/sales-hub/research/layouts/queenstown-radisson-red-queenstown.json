@@ -1,0 +1,95 @@
+{
+ "id": "queenstown-radisson-red-queenstown",
+ "name": "Radisson RED Hotel Queenstown",
+ "city": "queenstown",
+ "market": "nz",
+ "image_kind": "rendering",
+ "image_source_url": "https://s.oneroof.co.nz/image/f4/89/f489fb80ebcb3dfc43eeef48df1fdb3a.jpg",
+ "image_page_url": "https://www.oneroof.co.nz/news/queenstown-welcomes-lifestyle-hotel-signing-49486",
+ "image_credit": "Radisson RED Queenstown exterior render (Radisson Hotel Group, via OneRoof); cropped to the top floor",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Rooftop bar terrace at the corner (top-floor terrace behind the balustrade, under the roof overhang)",
+   "polygon": [
+    [
+     0.42,
+     0.35
+    ],
+    [
+     0.6,
+     0.18
+    ],
+    [
+     0.88,
+     0.45
+    ],
+    [
+     0.88,
+     0.52
+    ],
+    [
+     0.6,
+     0.27
+    ],
+    [
+     0.42,
+     0.43
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.45,
+     "y": 0.29,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.52,
+     "y": 0.21,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.58,
+     "y": 0.14,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.68,
+     "y": 0.15,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.74,
+     "y": 0.23,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8,
+     "y": 0.31,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.86,
+     "y": 0.39,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "calc": "600 ÷ (130 × 1.0 × 0.7) = 6.6 → 7",
+   "seats": null,
+   "factor": 0.7,
+   "count": 7
+  }
+ ],
+ "confidence": "low",
+ "notes": "Exterior render showing the set-back top floor with a continuous terrace behind a red balustrade and a deep roof overhang. Radisson publishes a rooftop bar with a large terrace; the render does not label it, so the corner run is read as the bar terrace. Area is an estimate from the render (no scale). Heaters recessed in the overhang soffit along both façades at the corner. Queenstown evenings are cold.",
+ "total_heaters": 7,
+ "image": "queenstown-radisson-red-queenstown.jpg"
+}

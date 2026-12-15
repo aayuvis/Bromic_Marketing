@@ -1,0 +1,92 @@
+{
+ "id": "sydney-harbourside-darling-harbour",
+ "name": "Harbourside redevelopment",
+ "city": "sydney",
+ "market": "east",
+ "image": "sydney-harbourside-darling-harbour.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/yxqtck6corbTsnxadSkH0/1d17f3fef7d9c75dc46382abb3557a33/Harbourside_MID3.jpg",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/mirvac-harbourside-restaurants-snohetta-hassell-apartments",
+ "image_credit": "Mirvac's rendering of the Harbourside podium (design by Snøhetta and Hassell), as published by The Urban Developer",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Elevated dining terrace (middle podium level, part in view)",
+   "polygon": [
+    [
+     0,
+     0.5
+    ],
+    [
+     0.4587,
+     0.53
+    ],
+    [
+     0.4587,
+     0.5867
+    ],
+    [
+     0,
+     0.595
+    ]
+   ],
+   "area_ft2": 1290,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 1.1,
+   "count": 8,
+   "calc": "1290 ÷ (160 × 1.1 × 1.0) = 7.3 → 8",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.0272,
+     "y": 0.4567,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1087,
+     "y": 0.4633,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1848,
+     "y": 0.4717,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.25,
+     "y": 0.4767,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3098,
+     "y": 0.4833,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3587,
+     "y": 0.4867,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4043,
+     "y": 0.4917,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4457,
+     "y": 0.495,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 8,
+ "confidence": "low",
+ "notes": "Rendering, no scale; source image is only 920 px wide. Research lists elevated dining terraces, the waterfront dining frontage and a podium rooftop park (about 3,500 m², not in view). Only the dining terrace with tables on the middle podium level, as far as it is in view, is sized: estimated 3 m deep by about 40 m = 1,290 ft². Covered by the slab above; Sydney winter evenings treated as mild. Tungsten recessed in the terrace soffit along the façade. Each tenancy would want its own controller zone. Indicative only."
+}

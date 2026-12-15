@@ -1,0 +1,161 @@
+{
+ "id": "denver-on-the-square-dtc",
+ "name": "On The Square (former Marina Square) with The Coastal Service",
+ "city": "denver",
+ "market": "us",
+ "image": "denver-on-the-square-dtc.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://milehighcre.com/wp-content/uploads/2026/08/Screenshot-2026-08-10-at-12.17.49-PM.png",
+ "image_page_url": "https://milehighcre.com/new-seafood-and-oyster-bar-coming-to-the-denver-tech-center/",
+ "image_credit": "On The Square central plaza rendering (screenshot published by Mile High CRE)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Restaurant patio under the canopy (west of the square)",
+   "polygon": [
+    [
+     0.23,
+     0.6605
+    ],
+    [
+     0.455,
+     0.6438
+    ],
+    [
+     0.455,
+     0.7358
+    ],
+    [
+     0.23,
+     0.7441
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 9,
+   "calc": "800 ÷ (130 × 1.0 × 0.7) = 8.8 → 9",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.282,
+     "y": 0.6546,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.302,
+     "y": 0.6527,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.322,
+     "y": 0.6509,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.342,
+     "y": 0.649,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.362,
+     "y": 0.6472,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.382,
+     "y": 0.6453,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.402,
+     "y": 0.6434,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.422,
+     "y": 0.6416,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.442,
+     "y": 0.6397,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Restaurant patio (east of the square)",
+   "polygon": [
+    [
+     0.598,
+     0.6856
+    ],
+    [
+     0.77,
+     0.6856
+    ],
+    [
+     0.77,
+     0.7441
+    ],
+    [
+     0.598,
+     0.7441
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 6,
+   "calc": "500 ÷ (143 × 0.85 × 0.7) = 5.9 → 6",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.6138,
+     "y": 0.6656,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6412,
+     "y": 0.6656,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6687,
+     "y": 0.6656,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6963,
+     "y": 0.6656,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7238,
+     "y": 0.6656,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7512,
+     "y": 0.6656,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 15,
+ "confidence": "low",
+ "notes": "Rendering of the central square with the arch sculpture: a restaurant patio behind a fence under a canopy (left) and a second restaurant patio with tables (right). Areas are estimates from the tables (no scale). Tungsten surface-mounted under the left canopy; Platinum wall-mounted on the right restaurant frontage. Denver evenings sized as cold. Indicative layout, not a design."
+}

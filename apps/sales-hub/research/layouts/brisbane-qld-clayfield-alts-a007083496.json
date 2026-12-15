@@ -1,0 +1,69 @@
+{
+ "id": "brisbane-qld-clayfield-alts-a007083496",
+ "name": "Alterations and additions, Clayfield (A007083496)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-clayfield-alts-a007083496.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=0A01F1234962715F94B8569167886C56&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007083496&type=plan_development_apps",
+ "image_credit": "JMH Design, approved plans (04.3 Ground Floor), via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 112.5,
+ "image_height_ft": 40,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Alfresco with BBQ area (tiled deck, 4500 x 8750)",
+   "polygon": [
+    [
+     0.152,
+     0.24
+    ],
+    [
+     0.281,
+     0.24
+    ],
+    [
+     0.281,
+     0.948
+    ],
+    [
+     0.152,
+     0.948
+    ]
+   ],
+   "area_ft2": 424,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.935,
+   "count": 3,
+   "calc": "424 ÷ (160 × 1.1 × 0.85) = 2.8 → 3",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.216,
+     "y": 0.38,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.216,
+     "y": 0.58,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.216,
+     "y": 0.78,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 3,
+ "confidence": "high",
+ "notes": "Area from the plan's area schedule (Deck / Alfresco 39.4 m2 = 424 ft2), matching 4.5 x 8.75 m; 1:100 at A3, crop about 34.3 x 12.2 m. Covered: the rear elevation shows the alfresco under the raised first floor, with stacking doors to the dining room. The small front and side decks (11.6 and 4.5 m2) are left out. Brisbane evenings taken as cool."
+}

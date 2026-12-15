@@ -1,0 +1,152 @@
+{
+ "id": "brisbane-suncorp-stadium-upgrade",
+ "name": "Suncorp Stadium upgrade (terrace bars and entertainment zones)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-suncorp-stadium-upgrade.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://brisbanedevelopment.com.au/wp-content/uploads/2026/06/01_suncorp_entertainment_zone.jpg",
+ "image_page_url": "https://brisbanedevelopment.com.au/suncorp-stadium-upgrade-wraparound-led-terrace-bar-facade-screens-2026/",
+ "image_credit": "Rendering © Queensland Government / Stadiums Queensland, published by Brisbane Development",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Terrace bar and stepped drink-rail standing area under the upper tier",
+   "polygon": [
+    [
+     0.2,
+     0.31
+    ],
+    [
+     0.95,
+     0.41
+    ],
+    [
+     0.62,
+     0.7
+    ],
+    [
+     0.12,
+     0.86
+    ]
+   ],
+   "area_ft2": 3500,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 1.1,
+   "count": 20,
+   "calc": "3500 ÷ (160 × 1.1 × 1.0) = 19.9 → 20",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.2619,
+     "y": 0.3855,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4056,
+     "y": 0.399,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5494,
+     "y": 0.4125,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6931,
+     "y": 0.426,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8369,
+     "y": 0.4395,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2356,
+     "y": 0.5165,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3669,
+     "y": 0.517,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4981,
+     "y": 0.5175,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6294,
+     "y": 0.518,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7606,
+     "y": 0.5185,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2094,
+     "y": 0.6475,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3281,
+     "y": 0.635,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4469,
+     "y": 0.6225,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5656,
+     "y": 0.61,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6844,
+     "y": 0.5975,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1831,
+     "y": 0.7785,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2894,
+     "y": 0.753,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3956,
+     "y": 0.7275,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5019,
+     "y": 0.702,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6081,
+     "y": 0.6765,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 20,
+ "confidence": "low",
+ "notes": "Laid out on the state's published rendering of one new terrace bar (entertainment zone), a perspective rather than a plan. The area is an estimate of about 325 m² (3,500 ft²): the bar plus five stepped rows of drink rails, read from the people in view. The zone sits under the upper tier's soffit, so covered: Tungsten Series II recessed in the soffit above the rails (heaters are shown over the floor they warm; the soffit itself is out of frame). One terrace bar is laid out; the project describes both a northern and a southern terrace bar, so the order may double. Brisbane heating evenings (winter Origin nights) treated as mild."
+}

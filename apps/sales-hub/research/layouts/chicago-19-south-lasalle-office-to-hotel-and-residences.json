@@ -1,0 +1,110 @@
+{
+ "id": "chicago-19-south-lasalle-office-to-hotel-and-residences",
+ "name": "19 South LaSalle (office to hotel and residences)",
+ "city": "chicago",
+ "market": "us",
+ "image": "chicago-19-south-lasalle-office-to-hotel-and-residences.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://chicagoyimby.com/wp-content/uploads/2026/01/19-S-LaSalle-01.jpg",
+ "image_page_url": "https://chicagoyimby.com/2026/07/conversion-fully-approved-for-19-south-lasalle-street-in-the-loop.html",
+ "image_credit": "19 South LaSalle street-level rendering (project team, via Chicago YIMBY)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Alley dining (gated passage beside the building)",
+   "polygon": [
+    [
+     0.6393,
+     0.9034
+    ],
+    [
+     0.8679,
+     0.9034
+    ],
+    [
+     0.85,
+     0.8213
+    ],
+    [
+     0.8214,
+     0.7971
+    ],
+    [
+     0.6857,
+     0.8019
+    ],
+    [
+     0.6464,
+     0.8213
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 10,
+   "calc": "800 ÷ (143 × 0.85 × 0.7) = 9.4 → 10",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.6536,
+     "y": 0.7295,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6821,
+     "y": 0.742,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7107,
+     "y": 0.7517,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7357,
+     "y": 0.7594,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7571,
+     "y": 0.7652,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9286,
+     "y": 0.7198,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9036,
+     "y": 0.7324,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8821,
+     "y": 0.744,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8643,
+     "y": 0.7536,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.85,
+     "y": 0.7633,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "The only published rendering shows street level, with outdoor dining in the gated alley beside the building; the 16th-floor roof deck named in research is not shown, so it is not laid out here. Platinum Smart-Heat Electric 4500W wall-mounted on both alley walls above the tables. Area is an estimate (alley about 20 ft wide, seating about 40 ft deep), no scale on the render."
+}

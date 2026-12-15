@@ -1,0 +1,90 @@
+{
+ "id": "prague-cee-vysehrad-residence",
+ "name": "Vyšehrad Residence",
+ "city": "prague",
+ "market": "cee",
+ "image": "prague-cee-vysehrad-residence.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://praha.camp/img/cache/2880/bf7d32ec332b669cd3b15fbf137b431e87c73e5aee97fd8ad7540455d731641f",
+ "image_page_url": "https://praha.camp/en/prague-tomorrow/project/vysehrad-residence",
+ "image_credit": "Investor's / architect's visualisation as published on CAMP's Praha zítra? project record (Prague Institute of Planning and Development)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Penthouse loggias in the mansard (six in view)",
+   "polygon": [
+    [
+     0.7826,
+     0.4899
+    ],
+    [
+     0.8712,
+     0.4899
+    ],
+    [
+     0.9486,
+     0.558
+    ],
+    [
+     0.9486,
+     0.5965
+    ],
+    [
+     0.8712,
+     0.5434
+    ],
+    [
+     0.7826,
+     0.5434
+    ]
+   ],
+   "area_ft2": 430,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 0.77,
+   "count": 6,
+   "calc": "430 ÷ (100 × 1.1 × 0.7) = 5.6 → 6",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.8042,
+     "y": 0.4998,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8569,
+     "y": 0.4998,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8854,
+     "y": 0.5092,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9045,
+     "y": 0.5223,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9236,
+     "y": 0.5416,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9403,
+     "y": 0.5608,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer (one per apartment) + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Street rendering, no scale; the new building is on the right behind the historic one. Research names penthouse terraces: the rendering shows recessed openings with glass railings in the curved top-floor mansard, read here as penthouse loggias (six in view). Estimated 430 ft² in all, covered by the roof above; Prague winter evenings treated as cold; one Tungsten in each loggia ceiling. The planted terrace over the ground floor is not sized (its use is not shown). Indicative only."
+}

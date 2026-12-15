@@ -1,0 +1,64 @@
+{
+ "id": "brisbane-qld-clayfield-alts-a007057661",
+ "name": "Alterations and additions, Clayfield (A007057661)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-clayfield-alts-a007057661.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=639A92A112EA0C7A193C505AD39535C6&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007057661&type=plan_development_apps",
+ "image_credit": "Big House Little House, proposed ground floor plan (approved plans, Brisbane City Council Development.i)",
+ "scale_known": true,
+ "image_width_ft": 58.3,
+ "image_height_ft": 44.4,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Patio (dining and lounge, skylight over)",
+   "polygon": [
+    [
+     0.11,
+     0.4875
+    ],
+    [
+     0.571,
+     0.4875
+    ],
+    [
+     0.571,
+     0.744
+    ],
+    [
+     0.11,
+     0.744
+    ]
+   ],
+   "area_ft2": 307,
+   "area_basis": "scale bar",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 1.1,
+   "count": 2,
+   "calc": "307 ÷ (160 × 1.1 × 1.0) = 1.7 → 2",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.224,
+     "y": 0.625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.457,
+     "y": 0.625,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 2,
+ "confidence": "medium",
+ "notes": "Sheet marked 1:100 @ A3; scale checked against the 7070 pool dimension. Patio seating measured at about 8.2 m × 3.5 m (28.5 m²). The plan shows a skylight in the patio, so it is taken as roofed (covered); the roof extent should be confirmed on the roof plan. One heater over the dining table, one over the lounge, recessed clear of the skylight. Brisbane winter evenings taken as mild. Yard and pool not heated."
+}

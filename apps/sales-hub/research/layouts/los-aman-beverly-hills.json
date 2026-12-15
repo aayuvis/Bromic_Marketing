@@ -1,0 +1,76 @@
+{
+ "id": "los-aman-beverly-hills",
+ "name": "Aman Beverly Hills (One Beverly Hills)",
+ "city": "los-angeles",
+ "market": "us",
+ "image": "los-aman-beverly-hills.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.aman.com/sites/default/files/2024-02/aman_beverly_hills_usa_-_hotel_suite.jpg",
+ "image_page_url": "https://www.aman.com/hotels/aman-beverly-hills",
+ "image_credit": "Aman rendering \"Aman Beverly Hills, hotel suite\" (aman.com)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Suite terrace: lounge and dining beside the plunge pool, under the overhang",
+   "polygon": [
+    [
+     0.24,
+     0.77
+    ],
+    [
+     0.74,
+     0.76
+    ],
+    [
+     0.74,
+     0.9
+    ],
+    [
+     0.32,
+     0.9
+    ],
+    [
+     0.24,
+     0.86
+    ]
+   ],
+   "area_ft2": 450,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 4,
+   "calc": "450 ÷ (130 × 1.1 × 1.0) = 3.1 → 4",
+   "mount": "under the lower timber soffit (two, tilted to the lounge) and the dining-area ceiling (two)",
+   "heaters": [
+    {
+     "x": 0.25,
+     "y": 0.57,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.33,
+     "y": 0.595,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.645,
+     "y": 0.565,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.71,
+     "y": 0.565,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "low",
+ "notes": "Aman's own rendering of a hotel suite terrace. The terrace holds a lounge and a dining table beside a plunge pool, with stone walls and timber soffits overhead. Garden terraces and the main pool deck are assumed, but no rendering of them is published, so this is one suite terrace, shown as a typical case to repeat. The area is about 42 m² (450 ft², an estimate from the furniture). Under the overhang it is covered (factor 1.1). Los Angeles is mild (1.0). 450 ÷ (130 × 1.1 × 1.0) = 3.1 → 4 Tungsten 4 kW, recessed in the soffits. Multiply by the number of terrace suites once the plans are published."
+}

@@ -1,0 +1,172 @@
+{
+ "id": "melbourne-crown-melbourne-new-venues",
+ "name": "Crown Melbourne new venues (waterfront gastropub, Mott 32 and others)",
+ "city": "melbourne",
+ "market": "au",
+ "image": "melbourne-crown-melbourne-new-venues.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://media.timeout.com/images/106463675/1372/772/image.jpg",
+ "image_page_url": "https://www.timeout.com/melbourne/news/a-new-pub-has-opened-on-melbournes-crown-riverwalk-with-a-sprawling-160-seat-terrace-110326",
+ "image_credit": "Bellevue Bar & Terrace, Crown Riverwalk. Photograph: Supplied (via Time Out Melbourne)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Bellevue riverside terrace (louvred pergola), 160 seats",
+   "polygon": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 3200,
+   "area_basis": "160 seats (Time Out) x 20 ft2 a seat",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 24,
+   "calc": "3200 ÷ (160 × 1.0 × 0.85) = 23.5 → 24",
+   "mount": "ceiling",
+   "heaters": [
+    {
+     "x": 0.4956,
+     "y": 0.1295,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5643,
+     "y": 0.1295,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6331,
+     "y": 0.1295,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7018,
+     "y": 0.1295,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7705,
+     "y": 0.1295,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8392,
+     "y": 0.1295,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.908,
+     "y": 0.1295,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9767,
+     "y": 0.1295,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5102,
+     "y": 0.2073,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5768,
+     "y": 0.2073,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6435,
+     "y": 0.2073,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7101,
+     "y": 0.2073,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7768,
+     "y": 0.2073,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8434,
+     "y": 0.2073,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.91,
+     "y": 0.2073,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9767,
+     "y": 0.2073,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.0437,
+     "y": 0.0518,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1,
+     "y": 0.0518,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1562,
+     "y": 0.0518,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2124,
+     "y": 0.0518,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2686,
+     "y": 0.0518,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3249,
+     "y": 0.0518,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3811,
+     "y": 0.0518,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4373,
+     "y": 0.0518,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 160
+  }
+ ],
+ "total_heaters": 24,
+ "confidence": "low",
+ "notes": "Bellevue Bar & Terrace, the first of Crown's new Riverwalk venues, has a 160-seat terrace under an opening-louvre pergola (Time Out). No plan was found; the area is the calculation model's 20 ft2 a seat. The photo shows only part of the terrace, so heater positions are indicative, ceiling-mounted under the pergola beams. The photo already shows ceiling radiant heaters (make not identified): this sizing is a check and a model for the other new Riverwalk terraces, not a claim that the venue needs more. Melbourne evenings taken as cool. Indicative only."
+}

@@ -23,6 +23,9 @@ if command -v gs >/dev/null; then
   done
 fi
 echo "Site size: $(du -sh dist | cut -f1)"
+# GitHub Pages refuses a site over 1 GB: stop here, before anything is pushed, with room to spare.
+SITE_MB=$(du -sm dist | cut -f1)
+[ "$SITE_MB" -le 1000 ] || { echo "Refusing: the site is ${SITE_MB} MB, over GitHub Pages' 1 GB."; exit 1; }
 N_BUILD=$(find dist -type f | wc -l)
 TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
 cp -R dist/. "$TMP/"

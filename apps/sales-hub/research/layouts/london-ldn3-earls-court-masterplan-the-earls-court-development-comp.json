@@ -1,0 +1,126 @@
+{
+ "id": "london-ldn3-earls-court-masterplan-the-earls-court-development-comp",
+ "name": "Earls Court masterplan (The Earls Court Development Company)",
+ "city": "london",
+ "market": "uk",
+ "image": "london-ldn3-earls-court-masterplan-the-earls-court-development-comp.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://earlscourt.com/wp-content/uploads/2024/08/vb5179641_3442_View_02_Empress_Place_006_Fullres_031123_1600x1050-1-1500x984.jpg",
+ "image_page_url": "https://www.earlscourt.com/",
+ "image_credit": "Empress Place view, Earls Court masterplan render (The Earls Court Development Company)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Pub and café terrace under the awnings (Empress Place corner)",
+   "polygon": [
+    [
+     0.8143,
+     0.61
+    ],
+    [
+     1,
+     0.6046
+    ],
+    [
+     1,
+     0.6699
+    ],
+    [
+     0.8143,
+     0.6754
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 4,
+   "calc": "400 ÷ (130 × 1.0 × 0.85) = 3.6 → 4",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.8321,
+     "y": 0.5098,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8893,
+     "y": 0.5065,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9464,
+     "y": 0.5033,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9929,
+     "y": 0.5011,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Street café seating among the trees (red tables)",
+   "polygon": [
+    [
+     0.3,
+     0.6209
+    ],
+    [
+     0.4286,
+     0.6264
+    ],
+    [
+     0.4357,
+     0.6972
+    ],
+    [
+     0.3071,
+     0.7026
+    ]
+   ],
+   "area_ft2": 300,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.7225,
+   "count": 4,
+   "calc": "300 ÷ (215 × 0.85 × 0.85) = 1.9 → 2; seats 16 ÷ 4 = 4 → 4",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.3143,
+     "y": 0.6536,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3536,
+     "y": 0.6808,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3929,
+     "y": 0.6536,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4286,
+     "y": 0.6754,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 16
+  }
+ ],
+ "total_heaters": 8,
+ "confidence": "low",
+ "notes": "Masterplan render of Empress Place at the Lillie Road entrance: pavement terraces under awnings and umbrellas at the corner pub and café, and a café's red tables on the widened footway among new trees. Areas and the 16 seats are estimates from the render (no scale). Awning terrace: Tungsten wall-mounted under the awning line. Street seating: freestanding gas (no structure; the 4-seats rule sets four). The masterplan's squares, hotel terrace and residential decks are further zones for later phases."
+}

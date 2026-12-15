@@ -1,0 +1,82 @@
+{
+ "id": "innsbruck-dach-ibk-nooa-space",
+ "name": "NOOA Space",
+ "city": "innsbruck",
+ "market": "de",
+ "image": "innsbruck-dach-ibk-nooa-space.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://media04.meinbezirk.at/article/2026/10/23/4/53175384_XXL.webp",
+ "image_page_url": "https://www.meinbezirk.at/innsbruck/c-wirtschaft/neues-multizentrum-mit-ueber-30-meter-hohem-holzturm_a8973774",
+ "image_credit": "Visualisation © Filippo Bolognese Images, published by MeinBezirk (downscaled)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Upper connecting-level terrace beside the timber-clad volume",
+   "polygon": [
+    [
+     0.2986,
+     0.4716
+    ],
+    [
+     0.3771,
+     0.4587
+    ],
+    [
+     0.3771,
+     0.4952
+    ],
+    [
+     0.2986,
+     0.5038
+    ]
+   ],
+   "area_ft2": 450,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.595,
+   "count": 6,
+   "calc": "450 ÷ (143 × 0.85 × 0.7) = 5.3 → 6",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.3036,
+     "y": 0.463,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3179,
+     "y": 0.4555,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3357,
+     "y": 0.4523,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3536,
+     "y": 0.4502,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.37,
+     "y": 0.448,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3714,
+     "y": 0.477,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Laid out on the published street visualisation; not a scaled drawing. Reports describe green terraces, pergolas and an intensively planted roof garden of about 800 m2 linked by a connecting level; only the terrace visible in this view (people at the rail, about 40 m2, estimate) is laid out. Open to the sky: Platinum on the timber-clad wall behind and the facade return, aimed at the seating. The roof garden and pergolas are not visible here; size them from the landscape plan when it is public (pergolas would take Tungsten Series II mounted to the frame). Innsbruck heating evenings treated as cold. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}

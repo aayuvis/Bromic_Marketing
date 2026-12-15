@@ -1,0 +1,153 @@
+{
+ "id": "adelaide-esplanade-brighton",
+ "name": "Esplanade Hotel Brighton ('The Espy') rebuild",
+ "city": "adelaide",
+ "market": "au",
+ "image": "adelaide-esplanade-brighton.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://glamadelaide.com.au/wp-content/uploads/2026/08/Esplande-Hotel-6-1000x563.jpeg",
+ "image_page_url": "https://glamadelaide.com.au/first-look-brightons-iconic-esplanade-hotel-unveils-first-stage-of-11-5m-transformation/",
+ "image_credit": "Esplanade Hotel Brighton renovation render (venue, via Glam Adelaide)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "West corner terrace (pergola roof, louvre screens)",
+   "polygon": [
+    [
+     0.025,
+     0.3819
+    ],
+    [
+     0.23,
+     0.3641
+    ],
+    [
+     0.335,
+     0.4085
+    ],
+    [
+     0.34,
+     0.6128
+    ],
+    [
+     0.185,
+     0.6838
+    ],
+    [
+     0.025,
+     0.6128
+    ]
+   ],
+   "area_ft2": 650,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "650 ÷ (130 × 1.0 × 0.85) = 5.9 → 6",
+   "mount": "ceiling surface",
+   "heaters": [
+    {
+     "x": 0.06,
+     "y": 0.4121,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.13,
+     "y": 0.405,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2,
+     "y": 0.4014,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.08,
+     "y": 0.4476,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.16,
+     "y": 0.444,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.26,
+     "y": 0.4263,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "East terrace (pergola roof, louvre screens)",
+   "polygon": [
+    [
+     0.805,
+     0.3819
+    ],
+    [
+     0.975,
+     0.405
+    ],
+    [
+     0.975,
+     0.5861
+    ],
+    [
+     0.915,
+     0.6483
+    ],
+    [
+     0.805,
+     0.6128
+    ]
+   ],
+   "area_ft2": 500,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 5,
+   "calc": "500 ÷ (130 × 1.0 × 0.85) = 4.5 → 5",
+   "mount": "ceiling surface",
+   "heaters": [
+    {
+     "x": 0.83,
+     "y": 0.405,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.875,
+     "y": 0.4085,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.92,
+     "y": 0.4139,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.955,
+     "y": 0.4192,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.855,
+     "y": 0.4352,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Corner render of the rebuilt Espy on the Brighton foreshore. Two screened terraces with pergola roofs flank the café corner; areas are estimates from the render (no scale). Coastal site, so the Tungsten Coastal variant, surface-mounted under each pergola roof. The upper-level balcony is left out (its use is not published)."
+}

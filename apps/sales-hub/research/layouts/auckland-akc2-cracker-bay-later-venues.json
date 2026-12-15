@@ -1,0 +1,82 @@
+{
+ "id": "auckland-akc2-cracker-bay-later-venues",
+ "name": "Cracker Bay precinct – Bodega, Boathouse, event venue and \"The Club\"",
+ "city": "auckland",
+ "market": "nz",
+ "image": "auckland-akc2-cracker-bay-later-venues.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.thedenizen.co.nz/wp-content/uploads/2023/10/Website_PostImage_Cracker_Bay4.jpg",
+ "image_page_url": "https://www.thedenizen.co.nz/design/meet-cracker-bay-aucklands-exciting-new-waterfront-precinct-where-hospitality-event-spaces-and-a-private-club-collide/",
+ "image_credit": "Cracker Bay rendering, \"The Garden Bar Kiosk overlooking the Marina\" (developer Winton), published by The Denizen",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Garden Bar kiosk deck under the pergola",
+   "polygon": [
+    [
+     0.211,
+     0.633
+    ],
+    [
+     1,
+     0.617
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.189,
+     1
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "600 ÷ (130 × 1.0 × 0.85) = 5.4 → 6",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.333,
+     "y": 0.208,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.511,
+     "y": 0.233,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.689,
+     "y": 0.25,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.844,
+     "y": 0.267,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.444,
+     "y": 0.297,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.756,
+     "y": 0.313,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Perspective rendering, no scale. The deck under the translucent-roofed pergola is estimated at about 600 sq ft (about 30 seats), taken as partly covered (open sides, waterfront). Heaters surface-mounted on the pergola beams, in Tungsten Coastal finish for the marina setting. Auckland winter evenings taken as cool. The Club sundeck, the Boathouse on-water dining and the retractable-roof restaurant terrace named in the research are further zones that need plans."
+}

@@ -1,0 +1,266 @@
+{
+ "id": "nashville-the-hook-1221-grundy",
+ "name": "The Hook (Apartments by Marriott Bonvoy) and Marriott Vacation Club",
+ "city": "nashville",
+ "market": "us",
+ "image": "nashville-the-hook-1221-grundy.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://esarch.com/content/uploads/1221-grundy-pool-2000x844-web.jpg",
+ "image_page_url": "https://esarch.com/portfolio/1221-grundy-street/",
+ "image_credit": "Rendering, ESa (portfolio page, 1221 Grundy Street); dark side bars cropped",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Covered loggia under the roof canopy",
+   "polygon": [
+    [
+     0.6643,
+     0.6369
+    ],
+    [
+     0.8214,
+     0.5987
+    ],
+    [
+     1,
+     0.5987
+    ],
+    [
+     1,
+     0.7134
+    ],
+    [
+     0.7143,
+     0.7134
+    ]
+   ],
+   "area_ft2": 400,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 4,
+   "calc": "400 ÷ (130 × 1.1 × 0.85) = 3.3 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.7143,
+     "y": 0.3465,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7857,
+     "y": 0.3287,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8571,
+     "y": 0.3108,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9286,
+     "y": 0.293,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "West lounger terrace",
+   "polygon": [
+    [
+     0,
+     0.6624
+    ],
+    [
+     0.2,
+     0.6369
+    ],
+    [
+     0.3143,
+     0.6624
+    ],
+    [
+     0.4,
+     0.7134
+    ],
+    [
+     0.2857,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 7,
+   "calc": "700 ÷ (143 × 0.85 × 0.85) = 6.8 → 7",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.0286,
+     "y": 0.6624,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.0929,
+     "y": 0.6497,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.1571,
+     "y": 0.6395,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.2214,
+     "y": 0.6318,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.3214,
+     "y": 0.7134,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2929,
+     "y": 0.8153,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.2571,
+     "y": 0.9172,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "East lounger terrace",
+   "polygon": [
+    [
+     0.7143,
+     0.7134
+    ],
+    [
+     1,
+     0.7134
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.8,
+     1
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 6,
+   "calc": "600 ÷ (143 × 0.85 × 0.85) = 5.8 → 6",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.7143,
+     "y": 0.7643,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.75,
+     "y": 0.8535,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7857,
+     "y": 0.949,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9929,
+     "y": 0.7643,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9929,
+     "y": 0.8662,
+     "angle_deg": 180
+    },
+    {
+     "x": 0.9929,
+     "y": 0.9682,
+     "angle_deg": 180
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Loungers at the far end of the pool",
+   "polygon": [
+    [
+     0.3857,
+     0.6369
+    ],
+    [
+     0.6143,
+     0.6369
+    ],
+    [
+     0.6143,
+     0.7134
+    ],
+    [
+     0.3857,
+     0.7134
+    ]
+   ],
+   "area_ft2": 250,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 3,
+   "calc": "250 ÷ (143 × 0.85 × 0.85) = 2.4 → 3",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.4286,
+     "y": 0.614,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5,
+     "y": 0.6089,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5714,
+     "y": 0.614,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 20,
+ "confidence": "low",
+ "notes": "Laid out on ESa's published rendering of the rooftop pool deck, not a scaled drawing; every area is an estimate read from the loungers in the picture (pool water not counted). The loggia on the right is under a solid roof canopy, so Tungsten is recessed in its soffit; the open lounger terraces get Platinum on slim posts at the parapet and along the pool walkways, aimed into the seating. The public terrace named in the research is not in this view. Nashville heating evenings treated as cool. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

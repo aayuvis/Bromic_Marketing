@@ -1,0 +1,64 @@
+{
+ "id": "brisbane-qld-new-farm-alts-a007081937",
+ "name": "Alterations and additions, New Farm (A007081937)",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-qld-new-farm-alts-a007081937.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://developmenti.brisbane.qld.gov.au/DocumentSearch/downloadFile?fileId=515BC0CD9EF7849A01B29F371F4741ED&fileName=Plans&flag=true&fileType=pdf",
+ "image_page_url": "https://developmenti.brisbane.qld.gov.au/Home/ApplicationDetailsView?appNo=A007081937&type=plan_development_apps",
+ "image_credit": "Amitis, approved plans (Proposed Summary Plans, ground floor, 1:200), via Brisbane City Council Development.i",
+ "scale_known": true,
+ "image_width_ft": 116.7,
+ "image_height_ft": 51.7,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Outdoor entertaining (3,910 x 6,990)",
+   "polygon": [
+    [
+     0.218,
+     0.129
+    ],
+    [
+     0.33,
+     0.129
+    ],
+    [
+     0.33,
+     0.573
+    ],
+    [
+     0.218,
+     0.573
+    ]
+   ],
+   "area_ft2": 294,
+   "area_basis": "dimensions",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 1,
+   "count": 2,
+   "calc": "294 ÷ (160 × 1 × 1) = 1.8 → 2",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.222,
+     "y": 0.28,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.222,
+     "y": 0.47,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 6
+  }
+ ],
+ "total_heaters": 2,
+ "confidence": "medium",
+ "notes": "Outdoor entertaining dimensioned 3,910 x 6,990 mm on the 1:200 plan (about 27.3 m2, 294 ft2), with a six-seat table and a BBQ bench. The plan shows a planter awning line and the deck above over part of it, so it is treated as partly covered. Two Tungsten 6000W on the living-room wall aimed across the table. The open level yard and the pool are not heated; the bar under its small roof by the sauna is left out. Brisbane winter evenings treated as mild. Title block (owner and address) cropped out. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

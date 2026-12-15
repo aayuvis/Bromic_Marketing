@@ -1,0 +1,149 @@
+{
+ "id": "austin-hotel-400-lavaca-pool-deck",
+ "name": "Hotel at 400 Lavaca Street: lobby restaurant and level 7 pool deck renovation",
+ "city": "austin",
+ "market": "us",
+ "image": "austin-hotel-400-lavaca-pool-deck.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://www.hotelzaza.com/hs-fs/hubfs/Global%20Home%20Page%20Hero%20Pics/ZaZa-ATX-CabanaBar-POOL-AM.webp",
+ "image_page_url": "https://www.hotelzaza.com/austin/",
+ "image_credit": "Hotel ZaZa Austin (400 Lavaca St), photo of the 7th-floor pool deck before the renovation",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Lounge row in front of the striped cabana-bar awning",
+   "polygon": [
+    [
+     0.0143,
+     0.2677
+    ],
+    [
+     0.6464,
+     0.2677
+    ],
+    [
+     0.6464,
+     0.3726
+    ],
+    [
+     0.0143,
+     0.3747
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 5,
+   "calc": "600 ÷ (143 × 0.85 × 1.0) = 4.9 → 5",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.1,
+     "y": 0.1017,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2286,
+     "y": 0.1017,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3571,
+     "y": 0.1017,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4857,
+     "y": 0.1017,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6143,
+     "y": 0.1017,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Sun deck with loungers (open)",
+   "polygon": [
+    [
+     0.65,
+     0.3426
+    ],
+    [
+     0.8857,
+     0.2677
+    ],
+    [
+     1,
+     0.2805
+    ],
+    [
+     1,
+     0.7495
+    ],
+    [
+     0.7571,
+     0.7495
+    ],
+    [
+     0.6857,
+     0.5567
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "700 ÷ (143 × 0.85 × 1.0) = 5.8 → 6",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.6714,
+     "y": 0.3533,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7571,
+     "y": 0.3051,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8429,
+     "y": 0.2805,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9286,
+     "y": 0.2805,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9929,
+     "y": 0.4497,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9929,
+     "y": 0.6852,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Photo of the existing 7th-floor pool deck (the hotel's own site), before the permitted renovation (permit 2026-046292 BP, pool deck with FF&E replacement); the renovated layout is not published. No scale: the lounge row in front of the cabana-bar awning is estimated at about 600 ft² and the open lounger deck in view at about 700 ft². Platinum on the awning frame facing the lounge row and on posts at the deck edge. Austin winter evenings taken as mild. Parts of the deck out of frame are not sized."
+}

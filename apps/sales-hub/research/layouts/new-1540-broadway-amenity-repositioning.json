@@ -1,0 +1,196 @@
+{
+ "id": "new-1540-broadway-amenity-repositioning",
+ "name": "1540 Broadway amenity repositioning",
+ "city": "new-york-city",
+ "market": "us",
+ "image": "new-1540-broadway-amenity-repositioning.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://cms.1540broadway.com/wp-content/uploads/2026/05/1540-Broadway_Amenity_36_WEBx4.png",
+ "image_page_url": "https://1540broadway.com/club-experience",
+ "image_credit": "1540 Broadway, 36th-floor amenity plan (building website; design Fogarty Finger)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Pergola dining on the 36th-floor terrace",
+   "polygon": [
+    [
+     0.5541,
+     0.095
+    ],
+    [
+     0.9486,
+     0.095
+    ],
+    [
+     0.9486,
+     0.405
+    ],
+    [
+     0.5541,
+     0.405
+    ]
+   ],
+   "area_ft2": 1392,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 13,
+   "calc": "1,392 ÷ (160 × 1 × 0.7) = 12.4 → 13",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.5878,
+     "y": 0.1625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6689,
+     "y": 0.1625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.75,
+     "y": 0.1625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8311,
+     "y": 0.1625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9122,
+     "y": 0.1625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6081,
+     "y": 0.25,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7095,
+     "y": 0.25,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8108,
+     "y": 0.25,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9122,
+     "y": 0.25,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6081,
+     "y": 0.345,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7095,
+     "y": 0.345,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8108,
+     "y": 0.345,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9122,
+     "y": 0.345,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Lounge and café tables, west terrace",
+   "polygon": [
+    [
+     0.0946,
+     0.125
+    ],
+    [
+     0.5432,
+     0.125
+    ],
+    [
+     0.5432,
+     0.35
+    ],
+    [
+     0.0946,
+     0.35
+    ]
+   ],
+   "area_ft2": 1056,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.595,
+   "count": 9,
+   "calc": "1,056 ÷ (215 × 0.85 × 0.7) = 8.3; seats 30 ÷ 4 = 8 → 9",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.1351,
+     "y": 0.1625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2297,
+     "y": 0.1625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3243,
+     "y": 0.1625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4257,
+     "y": 0.1625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5203,
+     "y": 0.1625,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1824,
+     "y": 0.325,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2905,
+     "y": 0.325,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3986,
+     "y": 0.325,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.325,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": 30
+  }
+ ],
+ "total_heaters": 22,
+ "confidence": "low",
+ "notes": "The building's own 36th-floor amenity plan; its terrace rendering shows a timber pergola over the dining tables at the east end, drawn here as the dashed rounded area. The plan has no scale bar: a scale of about 0.2 ft a pixel of the 1,000 px plan was read from the elevator cars and the four-seat tables, so both areas are estimates (~1,390 ft² under the pergola, ~1,060 ft² for the west lounge clusters). Pergola: Tungsten 6000W surface-mounted to the pergola beams in three runs. West lounges have no structure overhead, so freestanding gas (count set by coverage, 9; the 4-seats rule gives 8). Rooftop gas needs FDNY approval in New York City; if refused, Platinum 4500W on new posts is the electric route. New York evenings taken as cold. The planting edge, bench rows by the facade and the 8th-floor amenity level are not sized."
+}

@@ -1,0 +1,82 @@
+{
+ "id": "brisbane-norman-northside-enoggera",
+ "name": "Norman Northside",
+ "city": "brisbane",
+ "market": "au",
+ "image": "brisbane-norman-northside-enoggera.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://wp.solsticemedia.com.au/wp-content/uploads/2025/09/TWE-Norman-Northside-Render.jpg",
+ "image_page_url": "https://www.indailyqld.com.au/theweekendedition-brisbane/best-of/2026/01/14/most-anticipated-openings-brisbane",
+ "image_credit": "Rendering © Norman Hotel team, published by The Weekend Edition",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Arched loggia dining behind the brick arcade",
+   "polygon": [
+    [
+     0.07,
+     0.55
+    ],
+    [
+     0.74,
+     0.55
+    ],
+    [
+     0.74,
+     0.8
+    ],
+    [
+     0.07,
+     0.8
+    ]
+   ],
+   "area_ft2": 850,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 6,
+   "calc": "850 ÷ (130 × 1.1 × 1.0) = 5.9 → 6",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.1517,
+     "y": 0.6,
+     "angle_deg": 16
+    },
+    {
+     "x": 0.255,
+     "y": 0.6,
+     "angle_deg": 27
+    },
+    {
+     "x": 0.3583,
+     "y": 0.6,
+     "angle_deg": 58
+    },
+    {
+     "x": 0.4617,
+     "y": 0.6,
+     "angle_deg": 127
+    },
+    {
+     "x": 0.565,
+     "y": 0.6,
+     "angle_deg": 155
+    },
+    {
+     "x": 0.6683,
+     "y": 0.6,
+     "angle_deg": 164
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Laid out on the venue's published street rendering. The open-arched loggia behind the brick arcade reads as covered outdoor dining of about 80 m² (850 ft²): four arches, roughly 20 m of frontage by 4 m deep, an estimate. Tungsten Series II 4000W recessed in the loggia ceiling just inside the arches (drawn at the arch heads), aimed down over the tables. The rooftop beer garden named in the research sits behind the parapet and timber screen and is not visible here, so it is not laid out. Brisbane heating evenings treated as mild. Heater angle 0 = straight down for ceiling heaters."
+}

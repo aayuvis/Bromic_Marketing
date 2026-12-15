@@ -1,0 +1,74 @@
+{
+ "id": "adelaide-malvern-da-26007501",
+ "name": "New dwelling, Malvern (DA 25011821 / 26007501)",
+ "city": "adelaide",
+ "market": "au",
+ "image": "adelaide-malvern-da-26007501.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://www.unley.sa.gov.au/files/assets/public/v/2/council/about-the-council/full-council-agendas-and-minutes/cap/cap-agenda-august-18th-2026_-redacted.pdf#page=96",
+ "image_page_url": "https://www.unley.sa.gov.au/files/assets/public/v/2/council/about-the-council/full-council-agendas-and-minutes/cap/cap-agenda-august-18th-2026_-redacted.pdf",
+ "image_credit": "Enzo Caroscio Architecture, overall ground floor plan (City of Unley CAP agenda, 18 August 2026)",
+ "scale_known": true,
+ "image_width_ft": 139,
+ "image_height_ft": 58.9,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Terrace with BBQ beside living and kitchen",
+   "polygon": [
+    [
+     0.252,
+     0.132
+    ],
+    [
+     0.332,
+     0.132
+    ],
+    [
+     0.332,
+     0.915
+    ],
+    [
+     0.252,
+     0.915
+    ]
+   ],
+   "area_ft2": 474,
+   "area_basis": "dimensions",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 4,
+   "calc": "474 ÷ (130 × 1.1 × 0.85) = 3.9 → 4",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.292,
+     "y": 0.23,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.292,
+     "y": 0.426,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.292,
+     "y": 0.623,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.292,
+     "y": 0.819,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "medium",
+ "notes": "Area from the plan's own schedule: Terrace 44 m² (474 ft²), which matches about 3.4 m × 14 m scaled from the drawing (1:200 @ A3; checked against the 8,530 dimension). The terrace is counted in the building areas, so it is taken as roofed (covered); confirm on the roof plan. The open pool terrace beside the 9.3 × 3.5 m pool is not sized. Adelaide winter evenings taken as cool. Crop leaves out the street and neighbours' numbers."
+}

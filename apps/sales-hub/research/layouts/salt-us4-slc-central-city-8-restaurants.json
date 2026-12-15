@@ -1,0 +1,95 @@
+{
+ "id": "salt-us4-slc-central-city-8-restaurants",
+ "name": "Central City mixed-use with 8 restaurants and 240 homes (300 South at Denver Street)",
+ "city": "salt-lake-city",
+ "market": "us",
+ "image": "salt-us4-slc-central-city-8-restaurants.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://bslbucketmain.s3.us-west-1.amazonaws.com/wp-content/uploads/2026/03/Denver_North_Front_02-Axis-Architects.jpg",
+ "image_page_url": "https://buildingsaltlake.com/mixed-use-building-with-8-restaurants-pitched-for-central-city/",
+ "image_credit": "Rendering of the Denver North building's 300 South streetscape by Axis Architects, published by Building Salt Lake (cropped to the ground floor)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Restaurant frontage and breezeway dining under the building overhang",
+   "polygon": [
+    [
+     0.3,
+     0.5854
+    ],
+    [
+     0.7143,
+     0.5854
+    ],
+    [
+     0.7429,
+     0.7805
+    ],
+    [
+     0.7143,
+     0.8049
+    ],
+    [
+     0.3,
+     0.8049
+    ],
+    [
+     0.2857,
+     0.7317
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 7,
+   "calc": "700 ÷ (160 × 1.0 × 0.7) = 6.2 → 7",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.3214,
+     "y": 0.3659,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4,
+     "y": 0.3659,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4643,
+     "y": 0.3902,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5214,
+     "y": 0.3902,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5786,
+     "y": 0.3902,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6357,
+     "y": 0.3659,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6929,
+     "y": 0.3659,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Laid out on Axis Architects' front elevation rendering of the proposed Denver North building (300 South), cropped to the ground floor. The project is pitched with eight restaurant spaces; the dining in view sits under the building overhang and in the open-ended breezeway, so partly covered. About 700 sq ft is an estimate from the frontage width and the people; no plan with dimensions was found. Tungsten 6000 W recessed into the overhang soffit along the frontage. Salt Lake City evenings treated as cold. Angle 90 = facing down into the image."
+}

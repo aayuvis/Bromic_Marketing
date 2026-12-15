@@ -1,0 +1,99 @@
+{
+ "id": "rome-hortus-monti-lxr",
+ "name": "Hortus Monti Rome, LXR Hotels & Resorts",
+ "city": "rome",
+ "market": "it",
+ "image": "rome-hortus-monti-lxr.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.rustourismnews.com/wp-content/uploads/2026/11/Hortus-Monti-Rome-1536x960.webp",
+ "image_page_url": "https://www.rustourismnews.com/2026/11/21/six-historic-rome-buildings-to-become-147-room-luxury-hilton-hotel/",
+ "image_credit": "Lead image captioned 'Hortus Monti Rome', via RusTourismNews",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Garden courtyard restaurant seating",
+   "polygon": [
+    [
+     0,
+     0.6667
+    ],
+    [
+     0.1628,
+     0.6042
+    ],
+    [
+     0.3906,
+     0.5833
+    ],
+    [
+     0.651,
+     0.625
+    ],
+    [
+     1,
+     0.6667
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 7,
+   "calc": "800 ÷ (143 × 0.85 × 1.0) = 6.6 → 7",
+   "mount": "wall",
+   "heaters": [
+    {
+     "x": 0.0977,
+     "y": 0.375,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2018,
+     "y": 0.2604,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3646,
+     "y": 0.3333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4948,
+     "y": 0.4583,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.625,
+     "y": 0.4479,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7552,
+     "y": 0.4583,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9245,
+     "y": 0.4479,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Photoreal image published as the article's lead, captioned only 'Hortus Monti Rome'; it is not stated whether it is a render of this scheme or an illustrative image. It shows a garden courtyard restaurant: tables and banquettes under umbrellas between a white facade and a planted wall, matching the published central garden and the signature restaurant beside it. Area (about 800 ft² of seating in view) is an estimate. Platinum wall-mounted on the facade and the planted wall, clear of the umbrellas. The rooftop sky bar is not shown and not sized. Indicative layout, not a design."
+}

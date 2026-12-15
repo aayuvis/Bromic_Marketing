@@ -1,0 +1,176 @@
+{
+ "id": "croatian-cee-hr-marjan",
+ "name": "Grand Hotel Marjan Split",
+ "city": "croatian-coast",
+ "market": "cee",
+ "image": "croatian-cee-hr-marjan.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://www.tportal.hr/media/thumbnail/w1000/1927089.jpeg",
+ "image_page_url": "https://www.tportal.hr/vijesti/clanak/konacno-predstavljen-pogledajte-kako-ce-hotel-marjan-izgledati-nakon-rekonstrukcije-teske-preko-sto-milijuna-eura-foto-20230221",
+ "image_credit": "3LHD, aerial visualisation of the reconstructed Hotel Marjan (via tportal.hr); cropped to the roof of the horizontal block and enlarged",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Roof restaurant terrace in front of the roof pavilion (umbrella dining)",
+   "polygon": [
+    [
+     0.33,
+     0.408
+    ],
+    [
+     0.51,
+     0.408
+    ],
+    [
+     0.51,
+     0.503
+    ],
+    [
+     0.33,
+     0.503
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 9,
+   "calc": "1200 ÷ (160 × 1.0 × 0.85) = 8.8 → 9",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.345,
+     "y": 0.425,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.39,
+     "y": 0.425,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.435,
+     "y": 0.425,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.48,
+     "y": 0.425,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.34,
+     "y": 0.487,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.38,
+     "y": 0.487,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.42,
+     "y": 0.487,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.46,
+     "y": 0.487,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.487,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Roof terrace beside the pool (umbrella seating, north side)",
+   "polygon": [
+    [
+     0.375,
+     0.175
+    ],
+    [
+     0.565,
+     0.175
+    ],
+    [
+     0.565,
+     0.303
+    ],
+    [
+     0.375,
+     0.303
+    ]
+   ],
+   "area_ft2": 1200,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.85,
+   "count": 9,
+   "calc": "1200 ÷ (160 × 1.0 × 0.85) = 8.8 → 9",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.39,
+     "y": 0.192,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.435,
+     "y": 0.192,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.48,
+     "y": 0.192,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.525,
+     "y": 0.192,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.385,
+     "y": 0.292,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.43,
+     "y": 0.292,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.475,
+     "y": 0.292,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.52,
+     "y": 0.292,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.56,
+     "y": 0.292,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 18,
+ "confidence": "low",
+ "notes": "Aerial perspective, no scale; the image is a crop of the published visualisation, enlarged, so it is soft. The roof of the horizontal block carries a promenade, a restaurant and a long pool (published: a 70 m pool). The two umbrella-shaded seating areas either side are estimated at about 1,200 sq ft (60 seats) each and taken as partly covered; heaters on posts in Tungsten Coastal for the sea air. Split evenings in the shoulder season taken as cool. The pool and sun loungers are not heated. Sizes need the hotel's roof plan."
+}

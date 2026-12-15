@@ -1,0 +1,193 @@
+{
+ "id": "dallas-cannon-beach-mckinney",
+ "name": "Cannon Beach surf resort",
+ "city": "dallas-fort-worth",
+ "market": "us",
+ "image": "dallas-cannon-beach-mckinney.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://assets.communityimpact.com/uploads/images/2024/12/13/341609.jpeg",
+ "image_page_url": "https://communityimpact.com/mckinney/development/4-acre-surf-lagoon-resort-style-hotel-slated-for-200m-mixed-use-project-in-south-mckinney/",
+ "image_credit": "Cannon Beach masterplan rendering (developer), via Community Impact",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Hotel roof pool terrace: cabana row",
+   "polygon": [
+    [
+     0.3,
+     0.6
+    ],
+    [
+     0.38,
+     0.548
+    ],
+    [
+     0.425,
+     0.593
+    ],
+    [
+     0.34,
+     0.661
+    ]
+   ],
+   "area_ft2": 1000,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.935,
+   "count": 9,
+   "calc": "1000 ÷ (130 × 1.1 × 0.85) = 8.2 → 9",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.3625,
+     "y": 0.5621,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3875,
+     "y": 0.5621,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3375,
+     "y": 0.5904,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3875,
+     "y": 0.5904,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4125,
+     "y": 0.5904,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3125,
+     "y": 0.6186,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3625,
+     "y": 0.6186,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3875,
+     "y": 0.6186,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3375,
+     "y": 0.6469,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Hot springs circuit lounge deck",
+   "polygon": [
+    [
+     0.295,
+     0.323
+    ],
+    [
+     0.325,
+     0.24
+    ],
+    [
+     0.36,
+     0.21
+    ],
+    [
+     0.42,
+     0.207
+    ],
+    [
+     0.425,
+     0.255
+    ],
+    [
+     0.39,
+     0.308
+    ],
+    [
+     0.34,
+     0.353
+    ]
+   ],
+   "area_ft2": 1500,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Freestanding Gas",
+   "coverage_ft2": 215,
+   "factor": 0.7225,
+   "count": 10,
+   "calc": "1500 ÷ (215 × 0.85 × 0.85) = 9.7 → 10",
+   "mount": "freestanding",
+   "heaters": [
+    {
+     "x": 0.3438,
+     "y": 0.2252,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3762,
+     "y": 0.2252,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4088,
+     "y": 0.2252,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3438,
+     "y": 0.2617,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3762,
+     "y": 0.2617,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4088,
+     "y": 0.2617,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3112,
+     "y": 0.2983,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3438,
+     "y": 0.2983,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3762,
+     "y": 0.2983,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3438,
+     "y": 0.3347,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat On/Off + Bromic Smart-Heat app",
+   "seats": 30
+  }
+ ],
+ "total_heaters": 19,
+ "confidence": "low",
+ "notes": "Early masterplan render of the 35-acre resort (surf lagoon, hotel, mineral hot springs). Distant aerial with no scale, so every area is an estimate. Hotel roof: the shaded cabana row beside the rooftop pool, about 93 m² (1,000 ft²), nine recessed Tungsten 4 kW, roughly one per cabana. Hot springs: about 140 m² (1,500 ft²) of lounge deck between the pools with about 30 loungers; no structure, so freestanding gas: 1,500 ÷ (215 × 0.85 × 0.85) = 9.7 → 10. The lagoon beach and restaurant patios need a closer drawing."
+}

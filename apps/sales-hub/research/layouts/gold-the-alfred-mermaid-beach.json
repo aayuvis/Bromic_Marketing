@@ -1,0 +1,77 @@
+{
+ "id": "gold-the-alfred-mermaid-beach",
+ "name": "The Alfred (DANKAV)",
+ "city": "gold-coast",
+ "market": "au",
+ "image": "gold-the-alfred-mermaid-beach.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://s3.ap-southeast-2.amazonaws.com/www.urban.com.au/s3fs-public/field/image/Screenshot%202026-01-09%20at%2012.22.39%E2%80%AFPM.png",
+ "image_page_url": "https://www.apartments.com.au/news/qld/the-alfred-residences-brings-village-style-living-to-the-heart-of-mermaid-beach",
+ "image_credit": "Rendering © DANKAV, published by apartments.com.au",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Ground-floor plaza dining in the planted atrium (lower right)",
+   "polygon": [
+    [
+     0.6,
+     0.7
+    ],
+    [
+     0.9,
+     0.7
+    ],
+    [
+     0.92,
+     1
+    ],
+    [
+     0.6,
+     1
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1,
+   "count": 5,
+   "calc": "600 ÷ (130 × 1.0 × 1.0) = 4.6 → 5",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.656,
+     "y": 0.693,
+     "angle_deg": 58
+    },
+    {
+     "x": 0.708,
+     "y": 0.699,
+     "angle_deg": 73
+    },
+    {
+     "x": 0.76,
+     "y": 0.705,
+     "angle_deg": 92
+    },
+    {
+     "x": 0.812,
+     "y": 0.711,
+     "angle_deg": 112
+    },
+    {
+     "x": 0.864,
+     "y": 0.717,
+     "angle_deg": 129
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "low",
+ "notes": "Laid out on the developer's published rendering of the central plaza, a perspective rather than a plan. The dining area is an estimate of about 55 m² (600 ft²) read from the tables and people in view; only part of it is in frame. It sits under the open-framed roof and the floors above, so partly covered: Tungsten Series II 4000W surface-mounted to the slab edge and columns above the tables, aimed down. The laneway alfresco is not in this view and is not laid out. Gold Coast heating evenings treated as mild. Heater angle = direction the heater faces, 0 = image right, 90 = image down."
+}

@@ -1,0 +1,85 @@
+{
+ "id": "miami-st-regis-bahia-mar-club",
+ "name": "The St. Regis Residences, Bahia Mar and The Bahia Mar Club",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-st-regis-bahia-mar-club.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://floridayimby.com/wp-content/uploads/2026/10/Related_Group-Bahia_Mar-05-Bar-01-DISCLAIMER-scaled.jpeg",
+ "image_page_url": "https://floridayimby.com/2026/10/plans-revealed-for-one-acre-bahia-mar-club-at-st-regis-residences-in-fort-lauderdale.html",
+ "image_credit": "Bahia Mar Club outdoor bar and dining pavilion, artist's conceptual rendering (Related Group), via Florida YIMBY",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Covered bar and dining pavilion by the pool",
+   "polygon": [
+    [
+     0.2264,
+     0.7
+    ],
+    [
+     0.3558,
+     0.65
+    ],
+    [
+     1,
+     0.6438
+    ],
+    [
+     1,
+     0.75
+    ],
+    [
+     0.4269,
+     0.75
+    ],
+    [
+     0.2264,
+     0.7063
+    ]
+   ],
+   "area_ft2": 600,
+   "area_basis": "estimate",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II Coastal 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 5,
+   "calc": "600 ÷ (130 × 1.1 × 1.0) = 4.2 → 5",
+   "mount": "ceiling recessed",
+   "heaters": [
+    {
+     "x": 0.3752,
+     "y": 0.45,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4916,
+     "y": 0.4525,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.608,
+     "y": 0.455,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7245,
+     "y": 0.4575,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8538,
+     "y": 0.46,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 5,
+ "confidence": "low",
+ "notes": "Rendering of the club's poolside bar and dining pavilion (cantilevered roof over a 10-seat table, outdoor kitchen and bar counter). Area is an estimate from the furniture (about 40 × 15 ft under the roof). Marina-front site in Fort Lauderdale, so the Coastal variant, recessed in the soffit along the seating. The lap pool deck, fire-pit terrace and courtside gallery are other zones, not sized here. Indicative layout, not a design."
+}

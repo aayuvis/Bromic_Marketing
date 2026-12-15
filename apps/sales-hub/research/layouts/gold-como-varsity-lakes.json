@@ -1,0 +1,82 @@
+{
+ "id": "gold-como-varsity-lakes",
+ "name": "COMO, Varsity Lakes (Red & Co)",
+ "city": "gold-coast",
+ "market": "au",
+ "image": "gold-como-varsity-lakes.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://images.ctfassets.net/8pr762qjocl3/1hR0xKBssexS3kfJh0y2Bm/7e5985a12a5b92a75c0c3ad0f9db3501/Red_Co_COMO_HERO.jpg",
+ "image_page_url": "https://www.theurbandeveloper.com/articles/red-and-co-makes-gold-coast-debut-with-aud250m-lifestyle-led-como-at-varsity-lakes-raptis-waterpoint",
+ "image_credit": "COMO rooftop pool render, Red & Co (via The Urban Developer)",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Rooftop wellness deck: lounge terrace along the lap pool",
+   "polygon": [
+    [
+     0,
+     0.22
+    ],
+    [
+     0.9783,
+     0.22
+    ],
+    [
+     0.9783,
+     0.3967
+    ],
+    [
+     0,
+     0.3967
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 6,
+   "calc": "700 ÷ (143 × 0.85 × 1.0) = 5.8 → 6",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.0815,
+     "y": 0.2133,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2446,
+     "y": 0.2133,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4076,
+     "y": 0.2133,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5707,
+     "y": 0.2133,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7337,
+     "y": 0.2133,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8967,
+     "y": 0.2133,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 6,
+ "confidence": "low",
+ "notes": "Top-down render of the rooftop wellness deck with the 25 m lap pool (published). The lounge terrace between the planter and the pool is about 25 m × 2.6 m; area is an estimate from the pool length, as the render is cropped and carries no scale. Open to the sky, so Platinum 4500W on slim posts in the planter line, aimed over the loungers and daybeds. The sauna and plunge terrace is not in this render."
+}

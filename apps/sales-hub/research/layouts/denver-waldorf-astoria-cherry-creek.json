@@ -1,0 +1,148 @@
+{
+ "id": "denver-waldorf-astoria-cherry-creek",
+ "name": "Waldorf Astoria Residences Denver Cherry Creek",
+ "city": "denver",
+ "market": "us",
+ "image": "denver-waldorf-astoria-cherry-creek.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://stories-editor.hilton.com/wp-content/uploads/2024/10/Waldorf-Astoria-Residences-Denver-Cherry-Creek-Rooftop-Lounge.jpg",
+ "image_page_url": "https://stories.hilton.com/releases/pmg-hilton-announce-waldorf-astoria-residences-in-colorado",
+ "image_credit": "Rooftop Lounge rendering, Waldorf Astoria Residences Denver Cherry Creek (PMG / Hilton press release)",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Fire-pit lounge under the canopy ring",
+   "polygon": [
+    [
+     0.1286,
+     0.6994
+    ],
+    [
+     0.3143,
+     0.625
+    ],
+    [
+     0.7714,
+     0.625
+    ],
+    [
+     0.8214,
+     0.8333
+    ],
+    [
+     0.7857,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     0.7738
+    ]
+   ],
+   "area_ft2": 700,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 7,
+   "calc": "700 ÷ (160 × 1.0 × 0.7) = 6.2 → 7",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.1071,
+     "y": 0.1786,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.2143,
+     "y": 0.2604,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.3,
+     "y": 0.3199,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.4429,
+     "y": 0.3393,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.5714,
+     "y": 0.3393,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.7143,
+     "y": 0.3155,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.8214,
+     "y": 0.2232,
+     "angle_deg": 30
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Dining table (right)",
+   "polygon": [
+    [
+     0.8,
+     0.6101
+    ],
+    [
+     1,
+     0.6101
+    ],
+    [
+     1,
+     0.8036
+    ],
+    [
+     0.8071,
+     0.7738
+    ]
+   ],
+   "area_ft2": 250,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 0.7,
+   "count": 3,
+   "calc": "250 ÷ (130 × 1.0 × 0.7) = 2.7 → 3",
+   "mount": "surface",
+   "heaters": [
+    {
+     "x": 0.85,
+     "y": 0.3304,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.9214,
+     "y": 0.2976,
+     "angle_deg": 30
+    },
+    {
+     "x": 0.9786,
+     "y": 0.2649,
+     "angle_deg": 30
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 10,
+ "confidence": "low",
+ "notes": "Press rendering of the rooftop lounge: fire-pit seating under a ring-shaped canopy open at the centre, with a dining table on the right. No scale: the lounge is estimated at about 700 ft² and the dining area at about 250 ft². Both partly covered: Tungsten surface-mounted to the underside of the canopy ring, angled in to the seating. Denver evenings taken as cold. The rooftop pool and private balconies are not shown, so they are not sized."
+}

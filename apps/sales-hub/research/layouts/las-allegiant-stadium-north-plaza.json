@@ -1,0 +1,160 @@
+{
+ "id": "las-allegiant-stadium-north-plaza",
+ "name": "Allegiant Stadium North Plaza",
+ "city": "las-vegas",
+ "market": "us",
+ "image": "las-allegiant-stadium-north-plaza.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://static.clubs.nfl.com/image/upload/t_photogallery_2x/f_png/raiders/lsxpuczghnblkqsi6rsr.png",
+ "image_page_url": "https://www.raiders.com/photos/photos-a-look-at-the-allegiant-stadium-north-entry-plaza-project",
+ "image_credit": "Rendering: Las Vegas Raiders / Grimshaw, published on raiders.com",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "North Plaza event deck (fan games and food stalls, foreground)",
+   "polygon": [
+    [
+     0.4,
+     0.4177
+    ],
+    [
+     0.8429,
+     0.3797
+    ],
+    [
+     1,
+     0.6076
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.4,
+     1
+    ],
+    [
+     0.3357,
+     0.6582
+    ]
+   ],
+   "area_ft2": 2000,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 20,
+   "calc": "2000 ÷ (143 × 0.85 × 0.85) = 19.4 → 20",
+   "mount": "post (portable or fixed pole)",
+   "heaters": [
+    {
+     "x": 0.4571,
+     "y": 0.5949,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5357,
+     "y": 0.5949,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6143,
+     "y": 0.5949,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6929,
+     "y": 0.5949,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7714,
+     "y": 0.5949,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.85,
+     "y": 0.5949,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9214,
+     "y": 0.5949,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4286,
+     "y": 0.7468,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5071,
+     "y": 0.7468,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5857,
+     "y": 0.7468,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6643,
+     "y": 0.7468,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7429,
+     "y": 0.7468,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8214,
+     "y": 0.7468,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.9,
+     "y": 0.7468,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.4571,
+     "y": 0.8924,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.5429,
+     "y": 0.8924,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.6286,
+     "y": 0.8924,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.7143,
+     "y": 0.8924,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8,
+     "y": 0.8924,
+     "angle_deg": 90
+    },
+    {
+     "x": 0.8857,
+     "y": 0.8924,
+     "angle_deg": 90
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 20,
+ "confidence": "low",
+ "notes": "Laid out on the Raiders' published perspective rendering of the North Entry Plaza, not a drawing; the event deck's size is not published, so the heated part is an estimate of about 2,000 ft2 of the foreground deck where the rendering shows fan games and food stalls. The plaza is open to the sky, so Platinum 4500W on posts (fixed poles or weighted bases for event days) are used; Las Vegas winter evenings are treated as cool. The elevated walkway, canopy and rideshare hub are not laid out. Heaters are for evening events from November to March; confirm power at the deck with the stadium's electrical engineer. Angle = direction the heater faces, 0 = image right, 90 = image down."
+}
