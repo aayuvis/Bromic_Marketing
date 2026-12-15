@@ -1,0 +1,139 @@
+{
+ "id": "chicago-veridian-retail-district-your-third-spot",
+ "name": "Veridian retail district (Your Third Spot)",
+ "city": "chicago",
+ "market": "us",
+ "image": "chicago-veridian-retail-district-your-third-spot.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://rebusinessonline.com/wp-content/uploads/2026/09/Your-Third-Spot.jpg",
+ "image_page_url": "https://rebusinessonline.com/your-third-spot-buttermilk-cafe-to-open-at-veridian-in-schaumburg-illinois/",
+ "image_credit": "Rendering of Your 3rd Spot at Veridian, Schaumburg, via REBusinessOnline",
+ "scale_known": false,
+ "climate": "cold",
+ "zones": [
+  {
+   "label": "Lawn patio with fire tables and shade sails (zone A)",
+   "polygon": [
+    [
+     0.0435,
+     0.7246
+    ],
+    [
+     0.5435,
+     0.7391
+    ],
+    [
+     0.6522,
+     0.7014
+    ],
+    [
+     0.9565,
+     0.6957
+    ],
+    [
+     0.9565,
+     0.8406
+    ],
+    [
+     0.5435,
+     0.8696
+    ],
+    [
+     0.0435,
+     0.8696
+    ]
+   ],
+   "area_ft2": 1615,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7,
+   "count": 15,
+   "calc": "1615 ÷ (160 × 1.0 × 0.7) = 14.4 → 15",
+   "mount": "facade wall and shade-sail posts",
+   "heaters": [
+    {
+     "x": 0.1196,
+     "y": 0.5507,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2065,
+     "y": 0.5507,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2935,
+     "y": 0.5507,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3804,
+     "y": 0.5507,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4674,
+     "y": 0.5507,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5543,
+     "y": 0.5507,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6304,
+     "y": 0.5159,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6848,
+     "y": 0.5217,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7391,
+     "y": 0.5275,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7935,
+     "y": 0.5333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8478,
+     "y": 0.5391,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9022,
+     "y": 0.5449,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6522,
+     "y": 0.6232,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7826,
+     "y": 0.6145,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9239,
+     "y": 0.6087,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 15,
+ "confidence": "low",
+ "notes": "Laid out on the operator's published rendering (a small image, so positions are indicative). No plan was found: about 150 m² of lawn patio in view is an estimate. Tungsten heaters on the brick facade above the windows and on the posts that carry the shade sails, aimed over the lounge groups; the fire tables stay. Schaumburg is treated as cold. The district plaza seating (zone B) is not sized."
+}

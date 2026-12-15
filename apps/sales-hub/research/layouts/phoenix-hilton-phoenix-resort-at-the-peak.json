@@ -1,0 +1,119 @@
+{
+ "id": "phoenix-hilton-phoenix-resort-at-the-peak",
+ "name": "Hilton Phoenix Resort at the Peak: Emberance restaurant, pool and spa",
+ "city": "phoenix-scottsdale",
+ "market": "us",
+ "image": "phoenix-hilton-phoenix-resort-at-the-peak.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://azbex.com/wp-content/uploads/2024/10/PD-Hilton-Phoenix-Resort-Renovations.jpeg",
+ "image_page_url": "https://azbex.com/planning-development/renovations-coming-to-classic-phoenix-resort/",
+ "image_credit": "Photo of the resort's pool area as published by Arizona Builder's Exchange (AZBEX) with its renovation story",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Resort pool deck, east lounge terrace (zone B; existing deck before the pool and spa works)",
+   "polygon": [
+    [
+     0.7801,
+     0.6873
+    ],
+    [
+     0.8815,
+     0.6582
+    ],
+    [
+     1,
+     0.6873
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.8734,
+     1
+    ],
+    [
+     0.846,
+     0.8727
+    ],
+    [
+     0.8835,
+     0.7727
+    ]
+   ],
+   "area_ft2": 1292,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.85,
+   "count": 11,
+   "calc": "1292 ÷ (143 × 0.85 × 1.0) = 10.6 → 11",
+   "mount": "post (between loungers)",
+   "heaters": [
+    {
+     "x": 0.8105,
+     "y": 0.7,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8612,
+     "y": 0.6818,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9169,
+     "y": 0.6818,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9726,
+     "y": 0.7,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9119,
+     "y": 0.7636,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9676,
+     "y": 0.7818,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9017,
+     "y": 0.8455,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9625,
+     "y": 0.8636,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8815,
+     "y": 0.9182,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9422,
+     "y": 0.9364,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9828,
+     "y": 0.9818,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 11,
+ "confidence": "low",
+ "notes": "Laid out on a published photo of the existing pool area (the 2026 pool and spa permit will change it; no plan of the new deck was found). The east lounge terrace in view is an estimated 120 m². Platinum heaters on posts between the loungers for cool winter evenings; Phoenix is treated as mild. The Emberance restaurant terraces (zone A) are not in this image and are not sized."
+}

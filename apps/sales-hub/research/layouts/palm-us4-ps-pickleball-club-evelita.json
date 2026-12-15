@@ -1,0 +1,74 @@
+{
+ "id": "palm-us4-ps-pickleball-club-evelita",
+ "name": "Private 16-court pickleball club, Avenida Evelita and Airport Center Dr",
+ "city": "palm-springs",
+ "market": "us",
+ "image": "palm-us4-ps-pickleball-club-evelita.jpg",
+ "image_kind": "floor plan",
+ "image_source_url": "https://destinyhosted.com/palmsdocs/2025/PLAN/20251209_1666/5924%5FITEM%5F2A%5F%2D%5FPCSR%5FDP%2D2024%2D0007%5F12%2D9%2D25%5FPIckleball%5FPark.pdf",
+ "image_page_url": "https://thepalmspringspost.com/planning-commission-approves-16-court-private-pickleball-complex-near-airport/",
+ "image_credit": "Concession 2nd Level plan (1/4 in = 1 ft), Mark Stuart Architect, in the Palm Springs Planning Commission staff report for DP-2024-0007 (9 Dec 2025, p. 103); cropped to the second level",
+ "scale_known": true,
+ "image_width_ft": 96,
+ "image_height_ft": 40,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Second-floor covered viewing balcony (under the hip roof)",
+   "polygon": [
+    [
+     0.2286,
+     0.2024
+    ],
+    [
+     0.4486,
+     0.2024
+    ],
+    [
+     0.4486,
+     0.7376
+    ],
+    [
+     0.2286,
+     0.7376
+    ]
+   ],
+   "area_ft2": 436,
+   "area_basis": "dimensions on the plan (20'-10\" x 20'-11\")",
+   "cover": "covered",
+   "model": "Tungsten Smart-Heat Electric Series II 4000W",
+   "coverage_ft2": 130,
+   "factor": 1.1,
+   "count": 4,
+   "calc": "436 ÷ (130 × 1.1 × 1.0) = 3.0 → 4",
+   "mount": "ceiling (under the roof)",
+   "heaters": [
+    {
+     "x": 0.2857,
+     "y": 0.3345,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3929,
+     "y": 0.3345,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2857,
+     "y": 0.6089,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3929,
+     "y": 0.6089,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 4,
+ "confidence": "high",
+ "notes": "Laid out on the architect's second-level plan from the Planning Commission staff report; the balcony's dimensions (20'-10\" x 20'-11\", about 436 ft²) are printed on the plan, and the staff report calls it an open, covered viewing terrace. Four Tungsten heaters in the ceiling over the three table groups. Palm Springs is treated as mild; heat is for winter evenings of league play. The ground-floor outdoor area by the stair and the courtside seating are not sized."
+}

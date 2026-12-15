@@ -1,0 +1,91 @@
+{
+ "id": "greek-cee-mitsis-grand-hotel-rhodes",
+ "name": "Mitsis Grand Hotel Rhodes",
+ "city": "greek-islands",
+ "market": "cee",
+ "image": "greek-cee-mitsis-grand-hotel-rhodes.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://media.mitsishotels.com/uploads/2026/04/19_2.jpg",
+ "image_page_url": "https://www.mitsis.com/en/grand-hotel",
+ "image_credit": "Rendering 'Courtyard Pool Bar', Mitsis Grand Hotel Rhodes, Mitsis Hotels",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Courtyard pool bar seating under the timber canopies (zone B, F&B terrace)",
+   "polygon": [
+    [
+     0,
+     0.6042
+    ],
+    [
+     0.5,
+     0.6125
+    ],
+    [
+     1,
+     0.6333
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "area_ft2": 646,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Tungsten Smart-Heat Electric Series II 3000W",
+   "coverage_ft2": 100,
+   "factor": 1,
+   "count": 7,
+   "calc": "646 ÷ (100 × 1.0 × 1.0) = 6.5 → 7",
+   "mount": "under the timber canopies",
+   "heaters": [
+    {
+     "x": 0.1,
+     "y": 0.2083,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2167,
+     "y": 0.225,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3,
+     "y": 0.2,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3917,
+     "y": 0.2208,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5,
+     "y": 0.2333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6083,
+     "y": 0.2167,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9583,
+     "y": 0.1875,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 7,
+ "confidence": "low",
+ "notes": "Laid out on the hotel's published interior-design rendering of the courtyard pool bar; a close perspective, so the heaters are drawn on the undersides of the two timber canopies above the bar and tables. No plan was found: about 60 m² of seating under the slatted canopies is an estimate. Rhodes is treated as mild; heat extends the shoulder seasons. The residence balconies (zone A) are not in this image and are not sized."
+}

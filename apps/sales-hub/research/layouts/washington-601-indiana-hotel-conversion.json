@@ -1,0 +1,100 @@
+{
+ "id": "washington-601-indiana-hotel-conversion",
+ "name": "601 Indiana Avenue NW office-to-hotel conversion",
+ "city": "washington-dc",
+ "market": "us",
+ "image": "washington-601-indiana-hotel-conversion.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://assets.urbanturf.com/dc/images/blog/2024/12/601-indiana-plaza.jpg",
+ "image_page_url": "https://dc.urbanturf.com/articles/blog/122-key_office-to-hotel_conversion_planned_along_indiana_avenue/22997",
+ "image_credit": "Rendering of the Indiana Avenue plaza at 601 Indiana Avenue NW, via UrbanTurf",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Café terrace along the hotel front (zone A; permit: 40 exterior seats)",
+   "polygon": [
+    [
+     0.3583,
+     0.4842
+    ],
+    [
+     0.5167,
+     0.4511
+    ],
+    [
+     0.75,
+     0.4511
+    ],
+    [
+     0.75,
+     0.5143
+    ],
+    [
+     0.5167,
+     0.5218
+    ],
+    [
+     0.3583,
+     0.5293
+    ]
+   ],
+   "area_ft2": 800,
+   "area_basis": "40 permitted seats x 20 ft² a seat",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 8,
+   "calc": "800 ÷ (143 × 0.85 × 0.85) = 7.7 → 8",
+   "mount": "facade wall, posts beyond the facade",
+   "heaters": [
+    {
+     "x": 0.3917,
+     "y": 0.3835,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4417,
+     "y": 0.3789,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4917,
+     "y": 0.3759,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5417,
+     "y": 0.3759,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5875,
+     "y": 0.3835,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6208,
+     "y": 0.394,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6667,
+     "y": 0.4211,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7167,
+     "y": 0.4286,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 8,
+ "confidence": "medium",
+ "notes": "Laid out on the published rendering of the redesigned plaza. The DC building permit gives 40 exterior seats, so the café terrace is sized at 40 x 20 ft² = 800 ft². Platinum heaters on the hotel facade above the tables and on slim posts where the seating runs past the building. Washington is treated as cool. The wider plaza (zone B) is not sized."
+}

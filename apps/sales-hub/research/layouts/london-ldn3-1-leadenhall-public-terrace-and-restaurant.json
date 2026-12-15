@@ -1,0 +1,152 @@
+{
+ "id": "london-ldn3-1-leadenhall-public-terrace-and-restaurant",
+ "name": "1 Leadenhall public terrace and restaurant",
+ "city": "london",
+ "market": "uk",
+ "image": "london-ldn3-1-leadenhall-public-terrace-and-restaurant.jpg",
+ "image_kind": "photo",
+ "image_source_url": "https://www.makearchitects.com/wp-content/uploads/2025/BGRE-One-Leadenhall-Hufton-Crow-8-scaled.jpg",
+ "image_page_url": "https://www.makearchitects.com/media/news-events/makes-one-leadenhall-reaches-practical-completion/",
+ "image_credit": "Photo © Hufton+Crow, via Make Architects (1 Leadenhall, level 4 public terrace)",
+ "scale_known": false,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "4th-floor public terrace (paved walks between the planting, visible part)",
+   "polygon": [
+    [
+     0,
+     0.7687
+    ],
+    [
+     0.3,
+     0.7505
+    ],
+    [
+     0.5,
+     0.7324
+    ],
+    [
+     0.7143,
+     0.7252
+    ],
+    [
+     0.8929,
+     0.7614
+    ],
+    [
+     0.6786,
+     0.7977
+    ],
+    [
+     0.5429,
+     0.8992
+    ],
+    [
+     0.2143,
+     0.8811
+    ],
+    [
+     0,
+     0.8412
+    ]
+   ],
+   "area_ft2": 1615,
+   "area_basis": "estimate",
+   "cover": "open",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 0.7225,
+   "count": 16,
+   "calc": "1615 ÷ (143 × 0.85 × 0.85) = 15.6 → 16",
+   "mount": "post (planter edge)",
+   "heaters": [
+    {
+     "x": 0.0429,
+     "y": 0.7832,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1071,
+     "y": 0.7796,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.1714,
+     "y": 0.7759,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2357,
+     "y": 0.7723,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3,
+     "y": 0.7687,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3714,
+     "y": 0.7614,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4429,
+     "y": 0.7542,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5143,
+     "y": 0.7469,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5857,
+     "y": 0.7411,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.6571,
+     "y": 0.736,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7286,
+     "y": 0.7339,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8,
+     "y": 0.7469,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5857,
+     "y": 0.8049,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.5429,
+     "y": 0.8557,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4286,
+     "y": 0.8702,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3,
+     "y": 0.8629,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 16,
+ "confidence": "low",
+ "notes": "Laid out on a completion photograph of the level-4 public terrace; the photo is in perspective, so positions are indicative only. No plan or published terrace area was found: 150 m² of paved walk in view is an estimate. Heaters are Platinum on slim posts at the planter edges (the terrace is open to the sky and a high, exposed City roof; Platinum suits wind). The restaurant terrace (zone B in the pipeline) is not in this image and is not sized. London is treated as cool."
+}

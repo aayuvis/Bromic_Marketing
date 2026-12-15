@@ -1,0 +1,120 @@
+{
+ "id": "miami-bvlgari-hotel-miami-beach",
+ "name": "Bvlgari Hotel Miami Beach",
+ "city": "miami",
+ "market": "us",
+ "image": "miami-bvlgari-hotel-miami-beach.jpg",
+ "image_kind": "rendering",
+ "image_source_url": "https://hoteldesigns.net/wp-content/uploads/2020/12/BH-MIAMI-3.jpg",
+ "image_page_url": "https://hoteldesigns.net/industry-news/bvlgari-hotels-to-open-debut-property-in-the-us",
+ "image_credit": "Rendering of Bvlgari Hotel Miami Beach (Antonio Citterio Patricia Viel), Bvlgari Hotels & Resorts, via Hotel Designs",
+ "scale_known": false,
+ "climate": "mild",
+ "zones": [
+  {
+   "label": "Garden dining terrace beside the pool pavilion (umbrellas and pergola)",
+   "polygon": [
+    [
+     0.7123,
+     0.7929
+    ],
+    [
+     0.8904,
+     0.7575
+    ],
+    [
+     1,
+     0.8
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0.8192,
+     1
+    ],
+    [
+     0.7466,
+     0.9062
+    ]
+   ],
+   "area_ft2": 1615,
+   "area_basis": "estimate",
+   "cover": "partly covered",
+   "model": "Platinum Smart-Heat Electric 4500W",
+   "coverage_ft2": 143,
+   "factor": 1,
+   "count": 12,
+   "calc": "1615 ÷ (143 × 1.0 × 1.0) = 11.3 → 12",
+   "mount": "post (between tables) and pergola",
+   "heaters": [
+    {
+     "x": 0.7671,
+     "y": 0.8319,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8356,
+     "y": 0.8053,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9041,
+     "y": 0.7965,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9726,
+     "y": 0.8177,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.7945,
+     "y": 0.8938,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8699,
+     "y": 0.8761,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9452,
+     "y": 0.8673,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8219,
+     "y": 0.9558,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8973,
+     "y": 0.9381,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9726,
+     "y": 0.9292,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.8767,
+     "y": 0.9912,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.9589,
+     "y": 0.9823,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 12,
+ "confidence": "low",
+ "notes": "Laid out on the hotel's published rendering. No plan was found: the dining terrace in view (about 150 m², shaded by umbrellas and a pergola) is an estimate. Miami Beach is treated as mild; heat is for the few cool winter evenings, so Platinum on slim posts between the tables, with the Affinity dimmer to run them low. The pool cabanas in the foreground are not sized. The rendering dates from the 2020 announcement and the design may have changed."
+}
