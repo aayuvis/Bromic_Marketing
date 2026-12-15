@@ -1,0 +1,354 @@
+{
+ "id": "london-ldn3-coq-d-argent-at-one-millennium-bridge",
+ "name": "Coq D'Argent at One Millennium Bridge",
+ "city": "london",
+ "market": "uk",
+ "image": "london-ldn3-coq-d-argent-at-one-millennium-bridge.jpg",
+ "image_kind": "roof landscape plan",
+ "image_source_url": "https://democracy.cityoflondon.gov.uk/documents/s135630/200625_Committee%20Presentation_Rev%20I_LR_Red.pdf",
+ "image_page_url": "https://democracy.cityoflondon.gov.uk/documents/s135630/200625_Committee%20Presentation_Rev%20I_LR_Red.pdf",
+ "image_credit": "Roof level landscaping plan, committee presentation (Piercy & Company / Andy Sturgeon Design), City of London Planning and Transportation Committee, June 2020, p. 22",
+ "scale_known": true,
+ "image_width_ft": 589.1,
+ "image_height_ft": 416.6,
+ "climate": "cool",
+ "zones": [
+  {
+   "label": "Restaurant terrace, west dining",
+   "polygon": [
+    [
+     0.2357,
+     0.4293
+    ],
+    [
+     0.3,
+     0.4293
+    ],
+    [
+     0.3,
+     0.6162
+    ],
+    [
+     0.2714,
+     0.6162
+    ],
+    [
+     0.2464,
+     0.6263
+    ],
+    [
+     0.2357,
+     0.6061
+    ]
+   ],
+   "area_ft2": 2979,
+   "area_basis": "scaled from the plan (calibrated to the published 375 m2 public area)",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7225,
+   "count": 26,
+   "calc": "2979 ÷ (160 × 0.85 × 0.85) = 25.8 → 26",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.245,
+     "y": 0.4424,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2629,
+     "y": 0.4424,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2814,
+     "y": 0.4424,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2993,
+     "y": 0.4424,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.245,
+     "y": 0.4677,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2629,
+     "y": 0.4677,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2814,
+     "y": 0.4677,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2993,
+     "y": 0.4677,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.245,
+     "y": 0.4939,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2629,
+     "y": 0.4939,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2814,
+     "y": 0.4939,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2993,
+     "y": 0.4939,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.245,
+     "y": 0.5192,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2629,
+     "y": 0.5192,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2814,
+     "y": 0.5192,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2993,
+     "y": 0.5192,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.245,
+     "y": 0.5455,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2629,
+     "y": 0.5455,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2814,
+     "y": 0.5455,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2993,
+     "y": 0.5455,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.245,
+     "y": 0.5707,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2629,
+     "y": 0.5707,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2814,
+     "y": 0.5707,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2993,
+     "y": 0.5707,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.245,
+     "y": 0.597,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.2629,
+     "y": 0.597,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  },
+  {
+   "label": "Restaurant terrace, central dining",
+   "polygon": [
+    [
+     0.3607,
+     0.4444
+    ],
+    [
+     0.4857,
+     0.4444
+    ],
+    [
+     0.4643,
+     0.5051
+    ],
+    [
+     0.4214,
+     0.5354
+    ],
+    [
+     0.4,
+     0.5657
+    ],
+    [
+     0.3607,
+     0.5657
+    ]
+   ],
+   "area_ft2": 2682,
+   "area_basis": "scaled from the plan (calibrated to the published 375 m2 public area)",
+   "cover": "open",
+   "model": "Tungsten Smart-Heat Electric Series II 6000W",
+   "coverage_ft2": 160,
+   "factor": 0.7225,
+   "count": 24,
+   "calc": "2682 ÷ (160 × 0.85 × 0.85) = 23.2 → 24",
+   "mount": "post",
+   "heaters": [
+    {
+     "x": 0.37,
+     "y": 0.4566,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3871,
+     "y": 0.4566,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4057,
+     "y": 0.4566,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4229,
+     "y": 0.4566,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4414,
+     "y": 0.4566,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4586,
+     "y": 0.4566,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4771,
+     "y": 0.4566,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.37,
+     "y": 0.4828,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3871,
+     "y": 0.4828,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4057,
+     "y": 0.4828,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4229,
+     "y": 0.4828,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4414,
+     "y": 0.4828,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4586,
+     "y": 0.4828,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.37,
+     "y": 0.5071,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3871,
+     "y": 0.5071,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4057,
+     "y": 0.5071,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4229,
+     "y": 0.5071,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4414,
+     "y": 0.5071,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4586,
+     "y": 0.5071,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.37,
+     "y": 0.5333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.3871,
+     "y": 0.5333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4057,
+     "y": 0.5333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.4229,
+     "y": 0.5333,
+     "angle_deg": 0
+    },
+    {
+     "x": 0.37,
+     "y": 0.5576,
+     "angle_deg": 0
+    }
+   ],
+   "controls": "Affinity Smart-Heat Dimmer + Bromic Smart-Heat app",
+   "seats": null
+  }
+ ],
+ "total_heaters": 50,
+ "confidence": "medium",
+ "notes": "The 2020 committee presentation's roof landscaping plan shows the restaurant's two dining areas (tables with umbrellas) beside the 375 m2 public terrace; NLA gives the restaurant terrace as 570 m2. The plan has no scale bar, so it was calibrated to the published 375 m2 public area: the two dining areas then measure about 277 m2 and 249 m2 (526 m2, close to the published 570 m2). The as-built layout may differ from the 2020 plan. Open to the sky (umbrellas are not cover); London evenings taken as cool. Heaters on posts between the tables, positions indicative; umbrellas should be furled when heaters are on or heaters set to their sides. Indicative only."
+}
