@@ -96,12 +96,12 @@
     {
       "id": "p03",
       "rank": 3,
-      "title": "Sell the heater with its controls, never a wall switch",
+      "title": "Sell the heater with its controls",
       "impact": "High",
       "effort": "Low",
       "owner": "Digital marketing · Product team",
-      "why": "A manual wall switch is offered as a control option on Tungsten and Platinum pages, /controls/ and /builders/; the app has three names, scenes are never explained, and an editor's note \"[be sure to link to the switches]\" is live on the app page.",
-      "fix": "Lead every product page with Affinity On/Off or Dimmer (Eclipse controller for Eclipse) and the Bromic Smart-Heat app; drop the wall switch from control options; one app name; explain zones and scenes with on and off times; remove the editor note.",
+      "why": "The app has three names, scenes are never explained, and legacy and wireless controls are still named on collection and product pages.",
+      "fix": "Lead every product page with Affinity On/Off or Dimmer (Eclipse controller for Eclipse) and the Bromic Smart-Heat app; one app name; explain zones and scenes with on and off times.",
       "urls": [
         "https://www.bromic.com/controls/"
       ]
@@ -147,12 +147,12 @@
     {
       "id": "p07",
       "rank": 7,
-      "title": "Close the US buyer path",
+      "title": "Phone, hours and the Series II warranty",
       "impact": "High",
       "effort": "Medium",
       "owner": "Sales · Digital marketing",
-      "why": "Prices show on every product page, but there is no where-to-buy page or dealer locator (/where-to-buy/ is a 404), only Talk to Sales; no phone, address or hours appear in the header, footer or Organization schema; the warranty page does not cover Select or Coastal.",
-      "fix": "Add a where-to-buy or dealer locator (or \"Buy from\" links per product), the phone and hours sitewide and in the schema, and the Series II warranty on the warranty page.",
+      "why": "No phone, address or hours appear in the header, footer or Organization schema; the warranty page does not cover Select or Coastal.",
+      "fix": "Add the phone and hours sitewide and in the schema, and the Series II warranty on the warranty page.",
       "urls": [
         "https://www.bromic.com/warranty/"
       ]
@@ -244,17 +244,6 @@
     },
     {
       "severity": "high",
-      "area": "brand",
-      "url": "https://www.bromic.com/product/manual-wall-switch/ ; /controls/ ; Tungsten and Platinum product pages ; /builders/",
-      "finding": "Manual Wall Switch is presented as a control option for all Tungsten and Platinum heaters.",
-      "evidence": "Manual Wall Switch page: 'All Tungsten and Platinum models in both gas and electric', 'no app or connected system required'; listed in 'Control Options' on Select, Coastal, Platinum Gas pages.",
-      "fix": "Owner decision: lead every heater page with Affinity Smart-Heat controllers + app; remove the wall switch from heater 'Control Options' and hub lists (keep only a support/legacy page if it must stay).",
-      "src": "site",
-      "id": "e008",
-      "topic": "p03"
-    },
-    {
-      "severity": "high",
       "area": "content",
       "url": "https://www.bromic.com/blog/do-patio-heaters-work/",
       "finding": "Blog body links point to pim.bromic.com, which returns 401 to the public.",
@@ -296,39 +285,6 @@
       "src": "factcheck",
       "id": "e059",
       "topic": "p04"
-    },
-    {
-      "severity": "high",
-      "area": "fact check",
-      "url": "https://www.bromic.com/controls/",
-      "finding": "Site says: Manual Wall Switch Series offers 'dependable on/off operation' when smart controls aren't required",
-      "evidence": "Our data: Never recommend a manual or wall switch (owner, 29 Nov 2026)",
-      "fix": "Correct the page to match the product data, or confirm the change with the Product team.",
-      "src": "factcheck",
-      "id": "e067",
-      "topic": "p03"
-    },
-    {
-      "severity": "high",
-      "area": "fact check",
-      "url": "https://www.bromic.com/product/tungsten-smart-heat-electric-select-2/",
-      "finding": "Site says: Controls: 'Affinity On/Off; Affinity Dimmer; Manual Wall Switch' (also Coastal, Tungsten Series I, Platinum Electric, Marine, Gas pages)",
-      "evidence": "Our data: Controls are Affinity + app; never recommend a manual switch",
-      "fix": "Correct the page to match the product data, or confirm the change with the Product team.",
-      "src": "factcheck",
-      "id": "e068",
-      "topic": "p03"
-    },
-    {
-      "severity": "high",
-      "area": "fact check",
-      "url": "https://www.bromic.com/affinity-smart-heat-app/",
-      "finding": "Site says: Manual wall switches offered as alternative; FAQ placeholder '[be sure to link to the switches]'",
-      "evidence": "Our data: Never recommend manual switches",
-      "fix": "Correct the page to match the product data, or confirm the change with the Product team.",
-      "src": "factcheck",
-      "id": "e069",
-      "topic": "p03"
     },
     {
       "severity": "high",
@@ -406,17 +362,6 @@
       "src": "products",
       "id": "e031",
       "topic": "p01"
-    },
-    {
-      "severity": "high",
-      "area": "ux",
-      "url": "https://www.bromic.com/talk-to-sales/ ; https://www.bromic.com/where-to-buy/ ; product pages",
-      "finding": "Prices are shown on every product page but there is no way to buy or find a dealer.",
-      "evidence": "/products/ lists 53 USD prices; product CTAs are 'Talk to Sales'/'View it in 3D' only; /where-to-buy/ returns 404; talk-to-sales names 'Dealer Networks' as a topic with no locator.",
-      "fix": "Add a dealer/where-to-buy locator (by ZIP) and a 'Find a dealer' CTA beside every price.",
-      "src": "site",
-      "id": "e007",
-      "topic": "p07"
     },
     {
       "severity": "medium",
@@ -1346,9 +1291,9 @@
       "severity": "medium",
       "area": "accuracy",
       "url": "https://www.bromic.com/builders/",
-      "finding": "Builders page promises 'On/Off remotes'; Affinity has no physical remote, and Manual Wall Switch is listed among controls.",
+      "finding": "Builders page promises 'On/Off remotes'; Affinity has no physical remote.",
       "evidence": "'With options ranging from simple On/Off remotes and dimmer controls...'; 'Manual Wall Switch'",
-      "fix": "Describe Affinity On/Off or Dimmer controllers with the Bromic Smart-Heat app; drop the remote wording and the wall switch link.",
+      "fix": "Describe Affinity On/Off or Dimmer controllers with the Bromic Smart-Heat app; drop the remote wording.",
       "topic": "p03",
       "id": "r22",
       "first_seen": "2026-12-10"
@@ -2437,32 +2382,6 @@
         "kpi": "Referring domains; press mentions; stats-page entrances",
         "depends": "Marketing sign-off on figures",
         "rank": 2
-      },
-      {
-        "id": "g14",
-        "wave": "C",
-        "title": "Where To Buy, Dealer Pages And Local Search",
-        "type": "Local",
-        "owner": "Sales · Digital marketing",
-        "what": [
-          "A dealer locator by ZIP code, a page per authorised dealer or showroom with products on display, and Google Business Profiles for Bromic's own US locations.",
-          "Co-marketing pages with pergola and shade partners that link both ways."
-        ],
-        "why": "Buyers search \"outdoor heaters near me\" and \"patio heater showroom\"; local results go to businesses with a location page and profile. Prices without a buy path send that demand elsewhere.",
-        "families": [
-          "new: outdoor heaters near me / dealer"
-        ],
-        "assets": [
-          "Retail Hub one-pagers",
-          "Pergola channel guide"
-        ],
-        "impact": 4,
-        "confidence": 3,
-        "effort": 3,
-        "score": 4,
-        "kpi": "Locator searches; dealer-page entrances; calls and direction requests",
-        "depends": "Phase 1: where-to-buy decision",
-        "rank": 3
       },
       {
         "id": "g19",
@@ -4726,12 +4645,6 @@
         "evidence": "Series I: 'Tungsten Smart-Heat® Electric Select delivers targeted radiant heat'; 'Find answers to common questions about the Eclipse Smart-Heat® Electric Freestanding heater'; collection cards: Electric, Freestanding, Gas only",
         "prev": "still"
       },
-      "e008": {
-        "status": "still",
-        "now": "The Manual Wall Switch page still claims compatibility with all Tungsten and Platinum models and says no app is needed. The switch is still in Control Options on the Coastal, Platinum Electric, Marine and Gas pages, and it is still listed on /controls/ and /builders/.",
-        "evidence": "'All Tungsten and Platinum models in both gas and electric are compatible'; 'without the need for an app or connected control system'; Coastal 'Affinity On/Off; Affinity Dimmer; Manual Wall Switch'; Gas 'Affinity Smart-Heat® On/Off Controller; Manual Wall Switch'",
-        "prev": "still"
-      },
       "e003": {
         "status": "fixed",
         "now": "The post body still has no links to pim.bromic.com or staging; those hosts appear only in JSON-LD (covered by e001).",
@@ -4755,24 +4668,6 @@
         "now": "Spec table and FAQ say IPX5; the overview paragraph still says IPX4.",
         "evidence": "'IP Rating IPX5'; FAQ 'has an IPX5 water ingress protection rating'; overview 'with an IPX4 rating for outdoor use'",
         "prev": "partly"
-      },
-      "e067": {
-        "status": "still",
-        "now": "/controls/ still promotes the Manual Wall Switch Series.",
-        "evidence": "'the Manual Wall Switch Series provides dependable on/off operation'; link 'MANUAL WALL SWITCHES'",
-        "prev": "still"
-      },
-      "e068": {
-        "status": "still",
-        "now": "Select Control Options still include Manual Wall Switch on all four models, as do Coastal, Series I and Tungsten Gas.",
-        "evidence": "Select/Coastal/Series I 'Affinity On/Off; Affinity Dimmer; Manual Wall Switch'; Gas 500 'Affinity On/Off Controller; Manual Wall Switch'",
-        "prev": "still"
-      },
-      "e069": {
-        "status": "still",
-        "now": "The app page FAQ still offers manual switches as an alternative, twice, and the editor note is still live.",
-        "evidence": "'Alternatively, you can choose to install manual switches as an alternative to the App based controls [be sure to link to the switches].'",
-        "prev": "still"
       },
       "e080": {
         "status": "still",
@@ -4815,12 +4710,6 @@
         "now": "Technical Resources files and the Affinity controls catalogue on /controls/ are now on www.bromic.com, but the old staging catalogue URL still answers 200 (no 301, not blocked).",
         "evidence": "/controls/ 'DOWNLOAD CATALOG' https://www.bromic.com/wp-content/uploads/2026/08/Bromic-affinity-smart-heat-control-system-2026.pdf; https://pim-stg.454.agency/wp-content/uploads/2026/05/2026-Bromic-Product-Catalog.pdf HTTP 200",
         "prev": "partly"
-      },
-      "e007": {
-        "status": "still",
-        "now": "Prices are shown on /outdoor-heaters/ and product pages, but the Select page offers only View it in 3D and Talk to Sales; /where-to-buy/ is 404; talk-to-sales lists 'Dealer Networks' with no locator.",
-        "evidence": "Select '$923.00 – $1,309.00'; CTAs 'View it in 3D', 'Talk to Sales'; 'Find a dealer': not found; /where-to-buy/ HTTP 404",
-        "prev": "still"
       },
       "e042": {
         "status": "still",
@@ -7320,17 +7209,6 @@
       "url": ""
     },
     {
-      "id": "d3-1",
-      "kind": "Deep dive",
-      "severity": "high",
-      "area": "The US Buyer",
-      "topic": "p07",
-      "finding": "Where to buy, by product and by ZIP code, or \"Buy from\" links to authorised dealers.",
-      "evidence": "Prices on every product page; Talk to Sales and the design request.; No where-to-buy or dealer locator; /where-to-buy/ is a 404.; No phone, address or hours sitewide; warranty page without Series II.; One primary CTA sends readers to a retailer's site.",
-      "fix": "Where to buy, by product and by ZIP code, or \"Buy from\" links to authorised dealers.",
-      "url": ""
-    },
-    {
       "id": "d3-2",
       "kind": "Deep dive",
       "severity": "medium",
@@ -7472,6 +7350,57 @@
       "evidence": "",
       "fix": "Carry the US fixes into bromic.com.au: schema host, sitemap, controls, product facts and the AI crawler policy.",
       "url": ""
+    }
+  ],
+  "dropped": [
+    {
+      "id": "e008",
+      "kind": "Finding",
+      "finding": "Manual Wall Switch is presented as a control option for all Tungsten and Platinum heaters.",
+      "dropped_on": "2026-12-16",
+      "reason": "Owner, 16 Dec 2026: the manual wall switch is no longer tracked on the website list."
+    },
+    {
+      "id": "e067",
+      "kind": "Finding",
+      "finding": "Site says: Manual Wall Switch Series offers 'dependable on/off operation' when smart controls aren't required",
+      "dropped_on": "2026-12-16",
+      "reason": "Owner, 16 Dec 2026: the manual wall switch is no longer tracked on the website list."
+    },
+    {
+      "id": "e068",
+      "kind": "Finding",
+      "finding": "Site says: Controls: 'Affinity On/Off; Affinity Dimmer; Manual Wall Switch' (also Coastal, Tungsten Series I, Platinum Electric, Marine, Gas pages)",
+      "dropped_on": "2026-12-16",
+      "reason": "Owner, 16 Dec 2026: the manual wall switch is no longer tracked on the website list."
+    },
+    {
+      "id": "e069",
+      "kind": "Finding",
+      "finding": "Site says: Manual wall switches offered as alternative; FAQ placeholder '[be sure to link to the switches]'",
+      "dropped_on": "2026-12-16",
+      "reason": "Owner, 16 Dec 2026: the manual wall switch is no longer tracked on the website list."
+    },
+    {
+      "id": "e007",
+      "kind": "Finding",
+      "finding": "Prices are shown on every product page but there is no way to buy or find a dealer.",
+      "dropped_on": "2026-12-16",
+      "reason": "Owner, 16 Dec 2026: where to buy is no longer tracked on the website list."
+    },
+    {
+      "id": "d3-1",
+      "kind": "Deep dive",
+      "finding": "Where to buy, by product and by ZIP code, or \"Buy from\" links to authorised dealers.",
+      "dropped_on": "2026-12-16",
+      "reason": "Owner, 16 Dec 2026: where to buy is no longer tracked on the website list."
+    },
+    {
+      "id": "g14",
+      "kind": "Phase 2",
+      "finding": "Where To Buy, Dealer Pages And Local Search",
+      "dropped_on": "2026-12-16",
+      "reason": "Owner, 16 Dec 2026: where to buy is no longer tracked on the website list."
     }
   ]
 }
