@@ -8,7 +8,7 @@
       "Better: clear collections and categories, prices on every product, a controls row on each heater, Select and Coastal pages with the right coverage (65 / 100 / 130 / 160 ft²), a strong design-request path, and AI crawlers allowed on the US site.",
       "Carried over from the old site: structured data still points at the agency's staging host (now on every page), downloads and images are served from staging, legacy \"300/500 Series\" names, contradictory specs, unsourced statistics and no FAQ markup.",
       "New faults: Tungsten Series II is hard to find and its spec table carries Series I values, the warranty and 45° tilt are missing, test and paid landing pages are submitted for indexing, and prices show with no way to buy.",
-      "Against our rules: a manual wall switch is offered as a control option on Tungsten and Platinum pages, and Tungsten recessing is called \"flush\".",
+      "Against our rules: Tungsten recessing is called \"flush\".",
       "Errors to correct: 40 product facts conflict with Bromic's product data, from Tungsten Gas BTU to Eclipse wattage and the Marine stainless grade.",
       "bromic.com.au is still the old site and blocks the AI answer engines (GPTBot, ClaudeBot, Google-Extended); settle the policy before it relaunches."
     ]
@@ -43,13 +43,13 @@
       "area": "US buyer path",
       "old": 3,
       "new": 3,
-      "note": "Prices and Talk to Sales added; no where-to-buy, no sitewide phone, warranty page out of date."
+      "note": "Prices and Talk to Sales added; no sitewide phone, warranty page out of date."
     },
     {
       "area": "Controls with every heater",
       "old": 2,
       "new": 3,
-      "note": "Controls row on product pages, but it offers a manual wall switch; app naming inconsistent."
+      "note": "Controls row on product pages; app naming inconsistent."
     },
     {
       "area": "Specifier resources",
@@ -1270,7 +1270,7 @@
       "area": "content",
       "url": "https://www.bromic.com/product/platinum-smart-heat-electric-marine/",
       "finding": "Marine 2300 W spec block has its labels swapped: Control Options and IP Rating trade places.",
-      "evidence": "2300W entry: 'Control Options' and 'IP Rating' labels swapped (still lists 'Manual Wall Switch')",
+      "evidence": "2300W entry: 'Control Options' and 'IP Rating' labels swapped",
       "fix": "Rebuild the 2300 W spec row; list Affinity On/Off or Dimmer and the Bromic Smart-Heat app, IPX5.",
       "topic": "p04",
       "id": "r20",
@@ -1292,7 +1292,7 @@
       "area": "accuracy",
       "url": "https://www.bromic.com/builders/",
       "finding": "Builders page promises 'On/Off remotes'; Affinity has no physical remote.",
-      "evidence": "'With options ranging from simple On/Off remotes and dimmer controls...'; 'Manual Wall Switch'",
+      "evidence": "'With options ranging from simple On/Off remotes and dimmer controls...'",
       "fix": "Describe Affinity On/Off or Dimmer controllers with the Bromic Smart-Heat app; drop the remote wording.",
       "topic": "p03",
       "id": "r22",
@@ -1549,12 +1549,10 @@
       ],
       "new": [
         "Prices on every product page; Talk to Sales and the design request.",
-        "No where-to-buy or dealer locator; /where-to-buy/ is a 404.",
         "No phone, address or hours sitewide; warranty page without Series II.",
         "One primary CTA sends readers to a retailer's site."
       ],
       "improve": [
-        "Where to buy, by product and by ZIP code, or \"Buy from\" links to authorised dealers.",
         "Phone and hours in the header and footer.",
         "Show the heater, its controls and the recess kit together as one package on each product page."
       ]
@@ -1709,12 +1707,6 @@
       "notes": "Title puts brand first (other products put it last); 2900W in specs vs 3000W in an FAQ"
     },
     {
-      "url": "https://www.bromic.com/product/manual-wall-switch/",
-      "title": "Manual Wall Switch| Official Bromic Heating",
-      "h1": "Manual Wall Switch",
-      "notes": "Positioned as control for 'All Tungsten and Platinum models in both gas and electric' with 'no app or connected system required' - conflicts with Bromic's Affinity-first controls message (Hub rule: never recommend a manual or wall switch)"
-    },
-    {
       "url": "https://www.bromic.com/product/cobalt-smart-heat-electric/",
       "title": "n/a",
       "h1": "n/a",
@@ -1779,12 +1771,6 @@
       "title": "Contact Technical Support",
       "h1": "Contact Technical Support",
       "notes": "Thin (~140 words); Same number as sales; no email/address"
-    },
-    {
-      "url": "https://www.bromic.com/where-to-buy/",
-      "title": "n/a",
-      "h1": "n/a",
-      "notes": "HTTP 404 - no dealer locator / where-to-buy page found; none linked from talk-to-sales or product pages"
     },
     {
       "url": "https://www.bromic.com/design-your-space/",
@@ -8172,7 +8158,7 @@
       "area": "The US Buyer",
       "topic": "p07",
       "finding": "Phone and hours in the header and footer.",
-      "evidence": "Prices on every product page; Talk to Sales and the design request.; No where-to-buy or dealer locator; /where-to-buy/ is a 404.; No phone, address or hours sitewide; warranty page without Series II.; One primary CTA sends readers to a retailer's site.",
+      "evidence": "Prices on every product page; Talk to Sales and the design request.; No phone, address or hours sitewide; warranty page without Series II.; One primary CTA sends readers to a retailer's site.",
       "fix": "Phone and hours in the header and footer.",
       "url": ""
     },
@@ -8183,7 +8169,7 @@
       "area": "The US Buyer",
       "topic": "p03",
       "finding": "Show the heater, its controls and the recess kit together as one package on each product page.",
-      "evidence": "Prices on every product page; Talk to Sales and the design request.; No where-to-buy or dealer locator; /where-to-buy/ is a 404.; No phone, address or hours sitewide; warranty page without Series II.; One primary CTA sends readers to a retailer's site.",
+      "evidence": "Prices on every product page; Talk to Sales and the design request.; No phone, address or hours sitewide; warranty page without Series II.; One primary CTA sends readers to a retailer's site.",
       "fix": "Show the heater, its controls and the recess kit together as one package on each product page.",
       "url": ""
     },
