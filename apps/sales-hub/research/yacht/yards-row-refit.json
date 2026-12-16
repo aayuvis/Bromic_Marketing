@@ -1,0 +1,1056 @@
+{
+ "newbuild": [
+  {
+   "name": "Ocean Alexander (Alexander Marine)",
+   "country": "Taiwan (Kaohsiung); flagship in Massa, Italy; US sales HQ",
+   "size_range_m": "27-44 m (Legend 28L to 37L 35.5 m; Puro 30P/35P/40P; 44 m composite flagship in build)",
+   "orderbook_note": "Boat International Global Order Book 2026 (Jan 2026): ranked 8th of builders by total length in build, 1,101 m across 32 projects, average 34.4 m (rank 8, 1,064 m the year before). 'Some 87.5 per cent of Ocean Alexander's production is now above 30 metres'; new Kaohsiung facility for larger projects such as the 40 m Puro (delivery 2026); 44 m composite flagship under construction in Massa, Italy, with two contractors. Boat International (Mar 2026): 30P and 40P announced; 40P the largest it has built.",
+   "src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf ; https://www.boatinternational.com/yachts/news/ocean-alexander-two-new-puro-yacht-models",
+   "web": "https://www.oceanalexander.com",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "bromic_history": "Known Bromic user: listed in Bromic's 2022 marine presentation among yards with Platinum Marine installs (2-9 heaters per yacht).",
+   "people": [
+    {
+     "name": "Dan Mundy",
+     "title": "Head of Global Operations",
+     "role": "project",
+     "status": "likely",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.superyachts.com/documentaries-minisodes/this-or-that-45/dan-mundy-144/"
+    }
+   ]
+  },
+  {
+   "name": "Horizon Yachts",
+   "country": "Taiwan (Kaohsiung)",
+   "size_range_m": "c. 24-46 m (FD, E, P, V series; 80-100 ft models delivered within a year of order per CEO)",
+   "orderbook_note": "Boat International GOB 2026: 14th by total length, 721 m across 25 projects, average 28.8 m (16th the year before, 699 m). GOB 2026 notes Horizon and Fleming at European shows as Taiwanese yards chase markets beyond the US after the 20% US tariff on Taiwanese imports.",
+   "src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "web": "https://www.horizonyacht.com",
+   "phone": "",
+   "email": "",
+   "address": "Kaohsiung, Taiwan (contact page lists only a form and a dealer page)",
+   "bromic_history": "",
+   "people": []
+  },
+  {
+   "name": "Taiwan - other yards (Johnson, Kha Shing, others)",
+   "country": "Taiwan",
+   "size_range_m": "24 m+",
+   "orderbook_note": "GOB 2026: Taiwan 4th of builder nations, 61 projects, total 1,904 m, average 31.2 m; total length down 3%; yards mainly export to the US and now face a 20% US tariff (up from 2%). Johnson and Kha Shing not researched individually in this pass.",
+   "src": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "bromic_history": "",
+   "people": []
+  },
+  {
+   "name": "Westport Yachts",
+   "country": "USA (Westport and Port Angeles, Washington; sales office Fort Lauderdale)",
+   "size_range_m": "35-52 m (W117 35 m, W135 41 m raised pilothouse, W172 52 m tri-deck)",
+   "orderbook_note": "W117 hull 1 launched; a W135 41 m sold in build with delivery Sept 2026 (Boat International). GOB 2026: US 7th of builder nations, 33 projects, 1,037 m, average 31.4 m; Westport quoted in its economic outlook.",
+   "src": "https://www.westportyachts.com/contact ; https://www.boatinternational.com/yachts/news/westport-135-rph-in-build-motor-yacht-sold ; https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "web": "https://www.westportyachts.com",
+   "phone": "+1 954-316-6364",
+   "email": "",
+   "address": "HQ 3500 E. Highway 101, Port Angeles, WA 98362; sales 2957 W State Road 84, Fort Lauderdale, FL 33312",
+   "bromic_history": "",
+   "people": []
+  },
+  {
+   "name": "Christensen Shipyards",
+   "country": "USA (moving from Vancouver, WA to Tellico Lake, Tennessee)",
+   "size_range_m": "c. 50 m (160-164 ft tri-decks)",
+   "orderbook_note": "Status unclear: Yacht Harbour reports relocation to a new Tellico Lake, Tennessee facility; other sources say the Vancouver plant went to Vigor Industrial. Confirm current order book before outreach.",
+   "src": "https://yachtharbour.com/news/us-builder-christensen-shipyards-moves-its-production-facility-after-years-of-legal-arguments-3022",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "bromic_history": "",
+   "people": []
+  },
+  {
+   "name": "Burger Boat Company",
+   "country": "USA (Manitowoc, Wisconsin)",
+   "size_range_m": "c. 30-55 m",
+   "orderbook_note": "Boat International directory lists Burger Boat 'Ingot' 54.86 m (build year 2027) and 'Project 515' (build year 2029); Vripack interiors on the flagship. Not verified on the yard's own site.",
+   "src": "https://www.boatinternational.com (search listing, Dec 2026)",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "bromic_history": "",
+   "people": []
+  },
+  {
+   "name": "Hargrave Custom Yachts",
+   "country": "USA (Fort Lauderdale; builds in Taiwan)",
+   "size_range_m": "c. 24-45 m",
+   "orderbook_note": "Only lead: Boat International headline (Dec 2025) on yacht project Anemos for Hargrave. Build details not found.",
+   "src": "search listing only",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "bromic_history": "",
+   "people": []
+  },
+  {
+   "name": "Delta Marine / Trinity successors",
+   "country": "USA",
+   "size_range_m": "",
+   "orderbook_note": "Not researched in this pass (budget). No source read.",
+   "src": "",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "bromic_history": "",
+   "people": []
+  },
+  {
+   "name": "Heysea Yachts",
+   "country": "China (Guangdong); founded in Hong Kong",
+   "size_range_m": "24-55 m (Asteria, Atlantic, Vista; 35 m explorer; 54.7 m full custom on order)",
+   "orderbook_note": "Boat International (2026): 54.7 m full-custom order; three yachts under construction including a 35.9 m Asteria 116 for 2027 delivery. 42.2 m Heysea 139 delivered 2026. GOB 2026: China 11th of builder nations, 17 projects, 544 m, average 32 m.",
+   "src": "https://www.boatinternational.com/yachts/news/heysea-yachts-55m-full-custom-superyacht-sold ; https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "web": "https://www.heysea.com",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "bromic_history": "",
+   "people": []
+  },
+  {
+   "name": "Kingship / AVIC / Sanlorenzo Asia",
+   "country": "China",
+   "size_range_m": "",
+   "orderbook_note": "Not confirmed in this pass; no source read.",
+   "src": "",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "bromic_history": "",
+   "people": []
+  },
+  {
+   "name": "Gulf Craft (Majesty Yachts, Nomad)",
+   "country": "UAE (Umm Al Quwain shipyard; Ajman HQ; Maldives)",
+   "size_range_m": "c. 30-54 m (Majesty 100 Terrace, 145, 160 ~49-50 m; Majesty 180 54 m teased)",
+   "orderbook_note": "Gulf Craft press release 9 June 2025: ranked 13th globally for superyacht deliveries over 30 m (BOATPro data, May 2025). Boat International: six (Apr 2026) then seven yachts on order or in build, largest the first Majesty 160 (launched). GOB 2026: UAE 8th of builder nations, 30 projects, 973 m, average 32.4 m. The National (Feb 2025): 462,000 sq ft yard in Umm Al Quwain.",
+   "src": "https://gulfcraftgroup.com/?p=4910 ; https://www.boatinternational.com/yachts/news/gulf-craft-majesty-160-superyacht-launch ; https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "web": "https://gulfcraftgroup.com",
+   "phone": "+971 6 701 1777 (group); +971 6 706 8000 (shipyard)",
+   "email": "salesinquiry@gulfcraftinc.com; gci@gulfcraftinc.com",
+   "address": "Group: 801 Ajman Free Zone, C1 Building, PO Box 1667, Ajman; Shipyard: 13 Sheikh Ahmed bin Rashid Al Mualla Road, PO Box 521, Umm Al Quwain, UAE",
+   "bromic_history": "",
+   "people": []
+  },
+  {
+   "name": "Silver Yachts",
+   "country": "Australia (Bibra Lake, WA) / China (Jiangmen) ; sales Monaco",
+   "size_range_m": "22-39.5 m current models (Silvercat 22 m to Silver Adventure 39.5 m); historically 73-85 m Silver Fast / Bold",
+   "orderbook_note": "Contact page lists models only; no order-book figure found.",
+   "src": "https://www.silveryachts.com/contact",
+   "web": "https://www.silveryachts.com",
+   "phone": "+44 7438 446651 (sales, published)",
+   "email": "simon.turner@silveryachts.com",
+   "address": "27 Aspiration Circuit, Bibra Lake WA 6163; SilverYachts Jiangmen Co. Ltd, Meige, Shadui Town, Xinhui District, Jiangmen, Guangdong; Monaco sales office Quai Lucciana",
+   "bromic_history": "",
+   "people": [
+    {
+     "name": "Simon Turner",
+     "title": "Sales Director",
+     "role": "sales",
+     "status": "confirmed",
+     "phone": "+44 7438 446651 (published on contact page)",
+     "email": "simon.turner@silveryachts.com",
+     "linkedin": "",
+     "src": "https://www.silveryachts.com/contact"
+    },
+    {
+     "name": "Rod Davies",
+     "title": "Australia contact (title not given)",
+     "role": "project",
+     "status": "firm lead",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.silveryachts.com/contact"
+    },
+    {
+     "name": "Icy Xu",
+     "title": "China (Jiangmen) contact (title not given)",
+     "role": "project",
+     "status": "firm lead",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.silveryachts.com/contact"
+    }
+   ]
+  },
+  {
+   "name": "Echo Yachts (Echo Marine Group)",
+   "country": "Australia (Henderson, WA)",
+   "size_range_m": "20-84 m listed (84 m trimaran White Rabbit; 57 m ASC57 sailing catamaran in build; 56 m support catamaran)",
+   "orderbook_note": "Contract for a full-custom 57 m twin-masted sailing catamaran announced 15 Mar 2024; 56 m catamaran yacht support vessel order reported. Also offers superyacht refit, maintenance and repair.",
+   "src": "https://www.superyachtnews.com/fleet/echo-yachts-to-build-worlds-largest-sailing-catamaran ; https://www.echomarinegroup.com/",
+   "web": "https://www.echomarinegroup.com",
+   "phone": "",
+   "email": "",
+   "address": "49 Clarence Beach Rd, Henderson WA 6166",
+   "bromic_history": "",
+   "people": []
+  },
+  {
+   "name": "Riviera, McMullen & Wing, Yachting Developments, Alloy (AU/NZ)",
+   "country": "Australia / New Zealand",
+   "size_range_m": "24 m+",
+   "orderbook_note": "Not researched in this pass; yachtingdevelopments.com did not resolve from this session's network.",
+   "src": "",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "bromic_history": "",
+   "people": []
+  }
+ ],
+ "refit": [
+  {
+   "name": "MB92 Group",
+   "hub": "Barcelona; La Ciotat; Golfe-Juan; Red Sea (NEOM)",
+   "country": "Spain / France / Saudi Arabia",
+   "max_length_m": "",
+   "capacity_note": "La Ciotat: 2,000-tonne platform, 35-month concession for three berths (Jan 2025); rehabilitated 250 m Nef B inaugurated 21 Oct 2025. Golfe-Juan opened 18 Feb 2025. 2025: acquired GYG Ltd (Pinmar, Pinmar Yacht Supply, Technocraft). A dedicated project manager per project; specialist PM departments (dry dock, interiors).",
+   "annual_refits_note": "",
+   "src": "https://mb92.com/about/history/ ; https://mb92.com/services/project-management-tech-office/",
+   "web": "https://mb92.com",
+   "phone": "+34 93 224 02 24 (Barcelona); +33 4 42 83 83 00 (La Ciotat); +33 4 12 39 43 80 (Golfe-Juan); +966 506712413 (Red Sea)",
+   "email": "info-barcelona@mb92.com; sales-laciotat@mb92.com; info-laciotat@mb92.com; info-golfejuan@mb92.com; info-redsea@mb92.com",
+   "address": "Passeig Joan de Borbó 92, 08039 Barcelona; 46 Quai François Mitterrand, 13600 La Ciotat; Port Camille Rayon 100, Av. des Frères Roustan, 06220 Vallauris; West Jetty, Umm Al Hassani Island, NEOM",
+   "people": [
+    {
+     "name": "Txema Rubio",
+     "title": "Commercial Director (Barcelona)",
+     "role": "sales",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "José María Ros",
+     "title": "Commercial Manager (Barcelona)",
+     "role": "sales",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "Eneko Marcos",
+     "title": "Commercial (Barcelona)",
+     "role": "sales",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "Marcelo Penna",
+     "title": "Commercial (Barcelona)",
+     "role": "sales",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "Marc Martín",
+     "title": "Pre-Projects & Quotations Department Manager (Barcelona)",
+     "role": "refit",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "Albert Gay",
+     "title": "Head of Projects (Barcelona)",
+     "role": "refit",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "Marc Valderrama",
+     "title": "Head of Projects (Barcelona)",
+     "role": "refit",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "Mario Domínguez",
+     "title": "Head of PMO (Barcelona)",
+     "role": "refit",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "Francesc Codina",
+     "title": "Technical Manager (Barcelona)",
+     "role": "technical",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "Núria Gazulla",
+     "title": "Interior Department Manager (Barcelona)",
+     "role": "outfitting",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "Giovanni Marré",
+     "title": "Head of Procurement Barcelona & Red Sea",
+     "role": "purchasing",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "Andrea Ros",
+     "title": "Customs, Logistics & Purchasing Manager (Barcelona)",
+     "role": "purchasing",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "Philippe Bernard",
+     "title": "Procurement Director (La Ciotat)",
+     "role": "purchasing",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "Laurence Petit",
+     "title": "Head of Procurement La Ciotat",
+     "role": "purchasing",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "Joe Degabriele",
+     "title": "Senior Business Development Manager (La Ciotat)",
+     "role": "sales",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "Mathieu Mehl",
+     "title": "Commercial & Business Development Manager (La Ciotat)",
+     "role": "sales",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "Axel Cantero",
+     "title": "Commercial (La Ciotat)",
+     "role": "sales",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "Adrian Byrnes",
+     "title": "Head of Projects (La Ciotat)",
+     "role": "refit",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "Marion Gornet",
+     "title": "Head of Projects (La Ciotat)",
+     "role": "refit",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "Charlotte Dimet",
+     "title": "Head of PMO (La Ciotat)",
+     "role": "refit",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "Philippe Groulx",
+     "title": "Technical Office Manager (La Ciotat)",
+     "role": "technical",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "Philippe Escousse",
+     "title": "Site Director (Golfe-Juan)",
+     "role": "refit",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    },
+    {
+     "name": "David Omedes",
+     "title": "General Manager & Senior Project Manager (Red Sea)",
+     "role": "refit",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mb92.com/about/team/"
+    }
+   ]
+  },
+  {
+   "name": "Monaco Marine",
+   "hub": "La Ciotat; La Seyne-Toulon; Beaulieu-sur-Mer; other South of France sites",
+   "country": "France",
+   "max_length_m": "La Ciotat: page states 200 m in specs and 'up to 160 metres' in text (both given); La Seyne-Toulon 35-55 m ashore, up to 80 m afloat",
+   "capacity_note": "La Ciotat: 2,000 t yacht lift, 300 t travel lift, 45,000 m2, largest paint shed in southern Europe; network of eight or nine sites (sources differ).",
+   "annual_refits_note": "La Ciotat reported 16 refits underway at the start of a refit season (Yachting Pages / SuperyachtNews).",
+   "src": "https://www.monacomarine.com/en/shipyards/la-ciotat ; https://www.monacomarine.com/en/shipyards",
+   "web": "https://www.monacomarine.com",
+   "phone": "+33 4 42 36 12 12 (La Ciotat)",
+   "email": "commercial@monacomarine.com",
+   "address": "46 Quai François Mitterrand, 13600 La Ciotat",
+   "people": [
+    {
+     "name": "Sébastien Saugey",
+     "title": "Deputy General Manager (La Ciotat)",
+     "role": "refit",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.monacomarine.com/en/shipyards/la-ciotat"
+    }
+   ]
+  },
+  {
+   "name": "Lürssen Refit",
+   "hub": "Northern Germany (three locations incl. Hamburg/Blohm+Voss, Lemwerder; Bremen area)",
+   "country": "Germany",
+   "max_length_m": "Large (one of the largest dry docks in Northern Europe; dimensions not published on page)",
+   "capacity_note": "Refits up to 100 m+ class (e.g. 110 m Jubilee refit contract).",
+   "annual_refits_note": "",
+   "src": "https://www.lurssen.com/en/refit/refit/ ; https://superyachtnews.com/fleet/lrssen-announces-signing-of-a-refit-contract-for-the-110-m-motoryacht-jubilee",
+   "web": "https://www.lurssen.com/en/refit",
+   "phone": "+49 421 6604 159",
+   "email": "refit@lurssen.com",
+   "address": "",
+   "people": [
+    {
+     "name": "Alberto Perrone Da Zara",
+     "title": "Director Sales Yacht Refit",
+     "role": "refit",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.lurssen.com/en/refit/refit/"
+    },
+    {
+     "name": "Lennart Pundt",
+     "title": "Head of Project Development (2021 report)",
+     "role": "project",
+     "status": "likely",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://issuu.com/the-superyacht-group/docs/tsr215"
+    }
+   ]
+  },
+  {
+   "name": "Abeking & Rasmussen Refit & Services",
+   "hub": "Lemwerder",
+   "country": "Germany",
+   "max_length_m": "",
+   "capacity_note": "Refitted 85 m Starfire (ex-Lürssen).",
+   "annual_refits_note": "",
+   "src": "https://www.abeking.com/en/ar-celebrates-successful-completion-and-delivery-of-the-refitted-yacht-starfire/",
+   "web": "https://www.abeking.com",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "people": [
+    {
+     "name": "Swen Westerdijk",
+     "title": "Head of Refit",
+     "role": "refit",
+     "status": "likely",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.abeking.com/en/ar-celebrates-successful-completion-and-delivery-of-the-refitted-yacht-starfire/"
+    },
+    {
+     "name": "Hannes Köhler",
+     "title": "Project Manager (Starfire refit)",
+     "role": "refit",
+     "status": "likely",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.abeking.com/en/ar-celebrates-successful-completion-and-delivery-of-the-refitted-yacht-starfire/"
+    }
+   ]
+  },
+  {
+   "name": "Feadship Refit & Services",
+   "hub": "Amsterdam, Aalsmeer, Kaag, Makkum (Hoofddorp office)",
+   "country": "Netherlands",
+   "max_length_m": "",
+   "capacity_note": "Each refit assigned a project manager and project coordinator; also 'Feadship Control' and on-site consultancy at partner yards. Sales Manager Refit & Services (Amsterdam) role advertised May 2026 - named holder not found.",
+   "annual_refits_note": "",
+   "src": "https://feadship.nl/services/refit-and-services ; https://magnet.me/en/opportunity/1039426/sales-manager-refit---services---amsterdam",
+   "web": "https://www.feadship.nl/refit-and-services",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "people": []
+  },
+  {
+   "name": "Oceanco refit",
+   "hub": "Alblasserdam",
+   "country": "Netherlands",
+   "max_length_m": "",
+   "capacity_note": "Not researched in this pass.",
+   "annual_refits_note": "",
+   "src": "",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "people": []
+  },
+  {
+   "name": "Huisfit by Royal Huisman",
+   "hub": "Amsterdam (Zaandam yard); commercial base Palma",
+   "country": "Netherlands",
+   "max_length_m": "",
+   "capacity_note": "Heated halls, workshops, non-tidal seawater quays; 2024-25 projects Ethereal, Perseverance 36 m, Uriel 33 m, Hanuman 42 m J Class.",
+   "annual_refits_note": "",
+   "src": "https://theislander.online/2025/06/focus-on/reviving-the-worlds-finest-yachts-with-huisfit-by-royal-huisman ; https://www.huisfit.com/contact",
+   "web": "https://www.huisfit.com",
+   "phone": "+31 75 6149133",
+   "email": "huisfit@royalhuisman.com",
+   "address": "Vredeweg 32, 1505 HH Zaandam, Netherlands",
+   "people": [
+    {
+     "name": "Anders Pehrson",
+     "title": "Commercial Director (from 1 June 2025; Palma-based; ex-commercial manager Astilleros de Mallorca)",
+     "role": "refit",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://theislander.online/2025/05/industry-insider/anders-pehrson-appointed-as-commercial-director-huisfit"
+    }
+   ]
+  },
+  {
+   "name": "Amico & Co",
+   "hub": "Genoa",
+   "country": "Italy",
+   "max_length_m": "Largest dry dock 170 m; 4,000 t shiplift; most notable refit 92 m",
+   "capacity_note": "Largest refit to date ran with nine in-house project managers and technical superintendents.",
+   "annual_refits_note": "Average 115 projects a year (yard website).",
+   "src": "https://www.amicoshipyard.com",
+   "web": "https://www.amicoshipyard.com",
+   "phone": "+39 010 2470067",
+   "email": "amico.yard@amicoshipyard.com",
+   "address": "Via dei Pescatori, 16128 Genoa, Italy",
+   "people": [
+    {
+     "name": "Manuel Di Tillio",
+     "title": "Technical and Sales Director",
+     "role": "refit",
+     "status": "likely",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.boatinternational.com/boat-pro/superyacht-insight/expert-roundtable-superyacht-refit-state-of-the-market"
+    }
+   ]
+  },
+  {
+   "name": "Lusben (Azimut-Benetti Group)",
+   "hub": "Livorno; Viareggio; Varazze; sales points Antibes, Genoa",
+   "country": "Italy",
+   "max_length_m": "30 m to over 100 m across sites; Livorno dock over 100 m and keel pit to 70 m; Viareggio 40-55 m (new 720 t travel lift)",
+   "capacity_note": "c. EUR 12 m invested at Livorno; French Riviera sales office opened Aug 2025.",
+   "annual_refits_note": "About 80 projects a year across Livorno and Viareggio (Pressmare, 30 Oct 2025).",
+   "src": "https://pressmare.it/en/media/press-mare/2025-10-30/lusben-refit-azimut-benetti-livorno-viareggio-varazze-86674 ; https://www.lusben.com/en/contacts",
+   "web": "https://www.lusben.com",
+   "phone": "+39 0586 415600 (Livorno); +39 0584 3801 (Viareggio); +39 019 9353292 (Varazze)",
+   "email": "",
+   "address": "Via Edda Fagni 1, 57123 Livorno; Via del Porto 3, 55049 Viareggio; Via Maestri d'Ascia 24, 17019 Varazze",
+   "people": [
+    {
+     "name": "Gianni (Giovanni) Paladino",
+     "title": "Commercial Director",
+     "role": "refit",
+     "status": "likely",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.boatinternational.com/boat-pro/superyacht-insight/expert-roundtable-superyacht-refit-state-of-the-market"
+    }
+   ]
+  },
+  {
+   "name": "Palumbo Superyachts / Palumbo Upfit (refit network)",
+   "hub": "Malta; Marseille; Naples; Ancona; Savona (seven Mediterranean yards per Boat International)",
+   "country": "Italy / Malta / France",
+   "max_length_m": "Malta main dry dock 160 m x 25 m (Palumbo Malta page); Marseille 125 m dry dock on one Palumbo page vs four 100 m docks in an older release (both given) plus 500 t floating dock to 45 m",
+   "capacity_note": "14 dry docks across Malta, Marseille and Naples; Ancona 3,300 t lifting platform and 560 t travel lift; Savona 820 t travel lift. Rebranded refit arm as Palumbo Upfit. New-build arm 9th in GOB 2026 (1,057 m, 20 projects).",
+   "annual_refits_note": "",
+   "src": "https://www.palumbosy.com/psy-malta ; https://www.palumbosuperyachts.com/shipyards ; https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "web": "https://www.palumbosuperyachts.com ; https://www.palumbosy.com",
+   "phone": "+39 071 502191 (Ancona); +39 019 8895055 (Savona)",
+   "email": "info@palumbosuperyachts.com",
+   "address": "Via Enrico Mattei 14, 60125 Ancona; Lungomare Giacomo Matteotti 6, 17100 Savona",
+   "people": []
+  },
+  {
+   "name": "Astilleros de Mallorca",
+   "hub": "Palma de Mallorca",
+   "country": "Spain",
+   "max_length_m": "",
+   "capacity_note": "",
+   "annual_refits_note": "",
+   "src": "https://www.astillerosdemallorca.com/en/contact ; https://marineindustrynews.co.uk/enrique-tintore-joins-astilleros-de-mallorca-as-commercial-director/",
+   "web": "https://www.astillerosdemallorca.com",
+   "phone": "+34 971 71 06 45",
+   "email": "info@astillerosdemallorca.com",
+   "address": "Contramuelle-Mollet 11, 07012 Palma de Mallorca",
+   "people": [
+    {
+     "name": "Enrique Tintoré",
+     "title": "Commercial Director (appointed June 2026; ex-Damen Yachting, nine years)",
+     "role": "refit",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://marineindustrynews.co.uk/enrique-tintore-joins-astilleros-de-mallorca-as-commercial-director/"
+    }
+   ]
+  },
+  {
+   "name": "STP Shipyard Palma",
+   "hub": "Palma de Mallorca",
+   "country": "Spain",
+   "max_length_m": "",
+   "capacity_note": "EUR 8 m expansion announced Oct 2024; shared-yard management model (many independent contractors on site).",
+   "annual_refits_note": "",
+   "src": "https://www.stp-palma.com/en/contact ; https://www.boatinternational.com/boat-pro/news/stp-shipyard-yacht-expansion-refit-palma",
+   "web": "https://www.stp-palma.com",
+   "phone": "+34 971 21 47 47",
+   "email": "info@stp-palma.com",
+   "address": "Muelle Viejo, Edif. Espigón Exterior s/n, 07012 Palma de Mallorca",
+   "people": []
+  },
+  {
+   "name": "Pendennis",
+   "hub": "Falmouth (and Vilanova i la Geltrú)",
+   "country": "UK",
+   "max_length_m": "",
+   "capacity_note": "Winter 2025-26 refit capacity advertised; senior project managers advertised (GBP 40-65k).",
+   "annual_refits_note": "",
+   "src": "https://www.pendennis.com/contact ; https://www.pendennis.com/blog/winter-2025-26-refit-capacity-available-at-pendennis-falmouth",
+   "web": "https://www.pendennis.com",
+   "phone": "+44 1326 211344",
+   "email": "info@pendennis.com",
+   "address": "Pendennis Shipyard Ltd, The Docks, Falmouth, Cornwall TR11 4NR",
+   "people": []
+  },
+  {
+   "name": "Composite Works",
+   "hub": "La Ciotat",
+   "country": "France",
+   "max_length_m": "",
+   "capacity_note": "Not researched: compositeworks.fr did not resolve from this session's network.",
+   "annual_refits_note": "",
+   "src": "",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "people": []
+  },
+  {
+   "name": "Nautech Group Shipyards",
+   "hub": "La Ciotat",
+   "country": "France",
+   "max_length_m": "",
+   "capacity_note": "",
+   "annual_refits_note": "",
+   "src": "https://www.yachting-pages.com/articles/nautech-appoints-new-senior-project-manager.html",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "people": [
+    {
+     "name": "Michael Germain",
+     "title": "Senior Project Manager (La Ciotat, July 2025)",
+     "role": "refit",
+     "status": "likely",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.yachting-pages.com/articles/nautech-appoints-new-senior-project-manager.html"
+    }
+   ]
+  },
+  {
+   "name": "Pure Superyacht Refit",
+   "hub": "Palma de Mallorca",
+   "country": "Spain",
+   "max_length_m": "",
+   "capacity_note": "Refit project management firm (owner-side), not a yard.",
+   "annual_refits_note": "",
+   "src": "https://charterworld.com/news/pure-superyacht-refit-appoints-project-manager/pure-superyacht-refit-appoints-new-project-manager-ivan-jefferson-2",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "people": [
+    {
+     "name": "Ivan Jefferson",
+     "title": "Project Manager",
+     "role": "refit",
+     "status": "likely",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://charterworld.com/news/pure-superyacht-refit-appoints-project-manager/pure-superyacht-refit-appoints-new-project-manager-ivan-jefferson-2"
+    }
+   ]
+  },
+  {
+   "name": "Rybovich (Safe Harbor Marinas)",
+   "hub": "West Palm Beach / Riviera Beach, Florida",
+   "country": "USA",
+   "max_length_m": "Berths to 100 m (directory); WPB deepened for 90 m (2015)",
+   "capacity_note": "Acquired by Safe Harbor Marinas 6 Jan 2021; expanding Riviera Beach site to a 23-acre refit centre. Website returned 403 (skipped).",
+   "annual_refits_note": "",
+   "src": "https://www.superyachtnews.com/business/rybovich-builds-for-the-future",
+   "web": "https://www.rybovich.com",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "people": [
+    {
+     "name": "Chris Wright",
+     "title": "Project Manager (named on a 64 m refit, 2014 article)",
+     "role": "refit",
+     "status": "firm lead",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.northropandjohnson.com/news/brokerage-new-build/64m-perini-navi-s-y-felicta-west-refit-at-rybovich-superyacht-marina"
+    }
+   ]
+  },
+  {
+   "name": "Derecktor Shipyards",
+   "hub": "Dania Beach and Fort Pierce, Florida; Mamaroneck, NY",
+   "country": "USA",
+   "max_length_m": "",
+   "capacity_note": "Expanded project management and ERP across three yards in 2025; 'Derecktor One' single-price refit programme at Dania Beach and Fort Pierce. Website behind a verification challenge (skipped).",
+   "annual_refits_note": "",
+   "src": "https://derecktor.com/introducing-derecktor-one/ ; https://marineindustrynews.co.uk/us-superyacht-refit-and-repair-firm-strengthens-sales-team/",
+   "web": "https://derecktor.com",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "people": [
+    {
+     "name": "George Whitehouse",
+     "title": "Sales Manager, Dania Beach and Fort Pierce (June 2024; earlier BD roles at Rybovich and Lauderdale Marine Center)",
+     "role": "refit",
+     "status": "likely",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://marineindustrynews.co.uk/us-superyacht-refit-and-repair-firm-strengthens-sales-team/"
+    }
+   ]
+  },
+  {
+   "name": "Bradford Marine",
+   "hub": "Fort Lauderdale; Freeport, Grand Bahama",
+   "country": "USA / Bahamas",
+   "max_length_m": "",
+   "capacity_note": "Acquired by Fort Lauderdale Yacht Harbor; modernisation planned.",
+   "annual_refits_note": "",
+   "src": "https://superyachtnews.com/business/bradford-marine-acquired-by-fort-lauderdale-yacht-harbor-",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "people": []
+  },
+  {
+   "name": "Lauderdale Marine Center",
+   "hub": "Fort Lauderdale",
+   "country": "USA",
+   "max_length_m": "",
+   "capacity_note": "River Bend acquisition takes 50 m+ capacity to more than 120 berths in total (SuperyachtNews, date not shown).",
+   "annual_refits_note": "",
+   "src": "https://superyachtnews.com/business/lauderale-marine-centre-highers-and-expands",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "people": []
+  },
+  {
+   "name": "Gulf Craft SYSC (Superyacht Service Centre)",
+   "hub": "Ajman",
+   "country": "UAE",
+   "max_length_m": "",
+   "capacity_note": "Gulf Craft's service centre; Dubai/Abu Dhabi refit yards (e.g. Drydocks World) not researched in this pass.",
+   "annual_refits_note": "",
+   "src": "https://gulfcraftgroup.com/contact",
+   "web": "https://gulfcraftgroup.com",
+   "phone": "+971 6 740 6633",
+   "email": "info@sysc.ae",
+   "address": "Exhibition Showroom No 1, Mushairif, Ajman, UAE",
+   "people": []
+  },
+  {
+   "name": "Rivergate Marina & Shipyard",
+   "hub": "Brisbane",
+   "country": "Australia",
+   "max_length_m": "Yachts to 74 m have been worked on (no stated maximum)",
+   "capacity_note": "2025: 46 m Feadship Explora refit (from Sept 2025), 42 m Istros 5-year survey; yard on the market (JLL); expansion shovel-ready.",
+   "annual_refits_note": "",
+   "src": "https://rivergate.com.au/superyachts ; https://www.marinebusinessnews.com.au/2026/02/rivergate-prepares-my-explora-for-her-year-long-world-voyage/",
+   "web": "https://rivergate.com.au",
+   "phone": "+61 7 3907 1600",
+   "email": "info@rivergate.com.au",
+   "address": "7 Rivergate Place, Murarrie, Brisbane QLD 4172",
+   "people": []
+  },
+  {
+   "name": "Echo Marine Group (refit)",
+   "hub": "Henderson, WA",
+   "country": "Australia",
+   "max_length_m": "",
+   "capacity_note": "Superyacht refit, maintenance and repair offered alongside new build.",
+   "annual_refits_note": "",
+   "src": "https://www.echomarinegroup.com/",
+   "web": "https://www.echomarinegroup.com",
+   "phone": "",
+   "email": "",
+   "address": "49 Clarence Beach Rd, Henderson WA 6166",
+   "people": []
+  },
+  {
+   "name": "Orams Marine",
+   "hub": "Auckland",
+   "country": "New Zealand",
+   "max_length_m": "",
+   "capacity_note": "820 t travel lift, 12,000 m2 hardstand; two 60 m painting sheds reported.",
+   "annual_refits_note": "",
+   "src": "https://www.superyachtnews.com/business/new-820-tonne-travel-lift-operational-at-orams-marine ; https://superyachtnews.com/business/orams-marinecompletes-first-stage-of-development",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "people": [
+    {
+     "name": "Richard Low",
+     "title": "Operations Manager (leads PM team, 2023)",
+     "role": "refit",
+     "status": "likely",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.superyachtnews.com/operations/orams-expands"
+    }
+   ]
+  },
+  {
+   "name": "Gold Coast City Marina, Cairns, Yachting Developments (refit)",
+   "hub": "Gold Coast / Cairns / Auckland",
+   "country": "Australia / New Zealand",
+   "max_length_m": "",
+   "capacity_note": "Not researched in this pass.",
+   "annual_refits_note": "",
+   "src": "",
+   "web": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "people": []
+  }
+ ],
+ "sources": [
+  {
+   "publisher": "Boat International",
+   "title": "Global Order Book 2026 (January 2026 issue)",
+   "year": 2026,
+   "url": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+   "figures": "1,093 yachts 24 m+ in build or on order; country tiles (Taiwan 61/1,904 m; US 33/1,037 m; UAE 30/973 m; China 17/544 m; Turkey 141/6,315 m); builder league (Ocean Alexander 8th, Palumbo 9th, Horizon 14th)"
+  },
+  {
+   "publisher": "MB92 Group",
+   "title": "Team",
+   "year": 2026,
+   "url": "https://mb92.com/about/team/"
+  },
+  {
+   "publisher": "MB92 Group",
+   "title": "Key events",
+   "year": 2025,
+   "url": "https://mb92.com/about/history/"
+  },
+  {
+   "publisher": "Pressmare",
+   "title": "Lusben at the Service of Refit: Interview with Ferdinando Pilli",
+   "year": 2025,
+   "url": "https://pressmare.it/en/media/press-mare/2025-10-30/lusben-refit-azimut-benetti-livorno-viareggio-varazze-86674"
+  },
+  {
+   "publisher": "The Islander",
+   "title": "Reviving the world's finest yachts with Huisfit",
+   "year": 2025,
+   "url": "https://theislander.online/2025/06/focus-on/reviving-the-worlds-finest-yachts-with-huisfit-by-royal-huisman"
+  },
+  {
+   "publisher": "Gulf Craft",
+   "title": "Gulf Craft ranks 13th globally for superyacht deliveries over 30 m in 2025",
+   "year": 2025,
+   "url": "https://gulfcraftgroup.com/?p=4910"
+  },
+  {
+   "publisher": "Lürssen",
+   "title": "Refit",
+   "year": 2026,
+   "url": "https://www.lurssen.com/en/refit/refit/"
+  },
+  {
+   "publisher": "Monaco Marine",
+   "title": "La Ciotat shipyard",
+   "year": 2026,
+   "url": "https://www.monacomarine.com/en/shipyards/la-ciotat"
+  },
+  {
+   "publisher": "Marine Industry News",
+   "title": "Enrique Tintore joins Astilleros de Mallorca as commercial director",
+   "year": 2026,
+   "url": "https://marineindustrynews.co.uk/enrique-tintore-joins-astilleros-de-mallorca-as-commercial-director/"
+  },
+  {
+   "publisher": "Marine Industry News",
+   "title": "US superyacht refit and repair firm strengthens sales team",
+   "year": 2024,
+   "url": "https://marineindustrynews.co.uk/us-superyacht-refit-and-repair-firm-strengthens-sales-team/"
+  },
+  {
+   "publisher": "Silver Yachts",
+   "title": "Contact",
+   "year": 2026,
+   "url": "https://www.silveryachts.com/contact"
+  },
+  {
+   "publisher": "Westport Yachts",
+   "title": "Contact",
+   "year": 2026,
+   "url": "https://www.westportyachts.com/contact"
+  },
+  {
+   "publisher": "Amico & Co",
+   "title": "Home page",
+   "year": 2026,
+   "url": "https://www.amicoshipyard.com"
+  },
+  {
+   "publisher": "Palumbo Superyachts",
+   "title": "Shipyards",
+   "year": 2026,
+   "url": "https://www.palumbosuperyachts.com/shipyards"
+  },
+  {
+   "publisher": "superyachts.com",
+   "title": "This or That: Dan Mundy",
+   "year": 2025,
+   "url": "https://www.superyachts.com/documentaries-minisodes/this-or-that-45/dan-mundy-144/"
+  }
+ ]
+}

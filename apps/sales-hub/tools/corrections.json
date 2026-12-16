@@ -1,0 +1,1723 @@
+{
+  "_about": "Corrections to researched projects and firms, applied by build-pipeline.mjs after the research files merge. Each carries its source. Project keys are pipeline ids; team values replace that role; set changes plain fields; fact adds a dated fact; verify replaces the verify line. Firm web values replace a wrong website ('' clears it).",
+  "projects": {
+    "sydney-55-pitt-street": {
+      "team": {
+        "arch": "Woods Bagot; SHoP Architects"
+      },
+      "fact": {
+        "k": "Architects",
+        "v": "Woods Bagot with SHoP Architects (the 2020 planning proposal was by fjmt)",
+        "src": "https://www.bvn.com.au/article/world-s-tallest-hybrid-timber-tower-reaches-full-height-in-sydney"
+      }
+    },
+    "london-beatrix-chelsea-gaumont": {
+      "team": {
+        "operator": "Alux Hospitality",
+        "interiors": "The Nanu Group"
+      },
+      "fact": {
+        "k": "Operator",
+        "v": "Alux Hospitality opens Beatrix; The Nanu Group did the interiors",
+        "src": "https://www.restaurantonline.co.uk/Article/2026/10/20/alux-hospitality-to-open-british-brasserie-beatrix-on-chelseas-kings-road/"
+      }
+    },
+    "london-custom-house-hotel": {
+      "team": {
+        "arch": "Orms"
+      },
+      "fact": {
+        "k": "Architect",
+        "v": "Orms",
+        "src": "https://www.e-architect.com/london/custom-house-city-of-london"
+      }
+    },
+    "vancouver-deecorp-717-davie": {
+      "team": {
+        "arch": "Musson Cattell Mackey Partnership"
+      },
+      "fact": {
+        "k": "Architect",
+        "v": "Musson Cattell Mackey Partnership (project page)",
+        "src": "https://www.mcmparchitects.com/projects/717-davie/"
+      }
+    },
+    "sydney-waldorf-astoria-sydney": {
+      "team": {
+        "landscape": "McGregor Coxall"
+      },
+      "fact": {
+        "k": "Landscape",
+        "v": "McGregor Coxall (credited on the architect's project page)",
+        "src": "https://kkaa.co.jp/en/project/one-circular-quay/"
+      }
+    },
+    "tokyo-nohga-shinjuku-gyoen": {
+      "team": {
+        "developer": "Nomura Real Estate Development"
+      },
+      "fact": {
+        "k": "Developer",
+        "v": "Nomura Real Estate Development (company release)",
+        "src": "https://www.nomura-re.co.jp/creleases/n2025110506446.pdf"
+      }
+    },
+    "seattle-kemper-the-bellevue": {
+      "set": {
+        "s": "B"
+      },
+      "fact": {
+        "k": "Owner exploring a sale (Aug 2026)",
+        "v": "The owning family began exploring a sale of the Bellevue Collection; the expansion's status was not stated",
+        "src": "https://www.fox13seattle.com/news/bellevue-collection-up-for-sale"
+      },
+      "verify": "Ask Kemper Development whether the expansion is on hold while the Bellevue Collection sale is explored."
+    },
+    "hobart-macquarie-point-stadium": {
+      "verify": "BESIX Watpac was reported as the named builder in Oct 2026, with earthworks to mid-2027: confirm the builder's project manager."
+    },
+    "hobart-kangaroo-bay-hotel": {
+      "verify": "A Supreme Court hearing over the land is listed for April 2027: confirm the start date with Chambroad after it."
+    },
+    "hobart-st-davids-hotel-masonic": {
+      "verify": "Reported as a $15m conversion, approved, due by 2028: confirm the developer and operator."
+    },
+    "sydney-atura-oran-park": {
+      "team": {
+        "operator": "EVT (Atura)",
+        "arch": "Studio SC",
+        "interiors": "Nic Graham",
+        "gc": "Infinity Constructions"
+      },
+      "set": {
+        "ph": "Opened"
+      },
+      "fact": {
+        "k": "Opened; EVT brand",
+        "v": "Atura Oran Park has opened (Hospitality Net, 13 Nov); Atura is EVT's brand, not TFE. Architect Studio SC, interiors Nic Graham, head contractor Infinity Constructions.",
+        "src": "https://www.hospitalitynet.org/announcement/41015428/atura-oran-park-opens-redefining-the-western-sydney-hospitality-experience"
+      },
+      "verify": "Confirm the opening year (the release shows 13 November with no year) and the general manager."
+    },
+    "hobart-lumina-tasman-hotel": {
+      "team": {
+        "arch": "fjcstudio",
+        "gc": "SHAPE Tasmania"
+      },
+      "fact": {
+        "k": "Design and build team",
+        "v": "Lumina was designed by fjcstudio and built and fitted out by SHAPE Tasmania for client JGS Advisory.",
+        "src": "https://shape.com.au/projects/lumina-function-centre-tasman-hotel/"
+      },
+      "verify": "Check whether Lumina is already open (events reported from July 2026); if so treat it as a retrofit lead."
+    },
+    "melbourne-moonee-valley-grandstand-precinct": {
+      "team": {
+        "arch": "Cox Architecture"
+      },
+      "fact": {
+        "k": "Architect; hotel operator",
+        "v": "Cox Architecture designed the grandstand and clubhouse precinct incl. the hotel; Moonee Valley Racing Club will own and operate the hotel.",
+        "src": "https://theurbandeveloper.com/articles/moonee-valley-racecourse-clubhouse-hotel-approved"
+      }
+    },
+    "melbourne-fitzroy-gasworks-parcel-b-btr": {
+      "team": {
+        "arch": "Fieldwork Projects",
+        "developer": "Assemble Communities"
+      },
+      "fact": {
+        "k": "Client and architect",
+        "v": "Client Assemble Communities, architect Fieldwork Projects, PM Newbridge; under construction, completion 2028.",
+        "src": "https://www.hickory.com.au/project/fitzroy-gasworks-parcelb/"
+      }
+    },
+    "melbourne-verso-place-vermont-south": {
+      "team": {
+        "arch": "Hayball",
+        "landscape": "OCULUS"
+      },
+      "fact": {
+        "k": "Design team",
+        "v": "Hayball are project architects and OCULUS the landscape architects.",
+        "src": "https://www.theweeklysource.com.au/keyton-starts-build-of-verso-place-in-vermont-south-melbourne/"
+      }
+    },
+    "melbourne-first-light-nu-by-yoo": {
+      "team": {
+        "landscape": "Barber Design",
+        "interiors": "YOO Studio; Léo Terrando; MILINSKI"
+      },
+      "fact": {
+        "k": "Design team",
+        "v": "TMW lists landscape by Barber Design and interiors by YOO Studio, Léo Terrando and MILINSKI.",
+        "src": "https://www.oftmw.com/projects/first-light/"
+      }
+    },
+    "adelaide-intercontinental-barossa": {
+      "team": {
+        "arch": "Baukultur; JBG Architects"
+      },
+      "fact": {
+        "k": "Architects",
+        "v": "The resort was designed by Baukultur and JBG Architects.",
+        "src": "https://www.theurbandeveloper.com/articles/intercontinental-hotel-approved-williamstown-barossa-valley-strategic-alliance-commercial"
+      }
+    },
+    "adelaide-heysen-hotel-mount-barker": {
+      "team": {
+        "operator": "Piermont",
+        "arch": "Folland Panozzo Architects"
+      },
+      "fact": {
+        "k": "Operator spelling; architect",
+        "v": "The operator is Piermont (not Piermount); the hotel was designed by Folland Panozzo Architects.",
+        "src": "https://www.theurbandeveloper.com/articles/mount-barker-hotel-heysen-sa-piermont-da-amendments-public-comment"
+      }
+    },
+    "adelaide-challa-gardens-hotel": {
+      "team": {
+        "arch": "Studio Nine Architects"
+      },
+      "fact": {
+        "k": "Architect",
+        "v": "Studio Nine Architects (Adelaide) designed the rebuild.",
+        "src": "https://www.theurbandeveloper.com/articles/challa-gardens-hotel-red-lion-revamp-plans-six-oclock-swill-public-comment-adelaide-sa"
+      }
+    },
+    "perth-alinea-shenton-park": {
+      "verify": "Confirm the architect is SPH Architecture and Interiors (seen only in a search summary of The Urban Developer)."
+    },
+    "canberra-vikings-jerrabomberra": {
+      "verify": "Confirm the architect: \"Benson McCormack\" appears only as the image credit; AMC Architecture is Vikings Group's long-standing architect."
+    },
+    "brisbane-arcadia-parkside-yeronga-building-four": {
+      "verify": "Confirm the architect of building four; Marchese Partners / Life 3A are credited only with the existing village."
+    },
+    "melbourne-barings-queens-road-btr": {
+      "verify": "Confirm whether Aware Super co-owns this site or is only a portfolio partner with Barings."
+    },
+    "toronto-burlington-2076-old-lakeshore-hotel": {
+      "team": {
+        "developer": "Acamar Dwelling Corporation"
+      },
+      "set": {
+        "ph": "Approved"
+      },
+      "fact": {
+        "k": "Developer and approval",
+        "v": "Council approved 5-2 on 6 Jan 2026 (23 storeys, 154 hotel suites, 50 homes); developer named as Acamar Dwelling Corporation, planner Bousfields Inc.",
+        "src": "https://local-news.ca/2026/01/09/inside-councils-decision-on-2076-old-lakeshore-road/"
+      },
+      "verify": "Confirm whether Vrancor (per Toronto Life) is behind Acamar Dwelling Corporation."
+    },
+    "toronto-mercatto-centrale-port-credit": {
+      "set": {
+        "ph": "Opened",
+        "open": "Opened 13 Mar 2026"
+      },
+      "fact": {
+        "k": "Opened",
+        "v": "Mercatto Centrale opened 13 Mar 2026 at 230 Missinnihe Way (Brightwater, Port Credit) with 200+ indoor and 90+ patio seats.",
+        "src": "https://www.insauga.com/plans-revealed-for-huge-italian-restaurant-opening-soon-in-mississauga/"
+      }
+    },
+    "sydney-moxy-sydney-pitt-street": {
+      "team": {
+        "arch": "Crone",
+        "developer": "Rebel Property Group; Metrics; Pelligra Group; Mustaca Group"
+      },
+      "fact": {
+        "k": "Architect and developers",
+        "v": "Crone designed the 371 Pitt St tower; developers are Rebel Property Group with Metrics, Pelligra Group and Mustaca Group (Everest Property was the original JV partner).",
+        "src": "https://realcommercial.com.au/news/marriotts-34story-koreatown-moxy-hotel-to-breathe-new-life-into-sydney-cbd"
+      }
+    },
+    "sydney-crystalbrook-sydney-harbour-former-rydges-sydney-harbour": {
+      "verify": "No source confirmed a late-2027 opening; coverage says the hotel stays a Rydges (Event Hotels) with a Crystalbrook rebrand only mooted longer term."
+    },
+    "sydney-cumberland-country-golf-club-new-clubhouse-and-seniors-villa": {
+      "team": {
+        "developer": "Pariter Pty Limited",
+        "gc": "DCN Group"
+      },
+      "set": {
+        "ph": "Under construction",
+        "open": "Stage 1 mid-2028 (Pariter); clubhouse date not published"
+      },
+      "fact": {
+        "k": "Developer, builder, timing",
+        "v": "Pariter (Salus Cumberland) is developer with the club; DCN Group appointed Stage 1 builder (Oct 2026); Stage 1 completion mid-2028.",
+        "src": "https://www.pariter.com.au/news/construction-underway-at-salus-cumberland-as-dcn-group-appointed-builder-/67"
+      },
+      "verify": "Marchese Partners as architect is unconfirmed; Pariter's pages name no architect."
+    },
+    "vancouver-van-2777-oak-hilton-hotel": {
+      "set": {
+        "ph": "Design"
+      },
+      "fact": {
+        "k": "Status",
+        "v": "Rezoning in review (received 1 Dec 2025); applicant Warren Schmidt, Project Lead, B+H Architects. Dual-brand Homewood Suites + Canopy by Hilton (~314 rooms per press).",
+        "src": "https://www.shapeyourcity.ca/2777-oak-st"
+      }
+    },
+    "vancouver-van-reliance-hornby-robson-hotel": {
+      "team": {
+        "arch": "SHoP Architects; Boniface Oleksiuk Politano Architects (BOP)"
+      },
+      "set": {
+        "ph": "Approved"
+      },
+      "fact": {
+        "k": "Architects and approval",
+        "v": "SHoP Architects with BOP; rezoning approved by Council 21 Jul 2026 (160-room hotel in 11-storey podium with amenity roof).",
+        "src": "https://storeys.com/reliance-properties-807-hornby-vancouver-hotel/"
+      }
+    },
+    "vancouver-van-2245-w-broadway-frame": {
+      "set": {
+        "ph": "Approved"
+      },
+      "fact": {
+        "k": "Approval",
+        "v": "Rezoning approved by Council 9 Jun 2026: 25 storeys, 198 rental units, childcare on L3.",
+        "src": "https://www.shapeyourcity.ca/2245-2283-w-broadway"
+      }
+    },
+    "vancouver-the-block-828-cambie-hotel": {
+      "set": {
+        "ph": "Under construction"
+      },
+      "fact": {
+        "k": "Hotel scope",
+        "v": "Permit revision raised the hotel from 6 to 10 storeys (123 units); L6 hotel roof deck with bar; Stage 3 issued Dec 2025, Stage 4 pending.",
+        "src": "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/issued-building-permits/records?where=permitnumber%3D%22BP-2021-02221%22"
+      }
+    },
+    "vancouver-park-hyatt-vancouver-renovation": {
+      "set": {
+        "ph": "Fit-out"
+      },
+      "fact": {
+        "k": "Permit",
+        "v": "BP-2026-03443 issued 2 Dec 2026: $8.3M hotel suite alterations, levels 7-15; architect of record James D Brown, Zeidler Architecture.",
+        "src": "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/issued-building-permits/records?where=permitnumber%3D%22BP-2026-03443%22"
+      }
+    },
+    "vancouver-rmd-3420-ketcheson-polygon": {
+      "team": {
+        "arch": "Arcadis",
+        "landscape": "Connect Landscape Architecture"
+      },
+      "set": {
+        "s": "C"
+      },
+      "fact": {
+        "k": "Not hospitality",
+        "v": "DP 23-020753: phase 3 of Talistar, 359 homes (17 rental) with 876 m2 retail on Capstan Way and a podium residents' amenity; no hospitality. Architect Arcadis, landscape Connect.",
+        "src": "https://citycouncil.richmond.ca/agendafiles/Open_DPP_9-16-2026.pdf"
+      }
+    },
+    "vancouver-rmd-duck-island-entertainment-district": {
+      "verify": "The Richmond Night Market closed permanently after summer 2026; one source calls the Jingon plan cancelled, others say the Cayan partnership is live: confirm status."
+    },
+    "vancouver-sry-rbi-137-st-hotel": {
+      "team": {
+        "arch": "DF Architecture with Group 161",
+        "landscape": "van der Zalm + Associates"
+      },
+      "fact": {
+        "k": "Team and amenities",
+        "v": "Planning report 7925-0095-00 (3 Nov 2025): 44 storeys, 266 hotel rooms L1-L21; L22 outdoor amenity with dining, L23 terrace, rooftop outdoor kitchen/lounge; landscape van der Zalm + Associates.",
+        "src": "https://www.surrey.ca/sites/default/files/planning-reports/PLR_7925-0095-00.pdf"
+      }
+    },
+    "vancouver-van-1105-granville-bonnis-hotel": {
+      "set": {
+        "ph": "Design"
+      },
+      "fact": {
+        "k": "Status",
+        "v": "Rezoning in review (received 15 Dec 2025): 33 storeys, 112 hotel rooms, 176 rental units; applicant Aik Ablimit, Perkins&Will.",
+        "src": "https://www.shapeyourcity.ca/1105-1109-granville-st"
+      }
+    },
+    "toronto-the-park-verve-wellington": {
+      "set": {
+        "ph": "Under construction"
+      },
+      "fact": {
+        "k": "Status",
+        "v": "Construction underway; Rooftop Terrace listed; page shows both 2028 and 2029.",
+        "src": "https://verveseniorliving.com/?p=12896"
+      }
+    },
+    "toronto-amica-islington-village": {
+      "set": {
+        "open": "Early 2028 (Amica site)"
+      },
+      "fact": {
+        "k": "Opening",
+        "v": "Amica page says opening early 2028.",
+        "src": "https://www.amica.ca/islington-village"
+      }
+    },
+    "toronto-pai-square-one": {
+      "fact": {
+        "k": "Patio",
+        "v": "Opens 15 Dec 2026; 88 indoor seats plus a 30-seat semi-enclosed patio.",
+        "src": "https://www.insauga.com/michelin-recommended-restaurant-opens-location-soon-in-square-one-mississauga/"
+      }
+    },
+    "austin-clubhouse-at-arya": {
+      "team": {
+        "arch": "Red Design Studios"
+      },
+      "fact": {
+        "k": "Architect",
+        "v": "TABS names Red Design Studios, 1107 FM 1431 Ste 313, Marble Falls TX (512-207-0141), not Studio RED Architects of Houston/Denver",
+        "src": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2027005743"
+      }
+    },
+    "atlanta-3600-peachtree-office-and-novel-apartments": {
+      "team": {
+        "arch": "Pickard Chilton"
+      },
+      "set": {
+        "open": "unknown (no construction timeline announced, Feb 2026)"
+      },
+      "fact": {
+        "k": "Architect",
+        "v": "Pickard Chilton is the architect; Kimley-Horn civil; HSR Development Services residential; 19,000 sq ft elevated landscaped terrace",
+        "src": "https://rebusinessonline.com/crescent-communities-unveils-plans-for-mixed-use-project-in-atlantas-buckhead-district/"
+      }
+    },
+    "charlotte-hornets-pec-spectrum": {
+      "team": {
+        "arch": "Populous",
+        "gc": "Gilbane Building Company; R.J. Leeper"
+      },
+      "set": {
+        "open": "Spring 2027 (Axios)"
+      },
+      "fact": {
+        "k": "Project and team",
+        "v": "Novant Health Performance Center: architect Populous, builders Gilbane and R.J. Leeper, owner's rep Lincoln Property; outdoor scope is a public plaza at Caldwell and 5th",
+        "src": "https://populous.com/article/populous-to-design-charlotte-hornets-new-state-of-the-art-performance-center"
+      },
+      "verify": "Confirm whether any terrace or plaza heating is in scope; only a public plaza is reported."
+    },
+    "london-ldn3-drapers-hall-hotel-conversion": {
+      "team": {
+        "arch": "Purcell"
+      },
+      "set": {
+        "open": "Works 06/2026 to 12/2027 (Datahub phasing)"
+      },
+      "fact": {
+        "k": "Scheme",
+        "v": "Hotel is 27-28 Throgmorton Street on the Drapers' estate: 30-bedroom independently branded extended-stay hotel, Purcell leading; no operator named, no terrace mentioned",
+        "src": "https://purcellarchitecture.com/news/planning-consent-secured-for-27-28-throgmorton-streets-hotel-transformation/"
+      },
+      "verify": "Ask whether the scheme has any outdoor or roof space; none is mentioned."
+    },
+    "london-timber-square-southwark": {
+      "set": {
+        "ph": "Fit-out"
+      },
+      "fact": {
+        "k": "Status",
+        "v": "Development completed March 2026; bp leased the whole Ink building (192,000 sq ft) as its global HQ; Print building still to let",
+        "src": "https://content.landsec.com/media/pkjfksh4/landsec-leases-54-percent-of-its-timber-square-office-development-to-bp-for-its-new-global-hq.pdf"
+      }
+    },
+    "london-60-gracechurch-street-allianz-house": {
+      "team": {
+        "arch": "3XN Architects"
+      },
+      "fact": {
+        "k": "Architect and outdoor space",
+        "v": "36-storey tower designed by 3XN Architects with a public roof garden at level 35 and office terraces on the podium and west side; applicant Obayashi Properties UK",
+        "src": "https://democracy.cityoflondon.gov.uk/documents/s212356/60GS%20-%20Committee%20Report%20final%20AT%2027.11.2024%20for%20website%201.pdf"
+      }
+    },
+    "london-ldn3-paddington-square-rooftop-restaurant-canopy": {
+      "fact": {
+        "k": "Timing",
+        "v": "Canopy approved 11 Apr 2025 with intended works 07/2025 to 09/2025",
+        "src": "https://planningdata.london.gov.uk/api-guest/applications/_search?q=id:%22Westminster-25_01247_FULL%22"
+      },
+      "verify": "Check whether the canopy is already built; if so treat it as a retrofit lead."
+    },
+    "london-ldn3-10-piccadilly-food-halls-and-roof-terrace": {
+      "fact": {
+        "k": "Timing",
+        "v": "Approved 11 Dec 2024; intended works 05/2025 to 08/2026",
+        "src": "https://planningdata.london.gov.uk/api-guest/applications/_search?q=id:%22Westminster-24_04081_FULL%22"
+      },
+      "verify": "Check whether the food halls and roof terrace have opened."
+    },
+    "london-ldn3-surrey-quays-cultural-venue-and-food-hall-with-dock-ter": {
+      "fact": {
+        "k": "Timing",
+        "v": "Temporary change of use approved 7 Feb 2025; Datahub phasing 06/2024 to 11/2024",
+        "src": "https://planningdata.london.gov.uk/api-guest/applications/_search?q=id:%22Southwark-24_AP_1880%22"
+      },
+      "verify": "Check whether the venue is already open (works were due to finish Nov 2024)."
+    },
+    "london-ldn3-maslow-s-kensington": {
+      "team": {
+        "interiors": "Mehrai Design"
+      },
+      "fact": {
+        "k": "Opening and design",
+        "v": "Listed under 'Coming Soon' as opening spring 2026; interiors by Mehrai Design; no roof terrace mentioned",
+        "src": "https://www.countryandtownhouse.com/culture/londons-new-members-clubs"
+      },
+      "verify": "Check whether the club has opened and whether it has any outdoor terrace."
+    },
+    "boston-white-stadium-boston-legacy-fc": {
+      "team": {
+        "gc": "BOND Building Construction"
+      },
+      "fact": {
+        "k": "Contractor and scope",
+        "v": "GC is BOND Building Construction; scope is field, track and team facilities, no hospitality terrace named; cost about $325M",
+        "src": "https://boston.gov/news/mayor-michelle-wu-shares-progress-updates-white-stadium"
+      },
+      "verify": "Confirm the fall 2027 opening and whether any hospitality or terrace space is planned."
+    },
+    "austin-bartletts-south-riverside": {
+      "team": {
+        "operator": "Bartlett's; McGuire Moorman Lambert Hospitality"
+      },
+      "fact": {
+        "k": "Operator and timing",
+        "v": "Bartlett's is partnering with McGuire Moorman Lambert Hospitality; the Statesman (via CultureMap) estimates opening in 2028",
+        "src": "https://austin.culturemap.com/news/restaurants-bars/bartletts-threadgills-riverside-opening"
+      },
+      "verify": "Opening: TABS says Sep 2027, press says 2028."
+    },
+    "atlanta-white-columns-country-club-clubhouse": {
+      "set": {
+        "s": "C"
+      },
+      "fact": {
+        "k": "Scope",
+        "v": "Arcis lists a redesigned kitchen, smoker, HVAC and a 9,000 sq ft family event lawn for early 2027; no terrace is mentioned",
+        "src": "https://arcisgolf.com/clubs/white-columns-country-club/transformation"
+      }
+    },
+    "london-ldn3-lee-valley-surf-lake-and-clubhouse": {
+      "team": {
+        "operator": "Crest Experiences (Surf London)"
+      },
+      "set": {
+        "open": "Phase 1 works 03/2026 to 08/2027 (Datahub)"
+      },
+      "fact": {
+        "k": "Operator",
+        "v": "Surf London is backed by Crest Experiences (formerly The Wave Group), CEO Hazel Geary; restaurant, cafe, event space and accommodation",
+        "src": "https://wavepoolmag.com/surf-london-planning-approval-enfield/"
+      }
+    },
+    "boston-franklin-country-club-clubhouse-expansion": {
+      "fact": {
+        "k": "Team",
+        "v": "Civil plans 'Clubhouse Renovations Franklin Country Club' by Graves Engineering; landscape by Gardner and Gerrish (Timothy D. Gerrish); permitting by Avalon Consulting Group",
+        "src": "https://www.franklinma.gov/DocumentCenter/View/7140/Peer-Review-2"
+      }
+    },
+    "london-ldn3-quintain-wembley-park-final-btr-phases": {
+      "fact": {
+        "k": "Leadership",
+        "v": "Quintain's 'Our people' page lists James Riddell as Chief Executive",
+        "src": "https://www.quintain.co.uk/about-us/our-people"
+      },
+      "verify": "Earlier coverage names James Saunders as CEO; confirm the current CEO before calling."
+    },
+    "boston-south-shore-country-club-clubhouse-and-outdoor-pool-complex": {
+      "verify": "The architect (RMD Collaborative) is inferred only from a contact email domain in the bid listing; confirm it."
+    },
+    "chicago-215-n-racine": {
+      "fact": {
+        "k": "Status",
+        "v": "City Council approved 23 June 2026; 30-storey tower, 347 units, rooftop pool deck",
+        "src": "https://chicago.urbanize.city/tags/215-n-racine"
+      },
+      "verify": "Confirm Domus has closed on the land for the public park and the construction start."
+    },
+    "chicago-thompson-center-redevelopment": {
+      "set": {
+        "open": "2028 (Google)"
+      },
+      "fact": {
+        "k": "Opening",
+        "v": "Google says the Thompson Center now opens to all in 2028, not late 2027",
+        "src": "https://chicagoyimby.com/2026/09/94045.html"
+      }
+    },
+    "chicago-east-bank-club-pool-deck-rebuild-and-enclosed-dining": {
+      "team": {
+        "developer": "East Bank Club (owner)",
+        "gc": "James McHugh Construction Co."
+      },
+      "set": {
+        "ph": "Under construction"
+      },
+      "fact": {
+        "k": "Permit",
+        "v": "Permit 101076504 issued Mar 31, 2026 ($27M): pool deck rebuild, enclosed dining, aluminum pergolas; architect Kelly A. Somers, GC James McHugh Construction Co.",
+        "src": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101076504"
+      },
+      "verify": "Permit names architect Kelly A. Somers but not her firm; SCB lists a principal of that name: confirm she is the SCB architect."
+    },
+    "chicago-hotel-424-south-wabash": {
+      "team": {
+        "gc": "Encore Construction LLC"
+      },
+      "set": {
+        "ph": "Under construction"
+      },
+      "fact": {
+        "k": "Permit",
+        "v": "Superstructure permit 101068649 (Nov 21, 2025) for a 23-storey, 340-room hotel: architect David A. Haymes, GC Encore Construction LLC",
+        "src": "https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101068649"
+      }
+    },
+    "chicago-the-moorings-of-arlington-heights-expansion": {
+      "set": {
+        "ph": "Under construction"
+      },
+      "fact": {
+        "k": "Status",
+        "v": "Topped out (Skender release, Nov 30, 2026); final construction phase, fall 2027 completion",
+        "src": "https://www.skender.com/news-media/topping-off-celebration-for-the-moorings-expansion-marks-major-milestone-adding-new-independent-seniors-living-units-to-the-arlington-heights-skyline/"
+      }
+    },
+    "chicago-harley-clarke-mansion-evanston": {
+      "set": {
+        "ph": "Design",
+        "open": "Events from 2028; construction spring 2027"
+      },
+      "fact": {
+        "k": "Scope and approvals",
+        "v": "Wedding/event venue (hotel scrapped) by Celadon (CEO Scott Henry); zoning pending: Land Use Commission Jan 2027, Council Feb 2027",
+        "src": "https://evanstonroundtable.com/2026/12/06/harley-clarke-mansion-redevelopment-approvals/"
+      }
+    },
+    "chicago-woodlawn-central-phase-one": {
+      "fact": {
+        "k": "Developer lead",
+        "v": "J. Byron Brazier leads the project as developer; Gensler credited in the Sun-Times only for the rendering",
+        "src": "https://chicago.suntimes.com/real-estate/2026/08/28/woodlawn-central-apostolic-church-hub-black-life-south-side-groundbreaking"
+      },
+      "verify": "Confirm Gensler is architect of record for phase one."
+    },
+    "chicago-1200-west-carroll": {
+      "fact": {
+        "k": "Timeline",
+        "v": "Council approved Dec 2025; groundbreaking expected Feb 2026, completion mid-2027; pool deck above garage and rooftop terrace",
+        "src": "https://chicagoyimby.com/2025/12/1200-west-carroll-receives-city-council-approval-in-fulton-market.html"
+      },
+      "verify": "Check whether construction started (groundbreaking was expected Feb 2026)."
+    },
+    "chicago-214-north-morgan": {
+      "fact": {
+        "k": "Timeline",
+        "v": "Council approved; groundbreaking planned Q1 2026, move-ins by mid-2027; rooftop outdoor pool",
+        "src": "https://chicagoyimby.com/2025/12/construction-timeline-announced-for-210-north-morgan-street-as-it-receives-city-council-approval.html"
+      },
+      "verify": "Check whether construction started."
+    },
+    "chicago-salt-shed-amphitheater-expansion": {
+      "fact": {
+        "k": "Status",
+        "v": "Zoning plans filed by Blue Star Properties with hospitality partner 16\" on Center; no timeline, full approvals needed before vertical construction",
+        "src": "https://chicagoyimby.com/2026/10/details-revealed-for-salt-shed-amphitheater-expansion.html"
+      }
+    },
+    "dallas-toca-madera-dallas": {
+      "team": {
+        "arch": "The Johnson Studio",
+        "developer": "Ghost Sign Development, LLC",
+        "operator": "Noble 33"
+      },
+      "fact": {
+        "k": "TABS",
+        "v": "TABS2025022534: owner Ghost Sign Development (Chad Jackson), design firm The Johnson Studio (Atlanta), completion 7/15/2026",
+        "src": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2025022534"
+      },
+      "verify": "TABS completion has passed: check whether Toca Madera Dallas has opened."
+    },
+    "dallas-aba-dallas-the-seam": {
+      "verify": "TABS completion 5/31/2026 has passed: check whether Aba Dallas has opened."
+    },
+    "dallas-clarks-oyster-bar-dallas": {
+      "verify": "Opening was set for fall 2026 (McGuire): check whether Clark's Dallas is open."
+    },
+    "dallas-ranchmans-ponder-patio-roof": {
+      "set": {
+        "ph": "Opened"
+      },
+      "fact": {
+        "k": "TABS dates",
+        "v": "Patio roof addition 10/26/2026 to 11/30/2026; completion date has passed",
+        "src": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2027002843"
+      }
+    },
+    "dallas-jw-marriott-craig-ranch": {
+      "set": {
+        "ph": "Design",
+        "open": "Groundbreaking 2027; finish by Aug 31, 2029 (incentive deadline)"
+      },
+      "fact": {
+        "k": "Timeline",
+        "v": "Groundbreaking now expected in 2027 (was Dec 2026)",
+        "src": "https://communityimpact.com/dallas-fort-worth/mckinney/development/2026/01/08/jw-marriott-resort-hotel-now-expected-to-break-ground-in-2027"
+      }
+    },
+    "denver-the-henry-cherry-creek": {
+      "set": {
+        "ph": "Opened"
+      },
+      "fact": {
+        "k": "Opening",
+        "v": "The Henry opens Dec 16 (2026) with 1,113 sf patio; Hank's Neighborhood Bar follows early 2027 with 1,465 sf patio",
+        "src": "https://milehighcre.com/the-henry-sets-december-opening-date-at-201-fillmore/"
+      },
+      "verify": "Hank's patio (early 2027) is still open to spec."
+    },
+    "denver-glenmoor-country-club-clubhouse": {
+      "verify": "Completion was expected summer 2026: check whether the clubhouse has reopened (then a retrofit lead)."
+    },
+    "denver-lincoln-station-food-hall": {
+      "verify": "Search results name designers Heltshe Design and Meridian 105, Q4 2027 opening and an operator RFP: confirm on the article."
+    },
+    "denver-aiden-denver": {
+      "verify": "Fall 2026 opening with a rooftop bar, but no address, owner or manager published and no report it has opened."
+    },
+    "los-d3-3800-w-6th-st-hotel-and-residences": {
+      "set": {
+        "s": "C",
+        "ph": "Under construction"
+      },
+      "fact": {
+        "k": "No hotel",
+        "v": "Hotel tower fell through; ground broken Oct 2026 on 219 market-rate apartments with ground-floor retail (EWAI, developer Leo Lee)",
+        "src": "https://la.urbanize.city/post/groundbreaking-held-mixed-use-project-3800-w-6th-st-koreatown"
+      }
+    },
+    "houston-pluckers-baytown": {
+      "fact": {
+        "k": "TABS",
+        "v": "Owner SJM South Associates, LLC (Bellaire, 713-693-1400); design firm and tenant not assigned in TABS",
+        "src": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026014941"
+      }
+    },
+    "kansas-kc-culinary-dropout-leawood": {
+      "fact": {
+        "k": "Location",
+        "v": "Lease signed at Town Center Plaza, 4930 W. 119th St., Leawood; article does not name the landlord",
+        "src": "https://www.kctv5.com/2026/12/02/culinary-dropout-plans-leawood-restaurant-bluhawk-announces-4-new-tenants/"
+      },
+      "verify": "Confirm Town Center Plaza's owner; Federal Realty as landlord is not confirmed by the source."
+    },
+    "los-d3-the-broad": {
+      "team": {
+        "gc": "MATT Construction"
+      },
+      "fact": {
+        "k": "Contractor",
+        "v": "MATT Construction is building the expansion (topped out 13 May 2026; due before the 2028 Olympics)",
+        "src": "https://la.urbanize.city/post/broads-100m-expansion-tops-out-dtla"
+      }
+    },
+    "los-la-ocean-cliffs-jw-dana-point": {
+      "team": {
+        "interiors": "HKS; ROAM"
+      },
+      "fact": {
+        "k": "Design",
+        "v": "HKS and ROAM lead the renovation; Aimbridge continues as operator; GM Ben Ly",
+        "src": "https://www.hotel-online.com/news/jw-marriott-and-aimbridge-hospitality-to-reimagine-dana-point-landmark-as-ocean-cliffs-resort-following-major-transformation"
+      }
+    },
+    "los-d3-lacma-david-geffen-galleries": {
+      "team": {
+        "arch": "Peter Zumthor"
+      },
+      "set": {
+        "ph": "Opened",
+        "open": "19 Apr 2026 (Urbanize)"
+      },
+      "fact": {
+        "k": "Opening",
+        "v": "Galleries by Peter Zumthor set to open 19 April 2026",
+        "src": "https://la.urbanize.city/post/lacmas-david-geffen-galleries-nears-completion-above-wilshire"
+      },
+      "verify": "Confirm the galleries opened as scheduled."
+    },
+    "los-d3-rawlinson-stadium": {
+      "fact": {
+        "k": "Opening",
+        "v": "Debut expected sometime in 2026 (Crawford architect, Clark GC)",
+        "src": "https://la.urbanize.city/post/heres-how-work-progressing-uscs-rawlinson-stadium"
+      },
+      "verify": "Check whether Rawlinson Stadium has opened; if so treat as a retrofit lead."
+    },
+    "los-d3-shakespeare-center-of-los-angeles": {
+      "fact": {
+        "k": "Opening",
+        "v": "First phase was on track for Q4 2025",
+        "src": "https://la.urbanize.city/post/shakespeare-center-las-new-home-takes-shape-1238-w-1st-street"
+      },
+      "verify": "Check whether phase one has opened."
+    },
+    "los-d3-wisteria-at-warner-center": {
+      "team": {
+        "developer": "Spieker Senior Development Partners",
+        "gc": "W.E. O'Neil"
+      },
+      "fact": {
+        "k": "Team and timing",
+        "v": "Developer Spieker Senior Development Partners, architect KTGY; concrete structure nearing peak Feb 2025, completion originally slated for 2025",
+        "src": "https://la.urbanize.city/post/big-senior-housing-complex-rise-5500-canoga-ave-warner-center"
+      },
+      "verify": "Check whether Wisteria has opened; W.E. O'Neil as GC comes from the work list, not this source."
+    },
+    "los-la-marisol-huntington-beach": {
+      "set": {
+        "open": "2027 (Momentum Senior Living)",
+        "ph": "Under construction"
+      },
+      "fact": {
+        "k": "Opening",
+        "v": "Operator lists The Marisol as Coming Soon, opening 2027; broke ground June 2026 with $252M financing",
+        "src": "https://www.momentumseniorliving.com/"
+      }
+    },
+    "los-d3-carson-civic-center": {
+      "set": {
+        "ph": "Design"
+      },
+      "fact": {
+        "k": "Developer",
+        "v": "No development team selected; city adopted a specific plan and issued an RFP",
+        "src": "https://la.urbanize.city/post/carson-aims-hotel-entertainment-and-housing-civic-center-revamp"
+      }
+    },
+    "los-d3-hilton-los-angeles-universal-city-expansion": {
+      "set": {
+        "ph": "Approved"
+      },
+      "fact": {
+        "k": "Status",
+        "v": "Entitled by City Council (Jan 2025); not started; developer warned it may be scrapped after the hotel wage vote",
+        "src": "https://la.urbanize.city/post/hilton-universal-city-expansion-gets-la-city-council-approval"
+      },
+      "verify": "Confirm Sun Hill is still proceeding."
+    },
+    "los-d3-1220-s-hope-street": {
+      "set": {
+        "s": "C"
+      },
+      "fact": {
+        "k": "Program",
+        "v": "531 studio apartments with retail; not a hotel",
+        "src": "https://la.urbanize.city/post/renderings-revealed-531-unit-development-1220-s-hope-st-dtla"
+      }
+    },
+    "los-d3-787-s-alameda-street": {
+      "set": {
+        "s": "C",
+        "ph": "Approved"
+      },
+      "fact": {
+        "k": "Program",
+        "v": "1,000 apartments in three 8-storey buildings with retail; not a hotel; Council upheld approval June 2026",
+        "src": "https://la.urbanize.city/post/la-city-council-upholds-approval-mixed-use-project-787-s-alameda-st-dtla"
+      }
+    },
+    "los-d3-1105-s-olive-street": {
+      "set": {
+        "s": "C",
+        "ph": "Approved"
+      },
+      "fact": {
+        "k": "Program",
+        "v": "51-storey, 536-home residential tower; the hotel is a separate tower at 12th and Olive",
+        "src": "https://la.urbanize.city/post/city-council-signs-51-story-dtla-tower-1105-s-olive-street"
+      },
+      "verify": "Architect given as Arcadis in text and CallisonRTKL in tags."
+    },
+    "los-d3-3550-wilshire-boulevard": {
+      "set": {
+        "s": "C"
+      },
+      "fact": {
+        "k": "Program",
+        "v": "Office-to-residential conversion, 495 apartments with rooftop pool deck; permit issued",
+        "src": "https://la.urbanize.city/post/adaptive-reuse-create-495-apartments-3550-wilshire-blvd-koreatown"
+      }
+    },
+    "los-d3-1055-7th-street": {
+      "set": {
+        "s": "C"
+      },
+      "fact": {
+        "k": "Program",
+        "v": "Former ARCO HQ converted to 686 apartments; not a hotel",
+        "src": "https://la.urbanize.city/post/developer-nabs-195m-loan-convert-office-tower-1055-w-7th-st-housing"
+      }
+    },
+    "los-d3-670-mesquit": {
+      "set": {
+        "ph": "Approved"
+      },
+      "fact": {
+        "k": "Status",
+        "v": "Council-approved; includes a 271-room hotel; no groundbreaking date announced",
+        "src": "https://la.urbanize.city/post/la-city-council-approves-bjarke-ingels-designed-670-mesquit-project"
+      }
+    },
+    "los-mob-hotel-los-angeles": {
+      "fact": {
+        "k": "Location",
+        "v": "MOB Hotel (Downtown), opening 2027 near Dodger Stadium, 160 rooms and apartments, rooftop pool and bar",
+        "src": "https://www.discoverlosangeles.com/sites/default/files/2026-05/what-s-new-in-la_spring-2026-hotels-pdf.pdf"
+      }
+    },
+    "los-d3-l-a-sparks-training-facility": {
+      "team": {
+        "landscape": "RIOS"
+      },
+      "set": {
+        "ph": "Under construction",
+        "open": "2027 (Urbanize)"
+      },
+      "fact": {
+        "k": "Landscape and timing",
+        "v": "Urbanize credits Rios with landscape design; steel framing up Aug 2026, completion expected 2027",
+        "src": "https://la.urbanize.city/post/la-sparks-training-complex-takes-shape-el-segundo"
+      }
+    },
+    "los-d3-armenian-american-museum": {
+      "team": {
+        "gc": "PNG Builders"
+      },
+      "set": {
+        "ph": "Under construction",
+        "open": "late 2026 (Urbanize)"
+      },
+      "fact": {
+        "k": "GC and completion",
+        "v": "PNG Builders selected GC for Phase I; Urbanize (Nov 2025) says completion slated for late 2026",
+        "src": "https://png.builders/png-builders-selected-as-general-contractor-for-armenian-american-museum/"
+      },
+      "verify": "Confirm the late-2026 completion on https://la.urbanize.city/project/armenian-american-museum and whether the outdoor plaza is still to be fitted."
+    },
+    "los-d3-oc-ocvibe-concert-hall": {
+      "set": {
+        "ph": "Under construction",
+        "open": "March 2027 (OCVibe)"
+      },
+      "fact": {
+        "k": "Status",
+        "v": "Seat installation began July 2026; phased opening from March 2027",
+        "src": "https://www.ocvibe.com/news/ocvibe-reaches-major-construction-milestone-for-its-concert-hall-offers-first-inside-look-ahead-of-the-venues-planned-march-2027-opening"
+      },
+      "verify": "MATT Construction lists the hall as a current project (owner Anaheim Real Estate Partners) but its role is not stated: confirm if it is the GC."
+    },
+    "los-d3-oc-honda-center-encore": {
+      "team": {
+        "developer": "OC Sports & Entertainment (Samueli family)"
+      },
+      "set": {
+        "ph": "Under construction"
+      },
+      "fact": {
+        "k": "Status",
+        "v": "Urbanize lists it Under Construction, developer the Samueli family, work done before the 2028 Olympics",
+        "src": "https://la.urbanize.city/project/honda-center-encore"
+      }
+    },
+    "los-d3-oc-hive-live": {
+      "team": {
+        "developer": "Legacy Partners; Invesco Real Estate",
+        "landscape": "MJS Landscape Architecture"
+      },
+      "set": {
+        "ph": "Design"
+      },
+      "fact": {
+        "k": "Team and status",
+        "v": "Urbanize: developers Legacy Partners and Invesco Real Estate, landscape MJS Landscape Architecture, status Proposed",
+        "src": "https://la.urbanize.city/project/hive-live"
+      }
+    },
+    "los-d3-oc-related-bristol": {
+      "set": {
+        "ph": "Approved"
+      },
+      "fact": {
+        "k": "Status",
+        "v": "Urbanize lists Related Bristol as Approved (3,750 apartments, hotel, retail)",
+        "src": "https://la.urbanize.city/project/related-bristol"
+      }
+    },
+    "los-d3-oc-legado-at-the-met": {
+      "verify": "westportconstruction.com is a parked domain: confirm the GC Westport Construction is still on the job."
+    },
+    "miami-bvlgari-hotel-miami-beach": {
+      "team": {
+        "arch": "Antonio Citterio Patricia Viel"
+      },
+      "set": {
+        "open": "2028-2029 (Bvlgari)"
+      },
+      "fact": {
+        "k": "Opening",
+        "v": "Bvlgari's own pages now say the Miami Beach hotel opens in 2028/2029, not 2027",
+        "src": "https://www.bulgarihotels.com/en_US/milan/whats-on/article/milan/at-the-hotel/To-open-in-2029--Bvlgari-Hotel-Miami-Beach"
+      },
+      "verify": "Confirm the current owner/developer (BHI Miami, Blue Horizon, bought the site in 2020)."
+    },
+    "miami-waldorf-astoria-miami-beach": {
+      "team": {
+        "developer": "Reuben Brothers",
+        "interiors": "Avenue Interior Design"
+      },
+      "set": {
+        "open": "Winter 2027 (Hilton)"
+      },
+      "fact": {
+        "k": "Owner and design",
+        "v": "Reuben Brothers own the hotel at 2201 Collins Ave; Avenue Interior Design; relaunch Winter 2027",
+        "src": "https://stories.hilton.com/releases/waldorf-astoria-hotels-resorts-to-debut-in-miami-beach"
+      }
+    },
+    "miami-hilton-miami-beach": {
+      "set": {
+        "open": "early 2027 (Hilton)"
+      },
+      "fact": {
+        "k": "Opening",
+        "v": "289-room hotel at 2000 Park Ave anticipated to open early 2027",
+        "src": "https://www.hotel-online.com/news/hilton-miami-beach-to-debut-in-early-2027-uniting-five-historic-art-deco-and-miami-modern-buildings"
+      }
+    },
+    "miami-the-dunes-fort-lauderdale": {
+      "team": {
+        "developer": "G. Holdings Group (GraniteFL LLC)",
+        "gc": "Moss",
+        "arch": "FSMY Architects & Planners"
+      },
+      "set": {
+        "ph": "Under construction"
+      },
+      "fact": {
+        "k": "Team and status",
+        "v": "Moss broke ground Aug 2025 for developer G. Holdings and operator Marriott at 441 S Fort Lauderdale Beach Blvd; 3rd-floor pool deck and rooftop bar",
+        "src": "https://moss.com/?p=25707"
+      },
+      "verify": "Interiors by Studio Munge per one report only; architect FSMY seen in search results, not on the Moss page."
+    },
+    "miami-james-nautilus-miami-beach": {
+      "team": {
+        "developer": "Service Properties Trust (owner)"
+      },
+      "fact": {
+        "k": "Owner",
+        "v": "Service Properties Trust bought the hotel in June 2023; 1825 Collins Ave; GM Carlos Garcia",
+        "src": "https://newsroom.sonesta.com/openings-renovations/the-james-nautilus-miami-beach-to-open-in-late-2026/"
+      }
+    },
+    "miami-mercante-miami-river": {
+      "team": {
+        "interiors": "Nikolai Design; House Kiki (Mark Lehmkuhl)"
+      },
+      "fact": {
+        "k": "Opening and design",
+        "v": "404 NW North River Drive; most sources say late/fall 2026, one says January",
+        "src": "https://themiamiguide.com/mercante-nicola-siervos-italian-riviera-restaurant-and-piano-bar-opens-on-the-miami-river-this-fall/"
+      },
+      "verify": "Check whether Mercante has already opened (fall 2026 reports); if so it is a retrofit lead."
+    },
+    "miami-ed-720-ne27": {
+      "fact": {
+        "k": "Latest plan",
+        "v": "43-storey, 392-unit Arquitectonica design scheduled for Miami's UDRB on 18 Nov 2026 (earlier: 40 storeys, 364 units)",
+        "src": "https://traded.co/blog/cain-and-kushner-propose-43-story-392-unit-waterfront-tower-in-miami-s-edgewater/"
+      },
+      "verify": "Property records show the site held by 720 NE Street Propco LLC, linked to OKO Group: confirm who owns the site (Bisnow)."
+    },
+    "miami-br-75-broadway": {
+      "verify": "Bugatti Residences is at 75 SW Miami Avenue Road and a search for 75 Broadway Ytech found nothing: check this is not a mix-up with the Bugatti site."
+    },
+    "miami-br-bugatti": {
+      "fact": {
+        "k": "Address and sales",
+        "v": "Prosper Group and Versluys Group, 75 SW Miami Avenue Road, 183 residences, sales launch H1 2027",
+        "src": "https://traded.co/blog/prosper-group-and-versluys-group-plan-60-story-brickell-bugatti-residences/"
+      },
+      "verify": "Brandon Haw (architect) and Yabu Pushelberg (interiors) come from a broker listing only."
+    },
+    "miami-br-1428": {
+      "team": {
+        "gc": "Coastal Construction",
+        "landscape": "ArquitectonicaGEO"
+      },
+      "set": {
+        "open": "Late 2028"
+      },
+      "fact": {
+        "k": "GC",
+        "v": "Coastal Construction leads construction (not John Moriarty); landscape ArquitectonicaGEO; completion late 2028",
+        "src": "https://floridayimby.com/2026/09/1428-brickell-continues-ascent-into-miamis-brickell-skyline.html"
+      }
+    },
+    "miami-mb-7200-collins": {
+      "team": {
+        "developer": "Northlink Capital"
+      },
+      "set": {
+        "open": "End of 2027"
+      },
+      "fact": {
+        "k": "Developer",
+        "v": "Northlink Capital is the developer (Robert Rosenthal, President); OneWorld Properties is sales and marketing",
+        "src": "https://floridayimby.com/2026/03/groundbreaking-held-for-12-story-222-unit-7200-collins-in-miami-beach.html"
+      }
+    },
+    "miami-mw-26-2nd": {
+      "team": {
+        "interiors": "BAMO"
+      },
+      "set": {
+        "open": "Q2 2028"
+      },
+      "fact": {
+        "k": "Interiors",
+        "v": "Interior design by BAMO; completion expected Q2 2028",
+        "src": "https://floridayimby.com/2026/05/developers-secure-126-million-construction-loan-and-break-ground-on-twenty-sixth-2nd-wynwood-residences-in-miami.html"
+      }
+    },
+    "miami-ed-2900-terrace": {
+      "team": {
+        "gc": "Coastal Construction"
+      },
+      "set": {
+        "open": "Q4 2027"
+      },
+      "fact": {
+        "k": "GC",
+        "v": "Coastal Construction is GC; topped out; completion Q4 2027",
+        "src": "https://floridayimby.com/2026/08/2900-terrace-tops-out-nearly-three-months-ahead-of-schedule-in-edgewater-miami.html"
+      }
+    },
+    "miami-ed-3333-biscayne": {
+      "team": {
+        "gc": "John Moriarty & Associates"
+      },
+      "fact": {
+        "k": "GC",
+        "v": "John Moriarty & Associates is GC; current architect not named (Stantec drew the 2022 scheme)",
+        "src": "https://floridayimby.com/2026/08/permits-advance-for-45-story-667-unit-first-tower-at-3333-biscayne-boulevard-in-edgewater-miami.html"
+      },
+      "verify": "Confirm the current architect of the 45-story first tower."
+    },
+    "miami-br-baccarat": {
+      "team": {
+        "interiors": "Meyer Davis",
+        "gc": "John Moriarty & Associates"
+      },
+      "set": {
+        "open": "Early 2028"
+      },
+      "fact": {
+        "k": "Team",
+        "v": "Interiors Meyer Davis; GC John Moriarty & Associates; completion early 2028",
+        "src": "https://floridayimby.com/2026/03/baccarat-residences-miami-continues-vertical-ascent-towards-75-story-apex-in-brickell.html"
+      }
+    },
+    "miami-mw-2000-wynwood": {
+      "team": {
+        "arch": "LEO A DALY"
+      },
+      "fact": {
+        "k": "Architect",
+        "v": "Architect LEO A DALY; engineer Langan; groundbreaking Aug 2025",
+        "src": "https://floridayimby.com/2025/08/shawmut-design-and-construction-and-clearline-real-estate-break-ground-on-2000-wynwood-mixed-use-development-in-miami.html"
+      }
+    },
+    "miami-mw-nomad": {
+      "team": {
+        "landscape": "Naturalficial"
+      },
+      "fact": {
+        "k": "Completion",
+        "v": "Expected completion Q4 2025 (May 2025 article); landscape Naturalficial",
+        "src": "https://floridayimby.com/2025/05/exterior-work-nears-completion-at-nomad-residences-wynwood-in-miami.html"
+      },
+      "verify": "Check whether NoMad Residences Wynwood has delivered; if so treat as a retrofit lead."
+    },
+    "miami-nm-one-park-tower": {
+      "team": {
+        "landscape": "DS Boca"
+      },
+      "set": {
+        "open": "Summer 2026 (scheduled)"
+      },
+      "fact": {
+        "k": "Completion",
+        "v": "Scheduled completion summer 2026; landscape DS Boca (Florida YIMBY Aug 2025)",
+        "src": "https://www.prweb.com/releases/turnberry-and-juneau-construction-company-top-out-one-park-tower-by-turnberry-at-sole-mia-in-north-miami-302422989.html"
+      },
+      "verify": "Check whether One Park Tower has delivered; if so treat as a retrofit lead."
+    },
+    "miami-hb-mondrian": {
+      "set": {
+        "ph": "Opened"
+      },
+      "fact": {
+        "k": "Status",
+        "v": "Existing 26-story tower completed in 2022, repositioned under the Mondrian brand; move-in ready",
+        "src": "https://floridayimby.com/2025/06/mondrian-hallandale-beach-residences-announced-as-first-standalone-mondrian-branded-condominium.html"
+      }
+    },
+    "miami-nmb-william": {
+      "team": {
+        "arch": "Behar Font & Partners; Carlos Ott",
+        "interiors": "Urban Robot"
+      },
+      "fact": {
+        "k": "Team",
+        "v": "Architect Behar Font & Partners with Carlos Ott; Urban Robot does interior architecture and design (not landscape)",
+        "src": "https://floridayimby.com/2026/02/new-amenity-renderings-released-for-the-william-residences-in-north-miami-beach.html"
+      },
+      "verify": "Confirm the landscape architect; none is named in the source."
+    },
+    "miami-hb-oasis": {
+      "team": {
+        "gc": "MGM Construction Group"
+      },
+      "set": {
+        "open": "West Tower TCO Aug 2026; East Tower 2027"
+      },
+      "fact": {
+        "k": "GC",
+        "v": "MGM Construction Group is GC; West Tower full TCO, East Tower topped out, due 2027",
+        "src": "https://floridayimby.com/2026/08/full-tco-issued-for-oasis-hallandales-west-tower-as-closings-begin.html"
+      }
+    },
+    "miami-hb-shell-bay": {
+      "team": {
+        "landscape": "Nievera Williams Design"
+      },
+      "fact": {
+        "k": "Landscape",
+        "v": "Gardens by Nievera Williams Design; topped out, completion 2027",
+        "src": "https://floridayimby.com/2026/03/the-residences-at-shell-bay-reaches-topping-out-milestone-in-hallandale-beach.html"
+      }
+    },
+    "miami-cgv-casa-paula": {
+      "team": {
+        "arch": "Royal Byckovas Architects"
+      },
+      "set": {
+        "ph": "Approved"
+      },
+      "fact": {
+        "k": "Architect",
+        "v": "Royal Byckovas Architects; 25-key hotel approved by Planning and Zoning Board Sept 2025",
+        "src": "https://floridayimby.com/2025/09/casa-paula-boutique-hotel-approved-beside-miamis-historic-villa-paula.html"
+      }
+    },
+    "miami-mw-220-ne43": {
+      "team": {
+        "landscape": "Savino Miller"
+      },
+      "fact": {
+        "k": "Landscape",
+        "v": "Landscape architect Savino Miller; civil Kimley-Horn",
+        "src": "https://floridayimby.com/2025/12/plans-filed-for-36-story-mixed-use-tower-at-220-ne-43rd-street-in-miamis-design-district.html"
+      }
+    },
+    "miami-ed-aria-reserve": {
+      "team": {
+        "landscape": "ArquitectonicaGEO",
+        "interiors": "MORADA Haute Furniture Boutique"
+      },
+      "fact": {
+        "k": "Team",
+        "v": "Landscape ArquitectonicaGEO; interiors MORADA; North Tower delivery expected Q2 2026",
+        "src": "https://floridayimby.com/2026/04/aria-reserve-north-tower-nearly-complete-at-700-ne-24th-street-in-edgewater-miami.html"
+      },
+      "verify": "Check whether the North Tower has delivered (retrofit lead) and whether the Skyclub tower has advanced."
+    },
+    "miami-ed-hq": {
+      "team": {
+        "interiors": "DesignAgency; Craft"
+      },
+      "fact": {
+        "k": "Interiors",
+        "v": "Interior design by DesignAgency with Craft",
+        "src": "https://floridayimby.com/2026/02/hq-residences-miami-unveils-interior-renderings-for-35-story-edgewater-condominium-tower.html"
+      }
+    },
+    "miami-dt-delano": {
+      "team": {
+        "operator": "Ennismore (Delano); Accor One Living"
+      },
+      "fact": {
+        "k": "Operator",
+        "v": "Accor One Living provides development and operational oversight for the branded residences",
+        "src": "https://floridayimby.com/2026/02/delano-residences-miami-announced-as-90-story-985-foot-supertall-on-biscayne-boulevard.html"
+      }
+    },
+    "miami-mb-rivani": {
+      "fact": {
+        "k": "Scope",
+        "v": "The $50M expansion is office space on city-owned land; needs a second reading and voter approval",
+        "src": "https://floridayimby.com/2026/06/lease-amendment-advances-50-million-expansion-of-the-rivani-in-miami-beach.html"
+      },
+      "verify": "Confirm the expansion includes outdoor terraces before pursuing; it is described as an office expansion, not a rooftop."
+    },
+    "miami-mb-1500-collins": {
+      "team": {
+        "developer": "Keyah Real Estate Group; Grup Peralada"
+      },
+      "set": {
+        "ph": "Approved"
+      },
+      "fact": {
+        "k": "Developer",
+        "v": "Grup Peralada is development partner; Planning and Historic Preservation Boards approved the 262-room hotel",
+        "src": "https://floridayimby.com/2025/02/miami-beach-city-officials-greenlight-hotel-redevelopment-at-1500-collins-avenue-miami-beach-fl.html"
+      }
+    },
+    "miami-br-cipriani": {
+      "set": {
+        "open": "2027"
+      },
+      "fact": {
+        "k": "Completion",
+        "v": "Expected completion 2027 at about 950 ft",
+        "src": "https://floridayimby.com/2026/04/cipriani-residences-miami-reaches-872-feet-becomes-miamis-tallest-residential-tower.html"
+      }
+    },
+    "miami-ed-villa-miami": {
+      "set": {
+        "open": "Late 2027"
+      },
+      "fact": {
+        "k": "Completion",
+        "v": "Topped out at 56 stories; completion late 2027",
+        "src": "https://floridayimby.com/2026/10/villa-miami-stands-topped-out-at-710-ne-29th-street-in-edgewater.html"
+      }
+    },
+    "miami-mw-rider": {
+      "set": {
+        "open": "Second half of 2027"
+      },
+      "fact": {
+        "k": "Completion",
+        "v": "Topped off; completion second half of 2027",
+        "src": "https://floridayimby.com/2026/09/the-rider-residences-tops-off-at-94-ne-29th-street-in-miami.html"
+      }
+    },
+    "miami-ftl-andare": {
+      "team": {
+        "gc": "Beauchamp Construction Co.",
+        "landscape": "Architectural Alliance Landscaping"
+      },
+      "fact": {
+        "k": "GC and landscape",
+        "v": "Beauchamp Construction Co. is GC; Architectural Alliance Landscaping is landscape architect; CFE is architect of record, Pininfarina design lead",
+        "src": "https://floridayimby.com/2025/05/46-story-andare-residences-breaks-ground-at-521-east-las-olas-boulevard-in-fort-lauderdale.html"
+      }
+    },
+    "miami-pom-w": {
+      "team": {
+        "arch": "Nichols Architects; KORA"
+      },
+      "fact": {
+        "k": "Architect",
+        "v": "Tower designed by Nichols Architects with KORA",
+        "src": "https://floridayimby.com/2026/02/w-pompano-beach-hotel-residences-unveils-nine-bespoke-beachfront-penthouses.html"
+      }
+    },
+    "miami-pom-ritz": {
+      "team": {
+        "gc": "Moss Construction"
+      },
+      "fact": {
+        "k": "GC",
+        "v": "Moss Construction is general contractor (Senior Superintendent Joshua Rains)",
+        "src": "https://floridayimby.com/2025/10/the-ritz-carlton-residences-pompano-beach-reaches-key-construction-milestones.html"
+      }
+    },
+    "miami-wpb-alida": {
+      "team": {
+        "gc": "KAST Construction",
+        "interiors": "EoA Group"
+      },
+      "set": {
+        "ph": "Under construction"
+      },
+      "fact": {
+        "k": "GC and interiors",
+        "v": "Foundation work underway; KAST Construction is GC, EoA Group interiors and branding, FrontRange Capital Partners investment partner",
+        "src": "https://floridayimby.com/2026/11/foundation-work-underway-on-21-story-alida-residences-and-tribute-portfolio-hotel-in-downtown-west-palm-beach.html"
+      }
+    },
+    "miami-wpb-nora-hotel": {
+      "team": {
+        "arch": "Stantec",
+        "gc": "Moss Construction",
+        "operator": "STARR Restaurants (F&B: Pastis, rooftop restaurant and lounge)"
+      },
+      "fact": {
+        "k": "Team",
+        "v": "Stantec architectural design lead, Moss Construction GC, STARR Restaurants runs rooftop restaurant and lounge",
+        "src": "https://floridayimby.com/2025/05/construction-tops-off-on-the-nora-hotel-in-west-palm-beachs.html"
+      },
+      "verify": "Topped off May 2025 with late-2026 opening: check whether rooftop heating is already bought."
+    },
+    "miami-pb-mr-c-boca": {
+      "team": {
+        "interiors": "1508 London"
+      },
+      "fact": {
+        "k": "Interiors",
+        "v": "1508 London is interior designer",
+        "src": "https://floridayimby.com/2026/01/mr-c-residences-boca-raton-to-comprise-133-luxury-units-at-41-se-4th-street-boca-raton-florida.html"
+      }
+    },
+    "nashville-1401-church-st-tower": {
+      "team": {
+        "developer": "IPB Properties",
+        "arch": "HASTINGS Architecture",
+        "gc": "Axiom Builders"
+      },
+      "set": {
+        "open": "First residents 2027"
+      },
+      "fact": {
+        "k": "Project",
+        "v": "The Motley, 26-story tower at 1401 Church St; developer IPB Properties, architect HASTINGS Architecture, GC Axiom Builders; first phase residents 2027",
+        "src": "https://rejournals.com/charter-construction-celebrates-topping-out-of-the-motley-in-midtown-nashville/"
+      }
+    },
+    "nashville-vanderbilt-hawkins-field-expansion": {
+      "team": {
+        "arch": "Populous"
+      },
+      "fact": {
+        "k": "Architect",
+        "v": "Populous is the design firm with Mortenson; topped out June 2026, complete for 2027 season",
+        "src": "https://vucommodores.com/news/2026/06/16/raising-the-bar-on-hawkins-field-excellence"
+      },
+      "verify": "Populous credit came from a search summary of the vucommodores page: confirm on the page."
+    },
+    "new-arthur-ashe-renovation": {
+      "team": {
+        "arch": "HOK (formerly ROSSETTI); Studio Libeskind"
+      },
+      "fact": {
+        "k": "Architect",
+        "v": "HOK+ROSSETTI lead architect (Matt Rossetti); Studio Libeskind designs the grand entrance; WSP engineering",
+        "src": "https://www.hok.com/news/2026-08/rebuilding-ashe-while-the-us-open-plays-on/"
+      }
+    },
+    "new-111-wall-conversion": {
+      "team": {
+        "gc": "Hunter Roberts Construction Group; 111 Wall GC LLC"
+      },
+      "fact": {
+        "k": "GC",
+        "v": "DOB GC permit M00528469 is held by Hunter Roberts Construction (also 111 Wall GC LLC); owner of record Nightingale Realty",
+        "src": "https://data.cityofnewyork.us/resource/rbx6-tga4.json?job_filing_number=M00528469-I1"
+      },
+      "verify": "CCM (Collaborative Construction Management) also lists the project (ccm.nyc/111-wall-street): confirm which firm runs construction."
+    },
+    "new-canopy-midtown-255w34": {
+      "verify": "No official source ties 255 W 34th St (Stonehill Taylor, 330 rooms) to Canopy by Hilton (365 rooms per NYC Tourism): confirm the address with Hilton."
+    },
+    "new-hilton-hoboken-waterfront": {
+      "drop": "new-hilton-hotel-one-sinatra-drive-hoboken",
+      "fact": {
+        "k": "Duplicate",
+        "v": "Same project as One Sinatra Drive Hilton; approved, no construction start date as of Nov 2026",
+        "src": "https://www.hobokengirl.com/hilton-hoboken-waterfront-update-november-2026/"
+      }
+    },
+    "new-hilton-hotel-one-sinatra-drive-hoboken": {
+      "set": {
+        "ph": "Approved"
+      },
+      "fact": {
+        "k": "Status",
+        "v": "Community Benefits Agreement signed Nov 2026; no anticipated construction start",
+        "src": "https://www.hobokengirl.com/hilton-hoboken-waterfront-update-november-2026/"
+      }
+    },
+    "new-hotel-790-eighth-rooftop": {
+      "drop": "new-hotel-rooftop-bar-renovation-790-eighth-avenue",
+      "fact": {
+        "k": "Duplicate",
+        "v": "Same DOB filing M00825082 as the 790 Eighth Avenue rooftop bar renovation",
+        "src": "https://data.cityofnewyork.us/resource/rbx6-tga4.json?job_filing_number=M00825082-I1"
+      }
+    },
+    "new-1411-broadway-roof-amenity": {
+      "drop": "new-1411-broadway-rooftop-amenity-level",
+      "fact": {
+        "k": "Duplicate",
+        "v": "Same rooftop amenity at 1411 Broadway (filings M01229500 and M01230490, Turner)",
+        "src": "https://data.cityofnewyork.us/resource/rbx6-tga4.json?job_filing_number=M01229500-I1"
+      }
+    },
+    "new-10-south-street-rooftop-and-outdoor-dining-fit-out": {
+      "verify": "DOB permit M01128773 shows Signed-off: check whether the rooftop is already open (retrofit lead)."
+    },
+    "new-american-yacht-club-renovation-and-expansion": {
+      "verify": "CM estimates completion Sept 2026: check whether terrace heating is already installed."
+    },
+    "new-plaza-athenee-nobu": {
+      "verify": "Opening date conflicts across sources (2025/2026/2027) and no renovation designer is named."
+    },
+    "seattle-everett-outdoor-event-center": {
+      "team": {
+        "arch": "DLR Group",
+        "gc": "Bayley Construction",
+        "landscape": "Walker Macy"
+      },
+      "fact": {
+        "k": "Design-build team confirmed",
+        "v": "City of Everett progressive design-build contract with Bayley Construction, LP (design-builder) and DLR Group (architect), Walker Macy landscape; Amendment 1 (Phase 1B) approved by council 29 Apr 2026",
+        "src": "https://lfportal.everettwa.gov/WebLink/0/edoc/2094308/Bayley Construction LP 512026 Amendment 1.pdf"
+      }
+    },
+    "new-charlie-hoboken": {
+      "team": {
+        "gc": "Consigli Building Group",
+        "landscape": "Mathews Nielsen Landscape Architects"
+      },
+      "fact": {
+        "k": "GC and landscape",
+        "v": "CTBUH credits Consigli Building Group as main contractor and Mathews Nielsen as landscape architect; NJ Transit is owner, LCOR developer",
+        "src": "https://www.skyscrapercenter.com/building/charlie/42910"
+      }
+    },
+    "philadelphia-4401-ridge": {
+      "team": {
+        "arch": "Ingram/Sageser Architecture & Planning",
+        "developer": "4401 Ridge LLC",
+        "gc": "Babylon Resource Management"
+      },
+      "fact": {
+        "k": "Project team",
+        "v": "Developer 4401 Ridge LLC, architect Ingram/Sageser Architecture & Planning, GC Babylon Resource Management; permit CP-2026-003194 issued 18 Nov 2026; shared roof deck",
+        "src": "https://phillyyimby.com/2026/11/permits-issued-for-257-unit-mixed-use-development-at-4401-ridge-avenue-in-east-falls-northwest-philadelphia.html"
+      }
+    },
+    "philadelphia-outdoor-beer-garden-and-entertainment-space-1311-13-sansom-s": {
+      "set": {
+        "ph": "Opened"
+      },
+      "fact": {
+        "k": "Permit completed",
+        "v": "Building permit CP-2026-002570 for the outdoor beer garden shows status Completed, last inspection 17 Sep 2026",
+        "src": "https://phl.carto.com/api/v2/sql?q=SELECT%20%2A%20FROM%20permits%20WHERE%20permitnumber%3D%27CP-2026-002570%27"
+      },
+      "verify": "Confirm the beer garden is operating and pitch heating as a retrofit."
+    },
+    "philadelphia-1112-n-hancock-outdoor-seating": {
+      "verify": "Permit CP-2026-002987 was issued Jul 2026 and inspected Aug 2026: check whether the raised outdoor seating is already built (retrofit lead)."
+    },
+    "san-3545-n-first-office-patio": {
+      "verify": "Permit 2026-111802-CI (issued Apr 2026) shows building and electrical approvals complete: check whether the patio renovation is finished (retrofit lead)."
+    },
+    "san-321-florida-apartments": {
+      "team": {
+        "developer": "Ascentris; DM Development"
+      },
+      "fact": {
+        "k": "Developer JV",
+        "v": "Ascentris and DM Development closed on the 152-unit project (first joint project), PNC $61.7M loan; Handel designed the 2021-approved plans but unit count and layout have since changed",
+        "src": "https://sfyimby.com/2026/10/construction-to-begin-on-multifamily-project-at-321-florida-street-in-san-francisco.html"
+      },
+      "verify": "Confirm Handel Architects is still the architect after the redesign."
+    },
+    "san-sf-cliff-house": {
+      "team": {
+        "arch": "BCV Architecture + Interiors",
+        "operator": "Sutro Lands End Partners, LLC; Hi Neighbor Hospitality Group"
+      },
+      "fact": {
+        "k": "Team",
+        "v": "Hans Baldauf of BCV Architecture + Interiors leads the renovation; Hi Neighbor Hospitality Group (Ryan Cole) is restaurant partner to lessee Sutro Lands End Partners (Alexander Leff)",
+        "src": "https://sfist.com/2023/09/13/cliff-house-revitalization-moves-forward-will-include-restaurants-from-team-behind-trestle-and-the-vault"
+      },
+      "verify": "Team is from a 2023 report; confirm BCV and Hi Neighbor are still on the project and the late-2026 reopening date."
+    },
+    "new-american-yacht-club-rye": {
+      "verify": "MPFP (M. Paul Friedberg & Partners) is a landscape-led firm though the contractor's page calls it architect; confirm the building architect, and whether the clubhouse finished on its Sep 2026 estimate."
+    },
+    "raleigh-wake-forest-food-hall": {
+      "verify": "Alliance Group NC's website describes a land-acquisition business and does not mention the food hall; confirm who is developing it."
+    },
+    "phoenix-cambria-hotel-mesa": {
+      "verify": "ohospitality.com now presents as Orchestrate Hospitality (Des Moines); confirm O'Reilly Hospitality Management's real website and office before using any contact from that domain."
+    },
+    "san-sd-brant-encinitas": {
+      "verify": "Opening was targeted for late Jul to Aug 2026 but no source confirms it opened; check status (rooftop bar could be a retrofit lead)."
+    },
+    "byron-nsw-byron-bay-new-10-2023-465-1": {
+      "drop": "not a private home: a 24-dwelling development (AUD 9M), per the Byron Shire DA tracker",
+      "src": "https://datracker.byron.nsw.gov.au/MasterViewUI-External/"
+    }
+  },
+  "firms": {
+    "mays construction": {
+      "n": "A.R. Mays Construction",
+      "web": "armays.com",
+      "src": "https://www.armays.com/leadership"
+    },
+    "grec": {
+      "n": "GREC Architects (closed; its people formed Offset Architecture)",
+      "web": "offsetarch.com",
+      "src": "https://offsetarch.com/studio/"
+    },
+    "michael hsu office of": {
+      "web": "hsuoffice.com",
+      "src": "https://hsuoffice.com/contact/"
+    },
+    "rule joy trammell rubio": {
+      "web": "rjtrdesign.com",
+      "src": "https://rjtrdesign.com/contact-us/"
+    },
+    "lamar johnson collaborative": {
+      "web": "theljc.com"
+    },
+    "ljc": {
+      "web": ""
+    },
+    "sherman": {
+      "web": ""
+    },
+    "diversified": {
+      "web": ""
+    },
+    "mayse and": {
+      "web": ""
+    },
+    "civicgroup": {
+      "web": ""
+    },
+    "altis": {
+      "web": ""
+    },
+    "red": {
+      "web": ""
+    },
+    "sellar": {
+      "web": "sellar.com"
+    },
+    "chioco": {
+      "web": "chioco.com"
+    },
+    "nelsen": {
+      "web": "nelsenarchitects.com"
+    },
+    "gsb": {
+      "web": "gsb-inc.com"
+    },
+    "agora realty": {
+      "web": ""
+    },
+    "ryan street": {
+      "web": "ryanstreet.com"
+    },
+    "vantrust real estate": {
+      "web": "vantrustrealestate.com"
+    },
+    "one eleven": {
+      "web": "studio-111.com"
+    },
+    "trammell crow residential": {
+      "web": "crowholdings.com"
+    },
+    "tca": {
+      "web": "tca-arch.com"
+    },
+    "odp and": {
+      "web": "odparchitects.com"
+    },
+    "odp": {
+      "web": "odparchitects.com"
+    },
+    "moss construction": {
+      "web": "moss.com"
+    },
+    "revuelta": {
+      "web": "revuelta.com"
+    },
+    "kobi karp": {
+      "web": "kobikarp.com"
+    },
+    "beauchamp construction": {
+      "web": "beauchampco.com"
+    },
+    "juneau construction": {
+      "web": "juneaucc.com"
+    },
+    "enzo enea": {
+      "web": "enea.ch"
+    },
+    "enea": {
+      "web": "enea.ch"
+    },
+    "mast capital": {
+      "web": "mastcapital.com"
+    },
+    "urban robot": {
+      "web": "urbanrobot.net"
+    },
+    "behar font and": {
+      "web": "beharfont.com"
+    },
+    "john moriarty and": {
+      "web": ""
+    },
+    "o reilly hospitality management": {
+      "web": ""
+    },
+    "bda": {
+      "web": "bdaarch.com.au",
+      "src": "https://bdaarch.com.au/"
+    },
+    "mellbye arkitektur interi r": {
+      "web": "mellbye.com",
+      "src": "https://mellbye.com/",
+      "note": "mellbye.no is a plant nursery"
+    },
+    "primestar": {
+      "web": "",
+      "src": "https://primestar-group.com/",
+      "note": "redirects to an unrelated firm"
+    },
+    "red dot": {
+      "web": "",
+      "src": "https://studioreddot.com/",
+      "note": "domain parked"
+    },
+    "mitsubishi jisho sekkei": {
+      "web": "mjd.co.jp",
+      "src": "https://www.mjd.co.jp/"
+    }
+  }
+}

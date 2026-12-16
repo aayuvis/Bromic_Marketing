@@ -1,0 +1,1518 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patio heater payback calculator | Bromic Heating</title>
+<meta name="description" content="Four questions: your patio seats, average spend, the extra nights heat adds and, if you have it, your project cost. See how many months patio heaters take to pay back.">
+<style>
+/* @inline:begin ../_shared/brand.css */
+@font-face { font-family: "Helvetica Neue"; src: local("Helvetica Neue Light"), local("HelveticaNeue-Light"), url("../../fonts/arimo-latin.woff2") format("woff2"); font-weight: 300; font-display: swap; }
+@font-face { font-family: "Helvetica Neue"; src: local("Helvetica Neue"), local("HelveticaNeue"), url("../../fonts/arimo-latin.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Helvetica Neue"; src: local("Helvetica Neue Medium"), local("HelveticaNeue-Medium"), url("../../fonts/arimo-latin.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Helvetica Neue"; src: local("Helvetica Neue Bold"), local("HelveticaNeue-Bold"), url("../../fonts/arimo-latin.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Bromic Didot"; src: local("Didot"), url("../../fonts/gfs-didot-latin.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+/* Bromic tool styling — shared by A03, A20, A21. Inlined into each index.html by tools/build-config.mjs.
+   Flame is the only accent. Didot headings (Lookbook 2026), Helvetica Neue Light body. Works from 320px up. */
+:root {
+  --paper: #F5F5F4;
+  --ink: #231F20;
+  --flame: #EF4123;
+  --flame-ink: #231F20;          /* small text stays ink: flame on paper is under 4.5:1, so flame marks borders and rules only */
+  --steel: #71777D;
+  --steel-ink: #575C61;          /* steel darkened for small text on paper */
+  --mist: #DDE0E2;
+  --white: #FFFFFF;
+  --serif: Didot, "Bromic Didot", "Bodoni 72", "Bodoni MT", serif;
+  --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: 16px/1.5 var(--sans);
+}
+.page { max-width: 880px; margin: 0 auto; padding: 32px 20px 48px; }
+body.embed .page { max-width: none; padding: 0; }
+body.embed .masthead, body.embed .foot { display: none; }
+
+h1, h2, h3 { font-family: var(--serif); font-weight: normal; line-height: 1.2; margin: 0 0 .5em; }
+h1 { font-size: 2rem; }
+h2 { font-size: 1.4rem; margin-top: 1.2em; }
+h3 { font-size: 1.1rem; margin-top: 1em; }
+p { margin: 0 0 1em; }
+a { color: var(--ink); text-decoration-color: var(--flame); text-underline-offset: 3px; }
+
+.label, label.k, legend.k, .eyebrow, th {
+  font-family: var(--sans); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--steel-ink); font-weight: 600;
+}
+.eyebrow { color: var(--ink); margin: 0 0 .5em; display: block; border-left: 3px solid var(--flame); padding-left: 8px; }
+.masthead { border-bottom: 1px solid var(--mist); margin-bottom: 24px; padding-bottom: 16px; }
+.masthead .lede { color: var(--steel-ink); max-width: 60ch; }
+
+.card { background: var(--white); border: 1px solid var(--mist); padding: 20px; margin: 0 0 20px; }
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.field .hint { font-size: .85rem; color: var(--steel-ink); }
+fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+legend { padding: 0; margin-bottom: 6px; }
+input[type=text], input[type=email], input[type=number], select {
+  font: inherit; color: var(--ink); background: var(--white); width: 100%;
+  border: 1px solid var(--steel); border-radius: 0; padding: 10px 12px; min-height: 44px;
+}
+.choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.choices label {
+  display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--steel);
+  background: var(--white); padding: 8px 12px; min-height: 44px; cursor: pointer;
+}
+.choices input { accent-color: var(--flame); margin: 0; }
+.choices label:has(input:checked) { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+:focus-visible { outline: 3px solid var(--flame); outline-offset: 2px; }
+input:focus-visible, select:focus-visible { outline-offset: 0; }
+
+.btn {
+  font: 600 .8rem/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; cursor: pointer;
+  border: 1px solid var(--ink); background: var(--ink); color: var(--white); padding: 14px 20px; min-height: 44px;
+}
+.btn.primary { background: var(--flame); border-color: var(--flame); color: var(--ink); }
+.btn.ghost { background: transparent; color: var(--ink); }
+.btn:hover { filter: brightness(1.08); }
+
+.teaser { border-top: 4px solid var(--flame); }
+.headline { font-family: var(--serif); font-size: clamp(2.2rem, 9vw, 3.4rem); line-height: 1; margin: .1em 0 .2em; }
+.sub { color: var(--steel-ink); }
+.note { font-size: .88rem; color: var(--steel-ink); }
+.warn { border-left: 4px solid var(--flame); padding: 8px 12px; background: var(--paper); margin: 0 0 12px; }
+.verify { font-size: .8rem; color: var(--ink); border-left: 3px solid var(--flame); padding-left: 6px; }
+.placeholder-tag {
+  font-size: .65rem; letter-spacing: .12em; text-transform: uppercase; color: var(--flame-ink);
+  border: 1px solid var(--flame); padding: 1px 6px; margin-left: 6px; vertical-align: middle;
+}
+
+table { width: 100%; border-collapse: collapse; margin: 0 0 16px; font-size: .92rem; }
+th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--mist); vertical-align: top; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.table-wrap { overflow-x: auto; }
+.formula { font-family: "Courier New", monospace; font-size: .85rem; background: var(--paper); padding: 10px 12px; white-space: pre-wrap; word-break: break-word; }
+.controls-list li { margin-bottom: 4px; }
+.chart svg { width: 100%; height: auto; display: block; }
+
+.gate h2 { margin-top: 0; }
+.gate .errors { color: var(--flame-ink); font-size: .9rem; }
+.field.invalid input, .field.invalid select { border-color: var(--flame); box-shadow: inset 0 0 0 1px var(--flame); }
+.field .err { color: var(--flame-ink); font-size: .82rem; min-height: 0; }
+.hidden, [hidden] { display: none !important; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 16px; }
+.foot { margin-top: 32px; border-top: 1px solid var(--mist); padding-top: 16px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (max-width: 480px) {
+  .page { padding: 20px 14px 32px; }
+  h1 { font-size: 1.6rem; }
+  .card { padding: 16px; }
+  .grid { grid-template-columns: 1fr; }
+  th, td { padding: 6px 4px; }
+}
+@media print {
+  body { background: #fff; }
+  .gate, .actions, .inputs { display: none !important; }
+}
+
+/* Inside an embedded preview (?framed=1) print and downloads are blocked: hide those controls. */
+.framed .no-frame { display: none !important; }
+/* @inline:end ../_shared/brand.css */
+</style>
+<style>
+/* ---- A21: four inputs, one answer ------------------------------------------------------------------- */
+:root { --dk1: #2C2829; --dk2: #3A3536; --dkt: #B9B4AE; --dkt2: #CFCAC4; }
+.page { max-width: 1120px; padding-top: 22px; padding-bottom: 32px; }
+.masthead { margin-bottom: 18px; padding-bottom: 12px; }
+.masthead h1 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); margin: 0 0 .25em; }
+.masthead .lede { margin: 0; }
+
+.layout { display: grid; gap: 24px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+.inputs { background: var(--white); border: 1px solid var(--mist); padding: 24px 28px; display: grid; gap: 18px; align-content: start; }
+.q { display: grid; gap: 7px; }
+.q .k { display: flex; justify-content: space-between; gap: 8px; }
+.q .k .opt-l { text-transform: none; letter-spacing: 0; font-weight: 400; font-size: .8rem; }
+.row { display: flex; align-items: center; gap: 14px; }
+.num { position: relative; flex: 0 0 132px; }
+.num input { font-size: 1.1rem; font-variant-numeric: tabular-nums; }
+.num[data-u] input { padding-right: 52px; }
+.num[data-pre] input { padding-left: 24px; }
+.num[data-u]::after { content: attr(data-u); position: absolute; right: 10px; top: 50%; transform: translateY(-50%); font-size: .78rem; color: var(--steel-ink); pointer-events: none; }
+.num[data-pre]::before { content: attr(data-pre); position: absolute; left: 11px; top: 50%; transform: translateY(-50%); color: var(--steel-ink); pointer-events: none; }
+input[type=range] { flex: 1; min-width: 0; accent-color: var(--flame); height: 28px; margin: 0; }
+.chips { display: flex; flex: 1; gap: 6px; min-width: 0; }
+.chip { position: relative; flex: 1; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; border: 1px solid var(--mist);
+  background: var(--white); min-height: 44px; padding: 0 6px; font-size: .86rem; white-space: nowrap; }
+.chip input { position: absolute; opacity: 0; pointer-events: none; }
+.chip:has(input:checked) { border-color: var(--ink); background: var(--ink); color: var(--white); }
+.chip:has(input:focus-visible) { outline: 3px solid var(--flame); outline-offset: 2px; }
+.hint { font-size: .8rem; color: var(--steel-ink); line-height: 1.4; }
+.err { color: var(--flame-ink); font-size: .8rem; }
+.err:empty { display: none; }
+.invalid input[type=number] { border-color: var(--flame); box-shadow: inset 0 0 0 1px var(--flame); }
+
+.assume { border-top: 1px solid var(--mist); padding-top: 14px; font-size: .8rem; color: var(--steel-ink); line-height: 1.45; }
+.assume b { font-weight: 600; color: var(--ink); }
+details.adjust > summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; min-height: 32px;
+  font: 600 .72rem/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink); }
+details.adjust > summary::-webkit-details-marker { display: none; }
+details.adjust > summary::after { content: '+'; font: 1.1rem/1 var(--sans); color: var(--steel-ink); }
+details.adjust[open] > summary::after { content: '−'; }
+.adj { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; margin-top: 10px; }
+.adj .num { flex-basis: auto; }
+.adj .hint { font-size: .74rem; }
+
+/* the answer */
+.stage { background: var(--ink); color: var(--paper); padding: 32px 34px; display: flex; position: sticky; top: 16px; min-height: var(--stage-h, auto); }
+#teaser { flex: 1; display: flex; flex-direction: column; gap: 18px; }
+.stage .label { color: var(--dkt); }
+.answer { font-family: var(--serif); color: var(--white); font-size: clamp(1.4rem, 2.4vw, 1.8rem); line-height: 1.15; margin: 0; }
+.answer .big { display: block; font-size: clamp(3.4rem, 7.4vw, 5.4rem); line-height: 1; margin: 6px 0 0; letter-spacing: -.01em; }
+.answer .big small { font-size: .5em; letter-spacing: 0; }
+.rule { width: 56px; height: 3px; background: var(--flame); border: 0; margin: 4px 0 0; }
+.sub { color: var(--dkt2); font-size: 1rem; line-height: 1.55; margin: 0; max-width: 50ch; }
+.sub b { color: var(--white); font-weight: 400; }
+.scen { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin: 6px 0 0; padding-top: 18px; border-top: 1px solid var(--dk2); }
+.sc { display: grid; gap: 4px; align-content: start; color: var(--dkt); }
+.sc .label { font-size: .64rem; }
+.sc .n { font-family: var(--serif); font-size: 1.9rem; line-height: 1; color: var(--dkt2); }
+.sc .n small { font-family: var(--sans); font-size: .72rem; color: var(--dkt); margin-left: 4px; }
+.sc .f { font-size: .72rem; color: var(--dkt); }
+.sc .tr { height: 2px; background: var(--dk2); margin-top: 8px; position: relative; }
+.sc .tr i { position: absolute; left: 0; top: 0; bottom: 0; background: #8E9399; }
+.sc.cur .n { color: var(--white); }
+.sc.cur .label { color: var(--paper); }
+.sc.cur .tr i { background: var(--flame); }
+.small { font-size: .76rem; color: var(--dkt); line-height: 1.5; margin: 0; }
+.to-report { margin-top: auto; color: var(--white); font: 600 .74rem/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; text-decoration-color: var(--flame); }
+.empty { color: var(--dkt2); }
+
+/* where is the patio: the weather chart */
+.place select { flex: 1; min-width: 0; min-height: 44px; }
+.place select:disabled { display: none; }
+.nights { justify-content: space-between; }
+.nights .hint { flex: 1; }
+.wx { display: grid; gap: 8px; }
+.wx:empty { display: none; }
+.strip { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 3px; }
+.mo { display: grid; gap: 4px; justify-items: center; cursor: default; outline: none; background: none; border: 0; padding: 0; font: inherit; color: inherit; }
+.mo i { display: block; width: 100%; height: 18px; border: 1px solid transparent; }
+.mo b { font: 600 .62rem/1 var(--sans); letter-spacing: .06em; color: var(--steel-ink); }
+.mo:focus-visible i, .mo:hover i, .mo.on i { outline: 2px solid var(--ink); outline-offset: 1px; }
+/* the comfort scale, cool to warm: flame is where heaters make the difference. Each step differs in lightness,
+   not hue alone, so it reads for colour-blind eyes too; the pale step carries a hairline so it shows on white. */
+:root { --t-cold: #6F8BA6; --t-partial: #F5A58E; --t-heat: var(--flame); --t-comfortable: #D6D0C8; --t-warm: #F2CC8F; --t-line: transparent; }
+.c-cold i { background: var(--t-cold); }
+.c-partial i { background: var(--t-partial); }
+.c-heat i { background: var(--t-heat); }
+.c-comfortable i { background: var(--t-comfortable); border-color: var(--t-line); }
+.c-warm i { background: var(--t-warm); }
+.wx-tip { font-size: .76rem; color: var(--ink); min-height: 1.2em; }
+.wx-line { font-size: .8rem; color: var(--steel-ink); line-height: 1.45; margin: 0; }
+.wx-line b { color: var(--ink); font-weight: 600; }
+.wx-key { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: .7rem; color: var(--steel-ink); }
+.wx-key span { display: inline-flex; align-items: center; gap: 5px; }
+/* the heatmap: months across, hours of an average day up (8 am at the foot); an outcome, so it sits in the dark result card */
+.hm { display: grid; gap: 6px; padding-top: 18px; border-top: 1px solid var(--dk2); }
+.stage .hm .wx-line, .stage .hm .wx-key, .stage .hm .wx-tip { color: var(--dkt); }
+.stage .hm .wx-line b, .stage .hm .wx-tip { color: var(--dkt2); }
+.stage .hm .hm-grid span, .stage .hm .hm-grid b { color: var(--dkt); }
+.stage .hm .hm-grid:focus-visible, .stage .hm .hm-grid i.on { outline-color: var(--white); }
+.hm-wrap { overflow-x: auto; max-width: 100%; }
+.hm-grid { display: grid; grid-template-columns: 3.4em repeat(12, minmax(14px, 1fr)); gap: 0; outline: none; min-width: 0; }
+.hm-grid:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.hm-grid i { display: block; height: 12px; cursor: crosshair; }
+.hm-grid i.on { outline: 2px solid var(--ink); outline-offset: -1px; position: relative; z-index: 1; }
+.hm-grid span { font: 500 .6rem/12px var(--sans); color: var(--steel-ink); text-align: right; padding-right: 6px; white-space: nowrap; }
+.hm-grid span.dine { box-shadow: inset -2px 0 0 var(--flame); }
+.hm-grid b { font: 600 .6rem/1.4 var(--sans); letter-spacing: .04em; color: var(--steel-ink); text-align: center; }
+.h-cold { background: var(--t-cold); } .h-partial { background: var(--t-partial); } .h-heat { background: var(--t-heat); }
+.h-comfortable { background: var(--t-comfortable); } .h-warm { background: var(--t-warm); }
+.wx-key i { width: 10px; height: 10px; display: inline-block; border: 1px solid transparent; }
+.wx-key .c-cold, .wx-key .h-cold { background: var(--t-cold); } .wx-key .c-partial, .wx-key .h-partial { background: var(--t-partial); }
+.wx-key .c-heat, .wx-key .h-heat { background: var(--t-heat); } .wx-key .c-warm, .wx-key .h-warm { background: var(--t-warm); }
+.wx-key .c-comfortable, .wx-key .h-comfortable { background: var(--t-comfortable); border-color: var(--t-line); box-shadow: none; }
+.wx a, .wx button.linkish { font-size: .76rem; color: var(--ink); text-decoration-color: var(--flame); }
+button.linkish { background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; font: inherit; }
+.wx, .wx > *, .q > * { min-width: 0; }
+.wx-table { display: none; overflow-x: auto; }
+.wx-table.open { display: block; }
+.wx-table table { font-size: .74rem; }
+.wx-table td, .wx-table th { padding: 4px 6px; }
+td.cls { white-space: normal; min-width: 150px; }
+td.cls i { display: inline-block; width: 9px; height: 9px; margin-right: 5px; vertical-align: -1px; border: 1px solid transparent; }
+td.cls .c-comfortable i { border-color: var(--t-line); }
+.wx-table th { white-space: nowrap; }
+
+.below { margin-top: 28px; }
+.report-chart { background: var(--ink); padding: 16px; margin: 0 0 16px; }
+.report-chart svg { display: block; width: 100%; height: auto; }
+td.total { font-weight: 600; }
+
+.peek { position: fixed; left: 0; right: 0; bottom: 0; z-index: 5; background: var(--ink); color: var(--paper); display: none;
+  align-items: center; gap: 12px; padding: 10px 16px; border-top: 3px solid var(--flame); }
+.peek b { font-family: var(--serif); font-weight: normal; font-size: 1.3rem; color: var(--white); white-space: nowrap; }
+.peek span { font-size: .82rem; flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.peek a { color: var(--paper); font: 600 .72rem/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; white-space: nowrap; text-decoration-color: var(--flame); }
+
+/* a laptop's first screen holds the four questions and the payback: the inputs keep tight, and the strip's key
+   is the result card's heatmap key beside it (same scale, same order), so the strip shows its own key only on a phone */
+@media (min-width: 901px) {
+  .page { padding-top: 12px; }
+  .inputs { gap: 14px; padding: 20px 26px 14px; }
+  .strip + .wx-key { display: none; }
+  .masthead { margin-bottom: 14px; padding-bottom: 10px; }
+  .q { gap: 5px; }
+  .wx { gap: 6px; }
+}
+@media (max-width: 900px) {
+  .layout { grid-template-columns: minmax(0, 1fr); }
+  .stage { position: static; }
+  .peek.on { display: flex; }
+  body { padding-bottom: 60px; }
+}
+@media (max-width: 560px) {
+  .masthead .lede { font-size: .92rem; }
+  .inputs { padding: 18px 16px; gap: 16px; }
+  .num { flex-basis: 116px; }
+  .row.wrap { flex-wrap: wrap; }
+  .row.wrap .chips { flex-basis: 100%; }
+  .adj { grid-template-columns: minmax(0, 1fr); }
+  .wx-table .lbl { display: none; }
+  .stage { padding: 22px 16px; }
+  .scen { gap: 10px; }
+  .sc .n { font-size: 1.5rem; }
+}
+@media print {
+  .layout, .peek { display: none !important; }
+  .report-chart { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+</style>
+</head>
+<body>
+<script>if (/[?&]embed=1(&|$)/.test(location.search)) document.body.classList.add('embed');</script>
+<main class="page">
+  <header class="masthead">
+    <span class="eyebrow">Patio heating payback</span>
+    <h1>When Do Heated Seats Pay Back?</h1>
+    <p class="lede">Four numbers from your patio. We work out the rest, and show you how.</p>
+  </header>
+
+  <div class="layout">
+    <form id="inputs" class="inputs" novalidate aria-label="Your patio">
+      <div class="q" data-field="heated_seats">
+        <label class="k" for="heated_seats">Patio seats</label>
+        <div class="row"><span class="num" data-u="seats"><input id="heated_seats" name="heated_seats" type="number" inputmode="numeric" min="1" max="5000" step="1"></span>
+          <input type="range" min="4" max="300" step="2" data-for="heated_seats" aria-label="Patio seats"></div>
+        <span class="err" data-err="heated_seats"></span>
+      </div>
+
+      <div class="q" data-field="average_check">
+        <label class="k" for="average_check">Average spend a guest</label>
+        <div class="row"><span class="num" data-pre="$"><input id="average_check" name="average_check" type="number" inputmode="decimal" min="1" max="10000" step="1"></span>
+          <input type="range" min="5" max="200" step="1" data-for="average_check" aria-label="Average spend a guest"></div>
+        <span class="err" data-err="average_check"></span>
+      </div>
+
+      <div class="q" data-field="extra_nights">
+        <label class="k" for="country">Where is the patio?</label>
+        <div class="row place">
+          <select id="country" aria-label="Country"></select>
+          <select id="city" aria-label="City"></select>
+        </div>
+        <div class="wx" id="wx" data-noloc></div>
+        <div class="row nights"><label class="hint" for="extra_nights">Or enter the extra nights a year with heat</label>
+          <span class="num" data-u="nights"><input id="extra_nights" name="extra_nights" type="number" inputmode="numeric" min="1" max="366" step="1"></span></div>
+        <span class="err" data-err="extra_nights"></span>
+      </div>
+
+      <div class="q" data-field="installed_cost">
+        <label class="k" for="installed_cost">Project cost <span class="opt-l">Optional</span></label>
+        <div class="row"><span class="num" data-pre="$"><input id="installed_cost" name="installed_cost" type="number" inputmode="decimal" min="1" step="500"></span>
+          <span class="hint" id="cost-hint"></span></div>
+        <span class="err" data-err="installed_cost"></span>
+      </div>
+
+      <div class="assume" id="assume-wrap">
+        <span id="assume"></span>
+        <details class="adjust" id="adjust">
+          <summary>Adjust assumptions</summary>
+          <div class="adj">
+            <div class="q" data-field="margin_pct"><label class="k" for="margin_pct">Contribution margin</label>
+              <span class="num" data-u="%"><input id="margin_pct" name="margin_pct" type="number" inputmode="decimal" min="1" max="100" step="1"></span>
+              <span class="hint">Left of each sale after food, drink and variable labour.</span><span class="err" data-err="margin_pct"></span></div>
+            <div class="q" data-field="capture_pct"><label class="k" for="capture_pct">Heated seats filled</label>
+              <span class="num" data-u="%"><input id="capture_pct" name="capture_pct" type="number" inputmode="decimal" min="1" max="100" step="5"></span>
+              <span class="hint">On the extra nights. Start low.</span><span class="err" data-err="capture_pct"></span></div>
+            <div class="q" data-field="turns_per_night"><label class="k" for="turns_per_night">Turns a night</label>
+              <span class="num"><input id="turns_per_night" name="turns_per_night" type="number" inputmode="decimal" min="0.1" max="20" step="0.5"></span>
+              <span class="err" data-err="turns_per_night"></span></div>
+            <div class="q" data-field="hours_per_night"><label class="k" for="hours_per_night">Heated hours a night</label>
+              <span class="num" data-u="h"><input id="hours_per_night" name="hours_per_night" type="number" inputmode="decimal" min="0" max="24" step="0.5"></span>
+              <span class="err" data-err="hours_per_night"></span></div>
+            <div class="q" data-field="heaters"><label class="k" for="heaters">Heaters</label>
+              <span class="num"><input id="heaters" name="heaters" type="number" inputmode="numeric" min="0" step="1" placeholder="Auto"></span>
+              <span class="hint" id="heaters-hint"></span><span class="err" data-err="heaters"></span></div>
+            <div class="q" data-field="price_kwh"><label class="k" for="price_kwh">Electricity</label>
+              <span class="num" data-u="/kWh"><input id="price_kwh" name="price_kwh" type="number" inputmode="decimal" min="0" step="0.001"></span>
+              <span class="hint" id="price-src"></span><span class="err" data-err="price_kwh"></span></div>
+            <div class="q" data-field="installed_per_heater"><label class="k" for="installed_per_heater">Installed cost a heater</label>
+              <span class="num" data-pre="$"><input id="installed_per_heater" name="installed_per_heater" type="number" inputmode="decimal" min="100" max="1000000" step="100"></span>
+              <span class="hint">All in, used when project cost is blank. <span class="placeholder-tag" style="margin:0">Placeholder</span></span><span class="err" data-err="installed_per_heater"></span></div>
+          </div>
+        </details>
+      </div>
+      <input type="hidden" name="kw_per_heater">
+    </form>
+
+    <aside class="stage" id="stage" aria-label="Your payback">
+      <div id="teaser" aria-live="polite"></div>
+    </aside>
+  </div>
+
+  <div class="below">
+    <section id="gate" class="card gate" aria-labelledby="gate-h">
+      <h2 id="gate-h">Get The Full Payback Report</h2>
+      <p>The working line by line, where each added dollar goes, cash over three years, the quiet and busy cases, the controls the heaters need and every assumption with its source.</p>
+      <div id="lead"></div>
+    </section>
+    <section id="report" class="card hidden" tabindex="-1" aria-labelledby="report-h"></section>
+  </div>
+
+  <footer class="foot note" id="foot"></footer>
+</main>
+<div class="peek" id="peek" aria-hidden="true"><b id="peek-n"></b><span id="peek-t"></span><a href="#stage" tabindex="-1">See it</a></div>
+
+<script type="module">
+/* @inline:begin config.json */
+const CONFIG = {
+  "_readme": "Every assumption the A21 patio heating payback calculator uses. An assumption is any object with a `value`: it carries unit, source, verified and owner, and a [[VERIFY]] note while verified is false. The page asks four things (seats, average spend, extra nights, optional project cost); every other value here is a stated default, shown in the Assumptions line and the report and changeable under \"Adjust assumptions\". Revenue defaults are the COM-IN-01 worked example's illustrative inputs, NOT benchmarks: every one waits on [[VERIFY: benchmarks — Hospitality sales]]. Payback is on contribution (gross) margin after running cost, the article's basis: 30% margin less $2,659 of electricity gives the article's 9.1 months. With no city chosen, the extra nights default to 4 months (120 nights, the owner's direction, 29 Nov 2026). Edit this file, then run `node tools/build-config.mjs`.",
+  "tool": {
+    "asset_id": "A21",
+    "matrix_cell": "COM-IN",
+    "title": "Patio heating payback",
+    "version": "0.2.0-draft"
+  },
+  "cta": {
+    "label": "Get the permit and fire-code checklist",
+    "asset": "A22",
+    "href": {
+      "value": "#A22-permit-checklist",
+      "unit": "url",
+      "source": "Next-stage asset per data/journey-matrix.json (COM-IN → COM-PP, A22 permit & fire-code checklist). Placeholder anchor until the A22 page has a URL",
+      "verified": false,
+      "verify": "[[VERIFY: live URL of the A22 permit and fire-code checklist — 454 Creative]]",
+      "owner": "454 Creative"
+    }
+  },
+  "revenue": {
+    "heated_seats": {
+      "value": 40,
+      "unit": "seats inside heated coverage",
+      "source": "COM-IN-01 worked example (illustrative input, not a benchmark)",
+      "verified": false,
+      "verify": "[[VERIFY: benchmarks — Hospitality sales]]",
+      "owner": "Hospitality sales"
+    },
+    "average_check": {
+      "value": 45,
+      "unit": "$ revenue per guest",
+      "source": "COM-IN-01 worked example (illustrative input, not a benchmark)",
+      "verified": false,
+      "verify": "[[VERIFY: benchmarks — Hospitality sales]]",
+      "owner": "Hospitality sales"
+    },
+    "turns_per_night": {
+      "value": 1.5,
+      "unit": "seatings per seat per evening",
+      "source": "COM-IN-01 worked example (illustrative input, not a benchmark)",
+      "verified": false,
+      "verify": "[[VERIFY: benchmarks — Hospitality sales]]",
+      "owner": "Hospitality sales"
+    },
+    "extra_nights": {
+      "value": 120,
+      "unit": "nights a year the patio opens that it would not unheated",
+      "source": "The owner's direction, 29 Nov 2026: with no city chosen, assume 4 months (120 extra nights). The COM-IN-01 worked example uses it (illustrative input, not a benchmark)",
+      "verified": false,
+      "verify": "[[VERIFY: benchmarks — Hospitality sales]]",
+      "owner": "Hospitality sales"
+    },
+    "capture_pct": {
+      "value": 50,
+      "unit": "% of heated seats filled on those nights",
+      "source": "COM-IN-01 worked example (illustrative input, not a benchmark); the article advises starting low",
+      "verified": false,
+      "verify": "[[VERIFY: benchmarks — Hospitality sales]]",
+      "owner": "Hospitality sales"
+    },
+    "margin_pct": {
+      "value": 30,
+      "unit": "% contribution (gross) margin: revenue left after food, drink and variable labour",
+      "source": "COM-IN-01 worked example (illustrative input, not a benchmark). This is the basis that gives the article's 9.1-month payback",
+      "verified": false,
+      "verify": "[[VERIFY: benchmarks — Hospitality sales]]",
+      "owner": "Hospitality sales"
+    }
+  },
+  "running": {
+    "model": "Platinum Smart-Heat Electric 4500W",
+    "controls": "Affinity Smart-Heat Dimmer or On/Off controller; Bromic Smart-Heat app (zones, schedules, timers)",
+    "heaters": {
+      "value": 7,
+      "unit": "heaters",
+      "source": "COM-IN-01 worked example: 40 seats × 20 ft² ÷ (143 × 0.85) = 6.6 → 7 (templates/calculation-model.md)",
+      "verified": false,
+      "verify": "[[VERIFY: benchmarks — Hospitality sales]]",
+      "owner": "Hospitality sales"
+    },
+    "kw_per_heater": {
+      "value": 4.5,
+      "unit": "kW per heater",
+      "source": "Lookbook 2026 p.21 (Platinum Smart-Heat Electric 4500W); data/product-facts.json",
+      "verified": false,
+      "verify": "[[VERIFY: sign-off of product-facts.json — Product team]]",
+      "owner": "Product team"
+    },
+    "hours_per_night": {
+      "value": 5,
+      "unit": "heated hours per extra night",
+      "source": "COM-IN-01 worked example (illustrative input)",
+      "verified": false,
+      "verify": "[[VERIFY: benchmarks — Hospitality sales]]",
+      "owner": "Hospitality sales"
+    },
+    "price_kwh": {
+      "value": 0.1407,
+      "unit": "$/kWh",
+      "source": "EIA Monthly Energy Review: US commercial average retail electricity price, Jan–May 2026, 14.07¢/kWh (COM-IN-01 source s2). https://www.eia.gov/totalenergy/data/monthly/",
+      "verified": false,
+      "verify": "[[VERIFY: 2026 commercial $/kWh; A20 uses 13.54¢ (May 2026) — align the two — Finance]]",
+      "owner": "Digital marketing"
+    }
+  },
+  "investment": {
+    "installed_cost": {
+      "value": 35000,
+      "unit": "$ installed: heaters, Affinity controls, wiring, permits",
+      "source": "PLACEHOLDER: 7 heaters × the $5,000 all-in placeholder a heater (COM-IN-01 worked example). Not a Bromic price or quote",
+      "verified": false,
+      "verify": "[[VERIFY: benchmarks — Hospitality sales]]",
+      "owner": "Hospitality sales"
+    },
+    "installed_per_heater": {
+      "value": 5000,
+      "unit": "$ per heater installed, all in: heater, its share of Affinity controls, wiring, mounting, permits",
+      "source": "PLACEHOLDER: the COM-IN-01 worked example's $35,000 for seven heaters, divided by seven. Not a Bromic price or quote",
+      "verified": false,
+      "verify": "[[VERIFY: typical all-in installed cost per Platinum 4500W heater with Affinity controls — Specification and compliance]]",
+      "owner": "Specification and compliance"
+    }
+  },
+  "sensitivity": {
+    "capture_pcts": {
+      "value": [
+        25,
+        50,
+        75
+      ],
+      "unit": "% capture rates shown in the sensitivity table",
+      "source": "COM-IN-01 sensitivity table",
+      "verified": true,
+      "verify": "",
+      "owner": "Hospitality sales"
+    }
+  },
+  "notes": {
+    "basis": "Payback = installed cost ÷ ((added revenue × contribution margin − running cost) ÷ 12). Margin, not revenue: food, drink and variable labour come out of every added cover.",
+    "controls": "Every heater needs its controls to run as a complete system. Wi-Fi and app features require compatible Affinity Smart-Heat controls, sold separately.",
+    "scope": "Illustrative: every default is an assumption chosen to show the method, not a benchmark or a promise. Excludes financing, tax, depreciation, demand charges and maintenance. Use your own POS and P&L figures.",
+    "code": "Code and permit requirements vary by city and change over time. Confirm with your local building and fire authority, and use a licensed electrician or gas fitter (US: NFPA 70 for electric, NFPA 54 for gas).",
+    "code_source_url": "https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70"
+  },
+  "sizing": {
+    "ft2_per_seat": {
+      "value": 20,
+      "unit": "ft² of heated patio a seat, aisles and breathing room included",
+      "source": "NAFEM space-planning chart as published in the Restaurant Furniture seating capacity guide (https://www.restaurant-furniture.com/resources/guides/restaurant-seating-capacity-guide): full-service dining 12–15 ft² a seat, fine dining 18–20. The top of the range is used so tables are not crammed (owner, 30 Oct 2026)",
+      "verified": false,
+      "verify": "[[VERIFY: open the NAFEM chart itself and confirm the 18–20 ft² fine-dining figure — Digital marketing]]",
+      "owner": "Digital marketing"
+    },
+    "coverage_ft2": {
+      "value": 143,
+      "unit": "ft² per heater",
+      "source": "Lookbook 2026 p.21 (top of the 65–143 ft² range mapped to the 4500W Platinum); same basis as A20",
+      "verified": false,
+      "verify": "[[VERIFY: coverage of the 4500W model — Product team]]",
+      "owner": "Product team"
+    },
+    "derate": {
+      "value": 0.85,
+      "unit": "× coverage (partly covered, cool evenings)",
+      "source": "templates/calculation-model.md: the A03 factors for the default site, partly covered (1.0) × cool (0.85)",
+      "verified": false,
+      "verify": "[[VERIFY: A03 cover and climate factors — Product team]]",
+      "owner": "Product team"
+    }
+  },
+  "climate": {
+    "_note": "Self-estimate of extra nights with heat from a city's monthly climate normals (climate.json): the comfort zone with heaters. Evening ≈ low + evening_weight × (high − low). Each month is classed by that evening and counts a share of its nights; the sum is rounded to round_to. Thresholds and shares are Bromic working assumptions, not research findings.",
+    "evening_weight": {
+      "value": 0.35,
+      "unit": "× (high − low), added to the monthly low",
+      "source": "Bromic working assumption: dinner hours (about 7–10 pm) fall between the afternoon high and the overnight low, nearer the low. A straight line from the monthly normals; no hourly data is used",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "comfortable_f": {
+      "value": 65,
+      "unit": "°F evening: from here up to 75 °F, comfortable without heat, cooler late hours (18 °C)",
+      "source": "Bromic working assumption, informed by the National Restaurant Association 2021 State of the Restaurant Industry report: unheated, diners said on average the lowest temperature they will tolerate to eat outside is 60.5 °F (as reported by Restaurant Dive, 2 Feb 2021, https://www.restaurantdive.com/news/nearly-60-of-casual-operators-have-added-outdoor-dining-since-march-repor/594325). An evening at 65 °F (18 °C) or warmer is taken as comfortable without heat; below it, heaters make the evening comfortable (the owner's direction, 29 Nov 2026: heaters make 50–65 °F evenings comfortable; at freezing, heat cannot)",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Hospitality sales"
+    },
+    "hot_f": {
+      "value": 75,
+      "unit": "°F evening: at or above, warm, no heat needed (24 °C)",
+      "source": "Bromic working assumption: added (29 Nov 2026) so a hot month (Miami or Dubai in summer) counts no heated nights, while a merely comfortable month keeps a share",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "heat_f": {
+      "value": 50,
+      "unit": "°F evening: from here up to 65 °F, comfortable with heaters, the heater comfort zone (10 °C)",
+      "source": "Bromic working assumption, the owner's direction, 29 Nov 2026: heaters make 50–65 °F evenings comfortable; at freezing, heat cannot",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "cold_f": {
+      "value": 45,
+      "unit": "°F evening: from here up to 50 °F, chilly, heaters help on milder nights (7 °C); below, too cold to sit outside, even with heaters",
+      "source": "Bromic working assumption, the owner's direction, 29 Nov 2026: heaters make 50–65 °F evenings comfortable; at freezing, heat cannot. Below 45 °F (7 °C) evenings are taken as too cold to sit outside",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "share_comfortable_pct": {
+      "value": 30,
+      "unit": "% of nights counted in a comfortable month (65–75 °F): cooler late hours",
+      "source": "Bromic working assumption: a comfortable month still has cooler nights and late hours when heat keeps guests seated (the owner's direction, 29 Nov 2026: heaters make 50–65 °F evenings comfortable; at freezing, heat cannot)",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "share_heat_pct": {
+      "value": 100,
+      "unit": "% of nights counted in the heater comfort zone (50–65 °F)",
+      "source": "Bromic working assumption, the owner's direction, 29 Nov 2026: heaters make 50–65 °F evenings comfortable; at freezing, heat cannot: these are the nights a patio closes unheated and fills heated",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "share_cold_pct": {
+      "value": 50,
+      "unit": "% of nights counted in a chilly month (45–50 °F)",
+      "source": "Bromic working assumption, the owner's direction, 29 Nov 2026: heaters make 50–65 °F evenings comfortable; at freezing, heat cannot: on the milder of these nights heaters make the patio usable; on the colder ones they do not",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    },
+    "round_to": {
+      "value": 5,
+      "unit": "nights",
+      "source": "Bromic working assumption: an estimate, rounded so it does not read as precise",
+      "verified": false,
+      "verify": "[[VERIFY: comfort thresholds — Product team / Hospitality sales]]",
+      "owner": "Product team"
+    }
+  }
+};
+/* @inline:end config.json */
+
+/* @inline:begin logic.js */
+const Logic = (() => {
+// A21 "Patio heating payback" — pure ROI logic. No DOM, no I/O: every default comes from `cfg` (config.json).
+// Tested by test.mjs; inlined into index.html by tools/build-config.mjs.
+//
+// The COM-IN-01 method:
+//   added revenue  = heated seats × turns × average check × extra nights × capture rate
+//   added margin   = added revenue × contribution (gross) margin
+//   running cost   = heaters × kW × hours a night × extra nights × $/kWh
+//   net annual gain = added margin − running cost
+//   payback months = installed cost ÷ (net annual gain ÷ 12)
+
+const val = (a) => (a && typeof a === 'object' && 'value' in a ? a.value : a);
+
+const FIELDS = {
+  heated_seats: ['revenue', 1, 5000, 'Enter seats from 1 to 5,000.'],
+  average_check: ['revenue', 0.01, 10000, 'Enter an average check above $0.'],
+  turns_per_night: ['revenue', 0.1, 20, 'Enter turns from 0.1 to 20.'],
+  extra_nights: ['revenue', 1, 366, 'Enter nights from 1 to 366.'],
+  capture_pct: ['revenue', 1, 100, 'Enter a capture rate from 1% to 100%.'],
+  margin_pct: ['revenue', 1, 100, 'Enter a margin from 1% to 100%.'],
+  heaters: ['running', 0, 500, 'Enter heaters from 0 to 500.'],
+  kw_per_heater: ['running', 0, 50, 'Enter kW from 0 to 50.'],
+  hours_per_night: ['running', 0, 24, 'Enter hours from 0 to 24.'],
+  price_kwh: ['running', 0, 5, 'Enter a price from $0 to $5 per kWh.'],
+  installed_cost: ['investment', 1, 1e7, 'Enter an installed cost above $0.'],
+};
+
+const MONTH_DAYS = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+
+// Extra nights from a season: the months heat keeps the patio open, and the days a week it trades.
+function seasonNights(months, daysPerWeek) {
+  return Math.round(months.reduce((n, on, i) => n + (on ? MONTH_DAYS[i] : 0), 0) * daysPerWeek / 7);
+}
+
+// Heaters for the heated seats: seats × ft² a seat ÷ (one heater's coverage × the default site factor), rounded up.
+function autoHeaters(seats, cfg) {
+  const area = seats * val(cfg.sizing.ft2_per_seat), cov = val(cfg.sizing.coverage_ft2) * (cfg.sizing.derate ? val(cfg.sizing.derate) : 1);
+  return area > 0 && cov > 0 ? Math.max(1, Math.ceil(area / cov - 1e-9)) : 0;
+}
+
+function defaults(cfg) {
+  const d = {};
+  for (const [k, [group]] of Object.entries(FIELDS)) d[k] = val(cfg[group][k]);
+  return d;
+}
+
+const toNum = (x) => (x === '' || x == null ? NaN : Number(String(x).replace(/[,$%\s]/g, '')));
+
+function normalise(raw, cfg) {
+  const r = { ...defaults(cfg), ...raw };
+  const input = {}, errors = {};
+  // Season mode: months (12 characters of 0/1) and days a week set the extra nights.
+  if (typeof raw.months === 'string' && /^[01]{12}$/.test(raw.months)) {
+    input.months = [...raw.months].map((c) => c === '1');
+    const d = toNum(raw.days_per_week);
+    if (!Number.isFinite(d) || d < 1 || d > 7) errors.days_per_week = 'Choose 1 to 7 days a week.';
+    else if (!input.months.some(Boolean)) errors.months = 'Pick at least one month.';
+    else { input.days_per_week = d; r.extra_nights = seasonNights(input.months, d); }
+  }
+  // Blank heaters: sized from the seats. Blank installed cost with a cost per heater: heaters × that cost.
+  if (raw.heaters === '' || raw.heaters === 'auto') { r.heaters = autoHeaters(toNum(r.heated_seats), cfg); input.heaters_auto = true; }
+  if ((raw.installed_cost === '' || raw.installed_cost == null) && raw.installed_per_heater != null && raw.installed_per_heater !== '') {
+    const per = toNum(raw.installed_per_heater);
+    if (!Number.isFinite(per) || per <= 0 || per > 1e6) errors.installed_per_heater = 'Enter a cost per heater above $0.';
+    else { input.installed_per_heater = per; r.installed_cost = Math.max(1, toNum(r.heaters) * per); }
+  }
+  for (const [k, [, min, max, msg]] of Object.entries(FIELDS)) {
+    const n = toNum(r[k]);
+    if (!Number.isFinite(n) || n < min || n > max) errors[k] = msg;
+    input[k] = n;
+  }
+  return { input, errors };
+}
+
+const addedRevenue = (i) => i.heated_seats * i.turns_per_night * i.average_check * i.extra_nights * (i.capture_pct / 100);
+const runningCost = (i) => i.heaters * i.kw_per_heater * i.hours_per_night * i.extra_nights * i.price_kwh;
+const kwhPerYear = (i) => i.heaters * i.kw_per_heater * i.hours_per_night * i.extra_nights;
+
+// Months to pay back `cost` from an annual gain; null when the gain never pays it back.
+function paybackMonths(cost, annualGain) {
+  return annualGain > 0 ? cost / (annualGain / 12) : null;
+}
+
+function evaluate(i) {
+  const revenue = addedRevenue(i);
+  const margin = revenue * i.margin_pct / 100;
+  const running = runningCost(i);
+  const net = margin - running;
+  return {
+    revenue, margin, running, kwh: kwhPerYear(i), net, monthly: net / 12,
+    payback_months: paybackMonths(i.installed_cost, net),
+    // The two other bases, shown so the reader can see why margin after running cost is used.
+    payback_on_margin_only: paybackMonths(i.installed_cost, margin),
+    payback_on_revenue: paybackMonths(i.installed_cost, revenue),
+    covers: i.heated_seats * i.turns_per_night * i.extra_nights * (i.capture_pct / 100),
+    // What one heated seat brings in over the extra nights (revenue, before cost of sales).
+    per_seat: i.heated_seats > 0 ? revenue / i.heated_seats : 0,
+  };
+}
+
+function roi(rawInput, cfg) {
+  const { input, errors } = normalise(rawInput, cfg);
+  if (Object.keys(errors).length) return { ok: false, errors, input };
+  const result = evaluate(input);
+  const sensitivity = val(cfg.sensitivity.capture_pcts).map((pct) => ({ capture_pct: pct, ...evaluate({ ...input, capture_pct: pct }) }));
+  // The capture rate at which the heaters pay back within a year (null if not reachable at 100%).
+  const perPct = (evaluate({ ...input, capture_pct: 1 }).margin);
+  const capture_for_12_months = perPct > 0 ? (input.installed_cost + result.running) / perPct : null;
+  // Cash position month by month for three years: the installation on day one, then the net gain each month.
+  const cash = Array.from({ length: 37 }, (_, m) => -input.installed_cost + result.net / 12 * m);
+  return {
+    ok: true, input, ...result, sensitivity, cash,
+    cost_of_sales: result.revenue - result.margin,
+    capture_for_12_months: capture_for_12_months != null && capture_for_12_months <= 100 ? capture_for_12_months : null,
+    controls: cfg.running.controls, model: cfg.running.model,
+  };
+}
+
+// ---- Extra nights from the weather (climate.json + cfg.climate) -------------------------------------
+// Evening ≈ low + weight × (high − low), from the month's average daily low and high (°F).
+// Each month is classed by that evening (the comfort zone with heaters) and counts a share of its nights:
+//   warm        (≥ hot_f): none — warm, no heat needed
+//   comfortable (comfortable_f to hot_f): share_comfortable_pct — comfortable without heat, cooler late hours
+//   heat        (heat_f to comfortable_f): share_heat_pct — comfortable with heaters (the heater comfort zone)
+//   partial     (cold_f to heat_f): share_cold_pct — chilly: heaters help on milder nights
+//   cold        (below cold_f): none — too cold to sit outside, even with heaters
+// Extra nights = the sum over the months, rounded to round_to.
+const CLASSES = ['warm', 'comfortable', 'heat', 'partial', 'cold'];
+
+const eveningF = (lowF, highF, weight) => lowF + weight * (highF - lowF);
+const toC = (f) => (f - 32) * 5 / 9;
+
+function monthClass(evF, cfg) {
+  const c = cfg.climate;
+  if (evF >= val(c.hot_f)) return { cls: 'warm', share: 0, hot: true };
+  if (evF >= val(c.comfortable_f)) return { cls: 'comfortable', share: val(c.share_comfortable_pct) };
+  if (evF >= val(c.heat_f)) return { cls: 'heat', share: val(c.share_heat_pct) };
+  if (evF >= val(c.cold_f)) return { cls: 'partial', share: val(c.share_cold_pct) };
+  return { cls: 'cold', share: 0 };
+}
+
+function climateNights(city, cfg) {
+  const w = val(cfg.climate.evening_weight), step = val(cfg.climate.round_to) || 1;
+  const months = city.min_f.map((lo, i) => {
+    const hi = city.max_f[i], ev = eveningF(lo, hi, w), m = monthClass(ev, cfg);
+    return { month: i, low_f: lo, high_f: hi, evening_f: ev, ...m, days: MONTH_DAYS[i], nights: MONTH_DAYS[i] * m.share / 100 };
+  });
+  const total = months.reduce((n, m) => n + m.nights, 0);
+  return { months, total, nights: Math.round(total / step) * step };
+}
+
+// ---- The heatmap: month × hour of an average day (explanatory only; the payback uses climateNights) ---
+// Each hour is estimated from the month's average low and high with a standard diurnal curve: the low near
+// sunrise (6 am), a half cosine up to the high at 3 pm, then a half cosine back down to the next 6 am.
+// Each hour is classed by the same thresholds as the strip (monthClass). The evening hours heat adds are the
+// dining-hour cells in the heater comfort zone (heat_f to comfortable_f) × the days in the month, rounded to 10.
+const MAP_HOURS = Array.from({ length: 16 }, (_, k) => 8 + k);   // 8 am to 11 pm, each the hour starting there
+const DINING_HOURS = [17, 18, 19, 20, 21, 22];                    // 5 to 11 pm
+const LOW_HOUR = 6, HIGH_HOUR = 15;
+
+function hourF(lowF, highF, h) {
+  if (h >= LOW_HOUR && h <= HIGH_HOUR) return lowF + (highF - lowF) * (1 - Math.cos(Math.PI * (h - LOW_HOUR) / (HIGH_HOUR - LOW_HOUR))) / 2;
+  const t = (h > HIGH_HOUR ? h : h + 24) - HIGH_HOUR, fall = 24 - (HIGH_HOUR - LOW_HOUR);
+  return highF - (highF - lowF) * (1 - Math.cos(Math.PI * t / fall)) / 2;
+}
+
+function heatmap(city, cfg) {
+  const months = city.min_f.map((lo, m) => {
+    const hi = city.max_f[m];
+    const hours = MAP_HOURS.map((h) => { const f = hourF(lo, hi, h); return { h, f, cls: monthClass(f, cfg).cls }; });
+    const heat = hours.filter((x) => DINING_HOURS.includes(x.h) && x.cls === 'heat').length;
+    return { month: m, hours, heat_hours: heat, added: heat * MONTH_DAYS[m] };
+  });
+  const raw = months.reduce((n, m) => n + m.added, 0);
+  // the months where heat adds at least half the dining hours
+  const peak = months.filter((m) => m.heat_hours * 2 >= DINING_HOURS.length).map((m) => m.month);
+  return { months, raw, hours: Math.round(raw / 10) * 10, peak };
+}
+
+return { FIELDS, MONTH_DAYS, seasonNights, autoHeaters, defaults, normalise, addedRevenue, runningCost, kwhPerYear, paybackMonths, evaluate, roi, CLASSES, eveningF, toC, monthClass, climateNights, MAP_HOURS, DINING_HOURS, LOW_HOUR, hourF, heatmap };
+})();
+/* @inline:end logic.js */
+
+/* @inline:begin climate.json */
+const climate = {"_readme":"Monthly climate normals for the A21 payback calculator: the average daily low (min) and high (max) for each month, in °F (°C on the page is derived: (°F − 32) × 5 ÷ 9). US values are read straight from NOAA NCEI 1991–2020 normals; the rest from the national weather service each Wikipedia climate table cites (source_unit °C: converted to °F at one decimal). The rule that turns these into extra nights with heat lives in config.json (climate). Never type a value from memory: add a city only with its source, station, period and url.","countries":[{"id":"US","name":"United States"},{"id":"CA","name":"Canada"},{"id":"AU","name":"Australia"},{"id":"NZ","name":"New Zealand"},{"id":"UK","name":"United Kingdom"},{"id":"NL","name":"Netherlands"},{"id":"BE","name":"Belgium"},{"id":"DE","name":"Germany"},{"id":"FR","name":"France"},{"id":"CH","name":"Switzerland"},{"id":"AT","name":"Austria"},{"id":"IT","name":"Italy"},{"id":"ES","name":"Spain"},{"id":"AE","name":"United Arab Emirates"},{"id":"JP","name":"Japan"},{"id":"MX","name":"Mexico"},{"id":"CL","name":"Chile"},{"id":"IN","name":"India"}],"cities":[{"id":"los-angeles","name":"Los Angeles","country":"US","station":"LOS ANGELES DWTN USC CAMPUS (USW00093134)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00093134&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[48.9,50,52.4,54.8,58.1,61.4,64.7,65.4,64.2,59.9,53.1,48.2],"max_f":[68,68,69.9,72.4,73.7,77.2,82,84,83,78.6,72.9,67.4]},{"id":"san-diego","name":"San Diego","country":"US","station":"SAN DIEGO LINDBERGH FLD (USW00023188)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00023188&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[50.3,51.8,54.5,57.1,60,62.6,66.1,67.5,66.2,61.5,54.8,49.8],"max_f":[66.4,66.2,67,68.8,69.5,71.7,75.3,77.3,77.2,74.6,70.7,66]},{"id":"san-francisco","name":"San Francisco","country":"US","station":"SAN FRANCISCO DWTN (USW00023272)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00023272&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[46.6,47.9,48.9,49.7,51.4,53,54.4,55.5,55.6,54.4,50.7,47],"max_f":[57.8,60.4,62.1,63,64.1,66.5,66.3,67.9,70.2,69.8,63.7,57.9]},{"id":"phoenix","name":"Phoenix","country":"US","station":"PHOENIX SKY HARBOR INTL AP (USW00023183)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00023183&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[46,49,54.5,60.8,69.5,78.6,84.5,83.6,78.1,65.6,53.7,45.3],"max_f":[67.6,70.8,78.1,85.5,94.5,104.2,106.5,105.1,100.4,89.2,76.5,66.2]},{"id":"scottsdale","name":"Scottsdale","country":"US","station":"SCOTTSDALE MUNI AP (USW00003192)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00003192&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[43.4,46,51.7,58.3,66.7,76.2,82.6,81.8,75.3,62.7,50.6,42.5],"max_f":[66.5,68.7,75.7,82.8,91.8,102,104.1,102.9,98.2,87.3,74.8,64.6]},{"id":"las-vegas","name":"Las Vegas","country":"US","station":"LAS VEGAS MCCARRAN AP (USW00023169)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00023169&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[40.5,44.1,50.5,56.9,66.1,75.8,82,80.6,72.4,59.6,47.3,39.6],"max_f":[58.5,62.9,71.1,78.5,88.5,99.4,104.5,102.8,94.9,81.2,67.1,56.9]},{"id":"dallas","name":"Dallas","country":"US","station":"DALLAS LOVE FLD (USW00013960)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00013960&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[37.9,41.9,49.4,56.8,66,73.8,77.7,77.4,70.1,58.7,47.8,39.8],"max_f":[57.7,62,69.9,77.4,84.9,92.7,96.9,97.1,90,79.5,67.8,59.2]},{"id":"houston","name":"Houston","country":"US","station":"HOUSTON HOBBY AP (USW00012918)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00012918&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[46.1,50.1,55.9,61.8,69.3,74.9,76.6,76.7,72.9,63.9,54,48],"max_f":[63.8,67.6,73.4,79.3,85.9,91,92.9,93.5,89.3,82.1,72.6,65.7]},{"id":"austin","name":"Austin","country":"US","station":"AUSTIN-CAMP MABRY (USW00013958)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00013958&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[41.8,45.8,52.2,58.9,66.8,72.9,75,75.1,70.1,60.8,50.5,43.4],"max_f":[62.5,66.5,73.3,80.3,86.9,93.2,96.6,97.8,91.4,82.5,71.5,63.9]},{"id":"miami","name":"Miami","country":"US","station":"MIAMI INTL AP (USW00012839)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00012839&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[61,63.2,65.6,69.8,73.4,76.3,77.5,77.7,76.9,74.2,68.3,64.3],"max_f":[76.2,78.2,80.6,83.6,86.7,89.3,90.6,90.7,89,85.9,81.3,78.2]},{"id":"atlanta","name":"Atlanta","country":"US","station":"ATLANTA HARTSFIELD INTL AP (USW00013874)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00013874&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[35.6,38.9,45.3,52.5,61.3,68.6,71.8,71.3,65.9,54.9,44.2,38.4],"max_f":[54,58.2,65.9,73.8,81.1,87.1,90.1,89,83.9,74.4,64.1,56.2]},{"id":"nashville","name":"Nashville","country":"US","station":"NASHVILLE INTL AP (USW00013897)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00013897&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[30.1,33,40.2,48.9,58.3,66.4,70.5,69,61.8,49.9,39.2,33.3],"max_f":[49.1,53.8,62.7,72.6,80.4,87.7,90.9,90.4,84.4,73.5,61.4,52.2]},{"id":"charlotte","name":"Charlotte","country":"US","station":"CHARLOTTE DOUGLAS AP (USW00013881)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00013881&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[31.8,34.9,41.2,49.1,58,66.2,69.9,68.7,62.6,50.4,39.8,34.5],"max_f":[52.3,56.6,64.2,73.2,80.1,86.9,90.3,88.6,82.8,73.3,62.9,54.9]},{"id":"washington-dc","name":"Washington DC","country":"US","station":"WASHINGTON REAGAN AP (USW00013743)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00013743&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[30.1,31.8,38.6,48.4,58,67.5,72.4,71,64.1,52.2,41.6,34.5],"max_f":[44.8,48.3,56.5,68,76.5,85.1,89.6,87.8,80.7,69.4,58.2,48.8]},{"id":"new-york","name":"New York","country":"US","station":"NEW YORK CNTRL PK TWR (USW00094728)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00094728&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[27.9,29.5,35.8,45.5,55,64.4,70.1,68.9,62.3,51.4,42,33.8],"max_f":[39.5,42.2,49.9,61.8,71.4,79.7,84.9,83.3,76.2,64.5,54,44.3]},{"id":"boston","name":"Boston","country":"US","station":"BOSTON LOGAN INTL AP (USW00014739)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00014739&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[23.1,24.6,31.1,40.8,50.3,59.7,66,65.1,58.2,47.5,37.9,29.2],"max_f":[36.8,39,45.5,56.4,66.5,76.2,82.1,80.4,73.1,62.1,51.6,42.2]},{"id":"chicago","name":"Chicago","country":"US","station":"CHICAGO MIDWAY AP 3SW (USC00111577)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00111577&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[19.5,22.9,32,41.7,52.4,62.7,68.1,66.9,59.2,46.8,35.2,25.3],"max_f":[32.8,36.8,47.9,60,71.5,81.2,85.2,83.1,76.5,63.7,49.6,37.7]},{"id":"denver","name":"Denver","country":"US","station":"DENVER INTL AP (USW00003017)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00003017&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[18.7,19.7,27.5,33.9,43.6,53,60.2,58.3,50,37,26,18.4],"max_f":[44.6,45.7,55.7,61.7,71.2,83.4,89.9,87.5,79.6,65.3,52.9,44]},{"id":"seattle","name":"Seattle","country":"US","station":"SEATTLE TACOMA INTL AP (USW00024233)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00024233&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[37.7,37.7,39.9,43.3,48.7,53,56.8,57.2,53.6,47,40.9,37.1],"max_f":[48,50.3,54.2,59.3,66.3,71.1,77.4,77.6,71.6,60.5,52.1,47]},{"id":"portland","name":"Portland, OR","country":"US","station":"PORTLAND INTL AP (USW00024229)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00024229&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[36.2,36.8,39.7,43.7,49.4,54.1,58.5,58.9,54.1,46.7,40.6,36.2],"max_f":[47.5,51.5,56.8,62,69.3,74.3,81.9,82.3,76.7,64.4,53.5,46.9]},{"id":"minneapolis","name":"Minneapolis","country":"US","station":"MINNEAPOLIS/ST PAUL AP (USW00014922)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00014922&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[8.8,12.7,24.9,37.5,49.9,60.4,65.3,62.8,54.2,40.9,27.7,15.2],"max_f":[23.6,28.5,41.7,56.6,69.2,79,83.4,80.7,72.9,58.1,41.9,28.8]},{"id":"salt-lake-city","name":"Salt Lake City","country":"US","station":"SALT LAKE CITY INTL AP (USW00024127)","source":"NOAA NCEI U.S. Climate Normals","period":"1991–2020","url":"https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00024127&format=csv&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL","via":"NCEI normals service, read 29 Nov 2026","min_f":[24.2,28.6,36.3,41.8,50.4,59.1,68.2,66.6,56.3,43.6,32.8,25.3],"max_f":[38.6,44.7,55.3,61.9,72.6,84.1,94,91.7,80.6,65.5,50.7,39]},{"id":"vancouver","name":"Vancouver","country":"CA","station":"Vancouver International Airport","source":"Environment and Climate Change Canada","period":"1991–2020","url":"https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=BC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&stnID=360000000&dispBack=0","via":"Wikipedia climate table (Vancouver), citing Environment and Climate Change Canada; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Vancouver","source_unit":"°C","min_f":[34.5,34.7,37.9,42.3,48.2,53.4,57,57.2,52.2,44.6,38.5,34.2],"max_f":[44.2,46.2,50.2,55.6,62.4,67.3,72.3,72.3,66.4,56.3,48.7,43.9]},{"id":"toronto","name":"Toronto","country":"CA","station":"Toronto (The Annex)","source":"Environment and Climate Change Canada","period":"1991–2020","url":"https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6158350&dispBack=0","via":"Wikipedia climate table (Toronto), citing Environment and Climate Change Canada; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Toronto","source_unit":"°C","min_f":[19.9,21.2,28.8,39,50,59.5,64.6,63.9,56.8,45.9,36.1,27.1],"max_f":[31.5,33.1,41.2,53.1,65.8,75.6,80.6,79,71.6,58.3,46.6,36.7]},{"id":"calgary","name":"Calgary","country":"CA","station":"Calgary International Airport","source":"Environment and Climate Change Canada","period":"1991–2020","url":"https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=AB&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&stnID=273000000&dispBack=0","via":"Wikipedia climate table (Calgary), citing Environment and Climate Change Canada; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Calgary","source_unit":"°C","min_f":[7.7,10.8,17.4,28.6,38.1,45.9,50.4,48.6,40.5,29.7,18.5,10.2],"max_f":[29.3,32.2,38.8,51.4,61.5,67.5,74.3,73.6,64.9,52,39.4,31.3]},{"id":"montreal","name":"Montreal","country":"CA","station":"Montréal–Trudeau International Airport","source":"Environment and Climate Change Canada","period":"1991–2020","url":"https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=QC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&stnID=123000000&dispBack=0","via":"Wikipedia climate table (Montreal), citing Environment and Climate Change Canada; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Montreal","source_unit":"°C","min_f":[7.7,9.7,20.3,34,46.9,56.8,62.1,60.1,51.6,40.1,28.9,16.3],"max_f":[23,25.9,36.3,52.3,66.9,75.6,80.1,78.3,70,55.8,43,29.8]},{"id":"sydney","name":"Sydney","country":"AU","station":"Sydney (Observatory Hill)","source":"Bureau of Meteorology","period":"1991–2020","url":"http://www.bom.gov.au/jsp/ncc/cdio/cvg/av?p_stn_num=066062&p_prim_element_index=0&p_comp_element_index=0&redraw=null&p_display_type=full_statistics_table&normals_years=1991-2020&tablesizebutt=normal","via":"Wikipedia climate table (Sydney), citing Bureau of Meteorology; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Sydney","source_unit":"°C","min_f":[68,67.8,65.1,59.5,54.1,50,48,49.5,54.1,58.3,61.9,65.1],"max_f":[80.6,80.2,78.3,74.5,69.6,64.9,64.2,66.7,70.9,73.8,75.6,78.3]},{"id":"melbourne","name":"Melbourne","country":"AU","station":"Melbourne Airport","source":"Bureau of Meteorology","period":"1991–2020","url":"http://www.bom.gov.au/climate/averages/tables/cw_086282_All.shtml","via":"Wikipedia climate table (Melbourne), citing Bureau of Meteorology; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Melbourne","source_unit":"°C","min_f":[57.6,57.9,55,50.2,46.9,43.5,42.4,42.8,45,47.7,51.1,54.1],"max_f":[80.6,80.1,75.9,69.1,62.1,57.2,56.1,58.5,62.8,68,72.7,76.6]},{"id":"brisbane","name":"Brisbane","country":"AU","station":"Brisbane","source":"Bureau of Meteorology","period":"1999–2024","url":"http://www.bom.gov.au/climate/averages/tables/cw_040913_All.shtml","via":"Wikipedia climate table (Brisbane), citing Bureau of Meteorology; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Brisbane","source_unit":"°C","min_f":[71.1,70.7,68.5,63.3,57,53.2,50.9,52,57,61.7,65.8,69.1],"max_f":[86.7,86.4,84.6,81,76.1,71.8,71.6,74.3,78.3,80.8,82.9,85.3]},{"id":"perth","name":"Perth","country":"AU","station":"Perth Metro","source":"Bureau of Meteorology","period":"1993–2023","url":"http://www.bom.gov.au/climate/averages/tables/cw_009225_All.shtml","via":"Wikipedia climate table (Perth), citing Bureau of Meteorology; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Perth","source_unit":"°C","min_f":[64.6,65.1,62.4,56.8,50.9,47.7,46.6,47.3,49.5,53.1,57.9,61.9],"max_f":[88.5,89.1,85.5,78.8,72.3,67.1,65.3,66.6,69.1,74.3,80.2,85.3]},{"id":"adelaide","name":"Adelaide","country":"AU","station":"Adelaide Airport","source":"Bureau of Meteorology","period":"1991–2020","url":"https://www.bom.gov.au/climate/averages/tables/cw_023034_All.shtml","via":"Wikipedia climate table (Adelaide), citing Bureau of Meteorology; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Adelaide","source_unit":"°C","min_f":[62.2,62.2,58.6,53.8,49.8,46.4,45.3,45.9,48.9,52,56.5,59.4],"max_f":[83.5,83.1,78.1,72.5,65.7,60.8,59.4,61,65.7,71.1,76.1,79.5]},{"id":"canberra","name":"Canberra","country":"AU","station":"Canberra Airport","source":"Bureau of Meteorology","period":"1991–2010","url":"http://www.bom.gov.au/jsp/ncc/cdio/cvg/av?p_stn_num=070014&p_prim_element_index=0&p_comp_element_index=0&redraw=null&p_display_type=full_statistics_table&normals_years=1991-2020&tablesizebutt=normal","via":"Wikipedia climate table (Canberra), citing Bureau of Meteorology; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Canberra","source_unit":"°C","min_f":[57.2,56.8,51.6,43.9,38.1,34.9,32.5,34.2,39.2,44.1,49.3,53.8],"max_f":[83.8,82,76.8,69.3,61.9,55.2,53.8,56.8,62.2,68.2,74.1,79.7]},{"id":"auckland","name":"Auckland","country":"NZ","station":"Auckland Airport","source":"NIWA","period":"1991–2020","url":"https://niwa.co.nz/climate-and-weather/climate-data-and-activities","via":"Wikipedia climate table (Auckland), citing NIWA; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Auckland","source_unit":"°C","min_f":[61,61.9,58.8,55,51.4,47.7,45.9,46.9,49.5,52.3,55,59],"max_f":[75,75.9,73.2,68.7,63.9,59.9,58.3,59.4,61.7,64.2,67.3,71.6]},{"id":"wellington","name":"Wellington","country":"NZ","station":"Wellington (Kelburn)","source":"NIWA","period":"1991–2020","url":"https://niwa.co.nz/climate-and-weather/climate-data-and-activities","via":"Wikipedia climate table (Wellington), citing NIWA; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Wellington","source_unit":"°C","min_f":[56.7,57,54.9,51.8,48.9,45.1,44.1,44.6,46.6,48.6,50.5,54.3],"max_f":[68.5,69.1,66.4,62.1,58.3,54.3,53.1,54.3,56.5,59.2,61.9,65.7]},{"id":"christchurch","name":"Christchurch","country":"NZ","station":"Christchurch Airport","source":"NIWA","period":"1991–2020","url":"https://niwa.co.nz/climate-and-weather/climate-data-and-activities","via":"Wikipedia climate table (Christchurch), citing NIWA; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Christchurch","source_unit":"°C","min_f":[53.2,52.7,49.1,43.9,39,34.2,33.3,35.6,39,42.4,45.7,50.7],"max_f":[72.5,72,68.5,63,58.5,53.1,52.2,54.5,58.6,62.4,65.8,70]},{"id":"london","name":"London","country":"UK","station":"London Heathrow","source":"Met Office","period":"1991–2020","url":"https://www.metoffice.gov.uk/research/climate/maps-and-data/uk-climate-averages/gcpsvg3nc","via":"Wikipedia climate table (London), citing Met Office; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/London","source_unit":"°C","min_f":[36.9,36.9,39.4,42.8,48.4,53.6,57.6,57.4,52.9,47.8,41.5,37.6],"max_f":[47.1,48.2,53.1,59,65.1,70.9,75,74.1,68.4,60.4,52.7,47.8]},{"id":"manchester","name":"Manchester","country":"UK","station":"Manchester Airport","source":"Met Office station data via Roost Weather","period":"1991–2020","url":"https://www.roostweather.com/ukclimate/map.php?climate=9120&code=Ring69","via":"Wikipedia climate table (Manchester), citing Met Office station data via Roost Weather; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Manchester","source_unit":"°C","min_f":[35.1,35.6,38.5,41,46,50.7,54.5,54.7,50.5,44.8,39.9,35.1],"max_f":[45.1,46.8,50.7,54.9,61.3,65.3,69.1,69.4,64,56.7,50.4,45.3]},{"id":"edinburgh","name":"Edinburgh","country":"UK","station":"Edinburgh (Royal Botanic Garden)","source":"Met Office","period":"1991–2020","url":"https://www.metoffice.gov.uk/research/climate/maps-and-data/uk-climate-averages/gcvwqum6h","via":"Wikipedia climate table (Edinburgh), citing Met Office; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Edinburgh","source_unit":"°C","min_f":[35.1,35.1,37.2,40.5,44.8,49.8,52.9,52.7,49.5,44.1,38.8,34.9],"max_f":[45.1,46.4,49.5,54,58.8,63.3,66.7,66.4,62.4,56.1,49.8,45.1]},{"id":"amsterdam","name":"Amsterdam","country":"NL","station":"Amsterdam Schiphol","source":"KNMI","period":"1991–2020","url":"https://www.knmi.nl/klimaat-viewer/grafieken-tabellen/klimaattabellen-per-station/schiphol/klimaattabel_schiphol_1991-2020","via":"Wikipedia climate table (Amsterdam), citing KNMI; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Amsterdam","source_unit":"°C","min_f":[34.2,33.8,37,41.4,47.5,52.3,56.3,56.1,51.8,45.9,40.1,34.7],"max_f":[43.2,44.4,50.2,57.7,64,68.5,72.5,72.3,66.6,58.5,50,44.4]},{"id":"brussels","name":"Brussels","country":"BE","station":"Uccle","source":"Royal Meteorological Institute of Belgium","period":"1991–2020","url":"https://www.meteo.be/fr/climat/climatologie-generale/normales-climatiques-a-uccle/temperature/temperature-moyenne","via":"Wikipedia climate table (Brussels), citing Royal Meteorological Institute of Belgium; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Brussels","source_unit":"°C","min_f":[34.5,34.7,38.3,42.8,48.6,53.6,57.4,57,52.3,46.6,40.3,35.8],"max_f":[43,44.8,51.6,59,65.1,70.2,73.8,73.4,67.1,58.8,49.8,43.9]},{"id":"berlin","name":"Berlin","country":"DE","station":"Berlin (Brandenburg)","source":"Deutscher Wetterdienst","period":"1991–2020","url":"https://www.dwd.de/DE/klimaumwelt/cdc/cdc_node.html","via":"Wikipedia climate table (Berlin), citing Deutscher Wetterdienst; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Berlin","source_unit":"°C","min_f":[28,28.8,32.7,39.2,46.8,53.1,57.2,56.3,49.6,42.1,35.4,30.4],"max_f":[37.8,40.8,48.2,59.2,67.3,73.2,77,76.6,67.6,57,45.9,39.4]},{"id":"munich","name":"Munich","country":"DE","station":"München-Stadt","source":"DWD, as WMO normals (NOAA NCEI archive)","period":"1991–2020","url":"https://www.nodc.noaa.gov/archive/arc0216/0253808/1.1/data/0-data/Region-6-WMO-Normals-9120/Germany/CSV/Muenchen-Stadt_10865.csv","via":"Wikipedia climate table (Munich), citing DWD, as WMO normals (NOAA NCEI archive); read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Munich","source_unit":"°C","min_f":[28.8,29.5,35.1,41.5,48.7,55.2,58.5,58.1,50.7,43.7,35.8,30.6],"max_f":[39.2,42.1,50.2,59.4,66.9,73.2,76.8,76.5,67.3,58.1,46.8,40.6]},{"id":"hamburg","name":"Hamburg","country":"DE","station":"Hamburg-Fuhlsbüttel","source":"DWD, as WMO normals (NOAA NCEI archive)","period":"1991–2020","url":"https://www.nodc.noaa.gov/archive/arc0216/0253808/1.1/data/0-data/Region-6-WMO-Normals-9120/Germany/CSV/Hamburg-Fuhlsbuettel_10147.csv","via":"Wikipedia climate table (Hamburg), citing DWD, as WMO normals (NOAA NCEI archive); read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Hamburg","source_unit":"°C","min_f":[31.1,31.1,34,39.2,45.7,51.4,55.9,55.6,50.2,43.3,37.2,32.7],"max_f":[39.6,41.4,47.7,57,64.4,69.6,73.8,73.4,65.8,56.5,46.8,41]},{"id":"milan","name":"Milan","country":"IT","station":"Milano Linate","source":"WMO normals (NOAA NCEI archive)","period":"1991–2020","url":"https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Italy/CSV/Milano_Linate_16080.csv","via":"Wikipedia climate table (Milan), citing WMO normals (NOAA NCEI archive); read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Milan","source_unit":"°C","min_f":[31.3,33.1,39.9,47.1,55,63,66.7,65.8,58.8,50.4,41.5,33.1],"max_f":[45.1,50,59.9,66.7,75,82.6,87.3,85.8,77.9,66.2,54.3,45.3]},{"id":"rome","name":"Rome","country":"IT","station":"Rome Urbe","source":"ISPRA SCIA","period":"1991–2020","url":"https://scia.isprambiente.it/","via":"Wikipedia climate table (Rome), citing ISPRA SCIA; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Rome","source_unit":"°C","min_f":[37.8,38.1,42.1,46.9,54.5,62.1,66.7,67.1,60.6,53.8,45.9,39.6],"max_f":[54.7,56.8,62.2,68,76.6,85.1,90.7,90.9,82.2,73,62.8,55.8]},{"id":"madrid","name":"Madrid","country":"ES","station":"Madrid (Retiro)","source":"AEMET","period":"1991–2020","url":"https://opendata.aemet.es/centrodedescargas/productosAEMET?","via":"Wikipedia climate table (Madrid), citing AEMET; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Madrid","source_unit":"°C","min_f":[37.4,38.7,43.3,46.8,53.4,61.7,67.1,66.7,59.9,52,43.5,38.7],"max_f":[50,54,61.2,66,73.8,84,91,89.6,79.7,67.5,56.3,50.5]},{"id":"paris","name":"Paris","country":"FR","station":"Paris–Montsouris","source":"Météo-France","period":"1991–2020","url":"https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_75114001.pdf","via":"Wikipedia climate table (Paris), citing Météo-France; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Paris","source_unit":"°C","min_f":[37.8,37.9,42.1,46.2,52,57.6,61.2,60.8,55.4,49.8,43.2,38.8],"max_f":[45.7,47.8,55,61.9,68.4,74.1,78.3,78.1,70.7,61.7,52,46.4]},{"id":"zurich","name":"Zurich","country":"CH","station":"Zürich Fluntern","source":"MeteoSwiss, as WMO normals (NOAA NCEI archive)","period":"1991–2020","url":"https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/5.5/data/0-data/Region-6-WMO-Normals-9120/Switzerland/CSV/ZuerichFluntern_06660.csv","via":"Wikipedia climate table (Zurich), citing MeteoSwiss, as WMO normals (NOAA NCEI archive); read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Zurich","source_unit":"°C","min_f":[29.5,29.8,35.4,41.2,48.2,54.7,57.9,57.7,51.3,44.8,36.5,31.1],"max_f":[38.3,41.4,50.4,58.6,65.8,72.3,75.7,75,66.4,56.8,45.7,39.2]},{"id":"vienna","name":"Vienna","country":"AT","station":"Wien Innere Stadt","source":"GeoSphere Austria (ZAMG)","period":"1991–2020","url":"https://en.wikipedia.org/wiki/Vienna","via":"Wikipedia climate table (Vienna), citing GeoSphere Austria (ZAMG); read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Vienna","source_unit":"°C","min_f":[31.8,34,39.2,47.5,54.1,61.5,63.9,63.5,56.8,48,41,33.3],"max_f":[39.6,44.6,51.8,63.3,70,78.3,80.4,79.9,70.9,59,49.1,40.5],"note":"The cited table online is an older period; the 1991–2020 values are as the Wikipedia table gives them. [[VERIFY: 1991–2020 table on the publisher site — Digital marketing]]"},{"id":"dubai","name":"Dubai","country":"AE","station":"Dubai International Airport","source":"Dubai Meteorological Office","period":"1977–2015","url":"https://services.dubaiairports.ae/dubaimet/MET/Climate.aspx","via":"Wikipedia climate table (Climate of Dubai), citing Dubai Meteorological Office; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Climate_of_Dubai","source_unit":"°C","min_f":[57.7,59.9,64.9,71.1,77.2,80.4,86,86.7,81.9,75.4,68.2,61.3],"max_f":[75.2,77,86,93.2,99.5,103.8,107.1,107.8,103.1,97.7,87.8,78.8]},{"id":"tokyo","name":"Tokyo","country":"JP","station":"Tokyo (Kitanomaru Park)","source":"Japan Meteorological Agency","period":"1991–2020","url":"http://www.data.jma.go.jp/obd/stats/etrn/view/nml_sfc_ym.php?prec_no=44&prec_ch=%93%8C%8B%9E%93s&block_no=47662&block_ch=%93%8C%8B%9E&year=&month=&day=&elm=normal&view=","via":"Wikipedia climate table (Tokyo), citing Japan Meteorological Agency; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Tokyo","source_unit":"°C","min_f":[34.2,35.8,41,49.6,58.3,65.3,72.3,74.3,68.5,58.6,47.8,38.8],"max_f":[49.6,51.6,57.6,66.9,74.5,79,85.8,88.3,81.5,71.6,62.1,53.6]},{"id":"mexico-city","name":"Mexico City","country":"MX","station":"Tacubaya","source":"Servicio Meteorológico Nacional","period":"1991–2020","url":"https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/df/nor9120_09048.TXT","via":"Wikipedia climate table (Mexico City), citing Servicio Meteorológico Nacional; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Mexico_City","source_unit":"°C","min_f":[47.3,49.1,52,55.6,56.7,56.8,55.4,55.8,55.6,53.2,49.8,47.3],"max_f":[72.3,75.7,79,81.5,81,78.4,76.5,76.3,74.7,74.3,73,72.3]},{"id":"santiago","name":"Santiago","country":"CL","station":"Quinta Normal","source":"Dirección Meteorológica de Chile","period":"1991–2020","url":"https://climatologia.meteochile.gob.cl/application/historico/datosNormales/330020","via":"Wikipedia climate table (Santiago), citing Dirección Meteorológica de Chile; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Santiago","source_unit":"°C","min_f":[56.5,55.4,52.7,47.8,43.9,40.5,38.8,40.8,44.2,47.3,50.7,54],"max_f":[86.7,85.5,82.2,73.9,66.6,60.8,60.3,63.7,68.2,73.6,79.9,84.2]},{"id":"delhi","name":"Delhi","country":"IN","station":"New Delhi (Safdarjung)","source":"India Meteorological Department","period":"1991–2020","url":"https://en.wikipedia.org/wiki/Delhi","via":"Wikipedia climate table (Delhi), citing India Meteorological Department; read 29 Nov 2026","wiki":"https://en.wikipedia.org/wiki/Delhi","source_unit":"°C","min_f":[45.5,51.1,60.1,70.3,78.4,81.9,81.5,80.1,77,67.1,55.4,47.1],"max_f":[68.2,75.6,85.8,97.7,103.8,102.2,96.1,93.6,93.4,91.4,83.1,73],"note":"The cited table online is an older period; the 1991–2020 values are as the Wikipedia table gives them. [[VERIFY: 1991–2020 table on the publisher site — Digital marketing]]"}]};
+/* @inline:end climate.json */
+
+/* @inline:begin ../../data/regions.json */
+const REGIONS = {"_readme":"The Hub's regions and languages (templates/regionalisation.md). A region sets units, currency, mains voltage, the codes an installer works to and the local Bromic site. Code names are the standard titles; every installation still goes to the local authority and a licensed installer, and the [[VERIFY]] notes ask a regional reviewer to confirm the current edition.","default":"us","regions":[{"id":"us","label":"US","name":"United States","langs":["en"],"units":"imperial","temp":"F","currency":"USD","symbol":"$","voltage":"120/240 V, 60 Hz","site":"https://www.bromic.com/","electrical_code":"NEC (NFPA 70)","gas_code":"NFPA 54 (natural gas) and NFPA 58 (propane)","installer":"a licensed electrician or gas fitter","authority":"your local building authority","propane":"20 lb exchange cylinders or a bulk tank","verify":null,"cylinder_kg":9.07},{"id":"ca","label":"Canada","name":"Canada","langs":["en"],"units":"metric","dual":true,"temp":"C","currency":"CAD","symbol":"C$","voltage":"120/240 V, 60 Hz","site":"https://www.bromic.ca/","electrical_code":"Canadian Electrical Code (CSA C22.1)","gas_code":"CSA B149.1 (natural gas and propane installation code)","installer":"a licensed electrician or a licensed gas technician","authority":"your provincial or municipal authority","propane":"20 lb cylinders or a bulk tank","verify":"[[VERIFY: current CEC and B149.1 editions and provincial amendments — Canada sales]]","cylinder_kg":9.07},{"id":"au","label":"AUS","name":"Australia","langs":["en"],"units":"metric","temp":"C","currency":"AUD","symbol":"A$","voltage":"230 V, 50 Hz","site":"https://www.bromic.com.au/","electrical_code":"AS/NZS 3000 (Wiring Rules)","gas_code":"AS/NZS 5601.1 (gas installations)","installer":"a licensed electrician or licensed gasfitter","authority":"your state or territory regulator and local council","propane":"LPG in 9 kg cylinders or larger bottles","verify":"[[VERIFY: current AS/NZS 3000 and 5601.1 editions — Bromic AU technical team]]","cylinder_kg":9},{"id":"nz","label":"NZ","name":"New Zealand","langs":["en"],"units":"metric","temp":"C","currency":"NZD","symbol":"NZ$","voltage":"230 V, 50 Hz","site":"https://www.bromic.com.au/","electrical_code":"AS/NZS 3000 (Wiring Rules), under the Electricity (Safety) Regulations 2010","gas_code":"AS/NZS 5601.1, under the Gas (Safety and Measurement) Regulations 2010","installer":"a registered electrician or registered gasfitter","authority":"your local council","propane":"LPG in 9 kg cylinders or larger bottles","verify":"[[VERIFY: New Zealand regulations, and whether NZ customers go to bromic.com.au or a NZ distributor — Bromic AU/NZ team]]","cylinder_kg":9},{"id":"uk","label":"UK","name":"United Kingdom","langs":["en"],"units":"metric","temp":"C","currency":"GBP","symbol":"£","voltage":"230 V, 50 Hz","site":"https://www.bromic.co.uk/","electrical_code":"BS 7671 (IET Wiring Regulations)","gas_code":"the Gas Safety (Installation and Use) Regulations 1998","installer":"a registered electrician or a Gas Safe registered engineer","authority":"your local authority building control","propane":"LPG (propane) in 13 kg or 19 kg cylinders","verify":"[[VERIFY: current BS 7671 amendment and Part P notification for outdoor circuits — Bromic UK]]","cylinder_kg":13},{"id":"benelux","label":"Benelux","name":"Belgium, Netherlands, Luxembourg","langs":["nl","en"],"units":"metric","temp":"C","currency":"EUR","symbol":"€","voltage":"230 V, 50 Hz","site":"https://www.bromic.nl/","sites":{"nl":"https://www.bromic.nl/","en":"https://www.bromic.nl/"},"electrical_code":"NEN 1010 (Netherlands); AREI/RGIE (Belgium)","gas_code":"NEN 1078 (Netherlands); NBN D 51-003 (Belgium)","installer":"a qualified electrician or gas installer (in Belgium, with an AREI/RGIE inspection)","authority":"your municipality","propane":"propane in 10.5 kg or 11 kg cylinders","verify":"[[VERIFY: current Dutch, Belgian and Luxembourg codes — Bromic Benelux distributor]]","langs_planned":["fr"],"note":"French (Belgium, Luxembourg) and Belgian-specific context are on hold (owner, 30 Oct 2026). Dutch is written for the Netherlands.","cylinder_kg":10.5},{"id":"de","label":"Germany","name":"Germany","langs":["de","en"],"units":"metric","temp":"C","currency":"EUR","symbol":"€","voltage":"230 V, 50 Hz","site":"https://www.bromic.de/","electrical_code":"DIN VDE 0100","gas_code":"DVGW-TRGI (natural gas) and TRF (LPG)","installer":"a registered electrician (Elektrofachbetrieb) or gas installer","authority":"your local building authority (Bauamt)","propane":"propane in 5 kg or 11 kg cylinders","verify":"[[VERIFY: current VDE and DVGW rules for outdoor heaters — Germany partner]]","cylinder_kg":11}],"languages":{"en":"English","nl":"Nederlands","de":"Deutsch"},"conversions":{"ft_to_m":0.3048,"ft2_to_m2":0.09290304,"in_to_mm":25.4,"btu_h_to_kw":0.00029307107,"gal_us_to_l":3.785411784,"lb_to_kg":0.45359237,"therm_to_kwh":29.3071},"languages_planned":{"fr":"Français"},"cylinder_note":"cylinder_kg: the common patio-heater cylinder size per region (US/Canada 20 lb = 9.07 kg; AU/NZ 9 kg; UK 13 kg propane; Benelux 10.5 kg; Germany 11 kg), from the propane field above. Usable gallons = kg ÷ 1.923 kg a US gallon (4.24 lb, as in A20's config). [[VERIFY: regional cylinder sizes used by hospitality venues — regional teams]]"};
+/* @inline:end ../../data/regions.json */
+
+/* @inline:begin ../_shared/strings.json */
+const STRINGS = {"_readme":"UI strings for the tools (English key → German, Dutch). Machine-drafted 30 Oct 2026; native review pending.","de":{". A residential bulk price. Venues on exchange cylinders usually pay more per gallon: enter your own price.":". Ein Großabnehmerpreis für Privathaushalte. Betriebe mit Tauschflaschen zahlen pro Gallone meist mehr: Geben Sie Ihren eigenen Preis ein.","/ gal":"/ L","/ kWh":"/ kWh","/ therm":"/ Therm","/gal. EIA. Change them under \"Use your own numbers\".":"/Gallone. EIA. Ändern Sie die Werte unter „Eigene Werte verwenden“.","/kWh (EIA). Change it under \"Use your own numbers\".":"/kWh (EIA). Ändern Sie den Wert unter „Eigene Werte verwenden“.","/kWh · natural gas":"/kWh · Erdgas","/therm · propane":"/Therm · Flüssiggas (Propan)","A pergola, umbrella or part roof over some of the area.":"Eine Pergola, ein Schirm oder ein Teildach über einem Teil der Fläche.","Added revenue":"Zusätzlicher Umsatz","Affinity Smart-Heat Dimmer or On/Off controller channel":"Kanal am Affinity Smart-Heat Dimmer oder On/Off-Steuergerät","Alabama":"Alabama","Alaska":"Alaska","Also fits · tap to compare":"Passt auch · zum Vergleich antippen","Architect / designer":"Architekt / Planer","Areas you switch or dim on their own, such as dining and lounge.":"Bereiche, die Sie getrennt schalten oder dimmen, etwa Essbereich und Lounge.","Arizona":"Arizona","Arkansas":"Arkansas","Auto":"Auto","Average check a guest":"Durchschnittlicher Bon pro Gast","Balcony, bar":"Balkon, Bar","Bromic Smart-Heat app":"Bromic Smart-Heat app","Builder / installer":"Bauunternehmer / Installateur","Built-in":"Einbau","Built-in gas heat for larger terraces":"Gas-Einbauheizung für größere Terrassen","Built-in gas heat in matte black":"Gas-Einbauheizung in Mattschwarz","California":"California","Cash over three years":"Liquidität über drei Jahre","Choose one":"Bitte wählen","Climate":"Klima","Cobalt Electric":"Cobalt Electric","Cold":"Kalt","Colorado":"Colorado","Commercial operator":"Gewerblicher Betreiber","Company":"Unternehmen","Connecticut":"Connecticut","Contribution margin":"Deckungsbeitrag","Controls for a complete system":"Steuerung für ein komplettes System","Cool":"Kühl","Courtyard":"Innenhof","Cover and climate":"Überdachung und Klima","Covered":"Überdacht","Dealer":"Händler","Delaware":"Delaware","District of Columbia":"District of Columbia","Eclipse":"Eclipse","Eclipse Freestanding":"Eclipse Freestanding","Either":"Beides","Electric":"Elektrisch","Electric heat":"Elektrische Wärme","Electricity":"Strom","Electricity price, dollars per kWh":"Strompreis, Dollar pro kWh","Email":"E-Mail","Energy":"Energie","Evenings a year":"Abende pro Jahr","Evenings you would close or empty the patio without heat.":"Abende, an denen Sie die Terrasse ohne Heizung schließen würden oder sie leer bliebe.","Every model that fits, the controls bundle for each, the electrical load and the assumptions behind the numbers.":"Jedes passende Modell, das Steuerungspaket für jedes, die elektrische Last und die Annahmen hinter den Zahlen.","Extra evenings a year":"Zusätzliche Abende pro Jahr","Fire pit, terrace":"Feuerstelle, Terrasse","First name":"Vorname","Five-year cost model":"Kostenmodell über fünf Jahre","Florida":"Florida","Food, drink, labour":"Speisen, Getränke, Personal","Freestanding":"Freistehend","Freestanding gas heat, no wiring":"Freistehende Gasheizung, ohne Verkabelung","Fuel":"Brennstoff","Gas":"Gas","Georgia":"Georgia","Get the full ROI report":"Vollständigen ROI-Bericht anfordern","Get the full five-year report":"Vollständigen Fünf-Jahres-Bericht anfordern","Get the full report":"Vollständigen Bericht anfordern","Hawaii":"Hawaii","Heat and light that moves with you":"Wärme und Licht, die mit Ihnen mitgehen","Heated hours an evening":"Beheizte Stunden pro Abend","Heated seats":"Beheizte Plätze","Heater, install and service prices are placeholders, not Bromic prices: set yours under \"Use your own numbers\". Every option needs its controls to run as a complete system. Wi-Fi and app features require compatible Affinity Smart-Heat controls, sold separately.":"Preise für Heizstrahler, Installation und Service sind Platzhalter, keine Bromic-Preise: Legen Sie Ihre eigenen unter „Eigene Werte verwenden“ fest. Jede Option braucht ihre Steuerung, um als komplettes System zu laufen. WLAN- und App-Funktionen erfordern eine kompatible Affinity Smart-Heat Steuerung, separat erhältlich.","Heater, its share of controls, wiring, mounting and permits.":"Heizstrahler, sein Anteil an Steuerung, Verkabelung, Montage und Genehmigungen.","Heaters":"Heizstrahler","Heaters, cost, hours, price":"Heizstrahler, Kosten, Stunden, Preis","Height and zones":"Höhe und Zonen","Help me choose":"Bei der Auswahl helfen","Homeowner":"Hausbesitzer","Hours an evening":"Stunden pro Abend","How cold are the evenings you heat?":"Wie kalt sind die Abende, an denen Sie heizen?","How many heated seats?":"Wie viele beheizte Plätze?","How many heaters does your space need?":"Wie viele Heizstrahler braucht Ihr Bereich?","How much you heat":"Wie viel Sie heizen","I am a…":"Ich bin…","Idaho":"Idaho","Illinois":"Illinois","Indiana":"Indiana","Install":"Installation","Install, each ($)":"Installation, je Stück ($)","Installed cost a heater is a placeholder, not a Bromic price: use your quote. Every default is a starting point, not a benchmark. The heaters run with Affinity Smart-Heat Dimmer or On/Off controller; Bromic Smart-Heat app (zones, schedules, timers). Wi-Fi and app features require compatible Affinity Smart-Heat controls, sold separately.":"Die installierten Kosten pro Heizstrahler sind ein Platzhalter, kein Bromic-Preis: Verwenden Sie Ihr Angebot. Jeder Standardwert ist ein Ausgangspunkt, kein Richtwert. Die Heizstrahler laufen mit Affinity Smart-Heat Dimmer oder On/Off-Steuergerät; Bromic Smart-Heat app (Zonen, Zeitpläne, Timer). WLAN- und App-Funktionen erfordern eine kompatible Affinity Smart-Heat Steuerung, separat erhältlich.","Installed cost a heater, all in":"Installierte Kosten pro Heizstrahler, alles inklusive","Iowa":"Iowa","Its size":"Seine Größe","Kansas":"Kansas","Kentucky":"Kentucky","L-shape":"L-Form","Last name":"Nachname","Length":"Länge","Long and narrow":"Lang und schmal","Louisiana":"Louisiana","Lowest cost":"Niedrigste Kosten","Maine":"Maine","Manual wall switch":"Manueller Wandschalter","Margin kept":"Verbleibende Marge","Maryland":"Maryland","Massachusetts":"Massachusetts","Michigan":"Michigan","Mild":"Mild","Minnesota":"Minnesota","Mississippi":"Mississippi","Missouri":"Missouri","Montana":"Montana","Mount height":"Montagehöhe","Mount height slider":"Schieberegler Montagehöhe","Natural gas":"Erdgas","Natural gas price, dollars per therm":"Erdgaspreis, Dollar pro Therm","Nebraska":"Nebraska","Net a year":"Netto pro Jahr","Net gain a year":"Nettogewinn pro Jahr","Nevada":"Nevada","New Hampshire":"New Hampshire","New Jersey":"New Jersey","New Mexico":"New Mexico","New York":"New York","No":"Nein","No. of homes":"Anzahl Häuser","North Carolina":"North Carolina","North Dakota":"North Dakota","Ohio":"Ohio","Oklahoma":"Oklahoma","Open":"Offen","Oregon":"Oregon","Overhead cover":"Überdachung","Partially covered":"Teilweise überdacht","Patio revenue and payback":"Terrassenumsatz und Amortisation","Patio, deck":"Terrasse, Deck","Payback at other capture rates":"Amortisation bei anderen Auslastungen","Pennsylvania":"Pennsylvania","Placeholder":"Platzhalter","Platinum Electric":"Platinum Electric","Platinum Gas":"Platinum Gas","Prices from the US Energy Information Administration:":"Preise der US Energy Information Administration (EIA):","Prices, heater counts, costs":"Preise, Anzahl Heizstrahler, Kosten","Project size (optional)":"Projektgröße (optional)","Project size unit":"Einheit der Projektgröße","Project timing":"Zeitplan des Projekts","Propane":"Flüssiggas (Propan)","Propane price, dollars per gallon":"Flüssiggaspreis, Dollar pro Liter","Purchase, each ($)":"Kauf, je Stück ($)","Rectangle":"Rechteck","Researching":"Informiere mich","Rhode Island":"Rhode Island","Round":"Rund","Round heat and light on a pole or pendant":"Runde Wärme und Licht an Mast oder Pendel","Running total":"Laufende Summe","Seats":"Plätze","Seats filled on those evenings":"An diesen Abenden belegte Plätze","See the costs":"Kosten anzeigen","See the full report":"Vollständigen Bericht ansehen","See the payback":"Amortisation anzeigen","See the plan":"Plan anzeigen","Show the best fit across the range":"Die beste Lösung aus dem gesamten Sortiment zeigen","Silver linear heat for walls and ceilings":"Silberne lineare Wärme für Wände und Decken","Sizing calculator":"Rechner zur Auslegung","Slim linear heat for walls, ceilings and flush recesses":"Schmale lineare Wärme für Wände, Decken und bündigen Einbau","South Carolina":"South Carolina","South Dakota":"South Dakota","Start low. A case that pays back at a modest fill is one that gets approved.":"Beginnen Sie niedrig. Ein Fall, der sich schon bei mäßiger Auslastung amortisiert, wird genehmigt.","State":"Bundesstaat","Style":"Stil","Tap a heater to size it":"Tippen Sie auf einen Heizstrahler, um ihn auszulegen","Tennessee":"Tennessee","Texas":"Texas","The evenings heat adds":"Die Abende, die Wärme hinzufügt","The full report below compares every model that fits and the controls each needs.":"Der vollständige Bericht unten vergleicht jedes passende Modell und die Steuerung, die es braucht.","The heater":"Der Heizstrahler","The patio":"Die Terrasse","The shape of the space":"Die Form des Bereichs","The working line by line, the low and high cases, the controls the heaters need and every assumption with its source. Ready to take to an owner or landlord.":"Die Rechnung Zeile für Zeile, der niedrige und der hohe Fall, die Steuerung, die die Heizstrahler brauchen, und jede Annahme mit ihrer Quelle. Bereit für Eigentümer oder Vermieter.","To pay back inside a year you need about":"Um sich innerhalb eines Jahres zu amortisieren, brauchen Sie etwa","Tungsten Electric":"Tungsten Electric","Tungsten Gas":"Tungsten Gas","Tungsten Portable":"Tungsten Portable","Turns a night":"Belegungen pro Abend","U-shape or courtyard":"U-Form oder Innenhof","US average commercial electricity:":"US-Durchschnitt Strom für Gewerbe:","US averages: electricity":"US-Durchschnitt: Strom","United States (average)":"Vereinigte Staaten (Durchschnitt)","Use your own numbers":"Eigene Werte verwenden","Utah":"Utah","Vermont":"Vermont","Virginia":"Virginia","Washington":"Washington","We use these details to send your report and, if you ask, to follow up. No spam. [[VERIFY: privacy line and policy link — Digital marketing]]":"Wir verwenden diese Angaben, um Ihnen Ihren Bericht zu senden und, wenn Sie es wünschen, nachzufassen. Kein Spam. [[VERIFY: Datenschutzhinweis und Link zur Datenschutzerklärung — Digital marketing]]","West Virginia":"West Virginia","What are heated seats worth, and when do the heaters pay for themselves?":"Was sind beheizte Plätze wert, und wann haben sich die Heizstrahler amortisiert?","What is left of each sale after food, drink and variable labour.":"Was von jedem Verkauf nach Speisen, Getränken und variablen Personalkosten bleibt.","What will patio heating cost you over five years?":"Was kostet Sie die Terrassenheizung über fünf Jahre?","Where built-in heaters would go, on the wall or ceiling.":"Wo Einbau-Heizstrahler hinkämen, an Wand oder Decke.","Where each added dollar goes":"Wohin jeder zusätzliche Dollar fließt","Where you are":"Ihr Standort","Wi-Fi and app features require compatible Affinity Smart-Heat controls, sold separately.":"WLAN- und App-Funktionen erfordern eine kompatible Affinity Smart-Heat Steuerung, separat erhältlich.","Width":"Breite","Wisconsin":"Wisconsin","With Affinity Smart-Heat Dimmer or On/Off controller; Bromic Smart-Heat app (zones, schedules, timers)":"Mit Affinity Smart-Heat Dimmer oder On/Off-Steuergerät; Bromic Smart-Heat app (Zonen, Zeitpläne, Timer)","Wraps a corner":"Über Eck","Wyoming":"Wyoming","Year-by-year costs, fuel use, cylinder swaps, the controls each option needs and every assumption with its source.":"Kosten Jahr für Jahr, Energieverbrauch, Flaschenwechsel, die Steuerung, die jede Option braucht, und jede Annahme mit ihrer Quelle.","Yes":"Ja","Your five-year cost":"Ihre Kosten über fünf Jahre","Your heating plan":"Ihr Heizplan","Your patio":"Ihre Terrasse","Your payback":"Ihre Amortisation","Your space":"Ihr Bereich","Your trade":"Ihr Beruf","ZIP / postal code":"Postleitzahl","Zones":"Zonen","Zones slider":"Schieberegler Zonen","ft²":"m²","ft² of patio":"m² Terrasse","heater hours a year":"Heizstunden pro Jahr","heaters":"Heizstrahler","of margin after running cost.":"Marge nach Betriebskosten.","of the heated seats filled.":"der beheizten Plätze belegt.","slider":"Schieberegler","to pay back, from":"bis zur Amortisation, aus","· Tungsten Smart-Heat Freestanding Gas (natural gas)":"· Tungsten Smart-Heat Freestanding Gas (Erdgas)","· Tungsten Smart-Heat Freestanding Gas (propane)":"· Tungsten Smart-Heat Freestanding Gas (Flüssiggas)","× Cobalt Electric":"× Cobalt Electric","× Platinum Gas":"× Platinum Gas","× Tungsten Electric":"× Tungsten Electric","× Tungsten Gas":"× Tungsten Gas","Every great outdoor space begins with the right warmth in the right place. Choose the shape of your space, its size and the heater you love, and we will show you how many you need, where they belong and the Affinity Smart-Heat® Controls that bring them to life.":"Jeder schöne Außenraum beginnt mit der richtigen Wärme am richtigen Ort. Wählen Sie die Form Ihres Raums, seine Größe und Ihren Lieblingsheizstrahler – wir zeigen Ihnen, wie viele Sie brauchen, wo sie hingehören und welche Affinity Smart-Heat® Steuerungen sie zum Leben erwecken.","Electric, natural gas or propane? Tell us about your patio and we will size the heaters, bring in your local energy prices and show what each choice really costs over five years, from installation to every evening of warmth.":"Elektrisch, Erdgas oder Propan? Erzählen Sie uns von Ihrer Terrasse – wir legen die Heizstrahler aus, setzen Ihre örtlichen Energiepreise ein und zeigen, was jede Wahl über fünf Jahre wirklich kostet, von der Installation bis zu jedem warmen Abend.","Every warm evening is one more seating your guests will remember. Share your seats and average check, and see what those extra evenings bring in, what the heaters cost to run and the month they pay for themselves.":"Jeder warme Abend ist eine weitere Runde, an die sich Ihre Gäste erinnern. Geben Sie Ihre Plätze und den durchschnittlichen Bon ein und sehen Sie, was diese zusätzlichen Abende einbringen, was die Heizstrahler im Betrieb kosten und in welchem Monat sie sich bezahlt machen.","Mounting, height and zones":"Montage, Höhe und Zonen","How the heaters are mounted":"So werden die Heizstrahler montiert","Recessed":"Eingelassen","Ceiling mount":"Deckenmontage","Wall mount":"Wandmontage","Pendant on a pole":"Pendel an einer Stange","Flush in the ceiling with the Bromic recess kit, sold separately.":"Bündig in der Decke mit dem Bromic Einbausatz, separat erhältlich.","On the ceiling or a beam, on its bracket or a suspension pole.":"An der Decke oder einem Balken, mit Halterung oder Abhängestange.","In matched pairs on facing walls, angled towards the seating.":"Paarweise an gegenüberliegenden Wänden, zu den Sitzplätzen geneigt.","Hung from the ceiling on a straight, double or curved pole.":"An einer geraden, doppelten oder gebogenen Stange von der Decke abgehängt.","Placed among the seating; moves with the furniture.":"Zwischen den Sitzplätzen aufgestellt; zieht mit den Möbeln um.","This model does not recess, so it is shown on the ceiling.":"Dieses Modell lässt sich nicht einlassen und wird daher an der Decke gezeigt.","For gas: how many walls are around it?":"Für Gas: Wie viele Wände umgeben den Bereich?","Two walls or fewer":"Höchstens zwei Wände","More walls, well open":"Mehr Wände, gut geöffnet","More walls, mostly closed":"Mehr Wände, größtenteils geschlossen","The roof has no more than two walls around it.":"Unter dem Dach stehen höchstens zwei Wände.","At least 25% of the total wall area fully open, plus 30% of the rest.":"Mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests.","Less open than that, such as a sunroom, garage, workshop or barn.":"Weniger offen, etwa ein Wintergarten, eine Garage, eine Werkstatt oder eine Scheune.","Gas heaters are for outdoor areas only. Screens, blinds and closed louvres count as walls when they are down.":"Gasheizstrahler sind nur für Außenbereiche gedacht. Heruntergelassene Screens, Rollos und geschlossene Lamellen zählen als Wände.","Electric radiant heat has no openness rule: sunrooms, garages and workshops are fine within the heater's manual and the electrical code. The indoor listing for each model is being confirmed by Bromic.":"Für elektrische Strahlungswärme gilt keine Offenheitsregel: Wintergärten, Garagen und Werkstätten sind möglich, mit den Vorgaben der Anleitung und nach den Elektrovorschriften. Die Zulassung jedes Modells für Innenräume wird von Bromic bestätigt.","Outdoor areas only":"Nur für Außenbereiche","Gas heaters are for outdoor areas only: under a roof with more than two walls, gas needs at least 25% of the total wall area fully open, plus 30% of the rest. This space is more closed than that, so choose electric radiant heat or talk to the Bromic design team.":"Gasheizstrahler sind nur für Außenbereiche gedacht: Unter einem Dach mit mehr als zwei Wänden braucht Gas mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests. Dieser Bereich ist geschlossener, wählen Sie daher elektrische Strahlungswärme oder sprechen Sie mit dem Bromic Designteam.","Gas heaters are left out: under a roof with more than two walls, gas needs at least 25% of the total wall area fully open, plus 30% of the rest. Electric radiant heat has no openness rule.":"Gasheizstrahler sind ausgenommen: Unter einem Dach mit mehr als zwei Wänden braucht Gas mindestens 25 % der gesamten Wandfläche vollständig offen und zusätzlich 30 % des Rests. Für elektrische Strahlungswärme gilt keine Offenheitsregel."},"nl":{". A residential bulk price. Venues on exchange cylinders usually pay more per gallon: enter your own price.":". Een bulkprijs voor particulieren. Zaken met wisselflessen betalen per gallon meestal meer: vul uw eigen prijs in.","/ gal":"/ L","/ kWh":"/ kWh","/ therm":"/ therm","/gal. EIA. Change them under \"Use your own numbers\".":"/gallon. EIA. Wijzig ze onder 'Eigen waarden gebruiken'.","/kWh (EIA). Change it under \"Use your own numbers\".":"/kWh (EIA). Wijzig deze onder 'Eigen waarden gebruiken'.","/kWh · natural gas":"/kWh · aardgas","/therm · propane":"/therm · propaan","A pergola, umbrella or part roof over some of the area.":"Een pergola, parasol of gedeeltelijk dak boven een deel van het oppervlak.","Added revenue":"Extra omzet","Affinity Smart-Heat Dimmer or On/Off controller channel":"Kanaal op Affinity Smart-Heat Dimmer- of On/Off-regelaar","Alabama":"Alabama","Alaska":"Alaska","Also fits · tap to compare":"Past ook · tik om te vergelijken","Architect / designer":"Architect / ontwerper","Areas you switch or dim on their own, such as dining and lounge.":"Delen die u apart schakelt of dimt, zoals eten en lounge.","Arizona":"Arizona","Arkansas":"Arkansas","Auto":"Auto","Average check a guest":"Gemiddelde besteding per gast","Balcony, bar":"Balkon, bar","Bromic Smart-Heat app":"Bromic Smart-Heat app","Builder / installer":"Aannemer / installateur","Built-in":"Inbouw","Built-in gas heat for larger terraces":"Ingebouwde gasverwarming voor grotere terrassen","Built-in gas heat in matte black":"Ingebouwde gasverwarming in matzwart","California":"California","Cash over three years":"Kasstroom over drie jaar","Choose one":"Kies er één","Climate":"Klimaat","Cobalt Electric":"Cobalt Electric","Cold":"Koud","Colorado":"Colorado","Commercial operator":"Horecaondernemer / exploitant","Company":"Bedrijf","Connecticut":"Connecticut","Contribution margin":"Dekkingsbijdrage","Controls for a complete system":"Bediening voor een compleet systeem","Cool":"Koel","Courtyard":"Binnenplaats","Cover and climate":"Overkapping en klimaat","Covered":"Overdekt","Dealer":"Dealer","Delaware":"Delaware","District of Columbia":"District of Columbia","Eclipse":"Eclipse","Eclipse Freestanding":"Eclipse Freestanding","Either":"Beide","Electric":"Elektrisch","Electric heat":"Elektrische warmte","Electricity":"Elektriciteit","Electricity price, dollars per kWh":"Elektriciteitsprijs, dollar per kWh","Email":"E-mail","Energy":"Energie","Evenings a year":"Avonden per jaar","Evenings you would close or empty the patio without heat.":"Avonden waarop u het terras zonder verwarming zou sluiten of het leeg zou blijven.","Every model that fits, the controls bundle for each, the electrical load and the assumptions behind the numbers.":"Elk passend model, het bedieningspakket voor elk, de elektrische belasting en de aannames achter de cijfers.","Extra evenings a year":"Extra avonden per jaar","Fire pit, terrace":"Vuurplaats, terras","First name":"Voornaam","Five-year cost model":"Kostenmodel over vijf jaar","Florida":"Florida","Food, drink, labour":"Eten, drinken, personeel","Freestanding":"Vrijstaand","Freestanding gas heat, no wiring":"Vrijstaande gasverwarming, zonder bedrading","Fuel":"Brandstof","Gas":"Gas","Georgia":"Georgia","Get the full ROI report":"Volledig ROI-rapport ontvangen","Get the full five-year report":"Volledig vijfjarenrapport ontvangen","Get the full report":"Volledig rapport ontvangen","Hawaii":"Hawaii","Heat and light that moves with you":"Warmte en licht die met u meegaan","Heated hours an evening":"Verwarmde uren per avond","Heated seats":"Verwarmde plaatsen","Heater, install and service prices are placeholders, not Bromic prices: set yours under \"Use your own numbers\". Every option needs its controls to run as a complete system. Wi-Fi and app features require compatible Affinity Smart-Heat controls, sold separately.":"Prijzen voor verwarmers, installatie en service zijn plaatshouders, geen Bromic-prijzen: stel uw eigen prijzen in onder 'Eigen waarden gebruiken'. Elke optie heeft haar bediening nodig om als compleet systeem te werken. Wifi- en app-functies vereisen een compatibele Affinity Smart-Heat bediening, apart verkrijgbaar.","Heater, its share of controls, wiring, mounting and permits.":"Verwarmer, zijn aandeel in bediening, bedrading, montage en vergunningen.","Heaters":"Verwarmers","Heaters, cost, hours, price":"Verwarmers, kosten, uren, prijs","Height and zones":"Hoogte en zones","Help me choose":"Help mij kiezen","Homeowner":"Huiseigenaar","Hours an evening":"Uren per avond","How cold are the evenings you heat?":"Hoe koud zijn de avonden waarop u verwarmt?","How many heated seats?":"Hoeveel verwarmde plaatsen?","How many heaters does your space need?":"Hoeveel verwarmers heeft uw ruimte nodig?","How much you heat":"Hoeveel u verwarmt","I am a…":"Ik ben…","Idaho":"Idaho","Illinois":"Illinois","Indiana":"Indiana","Install":"Installatie","Install, each ($)":"Installatie, per stuk ($)","Installed cost a heater is a placeholder, not a Bromic price: use your quote. Every default is a starting point, not a benchmark. The heaters run with Affinity Smart-Heat Dimmer or On/Off controller; Bromic Smart-Heat app (zones, schedules, timers). Wi-Fi and app features require compatible Affinity Smart-Heat controls, sold separately.":"De geïnstalleerde kosten per verwarmer zijn een plaatshouder, geen Bromic-prijs: gebruik uw offerte. Elke standaardwaarde is een vertrekpunt, geen maatstaf. De verwarmers werken met een Affinity Smart-Heat Dimmer- of On/Off-regelaar; Bromic Smart-Heat app (zones, schema's, timers). Wifi- en app-functies vereisen een compatibele Affinity Smart-Heat bediening, apart verkrijgbaar.","Installed cost a heater, all in":"Geïnstalleerde kosten per verwarmer, alles inbegrepen","Iowa":"Iowa","Its size":"De afmetingen","Kansas":"Kansas","Kentucky":"Kentucky","L-shape":"L-vorm","Last name":"Achternaam","Length":"Lengte","Long and narrow":"Lang en smal","Louisiana":"Louisiana","Lowest cost":"Laagste kosten","Maine":"Maine","Manual wall switch":"Handmatige wandschakelaar","Margin kept":"Behouden marge","Maryland":"Maryland","Massachusetts":"Massachusetts","Michigan":"Michigan","Mild":"Mild","Minnesota":"Minnesota","Mississippi":"Mississippi","Missouri":"Missouri","Montana":"Montana","Mount height":"Montagehoogte","Mount height slider":"Schuifregelaar montagehoogte","Natural gas":"Aardgas","Natural gas price, dollars per therm":"Aardgasprijs, dollar per therm","Nebraska":"Nebraska","Net a year":"Netto per jaar","Net gain a year":"Nettowinst per jaar","Nevada":"Nevada","New Hampshire":"New Hampshire","New Jersey":"New Jersey","New Mexico":"New Mexico","New York":"New York","No":"Nee","No. of homes":"Aantal woningen","North Carolina":"North Carolina","North Dakota":"North Dakota","Ohio":"Ohio","Oklahoma":"Oklahoma","Open":"Open","Oregon":"Oregon","Overhead cover":"Overkapping","Partially covered":"Gedeeltelijk overdekt","Patio revenue and payback":"Terrasomzet en terugverdientijd","Patio, deck":"Terras, vlonder","Payback at other capture rates":"Terugverdientijd bij andere bezettingsgraden","Pennsylvania":"Pennsylvania","Placeholder":"Plaatshouder","Platinum Electric":"Platinum Electric","Platinum Gas":"Platinum Gas","Prices from the US Energy Information Administration:":"Prijzen van de US Energy Information Administration (EIA):","Prices, heater counts, costs":"Prijzen, aantal verwarmers, kosten","Project size (optional)":"Projectomvang (optioneel)","Project size unit":"Eenheid projectomvang","Project timing":"Planning van het project","Propane":"Propaan","Propane price, dollars per gallon":"Propaanprijs, dollar per liter","Purchase, each ($)":"Aankoop, per stuk ($)","Rectangle":"Rechthoek","Researching":"Oriënterend","Rhode Island":"Rhode Island","Round":"Rond","Round heat and light on a pole or pendant":"Ronde warmte en licht aan paal of pendel","Running total":"Lopend totaal","Seats":"Zitplaatsen","Seats filled on those evenings":"Bezette plaatsen op die avonden","See the costs":"Kosten bekijken","See the full report":"Volledig rapport bekijken","See the payback":"Terugverdientijd bekijken","See the plan":"Plan bekijken","Show the best fit across the range":"Toon de beste keuze uit het hele assortiment","Silver linear heat for walls and ceilings":"Zilveren lineaire warmte voor wanden en plafonds","Sizing calculator":"Rekenhulp voor dimensionering","Slim linear heat for walls, ceilings and flush recesses":"Slanke lineaire warmte voor wanden, plafonds en verzonken inbouw","South Carolina":"South Carolina","South Dakota":"South Dakota","Start low. A case that pays back at a modest fill is one that gets approved.":"Begin laag. Een businesscase die bij een bescheiden bezetting terugverdiend wordt, wordt goedgekeurd.","State":"Staat","Style":"Stijl","Tap a heater to size it":"Tik op een verwarmer om deze te dimensioneren","Tennessee":"Tennessee","Texas":"Texas","The evenings heat adds":"De avonden die warmte toevoegt","The full report below compares every model that fits and the controls each needs.":"Het volledige rapport hieronder vergelijkt elk passend model en de bediening die het nodig heeft.","The heater":"De verwarmer","The patio":"Het terras","The shape of the space":"De vorm van de ruimte","The working line by line, the low and high cases, the controls the heaters need and every assumption with its source. Ready to take to an owner or landlord.":"De berekening regel voor regel, het lage en het hoge scenario, de bediening die de verwarmers nodig hebben en elke aanname met haar bron. Klaar om aan een eigenaar of verhuurder voor te leggen.","To pay back inside a year you need about":"Om binnen een jaar terug te verdienen hebt u ongeveer","Tungsten Electric":"Tungsten Electric","Tungsten Gas":"Tungsten Gas","Tungsten Portable":"Tungsten Portable","Turns a night":"Tafelwisselingen per avond","U-shape or courtyard":"U-vorm of binnenplaats","US average commercial electricity:":"Gemiddelde zakelijke elektriciteit in de VS:","US averages: electricity":"Gemiddelden in de VS: elektriciteit","United States (average)":"Verenigde Staten (gemiddelde)","Use your own numbers":"Eigen waarden gebruiken","Utah":"Utah","Vermont":"Vermont","Virginia":"Virginia","Washington":"Washington","We use these details to send your report and, if you ask, to follow up. No spam. [[VERIFY: privacy line and policy link — Digital marketing]]":"Wij gebruiken deze gegevens om u uw rapport te sturen en, als u dat wilt, contact op te nemen. Geen spam. [[VERIFY: privacyregel en link naar het privacybeleid — Digital marketing]]","West Virginia":"West Virginia","What are heated seats worth, and when do the heaters pay for themselves?":"Wat zijn verwarmde plaatsen waard, en wanneer hebben de verwarmers zich terugverdiend?","What is left of each sale after food, drink and variable labour.":"Wat er van elke verkoop overblijft na eten, drinken en variabele personeelskosten.","What will patio heating cost you over five years?":"Wat kost terrasverwarming u over vijf jaar?","Where built-in heaters would go, on the wall or ceiling.":"Waar inbouwverwarmers zouden komen, aan wand of plafond.","Where each added dollar goes":"Waar elke extra dollar naartoe gaat","Where you are":"Uw locatie","Wi-Fi and app features require compatible Affinity Smart-Heat controls, sold separately.":"Wifi- en app-functies vereisen een compatibele Affinity Smart-Heat bediening, apart verkrijgbaar.","Width":"Breedte","Wisconsin":"Wisconsin","With Affinity Smart-Heat Dimmer or On/Off controller; Bromic Smart-Heat app (zones, schedules, timers)":"Met Affinity Smart-Heat Dimmer- of On/Off-regelaar; Bromic Smart-Heat app (zones, schema's, timers)","Wraps a corner":"Om een hoek","Wyoming":"Wyoming","Year-by-year costs, fuel use, cylinder swaps, the controls each option needs and every assumption with its source.":"Kosten per jaar, brandstofverbruik, flessenwissels, de bediening die elke optie nodig heeft en elke aanname met haar bron.","Yes":"Ja","Your five-year cost":"Uw kosten over vijf jaar","Your heating plan":"Uw verwarmingsplan","Your patio":"Uw terras","Your payback":"Uw terugverdientijd","Your space":"Uw ruimte","Your trade":"Uw vakgebied","ZIP / postal code":"Postcode","Zones":"Zones","Zones slider":"Schuifregelaar zones","ft²":"m²","ft² of patio":"m² terras","heater hours a year":"verwarmingsuren per jaar","heaters":"verwarmers","of margin after running cost.":"marge na bedrijfskosten.","of the heated seats filled.":"van de verwarmde plaatsen bezet nodig.","slider":"schuifregelaar","to pay back, from":"om terug te verdienen, uit","· Tungsten Smart-Heat Freestanding Gas (natural gas)":"· Tungsten Smart-Heat Freestanding Gas (aardgas)","· Tungsten Smart-Heat Freestanding Gas (propane)":"· Tungsten Smart-Heat Freestanding Gas (propaan)","× Cobalt Electric":"× Cobalt Electric","× Platinum Gas":"× Platinum Gas","× Tungsten Electric":"× Tungsten Electric","× Tungsten Gas":"× Tungsten Gas","Every great outdoor space begins with the right warmth in the right place. Choose the shape of your space, its size and the heater you love, and we will show you how many you need, where they belong and the Affinity Smart-Heat® Controls that bring them to life.":"Elke mooie buitenruimte begint met de juiste warmte op de juiste plek. Kies de vorm van je ruimte, de afmetingen en de heater die je mooi vindt, en wij laten zien hoeveel je er nodig hebt, waar ze horen en welke Affinity Smart-Heat® bediening ze tot leven brengt.","Electric, natural gas or propane? Tell us about your patio and we will size the heaters, bring in your local energy prices and show what each choice really costs over five years, from installation to every evening of warmth.":"Elektrisch, aardgas of propaan? Vertel ons over je terras en wij berekenen de heaters, gebruiken je lokale energieprijzen en laten zien wat elke keuze over vijf jaar echt kost, van installatie tot elke warme avond.","Every warm evening is one more seating your guests will remember. Share your seats and average check, and see what those extra evenings bring in, what the heaters cost to run and the month they pay for themselves.":"Elke warme avond is een extra ronde die je gasten zich herinneren. Vul je zitplaatsen en gemiddelde besteding in en zie wat die extra avonden opleveren, wat de heaters kosten om te draaien en in welke maand ze zichzelf terugverdienen.","Mounting, height and zones":"Montage, hoogte en zones","How the heaters are mounted":"Zo worden de heaters gemonteerd","Recessed":"Ingebouwd","Ceiling mount":"Plafondmontage","Wall mount":"Wandmontage","Pendant on a pole":"Hanger aan een stang","Flush in the ceiling with the Bromic recess kit, sold separately.":"Vlak in het plafond met de Bromic inbouwset, apart verkrijgbaar.","On the ceiling or a beam, on its bracket or a suspension pole.":"Aan het plafond of een balk, op de beugel of een ophangstang.","In matched pairs on facing walls, angled towards the seating.":"In paren op tegenover elkaar liggende wanden, gericht op de zitplaatsen.","Hung from the ceiling on a straight, double or curved pole.":"Aan een rechte, dubbele of gebogen stang van het plafond gehangen.","Placed among the seating; moves with the furniture.":"Tussen de zitplaatsen geplaatst; verhuist mee met het meubilair.","This model does not recess, so it is shown on the ceiling.":"Dit model is niet inbouwbaar en wordt daarom aan het plafond getoond.","For gas: how many walls are around it?":"Voor gas: hoeveel wanden staan eromheen?","Two walls or fewer":"Twee wanden of minder","More walls, well open":"Meer wanden, goed open","More walls, mostly closed":"Meer wanden, grotendeels dicht","The roof has no more than two walls around it.":"Onder het dak staan niet meer dan twee wanden.","At least 25% of the total wall area fully open, plus 30% of the rest.":"Ten minste 25% van het totale wandoppervlak volledig open, plus 30% van de rest.","Less open than that, such as a sunroom, garage, workshop or barn.":"Minder open dan dat, zoals een serre, garage, werkplaats of schuur.","Gas heaters are for outdoor areas only. Screens, blinds and closed louvres count as walls when they are down.":"Gasverwarmers zijn alleen voor buitenruimtes. Neergelaten screens, zonwering en gesloten lamellen tellen als wanden.","Electric radiant heat has no openness rule: sunrooms, garages and workshops are fine within the heater's manual and the electrical code. The indoor listing for each model is being confirmed by Bromic.":"Voor elektrische stralingswarmte geldt geen openheidsregel: serres, garages en werkplaatsen kunnen, binnen de handleiding van de verwarmer en de elektrotechnische voorschriften. De goedkeuring van elk model voor binnengebruik wordt door Bromic bevestigd.","Outdoor areas only":"Alleen voor buitenruimtes","Gas heaters are for outdoor areas only: under a roof with more than two walls, gas needs at least 25% of the total wall area fully open, plus 30% of the rest. This space is more closed than that, so choose electric radiant heat or talk to the Bromic design team.":"Gasverwarmers zijn alleen voor buitenruimtes: onder een dak met meer dan twee wanden heeft gas ten minste 25% van het totale wandoppervlak volledig open nodig, plus 30% van de rest. Deze ruimte is meer gesloten, dus kies elektrische stralingswarmte of overleg met het Bromic ontwerpteam.","Gas heaters are left out: under a roof with more than two walls, gas needs at least 25% of the total wall area fully open, plus 30% of the rest. Electric radiant heat has no openness rule.":"Gasverwarmers zijn weggelaten: onder een dak met meer dan twee wanden heeft gas ten minste 25% van het totale wandoppervlak volledig open nodig, plus 30% van de rest. Voor elektrische stralingswarmte geldt geen openheidsregel."}};
+/* @inline:end ../_shared/strings.json */
+
+/* @inline:begin ../_shared/region.js */
+const Region = (() => {
+// Region and language for the Bromic tools (data/regions.json, templates/regionalisation.md). Inlined into each tool by
+// tools/build-config.mjs, after REGIONS and STRINGS. No DOM work until a function is called.
+//   ?region=uk&lang=en&units=metric on the tool's URL, else the US in English and imperial.
+// The tools keep their maths in US units; this module converts what the visitor types in and what the page shows.
+
+function current() {
+  let q = null; try { q = new URLSearchParams(location.search); } catch {}
+  const byId = Object.fromEntries(REGIONS.regions.map((r) => [r.id, r]));
+  // The Hub no longer keeps a region (owner, 29 Nov 2026): US English unless the URL asks; ?units=metric converts lengths only.
+  const id = byId[q && q.get('region')] ? q.get('region') : REGIONS.default;
+  const r = byId[id];
+  let lang = (q && q.get('lang')) || r.langs[0];
+  if (!r.langs.includes(lang)) lang = r.langs[0];
+  const units = q && q.get('units');
+  const locale = lang === 'de' ? 'de-DE' : lang === 'nl' ? 'nl-NL' : id === 'us' ? 'en-US' : id === 'ca' ? 'en-CA' : id === 'au' ? 'en-AU' : id === 'nz' ? 'en-NZ' : 'en-GB';
+  return { id, r, lang, locale, metric: units ? units === 'metric' : r.units === 'metric', dual: !!r.dual, currency: r.currency, symbol: r.symbol };
+}
+
+const C = () => REGIONS.conversions;
+const nf = (n, d, ctx) => Number(n).toLocaleString(ctx.locale, { maximumFractionDigits: d, minimumFractionDigits: 0 });
+
+// Lengths and areas: the visitor's unit ↔ feet.
+const lenOut = (ft, ctx) => (ctx.metric ? ft * C().ft_to_m : ft);
+const lenIn = (v, ctx) => (ctx.metric ? v / C().ft_to_m : v);
+const uLen = (ctx) => (ctx.metric ? 'm' : 'ft');
+const uArea = (ctx) => (ctx.metric ? 'm²' : 'ft²');
+const areaOut = (ft2, ctx) => (ctx.metric ? ft2 * C().ft2_to_m2 : ft2);
+function fmtLen(ft, ctx) { const v = lenOut(ft, ctx); return `${nf(v, ctx.metric ? 1 : 1, ctx)} ${uLen(ctx)}`; }
+function fmtArea(ft2, ctx) { const v = areaOut(ft2, ctx); return `${nf(v, v < 10 ? 1 : 0, ctx)} ${uArea(ctx)}`; }
+
+// Money in the region's currency (the tools pass amounts already in that currency).
+function money(n, ctx, cents = false) {
+  const neg = n < 0, v = Math.abs(n);
+  const s = v.toLocaleString(ctx.locale, { minimumFractionDigits: cents ? 2 : 0, maximumFractionDigits: cents ? 2 : 0 });
+  return (neg ? '−' : '') + (ctx.lang === 'de' || ctx.lang === 'nl' ? `${s} ${ctx.symbol}` : `${ctx.symbol}${s}`);
+}
+
+const t = (s, ctx) => (ctx.lang !== 'en' && STRINGS[ctx.lang] && STRINGS[ctx.lang][s]) || s;
+
+// Imperial left in English text (config hints, plan labels, notes) → metric, as the Hub does on its pages.
+const RULES = (ctx) => {
+  const k = C(), r = (x) => nf(Math.abs(x) >= 10 ? Math.round(x) : Math.round(x * 10) / 10, 1, ctx), N = (s) => Number(String(s).replace(/,/g, ''));
+  return [
+    [/(\d[\d,]*(?:\.\d+)?)\s?[–-]\s?(\d[\d,]*(?:\.\d+)?)\s?(?:ft²|sq\.?\s?ft\.?|square feet)/g, (m, a, b) => `${r(N(a) * k.ft2_to_m2)}–${r(N(b) * k.ft2_to_m2)} m²`],
+    [/(\d[\d,]*(?:\.\d+)?)\s?(?:ft²|sq\.?\s?ft\.?|square feet)/g, (m, a) => `${r(N(a) * k.ft2_to_m2)} m²`],
+    [/(\d+(?:\.\d+)?) to (\d+(?:\.\d+)?)\s?(?:ft|feet)\b(?!²)/g, (m, a, b) => `${r(N(a) * k.ft_to_m)} to ${r(N(b) * k.ft_to_m)} m`],
+    [/(\d+(?:\.\d+)?)\s?(?:ft|feet|foot)\b(?!²)/g, (m, a) => `${r(N(a) * k.ft_to_m)} m`],
+    [/(-?\d+)\s?[–-]\s?(-?\d+)\s?°F/g, (m, a, b) => `${Math.round((N(a) - 32) * 5 / 9)}–${Math.round((N(b) - 32) * 5 / 9)}°C`],
+    [/(-?\d+(?:\.\d+)?)\s?°F/g, (m, a) => `${Math.round((N(a) - 32) * 5 / 9)}°C`],
+    [/(\d[\d,]*(?:\.\d+)?)\s?(?:BTU\/hr|BTU\/h|Btu\/h|BTU)(?!\w)/g, (m, a) => `${r(N(a) * k.btu_h_to_kw)} kW`],
+  ];
+};
+function convert(text, ctx) {
+  if (!ctx.metric) return text;
+  const parked = []; let out = text;
+  for (const [re, fn] of RULES(ctx)) out = out.replace(re, (...a) => { const v = fn(...a); parked.push(ctx.dual ? `${v} (${a[0]})` : v); return `\u0000${parked.length - 1}\u0000`; });
+  return out.replace(/\u0000(\d+)\u0000/g, (m, i) => parked[+i]);
+}
+
+// Translate whole text nodes and labels that match the dictionary, then convert units. Inputs and scripts are left alone.
+function localise(root, ctx) {
+  if (!root || (ctx.lang === 'en' && !ctx.metric)) return;
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: (n) => (n.parentElement && n.parentElement.closest('script,style,textarea,[data-noloc]') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT) });
+  const nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
+  for (const n of nodes) {
+    const raw = n.nodeValue, s = raw.replace(/\s+/g, ' ').trim(); if (!s) continue;
+    let v = t(s, ctx); v = convert(v, ctx);
+    if (v !== s) n.nodeValue = raw.match(/^\s*/)[0] + v + raw.match(/\s*$/)[0];
+  }
+  root.querySelectorAll('[placeholder],[aria-label],[title]').forEach((e) => ['placeholder', 'aria-label', 'title'].forEach((a) => { const v = e.getAttribute(a); if (v) { const nv = convert(t(v.trim(), ctx), ctx); if (nv !== v) e.setAttribute(a, nv); } }));
+  document.documentElement.lang = ctx.lang;
+}
+
+return { current, nf, lenOut, lenIn, uLen, uArea, areaOut, fmtLen, fmtArea, money, t, convert, localise };
+})();
+/* @inline:end ../_shared/region.js */
+
+/* @inline:begin ../../data/regional-prices.json */
+const RPRICES = {"_readme":"Average energy prices for COMMERCIAL / non-household customers, for outdoor-heater running-cost calculators. Gathered 30 Oct 2026 from the official sources named on each value (Eurostat API, DESNZ table_341.xlsx, Hydro-Québec 2025 comparison PDF, Statistics Canada WDS API table 25-10-0086, ESC Victoria VDO page, MBIE data via Figure.NZ, NRCan fuel prices, ECB reference rates). Every figure was read on the page/file at the url given; derived values show their arithmetic in 'derivation'. Prices are in local currency per kWh delivered (gas: per kWh of gas energy, gross calorific value where the source says so). Business basis = excluding VAT/GST (recoverable) unless 'basis' says otherwise. 'alt' holds other size bands from the same source. A null value carries a 'note' and, where useful, a 'proxy' that is NOT the requested measure. All verified:false until a human checks the source. Not found: AU gas, all LPG cylinder/bulk commercial figures. Blocked from here: ACCC (403), AER (connection refused), MBIE and data.govt.nz (bot check) - not circumvented.","built":"2026-10-30","fx":{"base":"USD","date":"2026-10-30","source":"European Central Bank, euro foreign exchange reference rates (daily XML). USD->X derived as (EUR->X) / (EUR->USD); EUR = 1 / 1.1172. ECB quotes seen: USD 1.1172, GBP 0.83380, AUD 1.5904, CAD 1.5606, NZD 1.9823 per EUR.","url":"https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml","rates":{"CAD":1.3969,"AUD":1.4236,"NZD":1.7743,"GBP":0.7463,"EUR":0.8951},"verified":false},"regions":{"ca":{"kwh":{"value":0.156,"currency":"CAD","period":"rates in effect 1 Apr 2025 (2025 edition; latest edition linked by Hydro-Québec as of Oct 2026)","basis":"excluding taxes; small-power customer, 10,000 kWh/month, 40 kW demand; unweighted mean of the 12 Canadian cities' average prices (range 9.69 Winnipeg to 20.99 Edmonton c/kWh)","derivation":"mean of 12.08, 14.42, 20.44, 20.99, 19.19, 17.98, 14.14, 15.43, 14.59, 15.50, 12.70, 9.69 c/kWh = 15.60 c/kWh (= mean monthly bill C$1,559.59 / 10,000 kWh)","source":"Hydro-Québec, Comparison of Electricity Prices in Major North American Cities 2025, Detailed tables - Average prices on April 1, 2025 (excluding taxes)","url":"https://www.hydroquebec.com/data/documents-donnees/pdf/comparaison-prix-2025-en.pdf","verified":false},"gas_kwh":{"value":0.0236,"currency":"CAD","period":"Sep 2025 - Aug 2026 (12 months)","basis":"Canada, commercial consumption: sales value (C$) / energy (GJ). Tax basis not stated by StatCan. DOUBTFUL: likely understates the delivered price, as the dollar series may cover only utility-supplied gas and not commodity bought from marketers; C$6.56/GJ looks low against utility commercial tariffs. Treat as a floor.","derivation":"C$3,958,793k / 603,586.5k GJ = C$6.559/GJ; / 277.778 kWh per GJ = C$0.0236/kWh. Also C$0.258/m3 (15,355,607k m3; 0.0393 GJ/m3).","source":"Statistics Canada, Table 25-10-0086-01 Natural gas supply and disposition, monthly (Commercial consumption: cubic metres, gigajoules, Canadian dollars)","url":"https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510008601","verified":false},"lpg_kg":{"value":null,"note":"No official commercial propane price per kg found."},"lpg_l":{"value":null,"note":"No official commercial cylinder/bulk heating-propane price found. NRCan publishes only AUTO propane (vehicle fuel at the pump), which is not the same product price.","proxy":{"value":1.289,"currency":"CAD","what":"Auto propane, Canada average retail pump price, week of 2026-10-20 (128.9 c/L; later rows 129.1 c/L); tax basis not stated on page","url":"https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_byfuel_e.cfm"}}},"au":{"kwh":{"value":0.256,"currency":"AUD","period":"1 Jul 2026 - 30 Jun 2027","basis":"VICTORIA ONLY: Victorian Default Offer small-business flat tariff, usage charge only (excludes daily supply charge), mean of 5 distribution zones, GST removed. A regulated default price; market offers are often lower. Not a national average.","derivation":"mean of 0.3423 (AusNet), 0.2477 (CitiPower), 0.2878 (Jemena), 0.2736 (Powercor), 0.2561 (United Energy) = A$0.2815/kWh incl GST; / 1.1 = A$0.256 ex GST","source":"Essential Services Commission (Victoria), Victorian Default Offer 2026-27, small business flat tariffs","url":"https://www.esc.vic.gov.au/electricity-and-gas/prices-tariffs-and-benchmarks/victorian-default-offer","verified":false},"gas_kwh":{"value":null,"note":"None found. ACCC (gas inquiry, NEM inquiry) returned HTTP 403 and AER was unreachable from here; no other official small-business gas price per GJ/MJ was seen. The ACCC June 2026 NEM report (Q3 2025 small-business effective prices, c/kWh) should be checked by hand for electricity too: https://www.accc.gov.au/system/files/inquiry-national-electricity-market-report-june-2026.pdf"},"lpg_kg":{"value":null,"note":"None found. ACCC/FuelWatch monitor AUTOMOTIVE LPG only, which is not cylinder or bulk heating LPG."},"lpg_l":{"value":null,"note":"None found (see lpg_kg)."}},"nz":{"kwh":{"value":0.23,"currency":"NZD","period":"calendar year 2024 (latest in MBIE Energy prices, June 2025 release, published 11 Sep 2025)","basis":"commercial, nominal, excluding GST; sales-based average (sales value / kWh)","derivation":"22.99865626391 NZ c/kWh (2023: 20.94)","source":"MBIE, Energy in New Zealand: Energy prices (June 2025), via Figure.NZ chart 'Nominal average prices of commercial and industrial electricity in New Zealand'","url":"https://figure.nz/chart/fLIOX9BpEtBIeEVJ-XuCFUBREwvEXfCvj","verified":false},"gas_kwh":{"value":0.101,"currency":"NZD","period":"calendar year 2024 (MBIE Energy prices, June 2025 release)","basis":"commercial, nominal, excluding GST","derivation":"about 10.09 NZ c/kWh as read from the chart by the fetch tool - check the exact figure","source":"MBIE, Energy in New Zealand: Energy prices (June 2025), via Figure.NZ chart 'Nominal average prices of natural gas in New Zealand'","url":"https://figure.nz/chart/fLIOX9BpEtBIeEVJ-XrtjOVNZBlH558EZ","verified":false},"lpg_kg":{"value":null,"note":"None found. Stats NZ publishes only a commercial LPG price INDEX (Q2 2025: -0.9% y/y), not a price: https://figure.nz/chart/MpufQ9UN7X2pUSFS-mRUs9AzxuoFYjUJx. MBIE's own site was behind a bot check."},"lpg_l":{"value":null,"note":"None found (see lpg_kg)."}},"uk":{"kwh":{"value":0.2859,"currency":"GBP","period":"Q2 2026 (provisional; published 29 Sep 2026)","basis":"non-domestic, 'Small' band (20-499 MWh/yr), including Climate Change Levy, excluding VAT","derivation":"28.5888 p/kWh","alt":{"very_small_0_20MWh":0.3836,"average_all_bands":0.2451},"source":"DESNZ, Quarterly Energy Prices, Table 3.4.2 Prices of fuels purchased by non-domestic consumers (including CCL)","url":"https://assets.publishing.service.gov.uk/media/6ab543da997a4b2950cceedc/table_341.xlsx","verified":false},"gas_kwh":{"value":0.0486,"currency":"GBP","period":"Q2 2026 (provisional)","basis":"non-domestic, 'Small' band (278-2,777 MWh/yr, comparable to Eurostat band I2), including CCL, excluding VAT","derivation":"4.8560 p/kWh","alt":{"very_small_under_278MWh":0.0931,"average_all_bands":0.0528},"source":"DESNZ, Quarterly Energy Prices, Table 3.4.2 (including CCL)","url":"https://assets.publishing.service.gov.uk/media/6ab543da997a4b2950cceedc/table_341.xlsx","verified":false},"lpg_kg":{"value":null,"note":"None found. No official non-domestic LPG price; Sutherland Tables are paywalled."},"lpg_l":{"value":null,"note":"No official commercial LPG price. Proxy below is DOMESTIC, one county, and stale.","proxy":{"value":0.55,"currency":"GBP","what":"Nottingham Energy Partnership, average Nottinghamshire LPG price, 55 p/litre (9.01 p/kWh at 90% boiler efficiency, 6.78 kWh/L), last priced Feb 2026 (unchanged since Apr 2025; no data Mar-Oct 2026); domestic, VAT basis not stated","url":"https://www.nottenergy.com/guides/project-energy-cost-comparison"}}},"nl":{"kwh":{"value":0.2693,"currency":"EUR","period":"2026-S1 (H1 2026)","basis":"non-household band IB (20-499 MWh/yr), excluding VAT and other recoverable taxes and levies (Eurostat tax=X_VAT)","alt":{"IA_under_20MWh_X_VAT":0.4113,"IB_excl_all_taxes":0.2115,"IB_all_taxes_incl":0.3259},"source":"Eurostat, nrg_pc_205 Electricity prices for non-household consumers - bi-annual data (updated 19 Oct 2026)","url":"https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_205?format=JSON&lang=EN&geo=NL&geo=DE&nrg_cons=MWH20-499&currency=EUR&lastTimePeriod=2","verified":false},"gas_kwh":{"value":0.1146,"currency":"EUR","period":"2026-S1 (H1 2026)","basis":"non-household band I2 (1,000-9,999 GJ/yr), excluding VAT and other recoverable taxes and levies; per kWh GCV (Eurostat also gives EUR 31.8439/GJ GCV)","alt":{"I1_under_1000GJ_X_VAT":0.1254,"I2_excl_all_taxes":0.0532,"I2_all_taxes_incl":0.1387},"source":"Eurostat, nrg_pc_203 Gas prices for non-household consumers - bi-annual data","url":"https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_203?format=JSON&lang=EN&geo=NL&geo=DE&nrg_cons=GJ1000-9999&currency=EUR&lastTimePeriod=2","verified":false},"lpg_kg":{"value":null,"note":"None found: no official commercial propane price for the Netherlands was located."},"lpg_l":{"value":null,"note":"None found (CBS publishes autogas pump prices only, which is not cylinder/bulk propane; not used)."}},"de":{"kwh":{"value":0.2366,"currency":"EUR","period":"2026-S1 (H1 2026)","basis":"non-household band IB (20-499 MWh/yr), excluding VAT and other recoverable taxes and levies","alt":{"IA_under_20MWh_X_VAT":0.2957,"IB_excl_all_taxes":0.1818,"IB_all_taxes_incl":0.2821},"source":"Eurostat, nrg_pc_205 Electricity prices for non-household consumers - bi-annual data","url":"https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_205?format=JSON&lang=EN&geo=NL&geo=DE&nrg_cons=MWH20-499&currency=EUR&lastTimePeriod=2","verified":false},"gas_kwh":{"value":0.0811,"currency":"EUR","period":"2026-S1 (H1 2026)","basis":"non-household band I2 (1,000-9,999 GJ/yr), excluding VAT and other recoverable taxes and levies; per kWh GCV (EUR 22.5406/GJ GCV)","alt":{"I1_under_1000GJ_X_VAT":0.0915,"I2_excl_all_taxes":0.0642,"I2_all_taxes_incl":0.0968},"source":"Eurostat, nrg_pc_203 Gas prices for non-household consumers - bi-annual data","url":"https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_203?format=JSON&lang=EN&geo=NL&geo=DE&nrg_cons=GJ1000-9999&currency=EUR&lastTimePeriod=2","verified":false},"lpg_kg":{"value":null,"note":"None found. Destatis publishes Flüssiggas only as a price index; DVFG publishes no current average. Comparison portals (e.g. Check24, ~98 c/L incl VAT, May 2026, domestic tanks) are not authoritative and were not used."},"lpg_l":{"value":null,"note":"None found (see lpg_kg)."}}}};
+/* @inline:end ../../data/regional-prices.json */
+
+/* @inline:begin ../_shared/lead.js */
+const Lead = (() => {
+// ?framed=1 (the Hub inside an embedded preview): hide print and download controls.
+try { if (new URLSearchParams(location.search).get('framed')) document.body.classList.add('framed'); } catch {}
+// Shared lead gate for the Bromic tools (HANDOVER §9; spec in forms/hubspot-form-spec.md).
+// Inlined into each tool's index.html by tools/build-config.mjs. The pure functions at the top are
+// tested by tools/_shared/test.mjs; mountLeadGate() is the only part that touches the DOM.
+
+const ROLES = [
+  { value: 'homeowner', label: 'Homeowner', professional: false },
+  { value: 'architect_designer', label: 'Architect / designer', professional: true },
+  { value: 'builder_installer', label: 'Builder / installer', professional: true },
+  { value: 'commercial_operator', label: 'Commercial operator', professional: true },
+  { value: 'dealer', label: 'Dealer', professional: true },
+];
+const TIMINGS = [
+  { value: '0_3_months', label: '0–3 months' },
+  { value: '3_6_months', label: '3–6 months' },
+  { value: '6_12_months', label: '6–12 months' },
+  { value: 'researching', label: 'Researching' },
+];
+const SIZE_UNITS = [
+  { value: 'homes', label: 'No. of homes' },
+  { value: 'seats', label: 'Seats' },
+  { value: 'ft2', label: 'ft²' },
+];
+const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+const MATRIX_CELL = /^(RES|ARC|BLD|COM)-(AW|CO|IN|PP|BY)$/;
+
+function isProfessional(role) {
+  const r = ROLES.find((x) => x.value === role);
+  return !!(r && r.professional);
+}
+
+// UTM values and an optional matrix_cell override, read from the page URL's query string.
+function readTracking(search, defaultCell) {
+  const q = new URLSearchParams(search || '');
+  const out = {};
+  for (const k of UTM_KEYS) out[k] = (q.get(k) || '').slice(0, 200);
+  const cell = (q.get('matrix_cell') || '').toUpperCase();
+  out.matrix_cell = MATRIX_CELL.test(cell) ? cell : defaultCell;
+  return out;
+}
+
+const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+const POSTAL = /^[A-Za-z0-9][A-Za-z0-9 \-]{1,9}$/; // US ZIP, CA, UK, AU, EU postcodes
+
+// Returns {field: message} for every invalid field; {} when the form can be sent.
+function validateLead(v) {
+  const e = {};
+  if (!String(v.firstname || '').trim()) e.firstname = 'Enter your first name.';
+  if (!String(v.lastname || '').trim()) e.lastname = 'Enter your last name.';
+  if (!EMAIL.test(String(v.email || '').trim())) e.email = 'Enter a valid email address.';
+  if (!ROLES.some((r) => r.value === v.i_am_a)) e.i_am_a = 'Choose the option that describes you.';
+  if (!POSTAL.test(String(v.zip || '').trim())) e.zip = 'Enter a ZIP or postal code.';
+  if (!TIMINGS.some((t) => t.value === v.project_timing)) e.project_timing = 'Choose your project timing.';
+  if (isProfessional(v.i_am_a) && !String(v.company || '').trim()) e.company = 'Enter your company.';
+  if (v.project_size_value !== '' && v.project_size_value != null) {
+    const n = Number(v.project_size_value);
+    if (!Number.isFinite(n) || n <= 0) e.project_size_value = 'Enter a number, or leave it blank.';
+  }
+  return e;
+}
+
+// The object HubSpot would receive. Field names are the internal names in forms/hubspot-form-spec.md.
+function buildPayload(values, hidden) {
+  const pro = isProfessional(values.i_am_a);
+  return {
+    firstname: String(values.firstname || '').trim(),
+    lastname: String(values.lastname || '').trim(),
+    email: String(values.email || '').trim().toLowerCase(),
+    i_am_a: values.i_am_a,
+    zip: String(values.zip || '').trim().toUpperCase(),
+    project_timing: values.project_timing,
+    company: pro ? String(values.company || '').trim() : '',
+    project_size_value: values.project_size_value === '' || values.project_size_value == null ? '' : Number(values.project_size_value),
+    project_size_unit: values.project_size_value === '' || values.project_size_value == null ? '' : values.project_size_unit,
+    asset_id: hidden.asset_id,
+    matrix_cell: hidden.matrix_cell,
+    utm_source: hidden.utm_source || '',
+    utm_medium: hidden.utm_medium || '',
+    utm_campaign: hidden.utm_campaign || '',
+    utm_term: hidden.utm_term || '',
+    utm_content: hidden.utm_content || '',
+    tool_inputs: JSON.stringify(hidden.tool_inputs || {}),
+  };
+}
+
+// ---- DOM ---------------------------------------------------------------------------------------
+
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+function formHtml(id, defaultSizeUnit) {
+  const opt = (list, sel) => list.map((o) => `<option value="${o.value}"${o.value === sel ? ' selected' : ''}>${esc(o.label)}</option>`).join('');
+  const f = (name, label, input, extra = '') => `
+    <div class="field" data-field="${name}"${extra}>
+      <label class="k" for="${id}-${name}">${label}</label>${input}
+      <span class="err" id="${id}-${name}-err" aria-live="polite"></span>
+    </div>`;
+  const txt = (name, type, auto, req = true) =>
+    `<input id="${id}-${name}" name="${name}" type="${type}" autocomplete="${auto}"${req ? ' required aria-required="true"' : ''} aria-describedby="${id}-${name}-err">`;
+  return `
+  <form class="lead-form" novalidate>
+    <div class="grid">
+      ${f('firstname', 'First name', txt('firstname', 'text', 'given-name'))}
+      ${f('lastname', 'Last name', txt('lastname', 'text', 'family-name'))}
+      ${f('email', 'Email', txt('email', 'email', 'email'))}
+      ${f('i_am_a', 'I am a…', `<select id="${id}-i_am_a" name="i_am_a" required aria-required="true" aria-describedby="${id}-i_am_a-err"><option value="">Choose one</option>${opt(ROLES)}</select>`)}
+      ${f('company', 'Company', txt('company', 'text', 'organization'), ' hidden')}
+      ${f('zip', 'ZIP / postal code', txt('zip', 'text', 'postal-code'))}
+      ${f('project_timing', 'Project timing', `<select id="${id}-project_timing" name="project_timing" required aria-required="true" aria-describedby="${id}-project_timing-err"><option value="">Choose one</option>${opt(TIMINGS)}</select>`)}
+      <div class="field" data-field="project_size_value">
+        <label class="k" for="${id}-project_size_value">Project size (optional)</label>
+        <div style="display:flex;gap:8px">
+          <input id="${id}-project_size_value" name="project_size_value" type="number" min="0" step="1" inputmode="numeric" aria-describedby="${id}-project_size_value-err">
+          <select name="project_size_unit" aria-label="Project size unit">${opt(SIZE_UNITS, defaultSizeUnit)}</select>
+        </div>
+        <span class="err" id="${id}-project_size_value-err" aria-live="polite"></span>
+      </div>
+    </div>
+    <!-- Hidden fields (HANDOVER §9). Filled at submit time. -->
+    <input type="hidden" name="asset_id"><input type="hidden" name="matrix_cell">
+    <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign">
+    <input type="hidden" name="utm_term"><input type="hidden" name="utm_content"><input type="hidden" name="tool_inputs">
+    <p class="errors" role="alert"></p>
+    <div class="actions">
+      <button class="btn primary" type="submit">See the full report</button>
+      <span class="note">We use these details to send your report and, if you ask, to follow up. No spam.
+      [[VERIFY: privacy line and policy link — Digital marketing]]</span>
+    </div>
+  </form>`;
+}
+
+// el: container; getInputs(): the tool's current inputs (becomes tool_inputs); onUnlock(payload): show the report.
+function mountLeadGate({ el, assetId, matrixCell, getInputs, onUnlock, defaultSizeUnit = 'ft2' }) {
+  const id = `lead-${assetId}`;
+  el.innerHTML = formHtml(id, defaultSizeUnit);
+  const form = el.querySelector('form');
+  const tracking = readTracking(location.search, matrixCell);
+  const companyField = form.querySelector('[data-field="company"]');
+  const role = form.elements.i_am_a;
+  const syncCompany = () => {
+    const show = isProfessional(role.value);
+    companyField.hidden = !show;
+    form.elements.company.required = show;
+  };
+  role.addEventListener('change', syncCompany);
+  syncCompany();
+
+  form.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    const values = Object.fromEntries(new FormData(form).entries());
+    const errors = validateLead(values);
+    form.querySelectorAll('.field').forEach((f) => {
+      const name = f.dataset.field;
+      f.classList.toggle('invalid', !!errors[name]);
+      const msg = f.querySelector('.err');
+      if (msg) msg.textContent = errors[name] || '';
+      const input = f.querySelector('input,select');
+      if (input) input.setAttribute('aria-invalid', errors[name] ? 'true' : 'false');
+    });
+    const first = Object.keys(errors)[0];
+    form.querySelector('.errors').textContent = first ? 'Please check the highlighted fields.' : '';
+    if (first) { form.elements[first].focus(); return; }
+
+    const hidden = { asset_id: assetId, ...tracking, tool_inputs: getInputs() };
+    for (const k of ['asset_id', 'matrix_cell', ...UTM_KEYS]) form.elements[k].value = hidden[k] || '';
+    form.elements.tool_inputs.value = JSON.stringify(hidden.tool_inputs);
+    const payload = buildPayload(values, hidden);
+
+    // HubSpot form embed replaces this: the embed posts the payload to HubSpot and fires onFormSubmitted,
+    // which then calls onUnlock(). Until then nothing leaves the page; the payload is only logged.
+    console.log('[Bromic lead payload]', payload);
+    onUnlock(payload);
+  });
+}
+
+return { ROLES, TIMINGS, SIZE_UNITS, UTM_KEYS, MATRIX_CELL, isProfessional, readTracking, validateLead, buildPayload, mountLeadGate };
+})();
+/* @inline:end ../_shared/lead.js */
+
+// ---- Page ------------------------------------------------------------------------------------------
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const v = (a) => (a && typeof a === 'object' && 'value' in a ? a.value : a);
+const RC = Region.current();                       // US English and imperial unless the URL asks (?region=, ?lang=, ?units=)
+const usd = (n) => Region.money(n, RC);
+const usdK = (n) => {
+  if (Math.abs(n) < 10000) return usd(n);
+  const k = (Math.abs(n) / 1000).toLocaleString(RC.locale, { maximumFractionDigits: Math.abs(n) >= 100000 ? 0 : 1 }) + 'k';
+  return (n < 0 ? '−' : '') + (RC.lang === 'en' ? `${RC.symbol}${k}` : `${k} ${RC.symbol}`);
+};
+const num = (n, d = 0) => Number(n).toLocaleString(RC.locale, { maximumFractionDigits: d });
+// Outside the US (only when the URL names a region): its published electricity price, and the US placeholders
+// (average spend, installed cost a heater) in its currency at the ECB rate, still placeholders.
+const FX = RC.id === 'us' ? 1 : ((RPRICES.fx && RPRICES.fx.rates && RPRICES.fx.rates[RC.currency]) || 1);
+const LKWH = RC.id === 'us' ? null : (((RPRICES.regions || {})[RC.id === 'benelux' ? 'nl' : RC.id]) || {}).kwh || null;
+const TPL = {
+  en: { months: '{n} months', never: 'Does not pay back', mo: '{n} mo',
+    pays: 'Pays back in about <span class="big">{n} <small>months</small></span>',
+    notPay: '<span class="big">Not on these numbers</span>',
+    sub: 'Each heated seat brings in about <b>{s}</b> a season. After food, drink, labour and electricity, you keep <b>{n} a year</b>.',
+    subNo: 'Electricity costs more than the margin the seats add. Try more nights or fewer heated hours.',
+    install: 'Install', month: 'Month {m}', paid: 'Paid back, month {n}', peekPay: 'to pay back · {v} a year', peekNo: 'Does not pay back on these numbers' },
+  de: { months: '{n} Monate', never: 'Amortisiert sich nicht', mo: '{n} Mon.',
+    pays: 'Amortisiert in etwa <span class="big">{n} <small>Monaten</small></span>',
+    notPay: '<span class="big">Nicht mit diesen Zahlen</span>',
+    sub: 'Jeder beheizte Platz bringt pro Saison etwa <b>{s}</b> Umsatz. Nach Speisen, Getränken, Personal und Strom bleiben <b>{n} pro Jahr</b>.',
+    subNo: 'Der Strom kostet mehr als der Deckungsbeitrag der Plätze. Versuchen Sie mehr Abende oder weniger Heizstunden.',
+    install: 'Montage', month: 'Monat {m}', paid: 'Amortisiert, Monat {n}', peekPay: 'bis zur Amortisation · {v} pro Jahr', peekNo: 'Amortisiert sich mit diesen Zahlen nicht' },
+  nl: { months: '{n} maanden', never: 'Verdient zich niet terug', mo: '{n} mnd',
+    pays: 'Terugverdiend in ongeveer <span class="big">{n} <small>maanden</small></span>',
+    notPay: '<span class="big">Niet met deze cijfers</span>',
+    sub: 'Elke verwarmde plaats brengt per seizoen ongeveer <b>{s}</b> omzet op. Na eten, drinken, personeel en stroom houdt u <b>{n} per jaar</b> over.',
+    subNo: 'De stroom kost meer dan de dekkingsbijdrage van de plaatsen. Probeer meer avonden of minder verwarmde uren.',
+    install: 'Installatie', month: 'Maand {m}', paid: 'Terugverdiend, maand {n}', peekPay: 'om terug te verdienen · {v} per jaar', peekNo: 'Verdient zich met deze cijfers niet terug' },
+};
+function tr(k, vars = {}) { const s = (TPL[RC.lang] && TPL[RC.lang][k]) || TPL.en[k] || k; return s.replace(/\{(\w+)\}/g, (m, x) => vars[x] ?? m); }
+const months = (m) => (m == null ? tr('never') : tr('months', { n: num(m, 1) }));
+// Where is the patio: a city's climate normals (climate.json) estimate the extra nights; a typed number overrides it.
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const MONTH = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const CLS = { warm: 'Warm, no heat needed', comfortable: 'Comfortable without heat, cooler late hours', heat: 'Comfortable with heaters', partial: 'Chilly: heaters help on milder nights', cold: 'Too cold to sit outside, even with heaters' };
+const deg = (f) => (RC.metric ? `${num(Logic.toC(f), 0)} °C` : `${num(f, 0)} °F`);
+const degN = (f) => num(RC.metric ? Logic.toC(f) : f, 0);
+const U = () => (RC.metric ? '°C' : '°F');
+const place = { city: null, est: null, map: null, typed: false, table: false, cell: null };
+const and = (xs) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
+const SCEN = ['Quiet', 'Typical', 'Busy'];   // labels for CONFIG.sensitivity.capture_pcts (25, 50, 75)
+const form = $('#inputs');
+let unlocked = false;
+
+function init() {
+  const d = Logic.defaults(CONFIG);
+  $('#country').innerHTML = `<option value="">Not sure – use ${num(Math.round(d.extra_nights / 30))} months (${num(d.extra_nights)} nights)</option>`
+    + climate.countries.map((c) => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('');
+  $('#city').disabled = true;
+  $('#country').addEventListener('change', onCountry);
+  $('#city').addEventListener('change', () => setCity($('#city').value));
+  $('#wx').addEventListener('click', onWx);
+  ['mouseover', 'focusin'].forEach((ev) => $('#wx').addEventListener(ev, (e) => { const m = e.target.closest('.mo'); if (m) tip(+m.dataset.m); }));
+  // the heatmap is an outcome: it sits in the result card
+  ['mouseover', 'focusin', 'click'].forEach((ev) => $('#stage').addEventListener(ev, (e) => {
+    const hc = e.target.closest('[data-hm]'); if (hc) { const [a, b] = hc.dataset.hm.split(',').map(Number); hmTip(a, b); } }));
+  $('#stage').addEventListener('keydown', hmKey);
+  for (const k of ['heated_seats', 'extra_nights', 'margin_pct', 'capture_pct', 'turns_per_night', 'hours_per_night', 'kw_per_heater']) form.elements[k].value = d[k];
+  form.elements.average_check.value = Math.round(d.average_check * FX);
+  form.elements.installed_per_heater.value = Math.round(v(CONFIG.investment.installed_per_heater) * FX / 50) * 50;
+  form.elements.price_kwh.value = LKWH && LKWH.value != null ? LKWH.value : d.price_kwh;
+  $('#price-src').innerHTML = LKWH && LKWH.value != null
+    ? `<a href="${esc(LKWH.url)}" target="_blank" rel="noopener">${esc(LKWH.source)}</a> (${esc(LKWH.period)})`
+    : 'US commercial average (<a href="https://www.eia.gov/totalenergy/data/monthly/" target="_blank" rel="noopener">EIA</a>, Jan–May 2026).';
+  syncAll();
+  $('#foot').innerHTML = `${esc(CONFIG.notes.scope)} ${esc(CONFIG.notes.code)}
+    <a href="${esc(CONFIG.notes.code_source_url)}" target="_blank" rel="noopener">NFPA 70</a>.
+    Draft ${esc(CONFIG.tool.version)}: figures marked for verification are being confirmed by Bromic.`;
+  form.addEventListener('input', onInput);
+  form.addEventListener('change', onInput);
+  Lead.mountLeadGate({
+    el: $('#lead'), assetId: CONFIG.tool.asset_id, matrixCell: CONFIG.tool.matrix_cell,
+    getInputs: () => ({ ...readInputs(), city: place.city ? place.city.id : '' }), defaultSizeUnit: 'seats',
+    onUnlock: () => { unlocked = true; $('#gate').classList.add('hidden'); update(); $('#report').focus(); },
+  });
+  if ('IntersectionObserver' in window) new IntersectionObserver(([e]) => $('#peek').classList.toggle('on', !e.isIntersecting && e.boundingClientRect.top > 0)).observe($('#stage'));
+  update();
+  const level = () => { const d = $('#adjust'); if (d.open) return; $('#stage').style.setProperty('--stage-h', innerWidth > 900 ? form.offsetHeight + 'px' : 'auto'); };
+  level(); addEventListener('resize', level);
+}
+
+function syncAll() {
+  form.querySelectorAll('input[type=range][data-for]').forEach((r) => {
+    const n = Number(form.elements[r.dataset.for].value);
+    if (Number.isFinite(n)) r.value = Math.min(Number(r.max), Math.max(Number(r.min), n));
+  });
+}
+
+function onCountry() {
+  const id = $('#country').value, list = climate.cities.filter((c) => c.country === id);
+  $('#city').innerHTML = list.map((c) => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('');
+  $('#city').disabled = !list.length;
+  setCity(list.length ? list[0].id : '');
+}
+
+// A city fills the nights from its weather; no city falls back to the worked example's nights.
+function setCity(id) {
+  place.city = climate.cities.find((c) => c.id === id) || null;
+  place.est = place.city ? Logic.climateNights(place.city, CONFIG) : null;
+  place.map = place.city ? Logic.heatmap(place.city, CONFIG) : null; place.cell = null;
+  place.typed = false;
+  form.elements.extra_nights.value = place.est ? Math.max(1, place.est.nights) : Logic.defaults(CONFIG).extra_nights;
+  renderWx();
+  update();
+}
+
+// The heatmap: the same thresholds, an average day hour by hour (Logic.heatmap). Explanatory only.
+const KEY_ORDER = ['cold', 'partial', 'heat', 'comfortable', 'warm']; // the legend, cool to warm, left to right
+const HCLS = { warm: 'Warm, no heat needed', comfortable: 'Comfortable without heat', heat: 'Comfortable with heaters', partial: 'Chilly: heaters help on milder nights', cold: 'Too cold, even with heaters' };
+const hourLabel = (h) => (h === 12 ? 'noon' : h === 24 || h === 0 ? 'midnight' : `${h % 12 || 12} ${h < 12 ? 'am' : 'pm'}`);
+function hmView(c, map) {
+  if (!map) return '';
+  const rows = [...Logic.MAP_HOURS].reverse().map((h) => {
+    const k = Logic.MAP_HOURS.indexOf(h), label = [8, 12, 16, 20, 23].includes(h) ? hourLabel(h) : '';
+    return `<span class="${Logic.DINING_HOURS.includes(h) ? 'dine' : ''}">${label}</span>` + map.months.map((m) => `<i class="h-${m.hours[k].cls}" data-hm="${m.month},${k}"></i>`).join('');
+  }).join('');
+  const peak = monthRuns(map.peak), key = KEY_ORDER.map((k) => [k, HCLS[k]]).map(([k, l]) => `<span><i class="h-${k}"></i>${esc(l)}</span>`).join('');
+  return `<div class="hm"><p class="wx-line"><b>Hour by hour, an average day</b> (8 am to midnight; the flame bar marks 5 to 11 pm)</p>
+    <div class="hm-wrap"><div class="hm-grid" tabindex="0" role="img" aria-label="${esc(c.name)}: estimated temperature by month and hour. Use the arrow keys to read a cell.">${rows}
+      <span></span>${MON.map((n) => `<b>${n[0]}</b>`).join('')}</div></div>
+    <div class="wx-key">${key}</div>
+    <div class="wx-tip" id="hm-tip" aria-live="polite"></div>
+    <p class="wx-line"><b>Heaters add about ${num(map.hours)} comfortable evening hours a year${!peak.length ? '' : peak[0] === 'ALL' ? ', all year' : `, mostly ${and(peak)}`}.</b></p></div>`;
+}
+function hmTip(m, k) {
+  const map = place.map; if (!map) return;
+  m = (m + 12) % 12; k = Math.max(0, Math.min(Logic.MAP_HOURS.length - 1, k)); place.cell = [m, k];
+  const x = map.months[m].hours[k];
+  $('#hm-tip').textContent = `${MONTH[m]}, ${hourLabel(x.h)}: about ${deg(x.f)} · ${HCLS[x.cls]}`;
+  $('#stage').querySelectorAll('.hm-grid i').forEach((el) => el.classList.toggle('on', el.dataset.hm === `${m},${k}`));
+}
+function hmKey(e) {
+  if (!e.target.closest('.hm-grid') || !place.map) return;
+  const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1] }[e.key]; if (!d) return;
+  e.preventDefault(); const [m, k] = place.cell || [0, Logic.MAP_HOURS.indexOf(19)]; hmTip(m + (place.cell ? d[0] : 0), k + (place.cell ? d[1] : 0));
+}
+
+function onWx(e) {
+  const m = e.target.closest('.mo');
+  if (m) { tip(+m.dataset.m); return; }
+  if (e.target.closest('[data-act=table]')) { place.table = !place.table; renderWx(); }
+}
+
+function tip(i) {
+  const m = place.est && place.est.months[i]; if (!m) return;
+  $('#wx-tip').textContent = `${MONTH[i]}: evenings about ${deg(m.evening_f)} · ${CLS[m.cls]} · ${num(m.nights, 0)} of ${m.days} nights`;
+  $('#wx').querySelectorAll('.mo').forEach((el) => el.classList.toggle('on', +el.dataset.m === i));
+}
+
+// The months heat matters most: the heater comfort zone, else the chilly months it helps.
+// Runs of three or more months read as a range ("April to October", "November to March").
+function peakMonths(est) {
+  const by = (c) => est.months.filter((m) => m.cls === c).map((m) => m.month);
+  return monthRuns(by('heat').length ? by('heat') : by('partial'));
+}
+function monthRuns(ms) {
+  if (!ms.length) return [];
+  if (ms.length === 12) return ['ALL'];
+  const on = new Set(ms), runs = [];
+  let start = ms.find((m) => !on.has((m + 11) % 12));
+  for (let k = 0, m = start; k < 12; k++, m = (m + 1) % 12) {
+    if (on.has(m) && !on.has((m + 11) % 12)) runs.push([m, m]);
+    else if (on.has(m)) runs[runs.length - 1][1] = m;
+  }
+  return runs.flatMap(([a, z]) => { const n = (z - a + 12) % 12 + 1; return n >= 3 ? [`${MONTH[a]} to ${MONTH[z]}`] : n === 2 ? [MONTH[a], MONTH[z]] : [MONTH[a]]; });
+}
+
+const peakPhrase = (est, lead = ' – ') => { const p = peakMonths(est); return !p.length ? '' : p[0] === 'ALL' ? `${lead}all year` : `${lead}mostly ${and(p)}`; };
+
+function sourceLine(c) {
+  return `${c.source}, ${c.period}`;
+}
+
+function wxTable(c, est) {
+  return `<div class="table-wrap"><table>
+    <thead><tr><th>Month</th><th class="num">Low</th><th class="num">High</th><th class="num">Eve</th><th><span class="lbl">With heat</span></th><th class="num">Nights</th></tr></thead>
+    <tbody>${est.months.map((m) => `<tr><td>${MON[m.month]}</td><td class="num">${degN(m.low_f)}</td><td class="num">${degN(m.high_f)}</td><td class="num">${degN(m.evening_f)}</td>
+      <td class="cls"><span class="c-${m.cls}" title="${esc(CLS[m.cls])}"><i></i></span><span class="lbl">${esc(CLS[m.cls])}</span></td><td class="num">${num(m.nights, 1)}</td></tr>`).join('')}
+      <tr><td colspan="5">Total, rounded to ${num(v(CONFIG.climate.round_to))}. Temperatures in ${U()}: the average daily low and high, and the evening estimate.</td><td class="num total">${num(est.nights)}</td></tr></tbody>
+  </table></div>`;
+}
+
+function ruleText() {
+  const c = CONFIG.climate;
+  return `Evening ≈ low + ${num(v(c.evening_weight), 2)} × (high − low). ${CLS.warm}: ${deg(v(c.hot_f))} and up, none.
+    ${CLS.comfortable}: ${deg(v(c.comfortable_f))} to ${deg(v(c.hot_f))}, ${v(c.share_comfortable_pct)}% of nights.
+    ${CLS.heat} (the heater comfort zone): ${deg(v(c.heat_f))} to ${deg(v(c.comfortable_f))}, every night. ${CLS.partial}: ${deg(v(c.cold_f))} to ${deg(v(c.heat_f))}, ${v(c.share_cold_pct)}% of nights.
+    ${CLS.cold}: below ${deg(v(c.cold_f))}, none.`;
+}
+
+function renderWx() {
+  const c = place.city, est = place.est;
+  if (!c) { $('#wx').innerHTML = ''; return; }
+  const typed = place.typed && Number(form.elements.extra_nights.value) !== est.nights;
+  const key = KEY_ORDER.map((k) => [k, CLS[k]]).map(([k, l]) => `<span><i class="c-${k}"></i>${esc(l)}</span>`).join('');
+  $('#wx').innerHTML = `
+    <div class="strip" role="list" aria-label="${esc(c.name)}: the months heat adds evenings">${est.months.map((m) =>
+      `<button type="button" class="mo c-${m.cls}" data-m="${m.month}" role="listitem" aria-label="${MONTH[m.month]}: evenings about ${deg(m.evening_f)}, ${CLS[m.cls]}"><i></i><b>${MON[m.month][0]}</b></button>`).join('')}</div>
+    <div class="wx-key">${key}</div>
+    <div class="wx-tip" id="wx-tip" aria-live="polite"></div>
+    <p class="wx-line"><b>${esc(c.name)}: heaters add about ${num(est.nights)} comfortable evenings a year${peakPhrase(est)}.</b>
+      ${typed ? `You entered ${num(form.elements.extra_nights.value)} nights; we use yours.` : ''}
+      Based on ${esc(sourceLine(c))}; evening ≈ low + ${num(v(CONFIG.climate.evening_weight), 2)} × (high − low).
+      <button type="button" class="linkish" data-act="table" aria-expanded="${place.table}">${place.table ? 'Hide the table' : 'Show the table and source'}</button></p>
+    <div class="wx-table${place.table ? ' open' : ''}">${wxTable(c, est)}
+      <p class="wx-line">Hour by hour: each hour of an average day is estimated from the month's average low and high, lowest at 6 am and highest at 3 pm, on a smooth (sine) curve between. Evening hours are 5 to 11 pm; an hour counts when heaters make it comfortable (${deg(v(CONFIG.climate.heat_f))} to ${deg(v(CONFIG.climate.comfortable_f))}). The hours are explanatory: the payback uses the nights above.</p>
+      <p class="wx-line">${ruleText()} The thresholds and shares are Bromic's working assumptions. Monthly averages hide cold snaps and warm spells: use your own nights if you know them.</p>
+      <p class="wx-line">Source: <a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.source)}</a>, ${esc(c.station)}, ${esc(c.period)}${c.wiki ? ` (read via <a href="${esc(c.wiki)}" target="_blank" rel="noopener">Wikipedia's climate table</a>)` : ''}.</p></div>`;
+}
+
+function onInput(e) {
+  const t = e.target;
+  if (t.id === 'country' || t.id === 'city') return;   // handled by onCountry / setCity
+  if (t.name === 'extra_nights' && place.city) { place.typed = true; renderWx(); }
+  else if (t.type === 'range' && t.dataset.for) form.elements[t.dataset.for].value = t.value;
+  syncAll();
+  update();
+}
+
+function readInputs() {
+  const out = {};
+  for (const k of ['heated_seats', 'average_check', 'extra_nights', 'installed_cost', 'margin_pct', 'capture_pct', 'turns_per_night', 'heaters', 'kw_per_heater', 'hours_per_night', 'price_kwh', 'installed_per_heater']) out[k] = form.elements[k].value;
+  return out;
+}
+
+function showErrors(errors) {
+  form.querySelectorAll('[data-err]').forEach((el) => {
+    const k = el.dataset.err; el.textContent = errors[k] || '';
+    el.closest('[data-field]')?.classList.toggle('invalid', !!errors[k]);
+  });
+  // A wrong assumption opens the drawer so the visitor can see it.
+  if (['margin_pct', 'capture_pct', 'turns_per_night', 'hours_per_night', 'heaters', 'price_kwh', 'installed_per_heater'].some((k) => errors[k])) $('#adjust').open = true;
+}
+
+function update() {
+  const r = Logic.roi(readInputs(), CONFIG);
+  showErrors(r.ok ? {} : r.errors);
+  if (!r.ok) { $('#teaser').innerHTML = '<p class="empty">Check the highlighted field to see your payback.</p>'; peek('—', 'Check the highlighted field'); return; }
+  const i = r.input, auto = form.elements.installed_cost.value === '';
+  form.elements.installed_cost.placeholder = num(i.installed_cost);
+  $('#cost-hint').innerHTML = auto
+    ? `Leave blank for a placeholder: ${num(i.heaters)} heaters × ${usd(i.installed_per_heater)}, not a Bromic price.`
+    : 'Your figure. Clear it to size the cost from your seats.';
+  $('#heaters-hint').textContent = i.heaters_auto
+    ? `Sized from your seats: ${num(i.heated_seats)} × ${Region.fmtArea(v(CONFIG.sizing.ft2_per_seat), RC)} ÷ (${Region.fmtArea(v(CONFIG.sizing.coverage_ft2), RC)} × ${num(v(CONFIG.sizing.derate), 2)}).`
+    : 'Your number. Clear it to size from your seats.';
+  $('#assume').innerHTML = `<b>Assumptions</b> ${num(i.margin_pct, 1)}% margin · ${num(i.capture_pct, 1)}% of heated seats filled · ${num(i.turns_per_night, 2)} turns a night ·
+    ${num(i.heaters)} heaters${i.heaters_auto ? ' sized from your seats' : ''} · ${num(i.hours_per_night, 1)} h a night ·
+    ${RC.id === 'us' ? '$' + num(i.price_kwh, 4) : Region.money(i.price_kwh, RC, true)}/kWh. Starting points, not benchmarks.`;
+  renderTeaser(r);
+  if (unlocked) renderReport(r);
+  Region.localise(document.querySelector('main'), RC);
+  Region.localise($('#peek'), RC);
+}
+
+function peek(n, t) { $('#peek-n').textContent = n; $('#peek-t').textContent = t; }
+
+// Quiet, typical and busy: the same patio with a quarter, half or three quarters of the heated seats filled.
+function scenarios(r) {
+  const rows = r.sensitivity.map((s, k) => ({ label: SCEN[k] || '', ...s }));
+  const max = Math.max(...rows.map((x) => x.payback_months ?? 0), 12);
+  const cur = r.input.capture_pct;
+  return `<div class="scen" role="list" aria-label="Payback if the patio is quieter or busier">${rows.map((x) => `<div class="sc${x.capture_pct === cur ? ' cur' : ''}" role="listitem">
+    <span class="label">${esc(x.label)}</span>
+    <span class="n">${x.payback_months == null ? '—' : num(x.payback_months, 1)}<small>${x.payback_months == null ? '' : 'mo'}</small></span>
+    <span class="tr" aria-hidden="true"><i style="width:${x.payback_months == null ? 100 : Math.max(3, x.payback_months / max * 100)}%"></i></span>
+    <span class="f">${x.capture_pct}% of seats filled</span></div>`).join('')}</div>`;
+}
+
+function renderTeaser(r) {
+  const pb = r.payback_months, own = form.elements.installed_cost.value !== '';
+  $('#teaser').innerHTML = `
+    <p class="answer">${pb == null ? tr('notPay') : tr('pays', { n: num(pb, 1) })}</p>
+    <hr class="rule">
+    <p class="sub">${pb == null ? tr('subNo') : tr('sub', { s: usd(r.per_seat), n: usd(r.net) })}</p>
+    ${scenarios(r)}
+    <p class="small">${own ? `Project cost ${usd(r.input.installed_cost)}, your figure.` : `Project cost ${usd(r.input.installed_cost)} is a placeholder, not a Bromic price.`}
+      ${num(r.input.heaters)} ${esc(CONFIG.running.model)} heaters with ${esc(CONFIG.running.controls.split(';')[0])}.</p>
+    ${place.city ? hmView(place.city, place.map) : ''}
+    <a class="to-report" href="#gate">Get the full report</a>`;
+  peek(pb == null ? '—' : tr('mo', { n: num(pb, 1) }), pb == null ? tr('peekNo') : tr('peekPay', { v: usd(r.net) }));
+}
+
+// The extra nights: from the city's weather, the visitor's own figure, or the worked example's.
+function reportNights(i) {
+  const c = place.city, est = place.est, typed = c && place.typed && i.extra_nights !== est.nights;
+  if (!c) return `<h3>Extra nights</h3><p class="note">${num(i.extra_nights)} nights a year${i.extra_nights === Logic.defaults(CONFIG).extra_nights ? ` (${num(Math.round(i.extra_nights / 30))} months), the default with no city chosen` : ', your figure'}. Choose a city to estimate them from its weather.</p>`;
+  return `<h3>Extra nights from ${esc(c.name)}'s weather</h3>
+    <p class="note">Estimate: heaters add about ${num(est.nights)} comfortable evenings a year${peakPhrase(est, ', ')}.${typed ? ` You entered ${num(i.extra_nights)} nights, and the payback uses yours.` : ''}</p>
+    <div data-noloc>${wxTable(c, est)}</div>
+    <p class="note" data-noloc>${ruleText()}</p>
+    <p class="note">The thresholds and shares are Bromic's working assumptions, ${esc(v(CONFIG.climate.comfortable_f.verify))}. The comfort zone with heaters follows the owner's direction (29 Nov 2026): heaters make 50–65 °F evenings comfortable; at freezing, heat cannot. The 65 °F line is informed by the National Restaurant Association's 2021 State of the Restaurant Industry report: unheated, diners put the lowest temperature they will eat outside at 60.5 °F on average.</p>
+    <p class="note">Source: <a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.source)}</a>, ${esc(c.station)}, ${esc(c.period)} monthly normals${c.wiki ? ` (read via <a href="${esc(c.wiki)}" target="_blank" rel="noopener">Wikipedia's climate table</a>, which cites it)` : ''}${c.note ? `. ${esc(c.note)}` : ''}.</p>`;
+}
+
+// Where each added dollar goes: revenue, less food, drink and labour, less energy, leaves the net gain.
+function waterfall(r) {
+  const W = 600, H = 210, L = 4, T = 26, B = 40, bw = 104, gap = (W - L * 2 - bw * 4) / 3;
+  const top = Math.max(r.revenue, 1), y = (n) => T + (H - T - B) * (1 - n / top), h = (a, b) => Math.abs(y(a) - y(b));
+  const bars = [
+    { k: 'Added revenue', from: 0, to: r.revenue, c: '#F4F1EC' },
+    { k: 'Food, drink, labour', from: r.revenue, to: r.margin, c: '#4A4446' },
+    { k: 'Energy', from: r.margin, to: r.margin - r.running, c: '#71777D' },
+    { k: 'Net gain a year', from: 0, to: r.net, c: r.net >= 0 ? '#EF4123' : '#71777D' },
+  ];
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Added revenue ${usd(r.revenue)}, less cost of sales and energy, leaves ${usd(r.net)} a year" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    ${bars.map((b, k) => { const x = L + k * (bw + gap); const yy = Math.min(y(b.from), y(b.to)); const hh = Math.max(1, h(b.from, b.to));
+      const val = k === 1 || k === 2 ? '−' + usdK(Math.abs(b.from - b.to)) : usdK(b.to);
+      return `<rect x="${x}" y="${yy}" width="${bw}" height="${hh}" fill="${b.c}"/>
+        ${k < 3 ? `<line x1="${x + bw}" x2="${x + bw + gap}" y1="${y(b.to)}" y2="${y(b.to)}" stroke="#6B6567" stroke-dasharray="3 3"/>` : ''}
+        <text x="${x + bw / 2}" y="${yy - 7}" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">${val}</text>
+        <text x="${x + bw / 2}" y="${H - 18}" text-anchor="middle" font-size="11.5" fill="#B9B4AE">${b.k}</text>`; }).join('')}
+    <line x1="0" x2="${W}" y1="${y(0)}" y2="${y(0)}" stroke="#6B6567"/></svg>`;
+}
+
+// Cash position by month: the installation on day one, then the net gain, until the line crosses zero.
+function cashCurve(r) {
+  const W = 600, H = 230, L = 58, R = 34, T = 18, B = 30, c = r.cash, n = c.length - 1;
+  const lo = Math.min(...c, 0), hi = Math.max(...c, 0) || 1, span = (hi - lo) || 1;
+  const x = (m) => L + (W - L - R) * m / n, y = (val) => T + (H - T - B) * (hi - val) / span;
+  const pts = c.map((val, m) => `${x(m).toFixed(1)},${y(val).toFixed(1)}`).join(' ');
+  const be = r.payback_months;
+  let grid = '';
+  for (const g of [lo, 0, hi]) grid += `<line x1="${L}" x2="${W - R}" y1="${y(g)}" y2="${y(g)}" stroke="rgba(244,241,236,${g === 0 ? .35 : .08})"/><text x="${L - 8}" y="${y(g) + 4}" text-anchor="end" font-size="11" fill="#B9B4AE">${usdK(g)}</text>`;
+  for (let m = 0; m <= n; m += 6) grid += `<text x="${x(m)}" y="${H - 10}" text-anchor="${m === n ? 'end' : m === 0 ? 'start' : 'middle'}" font-size="11" fill="#B9B4AE">${m === 0 ? tr('install') : tr('month', { m })}</text>`;
+  const id = 'cc' + Math.random().toString(36).slice(2, 6);
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Cash position over three years; ${be == null ? 'does not pay back' : 'pays back in month ' + num(be, 1)}" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <defs><clipPath id="${id}a"><rect x="0" y="0" width="${W}" height="${y(0)}"/></clipPath><clipPath id="${id}b"><rect x="0" y="${y(0)}" width="${W}" height="${H}"/></clipPath></defs>
+    ${grid}
+    <polygon points="${x(0)},${y(0)} ${pts} ${x(n)},${y(0)}" fill="rgba(239,65,35,.28)" clip-path="url(#${id}a)"/>
+    <polygon points="${x(0)},${y(0)} ${pts} ${x(n)},${y(0)}" fill="rgba(154,160,166,.22)" clip-path="url(#${id}b)"/>
+    <polyline points="${pts}" fill="none" stroke="#F4F1EC" stroke-width="2.5"/>
+    ${be != null && be <= n ? `<line x1="${x(be)}" x2="${x(be)}" y1="${T}" y2="${H - B}" stroke="#EF4123" stroke-dasharray="3 4"/><circle cx="${x(be)}" cy="${y(0)}" r="6" fill="#231F20" stroke="#EF4123" stroke-width="2.5"/>
+      <text x="${x(be) + (x(be) > W / 2 ? -8 : 8)}" y="${T + 10}" text-anchor="${x(be) > W / 2 ? 'end' : 'start'}" font-size="12" fill="#FFFFFF">${tr('paid', { n: num(be, 1) })}</text>` : ''}
+  </svg>`;
+}
+
+function renderReport(r) {
+  const el = $('#report');
+  el.classList.remove('hidden');
+  const i = r.input, own = form.elements.installed_cost.value !== '';
+  const kwh = RC.id === 'us' ? '$' + num(i.price_kwh, 4) : Region.money(i.price_kwh, RC, true);
+  // Every default the page did not ask for, with its source and status.
+  const assumptions = [
+    ['Contribution margin', CONFIG.revenue.margin_pct, i.margin_pct], ['Heated seats filled', CONFIG.revenue.capture_pct, i.capture_pct],
+    ['Turns a night', CONFIG.revenue.turns_per_night, i.turns_per_night], ['Heated hours a night', CONFIG.running.hours_per_night, i.hours_per_night],
+    ['kW a heater', CONFIG.running.kw_per_heater, i.kw_per_heater], ['Heated patio a seat', CONFIG.sizing.ft2_per_seat, v(CONFIG.sizing.ft2_per_seat)],
+    ['Coverage a heater', CONFIG.sizing.coverage_ft2, v(CONFIG.sizing.coverage_ft2)], ['Cover and climate factor', CONFIG.sizing.derate, v(CONFIG.sizing.derate)],
+    ['Installed cost a heater', CONFIG.investment.installed_per_heater, i.installed_per_heater ?? v(CONFIG.investment.installed_per_heater)],
+    ['Electricity', CONFIG.running.price_kwh, i.price_kwh],
+    ['Average spend a guest (default)', CONFIG.revenue.average_check, i.average_check], ['Extra nights (default)', CONFIG.revenue.extra_nights, i.extra_nights],
+    ['Evening = low + this × (high − low)', CONFIG.climate.evening_weight, v(CONFIG.climate.evening_weight)],
+    ['Warm, no heat needed from (°F evening)', CONFIG.climate.hot_f, v(CONFIG.climate.hot_f)], ['Comfortable without heat from (°F)', CONFIG.climate.comfortable_f, v(CONFIG.climate.comfortable_f)],
+    ['Comfortable with heaters from (°F)', CONFIG.climate.heat_f, v(CONFIG.climate.heat_f)], ['Chilly, heaters help on milder nights from (°F)', CONFIG.climate.cold_f, v(CONFIG.climate.cold_f)],
+    ['Nights counted, comfortable without heat', CONFIG.climate.share_comfortable_pct, v(CONFIG.climate.share_comfortable_pct)], ['Nights counted, comfortable with heaters', CONFIG.climate.share_heat_pct, v(CONFIG.climate.share_heat_pct)],
+    ['Nights counted, chilly month', CONFIG.climate.share_cold_pct, v(CONFIG.climate.share_cold_pct)],
+  ];
+  el.innerHTML = `
+    <h2 id="report-h">Your Patio Heating Payback Report</h2>
+    <p>${num(i.heated_seats)} heated seats, ${usd(i.average_check)} average spend, ${num(i.extra_nights)} extra nights a year; assumed ${num(i.margin_pct, 1)}% contribution margin,
+      ${num(i.capture_pct, 1)}% of heated seats filled and ${num(i.turns_per_night, 2)} turns a night; ${num(i.heaters)} heaters at ${num(i.hours_per_night, 1)} hours a night,
+      electricity at ${kwh}/kWh; ${usd(i.installed_cost)} installed${own ? ' (your figure)' : ' (placeholder)'}.</p>
+    ${reportNights(i)}
+    <h3>Where each added dollar goes</h3>
+    <div class="report-chart">${waterfall(r)}</div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Line</th><th>Working</th><th class="num">A year</th></tr></thead>
+      <tbody>
+        <tr><td>Added covers</td><td class="note">${num(i.heated_seats)} × ${num(i.turns_per_night, 2)} × ${num(i.extra_nights)} × ${num(i.capture_pct, 1)}%</td><td class="num">${num(r.covers)}</td></tr>
+        <tr><td>Added revenue</td><td class="note">covers × ${usd(i.average_check)} (${usd(r.per_seat)} a heated seat)</td><td class="num">${usd(r.revenue)}</td></tr>
+        <tr><td>Added margin</td><td class="note">revenue × ${num(i.margin_pct, 1)}%</td><td class="num">${usd(r.margin)}</td></tr>
+        <tr><td>Running cost</td><td class="note">${num(i.heaters)} × ${num(i.kw_per_heater, 2)} kW × ${num(i.hours_per_night, 1)} h × ${num(i.extra_nights)} nights = ${num(r.kwh)} kWh × ${kwh}</td><td class="num">${usd(r.running)}</td></tr>
+        <tr><td>Net annual gain</td><td class="note">margin − running cost (${usd(r.monthly)} a month)</td><td class="num total">${usd(r.net)}</td></tr>
+        <tr><td>Installed cost</td><td class="note">${own ? 'your figure' : `${num(i.heaters)} × ${usd(i.installed_per_heater)}, a placeholder, not a Bromic price`}</td><td class="num">${usd(i.installed_cost)}</td></tr>
+        <tr><td>Payback</td><td class="note">${usd(i.installed_cost)} ÷ ${usd(r.monthly)}</td><td class="num total">${months(r.payback_months)}</td></tr>
+      </tbody></table></div>
+
+    <h3>Cash over three years</h3>
+    <div class="report-chart">${cashCurve(r)}</div>
+
+    <h3>Quiet, typical and busy</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Heated seats filled</th><th class="num">Added revenue</th><th class="num">Net annual gain</th><th class="num">Payback</th></tr></thead>
+      <tbody>${r.sensitivity.map((s, k) => `<tr><td>${esc(SCEN[k] || '')} · ${s.capture_pct}%</td><td class="num">${usd(s.revenue)}</td><td class="num">${usd(s.net)}</td><td class="num">${months(s.payback_months)}</td></tr>`).join('')}</tbody>
+    </table></div>
+    ${r.capture_for_12_months != null ? `<p class="note">To pay back within 12 months on these inputs you would need about ${num(r.capture_for_12_months, 0)}% of the heated seats filled.</p>` : ''}
+
+    <h3>Why margin after running cost</h3>
+    <p class="note">On these inputs, payback on revenue alone would read ${months(r.payback_on_revenue)} and on margin before energy ${months(r.payback_on_margin_only)}. Both overstate the return. The figure above, ${months(r.payback_months)}, is the one to sign.</p>
+
+    <h3>Controls for a complete working system</h3>
+    <ul class="controls-list"><li>${num(i.heaters)} × ${esc(CONFIG.running.model)}</li><li>${esc(CONFIG.running.controls)}</li></ul>
+    <p class="note">${esc(CONFIG.notes.controls)} Zoning by section and scheduling to the book keep running cost tied to covers.</p>
+
+    <h3>Assumptions and sources</h3>
+    <p class="note">Every default is an assumption chosen to show the method, not a benchmark. The installed cost is a placeholder, not a Bromic price.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Assumption</th><th class="num">Used</th><th>Source</th><th>Status</th></tr></thead>
+      <tbody>${assumptions.map(([label, a, used]) => `<tr><td>${esc(label)}</td><td class="num">${esc(num(used, 4))} <span class="note">${esc(a.unit)}</span></td><td class="note">${esc(a.source)}</td><td>${a.verified ? 'Verified' : `<span class="verify">${esc(a.verify)}</span>`}</td></tr>`).join('')}</tbody>
+    </table></div>
+    <p class="note">${esc(CONFIG.notes.scope)}</p>
+    <p class="note">${esc(CONFIG.notes.code)} <a href="${esc(CONFIG.notes.code_source_url)}" target="_blank" rel="noopener">NFPA 70</a>.</p>
+    <div class="actions"><a class="btn primary" href="${esc(v(CONFIG.cta.href))}" target="_top" rel="noopener">${esc(CONFIG.cta.label)}</a>
+      <button class="btn ghost no-frame" type="button" onclick="window.print()">Print or save as PDF</button></div>
+    <p class="note">Next: the permits, fire code and landlord sign-off that decide whether the heaters earn this season.</p>`;
+}
+
+init();
+</script>
+</body>
+</html>

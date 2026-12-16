@@ -1,0 +1,1182 @@
+{
+ "meta": {
+  "prepared": "2026-12-10",
+  "scope": "Global superyacht market, 24 m+ (BOAT International) and 30 m+ (SuperYacht Times, Fraser). Every figure carries its source id (see sources). Where sources disagree both are given. Figures marked 'snippet' were read in a search result, not on the page itself: confirm before external use.",
+  "definitions_warning": "BOAT International counts yachts 24 m+ in build or on order (incl. spec builds begun). SuperYacht Times and Fraser count 30 m+. The two cannot be added or compared directly."
+ },
+ "fleet": {
+  "total": [
+   {
+    "value": 6174,
+    "unit": "superyachts over 30 m in operation",
+    "year": "early Aug 2025",
+    "split": "5,259 motor, 915 sailing",
+    "src": "syt-mys25",
+    "note": "Quoted in search results from the SYT Monaco Yacht Show Market Report 2025; SYT includes basic conversions for private use (e.g. old tugs)."
+   },
+   {
+    "value": 6022,
+    "unit": "operational yachts over 30 m",
+    "year": "early 2025",
+    "split": "motor 85%, sailing 15%",
+    "src": "syt-soy25"
+   },
+   {
+    "value": "approx. 5,700",
+    "unit": "active yachts above 30 m",
+    "year": "2025",
+    "src": "fraser26",
+    "note": "Fraser counts active yachts only; lower than SYT by definition."
+   },
+   {
+    "value": "nearly 6,000",
+    "unit": "superyachts currently active",
+    "year": "2025",
+    "src": "sybass25"
+   },
+   {
+    "value": 5567,
+    "unit": "yachts of all sizes in service (LR's count)",
+    "year": "2020",
+    "src": "lr-2020",
+    "note": "Old; context only."
+   }
+  ],
+  "by_size": [
+   {
+    "band": "30–40 m",
+    "count": "approx. 3,890 (derived: 63% × 6,174)",
+    "share": "63%",
+    "src": "syt-mys25",
+    "note": "Share quoted from SYT (snippet); count is our arithmetic, not a published figure."
+   },
+   {
+    "band": "40 m+ (all bands combined)",
+    "count": "approx. 2,280 (derived: 37% × 6,174)",
+    "share": "37% (remainder)",
+    "src": "syt-mys25",
+    "note": "Derived remainder. No current published count found for 40–60 m, 60–80 m and 80 m+ separately."
+   },
+   {
+    "band": "60–80 m",
+    "count": 273,
+    "share": "a little over 5%",
+    "src": "syt-mys25",
+    "note": "SuperYacht Times 60–80 m market review, 2019 figure (snippet: https://www.superyachttimes.com/yacht-news/60-80-metre-market-review). Outdated; do not use as current."
+   },
+   {
+    "band": "24–40 m",
+    "count": "8,000+",
+    "share": "80% of the 24 m+ fleet",
+    "src": "syn-pockets",
+    "note": "SuperyachtNews framing seen in a search snippet ('A peek into the pockets'); 24 m threshold, so not comparable with SYT's 30 m count. Unverified."
+   }
+  ],
+  "notes": "Published current counts per band (40–60, 60–80, 80 m+) sit behind SYT iQ / BOATPro paywalls and were not read. The 30–40 m band is the bulk of the operating fleet (63%) but only 39% of the 30 m+ in-build book (588 in build, Aug 2025, SYT snippet): the fleet is shifting larger."
+ },
+ "orderbook": {
+  "year": "GOB 2026 (status 1 Sept 2025)",
+  "total": {
+   "value": 1093,
+   "unit": "yachts 24 m+ on order or in build",
+   "total_length_m": 44637,
+   "average_length_m": 40.8,
+   "total_gt": 602092,
+   "average_gt": 551,
+   "active_yards": 190,
+   "change": "-45 projects (-3.95%) vs GOB 2025 (1,138); peak 1,203 in GOB 2023",
+   "spec_share": "31.8% built on speculation",
+   "on_hold": 71,
+   "src": "gob26",
+   "other_counts": [
+    {
+     "value": "612 yachts under construction across 142 shipyards in 29 countries (30 m+)",
+     "year": "2026",
+     "src": "fraser26"
+    },
+    {
+     "value": "more than 600 yachts over 30 m under construction; average length 48.5 m",
+     "year": "2026",
+     "src": "fraser-nb26"
+    },
+    {
+     "value": 691,
+     "unit": "superyachts (30 m+) in the global order book, down from 695",
+     "year": "early 2025",
+     "src": "syt-soy25"
+    },
+    {
+     "value": 588,
+     "unit": "new superyachts over 30 m in build, 39% of them 30–40 m",
+     "year": "early Aug 2025",
+     "src": "syt-mys25",
+     "note": "snippet"
+    }
+   ]
+  },
+  "by_size": [
+   {
+    "band": "24–27 m (80–89 ft)",
+    "count": 255,
+    "count_gob2025": 286,
+    "src": "gob26"
+   },
+   {
+    "band": "28–30 m (90–99 ft)",
+    "count": 170,
+    "count_gob2025": 175,
+    "src": "gob26"
+   },
+   {
+    "band": "31–36 m (100–119 ft)",
+    "count": 162,
+    "count_gob2025": 179,
+    "src": "gob26"
+   },
+   {
+    "band": "37–45 m (120–149 ft)",
+    "count": 215,
+    "count_gob2025": 213,
+    "src": "gob26"
+   },
+   {
+    "band": "46–60 m (150–199 ft)",
+    "count": 176,
+    "count_gob2025": 175,
+    "src": "gob26"
+   },
+   {
+    "band": "61–75 m (200–249 ft)",
+    "count": 48,
+    "count_gob2025": 49,
+    "src": "gob26"
+   },
+   {
+    "band": "76 m+ (250 ft+)",
+    "count": 67,
+    "count_gob2025": 61,
+    "src": "gob26",
+    "note": "18 in 2006; 26 projects over 100 m (average 6,150 GT, 26.6% of all GT on order)."
+   },
+   {
+    "band": "24–30 m (brief band, summed from the two GOB bands)",
+    "count": 425,
+    "share": "38.9% of 1,093",
+    "src": "gob26",
+    "note": "Our sum. 94.7% of 24–30 m orders are series yachts; the band is declining."
+   },
+   {
+    "band": "40–60 m / 60–80 m (brief bands)",
+    "count": "not derivable",
+    "src": "gob26",
+    "note": "GOB bands are cut in feet (37–45, 46–60, 61–75, 76+). Nearest: 46–60 m = 176; 61–75 m = 48; 76 m+ = 67."
+   }
+  ],
+  "by_type": [
+   {
+    "type": "Motor",
+    "count": 837
+   },
+   {
+    "type": "Expedition",
+    "count": 101
+   },
+   {
+    "type": "Sailing",
+    "count": 69
+   },
+   {
+    "type": "Open",
+    "count": 63
+   },
+   {
+    "type": "Sportfish",
+    "count": 23
+   },
+   {
+    "type": "Multihull (overlaps the above)",
+    "count": 67
+   }
+  ],
+  "by_type_src": "gob26",
+  "by_propulsion": [
+   {
+    "type": "Diesel",
+    "count": 1049
+   },
+   {
+    "type": "Hybrid",
+    "count": 45
+   },
+   {
+    "type": "Diesel/electric",
+    "count": 36
+   },
+   {
+    "type": "Electric",
+    "count": 8
+   }
+  ],
+  "by_propulsion_src": "gob26 (GOB 2025: diesel 1,008, hybrid 43, diesel/electric 38, electric 4)",
+  "by_build_country": [
+   {
+    "country": "Italy",
+    "count": 568,
+    "length_m_total": 22299,
+    "avg_m": 39.3,
+    "share": "50% of global production (GOB text); 52.0% of projects (our arithmetic)",
+    "src": "gob26",
+    "also": "Fraser: 'more than 55% of all yachts currently under construction' (30 m+), fraser-nb26"
+   },
+   {
+    "country": "Turkey",
+    "count": 141,
+    "length_m_total": 6315,
+    "avg_m": 44.8,
+    "share": "12.9% of projects",
+    "src": "gob26",
+    "note": "41.8% on spec; 39 on hold (19.8% of the country's book). Fraser (30 m+): 90 projects."
+   },
+   {
+    "country": "The Netherlands",
+    "count": 66,
+    "length_m_total": 4341,
+    "avg_m": 65.8,
+    "share": "6.0%",
+    "src": "gob26",
+    "note": "77.3% sold (record). Fraser (30 m+): 52 projects."
+   },
+   {
+    "country": "Taiwan",
+    "count": 61,
+    "length_m_total": 1904,
+    "avg_m": 31.2,
+    "share": "5.6%",
+    "src": "gob26",
+    "note": "Mainly exports to the US; US tariff on Taiwan imports 20%."
+   },
+   {
+    "country": "Germany",
+    "count": 18,
+    "length_m_total": 1800,
+    "avg_m": 100,
+    "share": "1.6%",
+    "src": "gob26"
+   },
+   {
+    "country": "UK",
+    "count": 55,
+    "length_m_total": 1474,
+    "avg_m": 26.8,
+    "share": "5.0%",
+    "src": "gob26",
+    "note": "Length down 46% on last year (Sunseeker, Princess)."
+   },
+   {
+    "country": "US",
+    "count": 33,
+    "length_m_total": 1037,
+    "avg_m": 31.4,
+    "share": "3.0%",
+    "src": "gob26"
+   },
+   {
+    "country": "UAE",
+    "count": 30,
+    "length_m_total": 973,
+    "avg_m": 32.4,
+    "share": "2.7%",
+    "src": "gob26"
+   },
+   {
+    "country": "Poland",
+    "count": 24,
+    "length_m_total": 753,
+    "avg_m": 31.4,
+    "share": "2.2%",
+    "src": "gob26"
+   },
+   {
+    "country": "Brazil",
+    "count": 20,
+    "length_m_total": 573,
+    "avg_m": 28.7,
+    "share": "1.8%",
+    "src": "gob26"
+   },
+   {
+    "country": "China",
+    "count": 17,
+    "length_m_total": 544,
+    "avg_m": 32,
+    "share": "1.6%",
+    "src": "gob26"
+   },
+   {
+    "country": "Greece",
+    "count": 8,
+    "length_m_total": 449,
+    "avg_m": 56.1,
+    "src": "gob26"
+   },
+   {
+    "country": "France",
+    "count": 9,
+    "length_m_total": 331,
+    "avg_m": 36.8,
+    "src": "gob26",
+    "note": "Up 39%; all new French entries are multihulls."
+   },
+   {
+    "country": "Finland",
+    "count": 10,
+    "length_m_total": 326,
+    "avg_m": 32.6,
+    "src": "gob26"
+   },
+   {
+    "country": "Spain",
+    "count": 4,
+    "length_m_total": 235,
+    "avg_m": 58.8,
+    "src": "gob26"
+   },
+   {
+    "country": "Croatia",
+    "count": 3,
+    "length_m_total": 223,
+    "avg_m": 74.3,
+    "src": "gob26"
+   },
+   {
+    "country": "Malaysia",
+    "count": 7,
+    "length_m_total": 198,
+    "avg_m": 28.3,
+    "src": "gob26"
+   },
+   {
+    "country": "Norway",
+    "count": 1,
+    "length_m_total": 195,
+    "avg_m": 195,
+    "src": "gob26"
+   },
+   {
+    "country": "South Africa",
+    "count": 4,
+    "length_m_total": 130,
+    "avg_m": 32.5,
+    "src": "gob26"
+   },
+   {
+    "country": "Canada",
+    "count": 3,
+    "length_m_total": 116,
+    "avg_m": 38.7,
+    "src": "gob26"
+   }
+  ],
+  "by_build_country_note": "Ranked by total length in the GOB (Italy, Turkey, Netherlands, Taiwan, Germany, UK, US, UAE, Poland ...). Europe holds 78.4% of global new-build production share (sybass25).",
+  "top_builders": [
+   {
+    "rank": 1,
+    "yard": "Azimut-Benetti",
+    "count": 163,
+    "length_m_total": 5924,
+    "avg_m": 36.3,
+    "src": "gob26",
+    "note": "Azimut 99 projects (2,955 m, avg 29.85 m); Benetti 64 projects (2,969 m, avg 46.39 m)."
+   },
+   {
+    "rank": 2,
+    "yard": "Sanlorenzo (incl. Nautor Swan)",
+    "count": 130,
+    "length_m_total": 4698,
+    "avg_m": 36.1,
+    "src": "gob26"
+   },
+   {
+    "rank": 3,
+    "yard": "Lürssen (data partially shared)",
+    "count": 13,
+    "length_m_total": 1417,
+    "avg_m": 109,
+    "src": "gob26"
+   },
+   {
+    "rank": 4,
+    "yard": "Feadship",
+    "count": 18,
+    "length_m_total": 1390,
+    "avg_m": 77.2,
+    "src": "gob26"
+   },
+   {
+    "rank": 5,
+    "yard": "The Italian Sea Group",
+    "count": 23,
+    "length_m_total": 1337,
+    "avg_m": 58.1,
+    "src": "gob26"
+   },
+   {
+    "rank": 6,
+    "yard": "Sunreef Yachts",
+    "count": 41,
+    "length_m_total": 1185,
+    "avg_m": 28.9,
+    "src": "gob26"
+   },
+   {
+    "rank": 7,
+    "yard": "Overmarine",
+    "count": 26,
+    "length_m_total": 1129,
+    "avg_m": 43.4,
+    "src": "gob26"
+   },
+   {
+    "rank": 8,
+    "yard": "Ocean Alexander",
+    "count": 32,
+    "length_m_total": 1101,
+    "avg_m": 34.4,
+    "src": "gob26"
+   },
+   {
+    "rank": 9,
+    "yard": "Palumbo Superyachts",
+    "count": 20,
+    "length_m_total": 1057,
+    "avg_m": 52.9,
+    "src": "gob26"
+   },
+   {
+    "rank": 10,
+    "yard": "Damen Yachting",
+    "count": 14,
+    "length_m_total": 1021,
+    "avg_m": 72.9,
+    "src": "gob26"
+   },
+   {
+    "rank": 11,
+    "yard": "Baglietto",
+    "count": 18,
+    "length_m_total": 872,
+    "avg_m": 48.4,
+    "src": "gob26"
+   },
+   {
+    "rank": 12,
+    "yard": "Sunseeker",
+    "count": 30,
+    "length_m_total": 818,
+    "avg_m": 27.3,
+    "src": "gob26"
+   },
+   {
+    "rank": 13,
+    "yard": "Bilgin Yachts",
+    "count": 14,
+    "length_m_total": 814,
+    "avg_m": 58.1,
+    "src": "gob26"
+   },
+   {
+    "rank": 14,
+    "yard": "Horizon",
+    "count": 25,
+    "length_m_total": 721,
+    "avg_m": 28.8,
+    "src": "gob26"
+   },
+   {
+    "rank": 17,
+    "yard": "Cantiere delle Marche",
+    "count": 15,
+    "length_m_total": 607,
+    "avg_m": 40.5,
+    "src": "gob26"
+   },
+   {
+    "rank": 18,
+    "yard": "Tankoa Yachts",
+    "count": 10,
+    "length_m_total": 514,
+    "avg_m": 51.4,
+    "src": "gob26"
+   },
+   {
+    "rank": 19,
+    "yard": "Heesen Yachts",
+    "count": 8,
+    "length_m_total": 434,
+    "avg_m": 54.3,
+    "src": "gob26"
+   }
+  ],
+  "top_builders_note": "Ranks 15–16 (Next Yacht Group and Princess Yachts) and 20 could not be read unambiguously from the PDF text layout, so their numbers are left out. The Ferretti Group (Ferretti, Pershing, Riva, Custom Line, CRN, Wally, Itama) would rank third but does not share data; Oceanco has a 130 m, 11,000 GT+ project; Royal Huisman Project 410 (85 m) and 412 (80 m+) and Brodotrogir's 130 m Project Vela are the largest sailing builds."
+ },
+ "deliveries_per_year": [
+  {
+   "year": 2022,
+   "count": 221,
+   "threshold": "superyachts (size threshold not stated)",
+   "src": "sybass25"
+  },
+  {
+   "year": 2024,
+   "count": 228,
+   "threshold": "30 m+",
+   "note": "highest since 2008",
+   "src": "syt-soy25"
+  },
+  {
+   "year": 2025,
+   "count": 201,
+   "threshold": "30 m+ (new-build deliveries)",
+   "src": "fraser26",
+   "also": "SYT forecast approx. 210 (syt-soy25)"
+  },
+  {
+   "year": "annual average",
+   "count": "about 200 new builds (30 m+) a year",
+   "src": "syt-mys25",
+   "note": "SYT State of Yachting 2026 highlights, snippet; fleet over 30 m has grown nearly six-fold since the early 1990s."
+  }
+ ],
+ "geography": {
+  "cruising_grounds": [
+   {
+    "region": "Mediterranean",
+    "share_or_note": "75% of the global fleet located in the Med in the northern summer; 56% in winter",
+    "season": "May–Oct peak; much of the fleet stays all year",
+    "src": "syn-medmig",
+    "note": "Superyacht Intelligence Agency data; snippet, date not confirmed."
+   },
+   {
+    "region": "Mediterranean (charter)",
+    "share_or_note": "96% of all summer charters in 2025 took place in the Med; East Med 53% and West Med 45% of bookings (Q2 2025, overlapping)",
+    "season": "summer",
+    "src": "iyc-25",
+    "note": "IYC broker data, snippet."
+   },
+   {
+    "region": "Caribbean and Bahamas",
+    "share_or_note": "88% of winter 2025 charter bookings (IYC); another IYC report gives Caribbean 60% of winter 2024–25 bookings – the two conflict",
+    "season": "Dec–Apr",
+    "src": "iyc-25; iyc-h125"
+   },
+   {
+    "region": "Florida / US East Coast",
+    "share_or_note": "Winter base and refit hub; US yards won 21% of 30 m+ refit orders in 2024",
+    "season": "winter, hurricane-season refits",
+    "src": "refit-it25"
+   },
+   {
+    "region": "Northern Europe, Norway, Svalbard (high latitude)",
+    "share_or_note": "Growing but uncounted: 87.6 m explorer ARCTIC chartering in Norway Nov 2025–Apr 2026; Aqua Lares repositioning to Svalbard from June 2026",
+    "season": "summer (Arctic), winter (Norwegian fjords)",
+    "src": "cw-arctic; yachting-aqua",
+    "note": "No published visit counts found. Cold, wind-exposed decks: the strongest heating use case."
+   },
+   {
+    "region": "Southeast Asia, Middle East / Red Sea",
+    "share_or_note": "Named as emerging charter destinations (Thailand, Indonesia, Philippines; Saudi Arabia investing in marinas)",
+    "season": "winter",
+    "src": "syt-charter25"
+   },
+   {
+    "region": "Australia / New Zealand / South Pacific",
+    "share_or_note": "No share found; Taiwanese yards traditionally sell into Australia (GOB 2026); AMSA has its own national annex to the REG Yacht Code",
+    "season": "southern summer",
+    "src": "gob26; amsa-annex"
+   }
+  ],
+  "owner_nationality": [
+   {
+    "nationality": "United States",
+    "share": "23% of the global fleet above 40 m",
+    "year": "2025 report (2024 data)",
+    "src": "syt-soy25"
+   },
+   {
+    "nationality": "United States",
+    "share": "23% of global superyacht owners",
+    "year": "2025",
+    "src": "sybass25"
+   },
+   {
+    "nationality": "Russia",
+    "share": "7% of the 40 m+ fleet (SYT); second (SYBAss)",
+    "year": "2025",
+    "src": "syt-soy25; sybass25",
+    "note": "Sharp drop in Russian buyers."
+   },
+   {
+    "nationality": "Greece",
+    "share": "7% of the 40 m+ fleet",
+    "year": "2025",
+    "src": "syt-soy25"
+   },
+   {
+    "nationality": "Saudi Arabia",
+    "share": "third by owners (no % given)",
+    "year": "2025",
+    "src": "sybass25",
+    "note": "SYBAss study ranks Saudi Arabia third; SYT ranks Greece joint second – sources disagree on rank 3."
+   },
+   {
+    "nationality": "China",
+    "share": "rising (no % given)",
+    "year": "2025",
+    "src": "syt-soy25"
+   }
+  ],
+  "refit_hubs": [
+   {
+    "hub": "Barcelona and Palma de Mallorca (Spain)",
+    "yards": [
+     "MB92 Barcelona"
+    ],
+    "note": "Spain won 20% of 30 m+ refit orders in 2024, concentrated in Barcelona and Palma. Other Palma yards (e.g. STP, Astilleros de Mallorca) not confirmed in this pass.",
+    "src": "refit-it25; mb92"
+   },
+   {
+    "hub": "La Ciotat and Golfe-Juan (France)",
+    "yards": [
+     "MB92 La Ciotat",
+     "MB92 Golfe-Juan"
+    ],
+    "note": "France has 13 refit yards (2024). MB92 also lists a Red Sea yard.",
+    "src": "refit-it25; mb92"
+   },
+   {
+    "hub": "Genoa, Viareggio, La Spezia and the Italian coast",
+    "yards": [
+     "Amico & Co (Genoa; largest dry dock 170 m)",
+     "Lusben (Viareggio)",
+     "NCA Refit",
+     "Palumbo Superyachts Refit (Naples, Messina, Ancona, Savona, plus Malta, Marseille, Rijeka)"
+    ],
+    "note": "Italy: 40 active refit yards in 2024; leader in 40–60 m refit; Italian refit turnover above €500m in 2024 (Confindustria Nautica). Lusben, NCA and Palumbo yard lists are from search snippets.",
+    "src": "refit-it25; amico; bi-amico"
+   },
+   {
+    "hub": "Malta",
+    "yards": [
+     "Palumbo Superyachts Malta"
+    ],
+    "note": "Named as an established hub (Metstrade, snippet).",
+    "src": "refit-it25"
+   },
+   {
+    "hub": "Florida (West Palm Beach, Fort Lauderdale)",
+    "yards": [
+     "Rybovich (West Palm Beach)"
+    ],
+    "note": "US: 21% of 30 m+ refit orders across 29 yards (2024). Rybovich site refused fetch (403); named as a leading North American refit provider in search results.",
+    "src": "refit-it25"
+   },
+   {
+    "hub": "Falmouth (UK) and Vilanova (Spain)",
+    "yards": [
+     "Pendennis"
+    ],
+    "note": "Falmouth: builds and restores custom yachts up to 100 m; 350+ refit projects; Vilanova 48-berth superyacht marina.",
+    "src": "pendennis"
+   },
+   {
+    "hub": "Netherlands and Germany (builders' own refit arms)",
+    "yards": [],
+    "note": "Netherlands named among leading refit countries (with US, Italy, Turkey, France). Specific Dutch/German refit yards not confirmed in this pass.",
+    "src": "sybass25"
+   }
+  ],
+  "charter": [
+   {
+    "metric": "Yachts available for charter",
+    "value": "3,832 (all sizes); 2,155 over 30 m = 36% of the active 30 m+ fleet",
+    "year": "Feb 2025",
+    "src": "syt-charter25"
+   },
+   {
+    "metric": "Charter fleet (20 m+)",
+    "value": "over 2,300 yachts",
+    "year": "H1 2025",
+    "src": "iyc-h125",
+    "note": "snippet"
+   },
+   {
+    "metric": "Charter commissions",
+    "value": "€250 million",
+    "year": "2025 study",
+    "src": "sybass25"
+   },
+   {
+    "metric": "Brokerage inventory",
+    "value": "around 1,210 yachts above 30 m",
+    "year": "2025",
+    "src": "fraser26"
+   }
+  ]
+ },
+ "refit_market": {
+  "size": [
+   {
+    "value": "€2.3bn direct impact; €5.6bn total contribution; 141 refit facilities worldwide; maintenance = 20% of fleet operating spend",
+    "year": "2025 study",
+    "src": "sybass25"
+   },
+   {
+    "value": "Italian refit turnover above €500m (2024), more than half from foreign-flag yachts; just over €140m in 2014",
+    "year": "2024",
+    "src": "refit-it25"
+   },
+   {
+    "value": "40–50 m yacht: routine maintenance around €300,000–400,000 a year",
+    "year": "2025",
+    "src": "refit-it25"
+   }
+  ],
+  "count_per_year": [
+   {
+    "value": "2,200 refits on yachts over 30 m (about one third of the fleet)",
+    "year": 2024,
+    "src": "refit-it25"
+   },
+   {
+    "value": "more than 2,600 yachts of 30 m+ refitted (about 42% of the global fleet)",
+    "year": 2025,
+    "src": "forbes-refit26"
+   }
+  ],
+  "by_region": [
+   {
+    "region": "Mediterranean coast",
+    "value": "over 60% of all yard visits in 2025, Gibraltar to Antalya",
+    "src": "syn-refitgeo",
+    "note": "snippet"
+   },
+   {
+    "region": "United States",
+    "value": "21% of 30 m+ refit orders, 29 yards (2024)",
+    "src": "refit-it25"
+   },
+   {
+    "region": "Spain",
+    "value": "20% of refit orders (2024)",
+    "src": "refit-it25"
+   },
+   {
+    "region": "Italy",
+    "value": "40 active refit yards (2024)",
+    "src": "refit-it25"
+   },
+   {
+    "region": "France",
+    "value": "13 refit yards (2024)",
+    "src": "refit-it25"
+   }
+  ],
+  "note": "Market-research firms give $1.4bn–$2.7bn for 'yacht refit' (Marketintelo, Intel Market Research); definitions are unclear, so they are not used here."
+ },
+ "fleet_growth_and_trends": [
+  {
+   "trend": "Fewer but bigger yachts",
+   "evidence": "Order book down 3.95% to 1,093 while average length rose to 40.8 m and average GT 8.7% to 551; 76 m+ projects 67 (18 in 2006); 26 over 100 m. 24–30 m orders falling for a second year. Fraser: average length in build 48.5 m, a historic high.",
+   "src": "gob26; fraser-nb26"
+  },
+  {
+   "trend": "The 499 GT box",
+   "evidence": "Of 932 projects under 500 GT, 156 target 499 GT – yards maximise volume under the 500 GT threshold (which brings heavier SOLAS-style rules in the REG Yacht Code chapters for 500 GT+).",
+   "src": "gob26; reg-a"
+  },
+  {
+   "trend": "Explorer / expedition yachts",
+   "evidence": "101 expedition yachts in build (down 4, first fall since 2019); BOAT reports broker interest in 'journeys that are as educational and adventurous as they are luxurious'.",
+   "src": "gob26"
+  },
+  {
+   "trend": "Northern-latitude and polar cruising",
+   "evidence": "Explorers chartering in Norway in winter (ARCTIC, Nov 2025–Apr 2026) and Svalbard in summer (Aqua Lares from June 2026); no published fleet counts.",
+   "src": "cw-arctic; yachting-aqua"
+  },
+  {
+   "trend": "Outdoor living, beach clubs and open decks",
+   "evidence": "'People don't want to be inside… They want healthy outdoor living, and the designers are adapting accordingly' (designer quoted by YachtBuyer); beach clubs described as all-day 'pool houses' with bars, gyms, spas (BOAT International).",
+   "src": "yb-26; bi-beachclub",
+   "note": "Qualitative; snippets."
+  },
+  {
+   "trend": "Electric / hybrid propulsion (more electrical capacity on board)",
+   "evidence": "Hybrid 45, diesel-electric 36, electric 8 of 1,093 in build (GOB 2025: 43, 38, 4) – about 8% of the book; diesel still 1,049.",
+   "src": "gob26"
+  },
+  {
+   "trend": "Multihulls rising",
+   "evidence": "67 multihulls in build (+2); Sunreef 41 projects; all new French entries are multihulls. Wide, flat open decks.",
+   "src": "gob26"
+  },
+  {
+   "trend": "US demand and tax",
+   "evidence": "US owners 23% of 40 m+ fleet; 'One Big Beautiful Bill Act' (4 July 2025) restores 100% bonus depreciation for yachts placed in qualifying commercial (charter) service; US tariffs on yachts from Italy, Germany, France, Netherlands 15%, Turkey 25%, Taiwan 20%, China 40% (as of 10 Nov 2025).",
+   "src": "gob26; syt-soy25"
+  },
+  {
+   "trend": "Refit growing in share",
+   "evidence": "Refits rose from 2,200 (2024) to 2,600+ (2025) on 30 m+ yachts; Italian refit turnover more than tripled 2014–2024.",
+   "src": "refit-it25; forbes-refit26"
+  }
+ ],
+ "regulation": [
+  {
+   "rule": "REG Yacht Code Part A (Red Ensign Group, July 2024 edition) – successor to the MCA's LY3 (and LY2); in force 1 Jan 2019",
+   "scope": "Yachts 24 m+ load line length, in commercial use for sport or pleasure, no cargo, ≤12 passengers. Part B: >12 to 36 passengers. Alternative route to SOLAS, Load Line and STCW. Applies on UK, Isle of Man, Cayman, BVI, Bermuda, Gibraltar, Jersey, Guernsey etc. flags; Australia applies it with a national annex. LY3 still applies to yachts built under it before 2019.",
+   "what_it_means_for_deck_heating": "Space heaters 'if used, shall be fixed in position and so constructed as to reduce fire risks to a minimum'; design and location such that 'clothing, curtains or other similar materials cannot be scorched or set on fire' (14A.6 <500 GT; 14B.22 500 GT+). A fixed, enclosed electric heater with stated clearances fits this directly; clearance to awnings, cushions and curtains is the check a surveyor will make.",
+   "src": "reg-a; msn1895; amsa-annex"
+  },
+  {
+   "rule": "REG Yacht Code Annex D7 – LPG fuelled installations",
+   "what_it_means_for_deck_heating": "Open-flame gas appliances for 'cooking, heating or any other purpose' must meet EC Directive 90/396/EEC or equivalent; never in sleeping accommodation; cylinders on open deck or a vapour-tight vented locker; unattended appliances room-sealed; flame supervision on every burner; flue-less heaters need CO2 cut-off at ≤1.5%; 'Heaters of a catalytic type shall not be used.' Gas patio heaters are therefore heavily constrained on commercial yachts – a structural argument for electric infrared.",
+   "src": "reg-annex"
+  },
+  {
+   "rule": "REG Yacht Code Annex D10 and 'Recreational Fire Appliances'",
+   "what_it_means_for_deck_heating": "Fire pits, barbecues and spit roasts are a defined class of open-flame appliance limited to the open deck with conditions – the open-flame 'warmth' option on deck is regulated separately from fixed heaters.",
+   "src": "reg-a; reg-annex"
+  },
+  {
+   "rule": "REG Yacht Code Chapters 8A/8B – electrical installations to a Recognised Organisation's rules",
+   "what_it_means_for_deck_heating": "Electrical installations 'shall be in accordance with the requirements of a Recognised Organisation' (class society); overload and short-circuit protection on all circuits; devices in hazardous areas certified safe. Code references IEC 60092 series (e.g. IEC 60092-401/-507). Heaters go through the yard's or refit electrician's class-approved design, so class/type approval (Bromic: Lloyd's Register approved) shortens that path.",
+   "src": "reg-a"
+  },
+  {
+   "rule": "IP rating (IEC 60529)",
+   "what_it_means_for_deck_heating": "The REG code cites IEC 60529 IP marking (e.g. IP65 for safety-critical systems on some vessel types). No IP level for deck heaters was found in the code; exposed-deck equipment is in practice specified to the yard's or class's ingress requirements. Bromic Marine is IPX5 – confirm with each yard whether that meets its exposed-deck spec.",
+   "src": "reg-a; bromic-marine-2022"
+  },
+  {
+   "rule": "Classification societies (Lloyd's Register, RINA, ABS, DNV, Bureau Veritas)",
+   "what_it_means_for_deck_heating": "LR (2020): 62% of 500 GT+ yachts on the water and over 70% of the 500 GT+ orderbook, 47% of yacht GT on order; RINA 43% of yachts under construction by number (mostly <500 GT), 20% of GT. So LR approval covers most large yachts; RINA is the class to check for Italian sub-500 GT builds. Old figures (2020).",
+   "src": "lr-2020"
+  },
+  {
+   "rule": "SOLAS for 500 GT+ (via REG Part A chapters for 500 GT and over)",
+   "what_it_means_for_deck_heating": "Separate structural fire protection chapter (14B) for 500 GT+; covered open decks with <30% openings may be treated as Category (9) open-deck spaces with conditions. Larger yachts face stricter fire rules on what is fitted under overhangs.",
+   "src": "reg-a"
+  },
+  {
+   "rule": "Private (non-commercial) yachts",
+   "what_it_means_for_deck_heating": "Codes such as REG Part A apply to commercial (charter) use; private yachts are governed by flag and class rules. The 36% of the 30 m+ fleet that charters (syt-charter25) is where the code is strictly applied.",
+   "src": "reg-a; syt-charter25"
+  }
+ ],
+ "heater_sizing_basis": {
+  "installs": "Bromic's 2022 marine presentation lists 2–9 Platinum Marine heaters per yacht (Feadship, Abeking & Rasmussen, Benetti, Turquoise, Amels, Ocean Alexander).",
+  "coverage": "65–143 ft² (about 6–13 m²) per heater, per Bromic coverage figures in the brief.",
+  "method": "heaters ≈ heated deck area ÷ coverage per heater, rounded up, per zone (aft deck dining, sundeck lounge, bridge-deck dining, beach club). No published deck areas by yacht size were found, so per-yacht figures below are ESTIMATES anchored on Bromic's own install range, not facts.",
+  "src": "bromic-marine-2022"
+ },
+ "segments": [
+  {
+   "id": "S1",
+   "name": "Italian and Turkish series / semi-custom new build, 24–40 m",
+   "size_band": "24–40 m",
+   "geography": "Build: Italy, Turkey (also UK, Poland, UAE). Use: Med, Caribbean, US East Coast",
+   "yachts_est": "about 587 in build in the 24–36 m GOB bands (255 + 170 + 162), share of 215 at 37–45 m",
+   "heaters_per_yacht_est": "2–4 (estimate)",
+   "basis": "Lower end of Bromic's 2–9 installs; aft-deck dining plus one sundeck zone at 65–143 ft² a heater.",
+   "who_decides": "Yard product/model managers and purchasing (option lists are set per series); outfitting/deck-outfitting managers; dealer-specified options for the buyer.",
+   "route_to_market": "Get onto the model's standard or option list with the yard (Azimut-Benetti, Sanlorenzo, Ferretti Group, Overmarine, Bilgin, Sunseeker, Princess); dealers sell the option. One approval = many hulls."
+  },
+  {
+   "id": "S2",
+   "name": "Italian / Turkish semi-custom and custom, 40–60 m",
+   "size_band": "37–60 m",
+   "geography": "Build: Italy (Benetti, Sanlorenzo, Baglietto, Palumbo, CdM, Tankoa, TISG), Turkey (Bilgin). Use: Med first",
+   "yachts_est": "391 in build (215 at 37–45 m + 176 at 46–60 m)",
+   "heaters_per_yacht_est": "4–6 (estimate)",
+   "basis": "Mid range of Bromic installs; aft deck, sundeck, bridge-deck dining.",
+   "who_decides": "Yard project managers and technical/electrical office; exterior designer (e.g. studio named on the build); owner's representative.",
+   "route_to_market": "Yard purchasing + exterior design studios; class approval (RINA common <500 GT, LR above)."
+  },
+  {
+   "id": "S3",
+   "name": "Northern European full-custom, 60 m+",
+   "size_band": "60–80 m and 80 m+",
+   "geography": "Build: Netherlands (Feadship, Oceanco, Heesen, Damen/Amels), Germany (Lürssen, Abeking & Rasmussen). Owners: US, Middle East, Europe",
+   "yachts_est": "115 in build (48 at 61–75 m + 67 at 76 m+); NL 66 and Germany 18 projects of all sizes",
+   "heaters_per_yacht_est": "6–9+ (estimate)",
+   "basis": "Upper end of Bromic's installs (Feadship, A&R, Amels yachts listed); multiple open-deck zones and beach club.",
+   "who_decides": "Owner's representative / project management company; exterior designer and naval architect; yard outfitting and electrical engineering; purchasing for deck equipment.",
+   "route_to_market": "Spec through the design studio and owner's rep early (contract spec), then yard purchasing; LR type approval matters most here (LR 62% of 500 GT+ in 2020)."
+  },
+  {
+   "id": "S4",
+   "name": "Explorer / expedition and high-latitude yachts",
+   "size_band": "40 m+ mostly",
+   "geography": "Build: Netherlands, Turkey, Italy, Norway. Use: Norway, Svalbard, Antarctica, Patagonia, Alaska, PNW",
+   "yachts_est": "101 expedition yachts in build (all sizes); operating fleet count not found",
+   "heaters_per_yacht_est": "4–9 (estimate)",
+   "basis": "Colder grounds mean longer heating hours and more heated zones; same coverage basis.",
+   "who_decides": "Explorer-specialist designers and naval architects; owner's reps; yard outfitting; captains on refits.",
+   "route_to_market": "Explorer design studios and builders; charter operators running polar seasons."
+  },
+  {
+   "id": "S5",
+   "name": "Mediterranean refit, 30–60 m (Spain, France, Italy, Malta)",
+   "size_band": "30–60 m",
+   "geography": "Barcelona, Palma, La Ciotat, Golfe-Juan, Genoa, Viareggio, Malta",
+   "yachts_est": "Med = over 60% of 2025 yard visits; of 2,600+ refits of 30 m+ worldwide in 2025 – share by size not published",
+   "heaters_per_yacht_est": "2–6 (estimate)",
+   "basis": "Retrofits replace or add heaters in existing zones; Lady Charlotte (refit) is in Bromic's install list.",
+   "who_decides": "Captain and chief engineer; management company technical manager; refit yard project manager; refit naval architect / designer.",
+   "route_to_market": "Refit yards' project managers and electrical subcontractors; marine electrical distributors in Palma, Antibes, Genoa; management companies' technical teams."
+  },
+  {
+   "id": "S6",
+   "name": "Mediterranean refit, 60 m+ (e.g. MB92, Amico, Pendennis)",
+   "size_band": "60 m+",
+   "geography": "Barcelona, La Ciotat, Genoa, Falmouth, Netherlands/Germany",
+   "yachts_est": "Not published; the 60–80 m fleet was 273 in 2019 (SYT, outdated)",
+   "heaters_per_yacht_est": "6–9+ (estimate)",
+   "basis": "Larger deck areas; upper end of Bromic installs.",
+   "who_decides": "Owner's rep / refit project manager at management company; yard refit project manager; exterior designer if the refit changes decks.",
+   "route_to_market": "Big-yard refit sales and project managers; management companies (fleet-wide approvals)."
+  },
+  {
+   "id": "S7",
+   "name": "US refit and US-owned fleet (Florida, East Coast)",
+   "size_band": "24–50 m mostly",
+   "geography": "West Palm Beach, Fort Lauderdale, Newport; owners 23% of 40 m+ fleet",
+   "yachts_est": "US yards: 21% of 30 m+ refit orders, 29 yards (2024)",
+   "heaters_per_yacht_est": "2–5 (estimate)",
+   "basis": "Mid-size yachts; 208 V option for US power.",
+   "who_decides": "Captain, refit yard PM, marine electricians; US builder option lists (Ocean Alexander, Horizon, Hargrave).",
+   "route_to_market": "Florida refit yards and marine electrical installers; US dealers of Taiwan-built yachts (Ocean Alexander is on Bromic's install list)."
+  },
+  {
+   "id": "S8",
+   "name": "Taiwanese and Asian series builds for US and Australian buyers",
+   "size_band": "24–45 m",
+   "geography": "Build: Taiwan (61 projects), Malaysia (7), China (17). Use: US, Australia",
+   "yachts_est": "85 in build (Taiwan 61 + China 17 + Malaysia 7)",
+   "heaters_per_yacht_est": "2–4 (estimate)",
+   "basis": "Series yachts; Ocean Alexander precedent in Bromic installs.",
+   "who_decides": "Yard engineering and purchasing in Kaohsiung; US brand product managers; dealers.",
+   "route_to_market": "Brand product teams (Ocean Alexander, Horizon, Palm Beach Motor Yachts); option list approval."
+  },
+  {
+   "id": "S9",
+   "name": "Charter fleet retrofit (commercially coded yachts)",
+   "size_band": "30 m+",
+   "geography": "Med summer / Caribbean winter",
+   "yachts_est": "2,155 yachts over 30 m available for charter (Feb 2025), 36% of the active fleet",
+   "heaters_per_yacht_est": "2–6 (estimate)",
+   "basis": "Evening deck use extends charter season (shoulder months).",
+   "who_decides": "Management companies' technical managers; captains; charter managers at brokerages.",
+   "route_to_market": "Management companies (one approval across a managed fleet); REG/flag-compliant fixed electric heating is the easy route vs gas (Annex D7)."
+  }
+ ],
+ "sources": [
+  {
+   "id": "gob26",
+   "publisher": "BOAT International",
+   "title": "Global Order Book 2026 (BOAT International, January 2026 issue; data as of 1 Sept 2025, yachts 24 m+)",
+   "year": "2025-12",
+   "url": "https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf"
+  },
+  {
+   "id": "syt-soy25",
+   "publisher": "SuperYacht Times, as reported by Press Mare",
+   "title": "The State of Yachting 2025 – 'Superyachts: slight market decline in 2024, potential recovery in 2025'",
+   "year": "2025-04-02",
+   "url": "https://www.pressmare.it/en/media/press-mare/2025-04-02/slight-market-decline-2024-potential-recovery-2025-82810"
+  },
+  {
+   "id": "syt-charter25",
+   "publisher": "SuperYacht Times (The State of Yachting), as reported by Press Mare",
+   "title": "Superyacht charter: an expanding market and emerging destinations",
+   "year": "2025-04-12",
+   "url": "https://pressmare.it/en/media/press-mare/2025-04-12/superyacht-charter-expanding-market-emerging-destinations-82990"
+  },
+  {
+   "id": "syt-mys25",
+   "publisher": "SuperYacht Times",
+   "title": "Monaco Yacht Show Market Report 2025 (figures as quoted in search results; full report not read)",
+   "year": "2025-09",
+   "url": "https://issuu.com/superyachttimes/docs/monaco_yacht_show_market_report_2025"
+  },
+  {
+   "id": "fraser26",
+   "publisher": "Fraser, as reported by Press Mare",
+   "title": "Superyacht market 2026: fewer units, higher values in the Fraser report (Global Superyacht Review 2026)",
+   "year": "2026-04-01",
+   "url": "https://pressmare.it/en/media/press-mare/2026-04-01/superyacht-market-26-fewer-units-higher-values-fraser-report-88937"
+  },
+  {
+   "id": "fraser-nb26",
+   "publisher": "Fraser, as reported by Press Mare",
+   "title": "Superyacht new build market 2026: more than 600 yachts over 30 metres under construction",
+   "year": "2026-06-15",
+   "url": "https://pressmare.it/en/media/press-mare/2026-06-15/superyacht-new-build-market-2026-90724"
+  },
+  {
+   "id": "sybass25",
+   "publisher": "SYBAss / Superyacht Life (Deloitte-validated), as reported by Press Mare",
+   "title": "The €54 billion reality: inside the superyacht industry's global economic footprint",
+   "year": "2025-11-26",
+   "url": "https://pressmare.it/en/media/press-mare/2025-11-26/eur54-billion-superyacht-industry-global-economic-footprint-87205"
+  },
+  {
+   "id": "refit-it25",
+   "publisher": "Press Mare (citing SuperYacht Times and Confindustria Nautica 'La Nautica in Cifre')",
+   "title": "Refit as an industry: Italy as a Mediterranean hub",
+   "year": "2025-11-28",
+   "url": "https://pressmare.it/en/media/press-mare/2025-11-28/refit-as-an-industry-italy-as-a-mediterranean-hub-87237"
+  },
+  {
+   "id": "forbes-refit26",
+   "publisher": "Forbes España – Nautik Magazine (citing SuperYacht Times)",
+   "title": "How refits now drive the superyacht economy",
+   "year": "2026-12-02",
+   "url": "https://forbes.es/en/nautik-magazine/1079564/how-refits-now-drive-the-superyacht-economy/"
+  },
+  {
+   "id": "syn-refitgeo",
+   "publisher": "SuperyachtNews (The Superyacht Group)",
+   "title": "The geography of refit (figure seen in search snippet only; page returned 404 when fetched)",
+   "year": "2025/2026",
+   "url": "https://www.superyachtnews.com/opinion/the-geography-of-refit"
+  },
+  {
+   "id": "syn-pockets",
+   "publisher": "SuperyachtNews (The Superyacht Group)",
+   "title": "A peek into the pockets (figure seen in search snippet only)",
+   "year": "undated",
+   "url": "https://www.superyachtnews.com/owner/a-peek-into-the-pockets"
+  },
+  {
+   "id": "syn-medmig",
+   "publisher": "SuperyachtNews (The Superyacht Group), citing The Superyacht Intelligence Agency",
+   "title": "Mediterranean migration analysis (figure seen in search snippet only; article date not confirmed)",
+   "year": "undated",
+   "url": "https://www.superyachtnews.com/business/mediterranean-migration-analysis-"
+  },
+  {
+   "id": "iyc-25",
+   "publisher": "IYC",
+   "title": "IYC Insights: A review of 2025 yacht sales, charter dynamics and IYC performance (figures seen in search snippet)",
+   "year": "2026",
+   "url": "https://iyc.com/iyc-insights:-a-review-of-2025-yacht-sales-charter-dynamics-and-iyc-performance/"
+  },
+  {
+   "id": "iyc-h125",
+   "publisher": "IYC",
+   "title": "IYC Insights: Superyacht charter and sales mid-year report 2025 (figures seen in search snippet)",
+   "year": "2025",
+   "url": "https://iyc.com/blog/superyacht-charter-sales-mid-year-report-2025/"
+  },
+  {
+   "id": "lr-2020",
+   "publisher": "Lloyd's Register",
+   "title": "Horizons: Superyacht owners show their sustainability streak",
+   "year": "2020-10",
+   "url": "https://www.lr.org/en/knowledge/horizons/october-2020/superyacht-owners-show-their-sustainability-streak/"
+  },
+  {
+   "id": "reg-a",
+   "publisher": "Red Ensign Group",
+   "title": "REG Yacht Code Part A, July 2024 Edition",
+   "year": "2024",
+   "url": "https://www.redensigngroup.org/media/yzlbtkyi/reg-yc-july-2024-edition-part-a.pdf"
+  },
+  {
+   "id": "reg-annex",
+   "publisher": "Red Ensign Group",
+   "title": "REG Yacht Code Common Annexes, July 2024 Edition (Annex D7 LPG Fuelled Installations; D10 Barbecues and Spit Roasts)",
+   "year": "2024",
+   "url": "https://www.redensigngroup.org/media/1alpazfg/reg-yc-july-2024-edition-common-annexes.pdf"
+  },
+  {
+   "id": "msn1895",
+   "publisher": "UK Maritime and Coastguard Agency (GOV.UK)",
+   "title": "MSN 1895 (M): The Red Ensign Group (REG) Yacht Code Part A",
+   "year": "2019+",
+   "url": "https://www.gov.uk/government/publications/msn-1895-m-the-red-ensign-group-reg-yacht-code-part-a"
+  },
+  {
+   "id": "amsa-annex",
+   "publisher": "Australian Maritime Safety Authority",
+   "title": "Australian National Annex to the REG Yacht Code Part A",
+   "year": "2023",
+   "url": "https://www.amsa.gov.au/sites/default/files/2023-11/australian-national-annex-to-the-reg-yacht-code-part-a_0.pdf"
+  },
+  {
+   "id": "yb-26",
+   "publisher": "YachtBuyer",
+   "title": "What recent superyachts reveal about today's yacht design trends (quote seen in search snippet)",
+   "year": "2026",
+   "url": "https://www.yachtbuyer.com/en/news/how-owners-are-personalising-their-yachts-in-2026"
+  },
+  {
+   "id": "bi-beachclub",
+   "publisher": "BOAT International",
+   "title": "Superyacht beach club design trends (seen in search snippet; page refuses automated fetch)",
+   "year": "undated",
+   "url": "https://www.boatinternational.com/luxury-yacht-life/interiors/superyacht-beach-club-design-trends"
+  },
+  {
+   "id": "cw-arctic",
+   "publisher": "CharterWorld",
+   "title": "87.6m explorer yacht ARCTIC: introductory charter rates for winter 2025–26 in Norway (seen in search snippet)",
+   "year": "2025",
+   "url": "https://www.charterworld.com/news/876m-explorer-yacht-arctic-introductory-charter-rates-winter-202526-norway"
+  },
+  {
+   "id": "yachting-aqua",
+   "publisher": "Yachting Magazine",
+   "title": "Aqua Expeditions Norway (Aqua Lares repositioning to Svalbard from June 2026; seen in search snippet)",
+   "year": "2025/2026",
+   "url": "https://www.yachtingmagazine.com/cruising-and-chartering/aqua-expeditions-norway"
+  },
+  {
+   "id": "mb92",
+   "publisher": "MB92 Group",
+   "title": "MB92 Group home page (shipyards)",
+   "year": "2026",
+   "url": "https://www.mb92.com/"
+  },
+  {
+   "id": "pendennis",
+   "publisher": "Pendennis",
+   "title": "Pendennis home page",
+   "year": "2026",
+   "url": "https://www.pendennis.com/"
+  },
+  {
+   "id": "amico",
+   "publisher": "Amico & Co",
+   "title": "Amico & Co home page",
+   "year": "2026",
+   "url": "https://www.amicoshipyard.com/"
+  },
+  {
+   "id": "bi-amico",
+   "publisher": "BOAT International (Boat Presents, sponsored)",
+   "title": "Amico & Co superyacht refit shipyard in Genoa (seen in search snippet)",
+   "year": "undated",
+   "url": "https://www.boatinternational.com/boat-presents/superyacht-refit-repair-shipyard-genoa-interview"
+  },
+  {
+   "id": "bromic-marine-2022",
+   "publisher": "Bromic Heating",
+   "title": "Bromic marine presentation 2022 (in the Bromic Marketing library) and Platinum Smart-Heat Electric Marine product data",
+   "year": "2022",
+   "url": "internal: data/product-facts.json and images/library (m- images)"
+  }
+ ]
+}

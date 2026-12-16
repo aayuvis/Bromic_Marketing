@@ -1,0 +1,1015 @@
+{
+ "studios": [
+  {
+   "name": "Espen Øino International",
+   "type": "both",
+   "base": "Monaco",
+   "ranking_note": "No public 2024–2026 designer ranking by orderbook was readable (Boat International Global Order Book 2025 and 2026 rank builders only; SYT design rankings paywalled/403). Ranked first here on live projects found: two 100 m+ new builds (Damen Project Tanzanite 120 m, Lürssen Project M 125 m+), the Amels 60 series and Lürssen O3 rework. A SuperyachtNews ranking of 60–90 m exterior studios says Øino and Tim Heywood 'dominate on deliveries' (date not shown).",
+   "ranking_src": "https://superyachtnews.com/fleet/exterior-designers-by-number-of-yards-worked-with- (search snippet; page 404 on fetch)",
+   "live_projects": [
+    {
+     "yacht_or_hull": "Project Tanzanite",
+     "yard": "Damen Yachting",
+     "length_m": 120,
+     "year": "expected 2026 (listed among 2026 deliveries)",
+     "src": "https://megayachtnews.com/2026/01/megayachts-coming-in-2026/"
+    },
+    {
+     "yacht_or_hull": "Project M",
+     "yard": "Lürssen (Bremen)",
+     "length_m": 125,
+     "year": "in planning/build (broker announcement; >6,000 GT; interior RWD)",
+     "src": "https://theitalianyachtgroup.com/news/project-m-lurssen-new-build/"
+    },
+    {
+     "yacht_or_hull": "Amels 60 series (e.g. Alva)",
+     "yard": "Damen Yachting / Amels",
+     "length_m": 60,
+     "year": "2026 (Alva delivered Feb 2026)",
+     "src": "https://swzmaritime.nl/news/2026/02/06/damen-yachting-launches-and-sells-amels-60/"
+    },
+    {
+     "yacht_or_hull": "O3 (exterior reworked after 2022 ownership change)",
+     "yard": "Lürssen",
+     "length_m": 109,
+     "year": "delivered spring 2026 (reported)",
+     "src": "https://www.merceryachting.com/blog/lurssen-o3-explorer-superyacht-delivered-2026"
+    },
+    {
+     "yacht_or_hull": "RMK 50 m model",
+     "yard": "RMK Yachts",
+     "length_m": 50,
+     "year": "design start Dec 2025 (sources disagree on timing)",
+     "src": "https://www.boatinternational.com/yachts/news/rmk-yachts-espen-oino-international-50m-yacht-design"
+    },
+    {
+     "yacht_or_hull": "NB012 (exterior)",
+     "yard": "AKYACHT, Turkey",
+     "length_m": 127.5,
+     "year": "construction began Dec 2025 (125–130 m)",
+     "src": "https://www.boatinternational.com/yachts/news/akyacht-120m-superyacht-in-build"
+    }
+   ],
+   "web": "https://www.espenoeino.com",
+   "phone": "",
+   "email": "",
+   "address": "Monaco (street address not shown on site)",
+   "src": "https://www.espenoeino.com/",
+   "people": [
+    {
+     "name": "Espen Øino",
+     "title": "Founder, Espen Øino International",
+     "role": "partner",
+     "status": "firm lead (founder of studio; site names no other staff)",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.espenoeino.com/"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Winch (formerly Winch Design / Andrew Winch Designs)",
+   "type": "both",
+   "base": "London, UK",
+   "ranking_note": "Exterior and interior on two 100 m+ hulls due 2026 (Admiral Hull 597; Feadship Project 1014 credited by Boat International, but superyachts.com credits De Voogt — sources disagree) plus interior of the ninth Amels 60. Yachts studio ~50 staff (careers page). Re-branded to 'Winch' in 2026 per Boat International.",
+   "ranking_src": "https://www.boatinternational.com/yachts/news/biggest-upcoming-superyacht-deliveries-2026 (search snippet); https://careers.winchdesign.com/departments/yachts",
+   "live_projects": [
+    {
+     "yacht_or_hull": "Admiral Hull 597 (Project Titanium)",
+     "yard": "The Italian Sea Group – Admiral, Marina di Carrara",
+     "length_m": 100,
+     "year": "2026",
+     "src": "https://megayachtnews.com/2026/01/megayachts-coming-in-2026/"
+    },
+    {
+     "yacht_or_hull": "Project 1014",
+     "yard": "Feadship",
+     "length_m": 101.2,
+     "year": "2026 (designer credit disputed: Winch per Boat International; De Voogt per superyachts.com)",
+     "src": "https://www.boatinternational.com/yachts/news/biggest-upcoming-superyacht-deliveries-2026"
+    },
+    {
+     "yacht_or_hull": "Ninth Amels 60 (interior)",
+     "yard": "Damen Yachting, Vlissingen",
+     "length_m": 60,
+     "year": "2026",
+     "src": "https://www.boatinternational.com/yachts/news/ninth-amels-60-yacht-first-look-interior-winch-design"
+    },
+    {
+     "yacht_or_hull": "Deep Blue (delivered)",
+     "yard": "Lürssen",
+     "length_m": 134.22,
+     "year": "delivered 2026 (exterior + interior)",
+     "src": "https://www.yachtbuyer.com/en/directory/winch-design"
+    }
+   ],
+   "web": "https://winchdesign.com",
+   "phone": "+44 (0) 20 8392 8400",
+   "email": "info@winchdesign.com",
+   "address": "Parklife House, 133 Deodar Road, London SW15 2NU, UK",
+   "src": "https://www.winchdesign.com/contact",
+   "people": [
+    {
+     "name": "Jim Dixon",
+     "title": "Studio Principal, Yachts & Aviation (leads the Yachts team; Director since 2019)",
+     "role": "partner",
+     "status": "confirmed",
+     "phone": "+44 (0) 20 8392 8400",
+     "email": "",
+     "linkedin": "",
+     "src": "https://winchdesign.com/people/jim-dixon"
+    },
+    {
+     "name": "Andrew Winch",
+     "title": "Founder and trustee director (founder of studio)",
+     "role": "partner",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.yachtbuyer.com/en/directory/winch-design"
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Harrison Eidsgaard",
+   "type": "both",
+   "base": "London, UK",
+   "ranking_note": "Exterior and interior of Lürssen Project Ziggy, 101.4 m, steel structure complete and in outfitting May 2026, delivery 2028; designed Heesen's 50 m steel (FDHF) series (build due to start summer 2024).",
+   "ranking_src": "https://pressmare.it/en/media/press-mare/2026-05-08/lurssen-launches-101m-project-ziggy-steel-structure-89822",
+   "live_projects": [
+    {
+     "yacht_or_hull": "Project Ziggy",
+     "yard": "Lürssen",
+     "length_m": 101.4,
+     "year": "2028 (in outfitting from May 2026; owner's rep WMG)",
+     "src": "https://pressmare.it/en/media/press-mare/2026-05-08/lurssen-launches-101m-project-ziggy-steel-structure-89822"
+    },
+    {
+     "yacht_or_hull": "Heesen 50 m Steel Series (FDHF)",
+     "yard": "Heesen",
+     "length_m": 50,
+     "year": "construction scheduled from summer 2024 (no 2026 status found)",
+     "src": "https://www.yachting-pages.com/articles/heesen-yachts-reveals-exterior-designer-for-new-50m-fdhf-steel-series-news.html"
+    }
+   ],
+   "web": "https://www.eidsgaard.com",
+   "phone": "+44 (0)207 381 3171",
+   "email": "",
+   "address": "Thames Wharf Studios, Third Floor Block 2, Rainville Road, London W6 9HA, UK",
+   "src": "https://www.yachtbuyer.com/en/directory/harrison-eidsgaard",
+   "people": [
+    {
+     "name": "Peder Eidsgaard",
+     "title": "Director (co-founder of studio)",
+     "role": "partner",
+     "status": "confirmed",
+     "phone": "+44 (0)207 381 3171",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.yachtbuyer.com/en/directory/harrison-eidsgaard"
+    },
+    {
+     "name": "Ben Harrison",
+     "title": "Director (co-founder of studio)",
+     "role": "partner",
+     "status": "confirmed",
+     "phone": "+44 (0)207 381 3171",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.yachtbuyer.com/en/directory/harrison-eidsgaard"
+    },
+    {
+     "name": "Ewa Eidsgaard",
+     "title": "Director",
+     "role": "partner",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.yachtbuyer.com/en/directory/harrison-eidsgaard"
+    }
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Redman Whiteley Dixon (RWD)",
+   "type": "both",
+   "base": "Beaulieu, Hampshire, UK",
+   "ranking_note": "Exterior and interior of Lürssen Project Jassi (103 m, per superyachts.com) and interior of Lürssen Project M (125 m+).",
+   "ranking_src": "https://www.superyachts.com/top-100/predictions/ (search snippet)",
+   "live_projects": [
+    {
+     "yacht_or_hull": "Project Jassi",
+     "yard": "Lürssen",
+     "length_m": 103,
+     "year": "in build (2026 forecast list)",
+     "src": "https://www.superyachts.com/top-100/predictions/ (search snippet)"
+    },
+    {
+     "yacht_or_hull": "Project M (interior)",
+     "yard": "Lürssen (Bremen)",
+     "length_m": 125,
+     "year": "in planning/build",
+     "src": "https://theitalianyachtgroup.com/news/project-m-lurssen-new-build/"
+    }
+   ],
+   "web": "https://rwd.co.uk",
+   "phone": "+44 (0) 1590 611300",
+   "email": "studio@rwd.co.uk; enquiries@rwd.co.uk",
+   "address": "The Old Electric Light Station, Beaulieu, Brockenhurst, Hampshire SO42 7YF, UK",
+   "src": "https://www.rwd.co.uk/",
+   "people": [],
+   "rank": 4
+  },
+  {
+   "name": "H2 Yacht Design",
+   "type": "both",
+   "base": "London, UK and Nice, France",
+   "ranking_note": "Five large projects listed in build on its own site, three of them 80 m+ (Bilgin Bond 82 m, Turquoise Rafale 81.3 m and Bravo 80 m) and REV Ocean 194.9 m. Turquoise is a known Bromic marine yard.",
+   "ranking_src": "https://www.h2yachtdesign.com/",
+   "live_projects": [
+    {
+     "yacht_or_hull": "Bond",
+     "yard": "Bilgin Yachts",
+     "length_m": 82,
+     "year": "in build (year not stated)",
+     "src": "https://www.h2yachtdesign.com/"
+    },
+    {
+     "yacht_or_hull": "Rafale",
+     "yard": "Turquoise Yachts",
+     "length_m": 81.3,
+     "year": "in build (year not stated)",
+     "src": "https://www.h2yachtdesign.com/"
+    },
+    {
+     "yacht_or_hull": "Bravo",
+     "yard": "Turquoise Yachts",
+     "length_m": 80,
+     "year": "in build (year not stated)",
+     "src": "https://www.h2yachtdesign.com/"
+    },
+    {
+     "yacht_or_hull": "Lazzara UHV 160",
+     "yard": "Lazzara Yachts",
+     "length_m": 48,
+     "year": "in build (year not stated)",
+     "src": "https://www.h2yachtdesign.com/"
+    },
+    {
+     "yacht_or_hull": "REV Ocean",
+     "yard": "VARD (final outfitting Damen, Vlissingen)",
+     "length_m": 194.9,
+     "year": "in build/outfitting",
+     "src": "https://www.h2yachtdesign.com/"
+    }
+   ],
+   "web": "https://www.h2yachtdesign.com",
+   "phone": "+44 (0)208 788 5008 (London); +33 422 328 906 (Nice)",
+   "email": "info@h2yachtdesign.com",
+   "address": "8 Princeton Court, 53/55 Felsham Road, Putney, London SW15 1AZ, UK; Palais Jolienne, 43 Boulevard Gambetta, 06000 Nice, France",
+   "src": "https://www.h2yachtdesign.com/",
+   "people": [
+    {
+     "name": "Jonny Horsfield",
+     "title": "Owner & Creative Director (founder of studio)",
+     "role": "partner",
+     "status": "confirmed",
+     "phone": "+44 (0)208 788 5008",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.h2yachtdesign.com/contact/team"
+    },
+    {
+     "name": "Gianluca Sist",
+     "title": "Design Director",
+     "role": "design",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.h2yachtdesign.com/contact/team"
+    },
+    {
+     "name": "James Bermudez",
+     "title": "Design Director",
+     "role": "design",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.h2yachtdesign.com/contact/team"
+    },
+    {
+     "name": "Ruth Thomas",
+     "title": "Design Director",
+     "role": "design",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.h2yachtdesign.com/contact/team"
+    },
+    {
+     "name": "Serena Lawson Smith",
+     "title": "Head of FFE & Refit (furniture, fixtures & equipment — deck furnishing)",
+     "role": "project",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.h2yachtdesign.com/contact/team"
+    },
+    {
+     "name": "Krystyna Ledochowska",
+     "title": "Business Development & Marketing Manager",
+     "role": "project",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.h2yachtdesign.com/contact/team"
+    },
+    {
+     "name": "Will Smith",
+     "title": "Senior Designer and Head of 3D Visualisation",
+     "role": "design",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.h2yachtdesign.com/contact/team"
+    }
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Feadship De Voogt Naval Architects",
+   "type": "naval architecture",
+   "base": "Haarlem, The Netherlands",
+   "ranking_note": "Feadship's in-house naval architecture and design office: naval architect on every Feadship, e.g. Thalassa (826) 80 m due 2026; superyachts.com credits it with exterior and interior of Project 1014 (101.2 m), Boat International credits Winch.",
+   "ranking_src": "https://www.yachtbuyer.com/en/news/feadship-s-80m-superyacht-thalassa-enters-outfitting-phase-ahead-of-2026-delivery",
+   "live_projects": [
+    {
+     "yacht_or_hull": "Thalassa (Project 826)",
+     "yard": "Feadship (outfitting Amsterdam)",
+     "length_m": 80,
+     "year": "2026 (exterior Malcolm McKeon, interior m2atelier)",
+     "src": "https://www.yachtbuyer.com/en/news/feadship-s-80m-superyacht-thalassa-enters-outfitting-phase-ahead-of-2026-delivery"
+    },
+    {
+     "yacht_or_hull": "Project 1014",
+     "yard": "Feadship",
+     "length_m": 101.2,
+     "year": "2026 (design credit disputed)",
+     "src": "https://boattest.com/article/biggest-superyachts-under-construction-feadship-1014"
+    }
+   ],
+   "web": "https://feadship.nl/family/de-voogt-naval-architects",
+   "phone": "+31 23 524 7000",
+   "email": "info@feadship.nl",
+   "address": "Haarlem, The Netherlands",
+   "src": "https://feadship.nl/family/de-voogt-naval-architects",
+   "people": [
+    {
+     "name": "Edwin Sneekes",
+     "title": "Director, Feadship De Voogt Naval Architects (design-office lead; appointed Sept 2018)",
+     "role": "design",
+     "status": "likely (appointment 2018; no later source checked)",
+     "phone": "+31 23 524 7000",
+     "email": "",
+     "linkedin": "",
+     "src": "https://feadship.nl/press/feadship-appoints-new-director-for-de-voogt-naval-architects"
+    },
+    {
+     "name": "Ronno Schouten",
+     "title": "Head of Design, Feadship De Voogt",
+     "role": "design",
+     "status": "likely (undated Feadship article)",
+     "phone": "+31 23 524 7000",
+     "email": "",
+     "linkedin": "",
+     "src": "https://feadship.nl/insights/design-at-feadship-tapping-into"
+    }
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Sinot Yacht Architecture & Design",
+   "type": "both",
+   "base": "Amsterdam area, The Netherlands",
+   "ranking_note": "Interior of AKYACHT NB012 (125–130 m; construction began Dec 2025; exterior Espen Øino, naval architecture Azure). Earlier: Feadship Ulysses 103 m. BEACH concept series.",
+   "ranking_src": "https://www.boatinternational.com/yachts/news/akyacht-120m-superyacht-in-build (search snippet; page 405 on fetch)",
+   "live_projects": [
+    {
+     "yacht_or_hull": "NB012 (interior)",
+     "yard": "AKYACHT, Turkey",
+     "length_m": 127.5,
+     "year": "construction began Dec 2025 (length given as 125–130 m; midpoint shown)",
+     "src": "https://www.boatinternational.com/yachts/news/akyacht-120m-superyacht-in-build"
+    }
+   ],
+   "web": "https://sinot.com",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "src": "https://sinot.com/news (403 on fetch)",
+   "people": [
+    {
+     "name": "Sander Sinot",
+     "title": "Founder / designer, Sinot Yacht Architecture & Design",
+     "role": "partner",
+     "status": "firm lead (quoted on BEACH series)",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.yachting-pages.com/articles/sinot-presents-three-superyacht-designs-for-new-beach-series-news.html"
+    }
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Azure Naval Architects (Azure Yacht Design & Naval Architecture)",
+   "type": "naval architecture",
+   "base": "Haarlem, The Netherlands",
+   "ranking_note": "Own site: 30 specialists, 15 projects under construction, 37 yachts in the water. Known Bromic install: Lady Charlotte refit (Bromic 2022 marine presentation).",
+   "ranking_src": "https://azure-na.com/company/",
+   "live_projects": [
+    {
+     "yacht_or_hull": "NB012 (naval architecture)",
+     "yard": "AKYACHT, Turkey",
+     "length_m": 127.5,
+     "year": "construction began Dec 2025 (125–130 m)",
+     "src": "https://www.boatinternational.com/yachts/news/akyacht-120m-superyacht-in-build"
+    }
+   ],
+   "web": "https://azure-na.com",
+   "phone": "+31 (0)23 548 30 10",
+   "email": "info@azure-NA.com",
+   "address": "Leidsevaart 22, 2013 HA Haarlem, The Netherlands",
+   "src": "https://www.azure-na.com/",
+   "people": [],
+   "rank": 8
+  },
+  {
+   "name": "Vripack",
+   "type": "both",
+   "base": "Sneek, The Netherlands",
+   "ranking_note": "Naval architecture and design; co-contributor (with Dykstra) on Vitters Project Zero 68.9 m due 2026; own site features Thunderball, a new full-custom 70 m.",
+   "ranking_src": "https://megayachtnews.com/2026/01/megayachts-coming-in-2026/",
+   "live_projects": [
+    {
+     "yacht_or_hull": "Project Zero",
+     "yard": "Vitters Shipyard",
+     "length_m": 68.9,
+     "year": "2026 (contributor with Dykstra Naval Architects)",
+     "src": "https://megayachtnews.com/2026/01/megayachts-coming-in-2026/"
+    },
+    {
+     "yacht_or_hull": "Thunderball",
+     "yard": "not stated",
+     "length_m": 70,
+     "year": "in build (yard/year not stated)",
+     "src": "https://www.vripack.com/"
+    }
+   ],
+   "web": "https://vripack.com",
+   "phone": "+31 515 43 66 00",
+   "email": "",
+   "address": "Oppenhuizerweg 2, 8606 AS Sneek, The Netherlands",
+   "src": "https://vripack.com/contact/",
+   "people": [
+    {
+     "name": "Robin de Vries",
+     "title": "Partner | Head of Design",
+     "role": "design",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://vripack.com/the-studio/the-team/"
+    },
+    {
+     "name": "Joost Mertens",
+     "title": "Partner | Senior Designer; Global Fleet Manager",
+     "role": "design",
+     "status": "confirmed",
+     "phone": "+31 6 24 50 79 47 (work number published on vripack.com/contact)",
+     "email": "",
+     "linkedin": "",
+     "src": "https://vripack.com/the-studio/the-team/"
+    },
+    {
+     "name": "Jeroen Droogsma",
+     "title": "Partner | Senior Project Manager",
+     "role": "project",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://vripack.com/the-studio/the-team/"
+    },
+    {
+     "name": "Gerben Wiersma",
+     "title": "Partner | Senior Project Manager",
+     "role": "project",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://vripack.com/the-studio/the-team/"
+    },
+    {
+     "name": "Jim Horrevoets",
+     "title": "Partner | Senior Project Manager",
+     "role": "project",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://vripack.com/the-studio/the-team/"
+    },
+    {
+     "name": "Bart Bouwhuis",
+     "title": "Partner and Co-Creative Director",
+     "role": "partner",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://vripack.com/the-studio/the-team/"
+    },
+    {
+     "name": "Marnix Hoekstra",
+     "title": "Partner and Co-Creative Director",
+     "role": "partner",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://vripack.com/the-studio/the-team/"
+    },
+    {
+     "name": "Caroline van Rijswijk de Jong",
+     "title": "Owner Liaison (Global)",
+     "role": "project",
+     "status": "confirmed",
+     "phone": "+31 6 11 41 03 63 (work number published on vripack.com/contact)",
+     "email": "",
+     "linkedin": "",
+     "src": "https://vripack.com/contact/"
+    }
+   ],
+   "rank": 9
+  },
+  {
+   "name": "Zuretti Design (François Zuretti)",
+   "type": "interior",
+   "base": "Monaco/France",
+   "ranking_note": "Interior renderings for Damen Project Tanzanite, 120 m, due 2026 (exterior Espen Øino).",
+   "ranking_src": "https://megayachtnews.com/2026/01/megayachts-coming-in-2026/",
+   "live_projects": [
+    {
+     "yacht_or_hull": "Project Tanzanite (interior)",
+     "yard": "Damen Yachting",
+     "length_m": 120,
+     "year": "2026",
+     "src": "https://megayachtnews.com/2026/01/megayachts-coming-in-2026/"
+    }
+   ],
+   "web": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "src": "https://megayachtnews.com/2026/01/megayachts-coming-in-2026/",
+   "people": [],
+   "rank": 10
+  },
+  {
+   "name": "Nuvolari Lenard",
+   "type": "both",
+   "base": "Scorzè (Venice), Italy",
+   "ranking_note": "Own NL PLUS line at Mengi Yay: PLUS 52 (52.6 m, 499 GT) sold, under construction, delivery 2027; hull no. 2 in production (Mar 2026). White Arrow 116 m ready-to-build with Moran Yacht & Ship.",
+   "ranking_src": "https://www.nuvolari-lenard.com/en/2026/01/16/nuvolari-lenard-52-plus/",
+   "live_projects": [
+    {
+     "yacht_or_hull": "NL PLUS 52 hull 1",
+     "yard": "Mengi Yay, Turkey",
+     "length_m": 52.6,
+     "year": "2027",
+     "src": "https://www.nuvolari-lenard.com/en/2026/01/16/nuvolari-lenard-52-plus/"
+    },
+    {
+     "yacht_or_hull": "NL PLUS 52 hull 2",
+     "yard": "Mengi Yay, Turkey",
+     "length_m": 52.6,
+     "year": "in production Mar 2026",
+     "src": "https://www.nuvolari-lenard.com/en/2026/03/04/nuvolari-lenard-52-plus-hull-n-2/"
+    }
+   ],
+   "web": "https://www.nuvolari-lenard.com",
+   "phone": "+39 041 584 1888",
+   "email": "info@nuvolari-lenard.com",
+   "address": "Via Treviso 77, 30037 Scorzè (VE), Italy",
+   "src": "https://www.nuvolari-lenard.com/en/2026/01/16/nuvolari-lenard-52-plus/",
+   "people": [
+    {
+     "name": "Carlo Nuvolari",
+     "title": "Co-founder (design partner)",
+     "role": "partner",
+     "status": "confirmed",
+     "phone": "+39 041 584 1888",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.nuvolari-lenard.com/en/2026/01/16/nuvolari-lenard-52-plus/"
+    },
+    {
+     "name": "Dan Lenard",
+     "title": "Co-founder (design partner)",
+     "role": "partner",
+     "status": "confirmed",
+     "phone": "+39 041 584 1888",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.nuvolari-lenard.com/en/2026/01/16/nuvolari-lenard-52-plus/"
+    }
+   ],
+   "rank": 11
+  },
+  {
+   "name": "Hot Lab",
+   "type": "both",
+   "base": "Milan, Italy",
+   "ranking_note": "Interiors of Sirena 42M flagship (launch July 2026) and Antonini Navi XPD95 (build from autumn 2026); site portfolio of 36–70 m yachts.",
+   "ranking_src": "https://www.yachtbuyer.com/en-gb/news/sirena-42m-flagship-superyacht-enters-moves-into-final-build-phase",
+   "live_projects": [
+    {
+     "yacht_or_hull": "Sirena 42M (interior)",
+     "yard": "Sirena Yachts, Turkey",
+     "length_m": 42,
+     "year": "July 2026 launch",
+     "src": "https://www.yachtbuyer.com/en-gb/news/sirena-42m-flagship-superyacht-enters-moves-into-final-build-phase"
+    },
+    {
+     "yacht_or_hull": "XPD95 (interior)",
+     "yard": "Antonini Navi",
+     "length_m": null,
+     "year": "construction from autumn 2026",
+     "src": "https://www.boote-magazin.de/en/boats/superyachts/new-project-antonini-navi-builds-the-xpd95-compact-explorer/"
+    }
+   ],
+   "web": "https://www.hotlab.it",
+   "phone": "+39 02 89057 060",
+   "email": "",
+   "address": "Via Revere 16, 20123 Milan, Italy",
+   "src": "https://www.hotlab.it/",
+   "people": [
+    {
+     "name": "Enrico Lumini",
+     "title": "Design Manager (co-founder)",
+     "role": "design",
+     "status": "confirmed",
+     "phone": "+39 02 89057 060",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.hotlab.it/about-us"
+    },
+    {
+     "name": "Antonio Romano",
+     "title": "Business Manager (co-founder)",
+     "role": "partner",
+     "status": "confirmed",
+     "phone": "+39 02 89057 060",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.hotlab.it/about-us"
+    }
+   ],
+   "rank": 12
+  },
+  {
+   "name": "Malcolm McKeon Yacht Design",
+   "type": "exterior",
+   "base": "UK",
+   "ranking_note": "Exterior of Feadship Thalassa (826), 80 m, 2026 delivery (not on the brief's list; found in this research).",
+   "ranking_src": "https://www.yachtbuyer.com/en/news/feadship-s-80m-superyacht-thalassa-enters-outfitting-phase-ahead-of-2026-delivery",
+   "live_projects": [
+    {
+     "yacht_or_hull": "Thalassa (Project 826)",
+     "yard": "Feadship",
+     "length_m": 80,
+     "year": "2026",
+     "src": "https://www.yachtbuyer.com/en/news/feadship-s-80m-superyacht-thalassa-enters-outfitting-phase-ahead-of-2026-delivery"
+    }
+   ],
+   "web": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "src": "",
+   "people": [],
+   "rank": 13
+  },
+  {
+   "name": "Cristiano Gatto Design",
+   "type": "interior",
+   "base": "Italy",
+   "ranking_note": "Interior of Heesen Project Setteesettanta, 57 m full custom, in build (Boat International).",
+   "ranking_src": "https://www.boatinternational.com/yachts/news/project-setteesettanta-full-custom-yacht-heesen-interior (search snippet)",
+   "live_projects": [
+    {
+     "yacht_or_hull": "Project Setteesettanta (interior)",
+     "yard": "Heesen, Oss",
+     "length_m": 57,
+     "year": "delivery end of December (year per article; likely 2026)",
+     "src": "https://www.boatinternational.com/yachts/news/project-setteesettanta-full-custom-yacht-heesen-interior"
+    }
+   ],
+   "web": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "src": "",
+   "people": [],
+   "rank": 14
+  },
+  {
+   "name": "Reymond Langton Design",
+   "type": "both",
+   "base": "Bath, UK",
+   "ranking_note": "Abeking & Rasmussen partner: 72 m Aruby ready-to-build platform (Palm Beach, March 2026) and a 98 m A&R project; Feadship Project 814 (93 m) with Michael Leach Design. No hull confirmed in build in 2026 sources.",
+   "ranking_src": "https://yachtway.com/news/abeking-rasmussen-unveils-72m-aruby-concept-with-reymond-langton-design",
+   "live_projects": [
+    {
+     "yacht_or_hull": "Aruby (ready-to-build platform, not yet sold)",
+     "yard": "Abeking & Rasmussen",
+     "length_m": 72,
+     "year": "unveiled March 2026",
+     "src": "https://yachtway.com/news/abeking-rasmussen-unveils-72m-aruby-concept-with-reymond-langton-design"
+    }
+   ],
+   "web": "https://www.reymondlangtondesign.com",
+   "phone": "+44 (0) 20 8332 7789",
+   "email": "info@reymondlangtondesign.com",
+   "address": "The Studio, Tithe Barn, Shaft Road, Monkton Combe, Bath BA2 7HL, UK",
+   "src": "https://www.reymondlangtondesign.com/",
+   "people": [
+    {
+     "name": "Pascale Reymond",
+     "title": "Co-founder and Director (design partner)",
+     "role": "partner",
+     "status": "confirmed",
+     "phone": "+44 (0) 20 8332 7789",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.reymondlangtondesign.com/"
+    },
+    {
+     "name": "Andrew Langton",
+     "title": "Co-founder and Director (design partner)",
+     "role": "partner",
+     "status": "confirmed",
+     "phone": "+44 (0) 20 8332 7789",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.reymondlangtondesign.com/"
+    },
+    {
+     "name": "Jason Macaree",
+     "title": "Director (joined 2002)",
+     "role": "design",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://www.reymondlangtondesign.com/"
+    }
+   ],
+   "rank": 15
+  },
+  {
+   "name": "Bannenberg & Rowell Design",
+   "type": "both",
+   "base": "London, UK",
+   "ranking_note": "New partnership with Delta Marine (US) on a 50–75 m family of superyachts (Boat International, 13 July 2026); largest design to date Freire Renaissance (≈112 m / 367 ft); history with Turquoise (a known Bromic yard). No hull number confirmed in build in 2026 sources.",
+   "ranking_src": "https://www.boatinternational.com/yachts/news/delta-marine-bannenberg-rowell-yacht-range",
+   "live_projects": [
+    {
+     "yacht_or_hull": "Delta Marine 50–75 m range",
+     "yard": "Delta Marine, Seattle",
+     "length_m": null,
+     "year": "announced July 2026",
+     "src": "https://www.boatinternational.com/yachts/news/delta-marine-bannenberg-rowell-yacht-range"
+    }
+   ],
+   "web": "https://www.bannenbergandrowell.com",
+   "phone": "",
+   "email": "",
+   "address": "London",
+   "src": "https://www.boatinternational.com/yachts/news/delta-marine-bannenberg-rowell-yacht-range",
+   "people": [],
+   "rank": 16
+  },
+  {
+   "name": "Zuccon International Project",
+   "type": "both",
+   "base": "Rome, Italy",
+   "ranking_note": "Long-standing exterior studio for Sanlorenzo, Bluegame, Perini Navi, Ferretti Yachts, Custom Line, CRN and I.C. Yachts (own site); project-level list not readable.",
+   "ranking_src": "https://www.zucconinternationalproject.com/projects/yachts/",
+   "live_projects": [],
+   "web": "https://www.zucconinternationalproject.com",
+   "phone": "+39 06 3701571",
+   "email": "info@zucconinternationalproject.com",
+   "address": "Via della Camilluccia 18, 00135 Roma, Italy",
+   "src": "https://www.zucconinternationalproject.com/",
+   "people": [],
+   "rank": 17
+  },
+  {
+   "name": "Lobanov Design",
+   "type": "exterior",
+   "base": "Barcelona, Spain",
+   "ranking_note": "Igor Lobanov: exterior of Oceanco Y708 (85.6 m) and Jubilee (110 m), both launched; no project currently listed in build on site.",
+   "ranking_src": "https://www.lobanovdesign.com/about",
+   "live_projects": [],
+   "web": "https://www.lobanovdesign.com",
+   "phone": "+34 933 300 478 (site link shows +34 936 317 658: confirm)",
+   "email": "info@lobanovdesign.com",
+   "address": "Barcelona (street not shown)",
+   "src": "https://www.lobanovdesign.com/",
+   "people": [
+    {
+     "name": "Igor Lobanov",
+     "title": "Founder, Lobanov Design",
+     "role": "partner",
+     "status": "confirmed",
+     "phone": "+34 933 300 478",
+     "email": "info@lobanovdesign.com",
+     "linkedin": "",
+     "src": "https://www.lobanovdesign.com/about"
+    }
+   ],
+   "rank": 18
+  },
+  {
+   "name": "Mulder Design",
+   "type": "both",
+   "base": "Amstelveen, The Netherlands",
+   "ranking_note": "Naval architecture and exterior studio (Opal, Sharp, Revolante 48 named on site); no in-build list readable.",
+   "ranking_src": "https://www.mulderdesign.nl/",
+   "live_projects": [],
+   "web": "https://mulderdesign.nl",
+   "phone": "+31 (0)20 7 870 870",
+   "email": "info@mulderdesign.nl",
+   "address": "Schweitzerlaan 62, 1187 JD Amstelveen, The Netherlands",
+   "src": "https://www.mulderdesign.nl/",
+   "people": [
+    {
+     "name": "Bas Mulder",
+     "title": "Owner, Naval Architect (small studio)",
+     "role": "partner",
+     "status": "confirmed",
+     "phone": "+31 (0)20 7 870 870",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mulderdesign.nl/team/"
+    },
+    {
+     "name": "Jan Willem Frederikze",
+     "title": "Project Leader & Naval Architect",
+     "role": "project",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mulderdesign.nl/team/"
+    },
+    {
+     "name": "René Konrad",
+     "title": "Project Leader, Yacht Designer & Naval Architect",
+     "role": "project",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mulderdesign.nl/team/"
+    },
+    {
+     "name": "José Luis Olmos",
+     "title": "Yacht Designer & Naval Architect",
+     "role": "design",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://mulderdesign.nl/team/"
+    }
+   ],
+   "rank": 19
+  },
+  {
+   "name": "Studio Vafiadis",
+   "type": "both",
+   "base": "Rome, Italy",
+   "ranking_note": "Exterior/interior studio for Golden Yachts (O'Pari 95 m, O'Rea 78 m) and large projects (115 DOM, 133 DOM); site has an 'Under Construction' menu but lists no hulls.",
+   "ranking_src": "https://vafiadis.com/",
+   "live_projects": [],
+   "web": "https://vafiadis.com",
+   "phone": "+39 06 5920066",
+   "email": "gv@vafiadis.com; stefano@vafiadis.com",
+   "address": "Viale dei Santi Pietro & Paolo 44, 00144 Rome, Italy",
+   "src": "https://vafiadis.com/",
+   "people": [],
+   "rank": 20
+  },
+  {
+   "name": "Studio Indigo",
+   "type": "interior",
+   "base": "London, UK",
+   "ranking_note": "Interior and architecture studio with yacht work (featured in The Superyachts Book 2026); no in-build hull found.",
+   "ranking_src": "https://www.studioindigo.co.uk/",
+   "live_projects": [],
+   "web": "https://studioindigo.co.uk",
+   "phone": "+44 (0) 2073 49 1290",
+   "email": "",
+   "address": "Unit 37 Chelsea Wharf, 15 Lots Road, London SW10 0QJ, UK",
+   "src": "https://www.studioindigo.co.uk/",
+   "people": [
+    {
+     "name": "Mike Fisher",
+     "title": "Founder & Creative Director",
+     "role": "partner",
+     "status": "confirmed",
+     "phone": "+44 (0) 2073 49 1290",
+     "email": "",
+     "linkedin": "",
+     "src": "https://studioindigo.co.uk/about-us/"
+    },
+    {
+     "name": "Lyne Arbid",
+     "title": "Director of Interiors",
+     "role": "design",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://studioindigo.co.uk/about-us/"
+    },
+    {
+     "name": "Olga Fox",
+     "title": "Director of Interiors",
+     "role": "design",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://studioindigo.co.uk/about-us/"
+    },
+    {
+     "name": "Anita Heverin",
+     "title": "Head of Technical",
+     "role": "project",
+     "status": "confirmed",
+     "phone": "",
+     "email": "",
+     "linkedin": "",
+     "src": "https://studioindigo.co.uk/about-us/"
+    }
+   ],
+   "rank": 21
+  },
+  {
+   "name": "Alberto Mancini Yacht Design",
+   "type": "both",
+   "base": "Italy",
+   "ranking_note": "Exterior of Rossinavi HEED (launched; interior Achille Salvagni); a Mancini exterior+interior yacht listed for 2028 delivery (undated tag page).",
+   "ranking_src": "https://www.wallpaper.com/transportation/rossinavi-unveils-m-y-heed-an-aluminium-superyacht-with-interiors-by-achille-salvagni",
+   "live_projects": [],
+   "web": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "src": "",
+   "people": [],
+   "rank": 22
+  }
+ ],
+ "sources": [
+  "Boat International, Global Order Book 2026 (opener PDF, Jan 2026) — ranks builders only, no designer table: https://cdn.boatinternational.com/files/2025/12/e77d09a0-d457-11f0-918e-33bfe21c46ec-BI_GOB_Opener%20SW%20CW_LF_CJW-combined.pdf",
+  "Boat International, Global Order Book 2025 PDF (Dec 2024) — no designer table: https://cdn.boatinternational.com/files/2024/12/8ec72830-b163-11ef-a6c6-491cb76a0430-GOB_2025_upload.pdf",
+  "Megayacht News, The Largest Superyachts Coming in 2026 (Jan 2026): https://megayachtnews.com/2026/01/megayachts-coming-in-2026/",
+  "Pressmare, Lürssen completes steel structure for 101.4 m Project Ziggy (8 May 2026): https://pressmare.it/en/media/press-mare/2026-05-08/lurssen-launches-101m-project-ziggy-steel-structure-89822",
+  "YachtBuyer, Feadship 80 m Thalassa enters outfitting ahead of 2026 delivery: https://www.yachtbuyer.com/en/news/feadship-s-80m-superyacht-thalassa-enters-outfitting-phase-ahead-of-2026-delivery",
+  "Boat International, AKYACHT 120m+ new build begins construction (Dec 2025): https://www.boatinternational.com/yachts/news/akyacht-120m-superyacht-in-build",
+  "Boat International, Delta Marine + Bannenberg & Rowell range (13 Jul 2026): https://www.boatinternational.com/yachts/news/delta-marine-bannenberg-rowell-yacht-range",
+  "Nuvolari Lenard, PLUS 52 (16 Jan 2026): https://www.nuvolari-lenard.com/en/2026/01/16/nuvolari-lenard-52-plus/",
+  "The Italian Yacht Group, Project M Lürssen new build: https://theitalianyachtgroup.com/news/project-m-lurssen-new-build/",
+  "SWZ Maritime, Damen launches and sells Amels 60 (6 Feb 2026): https://swzmaritime.nl/news/2026/02/06/damen-yachting-launches-and-sells-amels-60/",
+  "Studio team/contact pages: winchdesign.com, rwd.co.uk, h2yachtdesign.com/contact/team, vripack.com/the-studio/the-team, vripack.com/contact, azure-na.com, mulderdesign.nl/team, hotlab.it/about-us, studioindigo.co.uk/about-us, reymondlangtondesign.com, vafiadis.com, zucconinternationalproject.com, lobanovdesign.com",
+  "Not reachable (skipped): SuperYacht Times company pages (403), boatinternational.com profiles/articles (405), superyachts.com (402), sinot.com (403), harrisoneidsgaard.com and bannenberg.com (503), nuvolarilenard.com / tooyachtdesign.com / devoogtnavalarchitects.com (DNS)."
+ ]
+}
