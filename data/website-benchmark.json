@@ -1374,6 +1374,127 @@
       "topic": "p08",
       "id": "r29",
       "first_seen": "2026-12-10"
+    },
+    {
+      "severity": "high",
+      "area": "technical",
+      "url": "https://www.bromic.com/outdoor-heaters/built-in/ ; /outdoor-heaters/electric ; /outdoor-heaters/outdoor-gas-heaters/ ; /collections/",
+      "finding": "The category hubs moved to /collections/<hub>/, but the old /outdoor-heaters/ hub URLs now return 404 with no redirect. The new /collections/ page itself links to the dead built-in URL.",
+      "evidence": "/outdoor-heaters/built-in/, /outdoor-heaters/electric and /outdoor-heaters/outdoor-gas-heaters/ return HTTP 404; sitemap now lists /collections/built-in/, /collections/outdoor-electric-heaters/, /collections/outdoor-gas-heaters/ etc.; /collections/ links 'https://www.bromic.com/outdoor-heaters/built-in/' and 'https://www.bromic.com/outdoor-heaters/freestanding/'",
+      "fix": "301 every old /outdoor-heaters/<hub>/ URL to its /collections/ equivalent. Update the links on /collections/ and elsewhere to the new URLs.",
+      "topic": "p08",
+      "id": "r30",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "severity": "high",
+      "area": "technical",
+      "url": "https://www.bromic.com/",
+      "finding": "The homepage's Tungsten Select 'Explore Now' link goes to the old -2 URL, which now returns 404 since Select moved to its clean slug.",
+      "evidence": "Homepage 'Explore Now' → /product/tungsten-smart-heat-electric-select-2/ HTTP 404; /product/tungsten-smart-heat-electric-select/ loads ('$923.00 – $1,309.00')",
+      "fix": "Point the homepage link at /product/tungsten-smart-heat-electric-select/ and 301 the -2 URL to it.",
+      "topic": "p02",
+      "id": "r31",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "severity": "medium",
+      "area": "seo",
+      "url": "https://www.bromic.com/outdoor-heaters/",
+      "finding": "The main shop hub has no links to the category hubs (gas, electric, built-in, freestanding). /collections/ links only built-in and freestanding, with no gas, electric, wall, ceiling or flush hub links.",
+      "evidence": "/outdoor-heaters/: 'The page contains no links to gas, electric, built-in, or freestanding category hubs'; /collections/: 'no links for gas, electric, wall, ceiling, or flush hubs'",
+      "fix": "Link every /collections/ hub from /outdoor-heaters/ and /collections/.",
+      "topic": "p08",
+      "id": "r32",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "severity": "low",
+      "area": "ux",
+      "url": "https://www.bromic.com/collections/",
+      "finding": "Under Freestanding, the Tungsten and Eclipse entries both link to the same freestanding category page, not to their own collection or product pages.",
+      "evidence": "Tungsten → https://www.bromic.com/outdoor-heaters/freestanding/; Eclipse → https://www.bromic.com/outdoor-heaters/freestanding/",
+      "fix": "Link each to its own freestanding product or collection page.",
+      "topic": "p08",
+      "id": "r33",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "severity": "low",
+      "area": "accuracy",
+      "url": "https://www.bromic.com/controls/",
+      "finding": "The controls page says the Affinity Dimmer works with the discontinued Cobalt heater, does not name Tungsten Select or Coastal, and has no Cobalt row in its own compatibility chart.",
+      "evidence": "Affinity Dimmer Series compatible with 'Bromic Platinum, Tungsten, and Cobalt electric heaters'; no Cobalt row in the Affinity Compatibility Chart",
+      "fix": "Name the current ranges (Tungsten Select and Coastal, Platinum). Drop Cobalt, or label it the previous range.",
+      "topic": "p04",
+      "id": "r34",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "severity": "low",
+      "area": "accuracy",
+      "url": "https://www.bromic.com/product/eclipse-smart-heat-electric/",
+      "finding": "The Eclipse Electric FAQ still promises a dimmer controller and remote, while the overview says the Affinity controller is sold separately and the Freestanding page says there is no wireless remote.",
+      "evidence": "FAQ: 'our Eclipse Dimmer Controller and remote to precisely adjust both the temperature and lighting output'; overview: 'Add the Affinity Controller (sold separately) for app-based control.'",
+      "fix": "Rewrite the FAQ around the Affinity Eclipse controller and the Bromic Smart-Heat app, with no remote.",
+      "topic": "p04",
+      "id": "r35",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "severity": "low",
+      "area": "accuracy",
+      "url": "https://www.bromic.com/product/tungsten-smart-heat-electric-select/",
+      "finding": "The Select spec table labels current as 'Rated Current (220-240V)' while the values are for 208 V, 240 V and 277 V.",
+      "evidence": "'Rated Current (220-240V): 28.85 A (208V); 25 A (240V); 21.66 A (277V)'",
+      "fix": "Label the row 'Rated Current' (or by US voltage) and check the values against the Select spec sheet.",
+      "topic": "p04",
+      "id": "r36",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "severity": "low",
+      "area": "accuracy",
+      "url": "https://www.bromic.com/product/tungsten-smart-heat-electric-select/",
+      "finding": "Select mounting height differs by model in a way the 10 Dec page did not show: 6000W now 8–12 ft.",
+      "evidence": "Mounting Height '8–12 ft recommended' (6000W), '8–10 ft recommended' (4000W), '8–9 ft recommended' (3000W, 2000W)",
+      "fix": "Confirm each model's mounting height against the Select spec sheet and manual.",
+      "topic": "p02",
+      "id": "r37",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "severity": "low",
+      "area": "technical",
+      "url": "https://www.bromic.com/access-bim-files/",
+      "finding": "18 of 27 Revit/CAD downloads are served from Google Drive rather than bromic.com.",
+      "evidence": "e.g. https://drive.google.com/uc?export=download&id=1iT7oVGwopjQQVGx3quWeSrFVqC8b3wPA; '9 files are on www.bromic.com, 18 are on drive.google.com'",
+      "fix": "Host the Revit families on www.bromic.com/wp-content/uploads so downloads do not depend on a personal or shared Drive.",
+      "topic": "p01",
+      "id": "r38",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "severity": "low",
+      "area": "seo",
+      "url": "https://www.bromic.com/gallery-sitemap.xml",
+      "finding": "One gallery slug repeats the product name and carries a photo file code.",
+      "evidence": "/gallery/tungsten-electric-tungsten-freestanding-strx_230222_bromic_dc-1/",
+      "fix": "Rename it to a descriptive slug and add a 301.",
+      "topic": "p05",
+      "id": "r39",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "severity": "low",
+      "area": "content",
+      "url": "https://www.bromic.com/architects-designers/",
+      "finding": "Client-logo alt texts are mislabelled or escaped.",
+      "evidence": "'Bromic Heating Superyacht and Cruise Ships Client - Woods Bagot Logo' on the architects page; 'Perkins\\&Will Logo' with a stray backslash",
+      "fix": "Correct the alt texts in the media library.",
+      "topic": "p05",
+      "id": "r40",
+      "first_seen": "2026-12-15"
     }
   ],
   "areas": [
@@ -4610,51 +4731,51 @@
     ]
   },
   "recheck": {
-    "title": "The Website Re-Checked, 15 December",
+    "title": "The Website Re-Checked, 16 December",
     "method": [
-      "bromic.com read on 15 December 2026 with a page-reading tool, as a visitor would, with no attempt to get around any access control; every finding re-opened at its own URL, the moved hubs at their new /collections/ URLs.",
-      "Statuses: fixed only where the corrected value was seen; partly where some pages or links are fixed and others not; still where the page shows the same as before. The 10 December status shows beside each.",
-      "A new issue already covered by a tracked finding is not counted again (wall switch, IPX4/IPX5, staging schema and files, Select slug).",
-      "The site timed out several times; every page loaded on a retry except /electric-old/ and the Cobalt product URL, which stay at their 10 December reading inside e004.",
-      "Not visible to us: Core Web Vitals, analytics, rankings, forms drawn by scripts. bromic.com.au was not re-read; its 8 December comparison stays in the history."
+      "bromic.com read on 16 December 2026 with a page-reading tool, as a visitor would, with no attempt to get around any access control; every finding re-opened at its own URL, moved pages at their new URLs.",
+      "Statuses: fixed only where the corrected value was seen; partly where some pages or links are fixed and others not; still where the page shows the same as before. The 15 December status shows beside each.",
+      "Not tracked from 16 December (owner): the manual wall switch and where to buy. Their findings are kept under dropped in the data, and priorities 3 and 7 were reworded without them.",
+      "A new issue already covered by a tracked finding is not counted again (gallery slugs, recess kit SKU, app names, IPX4/IPX5, Select slug).",
+      "Not visible to us: Core Web Vitals, analytics, rankings, forms drawn by scripts, and whether old staging file URLs redirect. bromic.com.au was not re-read; its 8 December comparison stays in the history."
     ],
-    "checked_on": "2026-12-15",
-    "previous": "2026-12-10",
+    "checked_on": "2026-12-16",
+    "previous": "2026-12-15",
     "items": {
       "e034": {
         "status": "partly",
-        "now": "Select now lives at /product/tungsten-smart-heat-electric-select/ (the -select-2 URL returns 404). The spec table keeps IPX5, but weights are still 22/19.8 lb, the 2 kW still lists 208 V and 277 V SKUs, and the overview still says IPX4.",
-        "evidence": "'IP Rating IPX5'; 'Weight 22 lb' / 'Weight 19.8 lb'; 2000W 'BH0440222 (208V); BH0440212 (240V); BH0440232 (277V)'; overview 'with an IPX4 rating for outdoor use'",
+        "now": "Select (checked at /product/tungsten-smart-heat-electric-select/; the -select-2 URL returns 404): the spec table says IPX5, but weights are still 22/19.8 lb, the 2 kW still lists 208 V and 277 V SKUs, and the 'Designed for the Elements' copy still says IPX4.",
+        "evidence": "'IP Rating IPX5'; 'Weight 22 lb' / '19.8 lb'; 2000W 'BH0440222 (208V); BH0440212 (240V); BH0440232 (277V)'; 'with an IPX4 rating for outdoor use'",
         "prev": "partly"
       },
       "e036": {
         "status": "still",
         "now": "Tungsten Gas still uses 300/500 Series naming with 26,000/43,000 BTU and 'up to 41,000 BTUs'.",
-        "evidence": "'500 Series – 43,000 BTU'; '300 Series – 26,000 BTU'; 'Delivers up to 41,000 BTUs directional warmth'; selector '300 (25MJ)' / '500 (42MJ)'",
+        "evidence": "'Available in 300 and 500 Series models'; '500 Series – 43,000 BTU'; '300 Series – 26,000 BTU'; selector '300 (25MJ)' / '500 (42MJ)'",
         "prev": "still"
       },
       "e083": {
         "status": "still",
-        "now": "robots.txt still blocks the AI answer engines; the wildcard group only disallows /wp-admin/.",
-        "evidence": "32 user agents with 'Disallow: /' incl. GPTBot, ClaudeBot, CCBot, Google-Extended, GoogleOther; 'Content-Signal: search=yes,ai-train=no,use=reference'",
+        "now": "robots.txt still blocks the AI answer engines; the wildcard groups allow / and only disallow /wp-admin/.",
+        "evidence": "GPTBot, ClaudeBot, anthropic-ai, CCBot, Google-Extended, GoogleOther, Google-CloudVertexBot 'Disallow: /'; 'Content-Signal: search=yes,ai-train=no,use=reference'",
         "prev": "still"
       },
       "e005": {
         "status": "partly",
-        "now": "Select (now on a clean slug) and Coastal appear on /outdoor-heaters/ and /products/, but no page says 'Series II', the Series I page is unlabelled with Select copy and an Eclipse FAQ intro, and the Tungsten collection lists neither.",
-        "evidence": "Series I: 'Tungsten Smart-Heat® Electric Select delivers targeted radiant heat'; 'Find answers to common questions about the Eclipse Smart-Heat® Electric Freestanding heater'; collection cards: Electric, Freestanding, Gas only",
-        "prev": "still"
+        "now": "Select (clean slug) and Coastal appear on /products/, but no page says 'Series II', the Series I page is unlabelled with Select copy and an Eclipse FAQ intro, and the Tungsten collection lists neither.",
+        "evidence": "Series I: 'Tungsten Smart-Heat® Electric Select delivers targeted radiant heat'; 'Find answers to common questions about the Eclipse Smart-Heat® Electric Freestanding heater'; collection cards: Electric, Freestanding, Gas",
+        "prev": "partly"
       },
       "e003": {
         "status": "fixed",
-        "now": "The post body still has no links to pim.bromic.com or staging; those hosts appear only in JSON-LD (covered by e001).",
-        "evidence": "0 body links to pim.bromic.com or pim-stg",
+        "now": "The post still has no links to pim.bromic.com or staging, now in the JSON-LD too.",
+        "evidence": "0 occurrences of pim.bromic.com or pim-stg in body or JSON-LD",
         "prev": "fixed"
       },
       "e035": {
         "status": "still",
-        "now": "Neither Select (new URL) nor Coastal states a warranty or a tilt angle.",
-        "evidence": "No 'warranty' or 'tilt' on either page; FAQ 'allows the heating direction to be adjusted'",
+        "now": "Neither Select nor Coastal states a warranty or a tilt angle.",
+        "evidence": "No 'warranty' or 'tilt' on either page",
         "prev": "still"
       },
       "e058": {
@@ -4665,146 +4786,146 @@
       },
       "e059": {
         "status": "partly",
-        "now": "Spec table and FAQ say IPX5; the overview paragraph still says IPX4.",
-        "evidence": "'IP Rating IPX5'; FAQ 'has an IPX5 water ingress protection rating'; overview 'with an IPX4 rating for outdoor use'",
+        "now": "Spec table and FAQ say IPX5; the 'Designed for the Elements' copy still says IPX4.",
+        "evidence": "'IP Rating IPX5'; FAQ 'has an IPX5 water ingress protection rating'; 'with an IPX4 rating for outdoor use'",
         "prev": "partly"
       },
       "e080": {
         "status": "still",
-        "now": "Unchanged: the Tungsten Gas page still gives three outputs and uses the legacy 300/500 Series labels.",
-        "evidence": "Selector '300 (25MJ)' / '500 (42MJ)'; '26,000 or 43,000 BTU'; '500 Series – 43,000 BTU'; 'Delivers up to 41,000 BTUs directional warmth.'",
+        "now": "Unchanged: three different outputs on the page and the legacy 300/500 Series labels.",
+        "evidence": "Selector '300 (25MJ)' / '500 (42MJ)'; 'Choose from 26,000 or 43,000 BTU'; 'Delivers up to 41,000 BTUs directional warmth.'",
         "prev": "still"
       },
       "e006": {
         "status": "still",
-        "now": "Every URL named is still in the page sitemap. /electric-old/ timed out today, so its rendering could not be re-checked.",
+        "now": "Every URL named is still listed in the page sitemap. /electric-old/ itself was not re-opened today.",
         "evidence": "/design-your-space-thank-you/, /design-your-space-thank-you-v3/, /talk-to-sales-thank-you/, /electric-old/, /design-your-space-variant/, /talk-to-sales-mobile/, /builders-lp-a/, /luxury-outdoor-heaters/, /high-end-outdoor-heaters/, /bestbuy/, /ibs-2026-offer/",
         "prev": "still"
       },
       "e032": {
         "status": "still",
-        "now": "The Tungsten collection, the electric hub (now /collections/outdoor-electric-heaters/) and the built-in hub (now /collections/built-in/) list only the Series I Tungsten Smart-Heat Electric; none lists Select or Coastal.",
-        "evidence": "Built-in hub 'Tungsten Smart-Heat® Electric: https://www.bromic.com/product/tungsten-smart-heat-electric/'; 'Tungsten Select: Not listed' on all three",
+        "now": "The Tungsten collection, /collections/outdoor-electric-heaters/ and /collections/built-in/ list only the Series I Tungsten Smart-Heat Electric; none lists Select or Coastal.",
+        "evidence": "All three: 'Tungsten Smart-Heat® Electric: https://www.bromic.com/product/tungsten-smart-heat-electric/'; 'Tungsten Select or Coastal: Neither is listed'",
         "prev": "still"
       },
       "e033": {
         "status": "partly",
-        "now": "The slug is fixed: Select is live at /product/tungsten-smart-heat-electric-select/, its WebPage url uses it and the hubs link to it. But the old -select-2 URL now returns 404 instead of a 301.",
-        "evidence": "/product/tungsten-smart-heat-electric-select/ live (H1 'Tungsten Smart-Heat® Electric Select'); /product/tungsten-smart-heat-electric-select-2/ → HTTP 404; /outdoor-heaters/ and /products/ link to '…-select/'",
-        "prev": "still"
+        "now": "Select is live on the clean slug and /products/ links to it, but the old -select-2 URL still returns 404 rather than a 301.",
+        "evidence": "/product/tungsten-smart-heat-electric-select/ live; /product/tungsten-smart-heat-electric-select-2/ → HTTP 404; /products/ links '…-select/?attribute_pa_power=6000w'",
+        "prev": "partly"
       },
       "e001": {
-        "status": "still",
-        "now": "Every page fetched still names us.pim-stg.454.agency as the Yoast WebSite and Organization url and the SearchAction target; a second WebSite block uses www.bromic.com. The blog breadcrumb now uses www.bromic.com.",
-        "evidence": "homepage WebSite url 'https://us.pim-stg.454.agency/'; urlTemplate 'https://us.pim-stg.454.agency/?s={search_term_string}'; same on Select, Tungsten Gas, Talk to Sales, blog",
+        "status": "fixed",
+        "now": "Every page checked now names www.bromic.com in the Yoast WebSite and Organization url/@id, the SearchAction target and the breadcrumb; us.pim-stg.454.agency no longer appears.",
+        "evidence": "homepage WebSite @id 'https://www.bromic.com/#website', Organization @id 'https://www.bromic.com/#organization', urlTemplate 'https://www.bromic.com/?s={search_term_string}'; same on Series I, Select, Tungsten Gas, Talk to Sales, blog, BIM, controls, Affinity app",
         "prev": "still"
       },
       "e002": {
         "status": "partly",
-        "now": "No page checked now serves files or images from pim-stg: the controls catalogue, BIM catalogue, design sample PDF, homepage and collection images are on www.bromic.com (the BIM page's other Revit files are on Google Drive). Staging files still download publicly.",
-        "evidence": "/access-bim-files/ 'none are on pim-stg.454.agency', https://www.bromic.com/wp-content/uploads/2025/08/Bromic-Catalog-US-1.pdf; homepage 'No image src or hyperlink … contains these strings'; staging 2026-Bromic-Product-Catalog.pdf HTTP 200",
+        "now": "No page checked serves files or images from staging: /controls/, /technical-resources/, /access-bim-files/, /design-your-space/, /affinity-smart-heat-app/, the homepage and collection pages use www.bromic.com (BIM CAD and some Revit files on Google Drive). Staging files still download publicly.",
+        "evidence": "/access-bim-files/ 'pim-stg.454.agency: Not present'; design-your-space sample PDF host www.bromic.com; staging 2026-Bromic-Product-Catalog.pdf HTTP 200",
         "prev": "partly"
       },
       "e031": {
         "status": "partly",
-        "now": "Technical Resources files and the Affinity controls catalogue on /controls/ are now on www.bromic.com, but the old staging catalogue URL still answers 200 (no 301, not blocked).",
-        "evidence": "/controls/ 'DOWNLOAD CATALOG' https://www.bromic.com/wp-content/uploads/2026/08/Bromic-affinity-smart-heat-control-system-2026.pdf; https://pim-stg.454.agency/wp-content/uploads/2026/05/2026-Bromic-Product-Catalog.pdf HTTP 200",
+        "now": "Every Technical Resources download and the /controls/ catalogue are on www.bromic.com, but the old staging catalogue still downloads publicly (200, no 301), and no 2026 catalogue is linked.",
+        "evidence": "Technical Resources 'All documents are on www.bromic.com'; /controls/ DOWNLOAD CATALOG https://www.bromic.com/wp-content/uploads/2026/08/Bromic-affinity-smart-heat-control-system-2026.pdf; https://pim-stg.454.agency/wp-content/uploads/2026/05/2026-Bromic-Product-Catalog.pdf HTTP 200, application/pdf, 30.8 MB",
         "prev": "partly"
       },
       "e042": {
         "status": "still",
-        "now": "The Specification Sheet still links the Marine cut sheet.",
+        "now": "The Specification Sheet on Platinum Electric still links the Marine cut sheet.",
         "evidence": "'/wp-content/uploads/2021/07/Product-Cut-Sheet-Platinum-Electric-Marine-3.pdf'",
         "prev": "still"
       },
       "e043": {
         "status": "still",
         "now": "The Marine FAQ still says 314.",
-        "evidence": "'premium 314 stainless steel'",
+        "evidence": "'made from premium 314 stainless steel'",
         "prev": "still"
       },
       "e044": {
         "status": "still",
-        "now": "The specs still say 2900 W while the FAQ says 3000 W, and the overview still says steel while the FAQ says 304 stainless.",
+        "now": "The specs still say 2900 W while the FAQ says 3000 W, and the overview still says double-coated steel while the FAQ says 304 stainless.",
         "evidence": "'2900 W'; FAQ 'a heater available with a 3000 Watt heat output'; 'double-coated steel' vs 'durable 304-grade stainless steel'",
         "prev": "still"
       },
       "e045": {
         "status": "still",
         "now": "The weight is still 383 lb for a 27.5 x 27.5 x 4.4 in head.",
-        "evidence": "'383 lbs'; '27.5\" × 27.5\" × 4.4\" (heater head only)'",
+        "evidence": "'Weight 383 lbs.'; '27.5\" × 27.5\" × 4.4\" (heater head only)'",
         "prev": "still"
       },
       "e046": {
         "status": "still",
-        "now": "The Diamond fascia is still described as an optional accessory and is never stated as standard.",
-        "evidence": "'Available as an optional accessory'",
+        "now": "The Diamond fascia is still described as an optional accessory and is never stated as standard; Clear is still offered in the fascia design row.",
+        "evidence": "'Available as an optional accessory'; 'optional Diamond decorative fascia'; patterns Diamond, Oval, Triangle, Clear",
         "prev": "still"
       },
       "e011": {
         "status": "still",
-        "now": "FAQPage is on /controls/ (12 Q) and /platinum-collection/ (10 Q). It is still missing on /faqs/ (17 Q), the gas hub (11 Q, now at /collections/outdoor-gas-heaters/), Eclipse (10 Q) and Tungsten (10 Q). Product pages were not re-checked today.",
-        "evidence": "/faqs/ types 'WebPage, ImageObject, BreadcrumbList, ... Organization' - 'FAQPage is not present'; gas hub '11 ... FAQPage: Not present'; Tungsten 'FAQs appear only as HTML <details> elements'",
+        "now": "FAQPage is still on /controls/ only of the pages checked today; it is missing on /faqs/ (17 Q), the gas hub at /collections/outdoor-gas-heaters/ (11 items), Eclipse (10 Q) and Tungsten (10 Q). Product pages were not re-checked.",
+        "evidence": "/controls/ '\"@type\": \"FAQPage\"'; /faqs/ types 'WebPage, ReadAction, ImageObject, BreadcrumbList ... Organization' - no FAQPage; gas hub 'No. The page has no FAQPage type'; Eclipse and Tungsten FAQs only in <details>",
         "prev": "still"
       },
       "e012": {
         "status": "still",
-        "now": "Posts still show no byline; schema author is Organization 'Bromic Heating'; Person nodes remain 'Meta Interactive', 'Cindy' and an empty Person.",
-        "evidence": "do-patio-heaters-work: Person 'Meta Interactive'; top-rated: Person 'Cindy'; sustainable: {\"@type\":\"Person\",\"@id\":\"\"}",
+        "now": "Posts still show no byline or date; schema author is Organization 'Bromic Heating'; stray Person nodes 'Meta Interactive', 'Cindy' and an empty Person remain.",
+        "evidence": "do-patio-heaters-work Person 'Meta Interactive'; top-rated Person 'Cindy'; sustainable {\"@type\":\"Person\",\"@id\":\"\"}",
         "prev": "still"
       },
       "e013": {
         "status": "still",
-        "now": "The 3X efficiency claim and the 82%/2,200 adults quote attributed to the CDC are unchanged; /restaurants/ still claims guests 'stay longer and spend more' with no figures.",
-        "evidence": "'It boasts 3X efficiency than traditional mushroom heaters'; '82% of respondents out of 2,200 adults ...' – 'Center for Disease Control and prevention'; 'stay longer and spend more'",
+        "now": "The 3X efficiency claim and the 82%/2,200 adults figure attributed to the CDC are unchanged; /restaurants/ still claims guests 'stay longer and spend more' with no figures.",
+        "evidence": "'It boasts 3X efficiency than traditional mushroom heaters'; '82% of respondents out of 2,200 adults...' – 'Center for Disease Control and prevention'; 'stay longer and spend more'",
         "prev": "still"
       },
       "e047": {
         "status": "still",
-        "now": "Select Product schema still has no brand or reviews and the 13-question FAQ is not marked up.",
-        "evidence": "Product block without 'brand'; no FAQPage block; 13 FAQ questions in HTML only",
+        "now": "Select Product schema still has no brand and the 13-question FAQ has no FAQPage markup (same on Coastal).",
+        "evidence": "Product block without 'brand'; graph: WebPage, ImageObject, BreadcrumbList, WebSite, Organization; 13 FAQ questions",
         "prev": "still"
       },
       "e048": {
         "status": "partly",
-        "now": "FAQ and spec table agree on IPX5 and the FAQ gives no mounting height, but the overview still says IPX4 and the table's mounting heights differ by model.",
-        "evidence": "Overview 'IPX4'; table 'IPX5'; Mounting Height '8–12 ft recommended' (6000W), '8–10 ft' (4000W), '8–9 ft' (3000W, 2000W)",
+        "now": "FAQ and spec table agree on IPX5 and the FAQ gives no mounting height, but the page copy still says IPX4 and the table's mounting heights differ by model.",
+        "evidence": "'IPX4 rating for outdoor use' vs 'IP Rating IPX5'; '8–12 ft' (6000W), '8–10 ft' (4000W), '8–9 ft' (3000W, 2000W)",
         "prev": "partly"
       },
       "e004": {
         "status": "partly",
-        "now": "Cobalt is still off /outdoor-heaters/. The built-in hub (now /collections/built-in/) and Technical Resources still list it, linked to a query URL that returns 404. The BIM page's 'View Cobalt Electric' still goes to Tungsten Electric. /product/cobalt-smart-heat-electric/ timed out and could not be re-checked.",
-        "evidence": "'Cobalt Smart-Heat™ Electric' -> https://www.bromic.com/?post_type=product&p=39648 (HTTP 404); technical-resources 'Cobalt Collection' same link; access-bim-files 'View Cobalt Electric' -> /product/tungsten-smart-heat-electric/",
+        "now": "Cobalt is still off /outdoor-heaters/. The built-in hub (/collections/built-in/) and Technical Resources still link it to a query URL that returns 404, /product/cobalt-smart-heat-electric/ returns 404 (re-checked today), and the BIM page's 'View Cobalt Electric' still goes to Tungsten Electric.",
+        "evidence": "'Cobalt Smart-Heat™ Electric' -> https://www.bromic.com/?post_type=product&p=39648 (HTTP 404); /product/cobalt-smart-heat-electric/ HTTP 404; 'View Cobalt Electric' -> /product/tungsten-smart-heat-electric/",
         "prev": "partly"
       },
       "e009": {
         "status": "still",
         "now": "Platinum Gas still labels its variants 300 and 500 Series, still uses image filenames with 500, and still gives metric units beside mph.",
-        "evidence": "'300 (23,600 BTU)' / '500 (39,800 BTU)'; 'Platinum_Gas_500_new_no-deflector.png'; 'up to 20m²'; '20 km/h' vs '12 mph'",
+        "evidence": "'300 (23,600 BTU)' / '500 (39,800 BTU)'; 'Platinum_Gas_500_new_no-deflector.png'; 'apex-building-plat-500-residential.jpg'; 'up to 20m²'; '20 km/h' vs '12 mph'",
         "prev": "still"
       },
       "e016": {
         "status": "still",
-        "now": "Warranty table unchanged: Tungsten Electric 2 years / 7 years elements, no Select, Coastal or Series II row; the Select product page states no warranty.",
-        "evidence": "'Tungsten Electric | 2 years Heater (7 years on Heating Elements)'; 'The page has no rows for Coastal, Select, or Series II'; Select page 'Warranty statement: None'",
+        "now": "Warranty table unchanged: Tungsten Electric 2 years / 7 years elements, no Select, Coastal or Series II row; the Select and Coastal pages state no warranty.",
+        "evidence": "'Tungsten Electric | 2 years Heater (7 years on Heating Elements)'; 'No rows for these product lines'; Select and Coastal 'Warranty statement: None found'",
         "prev": "still"
       },
       "e037": {
         "status": "still",
         "now": "The low-clearance recess kit still describes the kits as flush-mounted.",
-        "evidence": "'Featuring dual fan ventilation, the kits enable flush-mounted installation in ceiling cavities as shallow as 7.5 inches for 6 kW heaters.'",
+        "evidence": "'the kits enable flush-mounted installation in ceiling cavities as shallow as 7.5 inches for 6 kW heaters'",
         "prev": "still"
       },
       "e010": {
         "status": "partly",
-        "now": "Select's table and FAQ agree on IPX5 (overview still IPX4); Eclipse 2900 W vs 3000 W and steel vs stainless, and the Platinum Gas propane FAQ answered with electric vs gas, are unchanged.",
-        "evidence": "Select overview 'IPX4'; Eclipse '2900 W' vs FAQ '3000 Watt heat output'; 'double-coated steel' vs '304-grade stainless steel'; Platinum Gas 'The choice between natural gas and electric outdoor heating…'",
+        "now": "Select table and FAQ agree on IPX5 (page copy still IPX4); Eclipse 2900 W vs 3000 W and steel vs stainless, and the Platinum Gas propane FAQ answered with electric vs gas, are unchanged.",
+        "evidence": "Eclipse '2900W' vs FAQ 'a heater available with a 3000 Watt heat output'; 'double-coated steel' vs '304-grade stainless steel'; Platinum Gas 'Propane vs. natural gas: which is better?' → 'The choice between natural gas and electric outdoor heating…'",
         "prev": "partly"
       },
       "e022": {
         "status": "still",
-        "now": "Editor note still live; the app page uses Bromic Heating App, Bromic Smart-Heat App and Bromic App; 'Smat-Heat' typo still on /controls/.",
-        "evidence": "'[be sure to link to the switches]'; 'BROMIC HEATING APP'; 'Bromic App'; /controls/ 'Bromic Smat-Heat App'",
+        "now": "The editor note is still live (also in the FAQ schema); the app page uses four names and /controls/ still has the 'Smat-Heat' typo and 'Bromic APP'. No SoftwareApplication schema.",
+        "evidence": "'[be sure to link to the switches]'; 'Bromic Heating App', 'Bromic Smart-Heat App', 'Bromic App'; /controls/ 'Bromic Smat-Heat App', 'Bromic APP'",
         "prev": "still"
       },
       "e039": {
@@ -4821,32 +4942,32 @@
       },
       "e041": {
         "status": "still",
-        "now": "/controls/ still uses four app names and never mentions scenes.",
-        "evidence": "'Bromic Heating app'; 'Bromic App'; 'Bromic APP'; 'Bromic Smat-Heat App'; 'scenes' not present",
+        "now": "/controls/ still names the app several ways, including the misspelling, and the word 'scenes' appears only in an image filename, never in the text.",
+        "evidence": "'the Bromic Heating app'; 'The Bromic App includes both timer/scheduling function.'; 'The Bromic APP allows users to control their heaters via Wi-Fi'; 'via the menu on the Bromic Smat-Heat App'; 'scene' only in 'eclipse_portable_residential-scene_web.jpg'",
         "prev": "still"
       },
       "e060": {
         "status": "still",
         "now": "Select weights are still the Series I values; Coastal shows 15/13 lb.",
-        "evidence": "Select 'Weight 22 lb' (6000/3000 W), 'Weight 19.8 lb' (4000/2000 W); Coastal 'Weight 15 lb' / 'Weight 13 lb'",
+        "evidence": "Select 'Weight 22 lb' (6000/3000 W), '19.8 lb' (4000/2000 W); Coastal '15 lb' / '13 lb'",
         "prev": "still"
       },
       "e061": {
         "status": "still",
-        "now": "Low-clearance kit still says 'flush-mounted'; the 7.5 in and dual fan wording is unchanged.",
-        "evidence": "'enable flush-mounted installation in ceiling cavities as shallow as 7.5 inches for 6 kW heaters'; 'Featuring dual fan ventilation'",
+        "now": "The kit still says 'flush-mounted'; the 7.5 in and dual fan wording is unchanged.",
+        "evidence": "'Featuring dual fan ventilation, the kits enable flush-mounted installation'",
         "prev": "still"
       },
       "e062": {
         "status": "still",
         "now": "The recess kit is still described as 'flush-mounting', and the page still names no compatible series.",
-        "evidence": "'which permit flush-mounting in roof cavities'; 'recessed mounting of our Tungsten Electric series'",
+        "evidence": "'recess kits which permit flush-mounting in roof cavities'; 'recessed mounting of our Tungsten Electric series'",
         "prev": "still"
       },
       "e063": {
         "status": "still",
-        "now": "The fascia is still an optional accessory, and the designs are still Diamond, Oval and Triangle, with an unexplained 'Clear'.",
-        "evidence": "'Fascia Design' row 'Diamond Oval Triangle'; separate 'Clear' line",
+        "now": "The fascia is still sold as an optional accessory, with designs Diamond, Oval and Triangle and an unexplained 'Clear' in the same row; nothing says Diamond is standard.",
+        "evidence": "'Available as an optional accessory'; Fascia Design 'Diamond Oval Triangle' then 'Clear'; no 'standard'",
         "prev": "still"
       },
       "e064": {
@@ -4857,38 +4978,38 @@
       },
       "e065": {
         "status": "still",
-        "now": "The Tungsten collection still says black and white only and names the legacy Wireless Master Remote and Smart-Heat Link as compatible.",
+        "now": "The Tungsten collection still says black and white only and names the Wireless Master Remote and Smart-Heat Link as compatible.",
         "evidence": "'Available in black and white with four heat outputs ranging from 2000W to 6000W'; 'Wireless Master Remote, and Smart-Heat Link'",
         "prev": "still"
       },
       "e066": {
         "status": "still",
-        "now": "/controls/ still names the app four ways, including the misspelling, and still does not mention scenes.",
-        "evidence": "'the Bromic Heating app'; 'The Bromic App includes both timer/scheduling function.'; 'The Bromic APP allows users to control their heaters'; 'Bromic Smat-Heat App'; 'scenes' not found",
+        "now": "Same as 15 Dec: four app names, one misspelt, and no mention of scenes. 'Bromic Smart-Heat' appears only in the App Store URL slug.",
+        "evidence": "'Bromic Heating app'; 'Bromic App'; 'Bromic APP'; 'Bromic Smat-Heat App'; no 'scenes' in body text",
         "prev": "still"
       },
       "e070": {
         "status": "still",
-        "now": "The Platinum collection still lists the legacy wireless controls and Smart-Heat Link, and it links Manual Wall Switch among the controls.",
-        "evidence": "'Wireless On/Off Controller, Wireless Dimmer Controller, Wireless Master Remote, and Smart-Heat Link are compatible with the Platinum Smart-Heat® Collection'; linked 'Manual Wall Switch'",
+        "now": "The Platinum collection still lists the legacy wireless controls and Smart-Heat Link as compatible, with no Affinity controllers named.",
+        "evidence": "'The Wireless On/Off Controller, Wireless Dimmer Controller, Wireless Master Remote, and Smart-Heat Link are compatible'",
         "prev": "still"
       },
       "e071": {
         "status": "still",
-        "now": "The Eclipse collection still lists legacy controls and says the Freestanding has a built-in controller and wireless remote.",
-        "evidence": "'Wireless Eclipse Dimmer Controller', 'Wireless Master Remote, and Smart-Heat Link are compatible with the Eclipse Collection'; 'built-in Eclipse Dimmer Controller and wireless remote'",
+        "now": "The Eclipse collection still lists the legacy wireless controls and still says the Freestanding has a built-in controller and wireless remote.",
+        "evidence": "'The Wireless Eclipse Dimmer Controller, Wireless Master Remote, and Smart-Heat Link are compatible with the Eclipse Collection.'; 'built-in Eclipse Dimmer Controller and wireless remote'",
         "prev": "still"
       },
       "e072": {
         "status": "still",
         "now": "The Platinum Gas FAQ still recommends a wireless remote and the RS232 Link.",
-        "evidence": "'We recommend adding the Bromic On/Off controller and wireless remote'; 'Bromic Smart-Heat Link RS232 plugin are required'",
+        "evidence": "'We recommend adding the Bromic On/Off controller and wireless remote'; 'our On/Off Controller and our Bromic Smart-Heat Link RS232 plugin are required'",
         "prev": "still"
       },
       "e073": {
         "status": "still",
-        "now": "The Marine cut sheet is still linked as the Platinum Electric spec sheet.",
-        "evidence": "'Product-Cut-Sheet-Platinum-Electric-Marine-3.pdf'",
+        "now": "The Marine cut sheet is still linked as the Platinum Electric spec sheet; no other spec sheet PDF is linked.",
+        "evidence": "'Product-Cut-Sheet-Platinum-Electric-Marine-3.pdf'; only other PDF the installation manual",
         "prev": "still"
       },
       "e074": {
@@ -4900,7 +5021,7 @@
       "e075": {
         "status": "still",
         "now": "The collection still claims a 5-year Marine warranty and gives no vessel term.",
-        "evidence": "'backed by an industry-leading 5-year warranty'; no vessel-specific term",
+        "evidence": "'is backed by an industry-leading 5-year warranty'; 'vessel' appears only in a use claim",
         "prev": "still"
       },
       "e076": {
@@ -4918,55 +5039,55 @@
       "e078": {
         "status": "still",
         "now": "383 lb is unchanged.",
-        "evidence": "'383 lbs'",
+        "evidence": "'Weight 383 lbs.'",
         "prev": "still"
       },
       "e079": {
         "status": "still",
-        "now": "The site still says the Affinity controller is sold separately and that there is no wireless remote. Our product data still needs updating after the Product team confirms.",
+        "now": "The site still says the Affinity controller is sold separately and that there is no wireless remote; our product data still needs updating after the Product team confirms.",
         "evidence": "'Add the Affinity Controller (sold separately) for app-based control of heat and lighting'; 'no longer comes with a wireless remote'",
         "prev": "still"
       },
       "e081": {
         "status": "still",
-        "now": "38,500 BTU throughout.",
-        "evidence": "'Delivers up to 38,500 BTUs'; 'Powerful 38,500 BTU infrared heating'; heading '38,500 BTU'",
+        "now": "Tungsten Freestanding still gives 38,500 BTU throughout (six times).",
+        "evidence": "'Delivers up to 38,500 BTUs'; 'Experience 38,500 BTU of directional infrared heat'; selector '38500BTU'; 'Powerful 38,500 BTU infrared heating'",
         "prev": "still"
       },
       "e082": {
         "status": "still",
-        "now": "The outputs and areas still match our data, and the 300/500 naming is unchanged.",
-        "evidence": "'500 Series' 39,800 BTU 'Up to 215 ft²'; '300 Series' 23,600 BTU 'Up to 160 ft²'",
+        "now": "The outputs and areas still match our data, and the 300/500 Series naming is unchanged.",
+        "evidence": "'500 Series – 39,800 BTU' 'Up to 215 ft²'; '300 Series – 23,600 BTU' 'Up to 160 ft²'",
         "prev": "still"
       },
       "e014": {
         "status": "still",
         "now": "Index still shows 9 posts with no pagination, categories or dates.",
-        "evidence": "9 cards, no next/page 2/load more; no /category/ links",
+        "evidence": "9 'Continue Reading' cards, first 'What Makes an Outdoor Heater Top Rated?'; no next/page 2/load more; no /category/ links",
         "prev": "still"
       },
       "e017": {
         "status": "still",
-        "now": "No form fields in the fetched HTML on any of the four pages. Talk-to-sales and support give a phone line, but the design page and the AIA page give no fallback contact.",
-        "evidence": "talk-to-sales 'Please use the form on this page' + '(800) 301-1293'; support 'use the email form on this page' + '(800) 301-1293'; AIA 'To register, simply fill out the form' (no phone or email); design 'Tell Us About Your Project' then 'Latest Projects'",
+        "now": "None of the four pages has form fields in the fetched HTML. Talk-to-sales and support give the phone line; the design page and the AIA page still give no phone or email fallback.",
+        "evidence": "design 'Tell Us About Your Project' then 'Latest Projects', no phone or email; talk-to-sales 'Please use the form on this page' + '(800) 301-1293'; support 'use the email form on this page' + '(800) 301-1293'; AIA 'To register, simply fill out the form.' with no phone or email",
         "prev": "still"
       },
       "e018": {
         "status": "still",
-        "now": "Luxury and high-end LPs still share one title; IBS offer and design page still share one title; /bestbuy/ is still 'Best Buy' with a contact-form meta; residential and Tungsten metas are still cut-off heading strings; /blog/ has no meta. (/products/ loads again with a proper title.)",
-        "evidence": "both LPs 'Premium Outdoor Heaters | Official Bromic Heating'; IBS and design 'Complimentary Outdoor Heating Design Plan'; residential meta 'Where Designmeets Warmth RESIDENTIAL Experience radiant ...'; Tungsten meta 'Tungsten Collection Distinctive Form with Powerful Impact Market-leading Power'; blog 'Meta description: None'",
+        "now": "Luxury and high-end LPs still share one title; IBS offer and design page still share one title; /bestbuy/ is still 'Best Buy' with a contact-form meta; /products/, residential, high-end and Tungsten metas are still weak or heading strings; /blog/ has no meta.",
+        "evidence": "both LPs 'Premium Outdoor Heaters | Official Bromic Heating'; IBS and design 'Complimentary Outdoor Heating Design Plan'; bestbuy meta 'Contact Bromic heating's sales team by submitting this email form.'; /products/ meta 'Browse all of Bromic's products.'; residential meta begins 'Where Designmeets Warmth RESIDENTIAL'; Tungsten meta 'Tungsten Collection Distinctive Form with Powerful Impact Market-leading Power'; blog 'Meta description: None'",
         "prev": "still"
       },
       "e020": {
         "status": "still",
-        "now": "The hubs have moved to /collections/, but electric, built-in and freestanding still each have an empty '##' H2, with no FAQ and no spec table. Freestanding is still about 350-400 words with no BTU or ft² figure. /electric-old/ timed out today.",
-        "evidence": "electric 'FAQ count: 0', 'Spec table: None'; built-in 'a bare \"##\" line', 'No FAQ section and no spec table'; freestanding 'BTU or ft² coverage: None', only 'up to 2900W'",
+        "now": "At their /collections/ URLs the electric, built-in and freestanding hubs each still have an empty '##' H2 and no FAQ or spec table. Freestanding is about 350 words with no BTU or ft² figure.",
+        "evidence": "electric 'FAQ section: None', 'Spec/comparison table: None'; built-in 'Empty H2: a bare \"##\"', 'Neither is present'; freestanding 'None. The only output figure is ... \"up to 2900W.\"'",
         "prev": "still"
       },
       "e021": {
         "status": "still",
-        "now": "/access-bim-files/ and /revit-bim-files/ both render and both declare /revit-bim-files/; 'View Cobalt Electric' still links to Tungsten Electric; the 'Affinitiy' typo remains; no Series II Revit files.",
-        "evidence": "JSON-LD url 'https://www.bromic.com/revit-bim-files/' on both; 'View Cobalt Electric' → https://www.bromic.com/product/tungsten-smart-heat-electric/; 'View Affinitiy On/Off'",
+        "now": "/access-bim-files/ and /revit-bim-files/ both render and both declare /revit-bim-files/; 'View Cobalt Electric' still goes to Tungsten Electric; 'Affinitiy' typo remains; no Series II Revit files.",
+        "evidence": "JSON-LD url 'https://www.bromic.com/revit-bim-files/' on both; 'View Cobalt Electric' → /product/tungsten-smart-heat-electric/; 'View Affinitiy On/Off'",
         "prev": "still"
       },
       "e038": {
@@ -4977,157 +5098,157 @@
       },
       "e049": {
         "status": "partly",
-        "now": "Schema offerCount is now 24, matching the 24 SKUs listed, but the page still shows 'SKU: N/A' against schema sku 32641 (recess kit: 32974 vs 'SKU: N/A').",
+        "now": "Schema offerCount is 24, matching the 24 SKUs listed, but the page still shows 'SKU: N/A' against schema sku 32641 (recess kit 32974, fascia 33052, Coastal 32118, all 'SKU: N/A').",
         "evidence": "'offerCount: 24'; 'SKU: N/A' vs sku 32641",
-        "prev": "still"
+        "prev": "partly"
       },
       "e050": {
         "status": "partly",
-        "now": "Unchanged since 10 Dec: /product/affinity-expansion-board/ returns 404, but /product/affinity-smart-heat-manual-expansion-board/ still serves the full Expansion Board page, and the /controls/ FAQ still links to it.",
-        "evidence": "affinity-expansion-board: HTTP 404; manual-expansion-board: H1 'Affinity Smart-Heat® Expansion Board', JSON-LD url '/product/affinity-smart-heat-expansion-board/'; /controls/ FAQ links '/product/affinity-smart-heat-manual-expansion-board/'",
+        "now": "Unchanged since 15 Dec: /product/affinity-expansion-board/ returns 404, but /product/affinity-smart-heat-manual-expansion-board/ still serves the full Expansion Board page.",
+        "evidence": "affinity-expansion-board: HTTP 404; manual-expansion-board: H1 'Affinity Smart-Heat® Expansion Board', JSON-LD url '/product/affinity-smart-heat-expansion-board/'",
         "prev": "partly"
       },
       "e019": {
-        "status": "still",
-        "now": "Home still carries three JSON-LD blocks: the Yoast graph (WebSite/Organization 'Official Bromic Heating'), a '@type General/Other' block named 'Bromic Heating USA' and a second WebSite named 'Bromic Heating USA'. SKU check not repeated.",
-        "evidence": "Block 2 '@type: General/Other', name 'Bromic Heating USA'; Block 3 WebSite 'Bromic Heating USA'; Block 1 WebSite 'Official Bromic Heating'",
+        "status": "partly",
+        "now": "The homepage now carries one Yoast graph only: the 'General/Other' block and the second WebSite named 'Bromic Heating USA' are gone, and one organisation name is used. Product schema SKU still disagrees with the visible 'SKU: N/A'.",
+        "evidence": "Home JSON-LD names only 'Official Bromic Heating'; no 'Bromic Heating USA', no General/Other type; Platinum Gas 'SKU: N/A' vs schema \"sku\":26068, no mpn",
         "prev": "still"
       },
       "e015": {
         "status": "still",
-        "now": "No phone, address or hours on the homepage or About; the phone appears on /talk-to-sales/ only without address or hours; no contactPoint or address in the Organization schema.",
-        "evidence": "Home: no phone/address in header or footer, no contactPoint or address in any JSON-LD block; About only 'regional headquarters in Irvine California'; talk-to-sales '(800) 301-1293'",
+        "now": "No phone, address or hours on the homepage or About; the phone appears on /talk-to-sales/ without address or hours; the Organization schema still has no contactPoint or address.",
+        "evidence": "Home: no contact details, no contactPoint/address in JSON-LD; About 'establishing regional headquarters in Irvine California', 'Headquartered in Sydney, Australia'; talk-to-sales '(800) 301-1293'",
         "prev": "still"
       },
       "e053": {
         "status": "still",
-        "now": "The Coastal spec sheet (October 2026 PDF) still has the SKU and unit typos. The product page lists the correct SKUs.",
-        "evidence": "PDF: 'BH04504122 | BH0450423'; 'BH04506122 | BH0450623   6000 W   160t2'; page: 'BH0450422 (208V)', 'BH0450622 (208V)'",
+        "now": "The Coastal spec sheet (October 2026 PDF) still has the SKU and unit typos; the product page lists the correct SKUs.",
+        "evidence": "PDF: 'BH04504122 | BH0450423'; 'BH04506122 | BH0450623   6000 W   160t2'; page 'BH0450422 (208V)', 'BH0450622 (208V)'",
         "prev": "still"
       },
       "e026": {
         "status": "still",
-        "now": "The listed typos and inconsistencies are all still on the pages.",
-        "evidence": "professionals: alt 'Wendelle Burnette' vs 'Wendell Burnette', 'Principal, Wendelle Burnette Architects'; alt 'Nikhil Burua' vs 'Nikhil Barua'; Print meta 'Print Restaraunt in New York'; restaurants FAQ 'Talk to our expercts'; about 'Bromic Heating Commences operation in Sydney Australia', 'over 50 years of expertise' vs 'over a decade creating patented innovations'; warranty heading 'Service and Labour Responsibility'",
+        "now": "All listed typos and inconsistencies are still on the pages.",
+        "evidence": "professionals: 'Wendelle Burnette Architects', alts 'Wendelle Burnette', 'Nikhil Burua' vs text 'Nikhil Barua'; Print meta 'Print Restaraunt in New York'; restaurants 'Talk to our expercts'; about 'Bromic Heating Commences operation in Sydney Australia', 'over 50 years of expertise' vs 'over a decade creating patented innovations'; warranty heading 'Service and Labour Responsibility'",
         "prev": "still"
       },
       "e028": {
         "status": "still",
-        "now": "The IBS 2026 offer page is still live and in the sitemap. It has no noindex, end date or terms.",
-        "evidence": "H1 'Take Advantage of Our Exclusive IBS 2026 Offer'; datePublished 2026-02-25, dateModified 2026-10-02; no end date or terms",
+        "now": "The IBS 2026 offer page is still live, in the page sitemap, with no noindex seen and no end date or terms.",
+        "evidence": "H1 'Take Advantage of Our Exclusive IBS 2026 Offer'; datePublished 2026-02-25, dateModified 2026-10-02; only 'Unlock your IBS 2026 attendee offer...'",
         "prev": "still"
       },
       "e029": {
         "status": "still",
-        "now": "The closing CTA still sends readers to BBQGuys; the planning guide is a second link.",
-        "evidence": "'BBQGuys Top Rated Patio Heaters Guide' → https://www.bbqguys.com/a/12328/top-rated/outdoor-living/patio-heaters",
+        "now": "The closing CTA still sends readers to BBQGuys; the planning guide is only a banner.",
+        "evidence": "'View the BBQGuys Top Rated Patio Heaters Guide' → https://www.bbqguys.com/a/12328/top-rated/outdoor-living/patio-heaters",
         "prev": "still"
       },
       "e052": {
         "status": "still",
-        "now": "There are still two mounting counts on the same page.",
-        "evidence": "'Available in seven unique mounting options'; 'Available in six versatile wall and ceiling mounting options'",
+        "now": "Both mounting counts are still on the page: seven for the collection (incl. freestanding) and six for the Electric series. The context makes them reconcilable, but a reader still meets two numbers.",
+        "evidence": "'Available in seven unique mounting options including wall, ceiling, and freestanding'; 'Available in six versatile wall and ceiling mounting options'",
         "prev": "still"
       },
       "e054": {
         "status": "still",
         "now": "The collection still says black and white; Graphite, offered on the Select page, is not mentioned.",
-        "evidence": "'Available in black and white'; Select page colours 'Black, Graphite, and White'",
+        "evidence": "Collection 'Available in black and white'; Select 'Available in black, white or graphite'",
         "prev": "still"
       },
       "e056": {
         "status": "still",
-        "now": "The marine warranty is still stated only on the Platinum collection page, as 5 years with no vessel term; the Marine product page has no warranty text at all.",
-        "evidence": "Collection: 'backed by an industry-leading 5-year warranty'; Marine product page: no warranty mention",
+        "now": "The marine warranty is still stated only on the collection page, as 5 years with no vessel term; the Marine product page has no warranty text.",
+        "evidence": "Collection: 'industry-leading 5-year warranty'; Marine product page: no warranty mention",
         "prev": "still"
       },
       "e023": {
         "status": "partly",
-        "now": "The homepage H1 is now descriptive ('Setting the Standard In Outdoor Heating.'), but the app and About H1s are unchanged and /talk-to-sales/ still has two H1s.",
-        "evidence": "Home H1 'Setting the Standard In Outdoor Heating.'; app H1 'Creating Meaningful Connections'; About H1 'The Bromic Difference'; talk-to-sales: two H1s 'Talk to an Expert.'",
-        "prev": "still"
+        "now": "Homepage H1 stays descriptive, but the app and About H1s are unchanged and /talk-to-sales/ still has two H1s.",
+        "evidence": "Home 'Setting the Standard In Outdoor Heating.'; app 'Creating Meaningful Connections'; About 'The Bromic Difference'; talk-to-sales 'Talk to an Expert' twice",
+        "prev": "partly"
       },
       "e024": {
         "status": "still",
-        "now": "The global-site selector still renders as H2/H3/H4 headings on every page checked.",
-        "evidence": "H2 'Are you looking for one of our Global Sites?'; H3 'Select your country below.'; H4 'North America', 'Asia Pacific', 'Europe'",
+        "now": "The global-site selector still renders as H2/H3/H4 headings.",
+        "evidence": "homepage H2 'Are you looking for one of our Global Sites?'; H3 'Select your country below.'; H4 'North America', 'Asia Pacific', 'Europe'",
         "prev": "still"
       },
       "e027": {
         "status": "still",
-        "now": "The gallery sitemap still lists /gallery/private-residence-bromic/ twice and still has three 'tungten' slugs. It has about 175 or more single-image gallery URLs.",
-        "evidence": "'appears twice in a row, with identical lastmod'; /gallery/tungten-electric-residential-new-jersey/, -2/, -3/",
+        "now": "The gallery sitemap still lists /gallery/private-residence-bromic/ twice and still has the three 'tungten' slugs; about 175 single-image gallery URLs were counted in the first part alone.",
+        "evidence": "private-residence-bromic 'appears twice as a <loc> entry'; /gallery/tungten-electric-residential-new-jersey/, -2/, -3/",
         "prev": "still"
       },
       "e051": {
         "status": "still",
-        "now": "Eclipse Electric and the Tungsten recess kit titles still lead with the brand, and the patterns are still mixed across pages.",
-        "evidence": "'Official Bromic Heating - Eclipse Smart-Heat® Electric'; 'Official Bromic Heating - Tungsten Electric Recess Kit'; fascia 'Tungsten Select or Coastal Decorative Fascia |Official Bromic Heating'",
+        "now": "Eclipse Electric and the Tungsten recess kit titles still lead with the brand, and patterns are still mixed (fascia page has '|Official Bromic Heating', Platinum Electric '| Bromic Heating').",
+        "evidence": "'Official Bromic Heating - Eclipse Smart-Heat® Electric'; 'Official Bromic Heating - Tungsten Electric Recess Kit'; 'Tungsten Select or Coastal Decorative Fascia |Official Bromic Heating'",
         "prev": "still"
       },
       "e057": {
         "status": "still",
-        "now": "Technical Resources links no comparison page; /compare-outdoor-heating-systems/ (updated 14 Dec) still compares formats, fuels and collections only, with no specs and no Select or Coastal.",
-        "evidence": "Technical Resources 'Product comparison or \"find your heater\" page: None'; compare page 'no watts, coverage (ft²), voltage, IP rating, or warranty figures'; 'The page contains no tables'",
+        "now": "Technical Resources links no comparison page; /compare-outdoor-heating-systems/ (dateModified 14 Dec) still compares collections and fuels with no specs, no tables and no Select or Coastal.",
+        "evidence": "Technical Resources 'Product comparison or \"find your heater\" page: None linked'; compare page 'gives no watts, coverage (ft²), voltage, IP ratings, or warranty terms', 'No tables'",
         "prev": "still"
       },
       "e030": {
         "status": "still",
-        "now": "Dates are still bulk-stamped: /about-bromic/ keeps 2026-10-02, while /faqs/ and most pages in the page sitemap were re-stamped together on the evening of 14 December.",
-        "evidence": "/about-bromic/ 2021-09-15 / 2026-10-02T23:06:39; /faqs/ 2021-09-24 / 2026-12-14T19:07:25; sitemap lastmods 2026-12-14T17:37 to 22:14 on 15 pages",
+        "now": "Dates are still bulk-stamped: /about-bromic/ keeps 2026-10-02, while /faqs/, /architects-designers/ and /compare-outdoor-heating-systems/ carry 14 December evening stamps.",
+        "evidence": "/about-bromic/ 2021-09-15 / 2026-10-02T23:06:39; /faqs/ 2021-09-24 / 2026-12-14T19:07:25; /architects-designers/ 2026-12-14T18:12:57; compare 2026-12-14T17:37:44",
         "prev": "still"
       },
       "e025": {
         "status": "still",
-        "now": "Erroneous and empty alts remain on all three pages; 'Private: Showroom-Livium Roof Structure' was not seen.",
-        "evidence": "architects-designers 'BBromic Heating Architect Clients - Gensler Logo', 'Residential US Pavillion du Lac', 6 empty; residential 'Sydney Residential-Platinum Electric White', 11 empty; professionals 'Wendelle Burnette', 'Nikhil Burua', 8 empty",
+        "now": "Erroneous and empty alts remain on all four pages; the gallery's 'Private: Showroom-Livium Roof Structure' is back in view.",
+        "evidence": "architects-designers 'BBromic Heating Architect Clients - Gensler Logo', 'Residential US Pavillion du Lac', 7 empty; residential 'Sydney Residential-Platinum Electric White' (twice), 11 empty; professionals 'Wendelle Burnette', 'Nikhil Burua', 7 empty; gallery 'Private: Showroom-Livium Roof Structure', 'Tungsten Electric Eclipse Freestanding – Hyatt Dehradun'",
         "prev": "still"
       },
       "e055": {
         "status": "still",
-        "now": "/outdoor-heaters/electric now returns 404, and the electric hub lives at /collections/outdoor-electric-heaters/. There it still has seven empty-alt images and an empty '##' H2.",
-        "evidence": "/outdoor-heaters/electric HTTP 404; /collections/outdoor-electric-heaters/ 'Empty alt text: 7 images'; 'H2: (empty heading, the bare \"##\" line)'",
+        "now": "/outdoor-heaters/electric still returns 404; at /collections/outdoor-electric-heaters/ the hub still has seven empty-alt images and an empty H2.",
+        "evidence": "/outdoor-heaters/electric HTTP 404; 'Images with empty alt text: 7'; 'Empty H2: a bare ## appears after the Benefits section'",
         "prev": "still"
       },
       "r01": {
         "status": "fixed",
-        "now": "Still fixed: the Mounting Options link goes to a public accessories listing; no wp-admin or staging links in the visible page.",
-        "evidence": "Mounting Options: https://www.bromic.com/outdoor-heaters/?_product_install_type=wall-mounted&_product_type=accessories",
+        "now": "Still fixed: Mounting Options goes to a public accessories listing; no wp-admin or staging links on the page.",
+        "evidence": "https://www.bromic.com/outdoor-heaters/?_product_install_type=wall-mounted&_product_type=accessories",
         "prev": "fixed"
       },
       "r02": {
         "status": "fixed",
-        "now": "/products/ is a product listing again ('Bromic Outdoor Heaters'), and the filtered view behind the built-in hub's Flush Mounted link loads with nine recess kits and fascias.",
-        "evidence": "/products/ title 'Official Bromic Heating | Bromic Outdoor Heaters, Controls and Accessories'; /products/?_product_type=accessories&_product_install_type=flush-mounted lists 'Tungsten Smart-Heat Electric Low-Clearance Recess Kit – 3000W/6000W' … 'Tungsten Electric Recess Kit'",
-        "prev": "still"
+        "now": "/products/ still loads as a product listing, and the built-in hub's Flush Mounted link loads with nine recess kits and fascias.",
+        "evidence": "/products/ title 'Official Bromic Heating | Bromic Outdoor Heaters, Controls and Accessories', first items Platinum Smart-Heat Electric 4500W, Tungsten Smart-Heat Electric Select 6000W; flush-mounted filter lists 'Tungsten Smart-Heat Electric Low-Clearance Recess Kit – 3000W/6000W' … 'Tungsten Electric Recess Kit'",
+        "prev": "fixed"
       },
       "r03": {
         "status": "fixed",
-        "now": "No visible pim.bromic.com links remain on the Series I, Select or Coastal pages; Select's infrared vs radiant FAQ link now points to www.bromic.com.",
-        "evidence": "Select FAQ → https://www.bromic.com/blog/what-is-the-difference-between-an-infrared-heater-and-a-radiant-heater/; Series I and Coastal: no pim.bromic.com URLs",
-        "prev": "partly"
+        "now": "No pim.bromic.com links on the Series I, Select (now /product/tungsten-smart-heat-electric-select/) or Coastal pages; the fix from 15 Dec holds.",
+        "evidence": "Series I, Select, Coastal: 'None found' for pim.bromic.com, pim-stg or 454.agency; links only to bromic.com, configurator.v2.londondynamics.com, YouTube, Google Drive",
+        "prev": "fixed"
       },
       "r04": {
         "status": "fixed",
-        "now": "The page sitemap no longer has any image:loc on pim.bromic.com, and its images are served from www.bromic.com.",
-        "evidence": "'pim.bromic.com: 0'; 'www.bromic.com: roughly 400 image:loc entries'; one shop.bromic.com entry",
-        "prev": "still"
+        "now": "The fix holds: the page sitemap has no image:loc on pim.bromic.com or the staging host, and its images are served from www.bromic.com.",
+        "evidence": "pim.bromic.com: 0; pim-stg: 0; www.bromic.com: about 394 image:loc entries; one shop.bromic.com entry (/about-bromic/)",
+        "prev": "fixed"
       },
       "r05": {
         "status": "partly",
-        "now": "The JSON-LD description now describes the Select/Coastal fascia, but the meta description still describes the Cobalt heater.",
-        "evidence": "Meta: 'The Cobalt Smart-Heat Electric delivers powerful, efficient heating with a durable quartz element.'; JSON-LD: 'designed exclusively for Tungsten Select or Coastal Electric models'",
-        "prev": "still"
+        "now": "The Product JSON-LD describes the Select/Coastal fascia, but the meta description and WebPage JSON-LD description still describe the Cobalt heater.",
+        "evidence": "Meta: 'The Cobalt Smart-Heat Electric delivers powerful, efficient heating with a durable quartz element and stainless steel design.'; Product: 'designed exclusively for Tungsten Select or Coastal Electric models'",
+        "prev": "partly"
       },
       "r06": {
         "status": "still",
-        "now": "Meta description and JSON-LD WebPage name and description still describe the Eclipse Freestanding; the Product schema description is empty.",
+        "now": "Meta description and JSON-LD WebPage name and description still describe the Eclipse Freestanding; the Product schema description is still empty.",
         "evidence": "'Bromic's Eclipse Smart-Heat® Freestanding features an elegant design that brings both light and warmth'; Product description '&nbsp;'",
         "prev": "still"
       },
       "r07": {
         "status": "still",
-        "now": "The FAQ Controls answers still describe the master remote and Smart-Heat Link via RS232. Neither Affinity nor the app is mentioned.",
+        "now": "The five FAQ Controls answers still describe the master remote and the Smart-Heat Link over RS232. Neither Affinity nor the app is mentioned anywhere on /faqs/.",
         "evidence": "'We also offer a master remote to control groups of heaters.'; 'We offer the Bromic Smart-Heat™ Link, which can connect to a building automation system via RS232 plugin.'",
         "prev": "still"
       },
@@ -5139,20 +5260,20 @@
       },
       "r09": {
         "status": "still",
-        "now": "43,000 BTU in the specs and FAQ, 'up to 41,000 BTUs' in the copy.",
-        "evidence": "'The 500 Series delivers 43,000 BTU'; 'Delivers up to 41,000 BTUs directional warmth.'",
+        "now": "43,000 BTU in the specs and FAQ, 'up to 41,000 BTUs' in the overview.",
+        "evidence": "'The 500 Series delivers 43,000 BTU and covers up to 215 ft²'; 'Delivers up to 41,000 BTUs directional warmth.'",
         "prev": "still"
       },
       "r10": {
         "status": "partly",
-        "now": "Spec table and FAQ both say IPX5; the overview still says IPX4.",
-        "evidence": "'IP Rating IPX5'; FAQ 'IPX5'; overview 'with an IPX4 rating for outdoor use'",
+        "now": "Spec table and FAQ both say IPX5; the 'Designed for the Elements' copy still says IPX4.",
+        "evidence": "'IP Rating IPX5'; FAQ 'IPX5'; 'with an IPX4 rating for outdoor use'",
         "prev": "partly"
       },
       "r11": {
         "status": "still",
-        "now": "Control Options still name the 'Bromic Heating App'.",
-        "evidence": "'Affinity Smart-Heat® Eclipse 1CH Controller; Bromic Heating App'",
+        "now": "Control Options and the FAQ still name the 'Bromic Heating App'.",
+        "evidence": "'Affinity Smart-Heat® Eclipse 1CH Controller; Bromic Heating App'; FAQ '…through the Bromic Heating App.'",
         "prev": "still"
       },
       "r12": {
@@ -5163,154 +5284,220 @@
       },
       "r13": {
         "status": "still",
-        "now": "The FAQ still says consumption figures are in the specifications, but the specs give only watts and amps.",
-        "evidence": "FAQ 'product specifications for each Platinum heater model'; specs '18.8 A (220–240V); 21.6 A (208V)', no consumption figures",
+        "now": "The FAQ still says consumption figures are in the specifications, but the specs give only watts and rated current.",
+        "evidence": "FAQ 'Specific energy consumption figures can be found in the product specifications for each Platinum heater model'; specs '18.8 A (220–240V); 21.6 A (208V)', no consumption figures",
         "prev": "still"
       },
       "r14": {
         "status": "still",
         "now": "Talk to Sales still has two H1s.",
-        "evidence": "'H1 headings: 2 total, both reading \"Talk to an Expert.\"'",
+        "evidence": "Two H1s, both 'Talk to an Expert'",
         "prev": "still"
       },
       "r15": {
         "status": "partly",
-        "now": "Coastal cards have a first image (the second slot is empty). The Eclipse Electric, Eclipse Freestanding and Tungsten Freestanding cards still have an empty src. 41 of 53 cards have no image at all.",
-        "evidence": "'Cards with empty src (41)'; 'Eclipse Smart-Heat® Electric 2900W: empty'; 'Tungsten Smart-Heat® Freestanding: empty'; 'Eclipse Smart-Heat® Freestanding 2900W: empty'",
+        "now": "Unchanged from 15 Dec: the Coastal cards have a first image but an empty second slot; Eclipse Electric, Eclipse Freestanding and Tungsten Freestanding cards still have empty image sources. 41 of 53 cards have no primary image.",
+        "evidence": "'Eclipse Smart-Heat Electric 2900W: empty (both images)'; 'Tungsten Smart-Heat Freestanding: empty (both images)'; '41 have an empty src and 12 have a filename'",
         "prev": "partly"
       },
       "r16": {
         "status": "still",
-        "now": "All three misspelled slugs remain, and so does the 'starbuck-reserve' slug.",
+        "now": "All three misspelled slugs remain, as does 'starbuck-reserve'.",
         "evidence": "/gallery/eclipse-pendent-paris-grill/; /gallery/eclipse-electric-marriot/; /gallery/tungsten-electric-louisian-purchase/; /gallery/tungsten-freestanding-starbuck-reserve-greenwich/",
         "prev": "still"
       },
       "r17": {
         "status": "still",
         "now": "Neither Technical Resources nor the BIM page lists any Select or Coastal cut sheet, manual or Revit/CAD file.",
-        "evidence": "Technical Resources: 'Select, Coastal, or Series II: None of these words appear'; BIM page product lines 'Eclipse, Platinum, Tungsten, Cobalt, and Affinity'",
-        "prev": "new"
+        "evidence": "Technical Resources 'No Select or Coastal documents'; BIM page lines Eclipse, Platinum, Tungsten (Gas, Electric, Freestanding), Cobalt, Affinity; 'Select, Coastal, or Series II files: None'",
+        "prev": "still"
       },
       "r18": {
         "status": "still",
-        "now": "The built-in hub, which has moved to /collections/built-in/ (the old /outdoor-heaters/built-in/ returns 404), still shows the Cobalt card on the query-string URL. Tungsten Select and Coastal are still not listed.",
-        "evidence": "'Cobalt Smart-Heat™ Electric' -> https://www.bromic.com/?post_type=product&p=39648 (404); 'Neither Tungsten Select nor Coastal appears'",
-        "prev": "new"
+        "now": "Judged at /collections/built-in/ (the old URL now redirects to /outdoor-heaters/). The Cobalt card is still there on the query-string URL, which returns 404, and Tungsten Select and Coastal are still not listed.",
+        "evidence": "'Cobalt Smart-Heat™ Electric: https://www.bromic.com/?post_type=product&p=39648' (HTTP 404); 'Tungsten Select and Coastal are not listed'",
+        "prev": "still"
       },
       "r19": {
         "status": "still",
-        "now": "No product catalogue is listed on Technical Resources; the only 2026 file there is the Tungsten Gas manual.",
-        "evidence": "'Product catalog/catalogue: None listed'; https://www.bromic.com/wp-content/uploads/2026/05/Manual-Tungsten-Gas-V2.3.pdf",
-        "prev": "new"
+        "now": "No product catalogue is listed on Technical Resources; the only 2026 file is the Tungsten Gas manual.",
+        "evidence": "'2026 catalogue: No. The only 2026-dated file is the Tungsten Gas manual (V2.3)'; https://www.bromic.com/wp-content/uploads/2026/05/Manual-Tungsten-Gas-V2.3.pdf",
+        "prev": "still"
       },
       "r20": {
         "status": "still",
-        "now": "The labels in the 2300 W block are still swapped, and the block still lists the Manual Wall Switch.",
-        "evidence": "2300 W: 'Control Options IPX5'; 'IP Rating Affinity Smart-Heat® On/Off Controller; Affinity Dimmer; Manual Wall Switch'",
-        "prev": "new"
+        "now": "The labels in the Marine 2300 W block are still swapped: Control Options shows the IP rating and IP Rating shows the controls.",
+        "evidence": "2300 W: 'Control Options IPX5'; 'IP Rating Affinity Smart-Heat® On/Off Controller; Affinity Dimmer; …'",
+        "prev": "still"
       },
       "r21": {
         "status": "still",
-        "now": "The 2000W still lists Black SKUs only, and the 3000W now also lists Black only, while 6000W and 4000W list Black, Graphite and White.",
-        "evidence": "2000W 'BH0440222 (208V); BH0440212 (240V); BH0440232 (277V)' (Black only); 3000W 'BH0440322 (208V); BH0440312 (240V); BH0440332 (277V)' (Black only)",
-        "prev": "new"
+        "now": "2000W and 3000W still list Black SKUs only, while 6000W and 4000W list Black, Graphite and White.",
+        "evidence": "2000W 'BH0440222/BH0440212/BH0440232' (Black only); 3000W 'BH0440322/BH0440312/BH0440332' (Black only)",
+        "prev": "still"
       },
       "r22": {
         "status": "still",
-        "now": "/builders/ still promises On/Off remotes and lists the Manual Wall Switch among controls; the app is not mentioned.",
-        "evidence": "'With options ranging from simple On/Off remotes and dimmer controls...'; 'Manual Wall Switch' → https://www.bromic.com/product/manual-wall-switch/",
-        "prev": "new"
+        "now": "/builders/ still promises 'On/Off remotes' and never mentions the Bromic Smart-Heat app; the controls listed are the Affinity Dimmer, Eclipse, Expansion Board and On/Off.",
+        "evidence": "'With options ranging from simple On/Off remotes and dimmer controls...'; no app mention",
+        "prev": "still"
       },
       "r23": {
         "status": "still",
-        "now": "All seven thank-you pages and both lp- pages are still in the page sitemap.",
+        "now": "All seven thank-you pages and both lp- pages are still submitted in the page sitemap.",
         "evidence": "/ce-thank-you/, /customer-support-thank-you/, /sustainable-design-principles-thank-you/, /outdoor-lookbook-thank-you/, /outdoor-heating-guide-thank-you/, /podcast-thank-you/, /restaurant-outdoor-heating-planning-guide-thank-you/, /lp-architects-designers/, /lp-builders/",
-        "prev": "new"
+        "prev": "still"
       },
       "r24": {
         "status": "still",
-        "now": "All eight 'Shop by' headings are still empty. The page has no comparison table or FAQ, and its intro is generic rather than an answer.",
-        "evidence": "'Shop by Fuel' ... 'Shop by Color' - 'None have content'; 'Spec or comparison table: No'; 'FAQ section: No'",
-        "prev": "new"
+        "now": "All eight 'Shop by' headings are still empty, and there is still no comparison table, FAQ or answer-first intro.",
+        "evidence": "'Fuel, Installation, Collection, Product Type, Price, Power, Heat Output, and Color. None has any content under it.'; intro 'Bromic is the global leader in outdoor heating solutions.'",
+        "prev": "still"
       },
       "r25": {
         "status": "still",
-        "now": "The blog index still has no meta description, and no card shows an author or date.",
-        "evidence": "No meta description; WebSite schema 'description' empty; no date or byline on any card",
-        "prev": "new"
+        "now": "No meta description on the blog index, and no card shows an author or date.",
+        "evidence": "No meta description; WebSite schema \"description\":\"\"; no date or byline on any card",
+        "prev": "still"
       },
       "r26": {
         "status": "still",
-        "now": "The meta description is still scraped section text ending in a stray ampersand. The H1 still differs from the title, and the page is still in the sitemap.",
-        "evidence": "description 'Bromic Outdoor Heaters Free Design Service As Seen On Explore Our Collections Talk To A Bromic Expert ... Gallery &'; title 'Premium Outdoor Heaters | Official Bromic Heating'; H1 'Bromic Outdoor Heaters'; breadcrumb 'Paid Social LP Version 4'",
-        "prev": "new"
+        "now": "The meta description is still scraped section text ending in a stray ampersand; the H1 still differs from the title, and the page is still in the page sitemap with no noindex seen.",
+        "evidence": "description ends 'Talk To A Bromic Expert What Our Customers Are Saying Gallery &'; title 'Premium Outdoor Heaters | Official Bromic Heating'; H1 'Bromic Outdoor Heaters'; breadcrumb 'Premium Outdoor Heaters (Paid Social LP Version 4)'",
+        "prev": "still"
       },
       "r27": {
         "status": "still",
-        "now": "The link moved with the hub to a new malformed path, which still returns 404.",
-        "evidence": "'Ceiling Mounted' -> https://www.bromic.com/collections/built-in/products/?_product_type=accessories&_product_install_type=ceiling-mounted (HTTP 404)",
-        "prev": "new"
+        "now": "The 'Ceiling Mounted' link on /collections/built-in/ still points to a malformed path that returns 404.",
+        "evidence": "-> https://www.bromic.com/collections/built-in/products/?_product_type=accessories&_product_install_type=ceiling-mounted (HTTP 404)",
+        "prev": "still"
       },
       "r28": {
         "status": "still",
-        "now": "/blog/page/2/ still loads with 9 more posts but neither it nor the index shows any pagination links or dates.",
-        "evidence": "/blog/page/2/: 9 cards, first 'Elevating Outdoor Living: The Future of Comfort and Design', 'Do Infrared Heaters Work Outdoors?'; no pagination controls",
-        "prev": "new"
+        "now": "/blog/page/2/ still loads with 9 more posts, but neither it nor the index has pagination, category links or dates.",
+        "evidence": "/blog/page/2/: 'Elevating Outdoor Living: The Future of Comfort and Design', 'Do Infrared Heaters Work Outdoors?'; no pagination controls",
+        "prev": "still"
       },
       "r29": {
         "status": "still",
-        "now": "The Select 3000W card still shows the 6 kW image, and the 2000W card still shows the 4 kW image.",
-        "evidence": "3000W -> 'Black-Triangle-6-kw-600x600.jpg' ('same file as the 6000W card'); 2000W -> 'Black-Triangle-4-kw-600x600.jpg'",
+        "now": "The Select 3000W card still uses the 6 kW image and the 2000W card the 4 kW image.",
+        "evidence": "3000W -> 'Black-Triangle-6-kw-600x600.jpg' (same as 6000W); 2000W -> 'Black-Triangle-4-kw-600x600.jpg' (same as 4000W)",
+        "prev": "still"
+      },
+      "r30": {
+        "status": "partly",
+        "now": "Three of the four old hub URLs now resolve, but only /outdoor-heaters/freestanding/ lands on its /collections/ equivalent; /outdoor-heaters/built-in/ and /outdoor-heaters/outdoor-gas-heaters/ land on the generic /outdoor-heaters/ list, and /outdoor-heaters/electric still returns 404. /collections/ still links the old built-in and freestanding URLs.",
+        "evidence": "/outdoor-heaters/freestanding/ -> page URL 'https://www.bromic.com/collections/freestanding/'; /outdoor-heaters/built-in/ and /outdoor-heaters/outdoor-gas-heaters/ -> title 'Official Bromic Heating | Bromic Outdoor Heaters...', page URL https://www.bromic.com/outdoor-heaters/; /outdoor-heaters/electric HTTP 404",
+        "prev": "new"
+      },
+      "r31": {
+        "status": "fixed",
+        "now": "The homepage 'Explore Now' now goes to the clean Select URL, which loads; the old -2 URL still returns 404 (no 301 seen).",
+        "evidence": "'Explore Now' → /product/tungsten-smart-heat-electric-select/?attribute_pa_power=6000w (H1 'Tungsten Smart-Heat® Electric Select', '$923.00 – $1,309.00'); /product/tungsten-smart-heat-electric-select-2/ = HTTP 404",
+        "prev": "new"
+      },
+      "r32": {
+        "status": "still",
+        "now": "/outdoor-heaters/ still links to no category hub. /collections/ still links only built-in and freestanding, and on the old /outdoor-heaters/ URLs; there are no gas, electric, wall, ceiling or flush hub links.",
+        "evidence": "/outdoor-heaters/ 'Product links all point to /product/ pages'; /collections/ links only 'https://www.bromic.com/outdoor-heaters/built-in/' and '.../outdoor-heaters/freestanding/'; 'no links to gas, electric, wall, ceiling, flush'",
+        "prev": "new"
+      },
+      "r33": {
+        "status": "still",
+        "now": "Under Freestanding, Tungsten and Eclipse still both link to the freestanding hub. That old /outdoor-heaters/freestanding/ URL now loads (canonical /collections/freestanding/) instead of 404, but neither entry reaches its own page.",
+        "evidence": "Tungsten → https://www.bromic.com/outdoor-heaters/freestanding/; Eclipse → https://www.bromic.com/outdoor-heaters/freestanding/; that page H1 'Outdoor Freestanding Heaters'",
+        "prev": "new"
+      },
+      "r34": {
+        "status": "still",
+        "now": "The Affinity Dimmer is still said to work with Cobalt, Tungsten Select and Coastal are still not named, and the compatibility chart still has no Cobalt row (only 'Tungsten Electric 2000W/3000W/4000W or 6000W').",
+        "evidence": "'for compatible Bromic Platinum, Tungsten, and Cobalt electric heaters'; chart rows Platinum Gas, Tungsten Gas, Platinum Electric, Tungsten Electric, Eclipse Electric 2900W; no 'Select' or 'Coastal'",
+        "prev": "new"
+      },
+      "r35": {
+        "status": "still",
+        "now": "The Eclipse Electric FAQ still recommends the Eclipse Dimmer Controller and a remote, while the overview says the Affinity controller is sold separately.",
+        "evidence": "FAQ 'We recommend pairing the Eclipse built-in Electric heater with our Eclipse Dimmer Controller and remote'; 'using the up or down arrows on the remote'; overview 'Add the Affinity Controller (sold separately) for app-based control.'",
+        "prev": "new"
+      },
+      "r36": {
+        "status": "still",
+        "now": "The current row is still labelled 220-240V while giving 208, 240 and 277 V values.",
+        "evidence": "'Rated Current (220-240V)': '28.85 A (208V); 25 A (240V); 21.66 A (277V)'",
+        "prev": "new"
+      },
+      "r37": {
+        "status": "still",
+        "now": "Mounting heights still differ by model; unconfirmed against the spec sheet. Coastal shows the same 8–12 ft (6000W) and 8–10 ft (4000W).",
+        "evidence": "Select '8–12 ft recommended' (6000W), '8–10 ft' (4000W), '8–9 ft' (3000W, 2000W)",
+        "prev": "new"
+      },
+      "r38": {
+        "status": "still",
+        "now": "18 of the 27 Revit/CAD downloads are still served from Google Drive; 9 are on www.bromic.com.",
+        "evidence": "e.g. https://drive.google.com/uc?export=download&id=1iT7oVGwopjQQVGx3quWeSrFVqC8b3wPA; Cobalt and all three Affinity files on drive.google.com",
+        "prev": "new"
+      },
+      "r39": {
+        "status": "still",
+        "now": "The slug that repeats the product name and carries the photo file code is still in the gallery sitemap.",
+        "evidence": "/gallery/tungsten-electric-tungsten-freestanding-strx_230222_bromic_dc-1/",
+        "prev": "new"
+      },
+      "r40": {
+        "status": "still",
+        "now": "Woods Bagot is still labelled a superyacht client and Perkins&Will still carries a stray backslash; a further alt text now reads 'BBromic'.",
+        "evidence": "'Bromic Heating Superyacht and Cruise Ships Client - Woods Bagot Logo'; 'Perkins\\\\&Will Logo'; 'BBromic Heating Architect Clients - Gensler Logo'",
         "prev": "new"
       }
     },
     "priorities": {
       "p01": {
-        "status": "partly",
-        "now": "Much moved: the controls catalogue, BIM page files, homepage images and page-sitemap images are now on www.bromic.com. Every page's Yoast @graph still names the staging host for WebSite, Organization, logo and search.",
-        "evidence": "/controls/ catalogue https://www.bromic.com/wp-content/uploads/2026/08/Bromic-affinity-smart-heat-control-system-2026.pdf; page-sitemap 394 images on www.bromic.com, 0 on pim/pim-stg; JSON-LD \"url\":\"https://us.pim-stg.454.agency/\", urlTemplate 'https://us.pim-stg.454.agency/?s={search_term_string}'",
+        "status": "fixed",
+        "now": "The staging host is gone from the structured data: WebSite, Organization, logo and search now name www.bromic.com on every page checked (home, /controls/, /technical-resources/, a blog post, a product page), and every Technical Resources download is on www.bromic.com. 301s from the old staging file URLs and crawler blocking of the staging host were not testable from here.",
+        "evidence": "JSON-LD url 'https://www.bromic.com/', urlTemplate 'https://www.bromic.com/?s={search_term_string}', logo https://www.bromic.com/wp-content/uploads/sites/2/2021/09/bromic-logo.png; Technical Resources: 0 links on pim-stg.454.agency or pim.bromic.com",
         "prev": "partly"
       },
       "p02": {
         "status": "partly",
-        "now": "Select now has the clean slug (old -2 URL 404s, no redirect) and IPX5 in the table, but weights are still 22/19.8 lb, there is no warranty or tilt, Series I is unlabelled and the Tungsten collection lists neither Select nor Coastal.",
-        "evidence": "/…-select/ live, /…-select-2/ 404; 'Weight 22 lb'; no 'warranty'/'tilt'; collection: 'Tungsten Smart-Heat® Electric / Freestanding / Gas'",
+        "now": "Select has the clean slug (old -2 URL 404s, no redirect) and IPX5 in the table, but weights are still 22/19.8 lb, there is no warranty or tilt, Series I is unlabelled and the Tungsten collection lists neither Select nor Coastal.",
+        "evidence": "'Weight 22 lb'; no 'warranty'/'tilt'; collection: 'Tungsten Smart-Heat® Electric / Freestanding / Gas'",
         "prev": "partly"
       },
       "p03": {
         "status": "still",
-        "now": "The wall switch is still offered on /controls/ and /builders/, the app is still named several ways, the editor note is live and scenes are not explained.",
-        "evidence": "/controls/ 'When smart controls aren’t required, the Manual Wall Switch Series provides dependable on/off operation'; 'Bromic Smat-Heat App'; app page '[be sure to link to the switches]'",
+        "now": "Judged apart from the switch: /controls/ no longer names the legacy wireless controls and says Affinity is app-based with no physical remote, but the app is still named four ways, the editor note is live, scenes are not explained and the Dimmer is still said to work with Cobalt, with no mention of Select or Coastal.",
+        "evidence": "/controls/ 'App based only and do not ship with a physical remote'; 'Bromic Smat-Heat App', 'Bromic APP'; 'compatible Bromic Platinum, Tungsten, and Cobalt electric heaters'; app page '[be sure to link to the switches]'",
         "prev": "still"
       },
       "p04": {
         "status": "still",
-        "now": "The fact conflicts checked today are unchanged: the Marine FAQ still says 314 stainless against AISI 316 in the overview, and Tungsten Gas still uses 300/500 Series naming with 43,000 BTU and an 'up to 41,000 BTUs' line. Other fact-check rows were not re-read in this part.",
-        "evidence": "Marine FAQ 'made from premium 314 stainless steel'; Overview 'AISI 316 marine-grade stainless steel'; Tungsten Gas '500 Series – 43,000 BTU', '300 (25MJ)' / '500 (42MJ)', 'Delivers up to 41,000 BTUs'",
+        "now": "Both fact conflicts re-read today are unchanged: the Marine FAQ still says 314 stainless against 316 in the overview, and Tungsten Gas still uses 300/500 Series naming with 43,000 BTU beside an 'up to 41,000 BTUs' line. Other fact-check rows were not re-read in this part.",
+        "evidence": "Marine FAQ 'made from premium 314 stainless steel'; overview 'AISI 316 marine-grade stainless steel'; Tungsten Gas '500 Series – 43,000 BTU', '300 (25MJ)' / '500 (42MJ)', 'Delivers up to 41,000 BTUs'",
         "prev": "still"
       },
       "p05": {
         "status": "still",
-        "now": "The page sitemap still submits thank-you pages, variants, paid LPs, /bestbuy/, /ibs-2026-offer/, /electric-old/ and both BIM URLs. robots.txt still has no Sitemap line. The pim.bromic.com image entries are gone (r04).",
-        "evidence": "sitemap lists /design-your-space-thank-you-v3/, /talk-to-sales-mobile/, /builders-lp-a/, /electric-old/; robots.txt 'User-agent: * Disallow: /wp-admin/ Allow: /wp-admin/admin-ajax.php'",
+        "now": "The page sitemap still submits the thank-you pages, variants, paid LPs, /bestbuy/, /ibs-2026-offer/, /electric-old/ and both BIM URLs; robots.txt still has no Sitemap line. No pim.bromic.com image entries remain.",
+        "evidence": "all 13 named URLs listed as <loc>; robots.txt 'User-agent: * Disallow: /wp-admin/ Allow: /wp-admin/admin-ajax.php'",
         "prev": "still"
       },
       "p06": {
         "status": "still",
-        "now": "/faqs/ and the hubs still carry no FAQPage. /outdoor-heaters/ has a generic intro but no answer-first copy, comparison table or FAQ. Product schema and blog bylines were not re-checked today.",
-        "evidence": "/faqs/ 'FAQPage is not present'; /outdoor-heaters/ intro 'Bromic is the global leader in outdoor heating solutions.', 'Spec or comparison table: No', 'FAQ section: No'",
+        "now": "/faqs/ and the hubs still carry no FAQPage. /outdoor-heaters/ still opens with a generic line and has no comparison table or FAQ. Product schema and blog bylines were not re-checked.",
+        "evidence": "/faqs/ no FAQPage; /outdoor-heaters/ intro 'Bromic is the global leader in outdoor heating solutions.'; no comparison table, no FAQ section",
         "prev": "still"
       },
       "p07": {
         "status": "still",
-        "now": "/where-to-buy/ is still 404, product pages offer only Talk to Sales and View it in 3D, the homepage shows no phone or hours (the phone is only on Talk to Sales, with no hours), and the warranty page still has no Select, Coastal or Series II row.",
-        "evidence": "Warranty 'Tungsten Electric | 2 years Heater (7 years on Heating Elements)'; homepage 'Phone number or opening hours: Neither is shown'; talk-to-sales '(800) 301-1293', 'Hours: None listed'",
+        "now": "The homepage shows no phone or hours and the Organization schema has no telephone or address; the phone is only on Talk to Sales, with no hours; the warranty page still has no Select, Coastal or Series II row.",
+        "evidence": "homepage 'no phone number or hours', Organization 'only name, alternateName, url, logo, image, and sameAs'; talk-to-sales '(800) 301-1293', 'No business hours'; warranty 'Tungsten Electric | 2 years Heater (7 years on Heating Elements)'",
         "prev": "still"
       },
       "p08": {
         "status": "partly",
-        "now": "/products/ now loads again, and the blog post has no pim.bromic.com body links, but Cobalt and the built-in hub's query-string link still return 404 and /collections/ still links Cobalt.",
-        "evidence": "/products/ loads, H1 'Bromic Outdoor Heaters'; /product/cobalt-smart-heat-electric/ = HTTP 404; /?post_type=product&p=39648 = HTTP 404",
+        "now": "/products/ still loads and the blog post has no pim.bromic.com links, but the Cobalt product page and the query-string Cobalt link still return 404, and /collections/ still links Cobalt.",
+        "evidence": "/products/ H1 'Bromic Outdoor Heaters'; /product/cobalt-smart-heat-electric/ = HTTP 404; /?post_type=product&p=39648 = HTTP 404",
         "prev": "partly"
       },
       "p09": {
@@ -5321,135 +5508,905 @@
       },
       "p10": {
         "status": "still",
-        "now": "bromic.com.au robots.txt still disallows 32 AI and other crawlers from the whole site and sets ai-train=no.",
-        "evidence": "GPTBot, ClaudeBot, anthropic-ai, CCBot, Google-Extended, GoogleOther, Google-CloudVertexBot 'Disallow: /'; 'Content-Signal: search=yes,ai-train=no,use=reference'",
+        "now": "bromic.com.au robots.txt still gives GPTBot, ClaudeBot, CCBot, Google-Extended, GoogleOther and about 30 other crawlers 'Disallow: /' and sets ai-train=no.",
+        "evidence": "Per-bot groups 'Disallow: /'; 'Content-Signal: search=yes,ai-train=no,use=reference'",
         "prev": "still"
       }
     },
     "new": [
       {
-        "severity": "high",
-        "area": "technical",
-        "url": "https://www.bromic.com/outdoor-heaters/built-in/ ; /outdoor-heaters/electric ; /outdoor-heaters/outdoor-gas-heaters/ ; /collections/",
-        "finding": "The category hubs moved to /collections/<hub>/, but the old /outdoor-heaters/ hub URLs now return 404 with no redirect. The new /collections/ page itself links to the dead built-in URL.",
-        "evidence": "/outdoor-heaters/built-in/, /outdoor-heaters/electric and /outdoor-heaters/outdoor-gas-heaters/ return HTTP 404; sitemap now lists /collections/built-in/, /collections/outdoor-electric-heaters/, /collections/outdoor-gas-heaters/ etc.; /collections/ links 'https://www.bromic.com/outdoor-heaters/built-in/' and 'https://www.bromic.com/outdoor-heaters/freestanding/'",
-        "fix": "301 every old /outdoor-heaters/<hub>/ URL to its /collections/ equivalent. Update the links on /collections/ and elsewhere to the new URLs.",
-        "topic": "p08",
-        "id": "r30"
-      },
-      {
-        "severity": "high",
-        "area": "technical",
-        "url": "https://www.bromic.com/",
-        "finding": "The homepage's Tungsten Select 'Explore Now' link goes to the old -2 URL, which now returns 404 since Select moved to its clean slug.",
-        "evidence": "Homepage 'Explore Now' → /product/tungsten-smart-heat-electric-select-2/ HTTP 404; /product/tungsten-smart-heat-electric-select/ loads ('$923.00 – $1,309.00')",
-        "fix": "Point the homepage link at /product/tungsten-smart-heat-electric-select/ and 301 the -2 URL to it.",
-        "topic": "p02",
-        "id": "r31"
-      },
-      {
         "severity": "medium",
-        "area": "seo",
-        "url": "https://www.bromic.com/outdoor-heaters/",
-        "finding": "The main shop hub has no links to the category hubs (gas, electric, built-in, freestanding). /collections/ links only built-in and freestanding, with no gas, electric, wall, ceiling or flush hub links.",
-        "evidence": "/outdoor-heaters/: 'The page contains no links to gas, electric, built-in, or freestanding category hubs'; /collections/: 'no links for gas, electric, wall, ceiling, or flush hubs'",
-        "fix": "Link every /collections/ hub from /outdoor-heaters/ and /collections/.",
-        "topic": "p08",
-        "id": "r32"
+        "area": "accuracy",
+        "url": "https://www.bromic.com/product/tungsten-smart-heat-electric-select/",
+        "finding": "The Select page links the 2021 Tungsten Electric installation manual, while Coastal links an October 2026 manual.",
+        "evidence": "Select: 'Installation Manual' → /wp-content/uploads/2021/08/Tungsten_Electric_InstructionManual_English.pdf; Coastal: /wp-content/uploads/2026/10/Tungsten_Electric_InstructionManual_English-1.pdf",
+        "fix": "Link the current Series II manual on Select (and confirm the 2026 manual covers Select).",
+        "topic": "p02",
+        "id": "r41"
       },
       {
         "severity": "low",
-        "area": "ux",
-        "url": "https://www.bromic.com/collections/",
-        "finding": "Under Freestanding, the Tungsten and Eclipse entries both link to the same freestanding category page, not to their own collection or product pages.",
-        "evidence": "Tungsten → https://www.bromic.com/outdoor-heaters/freestanding/; Eclipse → https://www.bromic.com/outdoor-heaters/freestanding/",
-        "fix": "Link each to its own freestanding product or collection page.",
-        "topic": "p08",
-        "id": "r33"
+        "area": "accuracy",
+        "url": "https://www.bromic.com/product/tungsten-smart-heat-gas/",
+        "finding": "The Tungsten Gas spec table labels electrical current 'Rated Current (220-240V)' on a US page: the 500 Series shows the label with no value, and the 300 Series shows it beside '110V / 2A'.",
+        "evidence": "500 Series 'Rated Current (220-240V)' with no value; 300 Series '110V / 2A' under the same 220-240V label",
+        "fix": "Use the US supply voltage and current from the Product team's data for each model, or remove the empty row.",
+        "topic": "p04",
+        "id": "r42"
       },
       {
         "severity": "low",
         "area": "accuracy",
         "url": "https://www.bromic.com/controls/",
-        "finding": "The controls page says the Affinity Dimmer works with the discontinued Cobalt heater, does not name Tungsten Select or Coastal, and has no Cobalt row in its own compatibility chart.",
-        "evidence": "Affinity Dimmer Series compatible with 'Bromic Platinum, Tungsten, and Cobalt electric heaters'; no Cobalt row in the Affinity Compatibility Chart",
-        "fix": "Name the current ranges (Tungsten Select and Coastal, Platinum). Drop Cobalt, or label it the previous range.",
+        "finding": "The Affinity compatibility chart on /controls/ uses the legacy '300 or 500' series naming for the gas heaters.",
+        "evidence": "chart rows 'Platinum Gas 300 or 500' and 'Tungsten Gas 300 or 500'",
+        "fix": "Name the gas models by their current names and outputs, as on the product pages once corrected.",
         "topic": "p04",
-        "id": "r34"
-      },
-      {
-        "severity": "low",
-        "area": "accuracy",
-        "url": "https://www.bromic.com/product/eclipse-smart-heat-electric/",
-        "finding": "The Eclipse Electric FAQ still promises a dimmer controller and remote, while the overview says the Affinity controller is sold separately and the Freestanding page says there is no wireless remote.",
-        "evidence": "FAQ: 'our Eclipse Dimmer Controller and remote to precisely adjust both the temperature and lighting output'; overview: 'Add the Affinity Controller (sold separately) for app-based control.'",
-        "fix": "Rewrite the FAQ around the Affinity Eclipse controller and the Bromic Smart-Heat app, with no remote.",
-        "topic": "p04",
-        "id": "r35"
-      },
-      {
-        "severity": "low",
-        "area": "accuracy",
-        "url": "https://www.bromic.com/product/tungsten-smart-heat-electric-select/",
-        "finding": "The Select spec table labels current as 'Rated Current (220-240V)' while the values are for 208 V, 240 V and 277 V.",
-        "evidence": "'Rated Current (220-240V): 28.85 A (208V); 25 A (240V); 21.66 A (277V)'",
-        "fix": "Label the row 'Rated Current' (or by US voltage) and check the values against the Select spec sheet.",
-        "topic": "p04",
-        "id": "r36"
-      },
-      {
-        "severity": "low",
-        "area": "accuracy",
-        "url": "https://www.bromic.com/product/tungsten-smart-heat-electric-select/",
-        "finding": "Select mounting height differs by model in a way the 10 Dec page did not show: 6000W now 8–12 ft.",
-        "evidence": "Mounting Height '8–12 ft recommended' (6000W), '8–10 ft recommended' (4000W), '8–9 ft recommended' (3000W, 2000W)",
-        "fix": "Confirm each model's mounting height against the Select spec sheet and manual.",
-        "topic": "p02",
-        "id": "r37"
+        "id": "r43"
       },
       {
         "severity": "low",
         "area": "technical",
-        "url": "https://www.bromic.com/access-bim-files/",
-        "finding": "18 of 27 Revit/CAD downloads are served from Google Drive rather than bromic.com.",
-        "evidence": "e.g. https://drive.google.com/uc?export=download&id=1iT7oVGwopjQQVGx3quWeSrFVqC8b3wPA; '9 files are on www.bromic.com, 18 are on drive.google.com'",
-        "fix": "Host the Revit families on www.bromic.com/wp-content/uploads so downloads do not depend on a personal or shared Drive.",
-        "topic": "p01",
-        "id": "r38"
-      },
-      {
-        "severity": "low",
-        "area": "seo",
-        "url": "https://www.bromic.com/gallery-sitemap.xml",
-        "finding": "One gallery slug repeats the product name and carries a photo file code.",
-        "evidence": "/gallery/tungsten-electric-tungsten-freestanding-strx_230222_bromic_dc-1/",
-        "fix": "Rename it to a descriptive slug and add a 301.",
-        "topic": "p05",
-        "id": "r39"
-      },
-      {
-        "severity": "low",
-        "area": "content",
-        "url": "https://www.bromic.com/architects-designers/",
-        "finding": "Client-logo alt texts are mislabelled or escaped.",
-        "evidence": "'Bromic Heating Superyacht and Cruise Ships Client - Woods Bagot Logo' on the architects page; 'Perkins\\&Will Logo' with a stray backslash",
-        "fix": "Correct the alt texts in the media library.",
-        "topic": "p05",
-        "id": "r40"
+        "url": "https://www.bromic.com/blog/do-patio-heaters-work/",
+        "finding": "Several images in the post have an empty src and will show as broken, including the Tungsten Electric and Tungsten Portable image.",
+        "evidence": "'Tungsten Electric and Tungsten Portable' image with empty source; blank '![]()' images in the body",
+        "fix": "Re-link the images in the post to files in the media library, or remove them.",
+        "topic": "p08",
+        "id": "r44"
       }
     ],
-    "intro": "Third re-check of every finding as of 15 December 2026: the 83 from 3 December, the 16 found on 8 December, the 13 found on 10 December (now kept as findings) and the ten priorities. Each shows its status today beside its status on 10 December. Assignments and notes stay with their findings.",
-    "headline": "Three More Fixes Since 10 December: 98 Still Open, 19 Partly Fixed, 11 New Issues",
+    "intro": "Fourth re-check of every finding as of 16 December 2026: the findings from 3, 8 and 10 December, the 11 found on 15 December (now kept as findings) and the ten priorities. The manual wall switch and where to buy are no longer tracked (owner, 16 December). Each item shows its status today beside its status on 15 December. Assignments and notes stay with their findings.",
+    "headline": "The Staging Host Is Gone: 8 Fixed, 20 Partly Fixed, 100 Still Open, 4 New Issues",
     "summary": [
-      "Of 122 tracked findings and priorities, 5 are fixed, 19 partly fixed and 98 still open (10 December: 2 fixed, 15 partly, 92 still, of 109).",
-      "Fixed since 10 December: /products/ is a product listing again and its filtered views load (r02); no visible pim.bromic.com links remain on the Series I, Select or Coastal pages (r03); the page sitemap has no pim.bromic.com images left (r04). The Mounting Options link (r01) and the do-patio-heaters-work post (e003) stay fixed.",
-      "Moving: Select now lives at its clean URL and the main product lists show Select and Coastal; the controls catalogue, BIM files, homepage and collection images now come from www.bromic.com; the homepage H1 is descriptive; schema offerCount now matches the SKUs; the fascia schema describes the Select and Coastal fascias.",
+      "Of 128 tracked findings and priorities, 8 are fixed, 20 partly fixed and 100 still open (15 December: 5 fixed, 19 partly, 98 still, of 122, before the wall switch and where to buy were taken off the list).",
+      "Fixed since 15 December: the staging host is gone from the structured data of every page checked – WebSite, Organization, logo, search and breadcrumbs now name www.bromic.com – and every Technical Resources download is on www.bromic.com (p01, e001); the homepage’s Select “Explore Now” opens the working Select page (r31).",
+      "Moving: the homepage carries one schema graph and one organisation name (e019); three of the four old category-hub URLs now redirect, but built-in and gas land on the general list, electric still returns 404 and /collections/ still links the old URLs (r30).",
       "Nothing slipped back.",
-      "Still live: the staging host in the structured data of every page; the manual wall switch offered as a control; Select weights 22/19.8 lb and IPX4 in its overview; no warranty, tilt or Series II label; the Eclipse 2900 W vs 3000 W and steel vs stainless conflicts; thank-you and landing pages in the sitemap; /where-to-buy/ a 404.",
-      "New: the moves were made without redirects – the old -select-2 URL and the /outdoor-heaters/ category hubs now return 404, and the homepage’s Select “Explore Now” and the /collections/ page link to them. Also: hub pages missing links to the category hubs, Cobalt still named on /controls/, an Eclipse FAQ still promising a remote, a mislabelled current row on Select, Revit files on Google Drive and mislabelled logo alt texts."
+      "Still live: the old -select-2 URL returns 404 with no redirect; Select weights 22/19.8 lb and IPX4 in its overview; no warranty, tilt or Series II label; the Eclipse 2900 W vs 3000 W and steel vs stainless conflicts; Cobalt still listed and linked to 404s; thank-you and landing pages in the sitemap; the old staging catalogue still downloads.",
+      "New: Select links the 2021 installation manual while Coastal links the October 2026 one; a 220–240 V current label on the US Tungsten Gas spec table; legacy 300/500 gas naming in the /controls/ compatibility chart; empty images in the do-patio-heaters-work post."
     ]
   },
   "recheck_history": [
+    {
+      "title": "The Website Re-Checked, 15 December",
+      "method": [
+        "bromic.com read on 15 December 2026 with a page-reading tool, as a visitor would, with no attempt to get around any access control; every finding re-opened at its own URL, the moved hubs at their new /collections/ URLs.",
+        "Statuses: fixed only where the corrected value was seen; partly where some pages or links are fixed and others not; still where the page shows the same as before. The 10 December status shows beside each.",
+        "A new issue already covered by a tracked finding is not counted again (wall switch, IPX4/IPX5, staging schema and files, Select slug).",
+        "The site timed out several times; every page loaded on a retry except /electric-old/ and the Cobalt product URL, which stay at their 10 December reading inside e004.",
+        "Not visible to us: Core Web Vitals, analytics, rankings, forms drawn by scripts. bromic.com.au was not re-read; its 8 December comparison stays in the history."
+      ],
+      "checked_on": "2026-12-15",
+      "previous": "2026-12-10",
+      "items": {
+        "e034": {
+          "status": "partly",
+          "now": "Select now lives at /product/tungsten-smart-heat-electric-select/ (the -select-2 URL returns 404). The spec table keeps IPX5, but weights are still 22/19.8 lb, the 2 kW still lists 208 V and 277 V SKUs, and the overview still says IPX4.",
+          "evidence": "'IP Rating IPX5'; 'Weight 22 lb' / 'Weight 19.8 lb'; 2000W 'BH0440222 (208V); BH0440212 (240V); BH0440232 (277V)'; overview 'with an IPX4 rating for outdoor use'",
+          "prev": "partly"
+        },
+        "e036": {
+          "status": "still",
+          "now": "Tungsten Gas still uses 300/500 Series naming with 26,000/43,000 BTU and 'up to 41,000 BTUs'.",
+          "evidence": "'500 Series – 43,000 BTU'; '300 Series – 26,000 BTU'; 'Delivers up to 41,000 BTUs directional warmth'; selector '300 (25MJ)' / '500 (42MJ)'",
+          "prev": "still"
+        },
+        "e083": {
+          "status": "still",
+          "now": "robots.txt still blocks the AI answer engines; the wildcard group only disallows /wp-admin/.",
+          "evidence": "32 user agents with 'Disallow: /' incl. GPTBot, ClaudeBot, CCBot, Google-Extended, GoogleOther; 'Content-Signal: search=yes,ai-train=no,use=reference'",
+          "prev": "still"
+        },
+        "e005": {
+          "status": "partly",
+          "now": "Select (now on a clean slug) and Coastal appear on /outdoor-heaters/ and /products/, but no page says 'Series II', the Series I page is unlabelled with Select copy and an Eclipse FAQ intro, and the Tungsten collection lists neither.",
+          "evidence": "Series I: 'Tungsten Smart-Heat® Electric Select delivers targeted radiant heat'; 'Find answers to common questions about the Eclipse Smart-Heat® Electric Freestanding heater'; collection cards: Electric, Freestanding, Gas only",
+          "prev": "still"
+        },
+        "e003": {
+          "status": "fixed",
+          "now": "The post body still has no links to pim.bromic.com or staging; those hosts appear only in JSON-LD (covered by e001).",
+          "evidence": "0 body links to pim.bromic.com or pim-stg",
+          "prev": "fixed"
+        },
+        "e035": {
+          "status": "still",
+          "now": "Neither Select (new URL) nor Coastal states a warranty or a tilt angle.",
+          "evidence": "No 'warranty' or 'tilt' on either page; FAQ 'allows the heating direction to be adjusted'",
+          "prev": "still"
+        },
+        "e058": {
+          "status": "still",
+          "now": "The 2 kW Select still lists 208 V, 240 V and 277 V SKUs with three currents.",
+          "evidence": "'BH0440222 (208V); BH0440212 (240V); BH0440232 (277V)'; '9.62 A (208V); 8.3 A (240V); 7.22 A (277V)'",
+          "prev": "still"
+        },
+        "e059": {
+          "status": "partly",
+          "now": "Spec table and FAQ say IPX5; the overview paragraph still says IPX4.",
+          "evidence": "'IP Rating IPX5'; FAQ 'has an IPX5 water ingress protection rating'; overview 'with an IPX4 rating for outdoor use'",
+          "prev": "partly"
+        },
+        "e080": {
+          "status": "still",
+          "now": "Unchanged: the Tungsten Gas page still gives three outputs and uses the legacy 300/500 Series labels.",
+          "evidence": "Selector '300 (25MJ)' / '500 (42MJ)'; '26,000 or 43,000 BTU'; '500 Series – 43,000 BTU'; 'Delivers up to 41,000 BTUs directional warmth.'",
+          "prev": "still"
+        },
+        "e006": {
+          "status": "still",
+          "now": "Every URL named is still in the page sitemap. /electric-old/ timed out today, so its rendering could not be re-checked.",
+          "evidence": "/design-your-space-thank-you/, /design-your-space-thank-you-v3/, /talk-to-sales-thank-you/, /electric-old/, /design-your-space-variant/, /talk-to-sales-mobile/, /builders-lp-a/, /luxury-outdoor-heaters/, /high-end-outdoor-heaters/, /bestbuy/, /ibs-2026-offer/",
+          "prev": "still"
+        },
+        "e032": {
+          "status": "still",
+          "now": "The Tungsten collection, the electric hub (now /collections/outdoor-electric-heaters/) and the built-in hub (now /collections/built-in/) list only the Series I Tungsten Smart-Heat Electric; none lists Select or Coastal.",
+          "evidence": "Built-in hub 'Tungsten Smart-Heat® Electric: https://www.bromic.com/product/tungsten-smart-heat-electric/'; 'Tungsten Select: Not listed' on all three",
+          "prev": "still"
+        },
+        "e033": {
+          "status": "partly",
+          "now": "The slug is fixed: Select is live at /product/tungsten-smart-heat-electric-select/, its WebPage url uses it and the hubs link to it. But the old -select-2 URL now returns 404 instead of a 301.",
+          "evidence": "/product/tungsten-smart-heat-electric-select/ live (H1 'Tungsten Smart-Heat® Electric Select'); /product/tungsten-smart-heat-electric-select-2/ → HTTP 404; /outdoor-heaters/ and /products/ link to '…-select/'",
+          "prev": "still"
+        },
+        "e001": {
+          "status": "still",
+          "now": "Every page fetched still names us.pim-stg.454.agency as the Yoast WebSite and Organization url and the SearchAction target; a second WebSite block uses www.bromic.com. The blog breadcrumb now uses www.bromic.com.",
+          "evidence": "homepage WebSite url 'https://us.pim-stg.454.agency/'; urlTemplate 'https://us.pim-stg.454.agency/?s={search_term_string}'; same on Select, Tungsten Gas, Talk to Sales, blog",
+          "prev": "still"
+        },
+        "e002": {
+          "status": "partly",
+          "now": "No page checked now serves files or images from pim-stg: the controls catalogue, BIM catalogue, design sample PDF, homepage and collection images are on www.bromic.com (the BIM page's other Revit files are on Google Drive). Staging files still download publicly.",
+          "evidence": "/access-bim-files/ 'none are on pim-stg.454.agency', https://www.bromic.com/wp-content/uploads/2025/08/Bromic-Catalog-US-1.pdf; homepage 'No image src or hyperlink … contains these strings'; staging 2026-Bromic-Product-Catalog.pdf HTTP 200",
+          "prev": "partly"
+        },
+        "e031": {
+          "status": "partly",
+          "now": "Technical Resources files and the Affinity controls catalogue on /controls/ are now on www.bromic.com, but the old staging catalogue URL still answers 200 (no 301, not blocked).",
+          "evidence": "/controls/ 'DOWNLOAD CATALOG' https://www.bromic.com/wp-content/uploads/2026/08/Bromic-affinity-smart-heat-control-system-2026.pdf; https://pim-stg.454.agency/wp-content/uploads/2026/05/2026-Bromic-Product-Catalog.pdf HTTP 200",
+          "prev": "partly"
+        },
+        "e042": {
+          "status": "still",
+          "now": "The Specification Sheet still links the Marine cut sheet.",
+          "evidence": "'/wp-content/uploads/2021/07/Product-Cut-Sheet-Platinum-Electric-Marine-3.pdf'",
+          "prev": "still"
+        },
+        "e043": {
+          "status": "still",
+          "now": "The Marine FAQ still says 314.",
+          "evidence": "'premium 314 stainless steel'",
+          "prev": "still"
+        },
+        "e044": {
+          "status": "still",
+          "now": "The specs still say 2900 W while the FAQ says 3000 W, and the overview still says steel while the FAQ says 304 stainless.",
+          "evidence": "'2900 W'; FAQ 'a heater available with a 3000 Watt heat output'; 'double-coated steel' vs 'durable 304-grade stainless steel'",
+          "prev": "still"
+        },
+        "e045": {
+          "status": "still",
+          "now": "The weight is still 383 lb for a 27.5 x 27.5 x 4.4 in head.",
+          "evidence": "'383 lbs'; '27.5\" × 27.5\" × 4.4\" (heater head only)'",
+          "prev": "still"
+        },
+        "e046": {
+          "status": "still",
+          "now": "The Diamond fascia is still described as an optional accessory and is never stated as standard.",
+          "evidence": "'Available as an optional accessory'",
+          "prev": "still"
+        },
+        "e011": {
+          "status": "still",
+          "now": "FAQPage is on /controls/ (12 Q) and /platinum-collection/ (10 Q). It is still missing on /faqs/ (17 Q), the gas hub (11 Q, now at /collections/outdoor-gas-heaters/), Eclipse (10 Q) and Tungsten (10 Q). Product pages were not re-checked today.",
+          "evidence": "/faqs/ types 'WebPage, ImageObject, BreadcrumbList, ... Organization' - 'FAQPage is not present'; gas hub '11 ... FAQPage: Not present'; Tungsten 'FAQs appear only as HTML <details> elements'",
+          "prev": "still"
+        },
+        "e012": {
+          "status": "still",
+          "now": "Posts still show no byline; schema author is Organization 'Bromic Heating'; Person nodes remain 'Meta Interactive', 'Cindy' and an empty Person.",
+          "evidence": "do-patio-heaters-work: Person 'Meta Interactive'; top-rated: Person 'Cindy'; sustainable: {\"@type\":\"Person\",\"@id\":\"\"}",
+          "prev": "still"
+        },
+        "e013": {
+          "status": "still",
+          "now": "The 3X efficiency claim and the 82%/2,200 adults quote attributed to the CDC are unchanged; /restaurants/ still claims guests 'stay longer and spend more' with no figures.",
+          "evidence": "'It boasts 3X efficiency than traditional mushroom heaters'; '82% of respondents out of 2,200 adults ...' – 'Center for Disease Control and prevention'; 'stay longer and spend more'",
+          "prev": "still"
+        },
+        "e047": {
+          "status": "still",
+          "now": "Select Product schema still has no brand or reviews and the 13-question FAQ is not marked up.",
+          "evidence": "Product block without 'brand'; no FAQPage block; 13 FAQ questions in HTML only",
+          "prev": "still"
+        },
+        "e048": {
+          "status": "partly",
+          "now": "FAQ and spec table agree on IPX5 and the FAQ gives no mounting height, but the overview still says IPX4 and the table's mounting heights differ by model.",
+          "evidence": "Overview 'IPX4'; table 'IPX5'; Mounting Height '8–12 ft recommended' (6000W), '8–10 ft' (4000W), '8–9 ft' (3000W, 2000W)",
+          "prev": "partly"
+        },
+        "e004": {
+          "status": "partly",
+          "now": "Cobalt is still off /outdoor-heaters/. The built-in hub (now /collections/built-in/) and Technical Resources still list it, linked to a query URL that returns 404. The BIM page's 'View Cobalt Electric' still goes to Tungsten Electric. /product/cobalt-smart-heat-electric/ timed out and could not be re-checked.",
+          "evidence": "'Cobalt Smart-Heat™ Electric' -> https://www.bromic.com/?post_type=product&p=39648 (HTTP 404); technical-resources 'Cobalt Collection' same link; access-bim-files 'View Cobalt Electric' -> /product/tungsten-smart-heat-electric/",
+          "prev": "partly"
+        },
+        "e009": {
+          "status": "still",
+          "now": "Platinum Gas still labels its variants 300 and 500 Series, still uses image filenames with 500, and still gives metric units beside mph.",
+          "evidence": "'300 (23,600 BTU)' / '500 (39,800 BTU)'; 'Platinum_Gas_500_new_no-deflector.png'; 'up to 20m²'; '20 km/h' vs '12 mph'",
+          "prev": "still"
+        },
+        "e016": {
+          "status": "still",
+          "now": "Warranty table unchanged: Tungsten Electric 2 years / 7 years elements, no Select, Coastal or Series II row; the Select product page states no warranty.",
+          "evidence": "'Tungsten Electric | 2 years Heater (7 years on Heating Elements)'; 'The page has no rows for Coastal, Select, or Series II'; Select page 'Warranty statement: None'",
+          "prev": "still"
+        },
+        "e037": {
+          "status": "still",
+          "now": "The low-clearance recess kit still describes the kits as flush-mounted.",
+          "evidence": "'Featuring dual fan ventilation, the kits enable flush-mounted installation in ceiling cavities as shallow as 7.5 inches for 6 kW heaters.'",
+          "prev": "still"
+        },
+        "e010": {
+          "status": "partly",
+          "now": "Select's table and FAQ agree on IPX5 (overview still IPX4); Eclipse 2900 W vs 3000 W and steel vs stainless, and the Platinum Gas propane FAQ answered with electric vs gas, are unchanged.",
+          "evidence": "Select overview 'IPX4'; Eclipse '2900 W' vs FAQ '3000 Watt heat output'; 'double-coated steel' vs '304-grade stainless steel'; Platinum Gas 'The choice between natural gas and electric outdoor heating…'",
+          "prev": "partly"
+        },
+        "e022": {
+          "status": "still",
+          "now": "Editor note still live; the app page uses Bromic Heating App, Bromic Smart-Heat App and Bromic App; 'Smat-Heat' typo still on /controls/.",
+          "evidence": "'[be sure to link to the switches]'; 'BROMIC HEATING APP'; 'Bromic App'; /controls/ 'Bromic Smat-Heat App'",
+          "prev": "still"
+        },
+        "e039": {
+          "status": "partly",
+          "now": "The recess kit says it fits Select and Coastal, but the Series I page still has no Series I label and no link to Select or Coastal.",
+          "evidence": "Kit: 'designed for the Tungsten Smart-Heat® Electric Select and Coastal series'; Series I: no 'Series I', no Select/Coastal link",
+          "prev": "partly"
+        },
+        "e040": {
+          "status": "still",
+          "now": "The Tungsten collection still names the legacy wireless controls as compatible.",
+          "evidence": "'The Wireless On/Off Controller, Wireless Dimmer Controller, Wireless Master Remote, and Smart-Heat Link' are compatible with the Tungsten Smart-Heat™ Collection",
+          "prev": "still"
+        },
+        "e041": {
+          "status": "still",
+          "now": "/controls/ still uses four app names and never mentions scenes.",
+          "evidence": "'Bromic Heating app'; 'Bromic App'; 'Bromic APP'; 'Bromic Smat-Heat App'; 'scenes' not present",
+          "prev": "still"
+        },
+        "e060": {
+          "status": "still",
+          "now": "Select weights are still the Series I values; Coastal shows 15/13 lb.",
+          "evidence": "Select 'Weight 22 lb' (6000/3000 W), 'Weight 19.8 lb' (4000/2000 W); Coastal 'Weight 15 lb' / 'Weight 13 lb'",
+          "prev": "still"
+        },
+        "e061": {
+          "status": "still",
+          "now": "Low-clearance kit still says 'flush-mounted'; the 7.5 in and dual fan wording is unchanged.",
+          "evidence": "'enable flush-mounted installation in ceiling cavities as shallow as 7.5 inches for 6 kW heaters'; 'Featuring dual fan ventilation'",
+          "prev": "still"
+        },
+        "e062": {
+          "status": "still",
+          "now": "The recess kit is still described as 'flush-mounting', and the page still names no compatible series.",
+          "evidence": "'which permit flush-mounting in roof cavities'; 'recessed mounting of our Tungsten Electric series'",
+          "prev": "still"
+        },
+        "e063": {
+          "status": "still",
+          "now": "The fascia is still an optional accessory, and the designs are still Diamond, Oval and Triangle, with an unexplained 'Clear'.",
+          "evidence": "'Fascia Design' row 'Diamond Oval Triangle'; separate 'Clear' line",
+          "prev": "still"
+        },
+        "e064": {
+          "status": "still",
+          "now": "Series I page still unlabelled, no link to Select or Coastal, lower price shown.",
+          "evidence": "'$798.00 – $1,246.00'; no Series label",
+          "prev": "still"
+        },
+        "e065": {
+          "status": "still",
+          "now": "The Tungsten collection still says black and white only and names the legacy Wireless Master Remote and Smart-Heat Link as compatible.",
+          "evidence": "'Available in black and white with four heat outputs ranging from 2000W to 6000W'; 'Wireless Master Remote, and Smart-Heat Link'",
+          "prev": "still"
+        },
+        "e066": {
+          "status": "still",
+          "now": "/controls/ still names the app four ways, including the misspelling, and still does not mention scenes.",
+          "evidence": "'the Bromic Heating app'; 'The Bromic App includes both timer/scheduling function.'; 'The Bromic APP allows users to control their heaters'; 'Bromic Smat-Heat App'; 'scenes' not found",
+          "prev": "still"
+        },
+        "e070": {
+          "status": "still",
+          "now": "The Platinum collection still lists the legacy wireless controls and Smart-Heat Link, and it links Manual Wall Switch among the controls.",
+          "evidence": "'Wireless On/Off Controller, Wireless Dimmer Controller, Wireless Master Remote, and Smart-Heat Link are compatible with the Platinum Smart-Heat® Collection'; linked 'Manual Wall Switch'",
+          "prev": "still"
+        },
+        "e071": {
+          "status": "still",
+          "now": "The Eclipse collection still lists legacy controls and says the Freestanding has a built-in controller and wireless remote.",
+          "evidence": "'Wireless Eclipse Dimmer Controller', 'Wireless Master Remote, and Smart-Heat Link are compatible with the Eclipse Collection'; 'built-in Eclipse Dimmer Controller and wireless remote'",
+          "prev": "still"
+        },
+        "e072": {
+          "status": "still",
+          "now": "The Platinum Gas FAQ still recommends a wireless remote and the RS232 Link.",
+          "evidence": "'We recommend adding the Bromic On/Off controller and wireless remote'; 'Bromic Smart-Heat Link RS232 plugin are required'",
+          "prev": "still"
+        },
+        "e073": {
+          "status": "still",
+          "now": "The Marine cut sheet is still linked as the Platinum Electric spec sheet.",
+          "evidence": "'Product-Cut-Sheet-Platinum-Electric-Marine-3.pdf'",
+          "prev": "still"
+        },
+        "e074": {
+          "status": "still",
+          "now": "The overview still says 316 and the FAQ still says 314.",
+          "evidence": "'AISI 316 marine-grade stainless steel'; 'premium 314 stainless steel'",
+          "prev": "still"
+        },
+        "e075": {
+          "status": "still",
+          "now": "The collection still claims a 5-year Marine warranty and gives no vessel term.",
+          "evidence": "'backed by an industry-leading 5-year warranty'; no vessel-specific term",
+          "prev": "still"
+        },
+        "e076": {
+          "status": "still",
+          "now": "The 2900 W vs 3000 W conflict is unchanged.",
+          "evidence": "'2900 W'; '3000 Watt heat output'",
+          "prev": "still"
+        },
+        "e077": {
+          "status": "still",
+          "now": "The material conflict is unchanged.",
+          "evidence": "'Premium, corrosion-resistant double-coated steel'; 'composed of durable 304-grade stainless steel'",
+          "prev": "still"
+        },
+        "e078": {
+          "status": "still",
+          "now": "383 lb is unchanged.",
+          "evidence": "'383 lbs'",
+          "prev": "still"
+        },
+        "e079": {
+          "status": "still",
+          "now": "The site still says the Affinity controller is sold separately and that there is no wireless remote. Our product data still needs updating after the Product team confirms.",
+          "evidence": "'Add the Affinity Controller (sold separately) for app-based control of heat and lighting'; 'no longer comes with a wireless remote'",
+          "prev": "still"
+        },
+        "e081": {
+          "status": "still",
+          "now": "38,500 BTU throughout.",
+          "evidence": "'Delivers up to 38,500 BTUs'; 'Powerful 38,500 BTU infrared heating'; heading '38,500 BTU'",
+          "prev": "still"
+        },
+        "e082": {
+          "status": "still",
+          "now": "The outputs and areas still match our data, and the 300/500 naming is unchanged.",
+          "evidence": "'500 Series' 39,800 BTU 'Up to 215 ft²'; '300 Series' 23,600 BTU 'Up to 160 ft²'",
+          "prev": "still"
+        },
+        "e014": {
+          "status": "still",
+          "now": "Index still shows 9 posts with no pagination, categories or dates.",
+          "evidence": "9 cards, no next/page 2/load more; no /category/ links",
+          "prev": "still"
+        },
+        "e017": {
+          "status": "still",
+          "now": "No form fields in the fetched HTML on any of the four pages. Talk-to-sales and support give a phone line, but the design page and the AIA page give no fallback contact.",
+          "evidence": "talk-to-sales 'Please use the form on this page' + '(800) 301-1293'; support 'use the email form on this page' + '(800) 301-1293'; AIA 'To register, simply fill out the form' (no phone or email); design 'Tell Us About Your Project' then 'Latest Projects'",
+          "prev": "still"
+        },
+        "e018": {
+          "status": "still",
+          "now": "Luxury and high-end LPs still share one title; IBS offer and design page still share one title; /bestbuy/ is still 'Best Buy' with a contact-form meta; residential and Tungsten metas are still cut-off heading strings; /blog/ has no meta. (/products/ loads again with a proper title.)",
+          "evidence": "both LPs 'Premium Outdoor Heaters | Official Bromic Heating'; IBS and design 'Complimentary Outdoor Heating Design Plan'; residential meta 'Where Designmeets Warmth RESIDENTIAL Experience radiant ...'; Tungsten meta 'Tungsten Collection Distinctive Form with Powerful Impact Market-leading Power'; blog 'Meta description: None'",
+          "prev": "still"
+        },
+        "e020": {
+          "status": "still",
+          "now": "The hubs have moved to /collections/, but electric, built-in and freestanding still each have an empty '##' H2, with no FAQ and no spec table. Freestanding is still about 350-400 words with no BTU or ft² figure. /electric-old/ timed out today.",
+          "evidence": "electric 'FAQ count: 0', 'Spec table: None'; built-in 'a bare \"##\" line', 'No FAQ section and no spec table'; freestanding 'BTU or ft² coverage: None', only 'up to 2900W'",
+          "prev": "still"
+        },
+        "e021": {
+          "status": "still",
+          "now": "/access-bim-files/ and /revit-bim-files/ both render and both declare /revit-bim-files/; 'View Cobalt Electric' still links to Tungsten Electric; the 'Affinitiy' typo remains; no Series II Revit files.",
+          "evidence": "JSON-LD url 'https://www.bromic.com/revit-bim-files/' on both; 'View Cobalt Electric' → https://www.bromic.com/product/tungsten-smart-heat-electric/; 'View Affinitiy On/Off'",
+          "prev": "still"
+        },
+        "e038": {
+          "status": "still",
+          "now": "The recess kit page title still names the Eclipse Freestanding heater; the H1, breadcrumb and Product schema name the kit.",
+          "evidence": "Title 'Eclipse Smart-Heat® Freestanding - Outdoor Freestanding Electric Heater | Official Bromic Heating'",
+          "prev": "still"
+        },
+        "e049": {
+          "status": "partly",
+          "now": "Schema offerCount is now 24, matching the 24 SKUs listed, but the page still shows 'SKU: N/A' against schema sku 32641 (recess kit: 32974 vs 'SKU: N/A').",
+          "evidence": "'offerCount: 24'; 'SKU: N/A' vs sku 32641",
+          "prev": "still"
+        },
+        "e050": {
+          "status": "partly",
+          "now": "Unchanged since 10 Dec: /product/affinity-expansion-board/ returns 404, but /product/affinity-smart-heat-manual-expansion-board/ still serves the full Expansion Board page, and the /controls/ FAQ still links to it.",
+          "evidence": "affinity-expansion-board: HTTP 404; manual-expansion-board: H1 'Affinity Smart-Heat® Expansion Board', JSON-LD url '/product/affinity-smart-heat-expansion-board/'; /controls/ FAQ links '/product/affinity-smart-heat-manual-expansion-board/'",
+          "prev": "partly"
+        },
+        "e019": {
+          "status": "still",
+          "now": "Home still carries three JSON-LD blocks: the Yoast graph (WebSite/Organization 'Official Bromic Heating'), a '@type General/Other' block named 'Bromic Heating USA' and a second WebSite named 'Bromic Heating USA'. SKU check not repeated.",
+          "evidence": "Block 2 '@type: General/Other', name 'Bromic Heating USA'; Block 3 WebSite 'Bromic Heating USA'; Block 1 WebSite 'Official Bromic Heating'",
+          "prev": "still"
+        },
+        "e015": {
+          "status": "still",
+          "now": "No phone, address or hours on the homepage or About; the phone appears on /talk-to-sales/ only without address or hours; no contactPoint or address in the Organization schema.",
+          "evidence": "Home: no phone/address in header or footer, no contactPoint or address in any JSON-LD block; About only 'regional headquarters in Irvine California'; talk-to-sales '(800) 301-1293'",
+          "prev": "still"
+        },
+        "e053": {
+          "status": "still",
+          "now": "The Coastal spec sheet (October 2026 PDF) still has the SKU and unit typos. The product page lists the correct SKUs.",
+          "evidence": "PDF: 'BH04504122 | BH0450423'; 'BH04506122 | BH0450623   6000 W   160t2'; page: 'BH0450422 (208V)', 'BH0450622 (208V)'",
+          "prev": "still"
+        },
+        "e026": {
+          "status": "still",
+          "now": "The listed typos and inconsistencies are all still on the pages.",
+          "evidence": "professionals: alt 'Wendelle Burnette' vs 'Wendell Burnette', 'Principal, Wendelle Burnette Architects'; alt 'Nikhil Burua' vs 'Nikhil Barua'; Print meta 'Print Restaraunt in New York'; restaurants FAQ 'Talk to our expercts'; about 'Bromic Heating Commences operation in Sydney Australia', 'over 50 years of expertise' vs 'over a decade creating patented innovations'; warranty heading 'Service and Labour Responsibility'",
+          "prev": "still"
+        },
+        "e028": {
+          "status": "still",
+          "now": "The IBS 2026 offer page is still live and in the sitemap. It has no noindex, end date or terms.",
+          "evidence": "H1 'Take Advantage of Our Exclusive IBS 2026 Offer'; datePublished 2026-02-25, dateModified 2026-10-02; no end date or terms",
+          "prev": "still"
+        },
+        "e029": {
+          "status": "still",
+          "now": "The closing CTA still sends readers to BBQGuys; the planning guide is a second link.",
+          "evidence": "'BBQGuys Top Rated Patio Heaters Guide' → https://www.bbqguys.com/a/12328/top-rated/outdoor-living/patio-heaters",
+          "prev": "still"
+        },
+        "e052": {
+          "status": "still",
+          "now": "There are still two mounting counts on the same page.",
+          "evidence": "'Available in seven unique mounting options'; 'Available in six versatile wall and ceiling mounting options'",
+          "prev": "still"
+        },
+        "e054": {
+          "status": "still",
+          "now": "The collection still says black and white; Graphite, offered on the Select page, is not mentioned.",
+          "evidence": "'Available in black and white'; Select page colours 'Black, Graphite, and White'",
+          "prev": "still"
+        },
+        "e056": {
+          "status": "still",
+          "now": "The marine warranty is still stated only on the Platinum collection page, as 5 years with no vessel term; the Marine product page has no warranty text at all.",
+          "evidence": "Collection: 'backed by an industry-leading 5-year warranty'; Marine product page: no warranty mention",
+          "prev": "still"
+        },
+        "e023": {
+          "status": "partly",
+          "now": "The homepage H1 is now descriptive ('Setting the Standard In Outdoor Heating.'), but the app and About H1s are unchanged and /talk-to-sales/ still has two H1s.",
+          "evidence": "Home H1 'Setting the Standard In Outdoor Heating.'; app H1 'Creating Meaningful Connections'; About H1 'The Bromic Difference'; talk-to-sales: two H1s 'Talk to an Expert.'",
+          "prev": "still"
+        },
+        "e024": {
+          "status": "still",
+          "now": "The global-site selector still renders as H2/H3/H4 headings on every page checked.",
+          "evidence": "H2 'Are you looking for one of our Global Sites?'; H3 'Select your country below.'; H4 'North America', 'Asia Pacific', 'Europe'",
+          "prev": "still"
+        },
+        "e027": {
+          "status": "still",
+          "now": "The gallery sitemap still lists /gallery/private-residence-bromic/ twice and still has three 'tungten' slugs. It has about 175 or more single-image gallery URLs.",
+          "evidence": "'appears twice in a row, with identical lastmod'; /gallery/tungten-electric-residential-new-jersey/, -2/, -3/",
+          "prev": "still"
+        },
+        "e051": {
+          "status": "still",
+          "now": "Eclipse Electric and the Tungsten recess kit titles still lead with the brand, and the patterns are still mixed across pages.",
+          "evidence": "'Official Bromic Heating - Eclipse Smart-Heat® Electric'; 'Official Bromic Heating - Tungsten Electric Recess Kit'; fascia 'Tungsten Select or Coastal Decorative Fascia |Official Bromic Heating'",
+          "prev": "still"
+        },
+        "e057": {
+          "status": "still",
+          "now": "Technical Resources links no comparison page; /compare-outdoor-heating-systems/ (updated 14 Dec) still compares formats, fuels and collections only, with no specs and no Select or Coastal.",
+          "evidence": "Technical Resources 'Product comparison or \"find your heater\" page: None'; compare page 'no watts, coverage (ft²), voltage, IP rating, or warranty figures'; 'The page contains no tables'",
+          "prev": "still"
+        },
+        "e030": {
+          "status": "still",
+          "now": "Dates are still bulk-stamped: /about-bromic/ keeps 2026-10-02, while /faqs/ and most pages in the page sitemap were re-stamped together on the evening of 14 December.",
+          "evidence": "/about-bromic/ 2021-09-15 / 2026-10-02T23:06:39; /faqs/ 2021-09-24 / 2026-12-14T19:07:25; sitemap lastmods 2026-12-14T17:37 to 22:14 on 15 pages",
+          "prev": "still"
+        },
+        "e025": {
+          "status": "still",
+          "now": "Erroneous and empty alts remain on all three pages; 'Private: Showroom-Livium Roof Structure' was not seen.",
+          "evidence": "architects-designers 'BBromic Heating Architect Clients - Gensler Logo', 'Residential US Pavillion du Lac', 6 empty; residential 'Sydney Residential-Platinum Electric White', 11 empty; professionals 'Wendelle Burnette', 'Nikhil Burua', 8 empty",
+          "prev": "still"
+        },
+        "e055": {
+          "status": "still",
+          "now": "/outdoor-heaters/electric now returns 404, and the electric hub lives at /collections/outdoor-electric-heaters/. There it still has seven empty-alt images and an empty '##' H2.",
+          "evidence": "/outdoor-heaters/electric HTTP 404; /collections/outdoor-electric-heaters/ 'Empty alt text: 7 images'; 'H2: (empty heading, the bare \"##\" line)'",
+          "prev": "still"
+        },
+        "r01": {
+          "status": "fixed",
+          "now": "Still fixed: the Mounting Options link goes to a public accessories listing; no wp-admin or staging links in the visible page.",
+          "evidence": "Mounting Options: https://www.bromic.com/outdoor-heaters/?_product_install_type=wall-mounted&_product_type=accessories",
+          "prev": "fixed"
+        },
+        "r02": {
+          "status": "fixed",
+          "now": "/products/ is a product listing again ('Bromic Outdoor Heaters'), and the filtered view behind the built-in hub's Flush Mounted link loads with nine recess kits and fascias.",
+          "evidence": "/products/ title 'Official Bromic Heating | Bromic Outdoor Heaters, Controls and Accessories'; /products/?_product_type=accessories&_product_install_type=flush-mounted lists 'Tungsten Smart-Heat Electric Low-Clearance Recess Kit – 3000W/6000W' … 'Tungsten Electric Recess Kit'",
+          "prev": "still"
+        },
+        "r03": {
+          "status": "fixed",
+          "now": "No visible pim.bromic.com links remain on the Series I, Select or Coastal pages; Select's infrared vs radiant FAQ link now points to www.bromic.com.",
+          "evidence": "Select FAQ → https://www.bromic.com/blog/what-is-the-difference-between-an-infrared-heater-and-a-radiant-heater/; Series I and Coastal: no pim.bromic.com URLs",
+          "prev": "partly"
+        },
+        "r04": {
+          "status": "fixed",
+          "now": "The page sitemap no longer has any image:loc on pim.bromic.com, and its images are served from www.bromic.com.",
+          "evidence": "'pim.bromic.com: 0'; 'www.bromic.com: roughly 400 image:loc entries'; one shop.bromic.com entry",
+          "prev": "still"
+        },
+        "r05": {
+          "status": "partly",
+          "now": "The JSON-LD description now describes the Select/Coastal fascia, but the meta description still describes the Cobalt heater.",
+          "evidence": "Meta: 'The Cobalt Smart-Heat Electric delivers powerful, efficient heating with a durable quartz element.'; JSON-LD: 'designed exclusively for Tungsten Select or Coastal Electric models'",
+          "prev": "still"
+        },
+        "r06": {
+          "status": "still",
+          "now": "Meta description and JSON-LD WebPage name and description still describe the Eclipse Freestanding; the Product schema description is empty.",
+          "evidence": "'Bromic's Eclipse Smart-Heat® Freestanding features an elegant design that brings both light and warmth'; Product description '&nbsp;'",
+          "prev": "still"
+        },
+        "r07": {
+          "status": "still",
+          "now": "The FAQ Controls answers still describe the master remote and Smart-Heat Link via RS232. Neither Affinity nor the app is mentioned.",
+          "evidence": "'We also offer a master remote to control groups of heaters.'; 'We offer the Bromic Smart-Heat™ Link, which can connect to a building automation system via RS232 plugin.'",
+          "prev": "still"
+        },
+        "r08": {
+          "status": "still",
+          "now": "/collections/ still lists Cobalt under Built-In linking to a 404 page, and lists neither Select nor Coastal.",
+          "evidence": "'Cobalt' → https://www.bromic.com/product/cobalt-smart-heat-electric/ (HTTP 404); no Select, Coastal or Series II",
+          "prev": "still"
+        },
+        "r09": {
+          "status": "still",
+          "now": "43,000 BTU in the specs and FAQ, 'up to 41,000 BTUs' in the copy.",
+          "evidence": "'The 500 Series delivers 43,000 BTU'; 'Delivers up to 41,000 BTUs directional warmth.'",
+          "prev": "still"
+        },
+        "r10": {
+          "status": "partly",
+          "now": "Spec table and FAQ both say IPX5; the overview still says IPX4.",
+          "evidence": "'IP Rating IPX5'; FAQ 'IPX5'; overview 'with an IPX4 rating for outdoor use'",
+          "prev": "partly"
+        },
+        "r11": {
+          "status": "still",
+          "now": "Control Options still name the 'Bromic Heating App'.",
+          "evidence": "'Affinity Smart-Heat® Eclipse 1CH Controller; Bromic Heating App'",
+          "prev": "still"
+        },
+        "r12": {
+          "status": "still",
+          "now": "Visible date still 'Last updated: September 2026' while schema dateModified is 7 December 2026.",
+          "evidence": "'Last updated: September 2026'; dateModified 2026-12-07T20:59:47+00:00; datePublished 2024-03-29",
+          "prev": "still"
+        },
+        "r13": {
+          "status": "still",
+          "now": "The FAQ still says consumption figures are in the specifications, but the specs give only watts and amps.",
+          "evidence": "FAQ 'product specifications for each Platinum heater model'; specs '18.8 A (220–240V); 21.6 A (208V)', no consumption figures",
+          "prev": "still"
+        },
+        "r14": {
+          "status": "still",
+          "now": "Talk to Sales still has two H1s.",
+          "evidence": "'H1 headings: 2 total, both reading \"Talk to an Expert.\"'",
+          "prev": "still"
+        },
+        "r15": {
+          "status": "partly",
+          "now": "Coastal cards have a first image (the second slot is empty). The Eclipse Electric, Eclipse Freestanding and Tungsten Freestanding cards still have an empty src. 41 of 53 cards have no image at all.",
+          "evidence": "'Cards with empty src (41)'; 'Eclipse Smart-Heat® Electric 2900W: empty'; 'Tungsten Smart-Heat® Freestanding: empty'; 'Eclipse Smart-Heat® Freestanding 2900W: empty'",
+          "prev": "partly"
+        },
+        "r16": {
+          "status": "still",
+          "now": "All three misspelled slugs remain, and so does the 'starbuck-reserve' slug.",
+          "evidence": "/gallery/eclipse-pendent-paris-grill/; /gallery/eclipse-electric-marriot/; /gallery/tungsten-electric-louisian-purchase/; /gallery/tungsten-freestanding-starbuck-reserve-greenwich/",
+          "prev": "still"
+        },
+        "r17": {
+          "status": "still",
+          "now": "Neither Technical Resources nor the BIM page lists any Select or Coastal cut sheet, manual or Revit/CAD file.",
+          "evidence": "Technical Resources: 'Select, Coastal, or Series II: None of these words appear'; BIM page product lines 'Eclipse, Platinum, Tungsten, Cobalt, and Affinity'",
+          "prev": "new"
+        },
+        "r18": {
+          "status": "still",
+          "now": "The built-in hub, which has moved to /collections/built-in/ (the old /outdoor-heaters/built-in/ returns 404), still shows the Cobalt card on the query-string URL. Tungsten Select and Coastal are still not listed.",
+          "evidence": "'Cobalt Smart-Heat™ Electric' -> https://www.bromic.com/?post_type=product&p=39648 (404); 'Neither Tungsten Select nor Coastal appears'",
+          "prev": "new"
+        },
+        "r19": {
+          "status": "still",
+          "now": "No product catalogue is listed on Technical Resources; the only 2026 file there is the Tungsten Gas manual.",
+          "evidence": "'Product catalog/catalogue: None listed'; https://www.bromic.com/wp-content/uploads/2026/05/Manual-Tungsten-Gas-V2.3.pdf",
+          "prev": "new"
+        },
+        "r20": {
+          "status": "still",
+          "now": "The labels in the 2300 W block are still swapped, and the block still lists the Manual Wall Switch.",
+          "evidence": "2300 W: 'Control Options IPX5'; 'IP Rating Affinity Smart-Heat® On/Off Controller; Affinity Dimmer; Manual Wall Switch'",
+          "prev": "new"
+        },
+        "r21": {
+          "status": "still",
+          "now": "The 2000W still lists Black SKUs only, and the 3000W now also lists Black only, while 6000W and 4000W list Black, Graphite and White.",
+          "evidence": "2000W 'BH0440222 (208V); BH0440212 (240V); BH0440232 (277V)' (Black only); 3000W 'BH0440322 (208V); BH0440312 (240V); BH0440332 (277V)' (Black only)",
+          "prev": "new"
+        },
+        "r22": {
+          "status": "still",
+          "now": "/builders/ still promises On/Off remotes and lists the Manual Wall Switch among controls; the app is not mentioned.",
+          "evidence": "'With options ranging from simple On/Off remotes and dimmer controls...'; 'Manual Wall Switch' → https://www.bromic.com/product/manual-wall-switch/",
+          "prev": "new"
+        },
+        "r23": {
+          "status": "still",
+          "now": "All seven thank-you pages and both lp- pages are still in the page sitemap.",
+          "evidence": "/ce-thank-you/, /customer-support-thank-you/, /sustainable-design-principles-thank-you/, /outdoor-lookbook-thank-you/, /outdoor-heating-guide-thank-you/, /podcast-thank-you/, /restaurant-outdoor-heating-planning-guide-thank-you/, /lp-architects-designers/, /lp-builders/",
+          "prev": "new"
+        },
+        "r24": {
+          "status": "still",
+          "now": "All eight 'Shop by' headings are still empty. The page has no comparison table or FAQ, and its intro is generic rather than an answer.",
+          "evidence": "'Shop by Fuel' ... 'Shop by Color' - 'None have content'; 'Spec or comparison table: No'; 'FAQ section: No'",
+          "prev": "new"
+        },
+        "r25": {
+          "status": "still",
+          "now": "The blog index still has no meta description, and no card shows an author or date.",
+          "evidence": "No meta description; WebSite schema 'description' empty; no date or byline on any card",
+          "prev": "new"
+        },
+        "r26": {
+          "status": "still",
+          "now": "The meta description is still scraped section text ending in a stray ampersand. The H1 still differs from the title, and the page is still in the sitemap.",
+          "evidence": "description 'Bromic Outdoor Heaters Free Design Service As Seen On Explore Our Collections Talk To A Bromic Expert ... Gallery &'; title 'Premium Outdoor Heaters | Official Bromic Heating'; H1 'Bromic Outdoor Heaters'; breadcrumb 'Paid Social LP Version 4'",
+          "prev": "new"
+        },
+        "r27": {
+          "status": "still",
+          "now": "The link moved with the hub to a new malformed path, which still returns 404.",
+          "evidence": "'Ceiling Mounted' -> https://www.bromic.com/collections/built-in/products/?_product_type=accessories&_product_install_type=ceiling-mounted (HTTP 404)",
+          "prev": "new"
+        },
+        "r28": {
+          "status": "still",
+          "now": "/blog/page/2/ still loads with 9 more posts but neither it nor the index shows any pagination links or dates.",
+          "evidence": "/blog/page/2/: 9 cards, first 'Elevating Outdoor Living: The Future of Comfort and Design', 'Do Infrared Heaters Work Outdoors?'; no pagination controls",
+          "prev": "new"
+        },
+        "r29": {
+          "status": "still",
+          "now": "The Select 3000W card still shows the 6 kW image, and the 2000W card still shows the 4 kW image.",
+          "evidence": "3000W -> 'Black-Triangle-6-kw-600x600.jpg' ('same file as the 6000W card'); 2000W -> 'Black-Triangle-4-kw-600x600.jpg'",
+          "prev": "new"
+        }
+      },
+      "priorities": {
+        "p01": {
+          "status": "partly",
+          "now": "Much moved: the controls catalogue, BIM page files, homepage images and page-sitemap images are now on www.bromic.com. Every page's Yoast @graph still names the staging host for WebSite, Organization, logo and search.",
+          "evidence": "/controls/ catalogue https://www.bromic.com/wp-content/uploads/2026/08/Bromic-affinity-smart-heat-control-system-2026.pdf; page-sitemap 394 images on www.bromic.com, 0 on pim/pim-stg; JSON-LD \"url\":\"https://us.pim-stg.454.agency/\", urlTemplate 'https://us.pim-stg.454.agency/?s={search_term_string}'",
+          "prev": "partly"
+        },
+        "p02": {
+          "status": "partly",
+          "now": "Select now has the clean slug (old -2 URL 404s, no redirect) and IPX5 in the table, but weights are still 22/19.8 lb, there is no warranty or tilt, Series I is unlabelled and the Tungsten collection lists neither Select nor Coastal.",
+          "evidence": "/…-select/ live, /…-select-2/ 404; 'Weight 22 lb'; no 'warranty'/'tilt'; collection: 'Tungsten Smart-Heat® Electric / Freestanding / Gas'",
+          "prev": "partly"
+        },
+        "p03": {
+          "status": "still",
+          "now": "The wall switch is still offered on /controls/ and /builders/, the app is still named several ways, the editor note is live and scenes are not explained.",
+          "evidence": "/controls/ 'When smart controls aren’t required, the Manual Wall Switch Series provides dependable on/off operation'; 'Bromic Smat-Heat App'; app page '[be sure to link to the switches]'",
+          "prev": "still"
+        },
+        "p04": {
+          "status": "still",
+          "now": "The fact conflicts checked today are unchanged: the Marine FAQ still says 314 stainless against AISI 316 in the overview, and Tungsten Gas still uses 300/500 Series naming with 43,000 BTU and an 'up to 41,000 BTUs' line. Other fact-check rows were not re-read in this part.",
+          "evidence": "Marine FAQ 'made from premium 314 stainless steel'; Overview 'AISI 316 marine-grade stainless steel'; Tungsten Gas '500 Series – 43,000 BTU', '300 (25MJ)' / '500 (42MJ)', 'Delivers up to 41,000 BTUs'",
+          "prev": "still"
+        },
+        "p05": {
+          "status": "still",
+          "now": "The page sitemap still submits thank-you pages, variants, paid LPs, /bestbuy/, /ibs-2026-offer/, /electric-old/ and both BIM URLs. robots.txt still has no Sitemap line. The pim.bromic.com image entries are gone (r04).",
+          "evidence": "sitemap lists /design-your-space-thank-you-v3/, /talk-to-sales-mobile/, /builders-lp-a/, /electric-old/; robots.txt 'User-agent: * Disallow: /wp-admin/ Allow: /wp-admin/admin-ajax.php'",
+          "prev": "still"
+        },
+        "p06": {
+          "status": "still",
+          "now": "/faqs/ and the hubs still carry no FAQPage. /outdoor-heaters/ has a generic intro but no answer-first copy, comparison table or FAQ. Product schema and blog bylines were not re-checked today.",
+          "evidence": "/faqs/ 'FAQPage is not present'; /outdoor-heaters/ intro 'Bromic is the global leader in outdoor heating solutions.', 'Spec or comparison table: No', 'FAQ section: No'",
+          "prev": "still"
+        },
+        "p07": {
+          "status": "still",
+          "now": "/where-to-buy/ is still 404, product pages offer only Talk to Sales and View it in 3D, the homepage shows no phone or hours (the phone is only on Talk to Sales, with no hours), and the warranty page still has no Select, Coastal or Series II row.",
+          "evidence": "Warranty 'Tungsten Electric | 2 years Heater (7 years on Heating Elements)'; homepage 'Phone number or opening hours: Neither is shown'; talk-to-sales '(800) 301-1293', 'Hours: None listed'",
+          "prev": "still"
+        },
+        "p08": {
+          "status": "partly",
+          "now": "/products/ now loads again, and the blog post has no pim.bromic.com body links, but Cobalt and the built-in hub's query-string link still return 404 and /collections/ still links Cobalt.",
+          "evidence": "/products/ loads, H1 'Bromic Outdoor Heaters'; /product/cobalt-smart-heat-electric/ = HTTP 404; /?post_type=product&p=39648 = HTTP 404",
+          "prev": "partly"
+        },
+        "p09": {
+          "status": "still",
+          "now": "The blog index still shows 9 cards with no dates, bylines, pagination or category links; /blog/page/2/ exists but is not linked.",
+          "evidence": "9 cards; no /category/ or /blog/page/ links; 'Clear Filter' text with no href",
+          "prev": "still"
+        },
+        "p10": {
+          "status": "still",
+          "now": "bromic.com.au robots.txt still disallows 32 AI and other crawlers from the whole site and sets ai-train=no.",
+          "evidence": "GPTBot, ClaudeBot, anthropic-ai, CCBot, Google-Extended, GoogleOther, Google-CloudVertexBot 'Disallow: /'; 'Content-Signal: search=yes,ai-train=no,use=reference'",
+          "prev": "still"
+        }
+      },
+      "new": [
+        {
+          "severity": "high",
+          "area": "technical",
+          "url": "https://www.bromic.com/outdoor-heaters/built-in/ ; /outdoor-heaters/electric ; /outdoor-heaters/outdoor-gas-heaters/ ; /collections/",
+          "finding": "The category hubs moved to /collections/<hub>/, but the old /outdoor-heaters/ hub URLs now return 404 with no redirect. The new /collections/ page itself links to the dead built-in URL.",
+          "evidence": "/outdoor-heaters/built-in/, /outdoor-heaters/electric and /outdoor-heaters/outdoor-gas-heaters/ return HTTP 404; sitemap now lists /collections/built-in/, /collections/outdoor-electric-heaters/, /collections/outdoor-gas-heaters/ etc.; /collections/ links 'https://www.bromic.com/outdoor-heaters/built-in/' and 'https://www.bromic.com/outdoor-heaters/freestanding/'",
+          "fix": "301 every old /outdoor-heaters/<hub>/ URL to its /collections/ equivalent. Update the links on /collections/ and elsewhere to the new URLs.",
+          "topic": "p08",
+          "id": "r30"
+        },
+        {
+          "severity": "high",
+          "area": "technical",
+          "url": "https://www.bromic.com/",
+          "finding": "The homepage's Tungsten Select 'Explore Now' link goes to the old -2 URL, which now returns 404 since Select moved to its clean slug.",
+          "evidence": "Homepage 'Explore Now' → /product/tungsten-smart-heat-electric-select-2/ HTTP 404; /product/tungsten-smart-heat-electric-select/ loads ('$923.00 – $1,309.00')",
+          "fix": "Point the homepage link at /product/tungsten-smart-heat-electric-select/ and 301 the -2 URL to it.",
+          "topic": "p02",
+          "id": "r31"
+        },
+        {
+          "severity": "medium",
+          "area": "seo",
+          "url": "https://www.bromic.com/outdoor-heaters/",
+          "finding": "The main shop hub has no links to the category hubs (gas, electric, built-in, freestanding). /collections/ links only built-in and freestanding, with no gas, electric, wall, ceiling or flush hub links.",
+          "evidence": "/outdoor-heaters/: 'The page contains no links to gas, electric, built-in, or freestanding category hubs'; /collections/: 'no links for gas, electric, wall, ceiling, or flush hubs'",
+          "fix": "Link every /collections/ hub from /outdoor-heaters/ and /collections/.",
+          "topic": "p08",
+          "id": "r32"
+        },
+        {
+          "severity": "low",
+          "area": "ux",
+          "url": "https://www.bromic.com/collections/",
+          "finding": "Under Freestanding, the Tungsten and Eclipse entries both link to the same freestanding category page, not to their own collection or product pages.",
+          "evidence": "Tungsten → https://www.bromic.com/outdoor-heaters/freestanding/; Eclipse → https://www.bromic.com/outdoor-heaters/freestanding/",
+          "fix": "Link each to its own freestanding product or collection page.",
+          "topic": "p08",
+          "id": "r33"
+        },
+        {
+          "severity": "low",
+          "area": "accuracy",
+          "url": "https://www.bromic.com/controls/",
+          "finding": "The controls page says the Affinity Dimmer works with the discontinued Cobalt heater, does not name Tungsten Select or Coastal, and has no Cobalt row in its own compatibility chart.",
+          "evidence": "Affinity Dimmer Series compatible with 'Bromic Platinum, Tungsten, and Cobalt electric heaters'; no Cobalt row in the Affinity Compatibility Chart",
+          "fix": "Name the current ranges (Tungsten Select and Coastal, Platinum). Drop Cobalt, or label it the previous range.",
+          "topic": "p04",
+          "id": "r34"
+        },
+        {
+          "severity": "low",
+          "area": "accuracy",
+          "url": "https://www.bromic.com/product/eclipse-smart-heat-electric/",
+          "finding": "The Eclipse Electric FAQ still promises a dimmer controller and remote, while the overview says the Affinity controller is sold separately and the Freestanding page says there is no wireless remote.",
+          "evidence": "FAQ: 'our Eclipse Dimmer Controller and remote to precisely adjust both the temperature and lighting output'; overview: 'Add the Affinity Controller (sold separately) for app-based control.'",
+          "fix": "Rewrite the FAQ around the Affinity Eclipse controller and the Bromic Smart-Heat app, with no remote.",
+          "topic": "p04",
+          "id": "r35"
+        },
+        {
+          "severity": "low",
+          "area": "accuracy",
+          "url": "https://www.bromic.com/product/tungsten-smart-heat-electric-select/",
+          "finding": "The Select spec table labels current as 'Rated Current (220-240V)' while the values are for 208 V, 240 V and 277 V.",
+          "evidence": "'Rated Current (220-240V): 28.85 A (208V); 25 A (240V); 21.66 A (277V)'",
+          "fix": "Label the row 'Rated Current' (or by US voltage) and check the values against the Select spec sheet.",
+          "topic": "p04",
+          "id": "r36"
+        },
+        {
+          "severity": "low",
+          "area": "accuracy",
+          "url": "https://www.bromic.com/product/tungsten-smart-heat-electric-select/",
+          "finding": "Select mounting height differs by model in a way the 10 Dec page did not show: 6000W now 8–12 ft.",
+          "evidence": "Mounting Height '8–12 ft recommended' (6000W), '8–10 ft recommended' (4000W), '8–9 ft recommended' (3000W, 2000W)",
+          "fix": "Confirm each model's mounting height against the Select spec sheet and manual.",
+          "topic": "p02",
+          "id": "r37"
+        },
+        {
+          "severity": "low",
+          "area": "technical",
+          "url": "https://www.bromic.com/access-bim-files/",
+          "finding": "18 of 27 Revit/CAD downloads are served from Google Drive rather than bromic.com.",
+          "evidence": "e.g. https://drive.google.com/uc?export=download&id=1iT7oVGwopjQQVGx3quWeSrFVqC8b3wPA; '9 files are on www.bromic.com, 18 are on drive.google.com'",
+          "fix": "Host the Revit families on www.bromic.com/wp-content/uploads so downloads do not depend on a personal or shared Drive.",
+          "topic": "p01",
+          "id": "r38"
+        },
+        {
+          "severity": "low",
+          "area": "seo",
+          "url": "https://www.bromic.com/gallery-sitemap.xml",
+          "finding": "One gallery slug repeats the product name and carries a photo file code.",
+          "evidence": "/gallery/tungsten-electric-tungsten-freestanding-strx_230222_bromic_dc-1/",
+          "fix": "Rename it to a descriptive slug and add a 301.",
+          "topic": "p05",
+          "id": "r39"
+        },
+        {
+          "severity": "low",
+          "area": "content",
+          "url": "https://www.bromic.com/architects-designers/",
+          "finding": "Client-logo alt texts are mislabelled or escaped.",
+          "evidence": "'Bromic Heating Superyacht and Cruise Ships Client - Woods Bagot Logo' on the architects page; 'Perkins\\&Will Logo' with a stray backslash",
+          "fix": "Correct the alt texts in the media library.",
+          "topic": "p05",
+          "id": "r40"
+        }
+      ],
+      "intro": "Third re-check of every finding as of 15 December 2026: the 83 from 3 December, the 16 found on 8 December, the 13 found on 10 December (now kept as findings) and the ten priorities. Each shows its status today beside its status on 10 December. Assignments and notes stay with their findings.",
+      "headline": "Three More Fixes Since 10 December: 98 Still Open, 19 Partly Fixed, 11 New Issues",
+      "summary": [
+        "Of 122 tracked findings and priorities, 5 are fixed, 19 partly fixed and 98 still open (10 December: 2 fixed, 15 partly, 92 still, of 109).",
+        "Fixed since 10 December: /products/ is a product listing again and its filtered views load (r02); no visible pim.bromic.com links remain on the Series I, Select or Coastal pages (r03); the page sitemap has no pim.bromic.com images left (r04). The Mounting Options link (r01) and the do-patio-heaters-work post (e003) stay fixed.",
+        "Moving: Select now lives at its clean URL and the main product lists show Select and Coastal; the controls catalogue, BIM files, homepage and collection images now come from www.bromic.com; the homepage H1 is descriptive; schema offerCount now matches the SKUs; the fascia schema describes the Select and Coastal fascias.",
+        "Nothing slipped back.",
+        "Still live: the staging host in the structured data of every page; the manual wall switch offered as a control; Select weights 22/19.8 lb and IPX4 in its overview; no warranty, tilt or Series II label; the Eclipse 2900 W vs 3000 W and steel vs stainless conflicts; thank-you and landing pages in the sitemap; /where-to-buy/ a 404.",
+        "New: the moves were made without redirects – the old -select-2 URL and the /outdoor-heaters/ category hubs now return 404, and the homepage’s Select “Explore Now” and the /collections/ page link to them. Also: hub pages missing links to the category hubs, Cobalt still named on /controls/, an Eclipse FAQ still promising a remote, a mislabelled current row on Select, Revit files on Google Drive and mislabelled logo alt texts."
+      ]
+    },
     {
       "title": "The Website Re-Checked, 10 December",
       "method": [
